@@ -1,0 +1,269 @@
+{
+  "status": "ok",
+  "doc_id": "0c72e86f530c",
+  "content_hash": "0c72e86f530c230858921196f5ca20da93e8f378fb9e6c731ec0870728102e2d",
+  "source_folder": "documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行",
+  "source_files": {
+    "md": "documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行/博通-买入评级-ASIC 与网络业务或迎双重上行.md",
+    "content_list": "documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行/博通-买入评级-ASIC 与网络业务或迎双重上行+内容列表.json",
+    "layout": "documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行/博通-买入评级-ASIC 与网络业务或迎双重上行+布局.json",
+    "model": "documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行/f46bb87c-ffec-4c42-80de-afaa22c8ed0c_model.json"
+  },
+  "source": "HSBC",
+  "source_full_name": "HSBC",
+  "source_account": "HSBC",
+  "title": "Broadcom Inc (AVGO US): Buy: Potent mix of ASIC and networking upside",
+  "subtitle": "Equities Semiconductors & Equipment",
+  "language": "en",
+  "publish_date_raw": "24 November 2025",
+  "publish_date_iso": "2025-11-24T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763942400,
+  "ingest_time": 1771156092,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 19,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 123,
+      "list": 7,
+      "image": 15,
+      "table": 22,
+      "header": 94,
+      "page_number": 18
+    },
+    "table_count": 22,
+    "image_count": 15,
+    "text_count": 123,
+    "list_count": 7
+  },
+  "tickers": [
+    "AMD",
+    "AMP",
+    "AMZN",
+    "AVGO",
+    "GOOGL",
+    "MAR",
+    "META",
+    "MMM",
+    "MRVL",
+    "MSFT",
+    "NVDA",
+    "ORCL"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "cost",
+    "roi",
+    "yield",
+    "capacity",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMD",
+      "AVGO",
+      "GOOGL",
+      "MRVL",
+      "NVDA"
+    ],
+    "candidate_count": 11,
+    "relation_type_counts": {
+      "RATING_ACTION": 10,
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 10,
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 11,
+        "accepted_candidate_count": 11,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "AVGO",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 1: Broadcom comparison with Al accelerator peers | Broadcom AVGO US 535.00 Buy 354.42 1,673,701 52x 30x 21x 23% 60% 35% 39% 73% 43%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 1: Broadcom comparison with Al accelerator peers | NVIDIA NVDA US 320.00 Buy 186.52 4,532,436 39x 21x 17x 63% 76% 22% 60% 82% 22%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMD",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 1: Broadcom comparison with Al accelerator peers | AMD AMD US 300.00 Buy 223.55 363,949 56x 32x 21x 32% 43% 42% 20% 75% 49%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMD",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 21: Companies mentioned in the report | AMD AMD US USD 223.55 300 Buy",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 21: Companies mentioned in the report | NVIDIA NVDA US USD 186.52 320 Buy",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMZN",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 21: Companies mentioned in the report | Amazon AMZN US USD 222.69 300 Buy",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "GOOGL",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 21: Companies mentioned in the report | Alphabet GOOGL US USD 292.81 335 Buy",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "META",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 21: Companies mentioned in the report | Meta META US USD 590.32 905 Buy",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MSFT",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 21: Companies mentioned in the report | Microsoft MSFT US USD 487.12 667 Buy",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ORCL",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 21: Companies mentioned in the report | Oracle ORCL US USD 225.53 382 Buy",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AVGO",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "ASIC momentum unstoppable even without OpenAI: We believe the street is still undervaluing the ASIC opportunity despite revising up FY26e/FY27e ASIC revenue estimates by  $47\\% / 60\\%$  since 3QFY25 results. We believe AVGO has increased its FY26e CoWoS capaci",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1763942400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

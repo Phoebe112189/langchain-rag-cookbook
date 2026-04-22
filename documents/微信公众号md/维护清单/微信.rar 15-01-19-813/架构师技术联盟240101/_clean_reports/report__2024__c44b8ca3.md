@@ -1,0 +1,121 @@
+# 删除报告：2024年十大关键技术趋势与挑战.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/2024年十大关键技术趋势与挑战.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__2024__c44b8ca3.md
+
+## 统计
+- 原始行数: 301
+- 正则后行数: 150
+- 最终行数: 150
+- 正则删除行数(估算): 51
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 51
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDOFenKeW44picwUrnibzSWzbWljQDUb5bNDcHtnYzZrQm3KjgY0WlBPHibncgI2ibicdibSs1klvO8UEEg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAlWpYKPP5l9VoYfhYFo76x5jlxuZsHHKGEpG1SEmflYjRR4FQP0wiafdQmdT7e3ONUnGqibI2NwEqw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- **相关阅读：**
+- *   [深度：量子计算是这十年颠覆性技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650725166&idx=1&sn=05ca42357a55391071097020fd699ce4&chksm=83e91d4fb49e945921786fe8d149ec36412d4f38338e577d16cc57513c2f84463cf180775f6f&scene=21#wechat_redirect)
+- *   [九章问世，国产化量子计算机领域突破](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728067&idx=1&sn=01bd25b73d7fd298763e8cfed4afb396&chksm=83e920e2b49ea9f4173d41b5c597b7ff26eacfccee0b0f182c79742c04e94a800dd3185d6920&scene=21#wechat_redirect)  
+-     [精华科普，一文读懂量子计算](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720637&idx=2&sn=267ec23a59bcb88ff76e26fc44926d11&chksm=83e90f1cb49e860a6edcad988a8c7e3eebb48d6679cdc69429bcb19fec6881e1ad2b330cc729&scene=21#wechat_redirect)  
+- *   [漫画: 十分钟看懂量子比特、量子计算和量子算法](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720640&idx=1&sn=08feda0700208ebec7c7074fecc7ac02&chksm=83e90fe1b49e86f71a90e2af02af70832cd24bca583075d782eab895ed79548cfa5a0653e449&scene=21#wechat_redirect)  
+- *   [美国爆料：量子计算机将如何颠覆一切？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720605&idx=1&sn=85e1979ce1e9b5b17ac0c5f3b148b2e9&chksm=83e90f3cb49e862a7a8f1e44b1dee2839865f8bf8080dc45f47f9a6f4203b6a74fc153c54066&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCIwnsBl4o7aBsDAwsGy4haIbYX1SWFDOMs7Lkr5sPd9VgZo3xiaTRG7AYyiaM26gwZHNkqcAjf5moBQ/640?wx_fmt=png&from=appmsg)
+- **2、6G通信技术**  
+- **4、云原生**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCuwds3XQ8sASghRhAB4He3aeTYmtAvHOu6jPMQb4a2R6Q9U9D7zbicg7rCn8z1Vf210jAPib4m8s8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCIwnsBl4o7aBsDAwsGy4haIHo9syETmv8xLxHSy1YIIr1HpHJVpp65vW0JDZJqMPJPyiarMTmfF56A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCuwds3XQ8sASghRhAB4He38lxXYoicV75ePPZVaqkz5Kibgwz3vj53gv4hRYKoicf9ayuLocbpoPazA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCuwds3XQ8sASghRhAB4He3a9sF9DBl9HLRwMFboBcvkZjH1O2hdE5m6ekLAWfVxo6VaFumGSvZgw/640?wx_fmt=png&from=appmsg)
+- **相关文章：**
+- *   [算力网络基础知识（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741809&idx=1&sn=9927d9ac5377bebf96e30033c14c2ec8&chksm=83e8da50b49f5346848aa7e7b73ffd1ad8ab6b3b299eded91e50b0e98fbabdac856b3cdb7ddf&scene=21#wechat_redirect)  
+- *   [算力研究：计算、存储、网络（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743537&idx=1&sn=c59f13b294ad7bc87833fb488dad50ac&chksm=83e8e490b49f6d8687136223116b3360a2218a6bb31028b0f17e513135846dddfc0c2bf61561&scene=21#wechat_redirect)  
+- *   [2023年算力研究：计算、存储、网络及软件](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741425&idx=1&sn=a3b41b78d24a99a748cff6f492e2196d&chksm=83e8dcd0b49f55c6d5ffc5b04220963cc831dd2490010a51001724259775d1d7c270ba0d353a&scene=21#wechat_redirect)  
+- *   [关于“算力网络”底层技术的思考](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650733178&idx=1&sn=d68f86e2b1862ffac7a6b228cfff6d09&chksm=83e93c1bb49eb50d67a813f30c1f723a5a7086ecc9147a11fc48fe54ad0f4821f21f55949e9a&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCIwnsBl4o7aBsDAwsGy4haI46JwzxQttR0OqFkuhZaw0beicjlnpmpE670FB8sRQCu3jcWn36N3HNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCuwds3XQ8sASghRhAB4He3lNuOiarj4OVXyrtRkYLebqaYAuuiaElZvh4OMY1ItqEpbGO51WxlIicng/640?wx_fmt=png&from=appmsg)
+- **相关阅读：**
+- *   [2023中国金融信创发展研究](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512534&idx=1&sn=53db1f2274550c7dc52ce2d20f946a87&chksm=ebc7bb1edcb03208d37879f813f8fa406a4749ddbb9e2b7872010929150aa5dce6f3b8868be1&scene=21#wechat_redirect)  
+- *   [十张图看懂2023信创厂商排名（收藏）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512305&idx=1&sn=fa9f822eb85a39b7e7ecda0d8a87b903&chksm=ebc7ba39dcb0332f7404e4de0e4c06e133b5e87bd6460e27a58288d1a980278e92e5f1bf1d31&scene=21#wechat_redirect)  
+- *   [超融合信创云基础设施解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512092&idx=1&sn=0bcc72a0f03ac21bfd7d30f8ee818935&chksm=ebc7bad4dcb033c222339d5e4e89a6d2b3d8df64a2accf9b55377d1f464997ea66f04fe293bd&scene=21#wechat_redirect)  
+- *   [2023中国金融信创行业研究洞察](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511860&idx=1&sn=ce84eeb4f5a3dd953a7902cd7cd667e7&chksm=ebc7a5fcdcb02ceaef38a0b6bf2dc82d34f57beda0a8983ef08dbc6426614949227f21062cfa&scene=21#wechat_redirect)  
+- *   [信创框架研究报告（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511757&idx=1&sn=61b1558aaea9eafa6cb76518213c289d&chksm=ebc7a405dcb02d13a8afeb8d444809daa43238a0c4b9a979f19b10f5560be0c2c1d12b84b1ce&scene=21#wechat_redirect)  
+- *   [2023年信创产业全面研究分析](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511741&idx=1&sn=deee438929b6ab67e4802f5fad13320d&chksm=ebc7a475dcb02d63d4eef67bc79aae8086892df202f0205f78df6e66df663f753a76dd23896a&scene=21#wechat_redirect)  
+- *   [收藏：2023年信创产业链总结](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511393&idx=1&sn=53c98ef2d0a778fc3da9fa735973d04c&chksm=ebc7a7a9dcb02ebfed9c3dc422436dca980ea47facb22ad48589ef79de46d25f60d4657b6a92&scene=21#wechat_redirect)  
+- *   [信创产业全面研究分析（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510906&idx=1&sn=1ec54276ed61304d75ff8a6fc03b8f19&chksm=ebc7a1b2dcb028a476510cb2df9680c787597e53082878eae275fb37260e31071abf86769101&scene=21#wechat_redirect)  
+- *   [计算机：信创框架报告（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510892&idx=1&sn=8b935e108e6545cfb503df22efaecf15&chksm=ebc7a1a4dcb028b229951eecf32d41cb4385b428acc22fa4bd8dd7e46d7fb124bd39f181a249&scene=21#wechat_redirect)  
+- *   [2023信创未来基础架构展望](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510714&idx=1&sn=f91d033248c4a26a15daf833b79882f8&chksm=ebc7a072dcb029646ed64070c2cf178ac6fffb01ca917d589ead5937fe513101246cc117a841&scene=21#wechat_redirect)  
+- *   [2023信创软件品牌影响力研究](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510328&idx=1&sn=39c300eb3bcce7aa98cd78ffa5a1e1e7&chksm=ebc7a3f0dcb02ae639b99821050da4fc49dc094e18cc6ed71174bb4d55068c95d87f521fba8c&scene=21#wechat_redirect)  
+- *   [2023年中国信创产业研究报告（概述、服务及行业）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509138&idx=1&sn=1c7bb9c5db83ee9c5f2e6324c699d2a6&chksm=ebc7ae5adcb0274c4155b64bd3e676dcbbc589dea36a52110a847dedb80e02c65332778927ef&scene=21#wechat_redirect)  
+- *   [第一新声：2023年中国信创产业报告（完整版）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508781&idx=1&sn=4ca9a3f79b933fc75d3ab3e74271b912&chksm=ebc7a9e5dcb020f37070bed7fcddc25178de6383389e1a9d720f1e47090a3150095a26d132e5&scene=21#wechat_redirect)  
+- *   [信创79号文解读，信创国产化加速落地](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508542&idx=1&sn=327f0f7af2a2474987807f7bc6251361&chksm=ebc7a8f6dcb021e0b634c720fa632f1e05d86e536afd6b09da168b3ce5526fa3a90bac0fed5d&scene=21#wechat_redirect)  
+- *   [信创产业发展基础知识（附合集）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247505393&idx=1&sn=fe6cec1b05f3bf5596cefc9363d1094f&chksm=ebc7df39dcb0562f3c4d8218d9fbbd39395c0c6a0a13f4805e09c35a35fb719fa97929347682&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**399**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDOFenKeW44picwUrnibzSWzbWljQDUb5bNDcHtnYzZrQm3KjgY0WlBPHibncgI2ibicdibSs1klvO8UEEg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAlWpYKPP5l9VoYfhYFo76x5jlxuZsHHKGEpG1SEmflYjRR4FQP0wiafdQmdT7e3ONUnGqibI2NwEqw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- **相关阅读：**
+- *   [深度：量子计算是这十年颠覆性技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650725166&idx=1&sn=05ca42357a55391071097020fd699ce4&chksm=83e91d4fb49e945921786fe8d149ec36412d4f38338e577d16cc57513c2f84463cf180775f6f&scene=21#wechat_redirect)
+- *   [九章问世，国产化量子计算机领域突破](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728067&idx=1&sn=01bd25b73d7fd298763e8cfed4afb396&chksm=83e920e2b49ea9f4173d41b5c597b7ff26eacfccee0b0f182c79742c04e94a800dd3185d6920&scene=21#wechat_redirect)  
+-     [精华科普，一文读懂量子计算](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720637&idx=2&sn=267ec23a59bcb88ff76e26fc44926d11&chksm=83e90f1cb49e860a6edcad988a8c7e3eebb48d6679cdc69429bcb19fec6881e1ad2b330cc729&scene=21#wechat_redirect)  
+- *   [漫画: 十分钟看懂量子比特、量子计算和量子算法](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720640&idx=1&sn=08feda0700208ebec7c7074fecc7ac02&chksm=83e90fe1b49e86f71a90e2af02af70832cd24bca583075d782eab895ed79548cfa5a0653e449&scene=21#wechat_redirect)  
+- *   [美国爆料：量子计算机将如何颠覆一切？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720605&idx=1&sn=85e1979ce1e9b5b17ac0c5f3b148b2e9&chksm=83e90f3cb49e862a7a8f1e44b1dee2839865f8bf8080dc45f47f9a6f4203b6a74fc153c54066&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCIwnsBl4o7aBsDAwsGy4haIbYX1SWFDOMs7Lkr5sPd9VgZo3xiaTRG7AYyiaM26gwZHNkqcAjf5moBQ/640?wx_fmt=png&from=appmsg)
+- **2、6G通信技术**  
+- **4、云原生**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCuwds3XQ8sASghRhAB4He3aeTYmtAvHOu6jPMQb4a2R6Q9U9D7zbicg7rCn8z1Vf210jAPib4m8s8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCIwnsBl4o7aBsDAwsGy4haIHo9syETmv8xLxHSy1YIIr1HpHJVpp65vW0JDZJqMPJPyiarMTmfF56A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCuwds3XQ8sASghRhAB4He38lxXYoicV75ePPZVaqkz5Kibgwz3vj53gv4hRYKoicf9ayuLocbpoPazA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCuwds3XQ8sASghRhAB4He3a9sF9DBl9HLRwMFboBcvkZjH1O2hdE5m6ekLAWfVxo6VaFumGSvZgw/640?wx_fmt=png&from=appmsg)
+- **相关文章：**
+- *   [算力网络基础知识（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741809&idx=1&sn=9927d9ac5377bebf96e30033c14c2ec8&chksm=83e8da50b49f5346848aa7e7b73ffd1ad8ab6b3b299eded91e50b0e98fbabdac856b3cdb7ddf&scene=21#wechat_redirect)  
+- *   [算力研究：计算、存储、网络（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743537&idx=1&sn=c59f13b294ad7bc87833fb488dad50ac&chksm=83e8e490b49f6d8687136223116b3360a2218a6bb31028b0f17e513135846dddfc0c2bf61561&scene=21#wechat_redirect)  
+- *   [2023年算力研究：计算、存储、网络及软件](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741425&idx=1&sn=a3b41b78d24a99a748cff6f492e2196d&chksm=83e8dcd0b49f55c6d5ffc5b04220963cc831dd2490010a51001724259775d1d7c270ba0d353a&scene=21#wechat_redirect)  
+- *   [关于“算力网络”底层技术的思考](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650733178&idx=1&sn=d68f86e2b1862ffac7a6b228cfff6d09&chksm=83e93c1bb49eb50d67a813f30c1f723a5a7086ecc9147a11fc48fe54ad0f4821f21f55949e9a&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCIwnsBl4o7aBsDAwsGy4haI46JwzxQttR0OqFkuhZaw0beicjlnpmpE670FB8sRQCu3jcWn36N3HNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCuwds3XQ8sASghRhAB4He3lNuOiarj4OVXyrtRkYLebqaYAuuiaElZvh4OMY1ItqEpbGO51WxlIicng/640?wx_fmt=png&from=appmsg)
+- **相关阅读：**
+- *   [2023中国金融信创发展研究](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512534&idx=1&sn=53db1f2274550c7dc52ce2d20f946a87&chksm=ebc7bb1edcb03208d37879f813f8fa406a4749ddbb9e2b7872010929150aa5dce6f3b8868be1&scene=21#wechat_redirect)  
+- *   [十张图看懂2023信创厂商排名（收藏）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512305&idx=1&sn=fa9f822eb85a39b7e7ecda0d8a87b903&chksm=ebc7ba39dcb0332f7404e4de0e4c06e133b5e87bd6460e27a58288d1a980278e92e5f1bf1d31&scene=21#wechat_redirect)  
+- *   [超融合信创云基础设施解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512092&idx=1&sn=0bcc72a0f03ac21bfd7d30f8ee818935&chksm=ebc7bad4dcb033c222339d5e4e89a6d2b3d8df64a2accf9b55377d1f464997ea66f04fe293bd&scene=21#wechat_redirect)  
+- *   [2023中国金融信创行业研究洞察](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511860&idx=1&sn=ce84eeb4f5a3dd953a7902cd7cd667e7&chksm=ebc7a5fcdcb02ceaef38a0b6bf2dc82d34f57beda0a8983ef08dbc6426614949227f21062cfa&scene=21#wechat_redirect)  
+- *   [信创框架研究报告（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511757&idx=1&sn=61b1558aaea9eafa6cb76518213c289d&chksm=ebc7a405dcb02d13a8afeb8d444809daa43238a0c4b9a979f19b10f5560be0c2c1d12b84b1ce&scene=21#wechat_redirect)  
+- *   [2023年信创产业全面研究分析](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511741&idx=1&sn=deee438929b6ab67e4802f5fad13320d&chksm=ebc7a475dcb02d63d4eef67bc79aae8086892df202f0205f78df6e66df663f753a76dd23896a&scene=21#wechat_redirect)  
+- *   [收藏：2023年信创产业链总结](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511393&idx=1&sn=53c98ef2d0a778fc3da9fa735973d04c&chksm=ebc7a7a9dcb02ebfed9c3dc422436dca980ea47facb22ad48589ef79de46d25f60d4657b6a92&scene=21#wechat_redirect)  
+- *   [信创产业全面研究分析（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510906&idx=1&sn=1ec54276ed61304d75ff8a6fc03b8f19&chksm=ebc7a1b2dcb028a476510cb2df9680c787597e53082878eae275fb37260e31071abf86769101&scene=21#wechat_redirect)  
+- *   [计算机：信创框架报告（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510892&idx=1&sn=8b935e108e6545cfb503df22efaecf15&chksm=ebc7a1a4dcb028b229951eecf32d41cb4385b428acc22fa4bd8dd7e46d7fb124bd39f181a249&scene=21#wechat_redirect)  
+- *   [2023信创未来基础架构展望](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510714&idx=1&sn=f91d033248c4a26a15daf833b79882f8&chksm=ebc7a072dcb029646ed64070c2cf178ac6fffb01ca917d589ead5937fe513101246cc117a841&scene=21#wechat_redirect)  
+- *   [2023信创软件品牌影响力研究](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510328&idx=1&sn=39c300eb3bcce7aa98cd78ffa5a1e1e7&chksm=ebc7a3f0dcb02ae639b99821050da4fc49dc094e18cc6ed71174bb4d55068c95d87f521fba8c&scene=21#wechat_redirect)  
+- *   [2023年中国信创产业研究报告（概述、服务及行业）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509138&idx=1&sn=1c7bb9c5db83ee9c5f2e6324c699d2a6&chksm=ebc7ae5adcb0274c4155b64bd3e676dcbbc589dea36a52110a847dedb80e02c65332778927ef&scene=21#wechat_redirect)  
+- *   [第一新声：2023年中国信创产业报告（完整版）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508781&idx=1&sn=4ca9a3f79b933fc75d3ab3e74271b912&chksm=ebc7a9e5dcb020f37070bed7fcddc25178de6383389e1a9d720f1e47090a3150095a26d132e5&scene=21#wechat_redirect)  
+- *   [信创79号文解读，信创国产化加速落地](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508542&idx=1&sn=327f0f7af2a2474987807f7bc6251361&chksm=ebc7a8f6dcb021e0b634c720fa632f1e05d86e536afd6b09da168b3ce5526fa3a90bac0fed5d&scene=21#wechat_redirect)  
+- *   [信创产业发展基础知识（附合集）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247505393&idx=1&sn=fe6cec1b05f3bf5596cefc9363d1094f&chksm=ebc7df39dcb0562f3c4d8218d9fbbd39395c0c6a0a13f4805e09c35a35fb719fa97929347682&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**399**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-03-15T02:16:28",
+  "annotation": {
+    "total_seed": 84,
+    "ready": 259,
+    "unique_queries": 168,
+    "unique_query_ratio": 0.6486,
+    "intent_distribution": {
+      "compound": 19,
+      "single_stock": 181,
+      "compare": 24,
+      "event": 15,
+      "macro": 20
+    },
+    "primary_distribution": {
+      "graph": 26,
+      "vector": 117,
+      "fts5": 78,
+      "hybrid": 38
+    },
+    "train": 175,
+    "valid": 25,
+    "test": 59,
+    "qa_report": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/annotation_pipeline/qa_report.json",
+    "audit_sample": 30,
+    "audit_sample_path": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/annotation_pipeline/audit_sample.jsonl"
+  },
+  "rerank_quality_gate": {
+    "pass": true,
+    "train_rows": 828,
+    "unique_query_ratio": 0.677536231884058,
+    "dup_rate": 0.322463768115942,
+    "label_counts": {
+      "1": 206,
+      "2": 213,
+      "0": 409
+    },
+    "quality_report": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/reranker_model/quality_report.json"
+  },
+  "dataset_paths": {
+    "annotations_ready": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/annotation_pipeline/annotations_ready.jsonl",
+    "rerank_train": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/rerank_dataset/rerank_train.jsonl",
+    "rerank_valid": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/rerank_dataset/rerank_valid.jsonl",
+    "rerank_test": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/rerank_dataset/rerank_test.jsonl"
+  }
+}

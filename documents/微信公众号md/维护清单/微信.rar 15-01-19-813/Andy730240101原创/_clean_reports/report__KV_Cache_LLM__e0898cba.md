@@ -1,0 +1,261 @@
+# 删除报告：_基于KV_Cache管理的LLM加速研究综述_精炼版.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_基于KV_Cache管理的LLM加速研究综述_精炼版.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__KV_Cache_LLM__e0898cba.md
+
+## 统计
+- 原始行数: 740
+- 正则后行数: 710
+- 最终行数: 710
+- 正则删除行数(估算): 133
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 133
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9HFLx751axmialqeicg4ib4BwpWmeNvmLzd5xpeXxvudEibJGmfXKGMt7Kg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   作者：Haoyang Li, Yiming Li, Anxin Tian, Tianhao Tang, Zhanchao Xu, Xuejia Chen, Nicole Hu, Wei Dong, Qing Li, Lei Chen
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9rIqHXXmnMsRv5D2OagxjBr68G8c8DVibrCp2KgE7cuia3BOnXjOHl4zw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9qRP9DU9p22VXErIjOSl7HhUDCjVzJuFaibMniaibiaqfwE1HiaN05qyo6yw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9xicuSMg6yskpfPsXzpFsV0iaicSaWRKAG047OgiaTdK4IfwPwbJryP25xQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9OtfGm8OloOOncw3dF76zF2s6X74tkY0GulzOaQXEkffyM9ewB6CZGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9elBM4ubS7jMicmpLTvCyiaCTb2WeyvrweG8zcgiaB7uqR3PKEQMnliab0g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9M5sQAiaaFUzib0ZuSWpibHp4iab3K5Lu3HmIkiaslaXEfibVr6MleLybmtWA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9AhUj3z7dib5J4cpFkDZ7UN7V7PKsaGE5pgktDSodocYn4SnPWuOZ5OQ/640?wx_fmt=png&from=appmsg)
+- 在预填充阶段一次性压缩KV Cache，后续解码使用固定缓存。 
+- FastGen：识别五种注意力模式（局部、标点导向、稀疏分布等），分别采用邻近性保留、关键Token选择和频率过滤策略。 
+- SnapKV：基于重要性得分筛选Token，利用末端观察窗口检测关键上下文并拼接KV对，验证仅部分提示Token对生成至关重要。 
+- 解码阶段频繁更新缓存，剔除Token永久移除。 
+- StreamingLLM：揭示“注意力沉积”效应，早期TokenKV对对性能影响显著，结合近期上下文优化长序列处理。 
+- H2O：将优化建模为动态子模问题，基于累积注意力得分保留“Heavy-hitter Token”。 
+- 采用多级缓存（如CPU-GPU层次存储）避免永久移除，优化检索效率。 
+- InfLLM：块级存储全KV Cache，GPU保留关键Token，次要部分卸载至CPU。 
+- SqueezedAttention：离线K均值聚类生成语义键簇，推理时加载相关键。 
+- 层级预算分配 
+- PyramidKV：采用金字塔形分配，低层缓存容量大，上层递减，基于低层注意力均匀、上层集中的特性。 
+- DynamicKV：分析注意力模式自适应分配，计算近期与历史Token平均注意力得分，按层内重要Token密度分配预算。 
+- 头级预算分配 
+- AdaKV：基于注意力模式差异为各头分配缓存，通过优化L1损失界限最大化保留信息。 
+- RazorAttention：区分“回声头”和“归纳头”，为检索头保留完整缓存，非检索头压缩远端Token。 
+- 层内合并 
+- CCM：插入\[COMP\]标记压缩连续TokenKV对，借鉴压缩变换器技术。 
+- KVMerger：通过余弦相似性聚类相邻Token，基于高斯核加权合并至关键Token。 
+- 跨层合并 
+- MiniCache：合并中高层相似KV对，分解为共享方向向量和幅度存储。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9KpMmsZxKw5T1paGKxMHzYLquMPXvsnJYreBjqzSy1M07E1ULbt0iceg/640?wx_fmt=png&from=appmsg)
+- 固定精度量化 
+- ZeroQuant：逐Token动态计算最小-最大范围量化，减少误差。 
+- 混合精度量化 
+- KVQuant：键按通道量化（预RoPE），值按Token量化，隔离异常值并保留首Token全精度。 
+- GEAR：超低精度量化98%次要条目，结合低秩矩阵和稀疏矩阵校正误差。 
+- 异常值重分布 
+- MassiveActivation：附加虚拟Token封装异常值。 
+- SmoothQuant：通过等价变换将量化难度从激活转移到权重，平滑分布。 
+- SVD 
+- ECKVH：分组头后应用SVD，保留主要奇异值压缩KV Cache。 
+- 张量分解 
+- 学习低秩逼近 
+- LESS：用可分离相似性度量替换softmax，仅缓存隐藏状态。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW94BDL8KuIplzPF5SJAicz1THs0pTbzjjWNwof4SEsBiazt0QZzS2m5YQQ/640?wx_fmt=png&from=appmsg)
+- 层内分组（5.1.1） 
+- MQA（多查询注意力）：所有注意力头共享单一键和值，大幅加速解码，实验表明仅带来轻微质量下降。 
+- GQA（分组查询注意力）：将查询头分组，每组共享键和值，通过均值池化转换MHA模型，兼顾性能与推理速度。 
+- AsymGQA：基于激活相似性动态分组查询头，形成非对称分组，提升优化与泛化能力。 
+- KDGQA：通过键头范数自适应分配组别，解决固定分组缺乏动态适应性的问题。 
+- 跨层共享（5.1.2） 
+- CLA（跨层注意力）：相邻层共享键值头，相较MQA再减少2倍KV Cache大小，不改变计算复杂度。 
+- LCKV：仅计算并缓存少量层（如顶层）的键值，低层查询复用，提升速度并减少内存，支持与其他技术正交优化。 
+- SA（共享注意力）：跨层复用注意力权重，利用预训练模型的各向同性特性，降低计算与内存开销。 
+- LISA：通过小型前馈网络对齐层间注意力头，低秩矩阵近似权重变化，实现6倍参数压缩。 
+- 增强注意力（5.2.1） 
+- DeepSeek-V2（MLA）：采用低秩KV联合压缩，通过可训练投影矩阵生成压缩隐向量，支持128KToken序列。 
+- FLASH（GAU）：用单头门控注意力单元替代MHA，线性近似计算注意力，缓解长上下文的KV Cache压力。 
+- 增补架构（5.2.2） 
+- YOCO：双解码器架构（自解码+跨解码），全局键值仅缓存一次，支持预填充提前退出，降低GPU内存使用。 
+- CEPE：在自注意力与前馈层间插入跨注意力层，小型编码器分块处理长输入，避免逐Token缓存。 
+- XC-Cache：用编码器生成紧凑键值对，替换显式提示缓存，可用预训练解码器提取表示降低训练成本。 
+- 自适应序列处理架构（5.3.1） 
+- RWKV：结合RNN与变换器优势，线性注意力机制支持并行训练和高效推理，复杂度恒定。 
+- Mamba：基于状态空间模型（SSM），输入依赖参数选择性传播信息，线性扩展至百万Token序列。 
+- RetNet：引入多尺度保留模块（MSR），支持并行、递归和分块递归表示，兼顾训练与推理效率。 
+- 混合架构（5.3.2） 
+- MixCon（Conba）：融合控制理论与MoE模块，与变换器层混合，平衡注意力效果与效率。 
+- GoldFinch：早期层构建紧凑键缓存，顶层消费缓存无值缓存，线性扩展内存需求。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9eVfERs5gaDzgP8aE5K8hia9FLiaibYZSzKxTxNBiaYqT3ibuibPZZKLa9M5g/640?wx_fmt=png&from=appmsg)
+- 架构设计（6.1.1） 
+- vLLM（PagedAttention）：借鉴OS分页，将KV Cache分为固定大小块，非连续存储，通过块表管理逻辑与物理映射，实现动态分配和高内存利用率。 
+- vTensor：引入虚拟内存抽象，包含调度器（生成内存策略）、操作模块（执行CUDA VMM操作）和内存池（维护映射），解耦计算与碎片整理。 
+- 前缀感知设计（6.1.2） 
+- ChunkAttention：将KV Cache分块组织为前缀树，支持运行时检测和共享公共前缀，通过两阶段分区算法提升数据局部性。 
+- 前缀感知调度（6.2.1） 
+- BatchLLM：通过全局前缀识别和动态规划算法，协调调度共享前缀的请求，最大化KV Cache复用，减少缓存生命周期。 
+- 抢占与公平性调度（6.2.2） 
+- FastServe：通过GPU与主机内存间的缓存移动与计算重叠，结合跳跃式多级反馈队列调度，基于输入长度优化优先级，减少延迟。 
+- 层级与层次调度（6.2.3） 
+- LayerKV：按层分配和管理KV Cache块，结合SLO感知调度，减少大上下文场景的首次Token时间（TTFT）。 
+- CachedAttention：三层调度（预加载、异步保存、智能放置），通过位置编码解耦避免缓存失效。 
+- ALISA：双层框架，结合稀疏窗口注意力和动态调度，权衡缓存与重计算。 
+- 单/多GPU设计（6.3.1） 
+- HydraGen：通过批处理前缀计算和共享KV Cache优化GPU内存。 
+- vLLM：跨GPU协调内存分配，支持张量并行，减少碎片和同步开销。 
+- I/O设计（6.3.2） 
+- FlashAttention：通过平铺策略减少HBM访问，优化SRAM利用。 
+- PartKVRec：混合重计算与传输，隐藏PCIe延迟。 
+- 异构设计（6.3.3） 
+- NEO：通过CPU卸载注意力计算和不对称流水线优化GPU批大小。 
+- FastDecode：利用分布式CPU内存和计算能力，增强异构协作。 
+- SSD设计（6.3.4） 
+- FlexGen：扩展内存层次至SSD，通过线性规划优化数据放置和访问。 
+- 数据集包含问题-答案对及支持文档，按文档数量分为单文档QA（QA-SG）和多文档QA（QA-MT），答案形式包括封闭式（如多选）和开放式。 
+- Qasper：基于1585篇NLP论文，5049个问题，包含论文、问题、答案及证据，测试从业者理解能力。 
+- HotpotQA：多文档QA，基于维基百科，包含问题、答案及支持事实，需跨文档推理。 
+- AltQA：基于NQ数据集，答案为数值，文档经过修改避免预训练污染。 
+- NarrativeQA：基于书籍和电影脚本，1572个故事，每个约30个问答对，测试复杂叙事理解。 
+- 数据集包含文本及其摘要，覆盖新闻、论文、会议记录等。 
+- CNN/Dailymail：超30万篇新闻文章，每篇配摘要。 
+- MultiNews：多文档摘要，整合多篇新闻为一摘要。 
+- VCSUM：239个中文会议记录，含标题、分段摘要和总摘要。 
+- 评估模型逻辑推理能力，包括自然语言推理（NLI）。 
+- Long Listops：数学推理，输入层级表达式，输出0-9数字。 
+- GSM：自然语言数学问题，需解题。 
+- ContractNLI：607份合同，17个假设，判断假设与上下文关系。 
+- 测试模型从大规模数据中检索相关信息的能力。 
+- LongChat：粗粒度主题检索（提取首主题）和细粒度行检索（特定行数字）。 
+- StreamingEval：基于LongChat，每10行查询，答案前20行，模拟流式对话。 
+- 根据指令和上下文生成内容。 
+- MultiDoc2Dial：基于对话历史和文档生成下一轮对话。 
+- OpenReview：输入论文，生成评论。 
+- LCC：输入长代码片段，生成下一行代码。 
+- 理解并整合全文信息回答复杂指令。 
+- SpaceDigest：酒店评论，计算正面评论百分比。 
+- BookSumSort：打乱的书籍摘要段落，排序正确顺序。 
+- 多模态数据集（7.2.1） 
+- LLaVA-Bench：图像-文本-问答三元组，基于COCO和野外数据，测试视觉推理与指令遵循。 
+- ...(其余 13 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9HFLx751axmialqeicg4ib4BwpWmeNvmLzd5xpeXxvudEibJGmfXKGMt7Kg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   作者：Haoyang Li, Yiming Li, Anxin Tian, Tianhao Tang, Zhanchao Xu, Xuejia Chen, Nicole Hu, Wei Dong, Qing Li, Lei Chen
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9rIqHXXmnMsRv5D2OagxjBr68G8c8DVibrCp2KgE7cuia3BOnXjOHl4zw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9qRP9DU9p22VXErIjOSl7HhUDCjVzJuFaibMniaibiaqfwE1HiaN05qyo6yw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9xicuSMg6yskpfPsXzpFsV0iaicSaWRKAG047OgiaTdK4IfwPwbJryP25xQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9OtfGm8OloOOncw3dF76zF2s6X74tkY0GulzOaQXEkffyM9ewB6CZGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9elBM4ubS7jMicmpLTvCyiaCTb2WeyvrweG8zcgiaB7uqR3PKEQMnliab0g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9M5sQAiaaFUzib0ZuSWpibHp4iab3K5Lu3HmIkiaslaXEfibVr6MleLybmtWA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9AhUj3z7dib5J4cpFkDZ7UN7V7PKsaGE5pgktDSodocYn4SnPWuOZ5OQ/640?wx_fmt=png&from=appmsg)
+- 在预填充阶段一次性压缩KV Cache，后续解码使用固定缓存。 
+- FastGen：识别五种注意力模式（局部、标点导向、稀疏分布等），分别采用邻近性保留、关键Token选择和频率过滤策略。 
+- SnapKV：基于重要性得分筛选Token，利用末端观察窗口检测关键上下文并拼接KV对，验证仅部分提示Token对生成至关重要。 
+- 解码阶段频繁更新缓存，剔除Token永久移除。 
+- StreamingLLM：揭示“注意力沉积”效应，早期TokenKV对对性能影响显著，结合近期上下文优化长序列处理。 
+- H2O：将优化建模为动态子模问题，基于累积注意力得分保留“Heavy-hitter Token”。 
+- 采用多级缓存（如CPU-GPU层次存储）避免永久移除，优化检索效率。 
+- InfLLM：块级存储全KV Cache，GPU保留关键Token，次要部分卸载至CPU。 
+- SqueezedAttention：离线K均值聚类生成语义键簇，推理时加载相关键。 
+- 层级预算分配 
+- PyramidKV：采用金字塔形分配，低层缓存容量大，上层递减，基于低层注意力均匀、上层集中的特性。 
+- DynamicKV：分析注意力模式自适应分配，计算近期与历史Token平均注意力得分，按层内重要Token密度分配预算。 
+- 头级预算分配 
+- AdaKV：基于注意力模式差异为各头分配缓存，通过优化L1损失界限最大化保留信息。 
+- RazorAttention：区分“回声头”和“归纳头”，为检索头保留完整缓存，非检索头压缩远端Token。 
+- 层内合并 
+- CCM：插入\[COMP\]标记压缩连续TokenKV对，借鉴压缩变换器技术。 
+- KVMerger：通过余弦相似性聚类相邻Token，基于高斯核加权合并至关键Token。 
+- 跨层合并 
+- MiniCache：合并中高层相似KV对，分解为共享方向向量和幅度存储。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9KpMmsZxKw5T1paGKxMHzYLquMPXvsnJYreBjqzSy1M07E1ULbt0iceg/640?wx_fmt=png&from=appmsg)
+- 固定精度量化 
+- ZeroQuant：逐Token动态计算最小-最大范围量化，减少误差。 
+- 混合精度量化 
+- KVQuant：键按通道量化（预RoPE），值按Token量化，隔离异常值并保留首Token全精度。 
+- GEAR：超低精度量化98%次要条目，结合低秩矩阵和稀疏矩阵校正误差。 
+- 异常值重分布 
+- MassiveActivation：附加虚拟Token封装异常值。 
+- SmoothQuant：通过等价变换将量化难度从激活转移到权重，平滑分布。 
+- SVD 
+- ECKVH：分组头后应用SVD，保留主要奇异值压缩KV Cache。 
+- 张量分解 
+- 学习低秩逼近 
+- LESS：用可分离相似性度量替换softmax，仅缓存隐藏状态。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW94BDL8KuIplzPF5SJAicz1THs0pTbzjjWNwof4SEsBiazt0QZzS2m5YQQ/640?wx_fmt=png&from=appmsg)
+- 层内分组（5.1.1） 
+- MQA（多查询注意力）：所有注意力头共享单一键和值，大幅加速解码，实验表明仅带来轻微质量下降。 
+- GQA（分组查询注意力）：将查询头分组，每组共享键和值，通过均值池化转换MHA模型，兼顾性能与推理速度。 
+- AsymGQA：基于激活相似性动态分组查询头，形成非对称分组，提升优化与泛化能力。 
+- KDGQA：通过键头范数自适应分配组别，解决固定分组缺乏动态适应性的问题。 
+- 跨层共享（5.1.2） 
+- CLA（跨层注意力）：相邻层共享键值头，相较MQA再减少2倍KV Cache大小，不改变计算复杂度。 
+- LCKV：仅计算并缓存少量层（如顶层）的键值，低层查询复用，提升速度并减少内存，支持与其他技术正交优化。 
+- SA（共享注意力）：跨层复用注意力权重，利用预训练模型的各向同性特性，降低计算与内存开销。 
+- LISA：通过小型前馈网络对齐层间注意力头，低秩矩阵近似权重变化，实现6倍参数压缩。 
+- 增强注意力（5.2.1） 
+- DeepSeek-V2（MLA）：采用低秩KV联合压缩，通过可训练投影矩阵生成压缩隐向量，支持128KToken序列。 
+- FLASH（GAU）：用单头门控注意力单元替代MHA，线性近似计算注意力，缓解长上下文的KV Cache压力。 
+- 增补架构（5.2.2） 
+- YOCO：双解码器架构（自解码+跨解码），全局键值仅缓存一次，支持预填充提前退出，降低GPU内存使用。 
+- CEPE：在自注意力与前馈层间插入跨注意力层，小型编码器分块处理长输入，避免逐Token缓存。 
+- XC-Cache：用编码器生成紧凑键值对，替换显式提示缓存，可用预训练解码器提取表示降低训练成本。 
+- 自适应序列处理架构（5.3.1） 
+- RWKV：结合RNN与变换器优势，线性注意力机制支持并行训练和高效推理，复杂度恒定。 
+- Mamba：基于状态空间模型（SSM），输入依赖参数选择性传播信息，线性扩展至百万Token序列。 
+- RetNet：引入多尺度保留模块（MSR），支持并行、递归和分块递归表示，兼顾训练与推理效率。 
+- 混合架构（5.3.2） 
+- MixCon（Conba）：融合控制理论与MoE模块，与变换器层混合，平衡注意力效果与效率。 
+- GoldFinch：早期层构建紧凑键缓存，顶层消费缓存无值缓存，线性扩展内存需求。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picLGpu4P9PEaMX6et8DwFW9eVfERs5gaDzgP8aE5K8hia9FLiaibYZSzKxTxNBiaYqT3ibuibPZZKLa9M5g/640?wx_fmt=png&from=appmsg)
+- 架构设计（6.1.1） 
+- vLLM（PagedAttention）：借鉴OS分页，将KV Cache分为固定大小块，非连续存储，通过块表管理逻辑与物理映射，实现动态分配和高内存利用率。 
+- vTensor：引入虚拟内存抽象，包含调度器（生成内存策略）、操作模块（执行CUDA VMM操作）和内存池（维护映射），解耦计算与碎片整理。 
+- 前缀感知设计（6.1.2） 
+- ChunkAttention：将KV Cache分块组织为前缀树，支持运行时检测和共享公共前缀，通过两阶段分区算法提升数据局部性。 
+- 前缀感知调度（6.2.1） 
+- BatchLLM：通过全局前缀识别和动态规划算法，协调调度共享前缀的请求，最大化KV Cache复用，减少缓存生命周期。 
+- 抢占与公平性调度（6.2.2） 
+- FastServe：通过GPU与主机内存间的缓存移动与计算重叠，结合跳跃式多级反馈队列调度，基于输入长度优化优先级，减少延迟。 
+- 层级与层次调度（6.2.3） 
+- LayerKV：按层分配和管理KV Cache块，结合SLO感知调度，减少大上下文场景的首次Token时间（TTFT）。 
+- CachedAttention：三层调度（预加载、异步保存、智能放置），通过位置编码解耦避免缓存失效。 
+- ALISA：双层框架，结合稀疏窗口注意力和动态调度，权衡缓存与重计算。 
+- 单/多GPU设计（6.3.1） 
+- HydraGen：通过批处理前缀计算和共享KV Cache优化GPU内存。 
+- vLLM：跨GPU协调内存分配，支持张量并行，减少碎片和同步开销。 
+- I/O设计（6.3.2） 
+- FlashAttention：通过平铺策略减少HBM访问，优化SRAM利用。 
+- PartKVRec：混合重计算与传输，隐藏PCIe延迟。 
+- 异构设计（6.3.3） 
+- NEO：通过CPU卸载注意力计算和不对称流水线优化GPU批大小。 
+- FastDecode：利用分布式CPU内存和计算能力，增强异构协作。 
+- SSD设计（6.3.4） 
+- FlexGen：扩展内存层次至SSD，通过线性规划优化数据放置和访问。 
+- 数据集包含问题-答案对及支持文档，按文档数量分为单文档QA（QA-SG）和多文档QA（QA-MT），答案形式包括封闭式（如多选）和开放式。 
+- Qasper：基于1585篇NLP论文，5049个问题，包含论文、问题、答案及证据，测试从业者理解能力。 
+- HotpotQA：多文档QA，基于维基百科，包含问题、答案及支持事实，需跨文档推理。 
+- AltQA：基于NQ数据集，答案为数值，文档经过修改避免预训练污染。 
+- NarrativeQA：基于书籍和电影脚本，1572个故事，每个约30个问答对，测试复杂叙事理解。 
+- 数据集包含文本及其摘要，覆盖新闻、论文、会议记录等。 
+- CNN/Dailymail：超30万篇新闻文章，每篇配摘要。 
+- MultiNews：多文档摘要，整合多篇新闻为一摘要。 
+- VCSUM：239个中文会议记录，含标题、分段摘要和总摘要。 
+- 评估模型逻辑推理能力，包括自然语言推理（NLI）。 
+- Long Listops：数学推理，输入层级表达式，输出0-9数字。 
+- GSM：自然语言数学问题，需解题。 
+- ContractNLI：607份合同，17个假设，判断假设与上下文关系。 
+- 测试模型从大规模数据中检索相关信息的能力。 
+- LongChat：粗粒度主题检索（提取首主题）和细粒度行检索（特定行数字）。 
+- StreamingEval：基于LongChat，每10行查询，答案前20行，模拟流式对话。 
+- 根据指令和上下文生成内容。 
+- MultiDoc2Dial：基于对话历史和文档生成下一轮对话。 
+- OpenReview：输入论文，生成评论。 
+- LCC：输入长代码片段，生成下一行代码。 
+- 理解并整合全文信息回答复杂指令。 
+- SpaceDigest：酒店评论，计算正面评论百分比。 
+- BookSumSort：打乱的书籍摘要段落，排序正确顺序。 
+- 多模态数据集（7.2.1） 
+- LLaVA-Bench：图像-文本-问答三元组，基于COCO和野外数据，测试视觉推理与指令遵循。 
+- ...(其余 13 行省略)

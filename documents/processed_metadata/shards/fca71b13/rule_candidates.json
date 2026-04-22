@@ -1,0 +1,121 @@
+{
+  "status": "ok",
+  "doc_id": "7270d9efc9fe",
+  "content_hash": "7270d9efc9fef3ed357f678daac54c9749e2836b1458c9855be77ae6fcc904d8",
+  "source_folder": "documents/研报/阳光电源_电话会议核心要点",
+  "source_files": {
+    "md": "documents/研报/阳光电源_电话会议核心要点/阳光电源_电话会议核心要点.md",
+    "content_list": "documents/研报/阳光电源_电话会议核心要点/阳光电源_电话会议核心要点+内容列表.json",
+    "layout": "documents/研报/阳光电源_电话会议核心要点/阳光电源_电话会议核心要点+布局.json",
+    "model": "documents/研报/阳光电源_电话会议核心要点/a44b07ee-8120-4d10-a2d3-95e3e035ba5a_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "First Read: Sungrow Power Supply",
+  "subtitle": "Key takeaways from call with Sungrow",
+  "language": "en",
+  "publish_date_raw": "05 Nov 2025",
+  "publish_date_iso": "2025-11-05T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1762300800,
+  "ingest_time": 1771156272,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 119,
+      "table": 9,
+      "header": 18,
+      "footer": 25,
+      "image": 4
+    },
+    "table_count": 9,
+    "image_count": 4,
+    "text_count": 119,
+    "list_count": 0
+  },
+  "tickers": [
+    "AVGO",
+    "ESS",
+    "PFE"
+  ],
+  "primary_ticker": "PFE",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ESS",
+      "PFE"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

@@ -1,0 +1,171 @@
+# 删除报告：AI基建的_囚徒困境__资本周期中的结构性风险分析.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/AI基建的_囚徒困境__资本周期中的结构性风险分析.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AI__be755242.md
+
+## 统计
+- 原始行数: 501
+- 正则后行数: 388
+- 最终行数: 388
+- 正则删除行数(估算): 76
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 76
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOyicmQicAOxqYib3dpH8biaDrR5el67iaQsYZhYicXBdRO3Ug3d1rGBf2UZuQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOr4t76HTSozibRviccKCHicVacURK1Yq7kWueGROX0xKQRtstF5bibhCYkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOgYq5oISL1kIY0N8xnqesSpmibVE0mBJPDk58uMTNotkXIJlx6cTibc6w/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。数据区间：2015年第一季度至2025年第二季度。
+- 历史上技术基础设施建设的相似之处难以忽视。在1990年代末，Global Crossing和AT&T等电信公司投入超过5000亿美元铺设光纤电缆，以期应对互联网的快速普及。然而，它们的预测过于乐观，导致整个行业多年来饱受产能过剩和价格暴跌之苦。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyObe83obbNBPcYAHwX7NTUYjbExZsIib5AI8WSzQ7j8RiblNLnEAckulicw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。本图表显示在每个时间点，标普500指数中市值前7大股票的总权重。截至2024年12月31日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOGyjtVvGDw9yhf1f1NC6a76BQ4GXicll87dHPRAlSTg0LHs7ibfRy1giaQ/640?wx_fmt=png&from=appmsg)
+- 来源：ExponentialView、Paul Kedrosky、Sparkline。假设设备/资产的有效使用寿命分别为30年、7年和5年。折旧调整旨在将支出统一按30年有效使用寿命进行换算。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOElqAjMrQYuMCHcOiawqZHOvqWdU5ib4OrN3C0mFbuRxaRxK7B17mwTKg/640?wx_fmt=png&from=appmsg)
+- 来源：NBER 经由 FRED、纳斯达克（Nasdaq）、Sparkline。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOp5ZicPvnYKwzic3s4TH9syy6QC4u5nqWkW4CdicOJgG3LoIBsdNk0733w/640?wx_fmt=png&from=appmsg)
+- 来源：Chancellor (2015)。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO7MygOQAeyuLHxlEEUqQFIjtsT38oicYeNoQ1CsOk9kQuLNIwYHuemxw/640?wx_fmt=png&from=appmsg)
+- 来源：Ken French、Sparkline。高五分位组与低五分位组股票的相对回报是基于追溯期1年的资产增长率计算。投资组合为等权重，并每年再平衡。样本包括在纽约证券交易所（NYSE）、美国证券交易所（AMEX）和纳斯达克（Nasdaq）上市的股票。未考虑交易或融资成本。数据区间：1963年6月30日至2025年8月31日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOsTQ6w3uv2ufnno3s1nRIoIO8ZjHkNicrLMjsswQV5gMKLC2PJwLiaaZw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。高五分位组与低五分位组股票的相对回报是基于追溯期1年的资本支出增长率计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1995年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOVwFyjaQK3nMr9tCDEdbP2d8rXEVMdFriaLaRy3NrRyhobfBdBg3EaSw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。高五分位组与低五分位组股票的相对回报是基于每个GICS行业追溯期1年的资本支出增长率计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1995年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyONnq1R7e9YBGavmfcXQLhQEfVpHIBIFhMzU0F9qibo4LmeoOcjkDogYA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。本图表显示基于追溯期1年资本支出增长率的每个五分位组的平均回报。数据已跨日期和股票池进行汇总。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1995年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOYYu9qjvDfKrqd7PHYJHhrUcUgRs6RbEMgZMWZJbIVRzPPNYK3tyxfA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、MSCI、Sparkline。高五分位组与低五分位组股票的相对回报是基于MSCI定义的每个地理区域追溯期1年的资本支出增长率计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1995年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOhupFxml57ibdibw7Hf76FMp39P68UDpYic7miaF9U9IN93icfJPsxcAkLVw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。样本包括占美国股票总市值99%的前列股票。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO7ATD4Vr8jskHd7gsokdK82fcrIxKYqDsYN1DW9y5cJOuJ1EibG6ezDw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。样本包括美国前100大股票。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyODqjmHwv2uibDgicUicUyJctS6mOgjfcOHqTGCtxxnoHW6yN1h0gFKDgVg/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。“七巨头”（Magnificent 7）包括苹果（Apple）、微软（Microsoft）、亚马逊（Amazon）、Meta、谷歌（Google）、英伟达（NVIDIA）和特斯拉（Tesla）。标普493（S&P 493）为排除“七巨头”后的标普500指数成分股。两者均按100%缩放并进行市值加权。过往业绩不保证未来结果。指数无法直接投资。数据区间：2014年12月31日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOND60TB3fBo4L2Ot12vEyTaCGrEqaYBORiaI5DUG0uU3n3LkWLdgZhJA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、USPTO、领英（LinkedIn）、Sparkline。R&D代表研发支出，S&M代表销售和营销费用。除“专利/资产”按十亿缩放外，所有数字均为百分比。AI员工数据是根据专有分类员工的领英资料得出的。数据区间：2014年12月31日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOAT7VrFzgMDlUXry3dEv44AEcdUuTCUicG5pibKMgerLPyWB5dbDta3vA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。数据为追溯期12个月的数值。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOWsM64qrxlpVicKKUqV2iakqf43ibLGPAiaJ0ZMDmyFUvNJk1koAGu93YbQ/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。共识的NTM（未来十二个月）估计截至2025年9月30日，AT&T的数据则为1999年12月31日的TTM（追溯期十二个月）。公用事业平均值包括基于GICS分类的所有全球公用事业股票。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO6zwxbricTbrztj2lQQz1icaXnllVhVFeK3NZrMtm2bMVO9z1wZZicQ7Ew/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。高五分位组与低五分位组股票的相对回报是基于追溯期1年资本支出占营收的比例计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1994年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO5fPEnwt9fuqicNTf1tJEdBWrQFSoS2OKyE4nkib86VFW4naqKj95kO5g/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。高五分位组与低五分位组股票的相对回报是基于每个GICS行业追溯期1年资本支出占营收的比例计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。数据区间：1994年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOhKOBMk8iaVhLepxCdpt1JY4hdY1vygOSiaLAVdOWiasb0YCsmhQpaAtbg/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。数据为追溯期12个月的数值。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO1Gibn4xa77RGBExhiaVXHam2hjGCJDxgkcStibkibsKq5O89mHO0mjiaE4w/640?wx_fmt=png&from=appmsg)
+- 来源：摩根士丹利（Morgan Stanley）、Sparkline。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOicLmXTWtrmy09e7hRWclB8ibafFvogCjTm9tMvLOibENnlPlORZ9dcZFw/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyODPqBrlgTMn7mG5cgSoLIsAWoNoOYTgaDiaMuczic5rWG8OrngicHfPaDA/640?wx_fmt=png&from=appmsg)
+- 来源：Exponential View、Sparkline。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOSBHcJfh3wT0YMFmL6ApbYSNRCPBiaicksWK12HBIIHtlUZ8iavL21tCcA/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。复制自《投资AI：驾驭热潮》（2023年7月）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOoO7mbXRAWvbibUfLMfuSWNWhALKgvM046bibYM1IicLTAUZBEoM4nBttQ/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。公司标志仅用于说明目的。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOiaCqfhJYpQKVNZVqrIJaZ3HgnI2ONGIcXwa9Ef1nEGY6cZ4G5DbDymA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。样本包括占全球股票总市值95%的前列股票。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOScNPXUlodJAT9XBdl2lia0LFEERVom82IbBHQKUw9vPaQVwbwXPOibDA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。本图表排除了可投资股票少于25只的国家和AI概念股为零的国家。样本包括占全球股票总市值95%的前列股票。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOLmGCNfMXRRfb0GcB25hMFpUMwSXdjU3v4CyJPk5Jnhu4ZANxl8V3vw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。样本包括占全球股票总市值95%的前列股票。数据区间：2014年12月31日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOGnibHnpbabY9PvfiacdAEAFyE6zRIq3DM0MckJL8ROBa73tTo25xB3fg/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。本图表显示了每个群体相对于全样本所有股票等权重指数的估值水平。估值被定义为市净率（P/B）、市销率（P/S）、市盈率（P/E）和企业价值/息税折旧摊销前利润（EV/EBITDA）的平均值。样本包括占全球股票总市值95%的前列股票。数据区间：2014年12月31日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOf8bZlLhwic2icFEccmXicuzia1wBXBCz2BpyenL4HlWic2fU1n8fGsT57WA/640?wx_fmt=png&from=appmsg)
+- 来源：纳斯达克（Nasdaq）、Sparkline。所显示的指数是基于价格计算（即不包括股息回报）。数据区间：1996年4月30日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyObqgkI2xOChqS5U7K0PR3HxsgTKnWnenUl0lnZaCOy3sReibCAUsibpnA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。回报分解是针对2000年1月1日建立的、市销率（P/S）超过25倍的美国互联网股票组合。总回报不仅包括基本面增长和倍数扩张，也包括股息和股票回购。数据区间：2000年1月1日至2020年1月1日。复制自《投资AI：驾驭热潮》（2023年7月）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOnymXRG5Vbp0YxrAhjbqI8axuC031ZZuvLAadpicTuw5Nn45PSxjWMMg/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。复制自《无形价值》（2021年6月）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOVGCBqOMj8k0jTgdzxmnHetSFqPWURLicibNbETxp1Mib6gGyR7chtbA1g/640?wx_fmt=png&from=appmsg)
+- 来源：美国证券交易委员会（SEC）、OpenAI、标普（S&P）、Sparkline。样本包括市值前1000名的美国股票。互联网股票是根据其最近的10-K文件被定位为将从互联网中受益的公司。廉价（昂贵）互联网股票是无形价值指标处于上半（下半）部分的互联网股票。回报显示为相对于所有股票等权重组合的相对回报。模拟不包括交易或做空成本或费用。参见重要回测披露。数据区间：1997年1月1日至2004年1月1日。复制自《投资AI：驾驭热潮》（2023年7月）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO1uu3zyiahiclj0QTXEm1X0Aes0gPatjTXAM3I3fLSmYAapLsLfNlRfiaQ/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。公司标志仅用于说明目的。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOv7VSp5icGx12DU9ygic9JgSnNSaf5BEZJ5kYX3RBUcEiaCSMOCAGtt8xA/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。截至2019年12月31日和2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOh645KHrcSA3rMBXyfna1nssBvOUWbibLBHGcrBB3O7hhcDiaWOnTql0Q/640?wx_fmt=png&from=appmsg)
+- 来源：美国证券交易委员会（SEC）、OpenAI、标普（S&P）、Sparkline。样本包括占全球股票总市值95%的前列股票。AI股票被定位为将从AI中受益的公司。廉价（昂贵）AI股票是无形价值指标处于上半（下半）部分的AI股票。回报显示为相对于所有股票等权重组合的相对回报。模拟不包括交易或做空成本或费用。参见重要回测披露。数据区间：2015年1月1日至2025年9月30日。本图基于《投资AI：驾驭热潮》（2023年7月）进行了扩展，纳入了全球股票样本并更新至2025年9月30日。
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=3)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOyicmQicAOxqYib3dpH8biaDrR5el67iaQsYZhYicXBdRO3Ug3d1rGBf2UZuQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOr4t76HTSozibRviccKCHicVacURK1Yq7kWueGROX0xKQRtstF5bibhCYkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOgYq5oISL1kIY0N8xnqesSpmibVE0mBJPDk58uMTNotkXIJlx6cTibc6w/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。数据区间：2015年第一季度至2025年第二季度。
+- 历史上技术基础设施建设的相似之处难以忽视。在1990年代末，Global Crossing和AT&T等电信公司投入超过5000亿美元铺设光纤电缆，以期应对互联网的快速普及。然而，它们的预测过于乐观，导致整个行业多年来饱受产能过剩和价格暴跌之苦。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyObe83obbNBPcYAHwX7NTUYjbExZsIib5AI8WSzQ7j8RiblNLnEAckulicw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。本图表显示在每个时间点，标普500指数中市值前7大股票的总权重。截至2024年12月31日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOGyjtVvGDw9yhf1f1NC6a76BQ4GXicll87dHPRAlSTg0LHs7ibfRy1giaQ/640?wx_fmt=png&from=appmsg)
+- 来源：ExponentialView、Paul Kedrosky、Sparkline。假设设备/资产的有效使用寿命分别为30年、7年和5年。折旧调整旨在将支出统一按30年有效使用寿命进行换算。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOElqAjMrQYuMCHcOiawqZHOvqWdU5ib4OrN3C0mFbuRxaRxK7B17mwTKg/640?wx_fmt=png&from=appmsg)
+- 来源：NBER 经由 FRED、纳斯达克（Nasdaq）、Sparkline。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOp5ZicPvnYKwzic3s4TH9syy6QC4u5nqWkW4CdicOJgG3LoIBsdNk0733w/640?wx_fmt=png&from=appmsg)
+- 来源：Chancellor (2015)。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO7MygOQAeyuLHxlEEUqQFIjtsT38oicYeNoQ1CsOk9kQuLNIwYHuemxw/640?wx_fmt=png&from=appmsg)
+- 来源：Ken French、Sparkline。高五分位组与低五分位组股票的相对回报是基于追溯期1年的资产增长率计算。投资组合为等权重，并每年再平衡。样本包括在纽约证券交易所（NYSE）、美国证券交易所（AMEX）和纳斯达克（Nasdaq）上市的股票。未考虑交易或融资成本。数据区间：1963年6月30日至2025年8月31日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOsTQ6w3uv2ufnno3s1nRIoIO8ZjHkNicrLMjsswQV5gMKLC2PJwLiaaZw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。高五分位组与低五分位组股票的相对回报是基于追溯期1年的资本支出增长率计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1995年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOVwFyjaQK3nMr9tCDEdbP2d8rXEVMdFriaLaRy3NrRyhobfBdBg3EaSw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。高五分位组与低五分位组股票的相对回报是基于每个GICS行业追溯期1年的资本支出增长率计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1995年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyONnq1R7e9YBGavmfcXQLhQEfVpHIBIFhMzU0F9qibo4LmeoOcjkDogYA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。本图表显示基于追溯期1年资本支出增长率的每个五分位组的平均回报。数据已跨日期和股票池进行汇总。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1995年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOYYu9qjvDfKrqd7PHYJHhrUcUgRs6RbEMgZMWZJbIVRzPPNYK3tyxfA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、MSCI、Sparkline。高五分位组与低五分位组股票的相对回报是基于MSCI定义的每个地理区域追溯期1年的资本支出增长率计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1995年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOhupFxml57ibdibw7Hf76FMp39P68UDpYic7miaF9U9IN93icfJPsxcAkLVw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。样本包括占美国股票总市值99%的前列股票。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO7ATD4Vr8jskHd7gsokdK82fcrIxKYqDsYN1DW9y5cJOuJ1EibG6ezDw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。样本包括美国前100大股票。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyODqjmHwv2uibDgicUicUyJctS6mOgjfcOHqTGCtxxnoHW6yN1h0gFKDgVg/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。“七巨头”（Magnificent 7）包括苹果（Apple）、微软（Microsoft）、亚马逊（Amazon）、Meta、谷歌（Google）、英伟达（NVIDIA）和特斯拉（Tesla）。标普493（S&P 493）为排除“七巨头”后的标普500指数成分股。两者均按100%缩放并进行市值加权。过往业绩不保证未来结果。指数无法直接投资。数据区间：2014年12月31日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOND60TB3fBo4L2Ot12vEyTaCGrEqaYBORiaI5DUG0uU3n3LkWLdgZhJA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、USPTO、领英（LinkedIn）、Sparkline。R&D代表研发支出，S&M代表销售和营销费用。除“专利/资产”按十亿缩放外，所有数字均为百分比。AI员工数据是根据专有分类员工的领英资料得出的。数据区间：2014年12月31日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOAT7VrFzgMDlUXry3dEv44AEcdUuTCUicG5pibKMgerLPyWB5dbDta3vA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。数据为追溯期12个月的数值。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOWsM64qrxlpVicKKUqV2iakqf43ibLGPAiaJ0ZMDmyFUvNJk1koAGu93YbQ/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。共识的NTM（未来十二个月）估计截至2025年9月30日，AT&T的数据则为1999年12月31日的TTM（追溯期十二个月）。公用事业平均值包括基于GICS分类的所有全球公用事业股票。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO6zwxbricTbrztj2lQQz1icaXnllVhVFeK3NZrMtm2bMVO9z1wZZicQ7Ew/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。高五分位组与低五分位组股票的相对回报是基于追溯期1年资本支出占营收的比例计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。未考虑交易或融资成本。数据区间：1994年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO5fPEnwt9fuqicNTf1tJEdBWrQFSoS2OKyE4nkib86VFW4naqKj95kO5g/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。高五分位组与低五分位组股票的相对回报是基于每个GICS行业追溯期1年资本支出占营收的比例计算。投资组合为等权重，并每月再平衡。样本包括占美国股票总市值99%的前列股票。数据区间：1994年12月31日至2025年9月30日。参见下文重要回测披露。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOhKOBMk8iaVhLepxCdpt1JY4hdY1vygOSiaLAVdOWiasb0YCsmhQpaAtbg/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。数据为追溯期12个月的数值。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO1Gibn4xa77RGBExhiaVXHam2hjGCJDxgkcStibkibsKq5O89mHO0mjiaE4w/640?wx_fmt=png&from=appmsg)
+- 来源：摩根士丹利（Morgan Stanley）、Sparkline。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOicLmXTWtrmy09e7hRWclB8ibafFvogCjTm9tMvLOibENnlPlORZ9dcZFw/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyODPqBrlgTMn7mG5cgSoLIsAWoNoOYTgaDiaMuczic5rWG8OrngicHfPaDA/640?wx_fmt=png&from=appmsg)
+- 来源：Exponential View、Sparkline。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOSBHcJfh3wT0YMFmL6ApbYSNRCPBiaicksWK12HBIIHtlUZ8iavL21tCcA/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。复制自《投资AI：驾驭热潮》（2023年7月）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOoO7mbXRAWvbibUfLMfuSWNWhALKgvM046bibYM1IicLTAUZBEoM4nBttQ/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。公司标志仅用于说明目的。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOiaCqfhJYpQKVNZVqrIJaZ3HgnI2ONGIcXwa9Ef1nEGY6cZ4G5DbDymA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。样本包括占全球股票总市值95%的前列股票。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOScNPXUlodJAT9XBdl2lia0LFEERVom82IbBHQKUw9vPaQVwbwXPOibDA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。本图表排除了可投资股票少于25只的国家和AI概念股为零的国家。样本包括占全球股票总市值95%的前列股票。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOLmGCNfMXRRfb0GcB25hMFpUMwSXdjU3v4CyJPk5Jnhu4ZANxl8V3vw/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。样本包括占全球股票总市值95%的前列股票。数据区间：2014年12月31日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOGnibHnpbabY9PvfiacdAEAFyE6zRIq3DM0MckJL8ROBa73tTo25xB3fg/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。本图表显示了每个群体相对于全样本所有股票等权重指数的估值水平。估值被定义为市净率（P/B）、市销率（P/S）、市盈率（P/E）和企业价值/息税折旧摊销前利润（EV/EBITDA）的平均值。样本包括占全球股票总市值95%的前列股票。数据区间：2014年12月31日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOf8bZlLhwic2icFEccmXicuzia1wBXBCz2BpyenL4HlWic2fU1n8fGsT57WA/640?wx_fmt=png&from=appmsg)
+- 来源：纳斯达克（Nasdaq）、Sparkline。所显示的指数是基于价格计算（即不包括股息回报）。数据区间：1996年4月30日至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyObqgkI2xOChqS5U7K0PR3HxsgTKnWnenUl0lnZaCOy3sReibCAUsibpnA/640?wx_fmt=png&from=appmsg)
+- 来源：标普（S&P）、Sparkline。回报分解是针对2000年1月1日建立的、市销率（P/S）超过25倍的美国互联网股票组合。总回报不仅包括基本面增长和倍数扩张，也包括股息和股票回购。数据区间：2000年1月1日至2020年1月1日。复制自《投资AI：驾驭热潮》（2023年7月）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOnymXRG5Vbp0YxrAhjbqI8axuC031ZZuvLAadpicTuw5Nn45PSxjWMMg/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。复制自《无形价值》（2021年6月）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOVGCBqOMj8k0jTgdzxmnHetSFqPWURLicibNbETxp1Mib6gGyR7chtbA1g/640?wx_fmt=png&from=appmsg)
+- 来源：美国证券交易委员会（SEC）、OpenAI、标普（S&P）、Sparkline。样本包括市值前1000名的美国股票。互联网股票是根据其最近的10-K文件被定位为将从互联网中受益的公司。廉价（昂贵）互联网股票是无形价值指标处于上半（下半）部分的互联网股票。回报显示为相对于所有股票等权重组合的相对回报。模拟不包括交易或做空成本或费用。参见重要回测披露。数据区间：1997年1月1日至2004年1月1日。复制自《投资AI：驾驭热潮》（2023年7月）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyO1uu3zyiahiclj0QTXEm1X0Aes0gPatjTXAM3I3fLSmYAapLsLfNlRfiaQ/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。公司标志仅用于说明目的。截至2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOv7VSp5icGx12DU9ygic9JgSnNSaf5BEZJ5kYX3RBUcEiaCSMOCAGtt8xA/640?wx_fmt=png&from=appmsg)
+- 来源：Sparkline。截至2019年12月31日和2025年9月30日。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8vVlZ6oLedk32p7qcpuDyOh645KHrcSA3rMBXyfna1nssBvOUWbibLBHGcrBB3O7hhcDiaWOnTql0Q/640?wx_fmt=png&from=appmsg)
+- 来源：美国证券交易委员会（SEC）、OpenAI、标普（S&P）、Sparkline。样本包括占全球股票总市值95%的前列股票。AI股票被定位为将从AI中受益的公司。廉价（昂贵）AI股票是无形价值指标处于上半（下半）部分的AI股票。回报显示为相对于所有股票等权重组合的相对回报。模拟不包括交易或做空成本或费用。参见重要回测披露。数据区间：2015年1月1日至2025年9月30日。本图基于《投资AI：驾驭热潮》（2023年7月）进行了扩展，纳入了全球股票样本并更新至2025年9月30日。
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=3)

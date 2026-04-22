@@ -1,0 +1,144 @@
+{
+  "status": "ok",
+  "doc_id": "a47170c6d2bb",
+  "content_hash": "a47170c6d2bbd90b092f85123043e3066a5a6b5855964c057c4ef63bd6550c0d",
+  "source_folder": "documents/研报/互联网_进入每股收益季，当前交易位置如何-Internet_ Where Are We Trading Now_ As We Enter EPS",
+  "source_files": {
+    "md": "documents/研报/互联网_进入每股收益季，当前交易位置如何-Internet_ Where Are We Trading Now_ As We Enter EPS/互联网_进入每股收益季，当前交易位置如何-Internet_ Where Are We Trading Now_ As We Enter EPS.md",
+    "content_list": "documents/研报/互联网_进入每股收益季，当前交易位置如何-Internet_ Where Are We Trading Now_ As We Enter EPS/互联网_进入每股收益季，当前交易位置如何-Internet_ Where Are We Trading Now_ As We Enter EPS+内容列表.json",
+    "layout": "documents/研报/互联网_进入每股收益季，当前交易位置如何-Internet_ Where Are We Trading Now_ As We Enter EPS/互联网_进入每股收益季，当前交易位置如何-Internet_ Where Are We Trading Now_ As We Enter EPS+布局.json",
+    "model": "documents/研报/互联网_进入每股收益季，当前交易位置如何-Internet_ Where Are We Trading Now_ As We Enter EPS/d420a394-f3f1-4d62-ba95-5ed409b8f416_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Internet | North America: Where Are We Trading Now: As We Enter EPS",
+  "subtitle": "Brian Nowak, CFA",
+  "language": "en",
+  "publish_date_raw": "October 21, 2025 03:00 PM GMT",
+  "publish_date_iso": "2025-10-21T15:00:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1761058800,
+  "ingest_time": 1771155822,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 16,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 120,
+      "header": 51,
+      "table": 10,
+      "page_number": 15,
+      "footer": 7,
+      "image": 8
+    },
+    "table_count": 10,
+    "image_count": 8,
+    "text_count": 120,
+    "list_count": 0
+  },
+  "tickers": [
+    "ABNB",
+    "AMP",
+    "AMZN",
+    "APP",
+    "BKNG",
+    "DASH",
+    "EA",
+    "EBAY",
+    "EXPE",
+    "FDS",
+    "GOOGL",
+    "META",
+    "MS",
+    "MTCH",
+    "NDAQ",
+    "TTD",
+    "TTWO",
+    "UBER"
+  ],
+  "primary_ticker": "AMZN",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ABNB",
+      "AMZN",
+      "APP",
+      "BKNG",
+      "DASH",
+      "EBAY",
+      "EXPE",
+      "GOOGL",
+      "META",
+      "MTCH",
+      "TTD",
+      "TTWO",
+      "UBER"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

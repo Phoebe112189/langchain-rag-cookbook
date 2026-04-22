@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "doc_id": "b905c7fd8da8",
+  "content_hash": "b905c7fd8da80e0e2853ac8175dd252cec36b4832f418aebb73e17701a1811e5",
+  "source_folder": "documents/研报/大摩存储更新",
+  "source_files": {
+    "md": "documents/研报/大摩存储更新/大摩存储更新.md",
+    "content_list": "documents/研报/大摩存储更新/大摩存储更新+内容列表.json",
+    "layout": "documents/研报/大摩存储更新/大摩存储更新+布局.json",
+    "model": "documents/研报/大摩存储更新/f2fce98c-cea5-4c72-a0f0-a15d0ce4260c_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Asia Technology | Asia Pacific: Memory – Maximum Pricing Power",
+  "subtitle": "Investment implications - favor pricing power vs. margin pressure: In",
+  "language": "en",
+  "publish_date_raw": "November 10, 2025 08:37 PM GMT",
+  "publish_date_iso": "2025-11-10T20:37:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1762807020,
+  "ingest_time": 1771156118,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 25,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 265,
+      "image": 25,
+      "header": 59,
+      "page_number": 24,
+      "footer": 12,
+      "table": 13,
+      "list": 15
+    },
+    "table_count": 13,
+    "image_count": 25,
+    "text_count": 265,
+    "list_count": 15
+  },
+  "tickers": [
+    "AMP",
+    "FDS",
+    "KIM",
+    "MS",
+    "STX",
+    "WDC"
+  ],
+  "primary_ticker": "KIM",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "STX",
+      "WDC"
+    ],
+    "candidate_count": 2,
+    "relation_type_counts": {
+      "SUPPLIES": 1,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "SUPPLIES": 1,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 2,
+        "accepted_candidate_count": 2,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "STX",
+        "target_eid_candidate": "WDC",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "...with no alternatives. Meanwhile, HDD order visibility now extends into CY27, with delivery lead times exceeding two years because of AI-driven demand. Severe shortages persist, and neither STX nor WDC (both covered by Erik Woodring) is aggressively expandin",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1762807020,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "STX",
+        "target_eid_candidate": "WDC",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "...with no alternatives. Meanwhile, HDD order visibility now extends into CY27, with delivery lead times exceeding two years because of AI-driven demand. Severe shortages persist, and neither STX nor WDC (both covered by Erik Woodring) is aggressively expandin",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1762807020,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

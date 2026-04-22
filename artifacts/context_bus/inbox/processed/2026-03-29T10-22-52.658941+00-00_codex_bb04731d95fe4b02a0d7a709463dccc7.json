@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "legacy-session-transcript:transcript_019c9422_structured",
+  "thread_id": null,
+  "task_id": "legacy_migration",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T10:22:52.658941+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "transcript",
+    "codex",
+    "turn_345"
+  ],
+  "excerpt": "assistant: 可以把 `metadata agent` 理解成 5 类提取器的组合，不只是“标题抽取”。\n\n**1. 文档身份和来源**\n- `doc_id`\n- `doc_id_v2`\n- `doc_id_version`\n- `source_folder`\n- `source_files`\n- `source`\n- `source_full_name`\n- `source_account`\n- `source_path_canonical`\n\n对应实现主要在 [`extract_report_metadata.py`](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)。\n\n**2. 基础文档元数据**\n- `title`\n- `subtitle`\n- `language`\n- `publish_date_raw`\n- `publish_date_iso`\n- `publish_timezone`\n- `observation_time`\n- `ingest_time`\n- `doc_type`\n- `knowledge_depth`\n\n这里已经不是简单字段收集，而是带了规则分类和时间解析逻辑。\n\n**3. 实体和信号**\n- `analyst_names`\n- `analyst_emails`\n- `report_id`\n- `tickers`\n- `primary_ticker`\n- `causal_signals`\n\n其中 `tickers / primary_ticker` 是金融检索里最关键的一组实体锚点。\n\n**4. 结构质量和版面信息**\n- `page_count_",
+  "summary": "assistant: 可以把 `metadata agent` 理解成 5 类提取器的组合，不只是“标题抽取”。\n\n**1. 文档身份和来源**\n- `doc_id`\n- `doc_id_v2`\n- `doc_id_version`\n- `source_folder`\n- `source_files`\n- `source`\n- `source_full_name`\n- `source_account`\n- `source_path_canonical`\n\n对应实现主要在 [`extract_report_metadata.py`](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)。\n\n**2. 基础文档元数据**\n- `title`\n- `subtitle`\n- `language`\n- `publish_date_raw`\n- `publish_date_iso`\n- `publish_timezone`\n- `observation_time`\n- `ingest_time`\n- `doc_type`\n- `knowledge_depth`\n\n这里已经不是简单字段收集，而是带了规则分类和时间解析逻辑。\n\n**3. 实体和信号**\n- `analyst_names`\n- `analyst_emails`\n- `report_id`\n- `tickers`\n- `primary_ticker`\n- `causal_signals`\n\n其中 `tickers / primary_ticker` 是金融检索里最关键的一组实体锚点。\n\n**4. 结构质量和版面信息**\n- `page_count_",
+  "payload": {
+    "user_text_excerpt": "",
+    "assistant_text_excerpt": "可以把 `metadata agent` 理解成 5 类提取器的组合，不只是“标题抽取”。\n\n**1. 文档身份和来源**\n- `doc_id`\n- `doc_id_v2`\n- `doc_id_version`\n- `source_folder`\n- `source_files`\n- `source`\n- `source_full_name`\n- `source_account`\n- `source_path_canonical`\n\n对应实现主要在 [`extract_report_metadata.py`](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)。\n\n**2. 基础文档元数据**\n- `title`\n- `subtitle`\n- `language`\n- `publish_date_raw`\n- `publish_date_iso`\n- `publish_timezone`\n- `observation_time`\n- `ingest_time`\n- `doc_type`\n- `knowledge_depth`\n\n这里已经不是简单字段收集，而是带了规则分类和时间解析逻辑。\n\n**3. 实体和信号**\n- `analyst_names`\n- `analyst_emails`\n- `report_id`\n- `tickers`\n- `primary_ticker`\n- `causal_signals`\n\n其中 `tickers / primary_ticker` 是金融检索里最关键的一组实体锚点。\n\n**4. 结构质量和版面信息**\n- `page_count_layout`\n- `page_count_header`\n- `page_count_consistent`\n- `content_stats`\n- `quality_flags`\n- `quality_score`\n- `quality_action`\n\n这部分用于判断文档是否“可用”，不是单纯提取结果。\n\n**5. chunk / fact 级别增强**\n- `facts_v2[*].section_path`\n- `facts_v2[*].section_heading`\n- `facts_v2[*].section_level`\n- `observations_v2[*].section_path`\n- `observations_v2[*].section_heading`\n- `observations_v2[*].section_level`\n- `fact_stats.fact_section_path_coverage`\n- `fact_stats.observation_section_path_coverage`\n- `fact_stats.section_index_count`\n\n这说明 `metadata agent` 已经开始服务于后续 chunking / retrieval V2，而不是只停留在文档级元数据。\n\n**6. 规则层候选关系**\n- `rule_layer.candidates[*].source_eid_candidate`\n- `rule_layer.candidates[*].target_eid_candidate`\n- `rule_layer.candidates[*].relation_type_candidate`\n- `rule_layer.candidates[*].mapped_enum_type`\n- `rule_layer.candidates[*].evidence`\n- `rule_layer.candidates[*].confidence_rule`\n- `rule_layer.candidates[*].pattern_id`\n\n这块已经接近图谱候选抽取，但仍属于 metadata/rule-layer 的前置阶段，不是最终图谱写入。\n\n**7. 审计和落盘产物**\n- `metadata_layer`\n- `metadata_validation`\n- `facts_v2`\n- `observations_v2`\n- `rule_layer_candidates_count`\n- `documents/processed_metadata/shards/...`\n- `documents/processed_metadata/metadata_latest.json`\n- `"
+  },
+  "need_raw": false,
+  "importance": 40
+}

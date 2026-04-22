@@ -1,0 +1,283 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "Huawei",
+            "type": "Company"
+        },
+        {
+            "name": "DeepSeek",
+            "type": "Company"
+        },
+        {
+            "name": "ASMPT",
+            "type": "Company"
+        },
+        {
+            "name": "KYEC",
+            "type": "Company"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "Google",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "SMIC",
+            "type": "Company"
+        },
+        {
+            "name": "Winbond",
+            "type": "Company"
+        },
+        {
+            "name": "Phison",
+            "type": "Company"
+        },
+        {
+            "name": "AI Semiconductors",
+            "type": "Sector"
+        },
+        {
+            "name": "Memory",
+            "type": "Sector"
+        },
+        {
+            "name": "Foundry",
+            "type": "Sector"
+        },
+        {
+            "name": "Revenue_Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Gross_Margin",
+            "type": "Metric"
+        },
+        {
+            "name": "Capex",
+            "type": "Metric"
+        },
+        {
+            "name": "CoWoS_Capacity",
+            "type": "Metric"
+        },
+        {
+            "name": "HBM_Consumption",
+            "type": "Metric"
+        },
+        {
+            "name": "Target_Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Blackwell_GPU",
+            "type": "Product"
+        },
+        {
+            "name": "Ascend_910C",
+            "type": "Product"
+        },
+        {
+            "name": "Trainium3",
+            "type": "Product"
+        },
+        {
+            "name": "DDR4",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "TSMC",
+            "type": "INVESTMENT_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Overweight (Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Foundry leader benefiting from AI GPU and ASIC demand. Target Price NT$1,888.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "Revenue_Growth",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "Mid-20% Y/Y",
+                "numeric_value": 0.25,
+                "unit": "percentage",
+                "logic": "Scenario 2 (60% probability) for 2026 full-year USD revenue growth.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "Capex",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "US$48-50bn",
+                "numeric_value": 49000000000.0,
+                "unit": "USD",
+                "logic": "2026 full-year Capex estimation under base case scenario.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "CoWoS_Capacity",
+            "type": "SUPPLY_CHAIN_EXPANSION",
+            "properties": {
+                "year": "2026-Q4E",
+                "value": "125kwpm",
+                "numeric_value": 125000.0,
+                "unit": "wafers_per_month",
+                "logic": "Morgan Stanley estimates CoWoS capacity to reach 125k per month by 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "NVIDIA",
+            "target": "TSMC",
+            "type": "SUPPLY_CHAIN_DEPENDENCY",
+            "properties": {
+                "year": "2026-E",
+                "value": "653k wafers",
+                "numeric_value": 653000.0,
+                "unit": "wafers",
+                "logic": "Combined wafer consumption for B300 and Rubin R200 at TSMC.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Semiconductors",
+            "target": "HBM_Consumption",
+            "type": "MARKET_DEMAND",
+            "properties": {
+                "year": "2026-E",
+                "value": "32bn Gb",
+                "numeric_value": 32000000000.0,
+                "unit": "Gb",
+                "logic": "Total HBM demand across all AI chip vendors in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Huawei",
+            "target": "Ascend_910C",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2025-Q2",
+                "value": "Launch in April 2025",
+                "numeric_value": null,
+                "unit": "date",
+                "logic": "Launch date for Huawei's next-gen AI processor to compete with NVIDIA.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "SMIC",
+            "target": "Revenue_Growth",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "+136% EPS Growth",
+                "numeric_value": 1.36,
+                "unit": "percentage",
+                "logic": "SMIC 2026 estimated EPS growth as logic density and local GPU demand rise.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Amazon",
+            "target": "Trainium3",
+            "type": "PRODUCT_ROADMAP",
+            "properties": {
+                "year": "2026-E",
+                "value": "1,360k units",
+                "numeric_value": 1360000.0,
+                "unit": "count",
+                "logic": "AWS Trainium3 shipment forecast for 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Memory",
+            "target": "DDR4",
+            "type": "MARKET_CONDITION",
+            "properties": {
+                "year": "2026-H2",
+                "value": "Shortage persisting",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Supply prioritizes HBM/DDR5, leading to DDR4 undersupply into 2H26.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "KYEC",
+            "target": "NVIDIA",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "28% of Total Revenue",
+                "numeric_value": 0.28,
+                "unit": "percentage",
+                "logic": "Testing demand for H/B/R series chips from NVIDIA contributes ~28% of KYEC revenue.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "DeepSeek",
+            "target": "AI Semiconductors",
+            "type": "DEMAND_CATALYST",
+            "properties": {
+                "year": "2025-Q1",
+                "value": "Triggering inference demand",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "DeepSeek demonstrates cheaper inferencing, accelerating demand for inference-optimized chips.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

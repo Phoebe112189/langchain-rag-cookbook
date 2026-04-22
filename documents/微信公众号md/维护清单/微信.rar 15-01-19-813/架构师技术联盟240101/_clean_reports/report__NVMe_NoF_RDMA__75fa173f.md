@@ -1,0 +1,163 @@
+# 删除报告：NVMe_NoF和RDMA技术.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/NVMe_NoF和RDMA技术.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__NVMe_NoF_RDMA__75fa173f.md
+
+## 统计
+- 原始行数: 264
+- 正则后行数: 107
+- 最终行数: 107
+- 正则删除行数(估算): 72
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 72
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAjfsuRqxurAwlEviaAETR23OobaibfGkQ4TGqoJ6lVURwo1ou0SWu7eSJkxyFNDwjaB5nMgmc2XHSw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC7kg6WTqEqFJFtD5tyqaLoGQYVUFcbtEuaHziaVw8aZ8Lw3YfIr4zve4crePFntMAWrzKhn79V8nw/640?wx_fmt=png)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- **下载链接：**
+- *   [NVMe SSD性能影响因素一探究竟（下）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745269&idx=1&sn=23a2f2904d74ffb3421e8061a6f84a2b&chksm=83e8efd4b49f66c2675fe4f418ee36981ac631ef72b54babfaf8fedafff533f10e6ad3df7e2e&scene=21#wechat_redirect)
+- *   [NVMe SSD性能影响因素一探究竟（上）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744514&idx=1&sn=a835729cd73c94e7eec3f42fe4525069&chksm=83e8e0a3b49f69b56d25d464c2bfcbeb514d0acf8a70aa7e7a693607ca0dd730db7180cd2656&scene=21#wechat_redirect)  
+- *   [收藏：NVMe协议基础原理介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736679&idx=1&sn=9deae2a2280e5a5a7a6057d51bc8e7ed&chksm=83e8ce46b49f47509c5539b3b6d2fc65a790128ea32d1c2f9c5bdf25e4cc650b41eb91e132b3&scene=21#wechat_redirect)
+- *   [NVMe技术基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730197&idx=1&sn=a32b39df0b33994743b0b9bf3a7f25bc&chksm=83e928b4b49ea1a2d0662838452ac96307337fe7f0557e23dceef30898740d32cba0eb97551c&scene=21#wechat_redirect)  
+-     [](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736679&idx=1&sn=9deae2a2280e5a5a7a6057d51bc8e7ed&chksm=83e8ce46b49f47509c5539b3b6d2fc65a790128ea32d1c2f9c5bdf25e4cc650b41eb91e132b3&scene=21#wechat_redirect)[基于RDMA/NVMe低时延存储系统设计](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736294&idx=1&sn=ebfad80545aa1639917f36432ae04e54&chksm=83e8c0c7b49f49d121a37a3809b5c3c7d2589cd41b78881436e5d2e17d8881bc51614cf001b3&scene=21#wechat_redirect)  
+- *   [NVMe over Fabric网络技术介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736657&idx=1&sn=95969d2a1f04bc94b831904a80883a07&chksm=83e8ce70b49f47668a7422faff962702b4034dd0c1eedb62848ec96790b9b9b2c11d2bd7f469&scene=21#wechat_redirect)  
+- *   [NVMe over Fabric存储网络技术分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731145&idx=1&sn=7fca88996e9515f46124ea1ea8eda373&chksm=83e934e8b49ebdfece0b2082bd98ac679266662f4aa127774dad152ef0ad8615d548749f4a6d&scene=21#wechat_redirect)  
+- *   [NVMe网络协议发展趋势（附全文）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650729147&idx=2&sn=f822df53569792fb45c5b2f8cd654a83&chksm=83e92cdab49ea5cc3b1587bd5e0b05f2790e6d97e1829ac488440e1202032e2f020bbbd8da0f&scene=21#wechat_redirect)  
+- *   [NVMe技术开启SAN存储革命](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650729487&idx=2&sn=685e85c7617b230236aa712338a10b1a&chksm=83e92a6eb49ea37826e7a7cbc3c180f37a0403f63b59a779fe707bb08d5389067cf380bca1f7&scene=21#wechat_redirect)  
+- *   [最详尽的NVMe/TCP技术疑问解答](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721178&idx=1&sn=750956d3c2d89f58031d6fb44f95da7c&chksm=83e90dfbb49e84edad6f3e312ef3f970d3f616e05a62d7e67f43341904f1cebc53e01c1137d3&scene=21#wechat_redirect)  
+- *   [NVMe over RoCEv2网络技术要求和测试规范](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728792&idx=1&sn=19085cf434c75b72d7ac2c00b9b41ed2&chksm=83e92f39b49ea62f8bae586197dcda6bc959b1e3b108493197d8e7268f1f0334bbfe87d09d75&scene=21#wechat_redirect)  
+- 使用 NVMe 技术（称为 NVMe over Fabric (NVMe-oF)）网络存储 (SAN) 对网络提出了重大挑战。网络工程师需要仔细研究这一新一代存储，以了解它们有何不同，以及它们如何满足真正高速存储的性能要求。
+- 1 什么是 NVMe？
+- 1.1 介绍
+- 这篇文章的目的是对 NVMe 和 NVMe-oF 的主要概念进行一般性概述，并向您展示作为网络工程师可能遇到的不同网络结构和协议。我不假装在这里详细解释 NVMe 和 NVMe-oF 的所有规格。如果您想了解有关 NVMe 的更多信息，我在本文末尾放置了一系列您应该感兴趣的链接。
+- 1.2 NVMe 的来源以及它与 SCSI 的区别
+- 直到最近，存储系统一直基于硬盘驱动器 (HDD) 旋转介质，带有磁盘和移动磁头，这是 60 多年前技术的逻辑发展。随着驱动器技术随着更快和更小设备的进步，存储行业围绕使用并行或串行总线（例如 SAS（串行连接 SCSI）或 SATA（串行 ATA））连接到 HDD 的驱动器控制器模型合并。这种从磁盘驱动器到总线到控制器再到计算机的著名且可互操作的技术链在性能方面非常平衡——只要磁盘驱动器像传统的 HDD 一样工作。
+- 固态驱动器 (SSD) 的引入在存储领域造成了严重的不平衡。突然之间，磁盘驱动器可以提供类似 RAM 的性能，具有非常低的延迟和超过 20 Gbps 的传输速率。这些 SSD 驱动器的第一次真正商业部署是作为传统存储系统中 HDD 的直接替代品。SSD 提供更高的速度、更低的延迟、更少的热量和更少的功耗。并且无需重新设计现有的知名且广泛部署的硬件。它们对存储行业来说是双赢的。
+- 然而，简单地将 SSD 放入现有存储系统中存在一个缺点：它没有充分利用底层技术潜在的性能提升。要真正从 SSD 设备的潜力中受益，需要重新考虑存储系统连接到服务器的方式。存储供应商在专门为基于 SSD 的存储进行设计时尝试了多种方法，其中最受业界关注的方法是将存储设备直接连接到 PCI Express (PCIe) 总线。在构建了多个专有设备之后，存储和服务器行业在 2011 年联合起来创建了 NVMe：非易失性内存 Express。
+- NVMe 是一种协议，而不是形式因素或接口规范。NVMe 与其他存储协议不同，因为它将 SSD 设备视为内存而不是硬盘驱动器。NVMe 协议从一开始就设计为通过 PCIe 接口使用，因此几乎直接连接到服务器的 CPU 和内存子系统。在多核环境中，NVMe 效率更高，因为它允许每个核独立地与存储系统通信。随着 NVMe 中的更多队列和更深的队列深度，多个 CPU 内核可以使 SSD 保持忙碌状态，甚至消除内部性能瓶颈。NVMe 是一种 NUMA 感知协议，利用了较新 CPU 中内存子系统设计的进步。
+- 1.3 从 SCSI 到 NVMe，简而言之
+- 1.3.1 SCSI
+- ◼ SCSI 将存储视为设备（磁带驱动器、磁盘驱动器、扫描仪等）
+- ◼ 需要一个“说”SCSI 的适配器将 CPU 需求转换为设备功能。
+- ◼ 在主机和存储之间创建 1:1 的关系。
+- ◼ 在单队列模型中工作：一个单队列，每个队列最多 64 个命令。
+- 然后，机械磁盘驱动器演变为固态驱动器 (SSD) 或闪存：
+- ◼ Flash 暴露了 SCSI 的局限性，因为 flash 不旋转，没有什么“机械”可以等待。因此，一个命令/一个队列系统不再有任何延迟时间。
+- ◼ 此外，闪存所需的命令也比 SCSI 提供的要少得多。
+- ◼ 最后，可以认为闪存就像是 PCIe RAM。这就是 NVMe 的由来。
+- 1.3.2 NVMe
+- ◼ NVMe 将存储视为内存。
+- ◼ CPU 可以本机与内存通信：不需要适配器。
+- ◼ 在主机和目标之间创建多对多关系
+- ◼ 在多队列模型中工作：64K 队列，每个队列最多 64K 条命令。
+- 总之，我们可以说 NVMe 允许主机充分利用现代 SSD 可能实现的并行度。因此，NVMe 减少了 I/O 开销，并相对于以前的逻辑设备接口带来了许多性能改进，包括多个长命令队列和减少延迟。SCSI 和其他以前的接口协议是为速度慢得多的硬盘驱动器开发的，其中相对于 CPU 操作而言，请求和数据传输之间存在非常长的延迟，其中数据速度远低于 RAM 速度，并且磁盘旋转和寻道时间引起进一步的优化要求。
+- 1.4 NVMe 定义和规范
+- 可以在 NVM Express 组织网站上找到官方定义：https ://nvmexpress.org/——以下是摘录：
+- NVM Express™ (NVMe™) 是一种规范，它定义了主机软件如何通过 PCI Express® (PCIe®) 总线与非易失性存储器进行通信。它是所有外形尺寸（U.2、M.2、AIC、EDSFF）的 PCIe 固态驱动器 (SSD) 的行业标准。NVM Express 是定义、管理和营销 NVMe 技术的技术行业领导者的非营利性联盟。除了 NVMe 基本规范之外，该组织还拥有其他规范：NVMe over Fabrics (NVMe-oF™)，用于在网络结构上使用 NVMe 命令，以及 NVMe 管理接口 (NVMe-MI™)，用于管理服务器中的 NVMe/PCIe SSD，以及存储系统。
+- NVMe 规范是从头开始为 SSD 设计的。它是一种更高效的接口，提供更低的延迟，并且比传统接口（如串行 ATA (SATA)）更适合 SSD。规范的第一部分是主机控制接口。NVMe 架构带来了一种全新的高性能队列机制，支持 65,535 个 I/O 队列，每个队列有 65,535 条命令（称为队列深度，或未完成命令的数量）。队列映射到提供可扩展性能的 CPU 内核。NVMe 接口显着减少了内存映射输入/输出命令的数量，并适应在中断或轮询模式下运行的操作系统设备驱动程序，以实现更高的性能和更低的延迟。
+- 然后，NVMe、NVMe-oF 和 NVMe-MI 规范的当前版本也可以在 NVM Express 组织站点上找到，这里：https ://nvmexpress.org/developers/
+- 2 NVMe over Fabrics (NVMe-oF)
+- NVMe 协议不仅限于简单地连接服务器内部的本地闪存驱动器，它还可以通过网络使用。在这种情况下使用时，网络“结构”支持存储和服务器元素之间的任意连接。NVMe over Fabrics (NVMe-oF) 使组织能够创建具有可与直连存储相媲美的延迟的高性能存储网络。因此，可以在需要时在服务器之间共享快速存储设备。将 NVMe over fabric 视为光纤通道上的 SCSI 或 iSCSI 的替代方案，具有更低的延迟、更高的 I/O 速率和更高的生产力。
+- 服务器（或其他主机）通过网络结构直接或间接通过控制器与 NVMe 存储通信。如果存储解决方案使用控制器，则控制器通过 NVMe-oF（如菊花链/daisy-chain）或通过其他专有或非专有解决方案与其自己的存储目标通信。这取决于存储供应商的实施和选择。
+- 2.1 NVMe-oF 传输协议
+- 作为网络工程师，您需要了解三种官方传输绑定才能在您的数据中心运行 NVMe-oF：
+- ![](https://mmbiz.qpic.cn/mmbiz_png/9MSKxYv3tHlibofKGKbntfMjIcNib59eJhTzNb7nUia7UFgDLZ8CYQY71r8VJ9ib7eCcupeLKTt04Q8ibX0kjUk9acA/640?wx_fmt=png)
+- ◼ 光纤通道 (NVMe/FC) – NVMe 启动器（主机）与例如 Broadcom/Emulex 或 Marvell/Cavium/QLogic 主机总线适配器 (HBA) 可以通过专用光纤通道 (FC) 结构或以太网光纤通道 (FCoE) 访问 NVMe 目标) 织物。光纤通道传输使用 NVMe over FC 协议 (FC-NVMe) 通过 FCP 交换将 NVMe“控制平面”胶囊（命令和响应）和“数据平面”数据消息映射到光纤通道帧。
+- ◼ TCP (NVMe/TCP) – NVMe 主机和控制器通过交换 NVMe/TCP 协议数据单元（NVMe/TCP H2C 和 C2H PDU）通过 TCP 进行通信。NVMe/TCP PDU 可用于传输 NVMe“控制平面”封装（命令和响应）和“数据平面”数据。作为 NVMe/FC，这是“仅消息”数据传输。
+- ◼ 远程直接内存访问（NVMe/RDMA——在 InfiniBand 或以太网网络上支持） ——RDMA 是一种主机卸载、主机旁路技术，它允许包括存储在内的应用程序直接与另一个应用程序的内存空间进行数据传输。InfiniBand 世界中支持 RDMA 的以太网 NIC (rNIC) 或 HCA（而不是主机）管理 NVMe 源和目标之间的可靠连接。使用 RDMA，NVMe“控制平面”胶囊（命令和响应）使用消息传输，“数据平面”（数据）使用 RDMA 读/写操作等内存语义传输。您必须查看数据平面部分，例如 PCIe 直接内存操作。
+- 除了这三个“官方”解决方案之外，还有其他专有解决方案允许您在网络结构之上使用 NVMe 命令。这没有什么问题，它们只是没有标准化。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/9MSKxYv3tHlibofKGKbntfMjIcNib59eJhTmGYoG3Kwic9TibK3ibW09G8qswZicGMckAus5TmQ2WEsuRzW6m34M69zw/640?wx_fmt=png)
+- 如果在这篇文章之后你问自己这样的问题：“我应该建立一个专用的存储网络还是使用融合以太网？”或“在以太网上，我应该使用 NVMe/TCP 还是 NVMe/RDMA，然后使用 RoCEv1、RoCEv2 和 iWARP？” 和“延迟、扩展怎么样？”  
+- 参考资料
+- *   https://ngdcn.com/post/130.html  
+- 来源：网络技术风云汇
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**小程序**链接获取**“****架构师技术联盟书店**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAjfsuRqxurAwlEviaAETR23OobaibfGkQ4TGqoJ6lVURwo1ou0SWu7eSJkxyFNDwjaB5nMgmc2XHSw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC7kg6WTqEqFJFtD5tyqaLoGQYVUFcbtEuaHziaVw8aZ8Lw3YfIr4zve4crePFntMAWrzKhn79V8nw/640?wx_fmt=png)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- **下载链接：**
+- *   [NVMe SSD性能影响因素一探究竟（下）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745269&idx=1&sn=23a2f2904d74ffb3421e8061a6f84a2b&chksm=83e8efd4b49f66c2675fe4f418ee36981ac631ef72b54babfaf8fedafff533f10e6ad3df7e2e&scene=21#wechat_redirect)
+- *   [NVMe SSD性能影响因素一探究竟（上）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744514&idx=1&sn=a835729cd73c94e7eec3f42fe4525069&chksm=83e8e0a3b49f69b56d25d464c2bfcbeb514d0acf8a70aa7e7a693607ca0dd730db7180cd2656&scene=21#wechat_redirect)  
+- *   [收藏：NVMe协议基础原理介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736679&idx=1&sn=9deae2a2280e5a5a7a6057d51bc8e7ed&chksm=83e8ce46b49f47509c5539b3b6d2fc65a790128ea32d1c2f9c5bdf25e4cc650b41eb91e132b3&scene=21#wechat_redirect)
+- *   [NVMe技术基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730197&idx=1&sn=a32b39df0b33994743b0b9bf3a7f25bc&chksm=83e928b4b49ea1a2d0662838452ac96307337fe7f0557e23dceef30898740d32cba0eb97551c&scene=21#wechat_redirect)  
+-     [](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736679&idx=1&sn=9deae2a2280e5a5a7a6057d51bc8e7ed&chksm=83e8ce46b49f47509c5539b3b6d2fc65a790128ea32d1c2f9c5bdf25e4cc650b41eb91e132b3&scene=21#wechat_redirect)[基于RDMA/NVMe低时延存储系统设计](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736294&idx=1&sn=ebfad80545aa1639917f36432ae04e54&chksm=83e8c0c7b49f49d121a37a3809b5c3c7d2589cd41b78881436e5d2e17d8881bc51614cf001b3&scene=21#wechat_redirect)  
+- *   [NVMe over Fabric网络技术介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736657&idx=1&sn=95969d2a1f04bc94b831904a80883a07&chksm=83e8ce70b49f47668a7422faff962702b4034dd0c1eedb62848ec96790b9b9b2c11d2bd7f469&scene=21#wechat_redirect)  
+- *   [NVMe over Fabric存储网络技术分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731145&idx=1&sn=7fca88996e9515f46124ea1ea8eda373&chksm=83e934e8b49ebdfece0b2082bd98ac679266662f4aa127774dad152ef0ad8615d548749f4a6d&scene=21#wechat_redirect)  
+- *   [NVMe网络协议发展趋势（附全文）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650729147&idx=2&sn=f822df53569792fb45c5b2f8cd654a83&chksm=83e92cdab49ea5cc3b1587bd5e0b05f2790e6d97e1829ac488440e1202032e2f020bbbd8da0f&scene=21#wechat_redirect)  
+- *   [NVMe技术开启SAN存储革命](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650729487&idx=2&sn=685e85c7617b230236aa712338a10b1a&chksm=83e92a6eb49ea37826e7a7cbc3c180f37a0403f63b59a779fe707bb08d5389067cf380bca1f7&scene=21#wechat_redirect)  
+- *   [最详尽的NVMe/TCP技术疑问解答](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721178&idx=1&sn=750956d3c2d89f58031d6fb44f95da7c&chksm=83e90dfbb49e84edad6f3e312ef3f970d3f616e05a62d7e67f43341904f1cebc53e01c1137d3&scene=21#wechat_redirect)  
+- *   [NVMe over RoCEv2网络技术要求和测试规范](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728792&idx=1&sn=19085cf434c75b72d7ac2c00b9b41ed2&chksm=83e92f39b49ea62f8bae586197dcda6bc959b1e3b108493197d8e7268f1f0334bbfe87d09d75&scene=21#wechat_redirect)  
+- 使用 NVMe 技术（称为 NVMe over Fabric (NVMe-oF)）网络存储 (SAN) 对网络提出了重大挑战。网络工程师需要仔细研究这一新一代存储，以了解它们有何不同，以及它们如何满足真正高速存储的性能要求。
+- 1 什么是 NVMe？
+- 1.1 介绍
+- 这篇文章的目的是对 NVMe 和 NVMe-oF 的主要概念进行一般性概述，并向您展示作为网络工程师可能遇到的不同网络结构和协议。我不假装在这里详细解释 NVMe 和 NVMe-oF 的所有规格。如果您想了解有关 NVMe 的更多信息，我在本文末尾放置了一系列您应该感兴趣的链接。
+- 1.2 NVMe 的来源以及它与 SCSI 的区别
+- 直到最近，存储系统一直基于硬盘驱动器 (HDD) 旋转介质，带有磁盘和移动磁头，这是 60 多年前技术的逻辑发展。随着驱动器技术随着更快和更小设备的进步，存储行业围绕使用并行或串行总线（例如 SAS（串行连接 SCSI）或 SATA（串行 ATA））连接到 HDD 的驱动器控制器模型合并。这种从磁盘驱动器到总线到控制器再到计算机的著名且可互操作的技术链在性能方面非常平衡——只要磁盘驱动器像传统的 HDD 一样工作。
+- 固态驱动器 (SSD) 的引入在存储领域造成了严重的不平衡。突然之间，磁盘驱动器可以提供类似 RAM 的性能，具有非常低的延迟和超过 20 Gbps 的传输速率。这些 SSD 驱动器的第一次真正商业部署是作为传统存储系统中 HDD 的直接替代品。SSD 提供更高的速度、更低的延迟、更少的热量和更少的功耗。并且无需重新设计现有的知名且广泛部署的硬件。它们对存储行业来说是双赢的。
+- 然而，简单地将 SSD 放入现有存储系统中存在一个缺点：它没有充分利用底层技术潜在的性能提升。要真正从 SSD 设备的潜力中受益，需要重新考虑存储系统连接到服务器的方式。存储供应商在专门为基于 SSD 的存储进行设计时尝试了多种方法，其中最受业界关注的方法是将存储设备直接连接到 PCI Express (PCIe) 总线。在构建了多个专有设备之后，存储和服务器行业在 2011 年联合起来创建了 NVMe：非易失性内存 Express。
+- NVMe 是一种协议，而不是形式因素或接口规范。NVMe 与其他存储协议不同，因为它将 SSD 设备视为内存而不是硬盘驱动器。NVMe 协议从一开始就设计为通过 PCIe 接口使用，因此几乎直接连接到服务器的 CPU 和内存子系统。在多核环境中，NVMe 效率更高，因为它允许每个核独立地与存储系统通信。随着 NVMe 中的更多队列和更深的队列深度，多个 CPU 内核可以使 SSD 保持忙碌状态，甚至消除内部性能瓶颈。NVMe 是一种 NUMA 感知协议，利用了较新 CPU 中内存子系统设计的进步。
+- 1.3 从 SCSI 到 NVMe，简而言之
+- 1.3.1 SCSI
+- ◼ SCSI 将存储视为设备（磁带驱动器、磁盘驱动器、扫描仪等）
+- ◼ 需要一个“说”SCSI 的适配器将 CPU 需求转换为设备功能。
+- ◼ 在主机和存储之间创建 1:1 的关系。
+- ◼ 在单队列模型中工作：一个单队列，每个队列最多 64 个命令。
+- 然后，机械磁盘驱动器演变为固态驱动器 (SSD) 或闪存：
+- ◼ Flash 暴露了 SCSI 的局限性，因为 flash 不旋转，没有什么“机械”可以等待。因此，一个命令/一个队列系统不再有任何延迟时间。
+- ◼ 此外，闪存所需的命令也比 SCSI 提供的要少得多。
+- ◼ 最后，可以认为闪存就像是 PCIe RAM。这就是 NVMe 的由来。
+- 1.3.2 NVMe
+- ◼ NVMe 将存储视为内存。
+- ◼ CPU 可以本机与内存通信：不需要适配器。
+- ◼ 在主机和目标之间创建多对多关系
+- ◼ 在多队列模型中工作：64K 队列，每个队列最多 64K 条命令。
+- 总之，我们可以说 NVMe 允许主机充分利用现代 SSD 可能实现的并行度。因此，NVMe 减少了 I/O 开销，并相对于以前的逻辑设备接口带来了许多性能改进，包括多个长命令队列和减少延迟。SCSI 和其他以前的接口协议是为速度慢得多的硬盘驱动器开发的，其中相对于 CPU 操作而言，请求和数据传输之间存在非常长的延迟，其中数据速度远低于 RAM 速度，并且磁盘旋转和寻道时间引起进一步的优化要求。
+- 1.4 NVMe 定义和规范
+- 可以在 NVM Express 组织网站上找到官方定义：https ://nvmexpress.org/——以下是摘录：
+- NVM Express™ (NVMe™) 是一种规范，它定义了主机软件如何通过 PCI Express® (PCIe®) 总线与非易失性存储器进行通信。它是所有外形尺寸（U.2、M.2、AIC、EDSFF）的 PCIe 固态驱动器 (SSD) 的行业标准。NVM Express 是定义、管理和营销 NVMe 技术的技术行业领导者的非营利性联盟。除了 NVMe 基本规范之外，该组织还拥有其他规范：NVMe over Fabrics (NVMe-oF™)，用于在网络结构上使用 NVMe 命令，以及 NVMe 管理接口 (NVMe-MI™)，用于管理服务器中的 NVMe/PCIe SSD，以及存储系统。
+- NVMe 规范是从头开始为 SSD 设计的。它是一种更高效的接口，提供更低的延迟，并且比传统接口（如串行 ATA (SATA)）更适合 SSD。规范的第一部分是主机控制接口。NVMe 架构带来了一种全新的高性能队列机制，支持 65,535 个 I/O 队列，每个队列有 65,535 条命令（称为队列深度，或未完成命令的数量）。队列映射到提供可扩展性能的 CPU 内核。NVMe 接口显着减少了内存映射输入/输出命令的数量，并适应在中断或轮询模式下运行的操作系统设备驱动程序，以实现更高的性能和更低的延迟。
+- 然后，NVMe、NVMe-oF 和 NVMe-MI 规范的当前版本也可以在 NVM Express 组织站点上找到，这里：https ://nvmexpress.org/developers/
+- 2 NVMe over Fabrics (NVMe-oF)
+- NVMe 协议不仅限于简单地连接服务器内部的本地闪存驱动器，它还可以通过网络使用。在这种情况下使用时，网络“结构”支持存储和服务器元素之间的任意连接。NVMe over Fabrics (NVMe-oF) 使组织能够创建具有可与直连存储相媲美的延迟的高性能存储网络。因此，可以在需要时在服务器之间共享快速存储设备。将 NVMe over fabric 视为光纤通道上的 SCSI 或 iSCSI 的替代方案，具有更低的延迟、更高的 I/O 速率和更高的生产力。
+- 服务器（或其他主机）通过网络结构直接或间接通过控制器与 NVMe 存储通信。如果存储解决方案使用控制器，则控制器通过 NVMe-oF（如菊花链/daisy-chain）或通过其他专有或非专有解决方案与其自己的存储目标通信。这取决于存储供应商的实施和选择。
+- 2.1 NVMe-oF 传输协议
+- 作为网络工程师，您需要了解三种官方传输绑定才能在您的数据中心运行 NVMe-oF：
+- ![](https://mmbiz.qpic.cn/mmbiz_png/9MSKxYv3tHlibofKGKbntfMjIcNib59eJhTzNb7nUia7UFgDLZ8CYQY71r8VJ9ib7eCcupeLKTt04Q8ibX0kjUk9acA/640?wx_fmt=png)
+- ◼ 光纤通道 (NVMe/FC) – NVMe 启动器（主机）与例如 Broadcom/Emulex 或 Marvell/Cavium/QLogic 主机总线适配器 (HBA) 可以通过专用光纤通道 (FC) 结构或以太网光纤通道 (FCoE) 访问 NVMe 目标) 织物。光纤通道传输使用 NVMe over FC 协议 (FC-NVMe) 通过 FCP 交换将 NVMe“控制平面”胶囊（命令和响应）和“数据平面”数据消息映射到光纤通道帧。
+- ◼ TCP (NVMe/TCP) – NVMe 主机和控制器通过交换 NVMe/TCP 协议数据单元（NVMe/TCP H2C 和 C2H PDU）通过 TCP 进行通信。NVMe/TCP PDU 可用于传输 NVMe“控制平面”封装（命令和响应）和“数据平面”数据。作为 NVMe/FC，这是“仅消息”数据传输。
+- ◼ 远程直接内存访问（NVMe/RDMA——在 InfiniBand 或以太网网络上支持） ——RDMA 是一种主机卸载、主机旁路技术，它允许包括存储在内的应用程序直接与另一个应用程序的内存空间进行数据传输。InfiniBand 世界中支持 RDMA 的以太网 NIC (rNIC) 或 HCA（而不是主机）管理 NVMe 源和目标之间的可靠连接。使用 RDMA，NVMe“控制平面”胶囊（命令和响应）使用消息传输，“数据平面”（数据）使用 RDMA 读/写操作等内存语义传输。您必须查看数据平面部分，例如 PCIe 直接内存操作。
+- 除了这三个“官方”解决方案之外，还有其他专有解决方案允许您在网络结构之上使用 NVMe 命令。这没有什么问题，它们只是没有标准化。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/9MSKxYv3tHlibofKGKbntfMjIcNib59eJhTmGYoG3Kwic9TibK3ibW09G8qswZicGMckAus5TmQ2WEsuRzW6m34M69zw/640?wx_fmt=png)
+- 如果在这篇文章之后你问自己这样的问题：“我应该建立一个专用的存储网络还是使用融合以太网？”或“在以太网上，我应该使用 NVMe/TCP 还是 NVMe/RDMA，然后使用 RoCEv1、RoCEv2 和 iWARP？” 和“延迟、扩展怎么样？”  
+- 参考资料
+- *   https://ngdcn.com/post/130.html  
+- 来源：网络技术风云汇
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**小程序**链接获取**“****架构师技术联盟书店**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)
+- [阅读原文](javascript:;)

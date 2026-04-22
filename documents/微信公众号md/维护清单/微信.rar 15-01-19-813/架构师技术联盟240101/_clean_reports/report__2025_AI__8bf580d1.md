@@ -1,0 +1,121 @@
+# 删除报告：2025中国AI芯片市场洞察报告（收藏版）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/2025中国AI芯片市场洞察报告（收藏版）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__2025_AI__8bf580d1.md
+
+## 统计
+- 原始行数: 123
+- 正则后行数: 10
+- 最终行数: 10
+- 正则删除行数(估算): 51
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 51
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBhSiay3W61FvFJTcfa0ZB70ssiclcKWKOEvUiaT6wvsNcAUddib1iaUoIBXSbuXvmehkqf4e9YVRXic5jw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPx5pBIaibV3X1Bpb0rCd4MYysLM3qy8vXib0oE6xOiapJFoKH7d2Xkuupw/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=1)
+- 提醒：更新下载，已领请忽略！
+- 数据中心4件套姊妹篇已全部发布：可购买“架构师技术全店资料打包汇总(全)”，或单独购买《服务器基础知识全解(终极版 第二版)》、《存储系统基础知识全解（终极版）》，《SSD闪存技术基础知识全解（终极版）》和《数据中心网络基础知识全解（精编版）》获取完整版。
+- 之前购买过“架构师技术全店资料打包汇总(全)（已持续更新至48本）”的读者免费发放全店更新（请在发货的汇总链接下载），或请凭借购买记录在微店留言获取（PDF阅读版本）。
+- ——以下正文——
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP9THAK8zZOicaPibicBZdPyVLxIMc32H2vPDicGe0CclQBvAauzZYYl4GJQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPPReGo7Zj9fu5eKr6D1e7xmUSrKBZju3ibYX5mhpIZnQ6GG3icFAib8CnA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPZPoqq7JGQz0vQibgI2cibnktH9QVhdbOEibeIKeSIiae4Ds88EQkiaPUMUA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPaA2L8rgRZSaemX7UeUVhUGQ8D1rsiaKlvH4B5ECYC9Q3DRHGQrziaiclg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPhV72kduLHj2viasxyL79hOicQgjR59SMBKj32f9euqR71ib1oDlRVjEOg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPHXlYvxhaplde6jedlHlSPNXK0zfaiaUiaKkgGb2PIXoEicsrbfubU4AeA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP36qfbTibrs6EjIrSRtA43Bk9aJImnicibdbia1s0NGraZibJToIWuDs3lBQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPeeZLj5YQ2RkCMUGm5LWlDBwFfgiaQdGVjvFzDzjsMTcngmNyjicMic1icQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP6vCduf6F75uJGq6icibxRAicSicuicrx08OPzzu5nNiaXgKS8UtibibUNrbcvg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPZLmxCCwmhNSiagNp08N5xicgSDuZupcnAtzq6wC5RFOMXavsMFs4MAIA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPiafpu4zZd2xicPMibY2Zx8zWWBCLSVFzkR38UVFu9S8unnmGzfexxDcHA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPwSia1WFbBJ8xahVibfumMtGibBrNus3vEIgyeXUDCoBJUvP599WXxJuicQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPgTB27USib0jqqXeDgvlfxOMOxmx8EfiaGNof3usiauCmicEp85ibGdfRVGQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPSdOx3msT5lgGicAm88wzDKia626icFDEzD8fPRNFSgFRNZtrVJxUwsIFQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP5H9FpmhToSlWW1abE881JUBsS7RoYbpH98htXUyc8n73h82jgJxKTw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPXOxEaxqWVyJgdmUXqYmzsyL2icYNAqq9bxIpkRYXb32kfoMTIgCqepA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPVHOAIdNh30PNKwxaIJ96Kiblc4NibpQUl7CfXA1jqUKWVGmw8clicWq8w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPkzDAWkYaKZia3vzydSEJFWclua4wqica5Zmz4jkOd4JBDqJbqvGDKYwQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPNmcF3VyUpAfXbAiaa6vlw1wR9Y5y7avaQqlygTIWiao0AiaZiaCCtzeLaw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPgg3ziaJWgxdHl6eDUvnJQV0Gw8esVsbA2bvlKAhor5nm7gLZ8y58ZuQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPiaBobc3v9UEykIWIttztibO0upx0yBfzRhd9VARre5ZVTILtVlya2IYA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP90jTicjBaPia4gvwbJs6iaUIrBb9GtoaVcIRCob0LWy2H9K00JhB0UofA/640?wx_fmt=jpeg&from=appmsg)
+- 相关阅读：
+- [收藏：半导体芯片全产业链图谱（2025）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247538014&idx=1&sn=5a3ffd9656a959a155209fb55241449c&scene=21#wechat_redirect)
+- [半导体分析：2025产业格局、技术突破与中国力量](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247537312&idx=1&sn=62b2b1582d8d6a19add656addc6657bc&scene=21#wechat_redirect)
+- [半导体先进封装：市场现状、发展前瞻、产业链及企业分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247530951&idx=1&sn=1ded7517c323922faee27dd1da99baf5&scene=21#wechat_redirect)
+- [半导体行业研究框架报告（2024）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247522940&idx=1&sn=f34bc5db8e7cfd7e4342d96ddbe4ad7a&scene=21#wechat_redirect)
+- [碳化硅：从芯片封装到数据中心的核心材料变革（2025）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247538444&idx=1&sn=d9ce0d71f920c5cf02f1a53c7bd0ee5e&scene=21#wechat_redirect)
+- [2025国产AI芯片和高性能处理器排名和趋势分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247537434&idx=1&sn=537e7623b8b83b90c994e9b9fd85b0c3&scene=21#wechat_redirect)
+- [2025全球内存互连芯片行业现状及趋势](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247537006&idx=1&sn=1a031ad7d269e59f58e9876d4d304791&scene=21#wechat_redirect)
+- [AI芯片研究现状及体系结构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247536556&idx=1&sn=8d4781a53c955d2d9bb88e8f4d45b4e8&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=5)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=6)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=7)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=8)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBhSiay3W61FvFJTcfa0ZB70ssiclcKWKOEvUiaT6wvsNcAUddib1iaUoIBXSbuXvmehkqf4e9YVRXic5jw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPx5pBIaibV3X1Bpb0rCd4MYysLM3qy8vXib0oE6xOiapJFoKH7d2Xkuupw/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=1)
+- 提醒：更新下载，已领请忽略！
+- 数据中心4件套姊妹篇已全部发布：可购买“架构师技术全店资料打包汇总(全)”，或单独购买《服务器基础知识全解(终极版 第二版)》、《存储系统基础知识全解（终极版）》，《SSD闪存技术基础知识全解（终极版）》和《数据中心网络基础知识全解（精编版）》获取完整版。
+- 之前购买过“架构师技术全店资料打包汇总(全)（已持续更新至48本）”的读者免费发放全店更新（请在发货的汇总链接下载），或请凭借购买记录在微店留言获取（PDF阅读版本）。
+- ——以下正文——
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP9THAK8zZOicaPibicBZdPyVLxIMc32H2vPDicGe0CclQBvAauzZYYl4GJQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPPReGo7Zj9fu5eKr6D1e7xmUSrKBZju3ibYX5mhpIZnQ6GG3icFAib8CnA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPZPoqq7JGQz0vQibgI2cibnktH9QVhdbOEibeIKeSIiae4Ds88EQkiaPUMUA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPaA2L8rgRZSaemX7UeUVhUGQ8D1rsiaKlvH4B5ECYC9Q3DRHGQrziaiclg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPhV72kduLHj2viasxyL79hOicQgjR59SMBKj32f9euqR71ib1oDlRVjEOg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPHXlYvxhaplde6jedlHlSPNXK0zfaiaUiaKkgGb2PIXoEicsrbfubU4AeA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP36qfbTibrs6EjIrSRtA43Bk9aJImnicibdbia1s0NGraZibJToIWuDs3lBQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPeeZLj5YQ2RkCMUGm5LWlDBwFfgiaQdGVjvFzDzjsMTcngmNyjicMic1icQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP6vCduf6F75uJGq6icibxRAicSicuicrx08OPzzu5nNiaXgKS8UtibibUNrbcvg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPZLmxCCwmhNSiagNp08N5xicgSDuZupcnAtzq6wC5RFOMXavsMFs4MAIA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPiafpu4zZd2xicPMibY2Zx8zWWBCLSVFzkR38UVFu9S8unnmGzfexxDcHA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPwSia1WFbBJ8xahVibfumMtGibBrNus3vEIgyeXUDCoBJUvP599WXxJuicQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPgTB27USib0jqqXeDgvlfxOMOxmx8EfiaGNof3usiauCmicEp85ibGdfRVGQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPSdOx3msT5lgGicAm88wzDKia626icFDEzD8fPRNFSgFRNZtrVJxUwsIFQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP5H9FpmhToSlWW1abE881JUBsS7RoYbpH98htXUyc8n73h82jgJxKTw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPXOxEaxqWVyJgdmUXqYmzsyL2icYNAqq9bxIpkRYXb32kfoMTIgCqepA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPVHOAIdNh30PNKwxaIJ96Kiblc4NibpQUl7CfXA1jqUKWVGmw8clicWq8w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPkzDAWkYaKZia3vzydSEJFWclua4wqica5Zmz4jkOd4JBDqJbqvGDKYwQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPNmcF3VyUpAfXbAiaa6vlw1wR9Y5y7avaQqlygTIWiao0AiaZiaCCtzeLaw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPgg3ziaJWgxdHl6eDUvnJQV0Gw8esVsbA2bvlKAhor5nm7gLZ8y58ZuQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHPiaBobc3v9UEykIWIttztibO0upx0yBfzRhd9VARre5ZVTILtVlya2IYA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQlX9JZAbGISSKTias6bALHP90jTicjBaPia4gvwbJs6iaUIrBb9GtoaVcIRCob0LWy2H9K00JhB0UofA/640?wx_fmt=jpeg&from=appmsg)
+- 相关阅读：
+- [收藏：半导体芯片全产业链图谱（2025）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247538014&idx=1&sn=5a3ffd9656a959a155209fb55241449c&scene=21#wechat_redirect)
+- [半导体分析：2025产业格局、技术突破与中国力量](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247537312&idx=1&sn=62b2b1582d8d6a19add656addc6657bc&scene=21#wechat_redirect)
+- [半导体先进封装：市场现状、发展前瞻、产业链及企业分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247530951&idx=1&sn=1ded7517c323922faee27dd1da99baf5&scene=21#wechat_redirect)
+- [半导体行业研究框架报告（2024）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247522940&idx=1&sn=f34bc5db8e7cfd7e4342d96ddbe4ad7a&scene=21#wechat_redirect)
+- [碳化硅：从芯片封装到数据中心的核心材料变革（2025）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247538444&idx=1&sn=d9ce0d71f920c5cf02f1a53c7bd0ee5e&scene=21#wechat_redirect)
+- [2025国产AI芯片和高性能处理器排名和趋势分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247537434&idx=1&sn=537e7623b8b83b90c994e9b9fd85b0c3&scene=21#wechat_redirect)
+- [2025全球内存互连芯片行业现状及趋势](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247537006&idx=1&sn=1a031ad7d269e59f58e9876d4d304791&scene=21#wechat_redirect)
+- [AI芯片研究现状及体系结构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247536556&idx=1&sn=8d4781a53c955d2d9bb88e8f4d45b4e8&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=5)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=6)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=7)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=8)
+- [阅读原文](javascript:;)

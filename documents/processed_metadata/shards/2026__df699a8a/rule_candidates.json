@@ -1,0 +1,153 @@
+{
+  "status": "ok",
+  "doc_id": "6ba805966254",
+  "content_hash": "6ba8059662545401fa498dffb86a4dea5752fdc4e2d837346641aa187f1d047e",
+  "source_folder": "documents/研报/各类资产的 2026 年完整展望摘要",
+  "source_files": {
+    "md": "documents/研报/各类资产的 2026 年完整展望摘要/各类资产的 2026 年完整展望摘要.md",
+    "content_list": "documents/研报/各类资产的 2026 年完整展望摘要/各类资产的 2026 年完整展望摘要+内容列表.json",
+    "layout": "documents/研报/各类资产的 2026 年完整展望摘要/各类资产的 2026 年完整展望摘要+布局.json",
+    "model": "documents/研报/各类资产的 2026 年完整展望摘要/0bcc64d1-c5bc-45e8-9e05-153f783501c4_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "“你们有2026年所有资产的完整展望概要吗？”",
+  "subtitle": null,
+  "language": "zh",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771156109,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 57,
+      "header": 13,
+      "table": 6,
+      "image": 14,
+      "list": 2
+    },
+    "table_count": 6,
+    "image_count": 14,
+    "text_count": 57,
+    "list_count": 2
+  },
+  "tickers": [
+    "ADI",
+    "ALLE",
+    "AMP",
+    "AOS",
+    "AVGO",
+    "BEN",
+    "CARR",
+    "CSX",
+    "FDS",
+    "GS",
+    "J",
+    "KIM",
+    "LII",
+    "MCHP",
+    "NSC",
+    "NUE",
+    "ODFL",
+    "PPG",
+    "STLD",
+    "SWK",
+    "UNP"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "vs",
+    "成本"
+  ],
+  "quality_flags": [
+    "missing_source",
+    "missing_observation_time"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ADI",
+      "ALLE",
+      "AOS",
+      "CARR",
+      "CSX",
+      "DUK",
+      "HLT",
+      "ITW",
+      "LII",
+      "LVS",
+      "MAR",
+      "MCHP",
+      "NEE",
+      "NSC",
+      "NUE",
+      "PPG",
+      "ROK",
+      "SRE",
+      "STLD",
+      "SWK",
+      "UNP"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

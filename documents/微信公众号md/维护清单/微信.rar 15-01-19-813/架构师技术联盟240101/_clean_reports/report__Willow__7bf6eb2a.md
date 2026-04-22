@@ -1,0 +1,113 @@
+# 删除报告：量子计算突破_谷歌发布Willow芯片.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/量子计算突破_谷歌发布Willow芯片.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__Willow__7bf6eb2a.md
+
+## 统计
+- 原始行数: 108
+- 正则后行数: 6
+- 最终行数: 6
+- 正则删除行数(估算): 47
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 47
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qvMEZ7mCia62yLIykrdg8Ft8Oh9zVib0e9bT6ZOvvcicSaom0cTibL5iaw0EQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qvVb5qSiaETlFhoicJ8fqEicLA5WjNehPL6iboOiapicyZDDwicw4ZQmusB936A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 提醒：请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取更新**（发送更新打包链接），后续所有更新均免费发放（**目前44本资料**）。
+- **获取清单：**
+- **数据备份和数据管理技术全面解析**
+- ****人工智能芯片技术深度分析****
+- **InfiniBand架构和技术实战总结(第二版)**
+- **Infiniband技术规范和协议解析**
+- ****人工智能芯片技术深度分析****
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(PPT版)**
+- **服务器基础知识全解(PDF版)**
+- **SSD闪存技术基础知识全解（PPT版）**
+- **SSD闪存技术基础知识全解（PDF版）**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- **下载链接：**  
+- *   [一文读懂量子计算原理（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650749008&idx=1&sn=f72bf31ce3322df88a866bfbae270a22&scene=21#wechat_redirect)
+- *   [2024年超算、基础设施、HPC云和量子计算洞察](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751353&idx=1&sn=c93f23e7ef4828f1a313eaa354a05530&scene=21#wechat_redirect)
+- *   [九章问世，国产化量子计算机领域突破](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728067&idx=1&sn=01bd25b73d7fd298763e8cfed4afb396&scene=21#wechat_redirect)  
+-     [](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650749008&idx=1&sn=f72bf31ce3322df88a866bfbae270a22&scene=21#wechat_redirect)[漫画: 十分钟看懂量子比特、量子计算和量子算法](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720640&idx=1&sn=08feda0700208ebec7c7074fecc7ac02&scene=21#wechat_redirect)  
+- *   [精华科普，一文读懂量子计算](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720637&idx=2&sn=267ec23a59bcb88ff76e26fc44926d11&scene=21#wechat_redirect)
+- 量子纠错能力突破。谷歌的Wilow实现了错误率的指数级降低—首次达成“低于阈值”的里程碑成就。Google Quantum Al的创始人&负责人Hartmut Neven对此进一步解释说：作为第一个低于阈值的系统，这是迄今为止最令人信服的可扩展逻辑量子比特原型。这项成果表明，有用的、规模非常大的量子计算机真的可以造出来。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qv7iccWEia76e8ic2qASCXIwXFqV2QicotOLdTjGrOOzwVAV0YYw4MUicEZIA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qvEhfRYe4RRUxLNbqUJvM1bBKM7swTyI3eAlZKj2tLxOcZkp5zYbdKQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qv9mOGm8hJ2UkPia7KkX7giaF8mS8mibT5H6sPuo6vMD9XyJPiaCb3xo1X9Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qvuxL2jyuhGUnS5dhe3jXmtWUxyGNkE7hFfFkgmyyTWnygmY1mH9TXgw/640?wx_fmt=png&from=appmsg)
+- 当前量子科技产业处于研发和产业探索阶段，对大部分相关公司的营收贡献度较少。国内上市公司参与到了产业链的各个环节。建议关注全方位布局量子信息技术的国盾量子，以及业务涉及量子科技领域的西部超导、福晶科技、神州信息等。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qvMEZ7mCia62yLIykrdg8Ft8Oh9zVib0e9bT6ZOvvcicSaom0cTibL5iaw0EQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qvVb5qSiaETlFhoicJ8fqEicLA5WjNehPL6iboOiapicyZDDwicw4ZQmusB936A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 提醒：请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取更新**（发送更新打包链接），后续所有更新均免费发放（**目前44本资料**）。
+- **获取清单：**
+- **数据备份和数据管理技术全面解析**
+- ****人工智能芯片技术深度分析****
+- **InfiniBand架构和技术实战总结(第二版)**
+- **Infiniband技术规范和协议解析**
+- ****人工智能芯片技术深度分析****
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(PPT版)**
+- **服务器基础知识全解(PDF版)**
+- **SSD闪存技术基础知识全解（PPT版）**
+- **SSD闪存技术基础知识全解（PDF版）**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- **下载链接：**  
+- *   [一文读懂量子计算原理（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650749008&idx=1&sn=f72bf31ce3322df88a866bfbae270a22&scene=21#wechat_redirect)
+- *   [2024年超算、基础设施、HPC云和量子计算洞察](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751353&idx=1&sn=c93f23e7ef4828f1a313eaa354a05530&scene=21#wechat_redirect)
+- *   [九章问世，国产化量子计算机领域突破](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728067&idx=1&sn=01bd25b73d7fd298763e8cfed4afb396&scene=21#wechat_redirect)  
+-     [](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650749008&idx=1&sn=f72bf31ce3322df88a866bfbae270a22&scene=21#wechat_redirect)[漫画: 十分钟看懂量子比特、量子计算和量子算法](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720640&idx=1&sn=08feda0700208ebec7c7074fecc7ac02&scene=21#wechat_redirect)  
+- *   [精华科普，一文读懂量子计算](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720637&idx=2&sn=267ec23a59bcb88ff76e26fc44926d11&scene=21#wechat_redirect)
+- 量子纠错能力突破。谷歌的Wilow实现了错误率的指数级降低—首次达成“低于阈值”的里程碑成就。Google Quantum Al的创始人&负责人Hartmut Neven对此进一步解释说：作为第一个低于阈值的系统，这是迄今为止最令人信服的可扩展逻辑量子比特原型。这项成果表明，有用的、规模非常大的量子计算机真的可以造出来。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qv7iccWEia76e8ic2qASCXIwXFqV2QicotOLdTjGrOOzwVAV0YYw4MUicEZIA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qvEhfRYe4RRUxLNbqUJvM1bBKM7swTyI3eAlZKj2tLxOcZkp5zYbdKQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qv9mOGm8hJ2UkPia7KkX7giaF8mS8mibT5H6sPuo6vMD9XyJPiaCb3xo1X9Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZANhLZlR1rdO8y3RKFEW5qvuxL2jyuhGUnS5dhe3jXmtWUxyGNkE7hFfFkgmyyTWnygmY1mH9TXgw/640?wx_fmt=png&from=appmsg)
+- 当前量子科技产业处于研发和产业探索阶段，对大部分相关公司的营收贡献度较少。国内上市公司参与到了产业链的各个环节。建议关注全方位布局量子信息技术的国盾量子，以及业务涉及量子科技领域的西部超导、福晶科技、神州信息等。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

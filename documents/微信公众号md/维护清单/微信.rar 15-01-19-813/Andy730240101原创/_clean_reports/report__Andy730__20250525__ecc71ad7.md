@@ -1,0 +1,185 @@
+# 删除报告：Andy730数据存储行业周报_20250525.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/Andy730数据存储行业周报_20250525.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Andy730__20250525__ecc71ad7.md
+
+## 统计
+- 原始行数: 635
+- 正则后行数: 615
+- 最终行数: 615
+- 正则删除行数(估算): 83
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 83
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p96QG5Nf0MtiaLibx25Le2hoDu1S2zpNbxGUx3bia58fK04Mb76yRIibkn0pf7bfWnzt3exic8l2DjeiciaA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 4.  WEKA的Augmented Memory Grid扩展GPU内存，提供PB级持久内存，首次Token时间减少41倍（从23.97秒至0.58秒）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p96QG5Nf0MtiaLibx25Le2hoDLicCu96OjyMAguPyRA93G56qsPlozC5E3AhTcL24fRQUAaYK5oNTczw/640?wx_fmt=png&from=appmsg)
+- Dell Technologies在Dell Technologies World 2025宣布更新其AI Factory，聚焦于简化并加速AI部署的基础设施、解决方案和服务。关键存储相关亮点包括： 
+- Dell AI Data Platform更新：提升AI生命周期中对高质量结构化、半结构化和非结构化数据的访问能力。 
+- Project Lightning：一款处于私有预览阶段的新并行文件系统，旨在加速大规模复杂AI工作负载的训练时间。 
+- Dell Data Lakehouse增强：简化AI工作流程，加速推荐引擎和语义搜索等用例，预计2025年7月可用。 
+- PowerScale支持122TB驱动器：Dell Technologies成为首家提供配备122TB Solidigm SSD的企业存储系统的供应商，适用于PowerScale全闪存F710和F910节点，单2U节点提供高达6PB的高速数据访问，2025年5月可用。 
+- ObjectScale X560（基于HDD）和全闪存ObjectScale（XF960）：X560已于2025年4月可用，XF960预计2025年第三季度推出。 
+- PowerProtect DD6410：新型入门级系统（12TB–256TB），恢复速度比DD6400快91%，已于2025年4月可用。 
+- Wasabi与Dell ObjectScale：新的混合云对象存储服务，已在美国和英国推出，计划全球扩展。 
+- Dell AI Platform支持AMD和Intel：包括200G存储网络、升级的AMD ROCm开源软件栈，以及配备PowerScale存储的Intel Gaudi 3 AI加速器。 
+- ObjectScale支持S3 over RDMA：支持大规模AI部署，吞吐量提升230%，延迟降低80%，CPU负载减少98%，预计2025年下半年可用。 
+- URLs: 
+- https://www.dell.com/en-us/dt/corporate/newsroom/announcements/detailpage.press-releases~usa~2025~05~dell-technologies-fuels-enterprise-ai-innovation-with-infrastructure-solutions-and-services.htm#/filter-on/Country:en-us 
+- URL: https://www.crn.com/news/data-center/2025/new-pcs-servers-to-drive-break-through-year-unveiled-at-dell-technologies-world-2025 
+- URL: https://www.storagereview.com/news/inside-dells-ai-factory-new-liquid-cooled-servers-rtx-pro-gpus-and-end-to-end-ai-solutions 
+- Dell Technologies通过新合作伙伴扩展AI Factory，影响存储管理： 
+- 扩展支持Intel和AMD的Dell AI Platform：包括配备PowerEdge服务器、PowerSwitch网络和PowerScale存储的Intel Gaudi 3加速器，以及为Meta Llama 4等AI工作负载优化的AMD容器。 
+- Google Gemini本地部署：通过Google Distributed Cloud在Dell PowerEdge服务器上可用。 
+- Mistral AI整合：将Mistral的AI模型和平台引入本地部署。 
+- Dell Technologies宣布其数据中心组合的进步，聚焦软件驱动的分离式基础设施： 
+- PowerProtect Data Domain全闪存设备：数据恢复速度提升4倍，复制性能提升2倍，机架空间减少40%，功耗降低高达80%（与HDD系统相比）。 
+- PowerScale软件进步：增强对象存储支持和网络韧性，PowerScale Cybersecurity Suite提供数据保护、访问和恢复的全面解决方案。支持Amazon EC2云突发以提升应用性能，备份至Dell ObjectScale、Amazon S3或Wasabi以降低成本。 
+- PowerStore Advanced Ransomware Detection：利用AI分析验证数据完整性，最大限度减少勒索病毒停机时间。 
+- Dell Private Cloud：结合设备式体验和全生命周期管理，支持私有云堆栈配置，步骤减少90%，预计2025年下半年可用。 
+- URL: https://siliconangle.com/2025/05/20/microsoft-dell-advance-hybrid-ai-strategy-data-infrastructure-overhaul-delltechworld/ 
+- URL: https://blocksandfiles.com/2025/05/20/dell-all-flash-powerprotect-backup/ 
+- Dell Technologies更新PowerScale和ObjectScale存储系统： 
+- ObjectScale：更密集的系统将于2025年6月推出，支持多PB规模，基于配备AMD EPYC第五代CPU的PowerEdge R7725xd服务器，搭载NVIDIA BlueField-3 DPU和Spectrum-4以太网交换机（高达800Gb/s）。支持S3 over RDMA，吞吐量提升230%，延迟降低80%。 
+- PowerScale：新增S3 Object Lock WORM和S3桶日志功能。 
+- Hitachi Vantara推出VSP 360，一款支持块、文件、对象和软件定义存储的统一管理软件解决方案。主要功能包括： 
+- 统一管理：简化混合云部署的控制。 
+- AIOps预测洞察：增强可见性，监控性能，打破数据孤岛。 
+- 流线化数据生命周期治理：支持AI、个人身份信息发现、网络安全和IaaS用例。 
+- URLs: 
+- https://www.hitachivantara.com/en-us/news/gl250520 
+- HPE增强其NVIDIA AI Computing by HPE解决方案，包括： 
+- 扩展对HPE Private Cloud AI的加速计算支持。 
+- URL: https://blocksandfiles.com/2025/05/20/ddn-hpe-netapp-nvidia-ai/ 
+- URL: https://www.storagereview.com/news/hpe-rolls-out-enhanced-ai-stack-with-private-cloud-alletra-storage-sdk-and-blackwell-gpu-support 
+- Cloudian强调数据中心AI对存储的影响： 
+- 指数级数据增长：RAG工作流程使存储需求增加10-20倍。 
+- 性能需求：多用户AI平台需要2-5PB的高性能存储。 
+- URL: https://cloudian.com/blog/object-storage-performance-for-ai-workloads/ 
+- URL: https://www.ddn.com/press-releases/ddn-teams-with-nvidia-to-help-enterprises-transform-unstructured-data-into-ai-driven-business-value/ 
+- URL: https://www.ddn.com/blog/ddn-and-nvidia-power-the-ai-data-platform-for-fast-accurate-and-scalable-enterprise-rag/ 
+- URL: https://www.vastdata.com/press-releases/vast-data-and-nvidia-unlock-real-time-multimodal-ai-agent-intelligence 
+- URL: https://blocksandfiles.com/2025/05/19/vast-data-joins-the-nvidia-ai-q-agent-rat-race/ 
+- URLs: 
+- https://www.google.com/search?q=https://www.vastdata.com/press-releases/vast-data-unveils-the-operating-system-for-the-thinking-machine 
+- URL: https://www.weka.io/lp/dell-technologies-world-2025/ 
+- URLs: 
+- https://www.weka.io/blog/ai-ml/new-augmented-memory-grid-revolutionizes-the-economics-of-ai-inference-infrastructure/ 
+- URL: https://www.storagenewsletter.com/2025/05/02/lightbits-block-storage-for-openstack-accelerates-live-migrations/ 
+- PEAK:AIO推出Token Memory Platform，针对KVCache加速和GPU内存扩展，功能包括： 
+- 以Token为中心架构，构建内存基础设施。 
+- 可扩展性能，支持跨会话、模型和节点的KVCache重用及上下文窗口扩展。 
+- CXL内存、Gen5 NVMe和GPUDirect RDMA，提供150GB/s持续吞吐量和低于5微秒的延迟。 
+- 通过CXL分层实现GPU内存卸载。 
+- URLs: 
+- https://www.storagereview.com/news/peakaio-debuts-token-memory-platform-for-kvcache-reuse-and-ai-memory-expansion 
+- URL: https://www.redbooks.ibm.com/ 
+- URL: （参考IBM Storage Rocks每周新闻，2025年4月25日和5月13日；直接URL无法验证） 
+- URL: https://www.storagenewsletter.com/2025/05/19/dell-technologies-world-2025-kioxia-showcases-flash-storage-powering-ai-and-scalable-infrastructure/ 
+- URL: https://blocksandfiles.com/2025/05/20/kioxia-weka-pi-300-trillion/ 
+- Kioxia报告2024财年第四季度收入3471亿日元（22.5亿美元），同比增长2.9%，但环比下降33%，全年收入1.706万亿日元（112.8亿美元）。2025财年第一季度收入预计为3100亿日元，同比下降10.1%，主要由于价格下降和PC/智能手机市场需求疲软。
+- Micron在2025年Computex发布： 
+- Crucial T710 PCIe Gen5 NVMe SSD：读取速度高达14,900MB/s，写入速度13,800MB/s，读取IOPS 220万，写入IOPS 230万，每瓦IOPS提升67%，容量高达4TB，2025年7月可用。 
+- URL: https://www.chosun.com/english/industry-en/2025/05/19/ECRSPI6SF5E4DP27Q7OGMEGI4E/ 
+- 西部数据扩展其Open Composable Compatibility Lab（OCCL）至2.0版，提供对织物连接设备和SDS的测试。推出： 
+- OpenFlex Data24 4100 EBOF：面向高性能类云环境，配备单端口SSD，预计2025年第三季度可用。 
+- URL: https://www.storagereview.com/news/western-digital-launches-ultrastar-data102-orv3-and-openflex-data24-4000 
+- URL: https://www.hpcwire.com/off-the-wire/western-digital-expands-ai-and-disaggregated-storage-offerings-at-computex-2025/ 
+- 新兴存储技术供应商  
+- URL: https://www.nutanix.com/blog/nutanix-cloud-platform-accelerates-ai-factories-fueled-by-nvidia 
+- 联想报告2025财年第四季度收入170亿美元（同比增长23%），基础设施解决方案集团（ISG）增长63%至145亿美元。GAAP净利润下降64%至9000万美元，受关税影响，研发预算增加13%至23亿美元，驱动混合AI性能。 
+- URL: https://blocksandfiles.com/2025/05/23/lenovo-boasts-near-record-revenues-despite-sequential-pc-slump/ 
+- URL: https://blocksandfiles.com/2025/05/20/ddn-hpe-netapp-nvidia-ai/ 
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p96QG5Nf0MtiaLibx25Le2hoDu1S2zpNbxGUx3bia58fK04Mb76yRIibkn0pf7bfWnzt3exic8l2DjeiciaA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 4.  WEKA的Augmented Memory Grid扩展GPU内存，提供PB级持久内存，首次Token时间减少41倍（从23.97秒至0.58秒）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p96QG5Nf0MtiaLibx25Le2hoDLicCu96OjyMAguPyRA93G56qsPlozC5E3AhTcL24fRQUAaYK5oNTczw/640?wx_fmt=png&from=appmsg)
+- Dell Technologies在Dell Technologies World 2025宣布更新其AI Factory，聚焦于简化并加速AI部署的基础设施、解决方案和服务。关键存储相关亮点包括： 
+- Dell AI Data Platform更新：提升AI生命周期中对高质量结构化、半结构化和非结构化数据的访问能力。 
+- Project Lightning：一款处于私有预览阶段的新并行文件系统，旨在加速大规模复杂AI工作负载的训练时间。 
+- Dell Data Lakehouse增强：简化AI工作流程，加速推荐引擎和语义搜索等用例，预计2025年7月可用。 
+- PowerScale支持122TB驱动器：Dell Technologies成为首家提供配备122TB Solidigm SSD的企业存储系统的供应商，适用于PowerScale全闪存F710和F910节点，单2U节点提供高达6PB的高速数据访问，2025年5月可用。 
+- ObjectScale X560（基于HDD）和全闪存ObjectScale（XF960）：X560已于2025年4月可用，XF960预计2025年第三季度推出。 
+- PowerProtect DD6410：新型入门级系统（12TB–256TB），恢复速度比DD6400快91%，已于2025年4月可用。 
+- Wasabi与Dell ObjectScale：新的混合云对象存储服务，已在美国和英国推出，计划全球扩展。 
+- Dell AI Platform支持AMD和Intel：包括200G存储网络、升级的AMD ROCm开源软件栈，以及配备PowerScale存储的Intel Gaudi 3 AI加速器。 
+- ObjectScale支持S3 over RDMA：支持大规模AI部署，吞吐量提升230%，延迟降低80%，CPU负载减少98%，预计2025年下半年可用。 
+- URLs: 
+- https://www.dell.com/en-us/dt/corporate/newsroom/announcements/detailpage.press-releases~usa~2025~05~dell-technologies-fuels-enterprise-ai-innovation-with-infrastructure-solutions-and-services.htm#/filter-on/Country:en-us 
+- URL: https://www.crn.com/news/data-center/2025/new-pcs-servers-to-drive-break-through-year-unveiled-at-dell-technologies-world-2025 
+- URL: https://www.storagereview.com/news/inside-dells-ai-factory-new-liquid-cooled-servers-rtx-pro-gpus-and-end-to-end-ai-solutions 
+- Dell Technologies通过新合作伙伴扩展AI Factory，影响存储管理： 
+- 扩展支持Intel和AMD的Dell AI Platform：包括配备PowerEdge服务器、PowerSwitch网络和PowerScale存储的Intel Gaudi 3加速器，以及为Meta Llama 4等AI工作负载优化的AMD容器。 
+- Google Gemini本地部署：通过Google Distributed Cloud在Dell PowerEdge服务器上可用。 
+- Mistral AI整合：将Mistral的AI模型和平台引入本地部署。 
+- Dell Technologies宣布其数据中心组合的进步，聚焦软件驱动的分离式基础设施： 
+- PowerProtect Data Domain全闪存设备：数据恢复速度提升4倍，复制性能提升2倍，机架空间减少40%，功耗降低高达80%（与HDD系统相比）。 
+- PowerScale软件进步：增强对象存储支持和网络韧性，PowerScale Cybersecurity Suite提供数据保护、访问和恢复的全面解决方案。支持Amazon EC2云突发以提升应用性能，备份至Dell ObjectScale、Amazon S3或Wasabi以降低成本。 
+- PowerStore Advanced Ransomware Detection：利用AI分析验证数据完整性，最大限度减少勒索病毒停机时间。 
+- Dell Private Cloud：结合设备式体验和全生命周期管理，支持私有云堆栈配置，步骤减少90%，预计2025年下半年可用。 
+- URL: https://siliconangle.com/2025/05/20/microsoft-dell-advance-hybrid-ai-strategy-data-infrastructure-overhaul-delltechworld/ 
+- URL: https://blocksandfiles.com/2025/05/20/dell-all-flash-powerprotect-backup/ 
+- Dell Technologies更新PowerScale和ObjectScale存储系统： 
+- ObjectScale：更密集的系统将于2025年6月推出，支持多PB规模，基于配备AMD EPYC第五代CPU的PowerEdge R7725xd服务器，搭载NVIDIA BlueField-3 DPU和Spectrum-4以太网交换机（高达800Gb/s）。支持S3 over RDMA，吞吐量提升230%，延迟降低80%。 
+- PowerScale：新增S3 Object Lock WORM和S3桶日志功能。 
+- Hitachi Vantara推出VSP 360，一款支持块、文件、对象和软件定义存储的统一管理软件解决方案。主要功能包括： 
+- 统一管理：简化混合云部署的控制。 
+- AIOps预测洞察：增强可见性，监控性能，打破数据孤岛。 
+- 流线化数据生命周期治理：支持AI、个人身份信息发现、网络安全和IaaS用例。 
+- URLs: 
+- https://www.hitachivantara.com/en-us/news/gl250520 
+- HPE增强其NVIDIA AI Computing by HPE解决方案，包括： 
+- 扩展对HPE Private Cloud AI的加速计算支持。 
+- URL: https://blocksandfiles.com/2025/05/20/ddn-hpe-netapp-nvidia-ai/ 
+- URL: https://www.storagereview.com/news/hpe-rolls-out-enhanced-ai-stack-with-private-cloud-alletra-storage-sdk-and-blackwell-gpu-support 
+- Cloudian强调数据中心AI对存储的影响： 
+- 指数级数据增长：RAG工作流程使存储需求增加10-20倍。 
+- 性能需求：多用户AI平台需要2-5PB的高性能存储。 
+- URL: https://cloudian.com/blog/object-storage-performance-for-ai-workloads/ 
+- URL: https://www.ddn.com/press-releases/ddn-teams-with-nvidia-to-help-enterprises-transform-unstructured-data-into-ai-driven-business-value/ 
+- URL: https://www.ddn.com/blog/ddn-and-nvidia-power-the-ai-data-platform-for-fast-accurate-and-scalable-enterprise-rag/ 
+- URL: https://www.vastdata.com/press-releases/vast-data-and-nvidia-unlock-real-time-multimodal-ai-agent-intelligence 
+- URL: https://blocksandfiles.com/2025/05/19/vast-data-joins-the-nvidia-ai-q-agent-rat-race/ 
+- URLs: 
+- https://www.google.com/search?q=https://www.vastdata.com/press-releases/vast-data-unveils-the-operating-system-for-the-thinking-machine 
+- URL: https://www.weka.io/lp/dell-technologies-world-2025/ 
+- URLs: 
+- https://www.weka.io/blog/ai-ml/new-augmented-memory-grid-revolutionizes-the-economics-of-ai-inference-infrastructure/ 
+- URL: https://www.storagenewsletter.com/2025/05/02/lightbits-block-storage-for-openstack-accelerates-live-migrations/ 
+- PEAK:AIO推出Token Memory Platform，针对KVCache加速和GPU内存扩展，功能包括： 
+- 以Token为中心架构，构建内存基础设施。 
+- 可扩展性能，支持跨会话、模型和节点的KVCache重用及上下文窗口扩展。 
+- CXL内存、Gen5 NVMe和GPUDirect RDMA，提供150GB/s持续吞吐量和低于5微秒的延迟。 
+- 通过CXL分层实现GPU内存卸载。 
+- URLs: 
+- https://www.storagereview.com/news/peakaio-debuts-token-memory-platform-for-kvcache-reuse-and-ai-memory-expansion 
+- URL: https://www.redbooks.ibm.com/ 
+- URL: （参考IBM Storage Rocks每周新闻，2025年4月25日和5月13日；直接URL无法验证） 
+- URL: https://www.storagenewsletter.com/2025/05/19/dell-technologies-world-2025-kioxia-showcases-flash-storage-powering-ai-and-scalable-infrastructure/ 
+- URL: https://blocksandfiles.com/2025/05/20/kioxia-weka-pi-300-trillion/ 
+- Kioxia报告2024财年第四季度收入3471亿日元（22.5亿美元），同比增长2.9%，但环比下降33%，全年收入1.706万亿日元（112.8亿美元）。2025财年第一季度收入预计为3100亿日元，同比下降10.1%，主要由于价格下降和PC/智能手机市场需求疲软。
+- Micron在2025年Computex发布： 
+- Crucial T710 PCIe Gen5 NVMe SSD：读取速度高达14,900MB/s，写入速度13,800MB/s，读取IOPS 220万，写入IOPS 230万，每瓦IOPS提升67%，容量高达4TB，2025年7月可用。 
+- URL: https://www.chosun.com/english/industry-en/2025/05/19/ECRSPI6SF5E4DP27Q7OGMEGI4E/ 
+- 西部数据扩展其Open Composable Compatibility Lab（OCCL）至2.0版，提供对织物连接设备和SDS的测试。推出： 
+- OpenFlex Data24 4100 EBOF：面向高性能类云环境，配备单端口SSD，预计2025年第三季度可用。 
+- URL: https://www.storagereview.com/news/western-digital-launches-ultrastar-data102-orv3-and-openflex-data24-4000 
+- URL: https://www.hpcwire.com/off-the-wire/western-digital-expands-ai-and-disaggregated-storage-offerings-at-computex-2025/ 
+- 新兴存储技术供应商  
+- URL: https://www.nutanix.com/blog/nutanix-cloud-platform-accelerates-ai-factories-fueled-by-nvidia 
+- 联想报告2025财年第四季度收入170亿美元（同比增长23%），基础设施解决方案集团（ISG）增长63%至145亿美元。GAAP净利润下降64%至9000万美元，受关税影响，研发预算增加13%至23亿美元，驱动混合AI性能。 
+- URL: https://blocksandfiles.com/2025/05/23/lenovo-boasts-near-record-revenues-despite-sequential-pc-slump/ 
+- URL: https://blocksandfiles.com/2025/05/20/ddn-hpe-netapp-nvidia-ai/ 
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

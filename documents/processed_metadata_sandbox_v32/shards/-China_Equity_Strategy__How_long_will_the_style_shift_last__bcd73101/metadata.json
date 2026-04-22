@@ -1,0 +1,1620 @@
+{
+  "status": "ok",
+  "doc_id": "e96af47567f2",
+  "content_hash": "e96af47567f2d4f658f269ba9b4a224fbcbafa609d749d4d3b053468ce8fee25",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_/522733c7-a400-4fab-9525-bb07fe05f5f2_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "China Equity Strategy: How long will the style shift last?",
+  "subtitle": "What is behind the recent A-share style shift?",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "20 October 2025",
+  "publish_date_iso": "2025-10-20T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1760918400,
+  "ingest_time": 1772561530,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 18,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 113,
+      "table": 11,
+      "header": 24,
+      "footer": 20,
+      "image": 24,
+      "page_number": 16,
+      "aside_text": 1
+    },
+    "table_count": 11,
+    "image_count": 24,
+    "text_count": 113,
+    "list_count": 0
+  },
+  "tickers": [
+    "MTD"
+  ],
+  "primary_ticker": "MTD",
+  "causal_signals": [
+    "benefit",
+    "yield",
+    "capacity",
+    "performance",
+    "better"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_cd3a7b84",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MTD",
+      "object": "pe",
+      "value": "50",
+      "numeric_value": 50.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The A-share market has seen some style shift from 'growth/tech' to 'value/dividend' during October. Among the indices, the ChiNext/STAR 50 indices have shed  $7.6\\% /8.5\\%$  MTD (as of 20 October), the CSI 300 has dipped only  $2.2\\%$  and the SSE Dividend Index is up  $5.6\\%$ . Behind the near-term style shift, we ide",
+      "evidence_span": {
+        "start": 114,
+        "end": 434
+      },
+      "section_path": "What is behind the recent A-share style shift?",
+      "section_heading": "What is behind the recent A-share style shift?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech",
+        "has",
+        "mtd"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_c31778b2",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "ARE",
+      "object": "risk",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ntify three factors: 1) investors are rebalancing portfolios to fend off risk from escalating China-US trade frictions;",
+      "evidence_span": {
+        "start": 434,
+        "end": 553
+      },
+      "section_path": "What is behind the recent A-share style shift?",
+      "section_heading": "What is behind the recent A-share style shift?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_78805411",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MTD",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) some investors are taking profit in light of the recent 'greater tech' rally;",
+      "evidence_span": {
+        "start": 553,
+        "end": 634
+      },
+      "section_path": "What is behind the recent A-share style shift?",
+      "section_heading": "What is behind the recent A-share style shift?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "tech"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_913355c9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MTD",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3) some investors fear leveraged investors' net inflow into high-beta stocks might slow somewhat after SMIC's margin-financing conversion rate was temporarily adjusted to 0 as a result of the stock hitting 300x trailing PE on 9 October.",
+      "evidence_span": {
+        "start": 634,
+        "end": 872
+      },
+      "section_path": "What is behind the recent A-share style shift?",
+      "section_heading": "What is behind the recent A-share style shift?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1133,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "3) some investors fear leveraged investors' net inflow into high-beta stocks might slow somewhat after SMIC's margin-financing conversion rate was temporarily adjusted to 0 as a result of the stock hi",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_369069f6",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MTD",
+      "object": "pe",
+      "value": "13",
+      "numeric_value": 13.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We expect none of the aforesaid near-term factors to cause any major style shift in the medium term. First, the A-share market tends to price in escalating trade frictions in the first two trading days after such events. As the current round of tariff risks already caused market corrections on 13-14 October, we believe",
+      "evidence_span": {
+        "start": 944,
+        "end": 1264
+      },
+      "section_path": "Still view 'growth' as the main investment style in the medium term",
+      "section_heading": "Still view 'growth' as the main investment style in the medium term",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "We expect none of the aforesaid near-term factors to cause any major style shift in the medium term. First, the A-share market tends to price in escalating trade frictions in the first two trading day",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_0231ebdb",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MTD",
+      "object": "risk",
+      "value": "$32",
+      "numeric_value": 32.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "the shock has been largely priced in. Second, the recent greater tech pullback has reduced the risk of crowding. Greater tech sectors' turnover as of all A-shares fell to  $32\\%$  last week, the average for the past two years, and was below  $38\\%$  in late September. Last, the margin-financing conversion rate adjustm",
+      "evidence_span": {
+        "start": 1264,
+        "end": 1584
+      },
+      "section_path": "Still view 'growth' as the main investment style in the medium term",
+      "section_heading": "Still view 'growth' as the main investment style in the medium term",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "all",
+        "tech",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1569,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "was below  $38\\%$  in late September. Last, the margin-financing conversion rate adjustm",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_954a19a9",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MTD",
+      "object": "risk",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "ChiNext could offer better risk-reward",
+      "evidence_span": {
+        "start": 1849,
+        "end": 1889
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7237,
+        "calibrated": 0.7148,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_014_a6e054db",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "LOW",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "In terms of style allocation, we believe 'growth' could outperform 'value' as the medium-term market outlook remains positive—any major corrections in 'growth' may present buy-on-dip opportunities. We expect an overall balance between the large and small caps given the low likelihood of any further major jumps in turno",
+      "evidence_span": {
+        "start": 1890,
+        "end": 2210
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "In terms of style allocation, we believe 'growth' could outperform 'value' as the medium-term market outlook remains positive—any major corrections in 'growth' may present buy-on-dip opportunities. We",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7954,
+        "calibrated": 0.7836,
+        "final": 0.7836
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_b5593f2a",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MTD",
+      "object": "rating_recommendation",
+      "value": "125",
+      "numeric_value": 125.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ver and, hence, the difficulty in small caps providing further outperformance after significantly outperforming large caps in H125. When the 'growth' style prevails, investing in the ChiNext Index could offer better risk-reward as the greater tech sector has  $39\\%$  weight in the index and the sector's current valuati",
+      "evidence_span": {
+        "start": 2210,
+        "end": 2530
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "tech",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "ver and, hence, the difficulty in small caps providing further outperformance after significantly outperforming large caps in H125. When the 'growth' style prevails, investing in the ChiNext Index cou",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_ea4f9767",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "HAS",
+      "object": "flow",
+      "value": "$16.5",
+      "numeric_value": 16.5,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "on is below the long-term average in both absolute and relative terms. Moreover, growth in the aggregate earnings of the ChiNext Index constituents has picked up notably to  $16.5\\%$  in H125. We note some high-dividend stocks benefitting from insurers' inflows. Among pro-cyclical sectors, we prefer solar, chemicals an",
+      "evidence_span": {
+        "start": 2530,
+        "end": 2850
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0278,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "relative terms. Moreover, growth in the aggregate earnings of the ChiNext Index constituents has picked up notably to  $16.5\\%$  in H125. We note some high-dividend stocks benefitting from insurers' i",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_116519bf",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MTD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "d lithium under the current anti-involution campaign.",
+      "evidence_span": {
+        "start": 2850,
+        "end": 2904
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "d lithium under the current anti-involution campaign.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_14a2131a",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MTD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Our preferred A-share stocks",
+      "evidence_span": {
+        "start": 2905,
+        "end": 2936
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_efc71b65",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "pe",
+      "value": "100m",
+      "numeric_value": 100.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Stock code</td><td>Name</td><td>Rating</td><td>Mkt cap (Rmb) 100mn)</td><td>Last price (Rmb)</td><td>Price Target (Rmb)</td><td>Upside</td><td>Avg. daily t/o (RMB 100mn)</td><td>EPS growth 2025E</td><td>EPS growth 2026E</td><td>PE 2025E</td><td>PB 数据</td><td>Dividend yield 2025E</td></tr><tr><td>600900.S",
+      "evidence_span": {
+        "start": 2937,
+        "end": 3257
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "<table><tr><td>Stock code</td><td>Name</td><td>Rating</td><td>Mkt cap (Rmb) 100mn)</td><td>Last price (Rmb)</td><td>Price Target (Rmb)</td><td>Upside</td><td>Avg. daily t/o (RMB 100mn)</td><td>EPS gro",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8459,
+        "calibrated": 0.8321,
+        "final": 0.8321
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_3f3e3589",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MTD",
+      "object": "rating_recommendation",
+      "value": "6,863",
+      "numeric_value": 6863.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "S</td><td>Yangtze Power</td><td>Buy</td><td>6,863</td><td>28.05</td><td>31.00</td><td>11%</td><td>29.28</td><td>2%</td><td>7%</td><td>20.64</td><td>3.12</td><td>3.4</td></tr><tr><td>300274.SZ</td><td>Sungrow</td><td>Buy</td><td>3,081</td><td>148.63</td><td>161.00</td><td>8%</td><td>107.71</td><td>36%</td><td>7%</td><td",
+      "evidence_span": {
+        "start": 3257,
+        "end": 3577
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0303,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "S</td><td>Yangtze Power</td><td>Buy</td><td>6,863</td><td>28.05</td><td>31.00</td><td>11%</td><td>29.28</td><td>2%</td><td>7%</td><td>20.64</td><td>3.12</td><td>3.4</td></tr><tr><td>300274.SZ</td><td>",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_f7985250",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MTD",
+      "object": "rating_recommendation",
+      "value": "20.62",
+      "numeric_value": 20.62,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ">20.62</td><td>6.21</td><td>1.0</td></tr><tr><td>002371.SZ</td><td>NAURAC Technology</td><td>Buy</td><td>2,888</td><td>400.16</td><td>564.00</td><td>41%</td><td>40.90</td><td>35%</td><td>40%</td><td>37.96</td><td>7.57</td><td>0.5</td></tr><tr><td>601688.SS</td><td>Huatai Securities A</td><td>Buy</td><td>1,951</td><td>2",
+      "evidence_span": {
+        "start": 3577,
+        "end": 3897
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": ">20.62</td><td>6.21</td><td>1.0</td></tr><tr><td>002371.SZ</td><td>NAURAC Technology</td><td>Buy</td><td>2,888</td><td>400.16</td><td>564.00</td><td>41%</td><td>40.90</td><td>35%</td><td>40%</td><td>3",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_aaae7e03",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MTD",
+      "object": "rating_recommendation",
+      "value": "1.61",
+      "numeric_value": 1.61,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "1.61</td><td>28.36</td><td>31%</td><td>25.32</td><td>8%</td><td>16%</td><td>11.77</td><td>0.96</td><td>2.7</td></tr><tr><td>688012.SS</td><td>AMEC</td><td>Buy</td><td>1,636</td><td>262.83</td><td>351.50</td><td>34%</td><td>38.84</td><td>27%</td><td>74%</td><td>79.44</td><td>7.57</td><td>0.2</td></tr><tr><td>601889.SS</",
+      "evidence_span": {
+        "start": 3897,
+        "end": 4217
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0263,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "1.61</td><td>28.36</td><td>31%</td><td>25.32</td><td>8%</td><td>16%</td><td>11.77</td><td>0.96</td><td>2.7</td></tr><tr><td>688012.SS</td><td>AMEC</td><td>Buy</td><td>1,636</td><td>262.83</td><td>351.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_8cd70601",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MTD",
+      "object": "rating_recommendation",
+      "value": "1,183",
+      "numeric_value": 1183.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "td><td>Tuopu</td><td>Buy</td><td>1,183</td><td>68.07</td><td>92.00</td><td>35%</td><td>37.66</td><td>10%</td><td>35%</td><td>34.46</td><td>5.22</td><td>0.8</td></tr><tr><td>688775.SS</td><td>Arashi Vision</td><td>Buy</td><td>1,097</td><td>273.55</td><td>410.00</td><td>50%</td><td>11.45</td><td>11%</td><td>41%</td><td>8",
+      "evidence_span": {
+        "start": 4217,
+        "end": 4537
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0278,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "td><td>Tuopu</td><td>Buy</td><td>1,183</td><td>68.07</td><td>92.00</td><td>35%</td><td>37.66</td><td>10%</td><td>35%</td><td>34.46</td><td>5.22</td><td>0.8</td></tr><tr><td>688775.SS</td><td>Arashi Vi",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_243c3bf2",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MTD",
+      "object": "rating_recommendation",
+      "value": "9.16",
+      "numeric_value": 9.16,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "9.16</td><td>18.14</td><td>-</td></tr><tr><td>600415.SS</td><td>Yiwu CCC</td><td>Buy</td><td>1,057</td><td>19.27</td><td>21.64</td><td>12%</td><td>13.84</td><td>28%</td><td>35%</td><td>26.91</td><td>4.77</td><td>2.2</td></tr><tr><td>600885.SS</td><td>Hongfa Technology</td><td>Buy</td><td>393</td><td>26.94</td><td>36.50",
+      "evidence_span": {
+        "start": 4537,
+        "end": 4857
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0263,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "9.16</td><td>18.14</td><td>-</td></tr><tr><td>600415.SS</td><td>Yiwu CCC</td><td>Buy</td><td>1,057</td><td>19.27</td><td>21.64</td><td>12%</td><td>13.84</td><td>28%</td><td>35%</td><td>26.91</td><td>4",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_8bbb8db3",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MTD",
+      "object": "rating_recommendation",
+      "value": "35%",
+      "numeric_value": 35.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</td><td>35%</td><td>5.88</td><td>18%</td><td>17%</td><td>20.47</td><td>3.48</td><td>1.5</td></tr><tr><td>603308.SS</td><td>Yingliu</td><td>Buy</td><td>233</td><td>34.27</td><td>40.10</td><td>17%</td><td>5.00</td><td>44%</td><td>50%</td><td>58.17</td><td>4.66</td><td>0.4</td></tr></table>",
+      "evidence_span": {
+        "start": 4857,
+        "end": 5147
+      },
+      "section_path": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_heading": "A-share style allocation framework; ChiNext could offer better risk-reward",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0312,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "</td><td>35%</td><td>5.88</td><td>18%</td><td>17%</td><td>20.47</td><td>3.48</td><td>1.5</td></tr><tr><td>603308.SS</td><td>Yingliu</td><td>Buy</td><td>233</td><td>34.27</td><td>40.10</td><td>17%</td>",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_77a67a8e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MTD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Tommy Tang, CFA",
+      "evidence_span": {
+        "start": 5284,
+        "end": 5300
+      },
+      "section_path": "Equity Strategy",
+      "section_heading": "Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-10-20T00:00:00+00:00",
+        "observation_time": 1760918400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MTD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "ent has, technically speaking, very limited impact. We think the current leverage is overall manageable with no signs of overheating. In fact, despite the recent A-share pullback, the balance of margin financing is increasing.",
+      "evidence_span": {
+        "start": 1584,
+        "end": 1811
+      },
+      "section_path": "Still view 'growth' as the main investment style in the medium term",
+      "section_heading": "Still view 'growth' as the main investment style in the medium term",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 5254,
+        "end": 5265
+      },
+      "section_path": "Equity Strategy",
+      "section_heading": "Equity Strategy",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 5270,
+        "end": 5281
+      },
+      "section_path": "Equity Strategy",
+      "section_heading": "Equity Strategy",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 4,
+      "RISK_SCENARIO_FACT": 3,
+      "OBSERVED_METRIC_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 8,
+      "POSITIONING_FLOW_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 3
+    },
+    "avg_fact_confidence": 0.7249,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 16,
+    "low_confidence_count": 4,
+    "observation_count": 3,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 4,
+    "fact_candidate_count": 295,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 6,
+      "WHISPER_NUMBER": 5,
+      "RATE_PATH": 2,
+      "EARNINGS_EXPECTATION": 1
+    },
+    "section_index_count": 8,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 39,
+      "pattern_counts": {
+        "analyst_identity": 12,
+        "email": 10,
+        "phone": 16,
+        "disclaimer": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Equity Strategy: How long will the style shift last?",
+    "subtitle": "What is behind the recent A-share style shift?",
+    "source": "UBS",
+    "source_full_name": "UBS",
+    "publish_date_iso": "2025-10-20T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1760918400,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

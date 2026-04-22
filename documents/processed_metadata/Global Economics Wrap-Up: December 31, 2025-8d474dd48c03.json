@@ -1,0 +1,153 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Global GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "US GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "China GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Core Inflation",
+            "type": "Metric"
+        },
+        {
+            "name": "AI",
+            "type": "Macro"
+        },
+        {
+            "name": "Capex",
+            "type": "Metric"
+        },
+        {
+            "name": "Consumer Spending",
+            "type": "Metric"
+        },
+        {
+            "name": "One Big Beautiful Bill Act (OBBA)",
+            "type": "Macro"
+        },
+        {
+            "name": "Central Banks",
+            "type": "Company"
+        },
+        {
+            "name": "Joseph Briggs",
+            "type": "Person"
+        },
+        {
+            "name": "Jan Hatzius",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Global GDP Growth",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "2.8%",
+                "numeric_value": 0.028,
+                "unit": "percentage",
+                "logic": "Optimistic view compared to 2.5% consensus, driven by strong forecasts for the US and China.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Core Inflation",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "2.2% (US, UK, Canada)",
+                "numeric_value": 0.022,
+                "unit": "percentage",
+                "logic": "Expect core inflation to slow as tariff effects fade and labor markets soften.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI",
+            "target": "Capex",
+            "type": "GROWTH_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "~2pp boost",
+                "numeric_value": 0.02,
+                "unit": "percentage_points",
+                "logic": "Strong demand for AI investment is expected to boost actual capex growth by about 2pp in 2026.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "One Big Beautiful Bill Act (OBBA)",
+            "target": "Capex",
+            "type": "FISCAL_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "~3pp boost",
+                "numeric_value": 0.03,
+                "unit": "percentage_points",
+                "logic": "Provisions that lower the cost of capital are estimated to boost capex growth by about 3pp in 2026.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Consumer Spending",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "2.2%",
+                "numeric_value": 0.022,
+                "unit": "percentage",
+                "logic": "Supported by 2.6% real income growth due to stronger job growth and tax cuts.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Central Banks",
+            "target": "Interest_Rate",
+            "type": "POLICY_DIRECTION",
+            "properties": {
+                "year": "2026",
+                "value": "Further easing",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Softer developed market labor markets and renewed inflation progress set the stage for further easing.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI",
+            "target": "Global GDP Growth",
+            "type": "IMPACT_ANALYSIS",
+            "properties": {
+                "year": "2025-2026",
+                "value": "Minimal impact so far",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Impact on GDP has been minimal; spending boom isn't large compared to past tech cycles.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

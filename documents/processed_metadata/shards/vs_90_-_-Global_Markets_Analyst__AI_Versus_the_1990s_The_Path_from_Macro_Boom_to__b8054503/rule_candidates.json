@@ -1,0 +1,117 @@
+{
+  "status": "ok",
+  "doc_id": "d04e014cf2b3",
+  "content_hash": "d04e014cf2b359125330f31e79f9226e78bc9af3ffe68d5d6c121c37133e1511",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/fe8fb059-d8bd-43ef-bc4d-d89629106c85_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Al Versus the 1990s—The Path from Macro Boom to Macro Bubble",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "9 November 2025",
+  "publish_date_iso": "2025-11-09T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1762646400,
+  "ingest_time": 1771152005,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 19,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 118,
+      "list": 4,
+      "header": 58,
+      "footer": 19,
+      "page_number": 18,
+      "image": 33
+    },
+    "table_count": 0,
+    "image_count": 33,
+    "text_count": 118,
+    "list_count": 4
+  },
+  "tickers": [
+    "AVGO",
+    "GS",
+    "NDAQ"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "capacity",
+    "performance",
+    "better"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

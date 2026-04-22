@@ -1,0 +1,1738 @@
+{
+  "status": "ok",
+  "doc_id": "e98c905c7566",
+  "content_hash": "e98c905c7566b32d520804955835d45a2c1f9f20b8eb3e88b83c15a0543fcb5b",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光科技-因短缺或持续存在，目标价再次上调至 275 美元",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光科技-因短缺或持续存在，目标价再次上调至 275 美元/美光科技-因短缺或持续存在，目标价再次上调至 275 美元.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光科技-因短缺或持续存在，目标价再次上调至 275 美元/美光科技-因短缺或持续存在，目标价再次上调至 275 美元+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光科技-因短缺或持续存在，目标价再次上调至 275 美元/美光科技-因短缺或持续存在，目标价再次上调至 275 美元+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光科技-因短缺或持续存在，目标价再次上调至 275 美元/9931ab25-d63a-488b-9dbb-53b9021dcb47_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "Micron Technology Inc: Raise PT Again To $275 As Shortages Likely Persist",
+  "subtitle": "Summary",
+  "analyst_names": [
+    "LSEG Eikon"
+  ],
+  "analyst_emails": [
+    "timothy.arcuri@ubs.com",
+    "gianmarco.vella@ubs.com",
+    "dino.weinstock@ubs.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "19 Nov 2025",
+  "publish_date_iso": "2025-11-19T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763510400,
+  "ingest_time": 1772561471,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 23,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 125,
+      "table": 19,
+      "header": 35,
+      "footer": 27,
+      "page_number": 20,
+      "image": 21
+    },
+    "table_count": 19,
+    "image_count": 21,
+    "text_count": 125,
+    "list_count": 0
+  },
+  "tickers": [
+    "AMAT",
+    "AMD",
+    "AMP",
+    "AVGO",
+    "FDS",
+    "LRCX",
+    "MU",
+    "NVDA"
+  ],
+  "primary_ticker": "MU",
+  "causal_signals": [
+    "roi",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_dbf4c95c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MU",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "As it is about to go into quiet period, MU offered incremental color on the status of its business with commentary that was very much consistent with our latest round of industry checks – but did not positively pre-announce FQ1 (Nov). MU's view on the duration of supply tightness has extended versus 3mos ago (now throu",
+      "evidence_span": {
+        "start": 90,
+        "end": 410
+      },
+      "section_path": "Summary",
+      "section_heading": "Summary",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0357,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "did not positively pre-announce FQ1 (Nov). MU's view on the duration of supply tightness has extended versus 3mos ago (now throu",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_32f2c503",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "NOW",
+      "object": "supply",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "gh CYE2026) and it is now fully booked out on HBM supply through CYE2026. On the back of such tight supply conditions and consistent w/our recent industry checks, we see profitability in core DRAM strengthening even further – leading to DDR gross margin to surpass HBM for the first time in early C2026 even as MU faces",
+      "evidence_span": {
+        "start": 410,
+        "end": 730
+      },
+      "section_path": "Summary",
+      "section_heading": "Summary",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.1752,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "it is now fully booked out on HBM supply through CYE2026. On the back of such tight supply conditions",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_a168dc67",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "NOW",
+      "object": "guidance",
+      "value": "17",
+      "numeric_value": 17.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "(we think) a slightly shallower ramp in HBM revenue versus the past few Qs because of capacity limitations (Figure 17). Despite the lack of a pre-announcement, we believe MU is likely tracking above the high-end of guidance given DDR5 contract negotiations now edging towards +20% Q/Q (or higher) and in some instances d",
+      "evidence_span": {
+        "start": 730,
+        "end": 1050
+      },
+      "section_path": "Summary",
+      "section_heading": "Summary",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "HBM_ROADMAP",
+        "best_score": 0.1056,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "(we think) a slightly shallower ramp in HBM revenue versus the past few Qs because of capacity limitations (Figure 17). Despite the lack of a pre-announcement, we believe MU is likely tracking above t",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_6191e52d",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ALL",
+      "object": "capacity",
+      "value": "40%",
+      "numeric_value": 40.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "eals for mobile DRAM coming with ASP up nearly 40% Q/Q. All things considered, we reiterate our long-held view that the cycle will be more durable this time as HBM \"crowds out\" the traditional memory market as most, if not all, of the capacity addition across the industry through C2027 will likely go to HBM. On higher",
+      "evidence_span": {
+        "start": 1050,
+        "end": 1370
+      },
+      "section_path": "Summary",
+      "section_heading": "Summary",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "HBM_ROADMAP",
+        "best_score": 0.1044,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "eals for mobile DRAM coming with ASP up nearly 40% Q/Q. All things considered, we reiterate our long-held view that the cycle will be more durable this time as HBM \"crowds out\" the traditional memory ",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_f1b95b75",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MU",
+      "object": "valuation",
+      "value": "$275",
+      "numeric_value": 275.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "estimates given our revised pricing/HBM assumptions and a refreshed SOTP valuation framework, we raise our PT to $275 (from $245). Maintain Buy.",
+      "evidence_span": {
+        "start": 1370,
+        "end": 1515
+      },
+      "section_path": "Summary",
+      "section_heading": "Summary",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "HBM_ROADMAP",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "estimates given our revised pricing/HBM assumptions",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8379,
+        "calibrated": 0.8244,
+        "final": 0.8244
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_7ef73f31",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MU",
+      "object": "forecast",
+      "value": "21%",
+      "numeric_value": 21.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "We adjust our model only slightly from our prior update, as we flow through our revised industry ASP assumptions for DDR +21%/+15%/+7% Q/Q in 4Q25/1Q26/2Q26 and NAND to +15%/+10%/+5% Q/Q. For HBM, we increase our industry demand forecast to 17.3B Gb in C2025 (+2% vs prior of ~17.0B Gb;",
+      "evidence_span": {
+        "start": 1555,
+        "end": 1841
+      },
+      "section_path": "Details of our new estimate changes",
+      "section_heading": "Details of our new estimate changes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "HBM_ROADMAP",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "NAND to +15%/+10%/+5% Q/Q. For HBM, we increase our industry demand forecast to 17.3B Gb in C2025 (+2% vs prior of ~17.0B Gb",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8683,
+        "final": 0.8683
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_004bdcd0",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "MU",
+      "object": "comparative",
+      "value": "101%",
+      "numeric_value": 101.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "+101% Y/Y) and 28.0B Gb in C2026 (+7% vs prior of ~26.1B Gb;",
+      "evidence_span": {
+        "start": 1841,
+        "end": 1902
+      },
+      "section_path": "Details of our new estimate changes",
+      "section_heading": "Details of our new estimate changes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_4fa2ff6f",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MU",
+      "object": "supply",
+      "value": "61.9%",
+      "numeric_value": 61.9,
+      "unit": "%",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "+61.9% Y/Y) reflecting increased TSMC N3 capacity expansions in 2026 (along with CoWoS capacity) to support higher NVDA/AMD shipments in 2026. However, we are slightly trimming MU's HBM supply outlook in C2026 (to ~7.35B Gb from ~7.5B Gb) given capacity constraints, as we expect its Idaho fab to only start ramping in",
+      "evidence_span": {
+        "start": 1902,
+        "end": 2222
+      },
+      "section_path": "Details of our new estimate changes",
+      "section_heading": "Details of our new estimate changes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd",
+        "are",
+        "nvda"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.2389,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "+61.9% Y/Y) reflecting increased TSMC N3 capacity expansions in 2026 (along with CoWoS capacity) to support higher NVDA/AMD shipments in 2026. However, we are slightly trimming MU's HBM supply outlook",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8488,
+        "calibrated": 0.8649,
+        "final": 0.8649
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "HBM_ROADMAP"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_b3952e1f",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MU",
+      "object": "supply",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4Q26/1H27 with first wafers out in 2H27 and MU potentially migrating a small amount of bit supply back to DDR if it decides to support bundled contracts. As for technology, commentary by MU CTO threw cold water on the debate among investors around MU's relative position for HBM4 - and consistent with our view that feas",
+      "evidence_span": {
+        "start": 2222,
+        "end": 2542
+      },
+      "section_path": "Details of our new estimate changes",
+      "section_heading": "Details of our new estimate changes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.1371,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "MU potentially migrating a small amount of bit supply back to DDR if it decides to support bundled contracts. As for technology, commentary by MU CTO threw cold water on the debate among investors aro",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.8029,
+        "final": 0.8029
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "HBM_ROADMAP"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_c2aec16c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ALL",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ibility of HBM4 redesign was not an issue, but rather the timing for MU to work through the redesign as it lacks the extensive IP library of a logic foundry to have gotten all of this done. Net, we remain bullish on MU's execution and competitive positioning in HBM4, where we continue to assume MU will capture ~20.25%",
+      "evidence_span": {
+        "start": 2542,
+        "end": 2862
+      },
+      "section_path": "Details of our new estimate changes",
+      "section_heading": "Details of our new estimate changes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "HBM_ROADMAP",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "ibility of HBM4 redesign was not an issue,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_27231771",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MU",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "share of the industry,",
+      "evidence_span": {
+        "start": 2862,
+        "end": 2885
+      },
+      "section_path": "Details of our new estimate changes",
+      "section_heading": "Details of our new estimate changes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_017_5c98d8b9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MU",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "12-month rating",
+      "evidence_span": {
+        "start": 2915,
+        "end": 2931
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7791,
+        "final": 0.7791
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_389ac66c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "valuation",
+      "value": "12m",
+      "numeric_value": 12.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "12m price target",
+      "evidence_span": {
+        "start": 2937,
+        "end": 2954
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7491,
+        "final": 0.7491
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_3c14d426",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MU",
+      "object": "observed_metric",
+      "value": "$245.00",
+      "numeric_value": 245.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Prior: US$245.00",
+      "evidence_span": {
+        "start": 2966,
+        "end": 2983
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7791,
+        "final": 0.7791
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_899fb07f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MU",
+      "object": "observed_metric",
+      "value": "19",
+      "numeric_value": 19.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Price (19 Nov 2025)",
+      "evidence_span": {
+        "start": 2984,
+        "end": 3004
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7791,
+        "final": 0.7791
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_2b02e247",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MU",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "RIC: MU.O BBG: MU US",
+      "evidence_span": {
+        "start": 3016,
+        "end": 3037
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_eeed515d",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "KEY",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Trading data and key metrics",
+      "evidence_span": {
+        "start": 3038,
+        "end": 3069
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_cf68c270",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MU",
+      "object": "observed_metric",
+      "value": "52",
+      "numeric_value": 52.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>52-wk range</td><td>US$253.30-64.72</td></tr><tr><td>Market cap.</td><td>US$247b</td></tr><tr><td>Shares o/s</td><td>1,119m (COM)</td></tr><tr><td>Free float</td><td>96%</td></tr><tr><td>Avg. daily volume (&#x27;",
+      "evidence_span": {
+        "start": 3070,
+        "end": 3297
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "<table><tr><td>52-wk range</td><td>US$253.30-64.72</td></tr><tr><td>Market cap.</td><td>US$247b</td></tr><tr><td>Shares o/s</td><td>1,119m (COM)</td></tr><tr><td>Free float</td><td>96%</td></tr><tr><t",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_dd5e2111",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MU",
+      "object": "observed_metric",
+      "value": "000",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "000)</td><td>24,600</td></tr><tr><td>Avg. daily value (m)</td><td>US$4,537.4</td></tr><tr><td>Common s/h equity (08/26E)</td><td>US$83.0b</td></tr><tr><td>P/BV (08/26E)</td><td>3.1x</td></tr><tr><td>Net debt to EBITDA (08/26E)</td><td>NM</td></tr></table>",
+      "evidence_span": {
+        "start": 3297,
+        "end": 3553
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "000)</td><td>24,600</td></tr><tr><td>Avg. daily value (m)</td><td>US$4,537.4</td></tr><tr><td>Common s/h equity (08/26E)</td><td>US$83.0b</td></tr><tr><td>P/BV (08/26E)</td><td>3.1x</td></tr><tr><td>N",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_c8f07ef1",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MU",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "EPS (UBS, diluted) (USD)",
+      "evidence_span": {
+        "start": 3554,
+        "end": 3581
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-19T00:00:00+00:00",
+        "observation_time": 1763510400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Semiconductors",
+      "evidence_span": {
+        "start": 2899,
+        "end": 2914
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 4,
+      "SUPPLY_CHAIN_FACT": 4,
+      "FORECAST_FACT": 2,
+      "COMPARATIVE_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 4,
+      "OBSERVED_METRIC_FACT": 5
+    },
+    "avg_fact_confidence": 0.7321,
+    "high_confidence_count": 2,
+    "medium_confidence_count": 14,
+    "low_confidence_count": 4,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 4,
+    "fact_candidate_count": 302,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 6,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "HBM_ROADMAP": 5,
+      "SUPPLY_CHAIN_CONSTRAINT": 4,
+      "AI_ROI": 2
+    },
+    "section_index_count": 7,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 31,
+      "pattern_counts": {
+        "analyst_identity": 17,
+        "email": 6,
+        "phone": 7,
+        "disclaimer": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Micron Technology Inc: Raise PT Again To $275 As Shortages Likely Persist",
+    "subtitle": "Summary",
+    "source": "UBS",
+    "source_full_name": "UBS",
+    "publish_date_iso": "2025-11-19T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1763510400,
+    "analyst_names": [
+      "LSEG Eikon"
+    ],
+    "analyst_emails": [
+      "timothy.arcuri@ubs.com",
+      "gianmarco.vella@ubs.com",
+      "dino.weinstock@ubs.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

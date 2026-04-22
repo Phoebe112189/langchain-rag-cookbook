@@ -1,0 +1,3069 @@
+{
+  "run_id": "20260421_trading20_rerun3",
+  "batch_id": 1,
+  "generated_at": "2026-04-21T14:25:15.834657",
+  "runtime_config": {
+    "collection_name": "research-kb",
+    "scnet_model": "MiniMax-M2.5",
+    "scnet_primary_attempts": 1,
+    "scnet_request_timeout_sec": 20.0,
+    "ragas_timeout_sec": 240,
+    "ragas_max_workers": 1,
+    "ragas_max_retries": 2,
+    "ragas_retry_base_delay_sec": 2.0
+  },
+  "detailed_results": [
+    {
+      "id": 1,
+      "question": "TMTB早盘综述中，2026年3月27日美股期货跌了多少？亚洲隔夜表现中哪些市场走强？",
+      "question_en": "In the TMTB Morning Wrap, how much did US futures drop on March 27, 2026, and which Asian markets outperformed overnight?",
+      "semantic_intent": "event",
+      "doc_type": "tmtb_wrap",
+      "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+      "context": "Futures down 55 basis points. Trump's Iran deadline pushed from 3/27 to 4/6; reports indicate 10K additional troops to Middle East. Oil up 2%, 10-year yields up 5 basis points. Bitcoin down 3%. Asia overnight: TPX +0.19%, NKY -0.43%, Hang Seng +0.38%, HSCEI +0.76%, SHCOMP +0.63%, Shenzhen +1.29%, Taiwan TAIEX -0.68%, Korea KOSPI -0.4%. S&P 500 futures: -0.38%, Nasdaq: -0.59%, Russell: -0.57%.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_event_prompt",
+        "A-2_macro_scope"
+      ],
+      "ground_truth": "2026年3月27日美股期货下跌55个基点（S&P -0.38%, Nasdaq -0.59%, Russell -0.57%）。亚洲隔夜中，深圳综指 +1.29% 涨幅最大，上证 +0.63%、HSCEI +0.76%、恒指 +0.38% 也走强。日经 -0.43%、台湾 TAIEX -0.68%、韩国 KOSPI -0.4% 表现较弱。",
+      "ground_truth_en": "On March 27, 2026, US equity futures were down by 55 bps overall: S&P -0.38%, Nasdaq -0.59%, and Russell -0.57%. In Asia overnight, Shenzhen Composite was the strongest at +1.29%, while the Shanghai Composite rose +0.63%, HSCEI +0.76%, and Hang Seng +0.38%. Nikkei -0.43%, Taiwan TAIEX -0.68%, and Korea KOSPI -0.4% were weaker.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 0,
+      "contexts": [
+        ". Relative to the current CONSENSUS EPS forecast, is the next company EPS update likely to lead to: (1 = negative surprise vs consensus, 3 = in-line with consensus, 5 = positive surprise vs consensus expectations, N/A = no view)</td><td>N/A</td></tr><tr><td>5. What&#x27;s driving the difference?</td><td></td></tr><tr><td>6. Relative to YOUR current earnings forecast, is there relatively greater risk at the next earnings result of:(1 = downside skew risk to earnings, 3 = equal upside or downside risk to earnings, 5 = upside skew risk to earnings, N/A = no view)</td><td>N/A</td></tr><tr><td>7. What&#x27;s driving the difference?</td><td></td></tr><tr><td>8. Is there an upcoming catalyst for the company over the next three months?</td><td>No Catalyst</td></tr><tr><td>9. Is there an actual or approximate date for the catalyst?</td><td></td></tr><tr><td>10. Is the catalyst date an actual or approximate date?</td><td></td></tr><tr><td>11. What is the catalyst?</td><td></td></tr></table>",
+        "# TMTB Morning Wrap  TMTB 早报\n\n![](images/096a17fc5572b0fcd96ef42d566229ba2ed7e47e561893593a1f4d789fc7f778.jpg)\n\nTMT BREAKOUT\n\nMAR 27, 2026 ∙ PAID\n\nListen\n\nGood morning. Futures -55bps following through on weakness yesterday. Iran war fears still top of mind as Trump pushed back his Iran deadline from 3/27 to 4/6. Reports indicate Trump could send an additional 10K troops to the Middle East. Situation continues to remain very fluid. Lots of good discussion over in TMTB Chat… Oil $+ 2 \\%$ . 10 Year up another 5bps. BTC $- 3 \\%$ .\n\n早安。期货跌 55 个基点，延续昨⽇疲弱。伊朗战争担忧仍是头等⼤事，特朗普将对伊朗的最后期限从 3/27 推迟到 4/6。报道称特朗普可能向中东增派 1 万名部队。局势仍然⾮常不稳定。TMTB 聊天⾥有许多很好的讨论……⽯油上涨$2 \\%$ 。10 年期国债收益率再涨 5 个基点。BTC 下跌 $3 \\%$ 。\n\nAsia mixed overnight: TPX $+ 0 . 1 9 \\%$ , NKY -0.43%, Hang Seng $+ 0 . 3 8 \\%$ , HSCEI $+ 0 . 7 6 \\%$ , SHCOMP $+ 0 . 6 3 \\%$ , Shenzhen $+ 1 . 2 9 \\% ,$ , Taiwan TAIEX $- 0 . 6 8 \\%$ , Korea KOSPI $- 0 . 4 \\%$\n\n亚太地区隔夜⾛势分化： $T P X + 0 . 1 9 \\%$ ，NKY -0.43%，恒⽣指数 $+ 0 . 3 8 \\%$ ，国企指数 HSCEI $+ 0 . 7 6 \\%$ ，上证综指 SHCOMP $+ 0 . 6 3 \\%$ ，深证 $+ 1 . 2 9 \\%$ ，台湾加权 TAIEX - $- 0 . 6 8 \\%$ ，韩国 KOSPI -0.4%\n\nWe’ll start with some Anthropic/OpenAI deluge then onto the usual…\n\n我们先从一些关于Anthropic/OpenAl的大量信息开始，然后进入常规内空\n\nLet’s get straight to it…\n\n我们直接切⼊正题……\n\nTMTPre-mktMovers/Shakers   \n\n<table><tr><td colspan=\"2\">Winners</td><td colspan=\"2\">Losers</td></tr><tr><td>U</td><td>13.3%</td><td>CRWD</td><td>-6.5%</td></tr><tr><td>NTES</td><td>1.9%</td><td>PANW</td><td>-5.0%</td></tr><tr><td>TER</td><td>1.4%</td><td>ZS</td><td>-4.1%</td></tr><tr><td>AMC</td><td>1.2%</td><td>OKTA</td><td>-4.0%</td></tr><tr><td>LITE</td><td>1.0%</td><td>NET</td><td>-3.6%</td></tr><tr><td>QRVO</td><td>0.8%</td><td>CART</td><td>-3.6%</td></tr><tr><td>ROKU</td><td>0.7%</td><td>COIN</td><td>-3.3%</td></tr><tr><td>NFLX</td><td>0.6%</td><td>FTNT</td><td>-3.2%</td></tr><tr><td>WYNN</td><td>0.5%</td><td>STX</td><td>-3.0%</td></tr><tr><td>PLUG</td><td>0.4%</td><td>HOOD</td><td>-2.9%</td></tr><tr><td>NIO</td><td>0.4%</td><td>WDC</td><td>-2.7%</td></tr><tr><td>DT</td><td>0.3%</td><td>S</td><td>-2.6%</td></tr><tr><td>IOT</td><td>0.3%</td><td>ON</td><td>-2.5%</td></tr><tr><td>SWKS</td><td>0.3%</td><td>RDDT</td><td>-2.5%</td></tr><tr><td>TTWO</td><td>0.3%</td><td>BE</td><td>-2.3%</td></tr><tr><td>SPOT</td><td>0.3%</td><td>WDAY</td><td>-2.3%</td></tr><tr><td>NVDA</td><td>0.3%</td><td>MNDY</td><td>-2.3%</td></tr><tr><td>PSTG</td><td>0.2%</td><td>NBIS</td><td>-2.1%</td></tr></table>\n\n<table><tr><td>Futures</td><td>%</td></tr><tr><td>SP500</td><td>-0.38%</td></tr><tr><td>Nasdaq</td><td>-0.59%</td></tr><tr><td>Russell</td><td>-0.57%</td></tr><tr><td>ARKK</td><td>-0.93%</td></tr><tr><td>FXI</td><td>0.11%</td></tr><tr><td>UST 2 year</td><td>1.6bps</td></tr><tr><td>UST 10 year</td><td>5.2bps</td></tr><tr><td>BTC</td><td>-2.28%</td></tr><tr><td>Crude</td><td>4.88%</td></tr></table>\n\n<table><tr><td>Mega-Cap</td><td>%</td></tr><tr><td>AAPL</td><td>0.0%</td></tr><tr><td>AVGO</td><td>-1.1%</td></tr><tr><td>AMZN</td><td>-0.5%</td></tr><tr",
+        "# 美股市场动态：更多平仓\n\n27 March 2026 | 4:26 AM China Standard Time\n\nShare\n\nS&P -174bps closing @ 6,477 w/ a MOC of $250m to SELL. NDX -238bps @ 23,587. R2K -170bps @ 2,293 and Dow -101bps @ 45,960. 16.42b shares traded across all US equity exchanges vs ytd daily avg of 19.73b shares. VIX +833bps @ 27.44, WTI Crude +210bps @ $92.3, US 10YR +6bps @ 4.40%, gold -256bps @ 4,393, dxy +40bps @ 100.00 and Bitcoin -281bps @ $69,189.\n\n标普500指数下跌174个基点，收于6,477点，收盘集合竞价时段有2.5亿美元卖单。纳斯达克100指数下跌238个基点，收于23,587点。罗素2000指数下跌170个基点，收于2,293点，道琼斯指数下跌101个基点，收于45,960点。全美股票交易所总成交量为164.2亿股，低于年内日均成交量197.3亿股。VIX波动率指数上涨833个基点，收于27.44点；WTI原油上涨210个基点，收于每桶92.3美元；美国10年期国债收益率上涨6个基点，收于 $4.40\\%$ ；黄金下跌256个基点，收于4,393美元；美元指数上涨40个基点，收于100.00点；比特币下跌281个基点，收于69,189美元。\n\nStocks lower on the back of a $\\sim 5\\%$ rise in oil prices on reports that Iran rejected a 15-point ceasefire proposal from the US. Very unwind out there with Alts, AI at Risk, Software pockets higher on the day (NAVN & BRZE eps squeezes, oversold conditions, supply easing) while Semis and Memory saw outsized moves lower (sell-the-news post MU earnings + GOOGL compression news yday...crowding + factors clear issues), driving a $\\sim 3$ sigma move lower in High Beta Mo (GSPRHIMO, $-7.3\\%$ ). Most notable component to our flow picture today (and last several sessions) is the lack of Buy tickets (has been near zero)...so while we hear a lot of verbal defense of Memory, Meta, Semicap etc, there doesn't seem to be much appetite to actually add on weakness (buyers frozen given backdrop). Elsewhere, upward pressure on yields causing indigestion post another weak bond auction today (7yr tailed by 0.7bps, follows weaker 5yr yesterday and 2yr auction on Tuesday). US 10yr +8bps to $4.42\\%$ .\n\n股市下跌，因有报道称伊朗拒绝了美国提出的15点停火提议，导致油价上涨约 $5\\%$ 。市场出现大量平仓，另类投资和人工智能板块承压，而软件板块今日表现较好（NAVN和BRZE因财报挤压、超卖状况缓解及供应压力减轻而上涨），半导体和存储板块则出现大幅下跌（美光财报后获利了结，加上昨日谷歌压缩消息...拥挤交易和因素问题明显），导致高贝塔动量股出现约3个标准差的下跌（GSPRHIMO指数下跌 $7.3\\%$ ）。今日（以及最近几个交易日）资金流向中最值得注意的是缺乏买单（几乎为零）...因此，尽管我们听到很多对存储、Meta、半导体设备等的口头辩护，但似乎没有太多意愿在弱势时增持（买家在背景环境下冻结）。此外，收益率上行压力导致今日又一次疲软的债券拍卖后市场消化不良（7年期国债拍卖尾部利差扩大0.7个基点，此前周二和昨日的2年期和5年期拍卖也表现疲软）。美国10年期国债收益率上涨8个基点至 $4.42\\%$ 。\n\nOur floor was a 4 on a 1-10 scale in terms of overall activity levels. Our floor finished $-6\\%$ for sale vs a 30-day avg of $-27bps$ . Single stock activity remains muted overall (trading volumes also tracking $-13\\%$ vs $20\\mathrm{davg}$ ). ETFs/hedging continues to dominate. Asset Mgrs and HFs both finished $\\sim$ 1b net sellers, driven by overlapping supply in tech, discretionary, and comm services. CCL reports pre-mkt tmrw.\n\n从整体活跃度来看，我们交易楼层在1-10分制中处于4分水平。今日净卖出规模为 $-6\\%$ ，而30日平均值为-27个基点。个股交易整体仍显清淡（成交量较20日均值下降 $13\\%$ ）。ETF/对冲交易持续占据主导。资产管理公司和对冲基金均录得约10亿美元净卖出，主要受科技、可选消费及通信服务板块的叠加抛压驱动。嘉年华邮轮公司将于明日盘前发布财报。\n\nUS Pensions are modeled to BUY $14bn of US equities for month-end. $14bn to buy ranks in the 75th percentile amongst all buy and sell estimates in absolute dollar value over the past three years and in the 80th percentile going back to Jan 2000. CTA",
+        "# TMTB Morning Wrap  TMTB 早报\n\n![](images/096a17fc5572b0fcd96ef42d566229ba2ed7e47e561893593a1f4d789fc7f778.jpg)\n\nTMT BREAKOUT\n\nMAR 27, 2026 ∙ PAID\n\nListen\n\nGood morning. Futures -55bps following through on weakness yesterday. Iran war fears still top of mind as Trump pushed back his Iran deadline from 3/27 to 4/6. Reports indicate Trump could send an additional 10K troops to the Middle East. Situation continues to remain very fluid. Lots of good discussion over in TMTB Chat… Oil $+ 2 \\%$ . 10 Year up another 5bps. BTC $- 3 \\%$ .\n\n早安。期货跌 55 个基点，延续昨⽇疲弱。伊朗战争担忧仍是头等⼤事，特朗普将对伊朗的最后期限从 3/27 推迟到 4/6。报道称特朗普可能向中东增派 1 万名部队。局势仍然⾮常不稳定。TMTB 聊天⾥有许多很好的讨论……⽯油上涨$2 \\%$ 。10 年期国债收益率再涨 5 个基点。BTC 下跌 $3 \\%$ 。\n\nAsia mixed overnight: TPX $+ 0 . 1 9 \\%$ , NKY -0.43%, Hang Seng $+ 0 . 3 8 \\%$ , HSCEI $+ 0 . 7 6 \\%$ , SHCOMP $+ 0 . 6 3 \\%$ , Shenzhen $+ 1 . 2 9 \\% ,$ , Taiwan TAIEX $- 0 . 6 8 \\%$ , Korea KOSPI $- 0 . 4 \\%$\n\n亚太地区隔夜⾛势分化： $T P X + 0 . 1 9 \\%$ ，NKY -0.43%，恒⽣指数 $+ 0 . 3 8 \\%$ ，国企指数 HSCEI $+ 0 . 7 6 \\%$ ，上证综指 SHCOMP $+ 0 . 6 3 \\%$ ，深证 $+ 1 . 2 9 \\%$ ，台湾加权 TAIEX - $- 0 . 6 8 \\%$ ，韩国 KOSPI -0.4%\n\nWe’ll start with some Anthropic/OpenAI deluge then onto the usual…\n\n我们先从一些关于Anthropic/OpenAl的大量信息开始，然后进入常规内空\n\nLet’s get straight to it…\n\n我们直接切⼊正题……\n\nTMTPre-mktMovers/Shakers   \n\n<table><tr><td colspan=\"2\">Winners</td><td colspan=\"2\">Losers</td></tr><tr><td>U</td><td>13.3%</td><td>CRWD</td><td>-6.5%</td></tr><tr><td>NTES</td><td>1.9%</td><td>PANW</td><td>-5.0%</td></tr><tr><td>TER</td><td>1.4%</td><td>ZS</td><td>-4.1%</td></tr><tr><td>AMC</td><td>1.2%</td><td>OKTA</td><td>-4.0%</td></tr><tr><td>LITE</td><td>1.0%</td><td>NET</td><td>-3.6%</td></tr><tr><td>QRVO</td><td>0.8%</td><td>CART</td><td>-3.6%</td></tr><tr><td>ROKU</td><td>0.7%</td><td>COIN</td><td>-3.3%</td></tr><tr><td>NFLX</td><td>0.6%</td><td>FTNT</td><td>-3.2%</td></tr><tr><td>WYNN</td><td>0.5%</td><td>STX</td><td>-3.0%</td></tr><tr><td>PLUG</td><td>0.4%</td><td>HOOD</td><td>-2.9%</td></tr><tr><td>NIO</td><td>0.4%</td><td>WDC</td><td>-2.7%</td></tr><tr><td>DT</td><td>0.3%</td><td>S</td><td>-2.6%</td></tr><tr><td>IOT</td><td>0.3%</td><td>ON</td><td>-2.5%</td></tr><tr><td>SWKS</td><td>0.3%</td><td>RDDT</td><td>-2.5%</td></tr><tr><td>TTWO</td><td>0.3%</td><td>BE</td><td>-2.3%</td></tr><tr><td>SPOT</td><td>0.3%</td><td>WDAY</td><td>-2.3%</td></tr><tr><td>NVDA</td><td>0.3%</td><td>MNDY</td><td>-2.3%</td></tr><tr><td>PSTG</td><td>0.2%</td><td>NBIS</td><td>-2.1%</td></tr></table>\n\n<table><tr><td>Futures</td><td>%</td></tr><tr><td>SP500</td><td>-0.38%</td></tr><tr><td>Nasdaq</td><td>-0.59%</td></tr><tr><td>Russell</td><td>-0.57%</td></tr><tr><td>ARKK</td><td>-0.93%</td></tr><tr><td>FXI</td><td>0.11%</td></tr><tr><td>UST 2 year</td><td>1.6bps</td></tr><tr><td>UST 10 year</td><td>5.2bps</td></tr><tr><td>BTC</td><td>-2.28%</td></tr><tr><td>Crude</td><td>4.88%</td></tr></table>\n\n<table><tr><td>Mega-Cap</td><td>%</td></tr><tr><td>AAPL</td><td>0.0%</td></tr><tr><td>AVGO</td><td>-1.1%</td></tr><tr><td>AMZN</td><td>-0.5%</td></tr><tr",
+        "![](images/096a17fc5572b0fcd96ef42d566229ba2ed7e47e561893593a1f4d789fc7f778.jpg)\n\nTMT BREAKOUT\n\nMAR 27, 2026 ∙ PAID\n\nListen\n\nGood morning. Futures -55bps following through on weakness yesterday. Iran war fears still top of mind as Trump pushed back his Iran deadline from 3/27 to 4/6. Reports indicate Trump could send an additional 10K troops to the Middle East. Situation continues to remain very fluid. Lots of good discussion over in TMTB Chat… Oil $+ 2 \\%$ . 10 Year up another 5bps. BTC $- 3 \\%$ .\n\n早安。期货跌 55 个基点，延续昨⽇疲弱。伊朗战争担忧仍是头等⼤事，特朗普将对伊朗的最后期限从 3/27 推迟到 4/6。报道称特朗普可能向中东增派 1 万名部队。局势仍然⾮常不稳定。TMTB 聊天⾥有许多很好的讨论……⽯油上涨$2 \\%$ 。10 年期国债收益率再涨 5 个基点。BTC 下跌 $3 \\%$ 。\n\nAsia mixed overnight: TPX $+ 0 . 1 9 \\%$ , NKY -0.43%, Hang Seng $+ 0 . 3 8 \\%$ , HSCEI $+ 0 . 7 6 \\%$ , SHCOMP $+ 0 . 6 3 \\%$ , Shenzhen $+ 1 . 2 9 \\% ,$ , Taiwan TAIEX $- 0 . 6 8 \\%$ , Korea KOSPI $- 0 . 4 \\%$\n\n亚太地区隔夜⾛势分化： $T P X + 0 . 1 9 \\%$ ，NKY -0.43%，恒⽣指数 $+ 0 . 3 8 \\%$ ，国企指数 HSCEI $+ 0 . 7 6 \\%$ ，上证综指 SHCOMP $+ 0 . 6 3 \\%$ ，深证 $+ 1 . 2 9 \\%$ ，台湾加权 TAIEX - $- 0 . 6 8 \\%$ ，韩国 KOSPI -0.4%\n\nWe’ll start with some Anthropic/OpenAI deluge then onto the usual…\n\n我们先从一些关于Anthropic/OpenAl的大量信息开始，然后进入常规内空\n\nLet’s get straight to it…\n\n我们直接切⼊正题……\n\nTMTPre-mktMovers/Shakers"
+      ],
+      "context_metadata": [
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md",
+          "file_name": "UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md",
+          "source_label": "研报",
+          "retrieval_source": "fts5",
+          "fts5_eid": "CONCEPT_EPS_ALT6aee",
+          "fts5_rank": 2,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.01828023507578101,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": true,
+          "temporal_fallback_reason": "missing_observation_time",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01828023507578101,
+          "score_after_scope_quality": 0.01828023507578101,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "1ba2be26b615eed59c1a2c05aa44a6b9e05a228eb78855564fa6126599b8bf46",
+          "section_path": "# TMTB Morning Wrap  TMTB 早报",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "TMTB",
+            "TMT",
+            "MAR",
+            "PAID",
+            "BTC",
+            "TPX",
+            "NKY",
+            "HSCEI",
+            "TAIEX",
+            "KOSPI",
+            "T",
+            "P",
+            "X",
+            "U",
+            "CRWD",
+            "NTES",
+            "PANW",
+            "TER",
+            "ZS",
+            "AMC",
+            "OKTA",
+            "LITE",
+            "NET",
+            "QRVO",
+            "CART",
+            "ROKU",
+            "COIN",
+            "NFLX",
+            "FTNT",
+            "WYNN",
+            "STX",
+            "PLUG",
+            "HOOD",
+            "NIO",
+            "WDC",
+            "DT",
+            "S",
+            "IOT",
+            "ON",
+            "SWKS",
+            "RDDT",
+            "TTWO",
+            "BE",
+            "SPOT",
+            "WDAY",
+            "NVDA",
+            "MNDY",
+            "PSTG",
+            "NBIS",
+            "ARKK",
+            "FXI",
+            "UST",
+            "AAPL",
+            "AVGO",
+            "AMZN"
+          ],
+          "total_siblings": 5,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01974265388184349,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01974265388184349,
+          "score_after_scope_quality": 0.01974265388184349,
+          "decay_factor": 0.28281546868135227,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/外资交易台：美国市场总结更多平仓260325.jpg-e4b415d3-23c3-42de-a30a-61b52349f511/外资交易台：美国市场总结更多平仓260325.md",
+          "source": "documents/研报/外资交易台：美国市场总结更多平仓260325.jpg-e4b415d3-23c3-42de-a30a-61b52349f511/外资交易台：美国市场总结更多平仓260325.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "carnival",
+              "type": "Company",
+              "ticker": "CCL"
+            },
+            {
+              "name": "cintas",
+              "type": "Company",
+              "ticker": "CTAS"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "micron technology",
+              "type": "Company",
+              "ticker": "MU"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "外资交易台：美国市场总结更多平仓260325",
+          "file_path": "documents/研报/外资交易台：美国市场总结更多平仓260325.jpg-e4b415d3-23c3-42de-a30a-61b52349f511/外资交易台：美国市场总结更多平仓260325.md",
+          "load_time": "2026-04-06T08:09:22.828619+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "c5a7604542926e07b8bfaae7d3752992d9e717f7596498331a2129630dcc3e59",
+          "section_path": "# 美股市场动态：更多平仓",
+          "date_conflict": false,
+          "quality_score": 0.713,
+          "scope_entities": [
+            "AM",
+            "S",
+            "P",
+            "MOC",
+            "SELL",
+            "NDX",
+            "VIX",
+            "WTI",
+            "AI",
+            "NAVN",
+            "BRZE",
+            "MU",
+            "GOOGL",
+            "CCL",
+            "ETF",
+            "BUY",
+            "CTA"
+          ],
+          "total_siblings": 5,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01775980832584606,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.019180592991913745,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.019180592991913745,
+          "score_after_scope_quality": 0.019180592991913745,
+          "decay_factor": 0.28281546868135227,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "1ba2be26b615eed59c1a2c05aa44a6b9e05a228eb78855564fa6126599b8bf46",
+          "section_path": "# TMTB Morning Wrap  TMTB 早报",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "TMTB",
+            "TMT",
+            "MAR",
+            "PAID",
+            "BTC",
+            "TPX",
+            "NKY",
+            "HSCEI",
+            "TAIEX",
+            "KOSPI",
+            "T",
+            "P",
+            "X",
+            "U",
+            "CRWD",
+            "NTES",
+            "PANW",
+            "TER",
+            "ZS",
+            "AMC",
+            "OKTA",
+            "LITE",
+            "NET",
+            "QRVO",
+            "CART",
+            "ROKU",
+            "COIN",
+            "NFLX",
+            "FTNT",
+            "WYNN",
+            "STX",
+            "PLUG",
+            "HOOD",
+            "NIO",
+            "WDC",
+            "DT",
+            "S",
+            "IOT",
+            "ON",
+            "SWKS",
+            "RDDT",
+            "TTWO",
+            "BE",
+            "SPOT",
+            "WDAY",
+            "NVDA",
+            "MNDY",
+            "PSTG",
+            "NBIS",
+            "ARKK",
+            "FXI",
+            "UST",
+            "AAPL",
+            "AVGO",
+            "AMZN"
+          ],
+          "total_siblings": 5,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "33f28b77e16a68e4d51751461d4782b985745148edfe07c3adbdd7ba3fe8fdde",
+          "section_path": "# TMTB Morning Wrap  TMTB 早报",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "TMT",
+            "MAR",
+            "PAID",
+            "TMTB",
+            "BTC",
+            "TPX",
+            "NKY",
+            "HSCEI",
+            "TAIEX",
+            "KOSPI",
+            "T",
+            "P",
+            "X"
+          ],
+          "total_siblings": 5,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "1ba2be26b615eed59c1a2c05aa44a6b9e05a228eb78855564fa6126599b8bf46",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.01765550821667681,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01765550821667681,
+          "score_after_scope_quality": 0.01765550821667681,
+          "decay_factor": 0.28281546868135227,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        }
+      ],
+      "eval_context_text": "[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: true\n. Relative to the current CONSENSUS EPS forecast, is the next company EPS update likely to lead to: (1 = negative surprise vs consensus, 3 = in-line with consensus, 5 = positive surprise vs consensus expectations, N/A = no view)</td><td>N/A</td></tr><tr><td>5. What&#x27;s driving the difference?</td><td></td></tr><tr><td>6. Relative to YOUR current earnings forecast, is there relatively greater risk at the next earnings result of:(1 = downside skew risk to earnings, 3 = equal upside or downside risk to earnings, 5 = upside skew risk to earnings, N/A = no view)</td><td>N/A</td></tr><tr><td>7. What&#x27;s driving the difference?</td><td></td></tr><tr><td>8. Is there an upcoming catalyst for the company over the next three months?</td><td>No Catalyst</td></tr><tr><td>9. Is there an actual or approximate date for the catalyst?</td><td></td></tr><tr><td>10. Is the catalyst date an actual or approximate date?</td><td></td></tr><tr><td>11. What is the catalyst?</td><td></td></tr></table>\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n# TMTB Morning Wrap  TMTB 早报\n\n![](images/096a17fc5572b0fcd96ef42d566229ba2ed7e47e561893593a1f4d789fc7f778.jpg)\n\nTMT BREAKOUT\n\nMAR 27, 2026 ∙ PAID\n\nListen\n\nGood morning. Futures -55bps following through on weakness yesterday. Iran war fears still top of mind as Trump pushed back his Iran deadline from 3/27 to 4/6. Reports indicate Trump could send an additional 10K troops to the Middle East. Situation continues to remain very fluid. Lots of good discussion over in TMTB Chat… Oil $+ 2 \\%$ . 10 Year up another 5bps. BTC $- 3 \\%$ .\n\n早安。期货跌 55 个基点，延续昨⽇疲弱。伊朗战争担忧仍是头等⼤事，特朗普将对伊朗的最后期限从 3/27 推迟到 4/6。报道称特朗普可能向中东增派 1 万名部队。局势仍然⾮常不稳定。TMTB 聊天⾥有许多很好的讨论……⽯油上涨$2 \\%$ 。10 年期国债收益率再涨 5 个基点。BTC 下跌 $3 \\%$ 。\n\nAsia mixed overnight: TPX $+ 0 . 1 9 \\%$ , NKY -0.43%, Hang Seng $+ 0 . 3 8 \\%$ , HSCEI $+ 0 . 7 6 \\%$ , SHCOMP $+ 0 . 6 3 \\%$ , Shenzhen $+ 1 . 2 9 \\% ,$ , Taiwan TAIEX $- 0 . 6 8 \\%$ , Korea KOSPI $- 0 . 4 \\%$\n\n亚太地区隔夜⾛势分化： $T P X + 0 . 1 9 \\%$ ，NKY -0.43%，恒⽣指数 $+ 0 . 3 8 \\%$ ，国企指数 HSCEI $+ 0 . 7 6 \\%$ ，上证综指 SHCOMP $+ 0 . 6 3 \\%$ ，深证 $+ 1 . 2 9 \\%$ ，台湾加权 TAIEX - $- 0 . 6 8 \\%$ ，韩国 KOSPI -0.4%\n\nWe’ll start with some Anthropic/OpenAI deluge then onto the usual…\n\n我们先从一些关于Anthropic/OpenAl的大量信息开始，然后进入常规内空\n\nLet’s get straight to it…\n\n我们直接切⼊正题……\n\nTMTPre-mktMovers/Shakers   \n\n<table><tr><td colspan=\"2\">Winners</td><td colspan=\"2\">Losers</td></tr><tr><td>U</td><td>13.3%</td><td>CRWD</td><td>-6.5%</td></tr><tr><td>NTES</td><td>1.9%</td><td>PANW</td><td>-5.0%</td></tr><tr><td>TER</td><td>1.4%</td><td>ZS</td><td>-4.1%</td></tr><tr><td>AMC</td><td>1.2%</td><td>OKTA</td><td>-4.0%</td></tr><tr><td>LITE</td><td>1.0%</td><td>NET</td><td>-3.6%</td></tr><tr><td>QRVO</td><td>0.8%</td><td>CART</td><td>-3.6%</td></tr><tr><td>ROKU</td><td>0.7%</td><td>COIN</td><td>-3.3%</td></tr><tr><td>NFLX</td><td>0.6%</td><td>FTNT</td><td>-3.2%</td></tr><tr><td>WYNN</td><td>0.5%</td><td>STX</td><td>-3.0%</td></tr><tr><td>PLUG</td><td>0.4%</td><td>HOOD</td><td>-2.9%</td></tr><tr><td>NIO</td><td>0.4%</td><td>WDC</td><td>-2.7%</td></tr><tr><td>DT</td><td>0.3%</td><td>S</td><td>-2.6%</td></tr><tr><td>IOT</td><td>0.3%</td><td>ON</td><td>-2.5%</td></tr><tr><td>SWKS</td><td>0.3%</td><td>RDDT</td><td>-2.5%</td></tr><tr><td>TTWO</td><td>0.3%</td><td>BE</td><td>-2.3%</td></tr><tr><td>SPOT</td><td>0.3%</td><td>WDAY</td><td>-2.3%</td></tr><tr><td>NVDA</td><td>0.3%</td><td>MNDY</td><td>-2.3%</td></tr><tr><td>PSTG</td><td>0.2%</td><td>NBIS</td><td>-2.1%</td></tr></table>\n\n<table><tr><td>Futures</td><td>%</td></tr><tr><td>SP500</td><td>-0.38%</td></tr><tr><td>Nasdaq</td><td>-0.59%</td></tr><tr><td>Russell</td><td>-0.57%</td></tr><tr><td>ARKK</td><td>-0.93%</td></tr><tr><td>FXI</td><td>0.11%</td></tr><tr><td>UST 2 year</td><td>1.6bps</td></tr><tr><td>UST 10 year</td><td>5.2bps</td></tr><tr><td>BTC</td><td>-2.28%</td></tr><tr><td>Crude</td><td>4.88%</td></tr></table>\n\n<table><tr><td>Mega-Cap</td><td>%</td></tr><tr><td>AAPL</td><td>0.0%</td></tr><tr><td>AVGO</td><td>-1.1%</td></tr><tr><td>AMZN</td><td>-0.5%</td></tr><tr\n\n[来源: documents/研报/外资交易台：美国市场总结更多平仓260325.jpg-e4b415d3-23c3-42de-a30a-61b52349f511/外资交易台：美国市场总结更多平仓260325.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\n# 美股市场动态：更多平仓\n\n27 March 2026 | 4:26 AM China Standard Time\n\nShare\n\nS&P -174bps closing @ 6,477 w/ a MOC of $250m to SELL. NDX -238bps @ 23,587. R2K -170bps @ 2,293 and Dow -101bps @ 45,960. 16.42b shares traded across all US equity exchanges vs ytd daily avg of 19.73b shares. VIX +833bps @ 27.44, WTI Crude +210bps @ $92.3, US 10YR +6bps @ 4.40%, gold -256bps @ 4,393, dxy +40bps @ 100.00 and Bitcoin -281bps @ $69,189.\n\n标普500指数下跌174个基点，收于6,477点，收盘集合竞价时段有2.5亿美元卖单。纳斯达克100指数下跌238个基点，收于23,587点。罗素2000指数下跌170个基点，收于2,293点，道琼斯指数下跌101个基点，收于45,960点。全美股票交易所总成交量为164.2亿股，低于年内日均成交量197.3亿股。VIX波动率指数上涨833个基点，收于27.44点；WTI原油上涨210个基点，收于每桶92.3美元；美国10年期国债收益率上涨6个基点，收于 $4.40\\%$ ；黄金下跌256个基点，收于4,393美元；美元指数上涨40个基点，收于100.00点；比特币下跌281个基点，收于69,189美元。\n\nStocks lower on the back of a $\\sim 5\\%$ rise in oil prices on reports that Iran rejected a 15-point ceasefire proposal from the US. Very unwind out there with Alts, AI at Risk, Software pockets higher on the day (NAVN & BRZE eps squeezes, oversold conditions, supply easing) while Semis and Memory saw outsized moves lower (sell-the-news post MU earnings + GOOGL compression news yday...crowding + factors clear issues), driving a $\\sim 3$ sigma move lower in High Beta Mo (GSPRHIMO, $-7.3\\%$ ). Most notable component to our flow picture today (and last several sessions) is the lack of Buy tickets (has been near zero)...so while we hear a lot of verbal defense of Memory, Meta, Semicap etc, there doesn't seem to be much appetite to actually add on weakness (buyers frozen given backdrop). Elsewhere, upward pressure on yields causing indigestion post another weak bond auction today (7yr tailed by 0.7bps, follows weaker 5yr yesterday and 2yr auction on Tuesday). US 10yr +8bps to $4.42\\%$ .\n\n股市下跌，因有报道称伊朗拒绝了美国提出的15点停火提议，导致油价上涨约 $5\\%$ 。市场出现大量平仓，另类投资和人工智能板块承压，而软件板块今日表现较好（NAVN和BRZE因财报挤压、超卖状况缓解及供应压力减轻而上涨），半导体和存储板块则出现大幅下跌（美光财报后获利了结，加上昨日谷歌压缩消息...拥挤交易和因素问题明显），导致高贝塔动量股出现约3个标准差的下跌（GSPRHIMO指数下跌 $7.3\\%$ ）。今日（以及最近几个交易日）资金流向中最值得注意的是缺乏买单（几乎为零）...因此，尽管我们听到很多对存储、Meta、半导体设备等的口头辩护，但似乎没有太多意愿在弱势时增持（买家在背景环境下冻结）。此外，收益率上行压力导致今日又一次疲软的债券拍卖后市场消化不良（7年期国债拍卖尾部利差扩大0.7个基点，此前周二和昨日的2年期和5年期拍卖也表现疲软）。美国10年期国债收益率上涨8个基点至 $4.42\\%$ 。\n\nOur floor was a 4 on a 1-10 scale in terms of overall activity levels. Our floor finished $-6\\%$ for sale vs a 30-day avg of $-27bps$ . Single stock activity remains muted overall (trading volumes also tracking $-13\\%$ vs $20\\mathrm{davg}$ ). ETFs/hedging continues to dominate. Asset Mgrs and HFs both finished $\\sim$ 1b net sellers, driven by overlapping supply in tech, discretionary, and comm services. CCL reports pre-mkt tmrw.\n\n从整体活跃度来看，我们交易楼层在1-10分制中处于4分水平。今日净卖出规模为 $-6\\%$ ，而30日平均值为-27个基点。个股交易整体仍显清淡（成交量较20日均值下降 $13\\%$ ）。ETF/对冲交易持续占据主导。资产管理公司和对冲基金均录得约10亿美元净卖出，主要受科技、可选消费及通信服务板块的叠加抛压驱动。嘉年华邮轮公司将于明日盘前发布财报。\n\nUS Pensions are modeled to BUY $14bn of US equities for month-end. $14bn to buy ranks in the 75th percentile amongst all buy and sell estimates in absolute dollar value over the past three years and in the 80th percentile going back to Jan 2000. CTA\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n# TMTB Morning Wrap  TMTB 早报\n\n![](images/096a17fc5572b0fcd96ef42d566229ba2ed7e47e561893593a1f4d789fc7f778.jpg)\n\nTMT BREAKOUT\n\nMAR 27, 2026 ∙ PAID\n\nListen\n\nGood morning. Futures -55bps following through on weakness yesterday. Iran war fears still top of mind as Trump pushed back his Iran deadline from 3/27 to 4/6. Reports indicate Trump could send an additional 10K troops to the Middle East. Situation continues to remain very fluid. Lots of good discussion over in TMTB Chat… Oil $+ 2 \\%$ . 10 Year up another 5bps. BTC $- 3 \\%$ .\n\n早安。期货跌 55 个基点，延续昨⽇疲弱。伊朗战争担忧仍是头等⼤事，特朗普将对伊朗的最后期限从 3/27 推迟到 4/6。报道称特朗普可能向中东增派 1 万名部队。局势仍然⾮常不稳定。TMTB 聊天⾥有许多很好的讨论……⽯油上涨$2 \\%$ 。10 年期国债收益率再涨 5 个基点。BTC 下跌 $3 \\%$ 。\n\nAsia mixed overnight: TPX $+ 0 . 1 9 \\%$ , NKY -0.43%, Hang Seng $+ 0 . 3 8 \\%$ , HSCEI $+ 0 . 7 6 \\%$ , SHCOMP $+ 0 . 6 3 \\%$ , Shenzhen $+ 1 . 2 9 \\% ,$ , Taiwan TAIEX $- 0 . 6 8 \\%$ , Korea KOSPI $- 0 . 4 \\%$\n\n亚太地区隔夜⾛势分化： $T P X + 0 . 1 9 \\%$ ，NKY -0.43%，恒⽣指数 $+ 0 . 3 8 \\%$ ，国企指数 HSCEI $+ 0 . 7 6 \\%$ ，上证综指 SHCOMP $+ 0 . 6 3 \\%$ ，深证 $+ 1 . 2 9 \\%$ ，台湾加权 TAIEX - $- 0 . 6 8 \\%$ ，韩国 KOSPI -0.4%\n\nWe’ll start with some Anthropic/OpenAI deluge then onto the usual…\n\n我们先从一些关于Anthropic/OpenAl的大量信息开始，然后进入常规内空\n\nLet’s get straight to it…\n\n我们直接切⼊正题……\n\nTMTPre-mktMovers/Shakers   \n\n<table><tr><td colspan=\"2\">Winners</td><td colspan=\"2\">Losers</td></tr><tr><td>U</td><td>13.3%</td><td>CRWD</td><td>-6.5%</td></tr><tr><td>NTES</td><td>1.9%</td><td>PANW</td><td>-5.0%</td></tr><tr><td>TER</td><td>1.4%</td><td>ZS</td><td>-4.1%</td></tr><tr><td>AMC</td><td>1.2%</td><td>OKTA</td><td>-4.0%</td></tr><tr><td>LITE</td><td>1.0%</td><td>NET</td><td>-3.6%</td></tr><tr><td>QRVO</td><td>0.8%</td><td>CART</td><td>-3.6%</td></tr><tr><td>ROKU</td><td>0.7%</td><td>COIN</td><td>-3.3%</td></tr><tr><td>NFLX</td><td>0.6%</td><td>FTNT</td><td>-3.2%</td></tr><tr><td>WYNN</td><td>0.5%</td><td>STX</td><td>-3.0%</td></tr><tr><td>PLUG</td><td>0.4%</td><td>HOOD</td><td>-2.9%</td></tr><tr><td>NIO</td><td>0.4%</td><td>WDC</td><td>-2.7%</td></tr><tr><td>DT</td><td>0.3%</td><td>S</td><td>-2.6%</td></tr><tr><td>IOT</td><td>0.3%</td><td>ON</td><td>-2.5%</td></tr><tr><td>SWKS</td><td>0.3%</td><td>RDDT</td><td>-2.5%</td></tr><tr><td>TTWO</td><td>0.3%</td><td>BE</td><td>-2.3%</td></tr><tr><td>SPOT</td><td>0.3%</td><td>WDAY</td><td>-2.3%</td></tr><tr><td>NVDA</td><td>0.3%</td><td>MNDY</td><td>-2.3%</td></tr><tr><td>PSTG</td><td>0.2%</td><td>NBIS</td><td>-2.1%</td></tr></table>\n\n<table><tr><td>Futures</td><td>%</td></tr><tr><td>SP500</td><td>-0.38%</td></tr><tr><td>Nasdaq</td><td>-0.59%</td></tr><tr><td>Russell</td><td>-0.57%</td></tr><tr><td>ARKK</td><td>-0.93%</td></tr><tr><td>FXI</td><td>0.11%</td></tr><tr><td>UST 2 year</td><td>1.6bps</td></tr><tr><td>UST 10 year</td><td>5.2bps</td></tr><tr><td>BTC</td><td>-2.28%</td></tr><tr><td>Crude</td><td>4.88%</td></tr></table>\n\n<table><tr><td>Mega-Cap</td><td>%</td></tr><tr><td>AAPL</td><td>0.0%</td></tr><tr><td>AVGO</td><td>-1.1%</td></tr><tr><td>AMZN</td><td>-0.5%</td></tr><tr\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n![](images/096a17fc5572b0fcd96ef42d566229ba2ed7e47e561893593a1f4d789fc7f778.jpg)\n\nTMT BREAKOUT\n\nMAR 27, 2026 ∙ PAID\n\nListen\n\nGood morning. Futures -55bps following through on weakness yesterday. Iran war fears still top of mind as Trump pushed back his Iran deadline from 3/27 to 4/6. Reports indicate Trump could send an additional 10K troops to the Middle East. Situation continues to remain very fluid. Lots of good discussion over in TMTB Chat… Oil $+ 2 \\%$ . 10 Year up another 5bps. BTC $- 3 \\%$ .\n\n早安。期货跌 55 个基点，延续昨⽇疲弱。伊朗战争担忧仍是头等⼤事，特朗普将对伊朗的最后期限从 3/27 推迟到 4/6。报道称特朗普可能向中东增派 1 万名部队。局势仍然⾮常不稳定。TMTB 聊天⾥有许多很好的讨论……⽯油上涨$2 \\%$ 。10 年期国债收益率再涨 5 个基点。BTC 下跌 $3 \\%$ 。\n\nAsia mixed overnight: TPX $+ 0 . 1 9 \\%$ , NKY -0.43%, Hang Seng $+ 0 . 3 8 \\%$ , HSCEI $+ 0 . 7 6 \\%$ , SHCOMP $+ 0 . 6 3 \\%$ , Shenzhen $+ 1 . 2 9 \\% ,$ , Taiwan TAIEX $- 0 . 6 8 \\%$ , Korea KOSPI $- 0 . 4 \\%$\n\n亚太地区隔夜⾛势分化： $T P X + 0 . 1 9 \\%$ ，NKY -0.43%，恒⽣指数 $+ 0 . 3 8 \\%$ ，国企指数 HSCEI $+ 0 . 7 6 \\%$ ，上证综指 SHCOMP $+ 0 . 6 3 \\%$ ，深证 $+ 1 . 2 9 \\%$ ，台湾加权 TAIEX - $- 0 . 6 8 \\%$ ，韩国 KOSPI -0.4%\n\nWe’ll start with some Anthropic/OpenAI deluge then onto the usual…\n\n我们先从一些关于Anthropic/OpenAl的大量信息开始，然后进入常规内空\n\nLet’s get straight to it…\n\n我们直接切⼊正题……\n\nTMTPre-mktMovers/Shakers",
+      "legacy_answer": "根据上下文，在TMTB Morning Wrap中，2026年3月27日美国期货下跌了55个基点（即-0.55%）。隔夜表现较好的亚洲市场包括：TPX（东京股价指数）上涨0.19%，恒生指数上涨0.38%，HSCEI（恒生中国企业指数）上涨0.76%，上证综指上涨0.63%，深证指数上涨1.29%。",
+      "aligned_answer": "根据上下文，在2026年3月27日的TMTB Morning Wrap中，美国期货下跌了55个基点（-55bps）。隔夜表现优异的亚洲市场包括：TPX（东京股价指数）上涨0.19%，恒生指数上涨0.38%，HSCEI（恒生中国企业指数）上涨0.76%，SHCOMP（上证综指）上涨0.63%，以及深证指数上涨1.29%。\n\n来源: (1) TMTB Morning Wrap - TMT Breakout260327 / 2026-03-27\n来源: (1) TMTB Morning Wrap - TMT Breakout260327 / 2026-03-27\n\n引用锚点: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md | 2026-03-27 ; documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27",
+      "answer": "根据上下文，在2026年3月27日的TMTB Morning Wrap中，美国期货下跌了55个基点（-55bps）。隔夜表现优异的亚洲市场包括：TPX（东京股价指数）上涨0.19%，恒生指数上涨0.38%，HSCEI（恒生中国企业指数）上涨0.76%，SHCOMP（上证综指）上涨0.63%，以及深证指数上涨1.29%。\n\n来源: (1) TMTB Morning Wrap - TMT Breakout260327 / 2026-03-27\n来源: (1) TMTB Morning Wrap - TMT Breakout260327 / 2026-03-27\n\n引用锚点: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md | 2026-03-27 ; documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 5,
+      "context_dates": [
+        "2026-03-27"
+      ],
+      "context_sources_topk": [
+        "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md",
+        "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+        "documents/研报/外资交易台：美国市场总结更多平仓260325.jpg-e4b415d3-23c3-42de-a30a-61b52349f511/外资交易台：美国市场总结更多平仓260325.md"
+      ],
+      "faithfulness": 1.0,
+      "context_recall": 1.0,
+      "context_precision": 0.5333333333155555,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    },
+    {
+      "id": 2,
+      "question": "TMTB Wrap 里盘前涨幅最大的5只股票是什么？跌幅最大的呢？",
+      "question_en": "What are the top 5 pre-market winners and losers in the TMTB Wrap?",
+      "semantic_intent": "doc_parse",
+      "doc_type": "tmtb_wrap",
+      "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+      "context": "TMT Pre-market Movers/Shakers: Winners: U +13.3%, NTES +1.9%, TER +1.4%, AMC +1.2%, LITE +1.0%. Losers: CRWD -6.5%, PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_fallback_hard_template"
+      ],
+      "ground_truth": "盘前涨幅前5：U +13.3%、NTES +1.9%、TER +1.4%、AMC +1.2%、LITE +1.0%。跌幅前5：CRWD -6.5%、PANW -5.0%、ZS -4.1%、OKTA -4.0%、NET -3.6%。",
+      "ground_truth_en": "Top five pre-market gainers were U +13.3%, NTES +1.9%, TER +1.4%, AMC +1.2%, and LITE +1.0%. Top five pre-market losers were CRWD -6.5%, PANW -5.0%, ZS -4.1%, OKTA -4.0%, and NET -3.6%.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 1,
+      "contexts": [],
+      "context_metadata": [],
+      "eval_context_text": "",
+      "legacy_answer": "根据提供的上下文，无法回答这个问题。上下文中没有包含关于“TMTB Wrap”的具体信息，也没有列出任何盘前交易中涨幅或跌幅最大的股票（即“winners and losers”）。\n\n如果您能提供包含相关数据的上下文，我将很乐意帮助您进行分析。",
+      "aligned_answer": "证据不足，暂不输出总结性结论。缺失字段：来源、时间锚点、关键数值。",
+      "answer": "证据不足，暂不输出总结性结论。缺失字段：来源、时间锚点、关键数值。",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": true,
+      "serialized_context_has_source": false,
+      "serialized_context_has_time": false,
+      "serialized_context_has_number": false,
+      "contexts_n": 0,
+      "context_dates": [],
+      "context_sources_topk": [],
+      "faithfulness": 0.0,
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 0.0,
+      "failure_reason_auto": "missing_time_in_serialized_context"
+    },
+    {
+      "id": 3,
+      "question": "Unity (U) 在TMTB早盘综述中的业绩表现如何？Vector增长和EBITDA利润率分别是多少？",
+      "question_en": "What were Unity's key performance metrics in the TMTB Morning Wrap? What were Vector growth and EBITDA margin?",
+      "semantic_intent": "single_stock",
+      "doc_type": "tmtb_wrap",
+      "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+      "context": "Unity (U): Vector growth +41% q/q; divesting ironSource and Supersonic; revenue $506.5M +16.4% YoY; EBITDA $123.25M +57.9% YoY at 26.2% margin. Stock up +13.3% pre-market.",
+      "ticker": "U",
+      "tests_phase_a": [
+        "A-1_single_stock_prompt",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "Unity 的 Vector 业务环比增长 +41%；收入 $506.5M，同比 +16.4%；EBITDA $123.25M，同比 +57.9%，利润率 26.2%。公司同时宣布剥离 ironSource 和 Supersonic。盘前股价涨 +13.3%。",
+      "ground_truth_en": "Unity's Vector business grew 41% sequentially. Revenue was $506.5M, up 16.4% year over year. EBITDA was $123.25M, up 57.9% year over year, with a 26.2% margin. The company also announced the divestiture of ironSource and Supersonic. The stock was up 13.3% pre-market.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 2,
+      "contexts": [
+        "# U +15%：与 Vector 的积极预告，环⽐ $+ 1 5 \\%$ ；逐步淘汰ironSource 并寻求出售 Supersonic\n\nOverall better results despite buyside already expecting Vector to grow somewhere in the teens vs. street at $10 \\%$ . The ${ 1 5 + 5 5 }$ divesture will be looked at positively by bulls as it cleans up the set up and refocuses story on AI-drive ads accel - now a 30s grower & $30 \\%$ margin biz doing $> \\$ 650 M$ EBITDA this year trading at 13-14x vs RDDT at $1 5 \\times$ and APP at $2 0 \\times$ .\n\n整体结果更好，尽管买⽅已预计 Vector 将以介于⼗⼏个百分点的速度增⻓，⽽街坊预期为 $10 \\%$ 。IS 与 SS 的剥离将被多头视为利好，因为这理清了布局并将故事重新聚焦在由 AI 推动的⼴告加速上⸺现在这是⼀个 $30 \\%$ 增⻓且 $30 \\%$ 利润的业务，今年 EBITDA 超过 $\\$ 650 M$ ，估值为 13-14 倍，低于 RDDT 的 15 倍和 APP 的 20 倍。\n\nRuntime data integration, 28-day ROAS, and commerce remain the next catalysts.\n\n运⾏时数据集成、28 天 ROAS 和电商仍是下⼀个催化剂。\n\nBears will counter saying U’s position in ads is dependent on creation layer and new wave of AI native dev tools beginning to enable “engine-light” workflows especially for lightweight mobile games, allowing them to bypass U’s ecosystem.\n\n空头会反驳说，U 在⼴告领域的地位依赖于创作层，⽽新⼀波以 AI 为原⽣的开发⼯具正开始⽀持“引擎轻量”⼯作流，尤其针对轻量级移动游戏，使它们能够绕过 U 的⽣态系统。\n\nWe tend to side with the bulls and in a different market environment, would say overall set up sounds decent…\n\n我们倾向于⽀持多头，并且在不同的市场环境下，会认为整体布局听起来还算不错……",
+        "# U +15%：与 Vector 的积极预告，环⽐ $+ 1 5 \\%$ ；逐步淘汰ironSource 并寻求出售 Supersonic\n\nOverall better results despite buyside already expecting Vector to grow somewhere in the teens vs. street at $10 \\%$ . The ${ 1 5 + 5 5 }$ divesture will be looked at positively by bulls as it cleans up the set up and refocuses story on AI-drive ads accel - now a 30s grower & $30 \\%$ margin biz doing $> \\$ 650 M$ EBITDA this year trading at 13-14x vs RDDT at $1 5 \\times$ and APP at $2 0 \\times$ .\n\n整体结果更好，尽管买⽅已预计 Vector 将以介于⼗⼏个百分点的速度增⻓，⽽街坊预期为 $10 \\%$ 。IS 与 SS 的剥离将被多头视为利好，因为这理清了布局并将故事重新聚焦在由 AI 推动的⼴告加速上⸺现在这是⼀个 $30 \\%$ 增⻓且 $30 \\%$ 利润的业务，今年 EBITDA 超过 $\\$ 650 M$ ，估值为 13-14 倍，低于 RDDT 的 15 倍和 APP 的 20 倍。\n\nRuntime data integration, 28-day ROAS, and commerce remain the next catalysts.\n\n运⾏时数据集成、28 天 ROAS 和电商仍是下⼀个催化剂。\n\nBears will counter saying U’s position in ads is dependent on creation layer and new wave of AI native dev tools beginning to enable “engine-light” workflows especially for lightweight mobile games, allowing them to bypass U’s ecosystem.\n\n空头会反驳说，U 在⼴告领域的地位依赖于创作层，⽽新⼀波以 AI 为原⽣的开发⼯具正开始⽀持“引擎轻量”⼯作流，尤其针对轻量级移动游戏，使它们能够绕过 U 的⽣态系统。\n\nWe tend to side with the bulls and in a different market environment, would say overall set up sounds decent…\n\n我们倾向于⽀持多头，并且在不同的市场环境下，会认为整体布局听起来还算不错……",
+        "Overall better results despite buyside already expecting Vector to grow somewhere in the teens vs. street at $10 \\%$ . The ${ 1 5 + 5 5 }$ divesture will be looked at positively by bulls as it cleans up the set up and refocuses story on AI-drive ads accel - now a 30s grower & $30 \\%$ margin biz doing $> \\$ 650 M$ EBITDA this year trading at 13-14x vs RDDT at $1 5 \\times$ and APP at $2 0 \\times$ .\n\n整体结果更好，尽管买⽅已预计 Vector 将以介于⼗⼏个百分点的速度增⻓，⽽街坊预期为 $10 \\%$ 。IS 与 SS 的剥离将被多头视为利好，因为这理清了布局并将故事重新聚焦在由 AI 推动的⼴告加速上⸺现在这是⼀个 $30 \\%$ 增⻓且 $30 \\%$ 利润的业务，今年 EBITDA 超过 $\\$ 650 M$ ，估值为 13-14 倍，低于 RDDT 的 15 倍和 APP 的 20 倍。\n\nRuntime data integration, 28-day ROAS, and commerce remain the next catalysts.\n\n运⾏时数据集成、28 天 ROAS 和电商仍是下⼀个催化剂。\n\nBears will counter saying U’s position in ads is dependent on creation layer and new wave of AI native dev tools beginning to enable “engine-light” workflows especially for lightweight mobile games, allowing them to bypass U’s ecosystem.\n\n空头会反驳说，U 在⼴告领域的地位依赖于创作层，⽽新⼀波以 AI 为原⽣的开发⼯具正开始⽀持“引擎轻量”⼯作流，尤其针对轻量级移动游戏，使它们能够绕过 U 的⽣态系统。\n\nWe tend to side with the bulls and in a different market environment, would say overall set up sounds decent…\n\n我们倾向于⽀持多头，并且在不同的市场环境下，会认为整体布局听起来还算不错……",
+        "# Equities\n\nAmericas\n\nSemiconductors\n\n12-month rating\n\nBuy\n\n12m price target\n\nUS$245.00\n\nPrice (27 Feb 2026)\n\nUS$177.19\n\nRIC: NVDA.O BBG: NVDA US\n\nTrading data and key metrics   \n\n<table><tr><td>52-wk range</td><td>US$207.04-94.31</td></tr><tr><td>Market cap.</td><td>US$4,307b</td></tr><tr><td>Shares o/s</td><td>24,305m (COM)</td></tr><tr><td>Free float</td><td>96%</td></tr><tr><td>Avg. daily volume (&#x27;000)</td><td>171,755</td></tr><tr><td>Avg. daily value (m)</td><td>US$31,693.4</td></tr><tr><td>Common s/h equity (01/27E)</td><td>US$278b</td></tr><tr><td>P/BV (01/27E)</td><td>15.1x</td></tr><tr><td>Net debt to EBITDA (01/27E)</td><td>NM</td></tr></table>\n\nEPS (UBS, diluted) (USD)",
+        "(net) (US$)</td><td>0.02</td><td>0.03</td><td>0.04</td><td>0.05</td><td>0.06</td><td>0.07</td><td>0.08</td><td>0.10</td></tr><tr><td>Net (debt) / cash</td><td>16,275</td><td>34,747</td><td>54,088</td><td>133,009</td><td>299,982</td><td>497,251</td><td>658,655</td><td>730,711</td></tr><tr><td>Profitability/valuation</td><td>01/24</td><td>01/25</td><td>01/26</td><td>01/27E</td><td>01/28E</td><td>01/29E</td><td>01/30E</td><td>01/31E</td></tr><tr><td>EBIT (UBS) margin %</td><td>61.0</td><td>66.5</td><td>63.6</td><td>66.6</td><td>67.2</td><td>67.8</td><td>65.5</td><td>62.7</td></tr><tr><td>ROIC (EBIT)%</td><td>282.6</td><td>432.2</td><td>335.2</td><td>335.0</td><td>330.3</td><td>323.0</td><td>267.7</td><td>240.4</td></tr><tr><td>EV/EBITDA (UBS core) x</td><td>24.9</td><td>31.4</td><td>27.1</td><td>16.1</td><td>11.4</td><td>9.7</td><td>11.1</td><td>13.2</td></tr><tr><td>P/E (UBS, diluted)",
+        "<table><tr><td>Valuation (x)</td><td>01/24</td><td>01/25</td><td>01/26</td></tr><tr><td>P/E (local GAAP, diluted)</td><td>33.3</td><td>38.9</td><td>32.2</td></tr><tr><td>P/E (UBS, diluted)</td><td>30.7</td><td>38.2</td><td>33.1</td></tr><tr><td>P/CEPS</td><td>29.0</td><td>36.9</td><td>32.1</td></tr><tr><td>Equity FCF (UBS) yield %</td><td>2.8</td><td>2.2</td><td>2.5</td></tr><tr><td>Dividend yield (net) %</td><td>0.0</td><td>0.0</td><td>0.0</td></tr><tr><td>P/BV</td><td>22.8</td><td>35.3</td><td>24.4</td></tr><tr><td>EV/revenues (core)</td><td>NM</td><td>NM</td><td>NM</td></tr><tr><td>EV/EBITDA (UBS core)</td><td>24.9</td><td>31.4</td><td>27.1</td></tr><tr><td>EV/EBIT (core)</td><td>25.9</td><td>32.1</td><td>27.6</td></tr><tr><td>EV/OpFCF (core)</td><td>25.6</td><td>32.6</td><td>28.3</td></tr><tr><td>EV/op",
+        "# Details:\n\nRevenue came in at a $\\$ 506.5M$ midpoint, $+ 1 6 . 4 \\%$ y/y (last $9 + 1 0 . 1 \\%$ y/y) vs Street $492.0M, $+ 1 3 . 1 \\%$ , with Grow at $\\$ 3520$ , $+ 2 3 . 7 \\%$ y/y vs Street $\\$ 337.6 M$ , $+ 1 8 . 7 \\%$ , and Create at $\\$ 155M$ , $+ 3 . 1 \\%$ y/y vs Street $152.1M, $+ 1 . 1 \\%$ .\n\n营收中点为 5.065 亿美元，同⽐增⻓ $1 6 . 4 \\%$ （上⼀季度同⽐增⻓ $1 0 . 1 \\%$ ），对⽐华尔街预期 4.920 亿美元、 $+ 1 3 . 1 \\%$ ；其中 Grow 为 3.52 亿美元，同⽐增⻓$23 . 7 \\%$ ，对⽐华尔街预期 3.376 亿美元、 $+ 1 8 . 7 \\%$ ；Create 为 1.55 亿美元，同⽐增⻓ $3 . 1 \\%$ ，对⽐华尔街预期 1.521 亿美元、 $+ 1 . 1 \\%$ 。\n\nAdj. EBITDA was $\\$ 1232.5M$ at the midpoint, $+ 5 7 . 9 \\%$ y/y vs Street $\\$ 120.6 M$ , with margin at $2 6 . 2 \\%$ vs Street $2 2 . 5 \\%$ .\n\n经调整 EBITDA 在中点为 1.325 亿美元，同⽐增⻓ $5 7 . 9 \\%$ ，对⽐华尔街预期1.106 亿美元，利润率为 $2 6 . 2 \\%$ ，对⽐华尔街 $2 2 . 5 \\%$ 。\n\nGrowth ex ironSource/Supersonic accelerated to $+4 8 \\%$ y/y from $+2 5 \\%$ in 4Q25, while U also announced it will shut ironSource ads on April 30 and divest Supersonic, both of which should improve reported growth quality and reduce noise in the model.\n\n剔除 ironSource/Supersonic 后的增⻓从 2025 财年第四季度的同⽐ $+2 5 \\%$ 加速⾄ $+48 \\%$ ，同时 U 还宣布将于 4 ⽉ 30 ⽇停⽌ ironSource ⼴告并剥离Supersonic，这两项举措应能提升已报告增⻓的质量并减少模型中的噪⾳。",
+        "# Details:\n\nRevenue came in at a $\\$ 506.5M$ midpoint, $+ 1 6 . 4 \\%$ y/y (last $9 + 1 0 . 1 \\%$ y/y) vs Street $492.0M, $+ 1 3 . 1 \\%$ , with Grow at $\\$ 3520$ , $+ 2 3 . 7 \\%$ y/y vs Street $\\$ 337.6 M$ , $+ 1 8 . 7 \\%$ , and Create at $\\$ 155M$ , $+ 3 . 1 \\%$ y/y vs Street $152.1M, $+ 1 . 1 \\%$ .\n\n营收中点为 5.065 亿美元，同⽐增⻓ $1 6 . 4 \\%$ （上⼀季度同⽐增⻓ $1 0 . 1 \\%$ ），对⽐华尔街预期 4.920 亿美元、 $+ 1 3 . 1 \\%$ ；其中 Grow 为 3.52 亿美元，同⽐增⻓$23 . 7 \\%$ ，对⽐华尔街预期 3.376 亿美元、 $+ 1 8 . 7 \\%$ ；Create 为 1.55 亿美元，同⽐增⻓ $3 . 1 \\%$ ，对⽐华尔街预期 1.521 亿美元、 $+ 1 . 1 \\%$ 。\n\nAdj. EBITDA was $\\$ 1232.5M$ at the midpoint, $+ 5 7 . 9 \\%$ y/y vs Street $\\$ 120.6 M$ , with margin at $2 6 . 2 \\%$ vs Street $2 2 . 5 \\%$ .\n\n经调整 EBITDA 在中点为 1.325 亿美元，同⽐增⻓ $5 7 . 9 \\%$ ，对⽐华尔街预期1.106 亿美元，利润率为 $2 6 . 2 \\%$ ，对⽐华尔街 $2 2 . 5 \\%$ 。\n\nGrowth ex ironSource/Supersonic accelerated to $+4 8 \\%$ y/y from $+2 5 \\%$ in 4Q25, while U also announced it will shut ironSource ads on April 30 and divest Supersonic, both of which should improve reported growth quality and reduce noise in the model.\n\n剔除 ironSource/Supersonic 后的增⻓从 2025 财年第四季度的同⽐ $+2 5 \\%$ 加速⾄ $+48 \\%$ ，同时 U 还宣布将于 4 ⽉ 30 ⽇停⽌ ironSource ⼴告并剥离Supersonic，这两项举措应能提升已报告增⻓的质量并减少模型中的噪⾳。",
+        "Revenue came in at a $\\$ 506.5M$ midpoint, $+ 1 6 . 4 \\%$ y/y (last $9 + 1 0 . 1 \\%$ y/y) vs Street $492.0M, $+ 1 3 . 1 \\%$ , with Grow at $\\$ 3520$ , $+ 2 3 . 7 \\%$ y/y vs Street $\\$ 337.6 M$ , $+ 1 8 . 7 \\%$ , and Create at $\\$ 155M$ , $+ 3 . 1 \\%$ y/y vs Street $152.1M, $+ 1 . 1 \\%$ .\n\n营收中点为 5.065 亿美元，同⽐增⻓ $1 6 . 4 \\%$ （上⼀季度同⽐增⻓ $1 0 . 1 \\%$ ），对⽐华尔街预期 4.920 亿美元、 $+ 1 3 . 1 \\%$ ；其中 Grow 为 3.52 亿美元，同⽐增⻓$23 . 7 \\%$ ，对⽐华尔街预期 3.376 亿美元、 $+ 1 8 . 7 \\%$ ；Create 为 1.55 亿美元，同⽐增⻓ $3 . 1 \\%$ ，对⽐华尔街预期 1.521 亿美元、 $+ 1 . 1 \\%$ 。\n\nAdj. EBITDA was $\\$ 1232.5M$ at the midpoint, $+ 5 7 . 9 \\%$ y/y vs Street $\\$ 120.6 M$ , with margin at $2 6 . 2 \\%$ vs Street $2 2 . 5 \\%$ .\n\n经调整 EBITDA 在中点为 1.325 亿美元，同⽐增⻓ $5 7 . 9 \\%$ ，对⽐华尔街预期1.106 亿美元，利润率为 $2 6 . 2 \\%$ ，对⽐华尔街 $2 2 . 5 \\%$ 。\n\nGrowth ex ironSource/Supersonic accelerated to $+4 8 \\%$ y/y from $+2 5 \\%$ in 4Q25, while U also announced it will shut ironSource ads on April 30 and divest Supersonic, both of which should improve reported growth quality and reduce noise in the model.\n\n剔除 ironSource/Supersonic 后的增⻓从 2025 财年第四季度的同⽐ $+2 5 \\%$ 加速⾄ $+48 \\%$ ，同时 U 还宣布将于 4 ⽉ 30 ⽇停⽌ ironSource ⼴告并剥离Supersonic，这两项举措应能提升已报告增⻓的质量并减少模型中的噪⾳。"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "db85fe3aeca9b78727f7fb5fa1aba937445ef4ea301be5dfb2c9cf9bfc5d594c",
+          "section_path": "# U +15%：与 Vector 的积极预告，环⽐ $+ 1 5 \\%$ ；逐步淘汰ironSource 并寻求出售 Supersonic",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "U",
+            "AI",
+            "M",
+            "RDDT",
+            "APP",
+            "IS",
+            "SS",
+            "ROAS"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01945709068776628,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01945709068776628,
+          "score_after_scope_quality": 0.01945709068776628,
+          "decay_factor": 0.2828079401290363,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "db85fe3aeca9b78727f7fb5fa1aba937445ef4ea301be5dfb2c9cf9bfc5d594c",
+          "section_path": "# U +15%：与 Vector 的积极预告，环⽐ $+ 1 5 \\%$ ；逐步淘汰ironSource 并寻求出售 Supersonic",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "U",
+            "AI",
+            "M",
+            "RDDT",
+            "APP",
+            "IS",
+            "SS",
+            "ROAS"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "3ebe7440f9e7bf9ea7e0c4b2f290cefb87d38702d44c7e48d52ccfff7f82188d",
+          "section_path": "# U +15%：与 Vector 的积极预告，环⽐ $+ 1 5 \\%$ ；逐步淘汰ironSource 并寻求出售 Supersonic",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "AI",
+            "M",
+            "RDDT",
+            "APP",
+            "IS",
+            "SS",
+            "ROAS",
+            "U"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "db85fe3aeca9b78727f7fb5fa1aba937445ef4ea301be5dfb2c9cf9bfc5d594c",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.017914630374265387,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017914630374265387,
+          "score_after_scope_quality": 0.017914630374265387,
+          "decay_factor": 0.2828079401290363,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md",
+          "file_name": "UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md",
+          "source_label": "研报",
+          "retrieval_source": "fts5",
+          "fts5_eid": "CONCEPT_EBITDA",
+          "fts5_rank": 1,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.01828023507578101,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01828023507578101,
+          "score_after_scope_quality": 0.01828023507578101,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md",
+          "file_name": "UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md",
+          "source_label": "研报",
+          "retrieval_source": "fts5",
+          "fts5_eid": "CONCEPT_EBITDA",
+          "fts5_rank": 1,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.018015824710894704,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.018015824710894704,
+          "score_after_scope_quality": 0.018015824710894704,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md",
+          "file_name": "UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md",
+          "source_label": "研报",
+          "retrieval_source": "fts5",
+          "fts5_eid": "CONCEPT_EV_EBITDA",
+          "fts5_rank": 2,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.01775980832584606,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.01775980832584606,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01775980832584606,
+          "score_after_scope_quality": 0.01775980832584606,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "f80b506b4ee0de1e6ce0478c21c0b291e252dd2dd394565011d7c61b8364c12c",
+          "section_path": "# Details:",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "M",
+            "U"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017511792452830188,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.018912735849056606,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.018912735849056606,
+          "score_after_scope_quality": 0.018912735849056606,
+          "decay_factor": 0.2828079401290363,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "f80b506b4ee0de1e6ce0478c21c0b291e252dd2dd394565011d7c61b8364c12c",
+          "section_path": "# Details:",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "M",
+            "U"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_role": "parent",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "a8b2d4788e7d4d736eb3efc66f0ae88a9db5dfcf38498265e5c85a54e7b4f7d3",
+          "section_path": "# Details:",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "M",
+            "U"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "f80b506b4ee0de1e6ce0478c21c0b291e252dd2dd394565011d7c61b8364c12c",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01775980832584606,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.01740461215932914,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01740461215932914,
+          "score_after_scope_quality": 0.01740461215932914,
+          "decay_factor": 0.2828079401290363,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": false
+        }
+      ],
+      "eval_context_text": "[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n# U +15%：与 Vector 的积极预告，环⽐ $+ 1 5 \\%$ ；逐步淘汰ironSource 并寻求出售 Supersonic\n\nOverall better results despite buyside already expecting Vector to grow somewhere in the teens vs. street at $10 \\%$ . The ${ 1 5 + 5 5 }$ divesture will be looked at positively by bulls as it cleans up the set up and refocuses story on AI-drive ads accel - now a 30s grower & $30 \\%$ margin biz doing $> \\$ 650 M$ EBITDA this year trading at 13-14x vs RDDT at $1 5 \\times$ and APP at $2 0 \\times$ .\n\n整体结果更好，尽管买⽅已预计 Vector 将以介于⼗⼏个百分点的速度增⻓，⽽街坊预期为 $10 \\%$ 。IS 与 SS 的剥离将被多头视为利好，因为这理清了布局并将故事重新聚焦在由 AI 推动的⼴告加速上⸺现在这是⼀个 $30 \\%$ 增⻓且 $30 \\%$ 利润的业务，今年 EBITDA 超过 $\\$ 650 M$ ，估值为 13-14 倍，低于 RDDT 的 15 倍和 APP 的 20 倍。\n\nRuntime data integration, 28-day ROAS, and commerce remain the next catalysts.\n\n运⾏时数据集成、28 天 ROAS 和电商仍是下⼀个催化剂。\n\nBears will counter saying U’s position in ads is dependent on creation layer and new wave of AI native dev tools beginning to enable “engine-light” workflows especially for lightweight mobile games, allowing them to bypass U’s ecosystem.\n\n空头会反驳说，U 在⼴告领域的地位依赖于创作层，⽽新⼀波以 AI 为原⽣的开发⼯具正开始⽀持“引擎轻量”⼯作流，尤其针对轻量级移动游戏，使它们能够绕过 U 的⽣态系统。\n\nWe tend to side with the bulls and in a different market environment, would say overall set up sounds decent…\n\n我们倾向于⽀持多头，并且在不同的市场环境下，会认为整体布局听起来还算不错……\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n# U +15%：与 Vector 的积极预告，环⽐ $+ 1 5 \\%$ ；逐步淘汰ironSource 并寻求出售 Supersonic\n\nOverall better results despite buyside already expecting Vector to grow somewhere in the teens vs. street at $10 \\%$ . The ${ 1 5 + 5 5 }$ divesture will be looked at positively by bulls as it cleans up the set up and refocuses story on AI-drive ads accel - now a 30s grower & $30 \\%$ margin biz doing $> \\$ 650 M$ EBITDA this year trading at 13-14x vs RDDT at $1 5 \\times$ and APP at $2 0 \\times$ .\n\n整体结果更好，尽管买⽅已预计 Vector 将以介于⼗⼏个百分点的速度增⻓，⽽街坊预期为 $10 \\%$ 。IS 与 SS 的剥离将被多头视为利好，因为这理清了布局并将故事重新聚焦在由 AI 推动的⼴告加速上⸺现在这是⼀个 $30 \\%$ 增⻓且 $30 \\%$ 利润的业务，今年 EBITDA 超过 $\\$ 650 M$ ，估值为 13-14 倍，低于 RDDT 的 15 倍和 APP 的 20 倍。\n\nRuntime data integration, 28-day ROAS, and commerce remain the next catalysts.\n\n运⾏时数据集成、28 天 ROAS 和电商仍是下⼀个催化剂。\n\nBears will counter saying U’s position in ads is dependent on creation layer and new wave of AI native dev tools beginning to enable “engine-light” workflows especially for lightweight mobile games, allowing them to bypass U’s ecosystem.\n\n空头会反驳说，U 在⼴告领域的地位依赖于创作层，⽽新⼀波以 AI 为原⽣的开发⼯具正开始⽀持“引擎轻量”⼯作流，尤其针对轻量级移动游戏，使它们能够绕过 U 的⽣态系统。\n\nWe tend to side with the bulls and in a different market environment, would say overall set up sounds decent…\n\n我们倾向于⽀持多头，并且在不同的市场环境下，会认为整体布局听起来还算不错……\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\nOverall better results despite buyside already expecting Vector to grow somewhere in the teens vs. street at $10 \\%$ . The ${ 1 5 + 5 5 }$ divesture will be looked at positively by bulls as it cleans up the set up and refocuses story on AI-drive ads accel - now a 30s grower & $30 \\%$ margin biz doing $> \\$ 650 M$ EBITDA this year trading at 13-14x vs RDDT at $1 5 \\times$ and APP at $2 0 \\times$ .\n\n整体结果更好，尽管买⽅已预计 Vector 将以介于⼗⼏个百分点的速度增⻓，⽽街坊预期为 $10 \\%$ 。IS 与 SS 的剥离将被多头视为利好，因为这理清了布局并将故事重新聚焦在由 AI 推动的⼴告加速上⸺现在这是⼀个 $30 \\%$ 增⻓且 $30 \\%$ 利润的业务，今年 EBITDA 超过 $\\$ 650 M$ ，估值为 13-14 倍，低于 RDDT 的 15 倍和 APP 的 20 倍。\n\nRuntime data integration, 28-day ROAS, and commerce remain the next catalysts.\n\n运⾏时数据集成、28 天 ROAS 和电商仍是下⼀个催化剂。\n\nBears will counter saying U’s position in ads is dependent on creation layer and new wave of AI native dev tools beginning to enable “engine-light” workflows especially for lightweight mobile games, allowing them to bypass U’s ecosystem.\n\n空头会反驳说，U 在⼴告领域的地位依赖于创作层，⽽新⼀波以 AI 为原⽣的开发⼯具正开始⽀持“引擎轻量”⼯作流，尤其针对轻量级移动游戏，使它们能够绕过 U 的⽣态系统。\n\nWe tend to side with the bulls and in a different market environment, would say overall set up sounds decent…\n\n我们倾向于⽀持多头，并且在不同的市场环境下，会认为整体布局听起来还算不错……\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\n# Equities\n\nAmericas\n\nSemiconductors\n\n12-month rating\n\nBuy\n\n12m price target\n\nUS$245.00\n\nPrice (27 Feb 2026)\n\nUS$177.19\n\nRIC: NVDA.O BBG: NVDA US\n\nTrading data and key metrics   \n\n<table><tr><td>52-wk range</td><td>US$207.04-94.31</td></tr><tr><td>Market cap.</td><td>US$4,307b</td></tr><tr><td>Shares o/s</td><td>24,305m (COM)</td></tr><tr><td>Free float</td><td>96%</td></tr><tr><td>Avg. daily volume (&#x27;000)</td><td>171,755</td></tr><tr><td>Avg. daily value (m)</td><td>US$31,693.4</td></tr><tr><td>Common s/h equity (01/27E)</td><td>US$278b</td></tr><tr><td>P/BV (01/27E)</td><td>15.1x</td></tr><tr><td>Net debt to EBITDA (01/27E)</td><td>NM</td></tr></table>\n\nEPS (UBS, diluted) (USD)\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\n(net) (US$)</td><td>0.02</td><td>0.03</td><td>0.04</td><td>0.05</td><td>0.06</td><td>0.07</td><td>0.08</td><td>0.10</td></tr><tr><td>Net (debt) / cash</td><td>16,275</td><td>34,747</td><td>54,088</td><td>133,009</td><td>299,982</td><td>497,251</td><td>658,655</td><td>730,711</td></tr><tr><td>Profitability/valuation</td><td>01/24</td><td>01/25</td><td>01/26</td><td>01/27E</td><td>01/28E</td><td>01/29E</td><td>01/30E</td><td>01/31E</td></tr><tr><td>EBIT (UBS) margin %</td><td>61.0</td><td>66.5</td><td>63.6</td><td>66.6</td><td>67.2</td><td>67.8</td><td>65.5</td><td>62.7</td></tr><tr><td>ROIC (EBIT)%</td><td>282.6</td><td>432.2</td><td>335.2</td><td>335.0</td><td>330.3</td><td>323.0</td><td>267.7</td><td>240.4</td></tr><tr><td>EV/EBITDA (UBS core) x</td><td>24.9</td><td>31.4</td><td>27.1</td><td>16.1</td><td>11.4</td><td>9.7</td><td>11.1</td><td>13.2</td></tr><tr><td>P/E (UBS, diluted)\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\n<table><tr><td>Valuation (x)</td><td>01/24</td><td>01/25</td><td>01/26</td></tr><tr><td>P/E (local GAAP, diluted)</td><td>33.3</td><td>38.9</td><td>32.2</td></tr><tr><td>P/E (UBS, diluted)</td><td>30.7</td><td>38.2</td><td>33.1</td></tr><tr><td>P/CEPS</td><td>29.0</td><td>36.9</td><td>32.1</td></tr><tr><td>Equity FCF (UBS) yield %</td><td>2.8</td><td>2.2</td><td>2.5</td></tr><tr><td>Dividend yield (net) %</td><td>0.0</td><td>0.0</td><td>0.0</td></tr><tr><td>P/BV</td><td>22.8</td><td>35.3</td><td>24.4</td></tr><tr><td>EV/revenues (core)</td><td>NM</td><td>NM</td><td>NM</td></tr><tr><td>EV/EBITDA (UBS core)</td><td>24.9</td><td>31.4</td><td>27.1</td></tr><tr><td>EV/EBIT (core)</td><td>25.9</td><td>32.1</td><td>27.6</td></tr><tr><td>EV/OpFCF (core)</td><td>25.6</td><td>32.6</td><td>28.3</td></tr><tr><td>EV/op\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n# Details:\n\nRevenue came in at a $\\$ 506.5M$ midpoint, $+ 1 6 . 4 \\%$ y/y (last $9 + 1 0 . 1 \\%$ y/y) vs Street $492.0M, $+ 1 3 . 1 \\%$ , with Grow at $\\$ 3520$ , $+ 2 3 . 7 \\%$ y/y vs Street $\\$ 337.6 M$ , $+ 1 8 . 7 \\%$ , and Create at $\\$ 155M$ , $+ 3 . 1 \\%$ y/y vs Street $152.1M, $+ 1 . 1 \\%$ .\n\n营收中点为 5.065 亿美元，同⽐增⻓ $1 6 . 4 \\%$ （上⼀季度同⽐增⻓ $1 0 . 1 \\%$ ），对⽐华尔街预期 4.920 亿美元、 $+ 1 3 . 1 \\%$ ；其中 Grow 为 3.52 亿美元，同⽐增⻓$23 . 7 \\%$ ，对⽐华尔街预期 3.376 亿美元、 $+ 1 8 . 7 \\%$ ；Create 为 1.55 亿美元，同⽐增⻓ $3 . 1 \\%$ ，对⽐华尔街预期 1.521 亿美元、 $+ 1 . 1 \\%$ 。\n\nAdj. EBITDA was $\\$ 1232.5M$ at the midpoint, $+ 5 7 . 9 \\%$ y/y vs Street $\\$ 120.6 M$ , with margin at $2 6 . 2 \\%$ vs Street $2 2 . 5 \\%$ .\n\n经调整 EBITDA 在中点为 1.325 亿美元，同⽐增⻓ $5 7 . 9 \\%$ ，对⽐华尔街预期1.106 亿美元，利润率为 $2 6 . 2 \\%$ ，对⽐华尔街 $2 2 . 5 \\%$ 。\n\nGrowth ex ironSource/Supersonic accelerated to $+4 8 \\%$ y/y from $+2 5 \\%$ in 4Q25, while U also announced it will shut ironSource ads on April 30 and divest Supersonic, both of which should improve reported growth quality and reduce noise in the model.\n\n剔除 ironSource/Supersonic 后的增⻓从 2025 财年第四季度的同⽐ $+2 5 \\%$ 加速⾄ $+48 \\%$ ，同时 U 还宣布将于 4 ⽉ 30 ⽇停⽌ ironSource ⼴告并剥离Supersonic，这两项举措应能提升已报告增⻓的质量并减少模型中的噪⾳。\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n# Details:\n\nRevenue came in at a $\\$ 506.5M$ midpoint, $+ 1 6 . 4 \\%$ y/y (last $9 + 1 0 . 1 \\%$ y/y) vs Street $492.0M, $+ 1 3 . 1 \\%$ , with Grow at $\\$ 3520$ , $+ 2 3 . 7 \\%$ y/y vs Street $\\$ 337.6 M$ , $+ 1 8 . 7 \\%$ , and Create at $\\$ 155M$ , $+ 3 . 1 \\%$ y/y vs Street $152.1M, $+ 1 . 1 \\%$ .\n\n营收中点为 5.065 亿美元，同⽐增⻓ $1 6 . 4 \\%$ （上⼀季度同⽐增⻓ $1 0 . 1 \\%$ ），对⽐华尔街预期 4.920 亿美元、 $+ 1 3 . 1 \\%$ ；其中 Grow 为 3.52 亿美元，同⽐增⻓$23 . 7 \\%$ ，对⽐华尔街预期 3.376 亿美元、 $+ 1 8 . 7 \\%$ ；Create 为 1.55 亿美元，同⽐增⻓ $3 . 1 \\%$ ，对⽐华尔街预期 1.521 亿美元、 $+ 1 . 1 \\%$ 。\n\nAdj. EBITDA was $\\$ 1232.5M$ at the midpoint, $+ 5 7 . 9 \\%$ y/y vs Street $\\$ 120.6 M$ , with margin at $2 6 . 2 \\%$ vs Street $2 2 . 5 \\%$ .\n\n经调整 EBITDA 在中点为 1.325 亿美元，同⽐增⻓ $5 7 . 9 \\%$ ，对⽐华尔街预期1.106 亿美元，利润率为 $2 6 . 2 \\%$ ，对⽐华尔街 $2 2 . 5 \\%$ 。\n\nGrowth ex ironSource/Supersonic accelerated to $+4 8 \\%$ y/y from $+2 5 \\%$ in 4Q25, while U also announced it will shut ironSource ads on April 30 and divest Supersonic, both of which should improve reported growth quality and reduce noise in the model.\n\n剔除 ironSource/Supersonic 后的增⻓从 2025 财年第四季度的同⽐ $+2 5 \\%$ 加速⾄ $+48 \\%$ ，同时 U 还宣布将于 4 ⽉ 30 ⽇停⽌ ironSource ⼴告并剥离Supersonic，这两项举措应能提升已报告增⻓的质量并减少模型中的噪⾳。\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\nRevenue came in at a $\\$ 506.5M$ midpoint, $+ 1 6 . 4 \\%$ y/y (last $9 + 1 0 . 1 \\%$ y/y) vs Street $492.0M, $+ 1 3 . 1 \\%$ , with Grow at $\\$ 3520$ , $+ 2 3 . 7 \\%$ y/y vs Street $\\$ 337.6 M$ , $+ 1 8 . 7 \\%$ , and Create at $\\$ 155M$ , $+ 3 . 1 \\%$ y/y vs Street $152.1M, $+ 1 . 1 \\%$ .\n\n营收中点为 5.065 亿美元，同⽐增⻓ $1 6 . 4 \\%$ （上⼀季度同⽐增⻓ $1 0 . 1 \\%$ ），对⽐华尔街预期 4.920 亿美元、 $+ 1 3 . 1 \\%$ ；其中 Grow 为 3.52 亿美元，同⽐增⻓$23 . 7 \\%$ ，对⽐华尔街预期 3.376 亿美元、 $+ 1 8 . 7 \\%$ ；Create 为 1.55 亿美元，同⽐增⻓ $3 . 1 \\%$ ，对⽐华尔街预期 1.521 亿美元、 $+ 1 . 1 \\%$ 。\n\nAdj. EBITDA was $\\$ 1232.5M$ at the midpoint, $+ 5 7 . 9 \\%$ y/y vs Street $\\$ 120.6 M$ , with margin at $2 6 . 2 \\%$ vs Street $2 2 . 5 \\%$ .\n\n经调整 EBITDA 在中点为 1.325 亿美元，同⽐增⻓ $5 7 . 9 \\%$ ，对⽐华尔街预期1.106 亿美元，利润率为 $2 6 . 2 \\%$ ，对⽐华尔街 $2 2 . 5 \\%$ 。\n\nGrowth ex ironSource/Supersonic accelerated to $+4 8 \\%$ y/y from $+2 5 \\%$ in 4Q25, while U also announced it will shut ironSource ads on April 30 and divest Supersonic, both of which should improve reported growth quality and reduce noise in the model.\n\n剔除 ironSource/Supersonic 后的增⻓从 2025 财年第四季度的同⽐ $+2 5 \\%$ 加速⾄ $+48 \\%$ ，同时 U 还宣布将于 4 ⽉ 30 ⽇停⽌ ironSource ⼴告并剥离Supersonic，这两项举措应能提升已报告增⻓的质量并减少模型中的噪⾳。",
+      "legacy_answer": "根据提供的上下文，可以回答关于Unity的关键业绩指标，但关于Vector增长的具体数值和EBITDA利润率的信息不完整。\n\n**Unity的关键业绩指标：**\n- **营收**：中点约为5.065亿美元，同比增长16.4%，高于华尔街预期的4.92亿美元（同比增长13.1%）。\n- **调整后EBITDA**：中点约为1.325亿美元，同比增长57.9%，高于华尔街预期的1.106亿美元；利润率为26.2%，高于华尔街预期的22.5%。\n- **分部业绩**：\n    - **Grow业务**：营收3.52亿美元，同比增长23.7%，高于华尔街预期的3.376亿美元（同比增长18.7%）。\n    - **Create业务**：营收1.55亿美元，同比增长3.1%，高于华尔街预期的1.521亿美元（同比增长1.1%）。\n- **剔除ironSource/Supersonic后的增长**：同比增长加速至48%（上一季度为25%）。\n\n**关于Vector增长和EBITDA利润率：**\n上下文提到Vector的增长预期，但未给出明确的具体数值。仅指出：\n- 买方预计Vector的增长在“十几”（\"teens\"）的百分比范围内。\n- 华尔街的普遍预期为10%。\n上下文没有提供Vector具体的EBITDA利润率数据。它提到一个“由AI驱动的广告加速业务”具有“30%增长且30%利润”，但未明确将此与Vector直接等同或指定为Vector的利润率。\n\n**结论：**\n上下文足以回答Unity整体的关键业绩指标，但不足以提供Vector增长的具体数值或其EBITDA利润率。",
+      "aligned_answer": "根据上下文，关于Unity在TMTB早盘综述中的关键业绩指标：\n\n**Unity的关键业绩指标：**\n- **营收**：中点为5.065亿美元，同比增长16.4%（上一季度同比增长10.1%），高于华尔街预期的4.920亿美元（同比增长13.1%）。\n- **分部营收**：\n    - **Grow**：3.52亿美元，同比增长23.7%，高于华尔街预期的3.376亿美元（同比增长18.7%）。\n    - **Create**：1.55亿美元，同比增长3.1%，高于华尔街预期的1.521亿美元（同比增长1.1%）。\n- **调整后EBITDA**：中点为1.325亿美元，同比增长57.9%，高于华尔街预期的1.106亿美元。\n- **调整后EBITDA利润率**：26.2%，高于华尔街预期的22.5%。\n- **剔除ironSource/Supersonic后的增长**：同比增长加速至48%（上一季度为25%）。\n\n**关于Vector增长和EBITDA利润率：**\n上下文提到“AI-drive ads accel - now a 30s grower & 30% margin biz doing > $650M EBITDA this year”。这指的是由AI驱动的广告加速业务（应指Vector相关业务），其增长率为“30s”（即30%以上区间），EBITDA利润率为30%，且今年EBITDA将超过6.5亿美元。但上下文未提供Vector具体的、独立的增长数字，仅提及买方预期其增长在“teens”（十几个百分点），而市场普遍预期为10%。\n\n**结论：**\nUnity的关键业绩指标如上所述。对于Vector，上下文提供了其所属的AI驱动广告加速业务的增长率（30%以上）和EBITDA利润率（30%），但未提供Vector本身精确的增长率数值。\n\n来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md，publish_date_iso: 2026-03-27/observation_time: 1774569600；\n来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md，publish_date_iso: 2026-03-27/observation_time: 1774569600。\n\n引用锚点: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27 ; documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27",
+      "answer": "根据上下文，关于Unity在TMTB早盘综述中的关键业绩指标：\n\n**Unity的关键业绩指标：**\n- **营收**：中点为5.065亿美元，同比增长16.4%（上一季度同比增长10.1%），高于华尔街预期的4.920亿美元（同比增长13.1%）。\n- **分部营收**：\n    - **Grow**：3.52亿美元，同比增长23.7%，高于华尔街预期的3.376亿美元（同比增长18.7%）。\n    - **Create**：1.55亿美元，同比增长3.1%，高于华尔街预期的1.521亿美元（同比增长1.1%）。\n- **调整后EBITDA**：中点为1.325亿美元，同比增长57.9%，高于华尔街预期的1.106亿美元。\n- **调整后EBITDA利润率**：26.2%，高于华尔街预期的22.5%。\n- **剔除ironSource/Supersonic后的增长**：同比增长加速至48%（上一季度为25%）。\n\n**关于Vector增长和EBITDA利润率：**\n上下文提到“AI-drive ads accel - now a 30s grower & 30% margin biz doing > $650M EBITDA this year”。这指的是由AI驱动的广告加速业务（应指Vector相关业务），其增长率为“30s”（即30%以上区间），EBITDA利润率为30%，且今年EBITDA将超过6.5亿美元。但上下文未提供Vector具体的、独立的增长数字，仅提及买方预期其增长在“teens”（十几个百分点），而市场普遍预期为10%。\n\n**结论：**\nUnity的关键业绩指标如上所述。对于Vector，上下文提供了其所属的AI驱动广告加速业务的增长率（30%以上）和EBITDA利润率（30%），但未提供Vector本身精确的增长率数值。\n\n来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md，publish_date_iso: 2026-03-27/observation_time: 1774569600；\n来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md，publish_date_iso: 2026-03-27/observation_time: 1774569600。\n\n引用锚点: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27 ; documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 9,
+      "context_dates": [
+        "2026-03-27"
+      ],
+      "context_sources_topk": [
+        "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+        "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302/UBS-NVIDIA Corp（NVDA.US）Takeaways From Semis Bus Tour-260302.md"
+      ],
+      "faithfulness": 1.0,
+      "context_recall": 0.6,
+      "context_precision": 0.17361111110243055,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.47811253031769135,
+      "entity_match": 0.0,
+      "failure_reason_auto": ""
+    },
+    {
+      "id": 4,
+      "question": "TMT交易台3月25日对半导体板块的情绪如何？MU的相对表现有什么异常？",
+      "question_en": "What was the TMT Trading Desk sentiment on semiconductors on March 25, and what was unusual about MU's relative performance?",
+      "semantic_intent": "single_stock",
+      "doc_type": "trading_desk",
+      "source_doc": "TMT 交易台 260325",
+      "context": "NDX +70 bps today; up ~1% on week. Market volumes: -17bn shares traded, -10% below YTD average. Dispersion elevated, especially in Semis + Hardware. Micron (MU) 5-day underperformance vs SOX: ~20 points (largest 5-day relative weakness since 2011). Memory weakness notable across SNDK, MU.",
+      "ticker": "MU",
+      "tests_phase_a": [
+        "A-1_single_stock_prompt",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "交易台指出半导体+硬件板块内部分化加剧（dispersion elevated）。MU 5日相对 SOX 指数跑输约20个点，是2011年以来最大的5日相对弱势。内存板块整体疲软（SNDK, MU 均弱）。当日 NDX +70bps，成交量低于 YTD 均值 10%。",
+      "ground_truth_en": "The trading desk said dispersion within semis and hardware had risen materially. MU underperformed the SOX by about 20 points over five days, the largest five-day relative weakness since 2011. Memory was broadly weak, with both SNDK and MU lagging. On the day, the NDX was up 70 bps and volume was 10% below the year-to-date average.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 3,
+      "contexts": [
+        "![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴",
+        "![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。",
+        "09 Mar 2026 04:00:00 ET | 12 pages\n\n# US Semiconductors\n\n4Q25 Earnings Recap – AVGO, NVDA, TXN, and MPWR Top Pickse\n\n# CITI'S TAKE\n\nWe recap 4Q25 earnings and update our coverage rankings (see Figure 1). Demand from the Data Center end market (34% of semi sales) remains solid due to AI and we view AVGO & NVDA as core AI holdings. The industrial end market (10% of sales) is slightly above seasonal while the Auto end market (11% of sales) is roughly seasonal. We believe analog semis group is in Phase 2 of our cyclical framework where stocks with self-help (TXN) and product cycles (MPWR) generally outperform the group. The PC, handset, and consumer end markets (42% of sales) are softening on lower units from rising memory costs, and we remain Neutral on QCOM/INTC."
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "source": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class c)",
+              "type": "Company",
+              "ticker": "GOOG"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dell technologies",
+              "type": "Company",
+              "ticker": "DELL"
+            },
+            {
+              "name": "doordash",
+              "type": "Company",
+              "ticker": "DASH"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "hewlett packard enterprise",
+              "type": "Company",
+              "ticker": "HPE"
+            },
+            {
+              "name": "hp",
+              "type": "Company",
+              "ticker": "HPQ"
+            },
+            {
+              "name": "intuit",
+              "type": "Company",
+              "ticker": "INTU"
+            },
+            {
+              "name": "mettler toledo",
+              "type": "Company",
+              "ticker": "MTD"
+            },
+            {
+              "name": "micron technology",
+              "type": "Company",
+              "ticker": "MU"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "sandisk",
+              "type": "Company",
+              "ticker": "SNDK"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "marvell technology",
+              "type": "Company",
+              "ticker": "MRVL"
+            }
+          ],
+          "file_name": "TMT 交易台260325",
+          "file_path": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "load_time": "2026-04-06T08:09:22.423703+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7a808469962cefbde955cac566b977f382c031683d62fa8e2717a92771593176",
+          "section_path": "root",
+          "date_conflict": false,
+          "quality_score": 0.63,
+          "scope_entities": [
+            "AM",
+            "GS",
+            "TMT",
+            "NDX",
+            "AI",
+            "EPS",
+            "CHWY",
+            "BRZE",
+            "MTD",
+            "HW",
+            "YTD",
+            "MSFT",
+            "GOOG",
+            "AVGO",
+            "DASH",
+            "SPOT",
+            "MRVL",
+            "HPE",
+            "HPQ",
+            "DELL",
+            "SNDK",
+            "ML",
+            "MDD",
+            "INTU",
+            "NOW",
+            "WDAY",
+            "HPO",
+            "MU",
+            "MDB",
+            "PONY",
+            "ZG",
+            "WBTN",
+            "RSA",
+            "CRWD",
+            "GIR",
+            "PC",
+            "ASP"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1774483200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-26",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "source": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class c)",
+              "type": "Company",
+              "ticker": "GOOG"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dell technologies",
+              "type": "Company",
+              "ticker": "DELL"
+            },
+            {
+              "name": "doordash",
+              "type": "Company",
+              "ticker": "DASH"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "hewlett packard enterprise",
+              "type": "Company",
+              "ticker": "HPE"
+            },
+            {
+              "name": "hp",
+              "type": "Company",
+              "ticker": "HPQ"
+            },
+            {
+              "name": "intuit",
+              "type": "Company",
+              "ticker": "INTU"
+            },
+            {
+              "name": "mettler toledo",
+              "type": "Company",
+              "ticker": "MTD"
+            },
+            {
+              "name": "micron technology",
+              "type": "Company",
+              "ticker": "MU"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "sandisk",
+              "type": "Company",
+              "ticker": "SNDK"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "marvell technology",
+              "type": "Company",
+              "ticker": "MRVL"
+            }
+          ],
+          "file_name": "TMT 交易台260325",
+          "file_path": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "load_time": "2026-04-06T08:09:22.423703+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "6ec3dbb9466bdeca63eb0138d556dce426a3439bb898930db9a43d76e822414e",
+          "section_path": "root",
+          "date_conflict": false,
+          "quality_score": 0.63,
+          "scope_entities": [
+            "AM",
+            "GS",
+            "TMT",
+            "NDX",
+            "AI",
+            "EPS",
+            "CHWY",
+            "BRZE",
+            "MTD",
+            "HW",
+            "YTD",
+            "MSFT",
+            "GOOG",
+            "AVGO"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1774483200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-26",
+          "date_parse_source": "header",
+          "parent_content_hash": "7a808469962cefbde955cac566b977f382c031683d62fa8e2717a92771593176",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.01765550821667681,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.01765550821667681,
+          "score_after_scope_quality": 0.010593304930006086,
+          "decay_factor": 0.26899826553611417,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度业绩回顾：博通（AVGO）、英伟达（NVDA）、德州仪器（TXN）与科磊（MPWR）为首选标的-US Semiconductors 4Q25 Earnings Recap AVGO NVDA TXN and MPWR Top Picks/美国半导体 - 2025 年第四季度业绩回顾：博通（AVGO）、英伟达（NVDA）、德州仪器（TXN）与科磊（MPWR）为首选标的-US Semiconductors 4Q25 Earnings Recap AVGO NVDA TXN and MPWR Top Picks.md",
+          "file_name": "美国半导体 - 2025 年第四季度业绩回顾：博通（AVGO）、英伟达（NVDA）、德州仪器（TXN）与科磊（MPWR）为首选标的-US Semiconductors 4Q25 Earnings Recap AVGO NVDA TXN and MPWR Top Picks.md",
+          "source_label": "研报",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01775980832584606,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.01775980832584606,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": true,
+          "temporal_fallback_reason": "missing_observation_time",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01775980832584606,
+          "score_after_scope_quality": 0.01775980832584606,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        }
+      ],
+      "eval_context_text": "[来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md]\npublish_date_iso: 2026-03-26\nobservation_time: 1774483200\ndoc_type: trading_desk\ntemporal_untrusted: false\n![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴\n\n[来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md]\npublish_date_iso: 2026-03-26\nobservation_time: 1774483200\ndoc_type: trading_desk\ntemporal_untrusted: false\n![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度业绩回顾：博通（AVGO）、英伟达（NVDA）、德州仪器（TXN）与科磊（MPWR）为首选标的-US Semiconductors 4Q25 Earnings Recap AVGO NVDA TXN and MPWR Top Picks/美国半导体 - 2025 年第四季度业绩回顾：博通（AVGO）、英伟达（NVDA）、德州仪器（TXN）与科磊（MPWR）为首选标的-US Semiconductors 4Q25 Earnings Recap AVGO NVDA TXN and MPWR Top Picks.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: true\n09 Mar 2026 04:00:00 ET | 12 pages\n\n# US Semiconductors\n\n4Q25 Earnings Recap – AVGO, NVDA, TXN, and MPWR Top Pickse\n\n# CITI'S TAKE\n\nWe recap 4Q25 earnings and update our coverage rankings (see Figure 1). Demand from the Data Center end market (34% of semi sales) remains solid due to AI and we view AVGO & NVDA as core AI holdings. The industrial end market (10% of sales) is slightly above seasonal while the Auto end market (11% of sales) is roughly seasonal. We believe analog semis group is in Phase 2 of our cyclical framework where stocks with self-help (TXN) and product cycles (MPWR) generally outperform the group. The PC, handset, and consumer end markets (42% of sales) are softening on lower units from rising memory costs, and we remain Neutral on QCOM/INTC.",
+      "legacy_answer": "根据提供的上下文，无法回答该问题。  \n\n上下文主要讨论了2026年3月26日TMT交易台对市场整体状况的观察，包括半导体板块波动加剧、市场成交量、Mag7股票表现等，但并未明确提及**3月25日TMT交易台对半导体的具体情绪**，也没有提到**MU（美光）的相对表现有何异常**。  \n\n因此，上下文信息不足以回答该问题。",
+      "aligned_answer": "根据上下文，TMT交易台在3月25日对半导体板块的情绪描述为市场“非常波动”且“分化加剧”，尤其是半导体和硬件板块在本周表现如此。\n\n关于美光科技（MU）的相对表现，所提供的上下文中没有提及任何具体信息，无法说明其表现有何异常。\n\n因此，证据不足。\n\n来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md | publish_date_iso: 2026-03-26\n\n引用锚点: documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26 ; documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26",
+      "answer": "根据上下文，TMT交易台在3月25日对半导体板块的情绪描述为市场“非常波动”且“分化加剧”，尤其是半导体和硬件板块在本周表现如此。\n\n关于美光科技（MU）的相对表现，所提供的上下文中没有提及任何具体信息，无法说明其表现有何异常。\n\n因此，证据不足。\n\n来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md | publish_date_iso: 2026-03-26\n\n引用锚点: documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26 ; documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 3,
+      "context_dates": [
+        "2026-03-26"
+      ],
+      "context_sources_topk": [
+        "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+        "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度业绩回顾：博通（AVGO）、英伟达（NVDA）、德州仪器（TXN）与科磊（MPWR）为首选标的-US Semiconductors 4Q25 Earnings Recap AVGO NVDA TXN and MPWR Top Picks/美国半导体 - 2025 年第四季度业绩回顾：博通（AVGO）、英伟达（NVDA）、德州仪器（TXN）与科磊（MPWR）为首选标的-US Semiconductors 4Q25 Earnings Recap AVGO NVDA TXN and MPWR Top Picks.md"
+      ],
+      "faithfulness": 0.6,
+      "context_recall": 0.5,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 0.5,
+      "failure_reason_auto": ""
+    },
+    {
+      "id": 5,
+      "question": "TMT交易台提到了哪些'令人沮丧'的股票？GOOG近期走势如何？",
+      "question_en": "Which stocks did the TMT Trading Desk describe as 'frustrating', and how has GOOG been performing?",
+      "semantic_intent": "single_stock",
+      "doc_type": "trading_desk",
+      "source_doc": "TMT 交易台 260325",
+      "context": "DASH/SPOT described as 'really frustrating stocks'. GOOG 'continues to leak lower'. Strength in MRVL. Questions on HPE/HPO/DELL runs. Software pockets weak: MDB, INTU, NOW, WDAY.",
+      "ticker": "GOOG",
+      "tests_phase_a": [
+        "A-1_single_stock_prompt",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "交易台用'really frustrating'形容 DASH 和 SPOT。GOOG 被描述为'continues to leak lower'（持续阴跌）。与此同时 MRVL 表现相对强势，HPE/HPO/DELL 走势引发关注。软件板块 MDB、INTU、NOW、WDAY 也偏弱。",
+      "ground_truth_en": "The desk described DASH and SPOT as 'really frustrating'. GOOG was said to 'continue to leak lower'. At the same time, MRVL was relatively strong, and moves in HPE, HPO, and DELL were notable. In software, MDB, INTU, NOW, and WDAY were also weak.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 4,
+      "contexts": [
+        "![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "source": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class c)",
+              "type": "Company",
+              "ticker": "GOOG"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dell technologies",
+              "type": "Company",
+              "ticker": "DELL"
+            },
+            {
+              "name": "doordash",
+              "type": "Company",
+              "ticker": "DASH"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "hewlett packard enterprise",
+              "type": "Company",
+              "ticker": "HPE"
+            },
+            {
+              "name": "hp",
+              "type": "Company",
+              "ticker": "HPQ"
+            },
+            {
+              "name": "intuit",
+              "type": "Company",
+              "ticker": "INTU"
+            },
+            {
+              "name": "mettler toledo",
+              "type": "Company",
+              "ticker": "MTD"
+            },
+            {
+              "name": "micron technology",
+              "type": "Company",
+              "ticker": "MU"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "sandisk",
+              "type": "Company",
+              "ticker": "SNDK"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "marvell technology",
+              "type": "Company",
+              "ticker": "MRVL"
+            }
+          ],
+          "file_name": "TMT 交易台260325",
+          "file_path": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "load_time": "2026-04-06T08:09:22.423703+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7a808469962cefbde955cac566b977f382c031683d62fa8e2717a92771593176",
+          "section_path": "root",
+          "date_conflict": false,
+          "quality_score": 0.63,
+          "scope_entities": [
+            "AM",
+            "GS",
+            "TMT",
+            "NDX",
+            "AI",
+            "EPS",
+            "CHWY",
+            "BRZE",
+            "MTD",
+            "HW",
+            "YTD",
+            "MSFT",
+            "GOOG",
+            "AVGO",
+            "DASH",
+            "SPOT",
+            "MRVL",
+            "HPE",
+            "HPQ",
+            "DELL",
+            "SNDK",
+            "ML",
+            "MDD",
+            "INTU",
+            "NOW",
+            "WDAY",
+            "HPO",
+            "MU",
+            "MDB",
+            "PONY",
+            "ZG",
+            "WBTN",
+            "RSA",
+            "CRWD",
+            "GIR",
+            "PC",
+            "ASP"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1774483200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-26",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01945709068776628,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.01945709068776628,
+          "score_after_scope_quality": 0.011674254412659768,
+          "decay_factor": 0.2689886141511208,
+          "entity_density": 0.0,
+          "entity_aligned": true
+        }
+      ],
+      "eval_context_text": "[来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md]\npublish_date_iso: 2026-03-26\nobservation_time: 1774483200\ndoc_type: trading_desk\ntemporal_untrusted: false\n![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴",
+      "legacy_answer": "根据上下文，TMT Trading Desk将DASH和SPOT描述为“令人沮丧的股票”（\"really frustrating stocks\"）。关于GOOG的表现，文中提到“GOOG继续走弱”（\"GOOG continues to leak lower\"），并且指出“GOOG昨日录得自六月以来最差单日表现”（\"GOOG had worst day since June yday\"）。",
+      "aligned_answer": "根据上下文，TMT交易台将DASH和SPOT描述为“令人沮丧的”（frustrating）。关于GOOG的表现，其描述为“继续走弱”（continues to leak lower），并特别指出它“昨日录得自六月以来最差单日表现”。\n\n来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md | publish_date_iso: 2026-03-26 / observation_time: 1774483200\n\n引用锚点: documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26",
+      "answer": "根据上下文，TMT交易台将DASH和SPOT描述为“令人沮丧的”（frustrating）。关于GOOG的表现，其描述为“继续走弱”（continues to leak lower），并特别指出它“昨日录得自六月以来最差单日表现”。\n\n来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md | publish_date_iso: 2026-03-26 / observation_time: 1774483200\n\n引用锚点: documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 1,
+      "context_dates": [
+        "2026-03-26"
+      ],
+      "context_sources_topk": [
+        "documents/研报/TMT 交易台260325/TMT 交易台260325.md"
+      ],
+      "faithfulness": 1.0,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.4792293122249973,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    }
+  ]
+}

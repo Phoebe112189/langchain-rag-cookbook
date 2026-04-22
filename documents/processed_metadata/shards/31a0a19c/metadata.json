@@ -1,0 +1,1836 @@
+{
+  "status": "ok",
+  "doc_id": "0825e1145f98",
+  "doc_id_v2": "1ebc8868c62a7bf37dc8",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "0825e1145f98535b854589b86a72027952eb88863101e4f5f8d2971bfb748837",
+  "source_path_canonical": "documents/研报/本周交易台/本周交易台.md",
+  "source_folder": "documents/研报/本周交易台",
+  "source_files": {
+    "md": "documents/研报/本周交易台/本周交易台.md",
+    "content_list": "documents/研报/本周交易台/本周交易台+内容列表.json",
+    "layout": "documents/研报/本周交易台/本周交易台+布局.json",
+    "model": "documents/研报/本周交易台/a3ade2be-9e2e-4ac7-b944-842ead4af871_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": null,
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "fallback_mtime:2026-03-15",
+  "publish_date_iso": "2026-03-15T14:11:52+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1773583912,
+  "ingest_time": 1774436463,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 1,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "image": 16,
+      "list": 7,
+      "text": 26,
+      "table": 2,
+      "header": 5
+    },
+    "table_count": 2,
+    "image_count": 16,
+    "text_count": 26,
+    "list_count": 7
+  },
+  "tickers": [
+    "AMZN",
+    "AVGO",
+    "GOOGL",
+    "GS",
+    "MAR",
+    "MAS",
+    "META",
+    "MSCI",
+    "MSFT",
+    "NVDA"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "tco",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_6d6b598f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "9.72",
+      "numeric_value": 9.72,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Our US Vol Panic Index closed the week at 9.72 on Friday, while the S&P’s max drawdown was Our Vol Panic Index closed the week 9.72 Friday, while the max drawdown was still only -3.4% – a pretty notable gap between the level of internal stress being priced and the still only -3.4% – pretty gap between level of internal",
+      "evidence_span": {
+        "start": 0,
+        "end": 320
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EXPECTATION_GAP",
+        "best_score": 0.0769,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "the still only -3.4% – pretty gap between level of internal",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_003_baaf1230",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "GS",
+      "object": "pe",
+      "value": "9.72",
+      "numeric_value": 9.72,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "more like a market under much heavier pressure than the heamore like a market under much pressure than the hea ne tape would suggest. ne tape would suggest. 我们的美国波动恐慌指数在周五收于 9.72，⽽标普的最⼤回撤仍仅为-3.4%——这是内部压⼒被 定价的程度与指数层⾯实际出现的损害之间相当显著的差距。",
+      "evidence_span": {
+        "start": 524,
+        "end": 756
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_9a00489e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "GS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "That keeps the message the same as it’s been in prior episodes: beneath a relatively calm index That keeps the message the as been prior episodes: beneath relatively calm backdrop, the market is still trading with elevated fragility, poor tolerance for bad news, and a backdrop, market still with elevated poor toleranc",
+      "evidence_span": {
+        "start": 815,
+        "end": 1135
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_007_a7baf6e5",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "GS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "e for bad news, and a",
+      "evidence_span": {
+        "start": 1135,
+        "end": 1160
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.1122
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本'e for bad news, and a'仅为文档片段，不构成任何可验证的逻辑事实。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_011_607fd50b",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "GS",
+      "object": "仓位",
+      "value": "1.2",
+      "numeric_value": 1.2,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "bought for the Lrst time in Lve weeks (+1.2 SD). bought for the Lrst time in Lve weeks (+1.2 SD).仓位与资⾦流向数据强化了投资者正在增加对冲但并未显著撤离的观点。",
+      "evidence_span": {
+        "start": 1582,
+        "end": 1711
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7167,
+        "calibrated": 0.708,
+        "final": 0.708
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_70143d81",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": null,
+      "object": "rating_recommendation",
+      "value": "-0.2",
+      "numeric_value": -0.2,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "美股连续第三周呈净卖出（相对于过去⼀年为 -0.2 标准差），主要由宏观产品的卖出推动，⽽个股则在五周内⾸次呈",
+      "evidence_span": {
+        "start": 1711,
+        "end": 1769
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.577,
+        "calibrated": 0.5739,
+        "final": 0.5739
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_660280c0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1.2",
+      "numeric_value": 1.2,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "现净买⼊（+1.2 标准差）。",
+      "evidence_span": {
+        "start": 1769,
+        "end": 1784
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5387,
+        "calibrated": 0.5371,
+        "final": 0.5371
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_f1417d51",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "GS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "That dynThat dyn as mas m ost evident in ETFs, where US-listed ETF shorts jost evident ETFs, where ETF shorts j % on the week on the week the largthe Day n Day",
+      "evidence_span": {
+        "start": 1784,
+        "end": 1948
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "day",
+        "mas"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_015_874e2ee4",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": "GS",
+      "object": "event_catalyst",
+      "value": "8.3%",
+      "numeric_value": 8.3,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "years – pointing to a meaningful pickup in hedging activity across Corporate Bond, Energy, years – pointing to meaningful pickup in hedging activity across Corporate Bond, Energy,Small Cap Equity, and Large Cap Equity ETFs. Small Cap Equity, and Cap Equity 这⼀动态在 ETF 中表现得最为明显，美股上市 ETF 的空头本周激增 +8.3%— 为解放⽇那周以",
+      "evidence_span": {
+        "start": 1948,
+        "end": 2259
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "years – pointing to a meaningful pickup in hedging activity across Corporate Bond, Energy, years – pointing to meaningful pickup in hedging activity across Corporate Bond, Energy,Small Cap Equity,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_50032a3f",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "GS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "—来的最⼤增幅，也是过去五年中的第⼆⼤增幅——显示企业债、能源、⼩盘股和⼤盘股 ETF 的对 冲活动显著增加。",
+      "evidence_span": {
+        "start": 2259,
+        "end": 2314
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_017_9bf25b31",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "94",
+      "numeric_value": 94.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "till in the 94ttill in the",
+      "evidence_span": {
+        "start": 2314,
+        "end": 2343
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7047,
+        "calibrated": 0.6966,
+        "final": 0.6966
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_978210c4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "99",
+      "numeric_value": 99.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "percentile vs. the past year / 99th percentile vs. Lve years) while net leverage fell just -1.0 pt to percentile vs. past year 99th vs. Lve years) while net leverage fell just -1.0 to79.2%, which suggests investors are adding protection around the edges rather than materially79.2%, which suggests are adding around the",
+      "evidence_span": {
+        "start": 2343,
+        "end": 2663
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_cf2e5626",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "GS",
+      "object": "risk",
+      "value": "307.4%",
+      "numeric_value": 307.4,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "de-risking core exposure. de-risking exposure.与此同时，总杠杆率仅⼩幅回落⾄ 307.4%（-0.7 个百分点，仍位于过去⼀年第 94 百分位／过 去五年第 99 百分位），⽽净杠杆率仅下降了 1.0 个百分点⾄ 79.2%，这表明投资者是在边缘上 增加保护，⽽不是在实质性地降低核⼼敞⼝⻛险。",
+      "evidence_span": {
+        "start": 2684,
+        "end": 2854
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_a5f00aad",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "GS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "le US TMTle US",
+      "evidence_span": {
+        "start": 2941,
+        "end": 2959
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.2953,
+        "calibrated": 0.3034,
+        "final": 0.01
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本'le US TMTle US'仅为文档片段，不构成任何可验证的逻辑事实。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_023_20a21ac5",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "GS",
+      "object": "仓位",
+      "value": "24",
+      "numeric_value": 24.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "was the largest since July ’24 and one of the biggest in the past Lve years. was the largest since July ’24 and one of the in the past Lve years. 在表⾯之下，我们也看到了⼀些仓位调整的早期迹象。",
+      "evidence_span": {
+        "start": 2959,
+        "end": 3129
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_62bc35ed",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "GS",
+      "object": "驱动",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as causal claim based on explicit driver/causality wording.",
+      "evidence_text": "尽管本周美国 TMT 股票为净买⼊，但这 ⼏乎完全由⽌损回补驱动，更倾向于⻛险平仓⽽⾮真正的投资信念。",
+      "evidence_span": {
+        "start": 3129,
+        "end": 3180
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6733,
+        "calibrated": 0.6663,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_efc423e7",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "去杠杆幅度是⾃ 2024 年 7 ⽉以来最⼤的⼀次，也是过去五年中最⼤的交易之⼀。",
+      "evidence_span": {
+        "start": 3198,
+        "end": 3239
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_ed5b30d8",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "GS",
+      "object": "pe",
+      "value": "22",
+      "numeric_value": 22.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exposure still remains elevated folloExposure still remains elevated with aggregate TMT exposure still sitwith aggregate TMT exposure still tedfollowe ing 22 consecutive weeks of rising gross trading \\ows, 22 consecutive weeks of rising gross \\ows,ng in the 97th percentile versus the past year.in the 97th percentile v",
+      "evidence_span": {
+        "start": 3239,
+        "end": 3559
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Exposure still remains elevated folloExposure still remains elevated with aggregate TMT exposure still sitwith aggregate TMT exposure still tedfollowe ing 22 consecutive weeks of rising gross trading ",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_12485037",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "GS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "ersus the past year.",
+      "evidence_span": {
+        "start": 3559,
+        "end": 3583
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.1122
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本'ersus the past year.'仅为文档片段，不构成任何可验证的逻辑事实。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_029_f539a44f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "22",
+      "numeric_value": 22.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在经历连续 22 周的总交易流⼊上升后，敞⼝仍然处于⾼位，TMT 总体敞⼝相对于过去⼀年仍位",
+      "evidence_span": {
+        "start": 3583,
+        "end": 3632
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:11:52+00:00",
+        "observation_time": 1773583912
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "OBSERVED_METRIC_FACT",
+      "evidence_text": "stress being priced and the damage actually showing up at the index level. Said diYerently, the panic signal is behaving damage actually showing at index level. Said diYerently, the panic is behaving",
+      "evidence_span": {
+        "start": 320,
+        "end": 524
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "the damage actually showing up at the index level. Said diYerently, the panic signal is behaving damage actually showing at index level. Said diYerently, the panic is behaving",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "换⾔之，恐慌信号的表现更像是市场承受的压⼒远⼤于头条⾏情所显示的样⼦。",
+      "evidence_span": {
+        "start": 756,
+        "end": 791
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "琢承受的压力远天于实系行情所显示的样子。",
+      "evidence_span": {
+        "start": 795,
+        "end": 815
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "much fatter left tail than SPX alone much left tail SPX ies. Until that gap closes, I think it argues for ies. Until that gap closes, think it argues for respecting downside convexity even if the index itself hasn’t fully cracked yet. respecting downside even the index hasn’t fully cracked yet. 这与此前⼏期的观点⼀致：在相对平静的指数背景下，",
+      "evidence_span": {
+        "start": 1160,
+        "end": 1480
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "much fatter left tail than SPX alone much left tail SPX ies. Until that gap closes, I think it argues for ies. Until that gap closes, think it argues for respecting downside convexity even if the inde",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "市场仍然表现出较⾼的脆弱性，对坏消息",
+      "evidence_span": {
+        "start": 1480,
+        "end": 1499
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/467cfa0d601a115443a34d700ab1d33e50e98e255e83de3a6e7a9b6fd617b15c.jpg)",
+      "evidence_span": {
+        "start": 1501,
+        "end": 1581
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "rather materially",
+      "evidence_span": {
+        "start": 2663,
+        "end": 2684
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/8f9406a54d368fb1e033715f8d9dcecde3ee1273806aefb89a0a5a4fa8746b5f.jpg)",
+      "evidence_span": {
+        "start": 2859,
+        "end": 2939
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "OBSERVED_METRIC_FACT",
+      "evidence_text": "实际上，本周美国 TMT 的",
+      "evidence_span": {
+        "start": 3180,
+        "end": 3198
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 5,
+      "VALUATION_FACT": 3,
+      "EVIDENCE_ONLY_FACT": 6,
+      "POSITIONING_FLOW_FACT": 2,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "EVENT_CATALYST_FACT": 1,
+      "RISK_SCENARIO_FACT": 1,
+      "CAUSAL_CLAIM_FACT": 1
+    },
+    "avg_fact_confidence": 0.5536,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 9,
+    "low_confidence_count": 11,
+    "observation_count": 9,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 8,
+    "fact_candidate_count": 106,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 7,
+      "pattern_counts": {
+        "phone": 7
+      }
+    },
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 7,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 3,
+      "EXPECTATION_GAP": 1,
+      "RATE_PATH": 1
+    },
+    "high_value_observation_count": 0
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": null,
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-15T14:11:52+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1773583912,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": false,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_title",
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.25
+  },
+  "quality_flags": [
+    "missing_title",
+    "missing_source"
+  ],
+  "quality_score": 0.65,
+  "quality_action": "block",
+  "llm_fact_review": {
+    "status": "ok",
+    "applied_reviews": 3,
+    "reviewed_candidates": 3,
+    "feedback_cases": [
+      {
+        "fact_id": "fact_007_a7baf6e5",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Macro Research",
+        "calibrated_score": 0.4122,
+        "llm_review_score": 0.15,
+        "score_gap": 0.2622,
+        "verdict": "unsupported",
+        "note": "证据文本'e for bad news, and a'仅为文档片段，不构成任何可验证的逻辑事实。",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "e for bad news, and a",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "documents/研报/本周交易台",
+        "source": null
+      },
+      {
+        "fact_id": "fact_028_12485037",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Macro Research",
+        "calibrated_score": 0.4122,
+        "llm_review_score": 0.15,
+        "score_gap": 0.2622,
+        "verdict": "unsupported",
+        "note": "证据文本'ersus the past year.'仅为文档片段，不构成任何可验证的逻辑事实。",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "ersus the past year.",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "documents/研报/本周交易台",
+        "source": null
+      }
+    ],
+    "reflow_result": {
+      "status": "skipped",
+      "reason": "no_reflow_candidates",
+      "reflow_candidates": 0,
+      "restored_count": 0,
+      "high_value_observation_count": 0
+    },
+    "sampled": true
+  },
+  "feedback_case_count": 2
+}

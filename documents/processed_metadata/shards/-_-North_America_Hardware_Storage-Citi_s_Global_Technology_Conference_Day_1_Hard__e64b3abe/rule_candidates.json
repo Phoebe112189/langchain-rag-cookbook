@@ -1,0 +1,226 @@
+{
+  "status": "ok",
+  "doc_id": "2ef604d44865",
+  "content_hash": "2ef604d44865c261898c74085e73117676e40615d02fd326d8dac86d68ae31a9",
+  "source_folder": "documents/研报/北美硬件与存储-花旗全球技术大会：硬件与科技供应链要点-North America Hardware & Storage-Citi’s Global Technology Conference; Day 1 Hardware & Tech Supply Chain Takeaways",
+  "source_files": {
+    "md": "documents/研报/北美硬件与存储-花旗全球技术大会：硬件与科技供应链要点-North America Hardware & Storage-Citi’s Global Technology Conference; Day 1 Hardware & Tech Supply Chain Takeaways/北美硬件与存储-花旗全球技术大会：硬件与科技供应链要点-North America Hardware & Storage-Citi’s Global Technology Conference; Day 1 Hardware & Tech Supply Chain Takeaways.md",
+    "content_list": "documents/研报/北美硬件与存储-花旗全球技术大会：硬件与科技供应链要点-North America Hardware & Storage-Citi’s Global Technology Conference; Day 1 Hardware & Tech Supply Chain Takeaways/北美硬件与存储-花旗全球技术大会：硬件与科技供应链要点-North America Hardware & Storage-Citi’s Global Technology Conference; Day 1 Hardware & Tech Supply Chain Takeaways+内容列表.json",
+    "layout": "documents/研报/北美硬件与存储-花旗全球技术大会：硬件与科技供应链要点-North America Hardware & Storage-Citi’s Global Technology Conference; Day 1 Hardware & Tech Supply Chain Takeaways/北美硬件与存储-花旗全球技术大会：硬件与科技供应链要点-North America Hardware & Storage-Citi’s Global Technology Conference; Day 1 Hardware & Tech Supply Chain Takeaways+布局.json",
+    "model": "documents/研报/北美硬件与存储-花旗全球技术大会：硬件与科技供应链要点-North America Hardware & Storage-Citi’s Global Technology Conference; Day 1 Hardware & Tech Supply Chain Takeaways/fbf9db68-93ae-44a4-be1d-a686ad7b3811_model.json"
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "North America Hardware & Storage: CITI'S TAKE",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "04 Sep 2025 06:26:57 ET",
+  "publish_date_iso": "2025-09-04T06:26:57-05:00",
+  "publish_timezone": "ET",
+  "observation_time": 1756985217,
+  "ingest_time": 1771156081,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 28,
+  "page_count_header": 28,
+  "page_count_consistent": true,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 154,
+      "header": 111,
+      "footer": 2,
+      "table": 28,
+      "page_number": 27,
+      "list": 24,
+      "image": 14
+    },
+    "table_count": 28,
+    "image_count": 14,
+    "text_count": 154,
+    "list_count": 24
+  },
+  "tickers": [
+    "ADI",
+    "ADP",
+    "ADSK",
+    "AKAM",
+    "AMD",
+    "AMP",
+    "AMT",
+    "AMZN",
+    "ANET",
+    "APH",
+    "AVGO",
+    "BEN",
+    "BKNG",
+    "C",
+    "CCI",
+    "CDW",
+    "CMCSA",
+    "COIN",
+    "COO",
+    "CSCO",
+    "CTSH",
+    "DDOG",
+    "DELL",
+    "EPAM",
+    "ETR",
+    "GDDY",
+    "GLW",
+    "HPE",
+    "HPQ",
+    "INTC",
+    "INTU",
+    "KEYS",
+    "KIM",
+    "KLAC",
+    "LRCX",
+    "MAR",
+    "MCHP",
+    "MRVL",
+    "MSFT",
+    "MTCH",
+    "NTAP",
+    "PANW",
+    "PAYC",
+    "PTC",
+    "ROL",
+    "SBAC",
+    "SHOP",
+    "SMCI",
+    "STX",
+    "TER",
+    "TMUS",
+    "TRMB",
+    "TXN",
+    "VZ",
+    "WDC"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "capacity",
+    "performance",
+    "latency",
+    "vs"
+  ],
+  "quality_flags": [
+    "excessive_tickers"
+  ],
+  "quality_score": 0.9,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "APH",
+      "CDW",
+      "GLW",
+      "HPE",
+      "HPQ",
+      "MSFT",
+      "NTAP",
+      "SMCI",
+      "STX",
+      "WDC"
+    ],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "SUPPLIES": 1,
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "SUPPLIES": 1,
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "WDC",
+        "target_eid_candidate": "STX",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "HDD makers WDC & STX reiterated their bullish outlook on storage demand, buoyed by limited industry unit production, stable pricing, excellent demand visibility, durable AI tailwinds, and demand continuing to exceed supply.",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1756985217,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MSFT",
+        "target_eid_candidate": "CDW",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": ": capabilities and on prem to drive the infrastructure needed to build things such as AI factories. Noted the need for storage and compute to increase #1 partner for MSFT CoPilot. A lot of work on driving data readiness with their partners and embedding AI in ",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1756985217,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "APH",
+        "target_eid_candidate": "METRIC_MARGIN",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "APH remains optimistic on connectivity secular trends across diverse end markets, evidenced by organic broad-based growth. Al growth remains significant tailwind given rising compute intensity expected to drive increased demand for high-speed connectivity.  $3",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1756985217,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1691 @@
+{
+  "status": "ok",
+  "doc_id": "afa482f39d5a",
+  "content_hash": "afa482f39d5ab5fec4303ab380ade1fea0d89d58bf632b3b8709964644d95320",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_/c1d6d096-98f1-46f2-9172-c82f94363856_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "US Rates Strategy | North America: A Fond Farewell to 10-Year Treasury Yields Above",
+  "subtitle": "4.00 \\%",
+  "analyst_names": [],
+  "analyst_emails": [
+    "Matthew.Hornbach@morganstanley.com",
+    "Martin.Tobias@morganstanley.com",
+    "Shaun.Zhou@morganstanley.com",
+    "Aryaman@morganstanley.com",
+    "Eli.Carter@morganstanley.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "April 2, 2025",
+  "publish_date_iso": "2025-04-02T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1743552000,
+  "ingest_time": 1772561508,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 118,
+      "list": 3,
+      "header": 36,
+      "image": 8,
+      "page_number": 10,
+      "footer": 5,
+      "table": 4
+    },
+    "table_count": 4,
+    "image_count": 8,
+    "text_count": 118,
+    "list_count": 3
+  },
+  "tickers": [
+    "AMP",
+    "MS"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_57ccd951",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating_recommendation",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The US government shutdown and escalation in trade tensions present obvious challenges to the glass-half-full view of most investors. The longer the shutdown lasts and higher trade policy uncertainty climbs, the more the glass will look half-empty. Buy US Treasuries before more 4-handles disappear.",
+      "evidence_span": {
+        "start": 100,
+        "end": 400
+      },
+      "section_path": "A Fond Farewell to 10-Year Treasury Yields Above $4.00 \\%$",
+      "section_heading": "A Fond Farewell to 10-Year Treasury Yields Above $4.00 \\%$",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "The US government shutdown",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_377f9278",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "WELL",
+      "object": "policy",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "Complicating foreign trade tensions, domestic policy tensions over the federal government shutdown increased with layoffs starting this past week as well.",
+      "evidence_span": {
+        "start": 570,
+        "end": 727
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "well"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Complicating foreign trade tensions, domestic policy tensions over the federal government shutdown increased with layoffs starting this past week as well.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.708,
+        "calibrated": 0.6996,
+        "final": 0.6996
+      },
+      "industry_context": {
+        "ticker": "WELL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_52fbe272",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Exogenous shocks such as these near the nadir of a cyclical economic slowdown reduce the probability of a cyclical upturn - the current consensus investor view.",
+      "evidence_span": {
+        "start": 727,
+        "end": 890
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.1,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "the current consensus investor view.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_008_dd506abd",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Most UST yields out to the 10y maturity trade below  $4\\%$ , except the benchmark 10y yield itself. Investors should make peace with and bid adieu to the 4-handle.",
+      "evidence_span": {
+        "start": 890,
+        "end": 1058
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_99612499",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We suggest staying long UST 5y and FVZ5, in UST 3s30s and SOFR 1y1y vs. 5y5y steepeners, and long January 2026 fed funds futures.",
+      "evidence_span": {
+        "start": 1058,
+        "end": 1188
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "long January 2026 fed funds futures.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_d1d42f29",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Please add me to your distribution list.",
+      "evidence_span": {
+        "start": 1189,
+        "end": 1230
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_4c8c29ea",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY & CO. LLC",
+      "evidence_span": {
+        "start": 1231,
+        "end": 1256
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_013_b55d9cc8",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Martin W Tobias, CFA",
+      "evidence_span": {
+        "start": 1271,
+        "end": 1292
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_cf7e3f04",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 1348,
+        "end": 1668
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_91962e53",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 1668,
+        "end": 1702
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_c30b42c7",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 1703,
+        "end": 1830
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_4c8c29ea",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY & CO. LLC",
+      "evidence_span": {
+        "start": 1913,
+        "end": 1938
+      },
+      "section_path": "United States | Glass half full or glass half empty?",
+      "section_heading": "United States | Glass half full or glass half empty?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_88a7fcef",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Matthew Hornbach, CMT",
+      "evidence_span": {
+        "start": 1939,
+        "end": 1961
+      },
+      "section_path": "United States | Glass half full or glass half empty?",
+      "section_heading": "United States | Glass half full or glass half empty?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_58d7cd8c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Martin Tobias, CFA, CMT",
+      "evidence_span": {
+        "start": 1963,
+        "end": 1987
+      },
+      "section_path": "United States | Glass half full or glass half empty?",
+      "section_heading": "United States | Glass half full or glass half empty?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_027_3a566677",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Over recent months, investors took a glass-half-full view of the US economic outlook. The budding optimism rested on five pillars:",
+      "evidence_span": {
+        "start": 2066,
+        "end": 2197
+      },
+      "section_path": "The five pillars of optimism forming large and lengthening cracks",
+      "section_heading": "The five pillars of optimism forming large and lengthening cracks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_028_1b7299dd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "1. Unwillingness to get pulled into the fifth recession scare in four years.",
+      "evidence_span": {
+        "start": 2198,
+        "end": 2277
+      },
+      "section_path": "The five pillars of optimism forming large and lengthening cracks",
+      "section_heading": "The five pillars of optimism forming large and lengthening cracks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_f7eb6837",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2. Financial conditions had eased significantly year-to-date.",
+      "evidence_span": {
+        "start": 2277,
+        "end": 2341
+      },
+      "section_path": "The five pillars of optimism forming large and lengthening cracks",
+      "section_heading": "The five pillars of optimism forming large and lengthening cracks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_5784f9d2",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "AMP",
+      "object": "rate",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3. Related, but often separate, the Fed had planned to lower rates.",
+      "evidence_span": {
+        "start": 2341,
+        "end": 2411
+      },
+      "section_path": "The five pillars of optimism forming large and lengthening cracks",
+      "section_heading": "The five pillars of optimism forming large and lengthening cracks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.16,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "often separate, the Fed had planned to lower rates.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_8f5988cc",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4. Peak uncertainty over US trade policy and the foreign response passed in April.",
+      "evidence_span": {
+        "start": 2411,
+        "end": 2496
+      },
+      "section_path": "The five pillars of optimism forming large and lengthening cracks",
+      "section_heading": "The five pillars of optimism forming large and lengthening cracks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "4. Peak uncertainty over US trade policy",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_6d610868",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "5. The One Big Beautiful Bill Act (OBBBA) held stimulus in store through 2026.",
+      "evidence_span": {
+        "start": 2496,
+        "end": 2575
+      },
+      "section_path": "The five pillars of optimism forming large and lengthening cracks",
+      "section_heading": "The five pillars of optimism forming large and lengthening cracks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-04-02T00:00:00+00:00",
+        "observation_time": 1743552000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "A pillar of budding investor optimism, that uncertainty about trade policy had peaked in April, formed cracks this past week on China/US trade news..",
+      "evidence_span": {
+        "start": 418,
+        "end": 570
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "A pillar of budding investor optimism, that uncertainty about trade policy had peaked in April, formed cracks this past week on China/US trade news..",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 1258,
+        "end": 1269
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 1293,
+        "end": 1304
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 1307,
+        "end": 1318
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 1321,
+        "end": 1332
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 1335,
+        "end": 1346
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "RATING_RECOMMENDATION_FACT": 1,
+      "MACRO_POLICY_FACT": 2,
+      "EVIDENCE_ONLY_FACT": 11,
+      "VALUATION_FACT": 3,
+      "OBSERVED_METRIC_FACT": 3
+    },
+    "avg_fact_confidence": 0.6115,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 8,
+    "low_confidence_count": 12,
+    "observation_count": 6,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 12,
+    "fact_candidate_count": 303,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "NODE_TRANSITION": 2,
+      "RATE_PATH": 2,
+      "EARNINGS_EXPECTATION": 1,
+      "POLICY_EXPECTATION_GAP": 1,
+      "AI_ROI": 1
+    },
+    "section_index_count": 6,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 58,
+      "pattern_counts": {
+        "analyst_identity": 22,
+        "phone": 21,
+        "email": 25,
+        "disclaimer": 4
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "US Rates Strategy | North America: A Fond Farewell to 10-Year Treasury Yields Above",
+    "subtitle": "4.00 \\%",
+    "source": "MS",
+    "source_full_name": "Morgan Stanley",
+    "publish_date_iso": "2025-04-02T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1743552000,
+    "analyst_names": [],
+    "analyst_emails": [
+      "Matthew.Hornbach@morganstanley.com",
+      "Martin.Tobias@morganstanley.com",
+      "Shaun.Zhou@morganstanley.com",
+      "Aryaman@morganstanley.com",
+      "Eli.Carter@morganstanley.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

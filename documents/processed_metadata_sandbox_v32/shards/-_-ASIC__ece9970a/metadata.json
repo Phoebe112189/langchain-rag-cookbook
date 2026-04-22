@@ -1,0 +1,1820 @@
+{
+  "status": "ok",
+  "doc_id": "0c72e86f530c",
+  "content_hash": "0c72e86f530c230858921196f5ca20da93e8f378fb9e6c731ec0870728102e2d",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行/博通-买入评级-ASIC 与网络业务或迎双重上行.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行/博通-买入评级-ASIC 与网络业务或迎双重上行+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行/博通-买入评级-ASIC 与网络业务或迎双重上行+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通-买入评级-ASIC 与网络业务或迎双重上行/f46bb87c-ffec-4c42-80de-afaa22c8ed0c_model.json"
+  },
+  "source": "HSBC",
+  "source_full_name": "HSBC",
+  "source_account": "HSBC",
+  "title": "Broadcom Inc (AVGO US): Buy: Potent mix of ASIC and networking upside",
+  "subtitle": "Equities Semiconductors & Equipment",
+  "analyst_names": [],
+  "analyst_emails": [
+    "frank.lee@hsbc.com.hk"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "24 November 2025",
+  "publish_date_iso": "2025-11-24T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763942400,
+  "ingest_time": 1772561521,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 19,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 123,
+      "list": 7,
+      "image": 15,
+      "table": 22,
+      "header": 94,
+      "page_number": 18
+    },
+    "table_count": 22,
+    "image_count": 15,
+    "text_count": 123,
+    "list_count": 7
+  },
+  "tickers": [
+    "AMD",
+    "AMP",
+    "AMZN",
+    "AVGO",
+    "GOOGL",
+    "MAR",
+    "META",
+    "MMM",
+    "MRVL",
+    "MSFT",
+    "NVDA",
+    "ORCL"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "cost",
+    "roi",
+    "yield",
+    "capacity",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_006_477e26f2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "26",
+      "numeric_value": 26.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "our FY26e EPS relatively in line with consensus'FY27e EPS",
+      "evidence_span": {
+        "start": 267,
+        "end": 328
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_7f296689",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AVGO",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "$\\diamond$  Reinstate Broadcom (Buy) as our top AI semiconductor pick;",
+      "evidence_span": {
+        "start": 328,
+        "end": 398
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "broadcom"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.06,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6644,
+        "calibrated": 0.7178,
+        "final": 0.7178
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.06
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_e324625e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "34",
+      "numeric_value": 34.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "TP  $+34\\%$  to USD535 and FY26-27e EPS  $+17 - 30\\%$  , both street highs",
+      "evidence_span": {
+        "start": 398,
+        "end": 474
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_feb7e1af",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "26",
+      "numeric_value": 26.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ASIC momentum unstoppable even without OpenAI: We believe the street is still undervaluing the ASIC opportunity despite revising up FY26e/FY27e ASIC revenue estimates by  $47\\% / 60\\%$  since 3QFY25 results. We believe AVGO has increased its FY26e CoWoS capacity allocation significantly from 150k wafers to 250k wafers.",
+      "evidence_span": {
+        "start": 475,
+        "end": 795
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "avgo",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_38bbe219",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "3.1m",
+      "numeric_value": 3.1,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Alphabet (GOOGL US) continues to be the main driver for the incremental revision as we now expect Google tensor processing unit (TPU) shipments of 3.1m (from 1.7m) in FY26e. We now expect Meta ASIC shipments of 900k (from 750k) units driven by ramp of its Athena and Iris chips. We believe that the fourth customer anno",
+      "evidence_span": {
+        "start": 795,
+        "end": 1115
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "googl",
+        "meta",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_43ff05a9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "5b",
+      "numeric_value": 5.0,
+      "unit": "b",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "unced is Anthropic and expect cUSD5bn ASIC revenue contribution in FY26e. Hence, we lift FY26e/FY27e ASIC revenue  $+46\\% / +63\\%$  to USD44.7bn/USD72.0bn, now  $44\\% / 59\\%$  above Visible Alpha consensus of USD30.9bn/USD45.4bn. The OpenAI deal (10GW deployment) lacks clarity on the part Broadcom plays. However, if Br",
+      "evidence_span": {
+        "start": 1115,
+        "end": 1435
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "broadcom",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_62dddb2d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "14b",
+      "numeric_value": 14.0,
+      "unit": "b",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "oadcom does the full design of the chip, we estimate an ASIC revenue opportunity close to USD14bn per GW deployment with upside to networking revenue too.",
+      "evidence_span": {
+        "start": 1435,
+        "end": 1590
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_a3b2d7b0",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AVGO",
+      "object": "rating_recommendation",
+      "value": "1.6",
+      "numeric_value": 1.6,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ched digital signal processor (DSP) market leader Marvell's roadmap with its 1.6T solution (see Marvell Technology (MRVL US): Initiate at Hold, 24 November 2025). Therefore, we believe AI networking could provide an earnings upside surprise. Hence, our FY26e/FY27e AI networking revenue estimates are  $8\\% - 11\\%$  abov",
+      "evidence_span": {
+        "start": 1911,
+        "end": 2231
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "mrvl",
+        "marvell technology"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.06,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7979,
+        "calibrated": 0.8459,
+        "final": 0.8459
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.06
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_2b475818",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AVGO",
+      "object": "forecast",
+      "value": "26",
+      "numeric_value": 26.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Our FY26e EPS almost at par with consensus' FY27e: ASIC strength and the networking upside opportunity can drive significant upside to consensus FY26e EPS estimates. We believe that the upside opportunity is so significant that consensus FY27e EPS can be achieved in FY26e. Our FY26e EPS of USD11.68 is just  $5\\%$  belo",
+      "evidence_span": {
+        "start": 2410,
+        "end": 2730
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8706,
+        "final": 0.8706
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_152fdbcc",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "27",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "w consensus FY27e EPS of USD12.31.",
+      "evidence_span": {
+        "start": 2730,
+        "end": 2765
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_751f0acc",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AVGO",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "Reiterate Buy;",
+      "evidence_span": {
+        "start": 2766,
+        "end": 2780
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.06,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5262,
+        "calibrated": 0.5852,
+        "final": 0.5852
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.06
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_2bcf921e",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AVGO",
+      "object": "rating",
+      "value": "535",
+      "numeric_value": 535.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "lift TP to USD535 (from USD400): Our USD535 TP is derived by applying a FY27 target PE of 32x (from 31x) to our FY27e EPS of USD16.72 (from USD12.85). With c51% implied upside, we retain a Buy rating on the stock. We believe the upside to ASIC and AI networking revenue can help AVGO re-rate towards its peak FY27e PE o",
+      "evidence_span": {
+        "start": 2780,
+        "end": 3100
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "avgo",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.06,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.8267,
+        "final": 0.8267
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.06
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_2778e9e6",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "19",
+      "numeric_value": 19.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(as of 19 Nov 2025)",
+      "evidence_span": {
+        "start": 3236,
+        "end": 3256
+      },
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7622,
+        "calibrated": 0.7818,
+        "final": 0.7818
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_9e7369d9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MMM",
+      "object": "observed_metric",
+      "value": "1,673,701",
+      "numeric_value": 1673701.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Market cap (USDm)</td><td>1,673,701</td></tr><tr><td>Market cap (USDm)</td><td>1,673,701</td></tr><tr><td>3m ADTV (USDm)</td><td>7,958</td></tr></table>",
+      "evidence_span": {
+        "start": 3272,
+        "end": 3440
+      },
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "3m"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "MMM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_d8e8ccb6",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "98%",
+      "numeric_value": 98.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Free float</td><td>98%</td></tr><tr><td>BBG</td><td>AVGO US</td></tr><tr><td>RIC</td><td>AVGO.N</td></tr></table>",
+      "evidence_span": {
+        "start": 3441,
+        "end": 3570
+      },
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "avgo"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_b61d4d6e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Year to</td><td>10/2024a</td><td>10/2025e</td><td>10/2026e</td><td>10/2027e</td></tr><tr><td>HSBC EPS</td><td>4.87</td><td>6.76</td><td>11.68</td><td>16.72</td></tr><tr><td>HSBC EPS (prev)</td><td>4.96</td><td>6.76</td><td>10.00</td><td>12.85</td></tr><tr><td>Change (%)</td><td>-1.9</td><td>0.0</td><td>1",
+      "evidence_span": {
+        "start": 3602,
+        "end": 3922
+      },
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_9392557f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "6.8",
+      "numeric_value": 6.8,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "6.8</td><td>30.2</td></tr><tr><td>Consensus EPS</td><td>4.83</td><td>6.70</td><td>9.41</td><td>12.31</td></tr><tr><td>PE (x)</td><td>72.8</td><td>52.4</td><td>30.4</td><td>21.2</td></tr><tr><td>Dividend yield (%)</td><td>0.6</td><td>0.7</td><td>0.8</td><td>0.8</td></tr><tr><td>EV/EBITDA (x)</td><td>73.6</td><td>49.2</t",
+      "evidence_span": {
+        "start": 3922,
+        "end": 4242
+      },
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8479,
+        "calibrated": 0.834,
+        "final": 0.834
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_ed9a41d3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "27.0",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>27.0</td><td>18.8</td></tr><tr><td>ROE (%)</td><td>51.8</td><td>44.6</td><td>55.2</td><td>51.1</td></tr></table>",
+      "evidence_span": {
+        "start": 4242,
+        "end": 4361
+      },
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_e3382a85",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "52",
+      "numeric_value": 52.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "52-WEEK PRICE (USD)",
+      "evidence_span": {
+        "start": 4362,
+        "end": 4384
+      },
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7622,
+        "calibrated": 0.7818,
+        "final": 0.7818
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_045_2a79260f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Year to</td><td>10/2024a</td><td>10/2025e</td><td>10/2026e</td><td>10/2027e</td></tr><tr><td colspan=\"5\">Profit &amp;",
+      "evidence_span": {
+        "start": 5002,
+        "end": 5134
+      },
+      "section_path": "Buy",
+      "section_heading": "Buy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amp"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RISK_SCENARIO_FACT",
+      "evidence_text": "$\\diamond$  Significant FY26e AI revenue upside driven by ASIC momentum and networking TAM expansion",
+      "evidence_span": {
+        "start": 115,
+        "end": 218
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "$\\spadesuit$  Sizable upside to street estimates;",
+      "evidence_span": {
+        "start": 218,
+        "end": 267
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Networking can drive further upside driven by TAM expansion: The overall AI total addressable market (TAM) is expanding beyond traditional hyperscalers into emerging hyperscalers, enterprise and sovereign AI, driving the AI networking TAM higher too. Already the market leader in Ethernet switches, Broadcom has also mat",
+      "evidence_span": {
+        "start": 1591,
+        "end": 1911
+      },
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RISK_SCENARIO_FACT",
+      "evidence_text": "e consensus. Our bull case scenario with FY26e AI networking revenue growth of  $100\\%$  y-o-y (vs base case  $50\\%$  y-o-y) implies further  $4\\%$  upside to our base case EPS.",
+      "evidence_span": {
+        "start": 2231,
+        "end": 2409
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Equities Semiconductors & Equipment",
+      "section_heading": "Equities Semiconductors & Equipment",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "TARGET PRICE (USD)",
+      "evidence_span": {
+        "start": 3125,
+        "end": 3144
+      },
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "PREVIOUS TARGET (USD)",
+      "evidence_span": {
+        "start": 3145,
+        "end": 3167
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "SHARE PRICE (USD)",
+      "evidence_span": {
+        "start": 3184,
+        "end": 3202
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "UPSIDE/DOWNSIDE",
+      "evidence_span": {
+        "start": 3203,
+        "end": 3219
+      },
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MARKET DATA",
+      "evidence_span": {
+        "start": 3257,
+        "end": 3271
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "FINANCIALS AND RATIOS (USD)",
+      "evidence_span": {
+        "start": 3571,
+        "end": 3601
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "MAINTAIN BUY",
+      "section_heading": "MAINTAIN BUY",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_037",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Employed by a non-US affiliate of HSBC Securities (USA) Inc, and is not registered/ qualified pursuant to FINRA regulations",
+      "evidence_span": {
+        "start": 4477,
+        "end": 4601
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Pulkit Aggarwal*",
+      "section_heading": "Pulkit Aggarwal*",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "This report must be read with the disclosures and the analyst certifications in the Disclosure appendix, and with the Disclaimer, which forms part of it.",
+      "evidence_span": {
+        "start": 4630,
+        "end": 4784
+      },
+      "section_path": "Disclosures & Disclaimer",
+      "section_heading": "Disclosures & Disclaimer",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Issuer of report: The Hongkong and Shanghai Banking Corporation Limited",
+      "evidence_span": {
+        "start": 4785,
+        "end": 4857
+      },
+      "section_path": "Disclosures & Disclaimer",
+      "section_heading": "Disclosures & Disclaimer",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_041",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "View HSBC Global Investment Research at:",
+      "evidence_span": {
+        "start": 4858,
+        "end": 4899
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Disclosures & Disclaimer",
+      "section_heading": "Disclosures & Disclaimer",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_042",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "https://www.research.hsbc.com",
+      "evidence_span": {
+        "start": 4900,
+        "end": 4930
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Disclosures & Disclaimer",
+      "section_heading": "Disclosures & Disclaimer",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_044",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Financial statements",
+      "evidence_span": {
+        "start": 4978,
+        "end": 5001
+      },
+      "section_path": "Buy",
+      "section_heading": "Buy",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 10,
+      "RATING_RECOMMENDATION_FACT": 4,
+      "VALUATION_FACT": 5,
+      "FORECAST_FACT": 1
+    },
+    "avg_fact_confidence": 0.7956,
+    "high_confidence_count": 1,
+    "medium_confidence_count": 18,
+    "low_confidence_count": 1,
+    "observation_count": 16,
+    "sentinel_block_count": 9,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 322,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 9,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 16,
+      "pattern_counts": {
+        "analyst_identity": 4,
+        "phone": 7,
+        "email": 4,
+        "disclaimer": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Broadcom Inc (AVGO US): Buy: Potent mix of ASIC and networking upside",
+    "subtitle": "Equities Semiconductors & Equipment",
+    "source": "HSBC",
+    "source_full_name": "HSBC",
+    "publish_date_iso": "2025-11-24T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1763942400,
+    "analyst_names": [],
+    "analyst_emails": [
+      "frank.lee@hsbc.com.hk"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

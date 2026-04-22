@@ -1,0 +1,119 @@
+# 删除报告：一文掌握英伟达全系列GPU.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/一文掌握英伟达全系列GPU.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__GPU__aa573164.md
+
+## 统计
+- 原始行数: 240
+- 正则后行数: 130
+- 最终行数: 130
+- 正则删除行数(估算): 50
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 50
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZB4H7icJeCjGxLm8lMtfm4xyS0opkzvtQmiag1cjzHa2iaPUg8sldO7dNXy1KJkfjTXibJQM2ADdgvwoA/0?wx_fmt=jpeg)
+- Z同学 Z同学 [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoTPicvmdm1em9pwYjAknmUuyF45du1jWRyOwoBTTlnMXicTHZNhSNHMSaM9YG5vcl48UfJDia2SuiaSaw/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&tp=wxpic&wxfrom=13&wx_lazy=1)
+- **编者注：**请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭购买记录在微店留言**免费获取**（PDF阅读版本）资料更新，后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ![](https://mmbiz.qpic.cn/mmbiz_svg/YCOL3hU8ffWlvDgyWGYsVTcWSaBAxJOtcXbYDE66g66H6gzRqxIU1nm4wb6YLDKz0pYppXDib1yNAl2y6vWoTIrVhkjNKyprK/640?wx_fmt=svg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAbMMOwWLRdcJQP1vxibEAPJKf6jSwhS1Ft6AmKqv7VibAIzl5Ty0icEZmA/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAJcODicCaYouibBcnTAlLJ8Pkc696wPn8CKOJzbAwkNRpII4rOG8Vrjhw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **💡 A100**作为一款高端的 GPU，其价格相对较高，**大约在1.5万美元左右，约合人民币10.8万元**。A100是英伟达在高端计算市场的旗舰产品，**旨在为专业的人工智能和高性能计算领域提供顶级的计算能力**，是追求极致性能的用户的首选。
+- **🌟A800**价格相对较为亲民，**售价大约在1.2万美元，约合人民币8.7万元人民币**。A800是在特定市场环境下推出的一款产品，**其市场定位更侧重于满足中国市场等特定区域的需求**，以及那些对计算性能要求较高但预算相对有限的用户。
+- ![](https://mmbiz.qpic.cn/mmbiz_svg/YCOL3hU8ffWlvDgyWGYsVTcWSaBAxJOtcXbYDE66g66H6gzRqxIU1nm4wb6YLDKz0pYppXDib1yNAl2y6vWoTIrVhkjNKyprK/640?wx_fmt=svg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 二、H100 VS H200 VS H800 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAyDgexufnGKgiazMI2ed3l5r8wpCzXPTfGEsolibUA0IZuFLmSjed9Fyg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **🔍H100**：英伟达H100芯片是在2022年3月22日GTC技术大会上公布的一款全新架构的GPU芯片，H100旨在为AI训练和推理、HPC以及数据分析应用提供卓越性能，与上一代产品相比，**可将大型语言模型的速度提高惊人的30倍**。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAA9JenG8us2tzZZxB4U7vPywzOme624rYX2ylyJMU2MlBLcaQnPRstg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **🌟H200**作为英伟达在高性能计算领域进一步迭代升级的产品，其研发投入及性能提升也使得它在价格上处于较高水平，**单卡的价格报价区间为245万-255万元人民币。**H200与H100兼容，可以无缝替代H100，为用户提供升级路径。
+- ![](https://mmbiz.qpic.cn/mmbiz_svg/YCOL3hU8ffWlvDgyWGYsVTcWSaBAxJOtcXbYDE66g66H6gzRqxIU1nm4wb6YLDKz0pYppXDib1yNAl2y6vWoTIrVhkjNKyprK/640?wx_fmt=svg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAlksn7u5exoC5fc0WQoeibwAh5mfqQa3wdPIPKbGUn7FXa9RgNGtTzicQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAlfiapW3zk9109elAD9hgbCsrhiauGmjYJr7fa1eb3nn4WjwtjoaYKicEQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_svg/YCOL3hU8ffWlvDgyWGYsVTcWSaBAxJOtcXbYDE66g66H6gzRqxIU1nm4wb6YLDKz0pYppXDib1yNAl2y6vWoTIrVhkjNKyprK/640?wx_fmt=svg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAnYfr5cx9WnHD5QR73MJ9S0PDPrFxnjvfmxHAUHLkbamq32e7WU4dtw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAGokHL4xP8Oiahu3Fzf2XMj8RJg414AeQoboXQkVJ0jmUzxckXFzqIqg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **模型训练、****高性能推理、****生成式AI、****光线追踪与3D图形渲染、****流媒体和视频处理。**  
+- 💡**英伟达L40S显卡**在2024年4月的批发价格**大约在七八万元人民币**。这一价格相较于其最初的价格有所下降，当时的价格约为12万元人民币。
+- 来源：AI洞察局
+- 作者：Z同学
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZB4H7icJeCjGxLm8lMtfm4xy0AXrOS42GM0myxz6qicqoWp63A4ua5hzDGytzvib4ydhIKol5qwmwAzQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+- 修改于
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZB4H7icJeCjGxLm8lMtfm4xyS0opkzvtQmiag1cjzHa2iaPUg8sldO7dNXy1KJkfjTXibJQM2ADdgvwoA/0?wx_fmt=jpeg)
+- Z同学 Z同学 [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoTPicvmdm1em9pwYjAknmUuyF45du1jWRyOwoBTTlnMXicTHZNhSNHMSaM9YG5vcl48UfJDia2SuiaSaw/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&tp=wxpic&wxfrom=13&wx_lazy=1)
+- **编者注：**请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭购买记录在微店留言**免费获取**（PDF阅读版本）资料更新，后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ![](https://mmbiz.qpic.cn/mmbiz_svg/YCOL3hU8ffWlvDgyWGYsVTcWSaBAxJOtcXbYDE66g66H6gzRqxIU1nm4wb6YLDKz0pYppXDib1yNAl2y6vWoTIrVhkjNKyprK/640?wx_fmt=svg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAbMMOwWLRdcJQP1vxibEAPJKf6jSwhS1Ft6AmKqv7VibAIzl5Ty0icEZmA/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAJcODicCaYouibBcnTAlLJ8Pkc696wPn8CKOJzbAwkNRpII4rOG8Vrjhw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **💡 A100**作为一款高端的 GPU，其价格相对较高，**大约在1.5万美元左右，约合人民币10.8万元**。A100是英伟达在高端计算市场的旗舰产品，**旨在为专业的人工智能和高性能计算领域提供顶级的计算能力**，是追求极致性能的用户的首选。
+- **🌟A800**价格相对较为亲民，**售价大约在1.2万美元，约合人民币8.7万元人民币**。A800是在特定市场环境下推出的一款产品，**其市场定位更侧重于满足中国市场等特定区域的需求**，以及那些对计算性能要求较高但预算相对有限的用户。
+- ![](https://mmbiz.qpic.cn/mmbiz_svg/YCOL3hU8ffWlvDgyWGYsVTcWSaBAxJOtcXbYDE66g66H6gzRqxIU1nm4wb6YLDKz0pYppXDib1yNAl2y6vWoTIrVhkjNKyprK/640?wx_fmt=svg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 二、H100 VS H200 VS H800 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAyDgexufnGKgiazMI2ed3l5r8wpCzXPTfGEsolibUA0IZuFLmSjed9Fyg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **🔍H100**：英伟达H100芯片是在2022年3月22日GTC技术大会上公布的一款全新架构的GPU芯片，H100旨在为AI训练和推理、HPC以及数据分析应用提供卓越性能，与上一代产品相比，**可将大型语言模型的速度提高惊人的30倍**。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAA9JenG8us2tzZZxB4U7vPywzOme624rYX2ylyJMU2MlBLcaQnPRstg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **🌟H200**作为英伟达在高性能计算领域进一步迭代升级的产品，其研发投入及性能提升也使得它在价格上处于较高水平，**单卡的价格报价区间为245万-255万元人民币。**H200与H100兼容，可以无缝替代H100，为用户提供升级路径。
+- ![](https://mmbiz.qpic.cn/mmbiz_svg/YCOL3hU8ffWlvDgyWGYsVTcWSaBAxJOtcXbYDE66g66H6gzRqxIU1nm4wb6YLDKz0pYppXDib1yNAl2y6vWoTIrVhkjNKyprK/640?wx_fmt=svg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAlksn7u5exoC5fc0WQoeibwAh5mfqQa3wdPIPKbGUn7FXa9RgNGtTzicQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAlfiapW3zk9109elAD9hgbCsrhiauGmjYJr7fa1eb3nn4WjwtjoaYKicEQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_svg/YCOL3hU8ffWlvDgyWGYsVTcWSaBAxJOtcXbYDE66g66H6gzRqxIU1nm4wb6YLDKz0pYppXDib1yNAl2y6vWoTIrVhkjNKyprK/640?wx_fmt=svg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAnYfr5cx9WnHD5QR73MJ9S0PDPrFxnjvfmxHAUHLkbamq32e7WU4dtw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XOL8icJlnqicdFDGAU798bBzghOMt2S9qAGokHL4xP8Oiahu3Fzf2XMj8RJg414AeQoboXQkVJ0jmUzxckXFzqIqg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **模型训练、****高性能推理、****生成式AI、****光线追踪与3D图形渲染、****流媒体和视频处理。**  
+- 💡**英伟达L40S显卡**在2024年4月的批发价格**大约在七八万元人民币**。这一价格相较于其最初的价格有所下降，当时的价格约为12万元人民币。
+- 来源：AI洞察局
+- 作者：Z同学
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZB4H7icJeCjGxLm8lMtfm4xy0AXrOS42GM0myxz6qicqoWp63A4ua5hzDGytzvib4ydhIKol5qwmwAzQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+- 修改于

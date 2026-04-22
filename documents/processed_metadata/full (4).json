@@ -1,0 +1,81 @@
+{
+    "company_focus": "UBS",
+    "entities": [
+        {
+            "name": "Core CPI",
+            "type": "Metric"
+        },
+        {
+            "name": "Headline CPI",
+            "type": "Metric"
+        },
+        {
+            "name": "Core PCE",
+            "type": "Metric"
+        },
+        {
+            "name": "Federal Government",
+            "type": "Company"
+        },
+        {
+            "name": "Unemployment Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "Information Technology",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Core CPI",
+            "target": "Inflation Rate",
+            "type": "Forecast",
+            "properties": {
+                "year": "2025-12/E",
+                "value": "2.87%",
+                "logic": "预计12月核心CPI将环比上升0.44%，部分原因是11月政府停摆导致的偏误反转"
+            }
+        },
+        {
+            "source": "Core PCE",
+            "target": "Inflation Rate",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "3.0%",
+                "logic": "瑞银将2026年核心PCE预测从2.9%上调至3.0%，反映11月偏误的反转和关税影响"
+            }
+        },
+        {
+            "source": "Core PCE",
+            "target": "Inflation Rate",
+            "type": "Forecast",
+            "properties": {
+                "year": "2028-E",
+                "value": "2.0%",
+                "logic": "预计通胀将在2028年达到美联储2%的目标"
+            }
+        },
+        {
+            "source": "Unemployment Rate",
+            "target": "Labor Market",
+            "type": "Status",
+            "properties": {
+                "year": "2025-11",
+                "value": "4.56%",
+                "logic": "失业率延续了近期的小幅上升趋势"
+            }
+        },
+        {
+            "source": "Tariffs",
+            "target": "Consumer Prices",
+            "type": "Impact_Logic",
+            "properties": {
+                "year": "2025-2027E",
+                "value": "1.29pp increase",
+                "logic": "假设9.7个百分点的成本增长中有80%会转嫁给消费者，分三年体现"
+            }
+        }
+    ]
+}

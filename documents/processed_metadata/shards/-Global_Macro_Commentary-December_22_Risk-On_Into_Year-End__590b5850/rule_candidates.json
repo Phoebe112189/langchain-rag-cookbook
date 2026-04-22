@@ -1,0 +1,119 @@
+{
+  "status": "ok",
+  "doc_id": "f1c765800919",
+  "content_hash": "f1c7658009191cc982239fae3e7df3aa776e9119b38ae7b9ba63c319fbd8e9fc",
+  "source_folder": "documents/研报/全球宏观：年末风险偏好升温-Global Macro Commentary-December 22 Risk-On Into Year-End",
+  "source_files": {
+    "md": "documents/研报/全球宏观：年末风险偏好升温-Global Macro Commentary-December 22 Risk-On Into Year-End/全球宏观：年末风险偏好升温-Global Macro Commentary-December 22 Risk-On Into Year-End.md",
+    "content_list": "documents/研报/全球宏观：年末风险偏好升温-Global Macro Commentary-December 22 Risk-On Into Year-End/全球宏观：年末风险偏好升温-Global Macro Commentary-December 22 Risk-On Into Year-End+内容列表.json",
+    "layout": "documents/研报/全球宏观：年末风险偏好升温-Global Macro Commentary-December 22 Risk-On Into Year-End/全球宏观：年末风险偏好升温-Global Macro Commentary-December 22 Risk-On Into Year-End+布局.json",
+    "model": "documents/研报/全球宏观：年末风险偏好升温-Global Macro Commentary-December 22 Risk-On Into Year-End/24d12d78-3c82-4519-a820-6898cffcfa4f_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Global Macro Commentary | Global: December 22: Risk-On Into Year-End",
+  "subtitle": "Bradley Tian",
+  "language": "en",
+  "publish_date_raw": "December 22, 2025 10:31 PM GMT",
+  "publish_date_iso": "2025-12-22T22:31:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1766442660,
+  "ingest_time": 1771156028,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 119,
+      "list": 10,
+      "header": 38,
+      "page_number": 11,
+      "table": 8,
+      "footer": 5
+    },
+    "table_count": 8,
+    "image_count": 0,
+    "text_count": 119,
+    "list_count": 10
+  },
+  "tickers": [
+    "ADP",
+    "AMP",
+    "AVGO",
+    "COP",
+    "MS"
+  ],
+  "primary_ticker": "COP",
+  "causal_signals": [
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ADP",
+      "COP"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

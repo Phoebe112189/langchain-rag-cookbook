@@ -1,0 +1,297 @@
+{
+    "company_focus": "Semiconductors (CES 2026 Group)",
+    "entities": [
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "AMD",
+            "type": "Company"
+        },
+        {
+            "name": "Marvell",
+            "type": "Company"
+        },
+        {
+            "name": "Micron",
+            "type": "Company"
+        },
+        {
+            "name": "Analog Devices",
+            "type": "Company"
+        },
+        {
+            "name": "onsemi",
+            "type": "Company"
+        },
+        {
+            "name": "Skyworks",
+            "type": "Company"
+        },
+        {
+            "name": "Synopsys",
+            "type": "Company"
+        },
+        {
+            "name": "Texas Instruments",
+            "type": "Company"
+        },
+        {
+            "name": "XConn Technologies",
+            "type": "Company"
+        },
+        {
+            "name": "Rubin Platform",
+            "type": "Product"
+        },
+        {
+            "name": "Helios Rack",
+            "type": "Product"
+        },
+        {
+            "name": "MI400 Series",
+            "type": "Product"
+        },
+        {
+            "name": "MI500 Series",
+            "type": "Product"
+        },
+        {
+            "name": "Ryzen AI 400",
+            "type": "Product"
+        },
+        {
+            "name": "Treo",
+            "type": "Product"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "DRAM Supply/Demand",
+            "type": "Metric"
+        },
+        {
+            "name": "Context Memory Storage Platform",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Nvidia",
+            "target": "Target Price",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$250",
+                "numeric_value": 250.0,
+                "unit": "USD",
+                "logic": "12-month price target based on a 30X P/E multiple applied to normalized EPS of $8.25.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Nvidia",
+            "target": "Rubin Platform",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026-2H",
+                "value": "Strong volume ramp",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Nvidia's Rubin platform is on track for a strong volume ramp in 2H26.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Nvidia",
+            "target": "Context Memory Storage Platform",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026",
+                "value": "16TB additional per GPU",
+                "numeric_value": 16.0,
+                "unit": "TB",
+                "logic": "Each GPU will have additional 16TB of context memory access vs ~1TB previously.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AMD",
+            "target": "Target Price",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$210",
+                "numeric_value": 210.0,
+                "unit": "USD",
+                "logic": "12-month target price based on a 30X P/E multiple applied to normalized EPS of $7.00.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AMD",
+            "target": "Helios Rack",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026",
+                "value": "On track for launch",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AMD's Helios rack featuring MI400 series GPUs is on track for launch in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AMD",
+            "target": "MI500 Series",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2027",
+                "value": "2nm HBM4E",
+                "numeric_value": 2.0,
+                "unit": "nm",
+                "logic": "MI500 series GPUs based on CDNA-6 architecture, manufactured on 2nm with HBM4E.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Marvell",
+            "target": "XConn Technologies",
+            "type": "M_AND_A",
+            "properties": {
+                "year": "2026",
+                "value": "$540mn",
+                "numeric_value": 540000000.0,
+                "unit": "USD",
+                "logic": "Marvell announced acquisition of XConn Technologies for $540mn (60% cash/40% stock).",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Marvell",
+            "target": "Revenue Growth",
+            "type": "FINANCIAL_TARGET",
+            "properties": {
+                "year": "2027-CY",
+                "value": "100%",
+                "numeric_value": 1.0,
+                "unit": "percentage",
+                "logic": "Reiterated custom compute revenue growth target of 100% in CY27.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Marvell",
+            "target": "Target Price",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$90",
+                "numeric_value": 90.0,
+                "unit": "USD",
+                "logic": "12-month target price reflects a 27X P/E multiple applied to normalized EPS of $3.40.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Micron",
+            "target": "DRAM Supply/Demand",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2026-CY",
+                "value": "20% bit supply growth",
+                "numeric_value": 0.2,
+                "unit": "percentage",
+                "logic": "Industry bit supply growth of ~20% expected in CY26, with demand significantly higher.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Micron",
+            "target": "Target Price",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$235",
+                "numeric_value": 235.0,
+                "unit": "USD",
+                "logic": "12-month target price based on 15X multiple applied to normalized EPS of $15.65.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Analog Devices",
+            "target": "Target Price",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$300",
+                "numeric_value": 300.0,
+                "unit": "USD",
+                "logic": "12-month target price based on 30x P/E multiple applied to normalized EPS of $10.00.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "onsemi",
+            "target": "Target Price",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$60",
+                "numeric_value": 60.0,
+                "unit": "USD",
+                "logic": "12-month target price based on 17X P/E multiple applied to normalized EPS of $3.50.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Texas Instruments",
+            "target": "Target Price",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$156",
+                "numeric_value": 156.0,
+                "unit": "USD",
+                "logic": "12-month target price based on 25X P/E multiple applied to normalized EPS of $6.25.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Synopsys",
+            "target": "Target Price",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$600",
+                "numeric_value": 600.0,
+                "unit": "USD",
+                "logic": "12-month target price based on 40X multiple applied to normalized EPS of $15.00.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

@@ -1,0 +1,119 @@
+# 删除报告：Mistral_7B_解析_迈向更高效的语言模型_RMS_Norm_RoPE_GQA_SWA_KV_Cache_等等_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/Mistral_7B_解析_迈向更高效的语言模型_RMS_Norm_RoPE_GQA_SWA_KV_Cache_等等_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__Mistral_7B_____RMS_Norm_RoPE_GQA_SWA_KV_Cache__91a6c933.md
+
+## 统计
+- 原始行数: 852
+- 正则后行数: 705
+- 最终行数: 705
+- 正则删除行数(估算): 50
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 50
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZfeswiahAgEDCwd4GctzLlLtk0JaQIU5LkcsP8ycU3lfnHBliaIOkm3NA/0?wx_fmt=jpeg)
+- 原创 a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZiclpIyZyXbXHs0A9TCmD33ufQUOXjicvfq72yezPso6sjqC2IIxmRia8A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ6S5ia9rHSsYOZvsF7vCPicyOfvDvIsiaUYSRNrd7aNNxRzJxZjInKMvwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZiblCfxDvUEMibOicaqfq9F8unNNBvg6XnxICmnY1bBsVUkdlezDdbwcyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZkpH8CMGvbAo1JUUFU2eiaoP3yyUAkTaGhyicw0NNVvFkPNIcNMBdWqJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZKJUkxJTiaPETXvsaiazibWxWnveaIZ47KNSfVsBYCV43icicBiarlWQbC15w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZqibIFDTK0MqsxadDnLx3CRdLpsBbvuxM67S1AxQQYiccdhcZnJVtIUSQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZSVBicibiaB0bQQquzX9YFibuByXofSKdYKosOLyW7L8wPSc0jZhp3ria6vA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZoJRRoCpSm4hJ251Lcv6P6m6icZTqxDx3nurQxhr5UibObbBVibGeW1Wbg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZSJKNJresD4ibOXTP2t4Z6T7RfcM5Kuvs2Ay4Bv77t98m7cf009arETg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZhdEuBTiclVVs8UAbf9v8ZqdhBKrEnvKPAvk7cY3H4bHkkZmdRWrJHHA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZzuACbyNn5oarmoqDmjTjGY75h0t2MbD5Y0N3v0GdzEEFu8ibJqEAsUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ5WQl4CDvPFjO60GTibRNDYYVrMHn6hjxIQ9V3H6cMJqibhDxq1rzLuOQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZCACm0dVzTzPUZ0lgPlNDbK62kW0P0eA0yvXgTgXaVgpYJGiczNgl3uw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZMhqEibgAMJrTfUv5kYb0BTFXNfttCTz3jPjAvAnibCw6LH3fUBlgshzA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZTibS8oxYEJ8WxLbicH6m4DQlL0Ghm7OM4wqCwl9lYyuUqYNDvqc4YQicQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZXs0ze5L9MmXMbW9MNHb91v8Zqlic3F4zicXUPtBRnrRxyjicpPLPzIvrA/640?wx_fmt=png&from=appmsg)
+- def rotate\_half(x):  
+-     """Rotates half the hidden dims of the input."""  
+-     x1 = x\[..., : x.shape\[-1\] // 2\]  
+-     x2 = x\[..., x.shape\[-1\] // 2 :\]  
+-     return torch.cat((-x2, x1), dim=-1)  
+- def apply\_rotary\_pos\_emb(q, k, cos, sin, position\_ids=None, unsqueeze\_dim=1):  
+-     """Applies Rotary Position Embedding to the query and key tensors."""  
+-     cos = cos.unsqueeze(unsqueeze\_dim)  
+-     sin = sin.unsqueeze(unsqueeze\_dim)  
+-     q\_embed = (q \* cos) + (rotate\_half(q) \* sin)  
+-     k\_embed = (k \* cos) + (rotate\_half(k) \* sin)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZPvOoiavibrferzAJ5AAnI74NKVO6DzH7HzBZdn3jHicib9FKiatfCTIvGqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZvVLia6sRqulXyj4N3jic9yTtcicA2uBgcCEgf1nQnSRC8RgXQUKHtGSCg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZiaCgpj9RNAfBysibIWNyWqlAHJuHFfMhMEC6MoD4ZBRgejfEWQC1CknQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZxJ4O36XYS6GfZviafPeWwo2qzn1l2EFXmKxG8iaAqP986jeV2BjEqaDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ29m2LP914GFziaichC4MibqWMicLgofGCInHCSqXkZdmJiaRcCGniamUbc6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZCCvHy11nFia5ibJZmlaV9s9c6R13yOgOYFLjl9vyWupjN2nnN3YhMWxw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZxOl9HswibCrl03KDLM7gG8qSfeGxlAM6q7glTPXPSBassicP4QvibJdMg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZrDj3GdDYkTN3sbAvxsw2xRiabaibAjrllkVcibRZXhC43f7BSO9Kb6qKw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZwhxhvvTV6uPLuCbYic5cWVQ5SQgsIgX6jGD9qhBqymOdicZQeGXwicpZg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZIeW27akia2ibjLlxMB3kEtop5mz7jibBQCCMIkEwbhK3owlYSdL5BuLIg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZejNmjJP7k69GrQPoARunx2bTk7pM4LUb24LwOia86ib4d4u8kWW0k4rg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZv7GibzODaicm7gJPt7K0ldTFORibsblVbJrwA8ibWqxXe37jSveH1PQ4og/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZzAnOXnGoecnK2zwUHLQR8hcFNBbR6x2P3EsICOERnn2lHLfYiaibWIDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ80slv8FIibD0yDMGvm5XbjbecA52z7ZycqfHYw59mcZ5jcXskgDmF3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ9ho7a6HjlNyvPVOC0sTn3BZmxken2MZvmCWc0HndldudG0Gn5O1Y6w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZfR4bkiblryHSuvKl3oPjeodDiaTjaga5w4CSybPXGj1W2gdgop8KHzvQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZBIX7suOIWw96qAKRAwQ2uHc5icuKxVCKFqpRAVnPEjvLibrZu8wYvXNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZuxbInHAMWumSCOb6n7Andg1UyLgadTGVWuSiaCCL8pnOXL3loPo0o6A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ5WMZDjCT7lxpEMMtJl38vxFd2v3T17s6CUG4AIKAaN0nXI5nrf9jiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZZ5pg479z1vJ8VMCVia8Rc8xKlCQ4s7oeh2UMyGl97CSw3PdwaLI016w/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZfeswiahAgEDCwd4GctzLlLtk0JaQIU5LkcsP8ycU3lfnHBliaIOkm3NA/0?wx_fmt=jpeg)
+- 原创 a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZiclpIyZyXbXHs0A9TCmD33ufQUOXjicvfq72yezPso6sjqC2IIxmRia8A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ6S5ia9rHSsYOZvsF7vCPicyOfvDvIsiaUYSRNrd7aNNxRzJxZjInKMvwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZiblCfxDvUEMibOicaqfq9F8unNNBvg6XnxICmnY1bBsVUkdlezDdbwcyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZkpH8CMGvbAo1JUUFU2eiaoP3yyUAkTaGhyicw0NNVvFkPNIcNMBdWqJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZKJUkxJTiaPETXvsaiazibWxWnveaIZ47KNSfVsBYCV43icicBiarlWQbC15w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZqibIFDTK0MqsxadDnLx3CRdLpsBbvuxM67S1AxQQYiccdhcZnJVtIUSQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZSVBicibiaB0bQQquzX9YFibuByXofSKdYKosOLyW7L8wPSc0jZhp3ria6vA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZoJRRoCpSm4hJ251Lcv6P6m6icZTqxDx3nurQxhr5UibObbBVibGeW1Wbg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZSJKNJresD4ibOXTP2t4Z6T7RfcM5Kuvs2Ay4Bv77t98m7cf009arETg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZhdEuBTiclVVs8UAbf9v8ZqdhBKrEnvKPAvk7cY3H4bHkkZmdRWrJHHA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZzuACbyNn5oarmoqDmjTjGY75h0t2MbD5Y0N3v0GdzEEFu8ibJqEAsUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ5WQl4CDvPFjO60GTibRNDYYVrMHn6hjxIQ9V3H6cMJqibhDxq1rzLuOQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZCACm0dVzTzPUZ0lgPlNDbK62kW0P0eA0yvXgTgXaVgpYJGiczNgl3uw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZMhqEibgAMJrTfUv5kYb0BTFXNfttCTz3jPjAvAnibCw6LH3fUBlgshzA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZTibS8oxYEJ8WxLbicH6m4DQlL0Ghm7OM4wqCwl9lYyuUqYNDvqc4YQicQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZXs0ze5L9MmXMbW9MNHb91v8Zqlic3F4zicXUPtBRnrRxyjicpPLPzIvrA/640?wx_fmt=png&from=appmsg)
+- def rotate\_half(x):  
+-     """Rotates half the hidden dims of the input."""  
+-     x1 = x\[..., : x.shape\[-1\] // 2\]  
+-     x2 = x\[..., x.shape\[-1\] // 2 :\]  
+-     return torch.cat((-x2, x1), dim=-1)  
+- def apply\_rotary\_pos\_emb(q, k, cos, sin, position\_ids=None, unsqueeze\_dim=1):  
+-     """Applies Rotary Position Embedding to the query and key tensors."""  
+-     cos = cos.unsqueeze(unsqueeze\_dim)  
+-     sin = sin.unsqueeze(unsqueeze\_dim)  
+-     q\_embed = (q \* cos) + (rotate\_half(q) \* sin)  
+-     k\_embed = (k \* cos) + (rotate\_half(k) \* sin)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZPvOoiavibrferzAJ5AAnI74NKVO6DzH7HzBZdn3jHicib9FKiatfCTIvGqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZvVLia6sRqulXyj4N3jic9yTtcicA2uBgcCEgf1nQnSRC8RgXQUKHtGSCg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZiaCgpj9RNAfBysibIWNyWqlAHJuHFfMhMEC6MoD4ZBRgejfEWQC1CknQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZxJ4O36XYS6GfZviafPeWwo2qzn1l2EFXmKxG8iaAqP986jeV2BjEqaDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ29m2LP914GFziaichC4MibqWMicLgofGCInHCSqXkZdmJiaRcCGniamUbc6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZCCvHy11nFia5ibJZmlaV9s9c6R13yOgOYFLjl9vyWupjN2nnN3YhMWxw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZxOl9HswibCrl03KDLM7gG8qSfeGxlAM6q7glTPXPSBassicP4QvibJdMg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZrDj3GdDYkTN3sbAvxsw2xRiabaibAjrllkVcibRZXhC43f7BSO9Kb6qKw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZwhxhvvTV6uPLuCbYic5cWVQ5SQgsIgX6jGD9qhBqymOdicZQeGXwicpZg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZIeW27akia2ibjLlxMB3kEtop5mz7jibBQCCMIkEwbhK3owlYSdL5BuLIg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZejNmjJP7k69GrQPoARunx2bTk7pM4LUb24LwOia86ib4d4u8kWW0k4rg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZv7GibzODaicm7gJPt7K0ldTFORibsblVbJrwA8ibWqxXe37jSveH1PQ4og/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZzAnOXnGoecnK2zwUHLQR8hcFNBbR6x2P3EsICOERnn2lHLfYiaibWIDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ80slv8FIibD0yDMGvm5XbjbecA52z7ZycqfHYw59mcZ5jcXskgDmF3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ9ho7a6HjlNyvPVOC0sTn3BZmxken2MZvmCWc0HndldudG0Gn5O1Y6w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZfR4bkiblryHSuvKl3oPjeodDiaTjaga5w4CSybPXGj1W2gdgop8KHzvQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZBIX7suOIWw96qAKRAwQ2uHc5icuKxVCKFqpRAVnPEjvLibrZu8wYvXNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZuxbInHAMWumSCOb6n7Andg1UyLgadTGVWuSiaCCL8pnOXL3loPo0o6A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZ5WMZDjCT7lxpEMMtJl38vxFd2v3T17s6CUG4AIKAaN0nXI5nrf9jiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCTC1rIsGkssf8XibAOSLuZZ5pg479z1vJ8VMCVia8Rc8xKlCQ4s7oeh2UMyGl97CSw3PdwaLI016w/640?wx_fmt=png&from=appmsg)

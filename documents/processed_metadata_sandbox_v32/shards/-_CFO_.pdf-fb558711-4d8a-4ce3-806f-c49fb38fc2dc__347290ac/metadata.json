@@ -1,0 +1,1878 @@
+{
+  "status": "ok",
+  "doc_id": "9c744860028a",
+  "content_hash": "9c744860028a7e05eb136ea98f1425c0c3699f99eedbbfc31dc3aca67bc0b94b",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光-与 CFO 的路演要点：聚焦强劲执行力与有利市场环境.pdf-fb558711-4d8a-4ce3-806f-c49fb38fc2dc",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光-与 CFO 的路演要点：聚焦强劲执行力与有利市场环境.pdf-fb558711-4d8a-4ce3-806f-c49fb38fc2dc/美光-与 CFO 的路演要点：聚焦强劲执行力与有利市场环境.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光-与 CFO 的路演要点：聚焦强劲执行力与有利市场环境.pdf-fb558711-4d8a-4ce3-806f-c49fb38fc2dc/美光-与 CFO 的路演要点：聚焦强劲执行力与有利市场环境+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光-与 CFO 的路演要点：聚焦强劲执行力与有利市场环境.pdf-fb558711-4d8a-4ce3-806f-c49fb38fc2dc/美光-与 CFO 的路演要点：聚焦强劲执行力与有利市场环境+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美光-与 CFO 的路演要点：聚焦强劲执行力与有利市场环境.pdf-fb558711-4d8a-4ce3-806f-c49fb38fc2dc/04f07e91-2e5b-426b-a5da-487e2f466249_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Micron Technology Inc | North America: NDR with CFO focuses on strong execution and favorable market backdrop",
+  "subtitle": "Joseph Moore",
+  "analyst_names": [],
+  "analyst_emails": [
+    "Joseph.Moore@morganstanley.com",
+    "Mason.Wayne@morganstanley.com",
+    "Shane.Brett@morganstanley.com",
+    "Ella.Tulchinsky@morganstanley.com",
+    "Nicole.Kozhukhov@morganstanley.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "Feb 13, 2026",
+  "publish_date_iso": "2026-02-13T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1770940800,
+  "ingest_time": 1772561476,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 157,
+      "table": 7,
+      "header": 38,
+      "page_number": 11,
+      "image": 20,
+      "footer": 5,
+      "list": 5
+    },
+    "table_count": 7,
+    "image_count": 20,
+    "text_count": 157,
+    "list_count": 5
+  },
+  "tickers": [
+    "ADI",
+    "AMD",
+    "AVGO",
+    "CDNS",
+    "CTSH",
+    "FDS",
+    "INTC",
+    "MCHP",
+    "MRVL",
+    "MS",
+    "MU",
+    "NVDA",
+    "NXPI",
+    "QCOM",
+    "SNPS",
+    "SWKS",
+    "TXN",
+    "WDC"
+  ],
+  "primary_ticker": "MU",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_ac97d1b9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MU",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Micron reiterated recent commentary that it sees supply demand tightness persisting beyond 2026 as demand continues to outstrip supply. Micron remains oversubscribed across DRAM, NAND, and HBM as demand remains very strong. The company is working hard to support customer needs, but the gap is significant – highlighting",
+      "evidence_span": {
+        "start": 410,
+        "end": 730
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "HBM_ROADMAP",
+        "best_score": 0.1514,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "HBM as demand remains very strong. The company is working hard to support customer needs,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_4f7d1ef5",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MU",
+      "object": "observed_metric",
+      "value": "$50",
+      "numeric_value": 50.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "earnings call commentary that the state of the market is such that it can only support $50\\%$ to 2/3rds of key customers' demand, a comment that includes small as well as large customers and a broad range of market segments. DRAM is tighter than NAND, but both markets are undersupplied and seeing strong demand trends.",
+      "evidence_span": {
+        "start": 730,
+        "end": 1050
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "broad",
+        "key",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.04,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "earnings call commentary that the state of the market is such that it can only support $50\\%$ to 2/3rds of key customers' demand, a comment that includes small as well as large customers",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_c9d8bb09",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MU",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "business mix (pointing out its exits from managed NAND and other non-core business lines), the ability to build long-term partnerships with customers where they can have deep relationships, and where the value of Micron's technology is reflected. The company's statements about supply demand tightness through this calen",
+      "evidence_span": {
+        "start": 1370,
+        "end": 1690
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0455,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "where the value of Micron's technology is reflected. The company's statements about supply demand tightness through this calen",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7394,
+        "calibrated": 0.7599,
+        "final": 0.7599
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "HBM_ROADMAP"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_bcc30eb0",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MU",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "dar year also reflects its assessment of overall industry supply growth, including from players in China.",
+      "evidence_span": {
+        "start": 1690,
+        "end": 1796
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0476,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "dar year also reflects its assessment of overall industry supply growth, including from players in China.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7394,
+        "calibrated": 0.7599,
+        "final": 0.7599
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "HBM_ROADMAP"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_6f7e2dc4",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "WELL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "a strong content trajectory across PCs, smartphones, and other edge devices including wearables and automotive, as well as robotics further into the future. That is something it believes will further strengthen market demand.",
+      "evidence_span": {
+        "start": 2117,
+        "end": 2344
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "well"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "WELL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_4d1eaee0",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MU",
+      "object": "supply",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "On the supply side, incremental bits in 2026 will come from node migrations, with more greenfield capacity coming in mid-2027. Micron's inventory is lean, especially in DRAM. The ramp of the 1-gamma node to a majority of DRAM bits in the second half of 2026 will help to add supply, but new wafers will be required – a p",
+      "evidence_span": {
+        "start": 2345,
+        "end": 2665
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.0345,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "On the supply side, incremental bits in 2026 will come from node migrations, with more greenfield capacity coming in mid-2027. Micron's inventory is lean, especially in DRAM. The ramp of the 1-gamma n",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8488,
+        "calibrated": 0.8649,
+        "final": 0.8649
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "HBM_ROADMAP"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_1d18b52c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MU",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "rocess that takes time. Micron expects Idaho 1 to come online in mid-2027, the recent Tongluo acquisition should begin to contribute toward the end of 2027 for",
+      "evidence_span": {
+        "start": 2665,
+        "end": 2825
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_4c8c29ea",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY & CO. LLC",
+      "evidence_span": {
+        "start": 2826,
+        "end": 2851
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_182b7f07",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "TGT",
+      "object": "rating",
+      "value": "$450.00",
+      "numeric_value": 450.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Stock Rating</td><td>Overweight</td></tr><tr><td>Industry View</td><td>Attractive</td></tr><tr><td>Price target</td><td>$450.00</td></tr><tr><td>Shr price, close (Feb 13, 2026)</td><td>$411.66</td></tr><tr><td>Mkt cap, curr (mm)</td><td>$473,883</td></tr><tr><td>52-Week Range</td><td>$455.50-61.54</td></",
+      "evidence_span": {
+        "start": 3042,
+        "end": 3362
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8038,
+        "calibrated": 0.7917,
+        "final": 0.7917
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_66ec8496",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MU",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "tr></table>",
+      "evidence_span": {
+        "start": 3362,
+        "end": 3374
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3452,
+        "calibrated": 0.3514,
+        "final": 0.3514
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_fe020489",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MU",
+      "object": "valuation",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Fiscal Year Ending</td><td>10/25</td><td>10/26e</td><td>10/27e</td><td>10/28e</td></tr><tr><td>EPS ($)**</td><td>8.29</td><td>41.89</td><td>55.90</td><td>50.31</td></tr><tr><td>Prior EPS ($)**</td><td colspan=\"2\">-</td><td>-</td><td>-</td></tr><tr><td>P/E</td><td>28.3</td><td>9.9</td><td>7.4</td><td>8.2<",
+      "evidence_span": {
+        "start": 3375,
+        "end": 3695
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_6ac45cdc",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MU",
+      "object": "observed_metric",
+      "value": "8.02",
+      "numeric_value": 8.02,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td></tr><tr><td>EPS ($)§</td><td>8.02</td><td>33.66</td><td>45.44</td><td>43.12</td></tr><tr><td>Div yld (%)</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td></tr></table>",
+      "evidence_span": {
+        "start": 3695,
+        "end": 3871
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_905ec1b0",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MU",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Unless otherwise noted, all metrics are based on Morgan Stanley ModelWare framework",
+      "evidence_span": {
+        "start": 3872,
+        "end": 3959
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "all",
+        "morgan stanley"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_027_8a86eb3d",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MU",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "\\*\\* = Based on consensus methodology",
+      "evidence_span": {
+        "start": 3959,
+        "end": 4000
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.1111,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "\\*\\* = Based on consensus methodology",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_030_6481c625",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MU",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "QUARTERLY EPS ($)",
+      "evidence_span": {
+        "start": 4098,
+        "end": 4119
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_631ff733",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MU",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Quarter</td><td>2025</td><td>2026e Prior</td><td>2026e Current</td><td>2027e Prior</td><td>2027e Current</td></tr><tr><td>Q1</td><td>1.79</td><td>-</td><td>4.78a</td><td>-</td><td>15.43</td></tr><tr><td>Q2</td><td>1.56</td><td>-</td><td>8.83</td><td>-</td><td>13.95</td></tr><tr><td>Q3</td><td>1.91</td><t",
+      "evidence_span": {
+        "start": 4120,
+        "end": 4440
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.836,
+        "final": 0.836
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_708497af",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MU",
+      "object": "observed_metric",
+      "value": "12.70",
+      "numeric_value": 12.7,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d>-</td><td>12.70</td><td>-</td><td>13.65</td></tr><tr><td>Q4</td><td>3.03</td><td>-</td><td>15.56</td><td>-</td><td>12.86</td></tr></table>",
+      "evidence_span": {
+        "start": 4440,
+        "end": 4581
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_ae25e9db",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "actual",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "e = Morgan Stanley Research estimates, a = Actual Company reported data",
+      "evidence_span": {
+        "start": 4582,
+        "end": 4654
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6911,
+        "calibrated": 0.6835,
+        "final": 0.6835
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_cf7e3f04",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 4655,
+        "end": 4975
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_035_91962e53",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MU",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 4975,
+        "end": 5009
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-13T00:00:00+00:00",
+        "observation_time": 1770940800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MU",
+        "sector": "Memory Storage",
+        "slots": [
+          "HBM_ROADMAP",
+          "INVENTORY_CYCLE",
+          "ASP_TREND",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "This week, we hosted CFO Mark Murphy and head of investor relations Satya Kumar for a number of investor meetings in Boston. Management remains enthusiastic about the opportunities ahead for the company across products and end markets but especially in AI. Stock remains our Top Pick in semis.",
+      "evidence_span": {
+        "start": 115,
+        "end": 409
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "especially in AI. Stock remains our Top Pick in semis.",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "That imbalance is driving a near-term pricing-driven improvement in the business outlook relative to the most recent guidance given in December. With regard to how Micron is allocating bits in this environment, gross margin does play a role, but it is not the only consideration. Micron is evaluating its own preferred",
+      "evidence_span": {
+        "start": 1050,
+        "end": 1370
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "That imbalance is driving a near-term pricing-driven improvement in the business outlook relative to the most recent guidance given in December. With regard to how Micron is allocating bits in this en",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "In response to questions on demand destruction and de-specing risks from higher pricing, management acknowledged that customers in more consumer-facing markets, where memory is a larger portion of the bill of materials than in data center, will have to manage through the market environment. However, management does see",
+      "evidence_span": {
+        "start": 1797,
+        "end": 2117
+      },
+      "section_path": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_heading": "NDR with CFO focuses on strong execution and favorable market backdrop",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "de-specing risks from higher pricing, management acknowledged that customers in more consumer-facing markets, where memory is a larger portion of the bill of materials than in data center, will have t",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Semiconductors | United States of America",
+      "evidence_span": {
+        "start": 2999,
+        "end": 3041
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "$S =$ Consensus data is provided by Refinitiv Estimates",
+      "evidence_span": {
+        "start": 4000,
+        "end": 4059
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "$S =$ Consensus data is provided by Refinitiv Estimates",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "e = Morgan Stanley Research estimates",
+      "evidence_span": {
+        "start": 4059,
+        "end": 4097
+      },
+      "section_path": "Top Pick",
+      "section_heading": "Top Pick",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 3,
+      "OBSERVED_METRIC_FACT": 5,
+      "SUPPLY_CHAIN_FACT": 3,
+      "EVIDENCE_ONLY_FACT": 8,
+      "RATING_RECOMMENDATION_FACT": 1
+    },
+    "avg_fact_confidence": 0.6763,
+    "high_confidence_count": 1,
+    "medium_confidence_count": 11,
+    "low_confidence_count": 8,
+    "observation_count": 6,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 8,
+    "fact_candidate_count": 264,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 6,
+    "shadow_high_alignment_observation_count": 1,
+    "shadow_slot_hotspots": {
+      "EARNINGS_EXPECTATION": 3,
+      "SUPPLY_CHAIN_CONSTRAINT": 2,
+      "NODE_TRANSITION": 2,
+      "HBM_ROADMAP": 1,
+      "CAPACITY_BOTTLENECK": 1,
+      "AI_ROI": 1
+    },
+    "section_index_count": 9,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 49,
+      "pattern_counts": {
+        "analyst_identity": 31,
+        "phone": 16,
+        "email": 15,
+        "disclaimer": 4
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Micron Technology Inc | North America: NDR with CFO focuses on strong execution and favorable market backdrop",
+    "subtitle": "Joseph Moore",
+    "source": "MS",
+    "source_full_name": "Morgan Stanley",
+    "publish_date_iso": "2026-02-13T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1770940800,
+    "analyst_names": [],
+    "analyst_emails": [
+      "Joseph.Moore@morganstanley.com",
+      "Mason.Wayne@morganstanley.com",
+      "Shane.Brett@morganstanley.com",
+      "Ella.Tulchinsky@morganstanley.com",
+      "Nicole.Kozhukhov@morganstanley.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

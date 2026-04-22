@@ -1,0 +1,261 @@
+# 删除报告：机器人自主级别__单一用途机器人可自动执行数百项工作_低自主性的拾取和放置成本高昂_通用自主性可导航和检查大型场地.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/机器人自主级别__单一用途机器人可自动执行数百项工作_低自主性的拾取和放置成本高昂_通用自主性可导航和检查大型场地.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__doc__05d015ed.md
+
+## 统计
+- 原始行数: 946
+- 正则后行数: 715
+- 最终行数: 715
+- 正则删除行数(估算): 121
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 121
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrkkoEKr372sHs7PbcftAiaiaLCAl5zpeQQLmj1WpwHoznhT7VTotC2wMg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrFEkvNBA1nbPVxuu9Q7RWXjWabBwHy57SCw0ccv3ibygfTQMLibzfI22w/640?wx_fmt=png&from=appmsg)
+- 如今，能够精准执行任何领域任何任务的通用机器人已成定局，大规模劳动力替代也指日可待。然而，这些机器人将逐步升级，逐步提升能力，直至所有任务都可行。为了衡量这一进步，我们推出了业界首创的“机器人自主等级”，将机器人分为五个不同的等级。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrP1zeFcquCVzygroL1C28mpiaD9Cib0Qzb7LzrMpE0utu29c7KiavgCLhQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrB2xoz050LklVW0s9MYrZaEdNKUemBRUyZuicqKZC2KRGOoNGia8C3QIg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrlzgS1ojGacFicTlBQhXss2cXBfc77VN1CriaiaXBanroqRYCABlKad1ibg/640?wx_fmt=png&from=appmsg)
+- **0 级：脚本运动**——机器人完全预先编程，需要静态环境和任务才能运行。 
+- *   功能：全天候自动化、高吞吐量 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrFkLceg2g8pxAicrpvRIeMtu76bT2h6rEMFppEfxJMcRGUOuQCrPuN8g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrcwHUS57C826GtlAHoKXoWPKWYGiaNTzDRE88luiaictPa2JhVexRZ5Dsg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Covariant
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUryGuPG6jJH1IXsT1KmFpibF6cI6dibvezHK1iczIWI3bLbPS3eOUdY1D3Q/640?wx_fmt=jpeg&from=appmsg)
+- 来源：TechEBlog
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrAD42z4MwicWpLnmdkn1IktWJFnRIAib9Kzljazcd9mabuq3cf5f1JFhA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Interesting Engineering
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr6m5Ribb1zQ9WlVvhfUlNkKJpdZGT2opxibx61eJ3OHPfnqLZwT4YePGQ/640?wx_fmt=png&from=appmsg)
+- 来源：感受力量
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUribqDQEjzmCGNibrsJhB5pKliclYvBuE4SVlibnX8qzGd5gCowoqp4IkGvw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr5Tv1QncwZicM5WUpzUh7bquxv3ySZTmJBLkQFOT7DOH8TWaIDhq98qw/640?wx_fmt=png&from=appmsg)
+- 在 0 级水平，机器人缺乏自主感知和响应环境的能力，环境必须为它们量身定制。**一切都按照机器人的指令进行，其他所有人和所有事都必须服从。** 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrfC31SiafFnNxUEd4f5YIkSQuf0tEcS906odhIXicITz4v8crJAQJgfyg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：arm
+- ![](https://mmbiz.qpic.cn/mmbiz/XIF3DGOewhKR60qTNbbDDersLyZicOEUrOkTh1UHaUEPVPW0tub8OJhSs3E4Pyr2ab3JrTgYzLIbJekkwtwSMlg/640?wx_fmt=other&from=appmsg)
+- 来源：KUKA，白车身装配线
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrHRQoHZCOdFOlTMfeFZhaLFial8bh3Va2olGXCpHgDiaFHYtJS6hlxtog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrYeB9OfstPo9KEcsiauGaQuGgWrggJ7MdqJnQX3OgRZV71esnXbz8tew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr6ia58E0CTZgyp7Oyb3xCq0libicwt9JMia0WfTXByjTTkbkXfpLZHDvAnw/640?wx_fmt=png&from=appmsg)
+- 这种模式的巅峰是“黑暗工厂”，即完全由机器人操作且无需灯光的工厂。发那科的一位代表表示，日本有一家工厂，他们的机器人**每 80 秒就能制造一个机器人**。虽然这是工业自动化的巅峰，但仍被归类为 0 级。机器人完全是预先编程的，环境/任务完全是无菌且受控的，与人类劳动的动态、非工程环境毫无相似之处。相反，任务和环境是专为这些机器人执行、维护自己、更换工具以及提前安排停机时间以便人类进来修复问题而设计的。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUricO6tACgG4P3yyibohIv0aaF4pVaUQeFaqgyHD1bNsaFCcibHa9KQcqng/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr8MErfHjicTfBCtspPl7EtKTVQq1T0icsusls7z1qycN8Q6w6XNBjicPMw/640?wx_fmt=png&from=appmsg)
+- 这将降低更广阔市场的进入门槛，使执行 0 级任务的机器人得到更广泛的应用，而无需工业工程实力或巨额资本支出。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUraYA0eVOCt2JpUB91YX6caicf0B1tialKje5E0VGuqTpkibntK3gzGvElw/640?wx_fmt=png&from=appmsg)
+- **在第1级，机器人现在已经能够看见东西了。**大约在2015年，我们首次见证了智能技术被注入机器人领域，创造了一个新的自主级别，并在2018年左右尝试实现商业化。在这一级别中，我们将重点关注2015年至2022年，即基础模型出现之前的时期。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrTKnUibIicl8XBa4ZJBgmicXrtngAf9A89OQMT89KRPvnhlkS6dDDc2jqg/640?wx_fmt=png&from=appmsg)
+- 商业化尝试主要针对仓库和物流的“拾取和放置”任务，即将机器人安置在分拣线附近，从A箱拾取物品并放入B箱，从而对**非易碎物品**进行整理。然而，智能机器人的首次尝试遭遇了数据不足、AI模型尚不成熟、吞吐量要求高以及成本高昂等瓶颈，导致投资回报率（ROI）无法验证。2015年至2022年间，一些公司搭建了**“机械臂农场”，**进行数月的抓取实验，以积累足够的训练数据。拾取成功率最终上升到99%，但要达到99.99%的**“最后一毫米”**难度几乎不相上下，有时甚至**不足以**证明ROI。Level 1迈出了勇敢的第一步，并随着时间的推移持续呈现线性改进，但这最终凸显了机器人自主性领域仍存在诸多挑战。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrTtjok2r96NBWHxXjTPMJtR2OyD1UcM901zUicc8xM8zWR4RkibmUjMDQ/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Covariant
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrxYWTs22vydTpVibuqI1u1bUXJAvuaVQSyQandicibicLelXK535hluLJdg/640?wx_fmt=png&from=appmsg)
+- 来源：Sick
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrIQD3y1frSIibD0xxpusFxLZ1EZxwR8jpDSUxiar2rCiazFb6Kb2EKKpqQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrEo51VGSoQoTMMznAT39hXZyYApIibCJNs9ouib8Ua1Ufwo8lD9gicdiaTA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrduhxaDeNStmZEIq10iaVxiaePsKS28icrR0MNLiaeWJgElLVPF7rhWhu9Q/640?wx_fmt=png&from=appmsg)
+- 来源：Arxiv
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrwYbb3hib5iaBbncH4Hhm9wYbHqDUZniajeojtVs1frHT22MRP52zZRAXA/640?wx_fmt=png&from=appmsg)
+- 在大规模数据展现出机器人学习的潜力后，更多项目应运而生，例如Levine 等人（2016）发布了约 3000 小时的抓取数据，经过微调后，抓取预测准确率达到了 94.6%。然而，当时大规模数据集主要来自计算机视觉领域，机器人技术可用的抓取数据却少得多。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrm6YMIZBvO2or1Ge4jJ6OV4ymGFrgTWqNRmzJVLmlgooWevLFKFJXIQ/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Colossus，目前最大的机器人动作数据集之一 vs LLM 常用数据集
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrERzq2ZT06iaI4fzahRqd2UaS96ibGColAjY0gr327pibWibpBcslP1aKCQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrK2LHKpic1g5L4OiboMHYuRGjibsl84eHmdI1aY3JHjXZmRXUQx2tQdQ6A/640?wx_fmt=png&from=appmsg)
+- 在2015年至2022年期间，将这些人工智能机器人整合到经过优化且要求苛刻的仓库环境中（其中98%-99%的交付都能准时完成），就像是一片充满模糊估算和临时解决方案的“狂野西部”。与0级项目不同，这些拾放机器人面临的挑战不仅是物理上的，更是信息上的。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrUibBl2jb2zuY3GMAFUBiatEs2EbW38m4ZJv4VPR8aqljynALNYv2D6RA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：WAP
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrzdic9oNKVsBFC8Cgfeq2KWJAbIwDGQ1iaBDtJiaaSLM21IKsMAJsekFSA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：YouTube
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrf7fzEucViboluaZkmbDiaemx6AVBdLDgUzORZY7bI7RZAnt3ePoDhCDA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr0DNhRjEFF9pZQB13kWwzwKTpmaoVXjo5Pvytg5OT69mHwcakRKYqZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrKyibbn041gUldJd2enpS2BiaelZAbDjicfibDCqjqVhM8pMG6oUy9h44Qg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrykqibVZvuticZ7OMy8gd50pA1F4ickIqj0HEoiblxI71wLfkozljtLSDyA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrzXglRwj8IgcUIGatpvicev0WQWqUaGlVyoKLsl9BySsMqE5oPvibuNpg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：DVZ
+- 包裹拾取和放置对智能拾取和放置机器人有双重好处：包裹可能很重，在较低的吞吐量基准下会使人类疲劳，并且包裹相当统一，因此失败的拾取可以重试并更容易解决，因为它可能不像电子商务中那样是一个泛化错误。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrgYia84qtibjSnibOBoT4FavKE2In0icuv0LTp968V0HNsnSrTQzjibB6iaEQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrTe2Wzudn9AgibUnEHylEWq0iavQhaEbqXNcqlUIVasc88QngsOtrIdXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrseOFr4uWiah8phJxso93e58E9q3eicbB3W7Jp2yXZKOtHIRia0UwSpL9A/640?wx_fmt=jpeg&from=appmsg)
+- 2023年之前的时代充满了缺陷，让许多行业专业人士伤痕累累。然而，如今瞄准1级拣选和放置的公司已经创建了可行的解决方案，解决了许多挑战并改进了他们的系统。一些公司正在实施端到端解决方案，以解决无法拣选的物品，降低故障率、缩短恢复时间，并减轻排除列表带来的负面影响。模块化系统现在可以绕过物理集成，并提供更高的吞吐量，尽管成本更高。内部操作系统现在允许精简、更经济的WMS集成。甚至连模拟器也已经足够强大，可以引导基本的包裹拣选和放置数据。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrBJ0JuibicmDWwicJBhQ0PzNCSLk3HsBuEjfBDbAyKe2P1dJJsjalVEUZw/640?wx_fmt=png&from=appmsg)
+- **在 2 级水平上，机器人将获得通用自主能力**。它们现在能够自主规划任务，并自主地在开放世界中穿梭。这种能力在以前是无法实现的，因为开放世界中不断变化的场景、地形和物体会让旧模型感到困惑；僵硬的移动方式在这种混乱中显得力不从心。 
+- 相反，对于 2 级，机器人获得了**自主权**，从**基础模型和视觉语言模型 (VLM)**的最新进展中获得更高阶的规划和空间推理。此外，由于**模拟中的大规模强化学习**，机器人现在具有穿越困难地形的**灵活性**。这种运动**灵活性**使机器人能够在其运动中表现出敏捷性。这两种方法都利用大量数字数据集进行学习，而不是收集每个场景的数据，从而缓解了数据稀缺的挑战。在第 2 级中，机器人自主感知和理解周围环境，规划路径，并利用其强大的运动能力在长期范围内在开放世界中移动。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrzTBIE6IbBfa3gubAZcBTpr98bRrbu1XZVzCrDZHXicmG3sxJb6F6VuA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrKrFDpJ31bzwgVGptyMWlYGia17GUIkQeQgyDZGTlyT39ibkibhWX0dj7g/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Geo Week News
+- 机构**的**完善得益于运动**灵活性的提升。****模拟器**不再通过实际部署或硬编码大量控制来收集各种可能配置的数据，而是大力推动解决运动**灵活性**问题。如今，模拟环境提供了强大而全面的训练平台，可以在各种环境配置上快速迭代运动控制策略，而这些配置通常比部署环境的难度要大得多。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUr2VsEmqHjgoLH5CwhxWDbaOfQDsKRHoia9ydh4gicbUaw67iaCVTpuJ0RA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：YouTube
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUruicjibD8VIwWsb0G7yXfyM2jcia2eSP3sKp8nUfcSpmOUtz0a90dpZ0OQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrZNJE0Gw2Kksw5efNwwxJ6xGFHocpuvicNn9sdt3Q3s5k7bMDLM5VM3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrQDxMA8ypLRC3umtRZ3utmXjzFndfnMXT7XyRFjrAslQbZ3DGeFsseg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUryzdYvHST7YpAtFBNiaCoibjku9fsJDiad4laKOuduc1cAMxVdHuysNlsg/640?wx_fmt=png&from=appmsg)
+- *   太关键了，不能冒险由人为执行不当 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUr9TQLR177njUtOt6TibCshhHdK1EFtkhicY1rRF1b5eRibyPAsOnbDfUpA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Adobe Stock
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrzUVGZjI9Uc34Cnl1N2kTSgEKYheibYr204GLwhfQfGOP0dibHGwkWklQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrg6ASNJzIcDDribOsTO1Whk9ZmHH7S8vK20xS6UV3x0SW4sXqBaygVGg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Besten
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrdP9NYTdfBXu3LRJrpGZibt7RcW7RhESrjWuqREbUnI5CoNgDQga7iauQ/640?wx_fmt=png&from=appmsg)
+- **行动的灵活性仍然是一项挑战，需要一些变通的解决方案。**在 2 级中，这意味着深泥、冰面或透明玻璃等地形目前仍然难以穿越，可能需要进行额外的调整，甚至完全避开。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrric8BX3qMibHNGkX8iazMziakxOLmbh4F0h45Y6CHP0xnvM3jEY5cWiaRrg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrXW4AoIOwTgTgib7ico064PjCC1NH9EZ2SSdosXiazq5FUCEawE9UswArQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrKLNTxHFNFVHMV52oW3rA6wViaxSq0fG4zMsjm2WktoXhpFtOibhk72DA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrW8Vc2TPCxtRRgal46CkPWK52cWzvDz8mLLpMdK5YKDjfMjXux9UBag/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrQs4fRRM0Emj1pa67TFp2n86XgkBuBUnYtaL2KgDNwThVviccH8r8RSA/640?wx_fmt=png&from=appmsg)
+- 来源：Mobile ALOHA
+- 然而，正如 VLM 在 Level 2 中的出现创造了一个持续改进导航的正反馈学习循环一样，VLA 也可能为机器人的**灵活性**创造同样的循环。随着机器人在物理世界中不断行动和推理，它可以持续收集数据、学习和改进。虽然 VLA 前景光明，但它们也可能并非完整的解决方案：可以实施特定于任务的模块/策略来实现精确的低级控制，而柔顺控制可用于抵抗反作用力，以及许多其他方法。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr11qA37ggWGjckGJQRMx92L5GexNY9lo8YTzh2iaqtqJ6YA8oqQcEDBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrbGjtMGnAurXbVyv94aFIC1zmNoczVKYvFibM4LapPeR0CycCV6etUhQ/640?wx_fmt=png&from=appmsg)
+- 来源：Reflex Robotics
+- 这种易于集成的特性从根本上改变了经济方程式。关键指标不再是巨额资本支出与多年投资回报率的对比。相反，这些机器人可以通过**“机器人即服务”模式按****小时收费**，在几天内实现盈利。这打破了之前将大多数中小型公司拒之门外的0级和1级准入门槛，使更广泛的企业能够使用这些机器人。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr64ib8W26QtV6jnygnOo1ElzpibDWl7ZGD3nZeFDiafuquFNscLl4ODupQ/640?wx_fmt=png&from=appmsg)
+- 来源：Agility Robotics
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrXzX0eVJslibKBibcb1RZ4ibhjL4BCPDnic4q5p38r4uGupTnxVvuZ3adDg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：IoT World Today
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrl7epjEYLs3FcxIwrppmuE2ehZichMx53vsEZulZbyQEXp04icnKFlg2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/XIF3DGOewhKR60qTNbbDDersLyZicOEUrCH8HBbxojxstgiaYDumw9jZxYtNZMmeOibFUgOl2215JRBjGbCtDiajaw/640?wx_fmt=other&from=appmsg)
+- 来源：Watney Robotics
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUr7sgnEjGo4iaPHfqrGKYbcibV9kiciaNNqWCiaZN3iavjgiaekIlFb1W70RDrA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrUP4URGquibdc03Y1wCicpjYOP711F06RkibJYVfKdLiciaZL5dKjBpaYTIQ/640?wx_fmt=jpeg&from=appmsg)
+- 还有一些任务可能符合我们目前 3 级任务的标准，但我们尚未列出，例如修剪树篱、进行景观美化或其他家务劳动。虽然其他角色似乎也符合我们广泛的成功标准，例如低吞吐量计算或无吞吐量计算、可重试以及无需力或重量感知，但我们仍无法预测未来会发生什么。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrApTe17fNctsqPTun7GVVMQVFJkhyfBwIrotnpzKCCZjIMuuUkzjGXw/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Interesting Engineering
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUraGxWVdSIx8t08BkZ7NdvR3Duj8zuIsXydCiabGFnfV0ZRJQkkx6YUOQ/640?wx_fmt=jpeg&from=appmsg)
+- 虽然目前有些人可能会选择轮式人形机器人，但我们预计双足行走技术将会得到解决。我们已经看到双足行走技术取得了切实的进展，其中一些机器人能够适应各种地形，并且越来越稳定。虽然有些机器人的进步速度可能比其他机器人更快，但我们预计这将对 3 级水平产生影响。 
+- **在这个级别，机器人在家庭**中仍有发展潜力，但它们的使用范围和功能可能非常有限。定制机器人可能只负责洗衣，不做其他事情，从而最大限度地降低对人类的风险。主人甚至可以远程操控机器人，或者只在无人时让它运行。然而，只需一个失误，就能毁掉一张结婚照，损害主人的声誉。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr4GI7CsngfxFiaCXsCzvfyMbDO1vYmpze0kACxDq2HTdNgztT0NoVWxQ/640?wx_fmt=png&from=appmsg)
+- 4级代表着机器人的终极进化，能够精准地执行依赖于力的精细任务。这些任务需要机器人具备**灵巧性**，能够理解并应对环境中的物理力，并做出细微的反应。机器人必须执行熟练的精细操作，这需要灵巧且自适应的触觉，这比3级的低技能操作任务更上一层楼。 
+- 迄今为止，扩展视觉模态对大多数任务都有效，然而仍有一些依赖于力的、精细的任务尚未解决。视觉模态目前难以捕捉这些物理线索并解决这些任务，但一些人认为，这可以通过进一步的数据来解决。然而，一些人认为，这不仅仅是一个数据问题，需要一种不同的方法。例如，在口袋里寻找手机主要通过触觉感知来完成，虽然视觉可以用于此，但仅凭视觉会使这项任务非常具有挑战性。 
+- *   **新的学习方法：**利用新的触觉和力数据流训练 VLA，或许能让机器人将视觉与物理交互联系起来 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr785xiaLrcLpxAkI8ibDLNNVtWew2f3MUiavYWbOP5eBcicXWrExibMpQAyg/640?wx_fmt=png&from=appmsg)
+- ...(其余 1 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrkkoEKr372sHs7PbcftAiaiaLCAl5zpeQQLmj1WpwHoznhT7VTotC2wMg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrFEkvNBA1nbPVxuu9Q7RWXjWabBwHy57SCw0ccv3ibygfTQMLibzfI22w/640?wx_fmt=png&from=appmsg)
+- 如今，能够精准执行任何领域任何任务的通用机器人已成定局，大规模劳动力替代也指日可待。然而，这些机器人将逐步升级，逐步提升能力，直至所有任务都可行。为了衡量这一进步，我们推出了业界首创的“机器人自主等级”，将机器人分为五个不同的等级。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrP1zeFcquCVzygroL1C28mpiaD9Cib0Qzb7LzrMpE0utu29c7KiavgCLhQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrB2xoz050LklVW0s9MYrZaEdNKUemBRUyZuicqKZC2KRGOoNGia8C3QIg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrlzgS1ojGacFicTlBQhXss2cXBfc77VN1CriaiaXBanroqRYCABlKad1ibg/640?wx_fmt=png&from=appmsg)
+- **0 级：脚本运动**——机器人完全预先编程，需要静态环境和任务才能运行。 
+- *   功能：全天候自动化、高吞吐量 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrFkLceg2g8pxAicrpvRIeMtu76bT2h6rEMFppEfxJMcRGUOuQCrPuN8g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrcwHUS57C826GtlAHoKXoWPKWYGiaNTzDRE88luiaictPa2JhVexRZ5Dsg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Covariant
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUryGuPG6jJH1IXsT1KmFpibF6cI6dibvezHK1iczIWI3bLbPS3eOUdY1D3Q/640?wx_fmt=jpeg&from=appmsg)
+- 来源：TechEBlog
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrAD42z4MwicWpLnmdkn1IktWJFnRIAib9Kzljazcd9mabuq3cf5f1JFhA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Interesting Engineering
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr6m5Ribb1zQ9WlVvhfUlNkKJpdZGT2opxibx61eJ3OHPfnqLZwT4YePGQ/640?wx_fmt=png&from=appmsg)
+- 来源：感受力量
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUribqDQEjzmCGNibrsJhB5pKliclYvBuE4SVlibnX8qzGd5gCowoqp4IkGvw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr5Tv1QncwZicM5WUpzUh7bquxv3ySZTmJBLkQFOT7DOH8TWaIDhq98qw/640?wx_fmt=png&from=appmsg)
+- 在 0 级水平，机器人缺乏自主感知和响应环境的能力，环境必须为它们量身定制。**一切都按照机器人的指令进行，其他所有人和所有事都必须服从。** 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrfC31SiafFnNxUEd4f5YIkSQuf0tEcS906odhIXicITz4v8crJAQJgfyg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：arm
+- ![](https://mmbiz.qpic.cn/mmbiz/XIF3DGOewhKR60qTNbbDDersLyZicOEUrOkTh1UHaUEPVPW0tub8OJhSs3E4Pyr2ab3JrTgYzLIbJekkwtwSMlg/640?wx_fmt=other&from=appmsg)
+- 来源：KUKA，白车身装配线
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrHRQoHZCOdFOlTMfeFZhaLFial8bh3Va2olGXCpHgDiaFHYtJS6hlxtog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrYeB9OfstPo9KEcsiauGaQuGgWrggJ7MdqJnQX3OgRZV71esnXbz8tew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr6ia58E0CTZgyp7Oyb3xCq0libicwt9JMia0WfTXByjTTkbkXfpLZHDvAnw/640?wx_fmt=png&from=appmsg)
+- 这种模式的巅峰是“黑暗工厂”，即完全由机器人操作且无需灯光的工厂。发那科的一位代表表示，日本有一家工厂，他们的机器人**每 80 秒就能制造一个机器人**。虽然这是工业自动化的巅峰，但仍被归类为 0 级。机器人完全是预先编程的，环境/任务完全是无菌且受控的，与人类劳动的动态、非工程环境毫无相似之处。相反，任务和环境是专为这些机器人执行、维护自己、更换工具以及提前安排停机时间以便人类进来修复问题而设计的。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUricO6tACgG4P3yyibohIv0aaF4pVaUQeFaqgyHD1bNsaFCcibHa9KQcqng/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr8MErfHjicTfBCtspPl7EtKTVQq1T0icsusls7z1qycN8Q6w6XNBjicPMw/640?wx_fmt=png&from=appmsg)
+- 这将降低更广阔市场的进入门槛，使执行 0 级任务的机器人得到更广泛的应用，而无需工业工程实力或巨额资本支出。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUraYA0eVOCt2JpUB91YX6caicf0B1tialKje5E0VGuqTpkibntK3gzGvElw/640?wx_fmt=png&from=appmsg)
+- **在第1级，机器人现在已经能够看见东西了。**大约在2015年，我们首次见证了智能技术被注入机器人领域，创造了一个新的自主级别，并在2018年左右尝试实现商业化。在这一级别中，我们将重点关注2015年至2022年，即基础模型出现之前的时期。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrTKnUibIicl8XBa4ZJBgmicXrtngAf9A89OQMT89KRPvnhlkS6dDDc2jqg/640?wx_fmt=png&from=appmsg)
+- 商业化尝试主要针对仓库和物流的“拾取和放置”任务，即将机器人安置在分拣线附近，从A箱拾取物品并放入B箱，从而对**非易碎物品**进行整理。然而，智能机器人的首次尝试遭遇了数据不足、AI模型尚不成熟、吞吐量要求高以及成本高昂等瓶颈，导致投资回报率（ROI）无法验证。2015年至2022年间，一些公司搭建了**“机械臂农场”，**进行数月的抓取实验，以积累足够的训练数据。拾取成功率最终上升到99%，但要达到99.99%的**“最后一毫米”**难度几乎不相上下，有时甚至**不足以**证明ROI。Level 1迈出了勇敢的第一步，并随着时间的推移持续呈现线性改进，但这最终凸显了机器人自主性领域仍存在诸多挑战。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrTtjok2r96NBWHxXjTPMJtR2OyD1UcM901zUicc8xM8zWR4RkibmUjMDQ/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Covariant
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrxYWTs22vydTpVibuqI1u1bUXJAvuaVQSyQandicibicLelXK535hluLJdg/640?wx_fmt=png&from=appmsg)
+- 来源：Sick
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrIQD3y1frSIibD0xxpusFxLZ1EZxwR8jpDSUxiar2rCiazFb6Kb2EKKpqQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrEo51VGSoQoTMMznAT39hXZyYApIibCJNs9ouib8Ua1Ufwo8lD9gicdiaTA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrduhxaDeNStmZEIq10iaVxiaePsKS28icrR0MNLiaeWJgElLVPF7rhWhu9Q/640?wx_fmt=png&from=appmsg)
+- 来源：Arxiv
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrwYbb3hib5iaBbncH4Hhm9wYbHqDUZniajeojtVs1frHT22MRP52zZRAXA/640?wx_fmt=png&from=appmsg)
+- 在大规模数据展现出机器人学习的潜力后，更多项目应运而生，例如Levine 等人（2016）发布了约 3000 小时的抓取数据，经过微调后，抓取预测准确率达到了 94.6%。然而，当时大规模数据集主要来自计算机视觉领域，机器人技术可用的抓取数据却少得多。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrm6YMIZBvO2or1Ge4jJ6OV4ymGFrgTWqNRmzJVLmlgooWevLFKFJXIQ/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Colossus，目前最大的机器人动作数据集之一 vs LLM 常用数据集
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrERzq2ZT06iaI4fzahRqd2UaS96ibGColAjY0gr327pibWibpBcslP1aKCQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrK2LHKpic1g5L4OiboMHYuRGjibsl84eHmdI1aY3JHjXZmRXUQx2tQdQ6A/640?wx_fmt=png&from=appmsg)
+- 在2015年至2022年期间，将这些人工智能机器人整合到经过优化且要求苛刻的仓库环境中（其中98%-99%的交付都能准时完成），就像是一片充满模糊估算和临时解决方案的“狂野西部”。与0级项目不同，这些拾放机器人面临的挑战不仅是物理上的，更是信息上的。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrUibBl2jb2zuY3GMAFUBiatEs2EbW38m4ZJv4VPR8aqljynALNYv2D6RA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：WAP
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrzdic9oNKVsBFC8Cgfeq2KWJAbIwDGQ1iaBDtJiaaSLM21IKsMAJsekFSA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：YouTube
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrf7fzEucViboluaZkmbDiaemx6AVBdLDgUzORZY7bI7RZAnt3ePoDhCDA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr0DNhRjEFF9pZQB13kWwzwKTpmaoVXjo5Pvytg5OT69mHwcakRKYqZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrKyibbn041gUldJd2enpS2BiaelZAbDjicfibDCqjqVhM8pMG6oUy9h44Qg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrykqibVZvuticZ7OMy8gd50pA1F4ickIqj0HEoiblxI71wLfkozljtLSDyA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrzXglRwj8IgcUIGatpvicev0WQWqUaGlVyoKLsl9BySsMqE5oPvibuNpg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：DVZ
+- 包裹拾取和放置对智能拾取和放置机器人有双重好处：包裹可能很重，在较低的吞吐量基准下会使人类疲劳，并且包裹相当统一，因此失败的拾取可以重试并更容易解决，因为它可能不像电子商务中那样是一个泛化错误。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrgYia84qtibjSnibOBoT4FavKE2In0icuv0LTp968V0HNsnSrTQzjibB6iaEQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrTe2Wzudn9AgibUnEHylEWq0iavQhaEbqXNcqlUIVasc88QngsOtrIdXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrseOFr4uWiah8phJxso93e58E9q3eicbB3W7Jp2yXZKOtHIRia0UwSpL9A/640?wx_fmt=jpeg&from=appmsg)
+- 2023年之前的时代充满了缺陷，让许多行业专业人士伤痕累累。然而，如今瞄准1级拣选和放置的公司已经创建了可行的解决方案，解决了许多挑战并改进了他们的系统。一些公司正在实施端到端解决方案，以解决无法拣选的物品，降低故障率、缩短恢复时间，并减轻排除列表带来的负面影响。模块化系统现在可以绕过物理集成，并提供更高的吞吐量，尽管成本更高。内部操作系统现在允许精简、更经济的WMS集成。甚至连模拟器也已经足够强大，可以引导基本的包裹拣选和放置数据。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrBJ0JuibicmDWwicJBhQ0PzNCSLk3HsBuEjfBDbAyKe2P1dJJsjalVEUZw/640?wx_fmt=png&from=appmsg)
+- **在 2 级水平上，机器人将获得通用自主能力**。它们现在能够自主规划任务，并自主地在开放世界中穿梭。这种能力在以前是无法实现的，因为开放世界中不断变化的场景、地形和物体会让旧模型感到困惑；僵硬的移动方式在这种混乱中显得力不从心。 
+- 相反，对于 2 级，机器人获得了**自主权**，从**基础模型和视觉语言模型 (VLM)**的最新进展中获得更高阶的规划和空间推理。此外，由于**模拟中的大规模强化学习**，机器人现在具有穿越困难地形的**灵活性**。这种运动**灵活性**使机器人能够在其运动中表现出敏捷性。这两种方法都利用大量数字数据集进行学习，而不是收集每个场景的数据，从而缓解了数据稀缺的挑战。在第 2 级中，机器人自主感知和理解周围环境，规划路径，并利用其强大的运动能力在长期范围内在开放世界中移动。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrzTBIE6IbBfa3gubAZcBTpr98bRrbu1XZVzCrDZHXicmG3sxJb6F6VuA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrKrFDpJ31bzwgVGptyMWlYGia17GUIkQeQgyDZGTlyT39ibkibhWX0dj7g/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Geo Week News
+- 机构**的**完善得益于运动**灵活性的提升。****模拟器**不再通过实际部署或硬编码大量控制来收集各种可能配置的数据，而是大力推动解决运动**灵活性**问题。如今，模拟环境提供了强大而全面的训练平台，可以在各种环境配置上快速迭代运动控制策略，而这些配置通常比部署环境的难度要大得多。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUr2VsEmqHjgoLH5CwhxWDbaOfQDsKRHoia9ydh4gicbUaw67iaCVTpuJ0RA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：YouTube
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUruicjibD8VIwWsb0G7yXfyM2jcia2eSP3sKp8nUfcSpmOUtz0a90dpZ0OQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrZNJE0Gw2Kksw5efNwwxJ6xGFHocpuvicNn9sdt3Q3s5k7bMDLM5VM3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrQDxMA8ypLRC3umtRZ3utmXjzFndfnMXT7XyRFjrAslQbZ3DGeFsseg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUryzdYvHST7YpAtFBNiaCoibjku9fsJDiad4laKOuduc1cAMxVdHuysNlsg/640?wx_fmt=png&from=appmsg)
+- *   太关键了，不能冒险由人为执行不当 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUr9TQLR177njUtOt6TibCshhHdK1EFtkhicY1rRF1b5eRibyPAsOnbDfUpA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Adobe Stock
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrzUVGZjI9Uc34Cnl1N2kTSgEKYheibYr204GLwhfQfGOP0dibHGwkWklQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrg6ASNJzIcDDribOsTO1Whk9ZmHH7S8vK20xS6UV3x0SW4sXqBaygVGg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Besten
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrdP9NYTdfBXu3LRJrpGZibt7RcW7RhESrjWuqREbUnI5CoNgDQga7iauQ/640?wx_fmt=png&from=appmsg)
+- **行动的灵活性仍然是一项挑战，需要一些变通的解决方案。**在 2 级中，这意味着深泥、冰面或透明玻璃等地形目前仍然难以穿越，可能需要进行额外的调整，甚至完全避开。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrric8BX3qMibHNGkX8iazMziakxOLmbh4F0h45Y6CHP0xnvM3jEY5cWiaRrg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrXW4AoIOwTgTgib7ico064PjCC1NH9EZ2SSdosXiazq5FUCEawE9UswArQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrKLNTxHFNFVHMV52oW3rA6wViaxSq0fG4zMsjm2WktoXhpFtOibhk72DA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrW8Vc2TPCxtRRgal46CkPWK52cWzvDz8mLLpMdK5YKDjfMjXux9UBag/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrQs4fRRM0Emj1pa67TFp2n86XgkBuBUnYtaL2KgDNwThVviccH8r8RSA/640?wx_fmt=png&from=appmsg)
+- 来源：Mobile ALOHA
+- 然而，正如 VLM 在 Level 2 中的出现创造了一个持续改进导航的正反馈学习循环一样，VLA 也可能为机器人的**灵活性**创造同样的循环。随着机器人在物理世界中不断行动和推理，它可以持续收集数据、学习和改进。虽然 VLA 前景光明，但它们也可能并非完整的解决方案：可以实施特定于任务的模块/策略来实现精确的低级控制，而柔顺控制可用于抵抗反作用力，以及许多其他方法。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr11qA37ggWGjckGJQRMx92L5GexNY9lo8YTzh2iaqtqJ6YA8oqQcEDBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrbGjtMGnAurXbVyv94aFIC1zmNoczVKYvFibM4LapPeR0CycCV6etUhQ/640?wx_fmt=png&from=appmsg)
+- 来源：Reflex Robotics
+- 这种易于集成的特性从根本上改变了经济方程式。关键指标不再是巨额资本支出与多年投资回报率的对比。相反，这些机器人可以通过**“机器人即服务”模式按****小时收费**，在几天内实现盈利。这打破了之前将大多数中小型公司拒之门外的0级和1级准入门槛，使更广泛的企业能够使用这些机器人。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr64ib8W26QtV6jnygnOo1ElzpibDWl7ZGD3nZeFDiafuquFNscLl4ODupQ/640?wx_fmt=png&from=appmsg)
+- 来源：Agility Robotics
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrXzX0eVJslibKBibcb1RZ4ibhjL4BCPDnic4q5p38r4uGupTnxVvuZ3adDg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：IoT World Today
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUrl7epjEYLs3FcxIwrppmuE2ehZichMx53vsEZulZbyQEXp04icnKFlg2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/XIF3DGOewhKR60qTNbbDDersLyZicOEUrCH8HBbxojxstgiaYDumw9jZxYtNZMmeOibFUgOl2215JRBjGbCtDiajaw/640?wx_fmt=other&from=appmsg)
+- 来源：Watney Robotics
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUr7sgnEjGo4iaPHfqrGKYbcibV9kiciaNNqWCiaZN3iavjgiaekIlFb1W70RDrA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrUP4URGquibdc03Y1wCicpjYOP711F06RkibJYVfKdLiciaZL5dKjBpaYTIQ/640?wx_fmt=jpeg&from=appmsg)
+- 还有一些任务可能符合我们目前 3 级任务的标准，但我们尚未列出，例如修剪树篱、进行景观美化或其他家务劳动。虽然其他角色似乎也符合我们广泛的成功标准，例如低吞吐量计算或无吞吐量计算、可重试以及无需力或重量感知，但我们仍无法预测未来会发生什么。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUrApTe17fNctsqPTun7GVVMQVFJkhyfBwIrotnpzKCCZjIMuuUkzjGXw/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Interesting Engineering
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKR60qTNbbDDersLyZicOEUraGxWVdSIx8t08BkZ7NdvR3Duj8zuIsXydCiabGFnfV0ZRJQkkx6YUOQ/640?wx_fmt=jpeg&from=appmsg)
+- 虽然目前有些人可能会选择轮式人形机器人，但我们预计双足行走技术将会得到解决。我们已经看到双足行走技术取得了切实的进展，其中一些机器人能够适应各种地形，并且越来越稳定。虽然有些机器人的进步速度可能比其他机器人更快，但我们预计这将对 3 级水平产生影响。 
+- **在这个级别，机器人在家庭**中仍有发展潜力，但它们的使用范围和功能可能非常有限。定制机器人可能只负责洗衣，不做其他事情，从而最大限度地降低对人类的风险。主人甚至可以远程操控机器人，或者只在无人时让它运行。然而，只需一个失误，就能毁掉一张结婚照，损害主人的声誉。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr4GI7CsngfxFiaCXsCzvfyMbDO1vYmpze0kACxDq2HTdNgztT0NoVWxQ/640?wx_fmt=png&from=appmsg)
+- 4级代表着机器人的终极进化，能够精准地执行依赖于力的精细任务。这些任务需要机器人具备**灵巧性**，能够理解并应对环境中的物理力，并做出细微的反应。机器人必须执行熟练的精细操作，这需要灵巧且自适应的触觉，这比3级的低技能操作任务更上一层楼。 
+- 迄今为止，扩展视觉模态对大多数任务都有效，然而仍有一些依赖于力的、精细的任务尚未解决。视觉模态目前难以捕捉这些物理线索并解决这些任务，但一些人认为，这可以通过进一步的数据来解决。然而，一些人认为，这不仅仅是一个数据问题，需要一种不同的方法。例如，在口袋里寻找手机主要通过触觉感知来完成，虽然视觉可以用于此，但仅凭视觉会使这项任务非常具有挑战性。 
+- *   **新的学习方法：**利用新的触觉和力数据流训练 VLA，或许能让机器人将视觉与物理交互联系起来 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKR60qTNbbDDersLyZicOEUr785xiaLrcLpxAkI8ibDLNNVtWew2f3MUiavYWbOP5eBcicXWrExibMpQAyg/640?wx_fmt=png&from=appmsg)
+- ...(其余 1 行省略)

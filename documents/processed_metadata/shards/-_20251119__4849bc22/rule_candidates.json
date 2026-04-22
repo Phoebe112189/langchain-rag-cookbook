@@ -1,0 +1,110 @@
+{
+  "status": "ok",
+  "doc_id": "9dea5f65fa25",
+  "content_hash": "9dea5f65fa25752b71b6297a7521cf557430d3611ad41a131656af050fd7de93",
+  "source_folder": "documents/研报/摩根士丹利宏观策略谈-全球市场机遇与挑战20251119",
+  "source_files": {
+    "md": "documents/研报/摩根士丹利宏观策略谈-全球市场机遇与挑战20251119/摩根士丹利宏观策略谈-全球市场机遇与挑战20251119.md",
+    "content_list": "documents/研报/摩根士丹利宏观策略谈-全球市场机遇与挑战20251119/摩根士丹利宏观策略谈-全球市场机遇与挑战20251119+内容列表.json",
+    "layout": "documents/研报/摩根士丹利宏观策略谈-全球市场机遇与挑战20251119/摩根士丹利宏观策略谈-全球市场机遇与挑战20251119+布局.json",
+    "model": "documents/研报/摩根士丹利宏观策略谈-全球市场机遇与挑战20251119/a2b7af04-1c48-427d-a8ca-8eba7d3f0367_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "摩根士丹利宏观策略谈-全球市场机遇与挑战 20251119: 摘要",
+  "subtitle": null,
+  "language": "zh",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771156141,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 6,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 35,
+      "list": 4,
+      "header": 6
+    },
+    "table_count": 0,
+    "image_count": 0,
+    "text_count": 35,
+    "list_count": 4
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "产能",
+    "短缺",
+    "延迟",
+    "优于"
+  ],
+  "quality_flags": [
+    "missing_source",
+    "missing_observation_time",
+    "missing_tickers"
+  ],
+  "quality_score": 0.4,
+  "quality_action": "block",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

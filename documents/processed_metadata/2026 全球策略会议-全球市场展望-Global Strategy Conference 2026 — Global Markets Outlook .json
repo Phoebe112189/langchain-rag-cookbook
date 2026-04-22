@@ -1,0 +1,203 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Christian Mueller-Glissmann",
+            "type": "Person"
+        },
+        {
+            "name": "Kamakshya Trivedi",
+            "type": "Person"
+        },
+        {
+            "name": "George Cole",
+            "type": "Person"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "MSCI EM",
+            "type": "Metric"
+        },
+        {
+            "name": "US Equity",
+            "type": "Sector"
+        },
+        {
+            "name": "EM Equities",
+            "type": "Sector"
+        },
+        {
+            "name": "Leveraged USD HY Credit",
+            "type": "Metric"
+        },
+        {
+            "name": "Gilt",
+            "type": "Product"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "US 10-year real yields",
+            "type": "Macro"
+        },
+        {
+            "name": "Nasdaq Volatility",
+            "type": "Metric"
+        },
+        {
+            "name": "Credit Spreads",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "MSCI EM",
+            "type": "FORECAST_TARGET",
+            "properties": {
+                "year": "2026-E",
+                "value": "1600",
+                "numeric_value": 1600.0,
+                "unit": "index_points",
+                "logic": "We expect MSCI EM to reach our 1600 target by end-2026, driven mainly by earnings.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "EM Equities",
+            "target": "Earnings",
+            "type": "GROWTH_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "Solid index returns driven by improving earnings",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Solid EM index returns in 2026 after a stellar 2025, driven largely by improving earnings.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Equity",
+            "target": "Macro Conditions",
+            "type": "VALUATION_SUPPORT",
+            "properties": {
+                "year": "2026-E",
+                "value": "Elevated but supported",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "US equity valuations are elevated but reflect supportive macro conditions like anchored inflation.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Inflation",
+            "target": "Gilt",
+            "type": "PERFORMANCE_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "Weaker inflation leads to outperformance",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "UK: Weaker inflation the key for Gilt outperformance.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Equity",
+            "target": "Leveraged USD HY Credit",
+            "type": "ASYMMETRY_COMPARISON",
+            "properties": {
+                "year": "2026-E",
+                "value": "Equities offer better asymmetry",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "When shifting more late cycle, equities usually offer a better asymmetry than credit.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "China",
+            "target": "Currency Appreciation",
+            "type": "HISTORICAL_ANALOGY",
+            "properties": {
+                "year": "2026-E",
+                "value": "Potential for large appreciation",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The last time China's external surplus was similarly dominant, it was followed by a large currency appreciation.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Central Banks",
+            "type": "POLICY_VIEW",
+            "properties": {
+                "year": "2026-E",
+                "value": "Dovish vs market pricing",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Our central bank views are generally dovish vs market pricing.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Yield Curve",
+            "target": "Goldman Sachs",
+            "type": "FORECAST_TARGET",
+            "properties": {
+                "year": "2026-E",
+                "value": "Steeper curves",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Expect steeper curves in US, DE. Flatter in UK, JP.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Equity/Bond Correlation",
+            "target": "Growth Shocks",
+            "type": "CORRELATION_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "More negative",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Equity/bond correlations more negative with growth shocks becoming more important vs. rate shocks.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Carry Trades",
+            "target": "Risk Premia",
+            "type": "LATE_CYCLE_BEHAVIOR",
+            "properties": {
+                "year": "2025/2026",
+                "value": "Compressed",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Carry risk premia across asset have compressed again, which is typical late cycle.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

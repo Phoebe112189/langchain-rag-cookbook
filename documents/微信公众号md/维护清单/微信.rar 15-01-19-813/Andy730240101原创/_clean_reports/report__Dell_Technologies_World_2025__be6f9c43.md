@@ -1,0 +1,179 @@
+# 删除报告：Dell_Technologies_World_2025第二天_创新实践.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/Dell_Technologies_World_2025第二天_创新实践.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Dell_Technologies_World_2025__be6f9c43.md
+
+## 统计
+- 原始行数: 753
+- 正则后行数: 740
+- 最终行数: 740
+- 正则删除行数(估算): 80
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 80
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9k9icslBBibmicjcYKhsl2puibKUZiaia8hPJPKFXrUC8IB1VqpibrRUySYImCZ2CicqmclXdragJPwJWCMw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9k9icslBBibmicjcYKhsl2puib1lOHNffxjnqKUakKU1Ny3fLf4QGv1AA5TSXicwjT8oDQneT1f25RDSw/640?wx_fmt=png&from=appmsg)
+- Jeff Clarke  
+- Jeff Clarke  
+- Jeff Clarke  
+- 在进入细节之前，自去年五月以来变化显著。我爱列十大清单，所以让我们以十大趋势开启今天：  
+- 基于最后一点，我们近期调研了3800多位决策者，了解影响AI采用的趋势，得出了一些有趣洞察：  
+- Jeff Clarke  
+- 由此，我们形成了Dell AI工厂战略，在企业内部建立了结构、纪律和严谨性。我们设定了一些关键标准：  
+- Jeff Clarke  
+- 这产生了大量分散在“数据孤岛”中的数据。通过数据网格整合，这些孤岛包含对我们极为宝贵的专有信息，包括：  
+- 我们内部称之为“每个服务团队成员肩上的天才”，为电话或网络支持提供最佳解决方案。我们开发了服务助手，成果显著：  
+- Jeff Clarke  
+- 企业利用生成式AI的六个主要用例包括：  
+- 基于此，我提出五点建议：  
+- Jeff Clarke  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Brian Venturo！  
+- Jeff Clarke  
+- Jeff Clarke  
+- 结合我们对AI的了解和过去一年的客户经验：  
+- 来看视频：  
+- \[视频播放\]  
+- Jeff Clarke  
+- Arthur Lewis  
+- Arthur Lewis  
+- 深入了解Dell AI数据平台的组件：  
+- Arthur Lewis  
+- Arthur Lewis  
+- Aidan Gomez  
+- Arthur Lewis  
+- Aidan Gomez  
+- Aidan Gomez  
+- Arthur Lewis  
+- Aidan Gomez  
+- Arthur Lewis  
+- Aidan Gomez  
+- Arthur Lewis  
+- Aidan Gomez  
+- Arthur Lewis  
+- 全球数据中心正向解耦基础设施转变，越来越多客户采用多虚拟化管理程序环境，原因有三：  
+- Arthur Lewis  
+- Sam Burd  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Sam Burd  
+- Sam Burd  
+- Sam Burd  
+- Jeff Clarke  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9k9icslBBibmicjcYKhsl2puibKUZiaia8hPJPKFXrUC8IB1VqpibrRUySYImCZ2CicqmclXdragJPwJWCMw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9k9icslBBibmicjcYKhsl2puib1lOHNffxjnqKUakKU1Ny3fLf4QGv1AA5TSXicwjT8oDQneT1f25RDSw/640?wx_fmt=png&from=appmsg)
+- Jeff Clarke  
+- Jeff Clarke  
+- Jeff Clarke  
+- 在进入细节之前，自去年五月以来变化显著。我爱列十大清单，所以让我们以十大趋势开启今天：  
+- 基于最后一点，我们近期调研了3800多位决策者，了解影响AI采用的趋势，得出了一些有趣洞察：  
+- Jeff Clarke  
+- 由此，我们形成了Dell AI工厂战略，在企业内部建立了结构、纪律和严谨性。我们设定了一些关键标准：  
+- Jeff Clarke  
+- 这产生了大量分散在“数据孤岛”中的数据。通过数据网格整合，这些孤岛包含对我们极为宝贵的专有信息，包括：  
+- 我们内部称之为“每个服务团队成员肩上的天才”，为电话或网络支持提供最佳解决方案。我们开发了服务助手，成果显著：  
+- Jeff Clarke  
+- 企业利用生成式AI的六个主要用例包括：  
+- 基于此，我提出五点建议：  
+- Jeff Clarke  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Jeff Clarke  
+- Brian Venturo  
+- Brian Venturo！  
+- Jeff Clarke  
+- Jeff Clarke  
+- 结合我们对AI的了解和过去一年的客户经验：  
+- 来看视频：  
+- \[视频播放\]  
+- Jeff Clarke  
+- Arthur Lewis  
+- Arthur Lewis  
+- 深入了解Dell AI数据平台的组件：  
+- Arthur Lewis  
+- Arthur Lewis  
+- Aidan Gomez  
+- Arthur Lewis  
+- Aidan Gomez  
+- Aidan Gomez  
+- Arthur Lewis  
+- Aidan Gomez  
+- Arthur Lewis  
+- Aidan Gomez  
+- Arthur Lewis  
+- Aidan Gomez  
+- Arthur Lewis  
+- 全球数据中心正向解耦基础设施转变，越来越多客户采用多虚拟化管理程序环境，原因有三：  
+- Arthur Lewis  
+- Sam Burd  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Rob Johnson  
+- Sam Burd  
+- Sam Burd  
+- Sam Burd  
+- Sam Burd  
+- Jeff Clarke  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

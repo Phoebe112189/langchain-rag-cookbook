@@ -1,0 +1,146 @@
+{
+  "company_focus": "Goldman Sachs",
+  "entities": [
+    {"name": "Goldman Sachs", "type": "Company"},
+    {"name": "Gold", "type": "Metric"},
+    {"name": "Central Banks", "type": "Company"},
+    {"name": "Oil", "type": "Sector"},
+    {"name": "Brent Oil Price", "type": "Metric"},
+    {"name": "Natural Gas", "type": "Sector"},
+    {"name": "Copper", "type": "Metric"},
+    {"name": "Aluminium", "type": "Metric"},
+    {"name": "Iron Ore", "type": "Metric"},
+    {"name": "Daan Struyven", "type": "Person"},
+    {"name": "Samantha Dart", "type": "Person"},
+    {"name": "Power Race", "type": "Macro"},
+    {"name": "Supply Waves", "type": "Macro"}
+  ],
+  "relations": [
+    {
+      "source": "Goldman Sachs",
+      "target": "Gold",
+      "type": "TARGET_PRICE_FORECAST",
+      "properties": {
+        "year": "2026-12/E",
+        "value": "$4,900/oz",
+        "numeric_value": 4900.0,
+        "unit": "USD/oz",
+        "logic": "Driven by persistent demand from central banks and investors competing for limited bullion; see upside risks to forecast.",
+        "weight": 1.0,
+        "is_forecast": true
+      }
+    },
+    {
+      "source": "Central Banks",
+      "target": "Gold",
+      "type": "DEMAND_DRIVER",
+      "properties": {
+        "year": "2026",
+        "value": "Sticky Demand",
+        "numeric_value": null,
+        "unit": "Tonnes",
+        "logic": "Central bank reserves diversification remains a structural support for gold prices.",
+        "weight": 0.9,
+        "is_forecast": false
+      }
+    },
+    {
+      "source": "Goldman Sachs",
+      "target": "Brent Oil Price",
+      "type": "PRICE_FORECAST",
+      "properties": {
+        "year": "2026-E",
+        "value": "$70-$85/bbl range",
+        "numeric_value": 77.5,
+        "unit": "USD/bbl",
+        "logic": "Market balance between OPEC+ spare capacity and geopolitical supply risks.",
+        "weight": 0.8,
+        "is_forecast": true
+      }
+    },
+    {
+      "source": "Goldman Sachs",
+      "target": "Copper",
+      "type": "TARGET_PRICE_FORECAST",
+      "properties": {
+        "year": "2026-E",
+        "value": "$12,000/t",
+        "numeric_value": 12000.0,
+        "unit": "USD/t",
+        "logic": "Beneficiary of the 'Power Race' (AI data centers and grid electrification) amid supply concentration.",
+        "weight": 1.0,
+        "is_forecast": true
+      }
+    },
+    {
+      "source": "Power Race",
+      "target": "Copper",
+      "type": "DEMAND_DRIVER",
+      "properties": {
+        "year": "2026",
+        "value": "Structural Uplift",
+        "numeric_value": null,
+        "unit": null,
+        "logic": "AI-driven power infrastructure expansion significantly increases copper intensity.",
+        "weight": 0.9,
+        "is_forecast": false
+      }
+    },
+    {
+      "source": "Goldman Sachs",
+      "target": "Natural Gas",
+      "type": "MARKET_OUTLOOK",
+      "properties": {
+        "year": "2026-E",
+        "value": "Supply Waves incoming",
+        "numeric_value": null,
+        "unit": null,
+        "logic": "Anticipating a shift toward oversupply as new global LNG capacity comes online.",
+        "weight": 0.7,
+        "is_forecast": true
+      }
+    },
+    {
+      "source": "Goldman Sachs",
+      "target": "Aluminium",
+      "type": "STOCK_RATING",
+      "properties": {
+        "year": "2026-E",
+        "value": "Constructive",
+        "numeric_value": null,
+        "unit": null,
+        "logic": "Supply constraints and demand from energy transition technologies.",
+        "weight": 0.6,
+        "is_forecast": false
+      }
+    },
+    {
+      "source": "Goldman Sachs",
+      "target": "Iron Ore",
+      "type": "PRICE_FORECAST",
+      "properties": {
+        "year": "2026-E",
+        "value": "$90/t",
+        "numeric_value": 90.0,
+        "unit": "USD/t",
+        "logic": "Facing 'Supply Waves' from low-cost producers (Simandou) and muted Chinese steel demand.",
+        "weight": 0.8,
+        "is_forecast": true
+      }
+    },
+    {
+      "source": "Supply Waves",
+      "target": "Iron Ore",
+      "type": "PRICE_DRAG",
+      "properties": {
+        "year": "2026",
+        "value": "Bearish",
+        "numeric_value": null,
+        "unit": null,
+        "logic": "New supply cycles in bulk commodities create downside pressure.",
+        "weight": 0.7,
+        "is_forecast": false
+      }
+    }
+  ]
+}

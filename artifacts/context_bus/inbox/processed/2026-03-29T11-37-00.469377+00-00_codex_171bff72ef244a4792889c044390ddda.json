@@ -1,0 +1,29 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "019c8560-7844-75b1-884f-bf34b456c92b",
+  "thread_id": null,
+  "task_id": "ucb_mainline_history",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T11:37:00.469377+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "ucb",
+    "mainline",
+    "query_router",
+    "telemetry",
+    "canary",
+    "fasttext",
+    "training",
+    "session_end"
+  ],
+  "excerpt": "user: Session end marker\nassistant: 本 session 主线对话历史摘要：1) 先读取并执行 UCB_RUNBOOK_LATEST.md，确认存量迁移与 session bridge 的标准做法；2) 按用户要求把本 session 主线历史写入 UCB，完成 start/end 桥接与验收；3) 期间围绕 QueryRouter、RouterDecision、telemetry、Canary 控制与 FastText 路由探针做了多轮兼容性重构，最终实现了：Canary 默认启用 5% 放量、canary/control 分桶打标、canary 桶融合语义探针概率参与路由权重、control 桶保持规则路径、telemetry 追加写入 rag_telemetry.jsonl、retrieval 状态仅保留 is_empty_retrieval 和 retry_count；4) 所有相关单测已通过；5) 随后用户明确要求停止主干加法，转入养模型阶段，接下来工作重点是让 Canary 真实采样 3-5 天、周末从 rag_telemetry.jsonl 抽样整理训练数据、重训 FastText intent classifier，并观察 Canary 桶空回率是否下降；6) 本轮最后根据 runbook 以增量方式把当前 session 的主线历史写入 UCB。",
+  "summary": "user: Session end marker\nassistant: 本 session 主线对话历史摘要：1) 先读取并执行 UCB_RUNBOOK_LATEST.md，确认存量迁移与 session bridge 的标准做法；2) 按用户要求把本 session 主线历史写入 UCB，完成 start/end 桥接与验收；3) 期间围绕 QueryRouter、RouterDecision、telemetry、Canary 控制与 FastText 路由探针做了多轮兼容性重构，最终实现了：Canary 默认启用 5% 放量、canary/control 分桶打标、canary 桶融合语义探针概率参与路由权重、control 桶保持规则路径、telemetry 追加写入 rag_telemetry.jsonl、retrieval 状态仅保留 is_empty_retrieval 和 retry_count；4) 所有相关单测已通过；5) 随后用户明确要求停止主干加法，转入养模型阶段，接下来工作重点是让 Canary 真实采样 3-5 天、周末从 rag_telemetry.jsonl 抽样整理训练数据、重训 FastText intent classifier，并观察 Canary 桶空回率是否下降；6) 本轮最后根据 runbook 以增量方式把当前 session 的主线历史写入 UCB。",
+  "payload": {
+    "user_text_excerpt": "Session end marker",
+    "assistant_text_excerpt": "本 session 主线对话历史摘要：1) 先读取并执行 UCB_RUNBOOK_LATEST.md，确认存量迁移与 session bridge 的标准做法；2) 按用户要求把本 session 主线历史写入 UCB，完成 start/end 桥接与验收；3) 期间围绕 QueryRouter、RouterDecision、telemetry、Canary 控制与 FastText 路由探针做了多轮兼容性重构，最终实现了：Canary 默认启用 5% 放量、canary/control 分桶打标、canary 桶融合语义探针概率参与路由权重、control 桶保持规则路径、telemetry 追加写入 rag_telemetry.jsonl、retrieval 状态仅保留 is_empty_retrieval 和 retry_count；4) 所有相关单测已通过；5) 随后用户明确要求停止主干加法，转入养模型阶段，接下来工作重点是让 Canary 真实采样 3-5 天、周末从 rag_telemetry.jsonl 抽样整理训练数据、重训 FastText intent classifier，并观察 Canary 桶空回率是否下降；6) 本轮最后根据 runbook 以增量方式把当前 session 的主线历史写入 UCB。"
+  },
+  "need_raw": false,
+  "importance": 40
+}

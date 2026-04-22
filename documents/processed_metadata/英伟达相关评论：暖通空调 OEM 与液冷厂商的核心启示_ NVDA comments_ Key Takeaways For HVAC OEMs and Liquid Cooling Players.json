@@ -1,0 +1,153 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "Trane Technologies (TT)",
+            "type": "Company"
+        },
+        {
+            "name": "Johnson Controls (JCI)",
+            "type": "Company"
+        },
+        {
+            "name": "Carrier (CARR)",
+            "type": "Company"
+        },
+        {
+            "name": "nVent (NVT)",
+            "type": "Company"
+        },
+        {
+            "name": "Vertiv (VRT)",
+            "type": "Company"
+        },
+        {
+            "name": "Vera Rubin",
+            "type": "Product"
+        },
+        {
+            "name": "Water Chillers",
+            "type": "Product"
+        },
+        {
+            "name": "Liquid Cooling",
+            "type": "Product"
+        },
+        {
+            "name": "Jensen Huang",
+            "type": "Person"
+        },
+        {
+            "name": "CES 2026",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Jensen Huang",
+            "target": "Vera Rubin",
+            "type": "PRODUCT_ANNOUNCEMENT",
+            "properties": {
+                "year": "2026",
+                "value": "Major power/efficiency advancements",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Discussed next-gen chip platform Vera Rubin at CES 2026.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Vera Rubin",
+            "target": "Water Chillers",
+            "type": "TECHNOLOGY_DISRUPTION",
+            "properties": {
+                "year": "2028+",
+                "value": "Not necessary at chip level",
+                "numeric_value": 45.0,
+                "unit": "degree_C",
+                "logic": "Vera Rubin can use liquid cooling for 45°C water efficiently without chillers at the rack level.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Trane Technologies (TT)",
+            "type": "STOCK_VIEW",
+            "properties": {
+                "year": "2026",
+                "value": "Unwarranted sell-off",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Traditional chillers are still needed to cool the broader data center complex; sell-off was overdone.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Trane Technologies (TT)",
+            "target": "NVIDIA",
+            "type": "COLLABORATION",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "Thermal management reference design",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Announced collaboration on a thermal management system for next-gen chips.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Vertiv (VRT)",
+            "type": "STOCK_VIEW",
+            "properties": {
+                "year": "2026",
+                "value": "Positive for Liquid Cooling",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Trend toward liquid cooling at the chip level directly benefits specialized cooling companies.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "nVent (NVT)",
+            "type": "STOCK_VIEW",
+            "properties": {
+                "year": "2026",
+                "value": "Positive for Liquid Cooling",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Shift to direct liquid cooling architectures favors nVent's portfolio.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Liquid Cooling",
+            "target": "Water Chillers",
+            "type": "COMPLEMENTARY_REL",
+            "properties": {
+                "year": "2026",
+                "value": "Hybrid approach",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Chillers handle peak load and facility heat transfer, while liquid cooling manages chip-level heat.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

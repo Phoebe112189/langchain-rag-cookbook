@@ -1,0 +1,139 @@
+# 删除报告：AMD_vs_NVIDIA_推理基准测试_谁胜出_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/AMD_vs_NVIDIA_推理基准测试_谁胜出_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__AMD_vs_NVIDIA__f9b766e1.md
+
+## 统计
+- 原始行数: 491
+- 正则后行数: 426
+- 最终行数: 426
+- 正则删除行数(估算): 60
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 60
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM978ZJFFXJ9g1DqtOZpRGNY9Vx5CHcNnYfNtwwfSyDBFicBIEzMMAP3AQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9a19OmJXCzoUTTBZjNsW9d0kAlaicYoicJs5ul38rv1pGIrROQVaJPYhw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9uLWnxPeOqsSW9e4juHdLlks7pdCiaMJsuNpgAFy74SoIp7SYHX7wKNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9yibH3F0m0vic6gPFtXciaAnicmOUCibyAVbxmOzU0Od3Y01UaSIBBZc7uHA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM93t8micKu1EDqDGv8GMhziazddroSRj4QHUeaJox5RYbOm7rw4hiaBOn0Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9EicxibyEU11evNAG0B9jTIStia1BXMYZiclX6fGt7Ge8fzye7YUvqrWt7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9DOU1J0mWP6JEs7fhibNzRyjWnBYylhicWiaOeic5f1OmCCbbQzpRK4p2aA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9jd590l7icsSE1sChicSwUwesUDrXqVeY2Q3bcDbMW5icAEeOlMMN33onw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9v35LLiaNujBN1kMNljPiaAn1BDq6aMmKYYpmoTp4MictjtWJgWFM8LxVg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM95icoKZNox8gq0uvz7fZCbBuUCanmAmA7kLdArFTFVhNLmF138Lo0jGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9wdU6uvxxwIb8RscyGM6krBSlztenV7FoWcrcsZ5MztXsNVzykRZl8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9cY8EfF7jsD5Nv7Wj4OoPyB2LVAic7WbSZbd46VbuibbPo4YF4ia3EHqkw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9944F1d42zWVkflH8Nx5lL293UouvSYPkMwgDMXOEMicWmEQMoNkHpGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9iaicYtyyNoADibmuHTx1Ku9hysiaxPbZ5ElU5VILibbjFrL1c82oNde6nVA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9fr9dLZf4uibMcu181PDYwBnoYkSAHqa64Yq2hBEiaYFUcbvdEZcSibYuQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9jMo0x5YOauWxYoeSVabXslogNw7xV0dXJRMtMBMx8UL4c4PqUWa99w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM95O0rZIqNAMo5xjwW98qjwr35FZFkUtaTicfqKzuFkmc8ia5s2beP5Arg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9IHanlsz5R65OrAI5VwmP8UbMaR77NcWAfU0FibpCyDkePiaZjHISVdkQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9RnK79wxKRtwUJ2TqzygaiaVrIc2GKEccicia28TlXWYPxvC0LmfltxlKQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9ribNvfyX4YfsJqodvg0BXjUamxLLiahx24C4nq23hIqn3Gqsteq79l2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9frJIIvgEskCwIRru09bRRBRJSVjFzrvHzRakm48y3Rw9aTUo2JIrew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9wV2syUx02osG5AX2pd844Y8ylF4kEDHq0DLZX0eWgCRokO1Liaze0IQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9TUZLasuJ8Zmnztk100gmIxGibddr7Zy7cmUSLX1hLL9QEbKTNAzdkPQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9Z9iaNalWpSPfAnX7S2Ow6yZ6t88J1YL8Yia1NxzOMPtxbd7grphQv4gA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9FFMicNVLwUPbjDm11bsXMnkqYBevOCscnj32TRuStHAibVmBYAW0gSiaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM96akzgIbzSkHHSmzdM58lll80gpB3h9DsvrKWibktb7o3ZU31h41LN7A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9ickv8OiaMJBCGEqbJBriarNmdQuPBvTicMxGFESZRhcoZticGTC1hbChPNw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM94bGrkMwH6xXzc4EtL8PLuvHpSlzSLcJovS0ZUa0XibGibn6SVwiaLdEBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9Cmeyiau18qRg03sv5BLmPH6aR4VgN3pZozxROmsAk44fW5OJQ8xAoCA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9KMR9stvaHLmaSW5oyZiaelq8U7wm07NHpx2KxolTO5msVr69icR1Ne1w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9RibF19ZfFS0S0Jr2RoSLpJ6QjYibF3ytCgWoQbe7ftLIz3icTBUA9FWhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9p5Ck0fIkDcnATsKFJ24AAOiasltiaCKtO1TskYcN5ziaL7L4CRdcSrywg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM953tTCSXZDSNbEThwoWttKczbHLsKebp90UJq02E2NmEmKGukCZTrog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9eQ3fLPhdqKt32KeyGnmHiaSAu6UicwEQft8ekb9RYxMicCXmKV5HKEGgw/640?wx_fmt=png&from=appmsg)
+- 2025年第二季度，H200目前1个月期合同市场租赁价格约为2.5美元/小时/GPU，价格差异很大，低质量云的价格更低。MI325X的单月租赁合同不存在，而MI300X的单月租赁合同价格超过2.5美元/小时，这使得MI300X缺乏租赁竞争力。下面，我们计算了MI300X和MI325X的单月租赁价格，以便它们能够与NVIDIA H200的租赁价格相媲美。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9V4R2v8s9CUzUxgk5wUb9qZlewUozeZHfYEOTL84kulq9OVWEgQiaGtw/640?wx_fmt=png&from=appmsg)
+- 对于翻译和聊天工作负载（1k 输入，1k 输出），MI300X 的租赁价格需要达到 1.9 美元/小时才能与 H200 竞争。MI325X 的租赁价格需要低于 2.5 美元/小时（1 个月合约期），才能与 H200 竞争。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9pgB6nkdLMTE5zR5YE0wJAFiajfEd0xiaR6b1MibKd3xZDic7ClZjpGd52w/640?wx_fmt=png&from=appmsg)
+- 对于推理任务（1k 输入，4k 输出），MI300X 的 1 个月合约价格需要低于 2.1-2.4 美元/小时，才能与 H200 的性价比相媲美。对于 MI325，其价格需要介于 2.75 美元/小时/GPU 到 3 美元/小时/GPU 之间，具体取决于交互性，才能具有竞争力。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM92td2Z8x2M1moboiatI3E7CefomyG9ksauclK1dAv4zR3Y4jmicph3nXw/640?wx_fmt=png&from=appmsg)
+- 对于汇总任务（4k 输入，1k 输出），MI325X 1 个月合同的价格应为 2.75 至 3 美元/小时，而 MI300X 的价格应为 2.1 至 2.4 美元/小时。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9KxKicwBZOY4mwMoGJaTicYBiaDmoE9anN13v7KTYibVSpjyiaPeFqUqR0CQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9YQx8rsicTa58tobWbl9Qw96vvXf0DCWGb2BCY3Hl7RJmUKxapch0z3Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9b4MibLM2YcrPatD7NX7lfYyUKPSNSlj6Rdb6keqe5qQKaSJZBQuMqdA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9XAziapDBNRw4noP6OpISXwHjKJicaJN0KCldSytIBhFYYSK180pYGmJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9agWynqCSaqYlrXsL0TaZqw8icYTEu6rGjUDq61GTIpIL31fdC0dtFPg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM91e7LuhBDGcw6iaktzdWBIaFs0o28Y6f8hL5jCv0eWFRHOhULgg6SOGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9omTGURoOMkII5l2zpXDkyrxeSJRkDuBlfCcRtZD5uU2TiaOmL4PDmwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9fVU1eZ9F13c4SbAzQIA0A3ba0QXBjBwzYpFsRQJquSjNdZ1hDcoDvw/640?wx_fmt=png&from=appmsg)
+- 来源：北京大学
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM98GfsFicKibMFJuWIy63z7FiaZEqdB3oXEicbyPT9L91ur0haibVkXTmUpyw/640?wx_fmt=png&from=appmsg)
+- 来源：LMSys
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9rZJZH2XuPbqnWE18Jb2l1yeBRPXiaiaict1enz0x2w8zks6qF7qtCmT9w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9jlvZ1Jj9G4WWibIvQiaDvjCgWOJfxZcp0sR7oo65nPDqJSg2gzoVgM9w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM97wXPvlsst6NCmFhJTd5ibDw8OuDmWQwd0XdVjKZ011eVx5vRVCxcT3A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9WpBSLa2yA58EKOICLfrADvKUXKkoj3HF686oQNWmKQMzNtmricbxvRQ/640?wx_fmt=png&from=appmsg)
+- 除了 NVIDIA Dynamo，我们还看到越来越多的分布式服务库。例如，在DeepSeek 推理系统复制尝试中，SGLang 团队使用Mooncake Transfer Engine进行键值缓存传输。Mooncake Transfer Engine 是一个高性能、零拷贝的数据传输库。Mooncake Transfer Engine 最初设计为 Mooncake 服务平台的一部分，现在作为后端插件集成到 NIXL 中。最近，Red Hat AI 宣布推出 llm-d，这是一个 Kubernetes 原生的分布式推理框架，也使用 NIXL 进行键值缓存传输。NIXL 的普及意味着 NVIDIA GPU 将获得一流和最新的支持。如果 AMD 不努力支持开发者，同样的软件碎片化问题将再次发生。 
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM978ZJFFXJ9g1DqtOZpRGNY9Vx5CHcNnYfNtwwfSyDBFicBIEzMMAP3AQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9a19OmJXCzoUTTBZjNsW9d0kAlaicYoicJs5ul38rv1pGIrROQVaJPYhw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9uLWnxPeOqsSW9e4juHdLlks7pdCiaMJsuNpgAFy74SoIp7SYHX7wKNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9yibH3F0m0vic6gPFtXciaAnicmOUCibyAVbxmOzU0Od3Y01UaSIBBZc7uHA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM93t8micKu1EDqDGv8GMhziazddroSRj4QHUeaJox5RYbOm7rw4hiaBOn0Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9EicxibyEU11evNAG0B9jTIStia1BXMYZiclX6fGt7Ge8fzye7YUvqrWt7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9DOU1J0mWP6JEs7fhibNzRyjWnBYylhicWiaOeic5f1OmCCbbQzpRK4p2aA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9jd590l7icsSE1sChicSwUwesUDrXqVeY2Q3bcDbMW5icAEeOlMMN33onw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9v35LLiaNujBN1kMNljPiaAn1BDq6aMmKYYpmoTp4MictjtWJgWFM8LxVg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM95icoKZNox8gq0uvz7fZCbBuUCanmAmA7kLdArFTFVhNLmF138Lo0jGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9wdU6uvxxwIb8RscyGM6krBSlztenV7FoWcrcsZ5MztXsNVzykRZl8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9cY8EfF7jsD5Nv7Wj4OoPyB2LVAic7WbSZbd46VbuibbPo4YF4ia3EHqkw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9944F1d42zWVkflH8Nx5lL293UouvSYPkMwgDMXOEMicWmEQMoNkHpGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9iaicYtyyNoADibmuHTx1Ku9hysiaxPbZ5ElU5VILibbjFrL1c82oNde6nVA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9fr9dLZf4uibMcu181PDYwBnoYkSAHqa64Yq2hBEiaYFUcbvdEZcSibYuQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9jMo0x5YOauWxYoeSVabXslogNw7xV0dXJRMtMBMx8UL4c4PqUWa99w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM95O0rZIqNAMo5xjwW98qjwr35FZFkUtaTicfqKzuFkmc8ia5s2beP5Arg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9IHanlsz5R65OrAI5VwmP8UbMaR77NcWAfU0FibpCyDkePiaZjHISVdkQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9RnK79wxKRtwUJ2TqzygaiaVrIc2GKEccicia28TlXWYPxvC0LmfltxlKQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9ribNvfyX4YfsJqodvg0BXjUamxLLiahx24C4nq23hIqn3Gqsteq79l2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9frJIIvgEskCwIRru09bRRBRJSVjFzrvHzRakm48y3Rw9aTUo2JIrew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9wV2syUx02osG5AX2pd844Y8ylF4kEDHq0DLZX0eWgCRokO1Liaze0IQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9TUZLasuJ8Zmnztk100gmIxGibddr7Zy7cmUSLX1hLL9QEbKTNAzdkPQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9Z9iaNalWpSPfAnX7S2Ow6yZ6t88J1YL8Yia1NxzOMPtxbd7grphQv4gA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9FFMicNVLwUPbjDm11bsXMnkqYBevOCscnj32TRuStHAibVmBYAW0gSiaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM96akzgIbzSkHHSmzdM58lll80gpB3h9DsvrKWibktb7o3ZU31h41LN7A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9ickv8OiaMJBCGEqbJBriarNmdQuPBvTicMxGFESZRhcoZticGTC1hbChPNw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM94bGrkMwH6xXzc4EtL8PLuvHpSlzSLcJovS0ZUa0XibGibn6SVwiaLdEBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9Cmeyiau18qRg03sv5BLmPH6aR4VgN3pZozxROmsAk44fW5OJQ8xAoCA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9KMR9stvaHLmaSW5oyZiaelq8U7wm07NHpx2KxolTO5msVr69icR1Ne1w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9RibF19ZfFS0S0Jr2RoSLpJ6QjYibF3ytCgWoQbe7ftLIz3icTBUA9FWhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9p5Ck0fIkDcnATsKFJ24AAOiasltiaCKtO1TskYcN5ziaL7L4CRdcSrywg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM953tTCSXZDSNbEThwoWttKczbHLsKebp90UJq02E2NmEmKGukCZTrog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9eQ3fLPhdqKt32KeyGnmHiaSAu6UicwEQft8ekb9RYxMicCXmKV5HKEGgw/640?wx_fmt=png&from=appmsg)
+- 2025年第二季度，H200目前1个月期合同市场租赁价格约为2.5美元/小时/GPU，价格差异很大，低质量云的价格更低。MI325X的单月租赁合同不存在，而MI300X的单月租赁合同价格超过2.5美元/小时，这使得MI300X缺乏租赁竞争力。下面，我们计算了MI300X和MI325X的单月租赁价格，以便它们能够与NVIDIA H200的租赁价格相媲美。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9V4R2v8s9CUzUxgk5wUb9qZlewUozeZHfYEOTL84kulq9OVWEgQiaGtw/640?wx_fmt=png&from=appmsg)
+- 对于翻译和聊天工作负载（1k 输入，1k 输出），MI300X 的租赁价格需要达到 1.9 美元/小时才能与 H200 竞争。MI325X 的租赁价格需要低于 2.5 美元/小时（1 个月合约期），才能与 H200 竞争。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9pgB6nkdLMTE5zR5YE0wJAFiajfEd0xiaR6b1MibKd3xZDic7ClZjpGd52w/640?wx_fmt=png&from=appmsg)
+- 对于推理任务（1k 输入，4k 输出），MI300X 的 1 个月合约价格需要低于 2.1-2.4 美元/小时，才能与 H200 的性价比相媲美。对于 MI325，其价格需要介于 2.75 美元/小时/GPU 到 3 美元/小时/GPU 之间，具体取决于交互性，才能具有竞争力。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM92td2Z8x2M1moboiatI3E7CefomyG9ksauclK1dAv4zR3Y4jmicph3nXw/640?wx_fmt=png&from=appmsg)
+- 对于汇总任务（4k 输入，1k 输出），MI325X 1 个月合同的价格应为 2.75 至 3 美元/小时，而 MI300X 的价格应为 2.1 至 2.4 美元/小时。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9KxKicwBZOY4mwMoGJaTicYBiaDmoE9anN13v7KTYibVSpjyiaPeFqUqR0CQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9YQx8rsicTa58tobWbl9Qw96vvXf0DCWGb2BCY3Hl7RJmUKxapch0z3Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9b4MibLM2YcrPatD7NX7lfYyUKPSNSlj6Rdb6keqe5qQKaSJZBQuMqdA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9XAziapDBNRw4noP6OpISXwHjKJicaJN0KCldSytIBhFYYSK180pYGmJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9agWynqCSaqYlrXsL0TaZqw8icYTEu6rGjUDq61GTIpIL31fdC0dtFPg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM91e7LuhBDGcw6iaktzdWBIaFs0o28Y6f8hL5jCv0eWFRHOhULgg6SOGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9omTGURoOMkII5l2zpXDkyrxeSJRkDuBlfCcRtZD5uU2TiaOmL4PDmwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9fVU1eZ9F13c4SbAzQIA0A3ba0QXBjBwzYpFsRQJquSjNdZ1hDcoDvw/640?wx_fmt=png&from=appmsg)
+- 来源：北京大学
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM98GfsFicKibMFJuWIy63z7FiaZEqdB3oXEicbyPT9L91ur0haibVkXTmUpyw/640?wx_fmt=png&from=appmsg)
+- 来源：LMSys
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9rZJZH2XuPbqnWE18Jb2l1yeBRPXiaiaict1enz0x2w8zks6qF7qtCmT9w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9jlvZ1Jj9G4WWibIvQiaDvjCgWOJfxZcp0sR7oo65nPDqJSg2gzoVgM9w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM97wXPvlsst6NCmFhJTd5ibDw8OuDmWQwd0XdVjKZ011eVx5vRVCxcT3A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLX9iahfZe96JfhsTxKAhTM9WpBSLa2yA58EKOICLfrADvKUXKkoj3HF686oQNWmKQMzNtmricbxvRQ/640?wx_fmt=png&from=appmsg)
+- 除了 NVIDIA Dynamo，我们还看到越来越多的分布式服务库。例如，在DeepSeek 推理系统复制尝试中，SGLang 团队使用Mooncake Transfer Engine进行键值缓存传输。Mooncake Transfer Engine 是一个高性能、零拷贝的数据传输库。Mooncake Transfer Engine 最初设计为 Mooncake 服务平台的一部分，现在作为后端插件集成到 NIXL 中。最近，Red Hat AI 宣布推出 llm-d，这是一个 Kubernetes 原生的分布式推理框架，也使用 NIXL 进行键值缓存传输。NIXL 的普及意味着 NVIDIA GPU 将获得一流和最新的支持。如果 AMD 不努力支持开发者，同样的软件碎片化问题将再次发生。 

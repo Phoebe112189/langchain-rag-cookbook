@@ -1,0 +1,35 @@
+# 删除报告：这波美元汇率见底了吗_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/宏观策略/BFC原创/这波美元汇率见底了吗_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/宏观策略/BFC原创/_clean_reports/report__doc__96ae7bd0.md
+
+## 统计
+- 原始行数: 106
+- 正则后行数: 64
+- 最终行数: 64
+- 正则删除行数(估算): 8
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 8
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/xU0jybvUPLv30ynUBibODqbDWxNYicnmhuZ272DRCMyicKKUL764Nd9YcHejibnNqOpiavYhyGdwkfGGibTB9o7DjhbQ/0?wx_fmt=jpeg)
+- 原创 小民 小民 [BFC汇谈](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLv30ynUBibODqbDWxNYicnmhuBu5D9GRKhwhKg0JMC4a0Rj9icxRBn6ywdPnYib5HtYSic1T2W4ibL94GYw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLv30ynUBibODqbDWxNYicnmhuczQiahBFqAQNF3aV9BBUsy9gviaXiamJLO57KNAlJViaSOJs4Kk85WupPg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLv30ynUBibODqbDWxNYicnmhue0czFUODCbbHSB5A5KicmS4sWEWexwuRFNoN7JvNKXUiaibtFBrOyZyRw/640?wx_fmt=png&from=appmsg)
+- 免责声明：本公众号登载的内容不构成对任何人的投资建议，阅读者应根据自身情况自主做出投资决策并承担相应风险。对依据或者使用本公众号内容所造成的一切后果，作者均不承担任何法律责任。
+- **BFC 汇谈  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/xU0jybvUPLv30ynUBibODqbDWxNYicnmhuZ272DRCMyicKKUL764Nd9YcHejibnNqOpiavYhyGdwkfGGibTB9o7DjhbQ/0?wx_fmt=jpeg)
+- 原创 小民 小民 [BFC汇谈](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLv30ynUBibODqbDWxNYicnmhuBu5D9GRKhwhKg0JMC4a0Rj9icxRBn6ywdPnYib5HtYSic1T2W4ibL94GYw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLv30ynUBibODqbDWxNYicnmhuczQiahBFqAQNF3aV9BBUsy9gviaXiamJLO57KNAlJViaSOJs4Kk85WupPg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLv30ynUBibODqbDWxNYicnmhue0czFUODCbbHSB5A5KicmS4sWEWexwuRFNoN7JvNKXUiaibtFBrOyZyRw/640?wx_fmt=png&from=appmsg)
+- 免责声明：本公众号登载的内容不构成对任何人的投资建议，阅读者应根据自身情况自主做出投资决策并承担相应风险。对依据或者使用本公众号内容所造成的一切后果，作者均不承担任何法律责任。
+- **BFC 汇谈  

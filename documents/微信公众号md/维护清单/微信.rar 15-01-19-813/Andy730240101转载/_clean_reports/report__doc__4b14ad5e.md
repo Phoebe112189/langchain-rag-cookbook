@@ -1,0 +1,111 @@
+# 删除报告：从芯粒到机柜_聊聊大模型浪潮下的开放互连.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101转载/从芯粒到机柜_聊聊大模型浪潮下的开放互连.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101转载/_clean_reports/report__doc__4b14ad5e.md
+
+## 统计
+- 原始行数: 347
+- 正则后行数: 269
+- 最终行数: 269
+- 正则删除行数(估算): 46
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 46
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia6lJSE2t2b8dMvI7hG8BoHQfOzBRvqGNltbbdCvZobYyKfIqpLAicjdg/0?wx_fmt=jpeg)
+- 陈健 陈健 [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 推荐阅读：
+- 1.  [AI互连的关键竞争：开放以太网与NVIDIA的生态系统](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247506563&idx=1&sn=b70bfc1fade5b3f9821b707b1be759c0&scene=21#wechat_redirect)
+- 2.  [ESUN Scale-Up Networking倡议：OCP 2025聚焦AI互连标准](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247506466&idx=1&sn=b54eeeffe3441bd91df0f6a89f138dde&scene=21#wechat_redirect)
+- 3.  [释放CXL潜力：革新服务器内存与性能（SNIA网络研讨会）](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247503615&idx=1&sn=ad9ef0707bb9c8ae0b3ffa438a4be887&scene=21#wechat_redirect)
+- 4.  [UCIe与下一代AI芯片互连技术](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247502909&idx=1&sn=efc158429a0eab2881f944ac5409714c&scene=21#wechat_redirect)
+- 5.  [UALink 1.0发布：AI与HPC互连技术的开放革命](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247503374&idx=2&sn=2c0a92ae15f4266bbe2f95fafc7c6fd8&scene=21#wechat_redirect)
+- 6.  [UEC 1.0：扩展HPC-AI的高性能新标准](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247505035&idx=1&sn=554c17e534a7642aeca402d064fd3968&scene=21#wechat_redirect)
+- 7.  [NVLink Fusion如何巩固NVIDIA在AI基础设施的主导地位？](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247504239&idx=1&sn=821bbab60881ffd88f7003809a76ee87&scene=21#wechat_redirect)
+- 8.  [NVIDIA收购Enfabrica核心技术与团队，加速构建AI互连架构](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247506019&idx=1&sn=39d5a666c2903c662cd8941a10afbaa5&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaRGZYJs8un1EBIpFYCahJp19jCjYl5GNJTiarUL0Sb0FzdcSPrLvbhaw/640?wx_fmt=png&from=appmsg)
+- 作者：阿里云服务器研发团队 陈健
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaffMKeic8s3njOnr7yjpVNGJr1MX2ytaRibuwYa0DjnAGB5xczQYrCVUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia7wibmpClr3bOqZTE2fto3Hr957rN4oRaTR4PUibGtDvz5ICmMyHRuhqQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaYdJVyibiaGoNvAY0m93GtCOFVGtO3O6WGyXGicsK4BzZicdxVYh0HUXiaRQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaU7y617ibuHKzOdYlhrv4asWCP0iaIoWWr5tqKYRTOxLuLdtwro1TibuQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNialQZDMe4hnQrXRXibWmZiaV6ckQn565ibWl2iagI1C1GhSldon948xRKUcw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia4BRDg46RVzibJE0cGxicuDbLDgNqV8VwFHkiaTAop9uegt1VqEUElj90w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNianFVIp4nkRTMeXPqOWzRic5HouLSKOs1tJLoGLMZ84OU62ZA2VfPR2pQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaiaXF70g18eBD5cdpX33VjmY117Ll9aweAgEzY95Viaug5a3lmPwwNzow/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiascr0KQSAEkpwag75ZDd9sP1wzKs3RePmfjlBcBsxgtTvF4XKbWg3AA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiawDXJ1JbOgWtXcCmBLnXHH0zbUHic5Xvh0fFfIvFUyJvDwdZuyudiaGaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaueDkBq9Aj8RribLZ0OicCGPNjoDCWUGKUib3icYXrvNbKq5CPUL0Ss5c3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaHJUVFDA3IwaPe5Ouy4YfUetX3CGLrBYhqrLvXvzWTbH6UtW1qcGJjQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia8Q8iblicQ2OPBUSsq4Gv62xu2xvN7oAXXDLCU0EeuKHNn5ibpQ0W5MAwA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaFxINiaE9tj9VZicfLMjWBAjpoTib1j2kCwRlq5AbUiatzd1xfn1ODmE5lA/640?wx_fmt=png&from=appmsg)
+- *   物理层：UALink复用了IEEE802.3dj以太网的物理层，采用224G SerDes来实现200Gb/s的传输速率。在减少了协议IP设计成本的同时，又实现了远高于PCIe Gen5/6的传输速率。这里考虑了40Byte 前向纠错码（FEC）和256B/257B的信道编码所带来的带宽损耗。这一通道速率已经与NVLink 5.0齐平，相较于CXL带宽问题有了极大的缓解。此外，4条这样的通道一起构成了一个UALink Station，它可以是一个x4的UALink端口，也可以bifurcate成2个x2，或者4个x1的端口。UALink通过这样4通道汇集以及对Bifucation的支持兼顾了高带宽与连接的灵活性。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiawoFHDTD6w6L3ZmamkYCfk7K6c2CPicL0f4oKXQBC6S6xHRuj8yCwmHQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaQ5EpYlUE7PoblkTlJicNYnNlEFvHRa1mtiaibmZSVEWGyoz35ibZGRvxFw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaDEj46uUhn96GGZgvTpPYAKHBmcmeh1Alp6U0y7oPeiawPp17BurJKOQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaXVZzpZo4SHDTRcY2LLlczOibUicJXNicdjY8emO7EgjJKqHMHcEYia72yQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiabljcJfNiaj86tte9YEbMPDED43NphuFmZ7H6qQ5s4W9NrJW1jNqKqZA/640?wx_fmt=png&from=appmsg)
+- *   NSCC综合考虑两个网络指标：ECN标识和Round-Trip Time（RTT）。与传统的DCQCN不同，ECN标识的拥塞信息不是通过CNP包反馈给源端，而是通过ACK包头上的Congestion Control（CC）State域来传递的，从这层意义上来说，它和DCTCP相似。不同的是，NSCC还综合考虑RTT，而RTT的测量是基于时间戳（Timestamp）来实现的：发送端会记录发送PDS请求的时间戳，同时也会记录对应ACK到达发送端的时间戳，两者的差再减去ACK包在接收端生成的时间，就是RTT较为精确的测量值。于是，我们就有了是否有ECN标识以及RTT高低所构成的四种不同状态组合，NSCC将根据这些状态组合来调整发送窗口的大小，从而实现拥塞控制。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiag3griblRlQsLgiaY11I9ib3WoHBT1yPNHnADcwON2NibjqaYibAOItJ2gWg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiactjD3OrOMibbnUTXbS5Micy4LRYLxiaeoEymYsaJsI41Fy4EPDFQqBBoQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia5vUHbJdPgtyXf3aJOMNKPojA0HMB6Zcwl7mj84wN4wj8gDzN4uCHWg/640?wx_fmt=png&from=appmsg)
+- 参考文献：
+- *   \[1\]. Yiren Zhao, Ran Shu, and Yongqiang Xiong. 2025. SRC: A Scalable Reliable Connection for RDMA with Decoupled QPs and Connections. In Proceedings of the 9th Asia-Pacific Workshop on Networking (APNET '25). Association for Computing Machinery, New York, NY, USA, 44–50. https://doi.org/10.1145/3735358.3735366
+- *   \[2\]. Hoefler T, Schramm K, Spada E, Underwood K, Alexander C, Alverson B, Bottorff P, Caulfield A, Handley M, Huang C, Raiciu C. Ultra Ethernet's Design Principles and Architectural Innovations. arXiv preprint arXiv:2508.08906. 2025 Aug 12.
+- *   \[3\]. Wu, X., 2025. Sailing by the Stars: A Survey on Reward Models and Learning Strategies for Learning from Rewards. arXiv preprint arXiv:2505.02686.
+- *   \[4\]. Hoefler, Torsten, Duncan Roweth, Keith Underwood, Bob Alverson, Mark Griswold, Vahid Tabatabaee, Mohan Kalkunte et al. "Datacenter ethernet and rdma: Issues at hyperscale." arXiv preprint arXiv:2302.03337 (2023). 
+- *   \[5\]. https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data
+- *   \[6\]. Zuo, P., Lin, H., Deng, J., Zou, N., Yang, X., Diao, Y., Gao, W., Xu, K., Chen, Z., Lu, S. and Qiu, Z., 2025. Serving Large Language Models on Huawei CloudMatrix384. arXiv preprint arXiv:2506.12708.
+- *   \[7\]. https://01.me/en/2023/09/towards-compute-native-networking/
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia6lJSE2t2b8dMvI7hG8BoHQfOzBRvqGNltbbdCvZobYyKfIqpLAicjdg/0?wx_fmt=jpeg)
+- 陈健 陈健 [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 推荐阅读：
+- 1.  [AI互连的关键竞争：开放以太网与NVIDIA的生态系统](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247506563&idx=1&sn=b70bfc1fade5b3f9821b707b1be759c0&scene=21#wechat_redirect)
+- 2.  [ESUN Scale-Up Networking倡议：OCP 2025聚焦AI互连标准](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247506466&idx=1&sn=b54eeeffe3441bd91df0f6a89f138dde&scene=21#wechat_redirect)
+- 3.  [释放CXL潜力：革新服务器内存与性能（SNIA网络研讨会）](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247503615&idx=1&sn=ad9ef0707bb9c8ae0b3ffa438a4be887&scene=21#wechat_redirect)
+- 4.  [UCIe与下一代AI芯片互连技术](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247502909&idx=1&sn=efc158429a0eab2881f944ac5409714c&scene=21#wechat_redirect)
+- 5.  [UALink 1.0发布：AI与HPC互连技术的开放革命](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247503374&idx=2&sn=2c0a92ae15f4266bbe2f95fafc7c6fd8&scene=21#wechat_redirect)
+- 6.  [UEC 1.0：扩展HPC-AI的高性能新标准](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247505035&idx=1&sn=554c17e534a7642aeca402d064fd3968&scene=21#wechat_redirect)
+- 7.  [NVLink Fusion如何巩固NVIDIA在AI基础设施的主导地位？](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247504239&idx=1&sn=821bbab60881ffd88f7003809a76ee87&scene=21#wechat_redirect)
+- 8.  [NVIDIA收购Enfabrica核心技术与团队，加速构建AI互连架构](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247506019&idx=1&sn=39d5a666c2903c662cd8941a10afbaa5&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaRGZYJs8un1EBIpFYCahJp19jCjYl5GNJTiarUL0Sb0FzdcSPrLvbhaw/640?wx_fmt=png&from=appmsg)
+- 作者：阿里云服务器研发团队 陈健
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaffMKeic8s3njOnr7yjpVNGJr1MX2ytaRibuwYa0DjnAGB5xczQYrCVUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia7wibmpClr3bOqZTE2fto3Hr957rN4oRaTR4PUibGtDvz5ICmMyHRuhqQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaYdJVyibiaGoNvAY0m93GtCOFVGtO3O6WGyXGicsK4BzZicdxVYh0HUXiaRQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaU7y617ibuHKzOdYlhrv4asWCP0iaIoWWr5tqKYRTOxLuLdtwro1TibuQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNialQZDMe4hnQrXRXibWmZiaV6ckQn565ibWl2iagI1C1GhSldon948xRKUcw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia4BRDg46RVzibJE0cGxicuDbLDgNqV8VwFHkiaTAop9uegt1VqEUElj90w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNianFVIp4nkRTMeXPqOWzRic5HouLSKOs1tJLoGLMZ84OU62ZA2VfPR2pQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaiaXF70g18eBD5cdpX33VjmY117Ll9aweAgEzY95Viaug5a3lmPwwNzow/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiascr0KQSAEkpwag75ZDd9sP1wzKs3RePmfjlBcBsxgtTvF4XKbWg3AA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiawDXJ1JbOgWtXcCmBLnXHH0zbUHic5Xvh0fFfIvFUyJvDwdZuyudiaGaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaueDkBq9Aj8RribLZ0OicCGPNjoDCWUGKUib3icYXrvNbKq5CPUL0Ss5c3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaHJUVFDA3IwaPe5Ouy4YfUetX3CGLrBYhqrLvXvzWTbH6UtW1qcGJjQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia8Q8iblicQ2OPBUSsq4Gv62xu2xvN7oAXXDLCU0EeuKHNn5ibpQ0W5MAwA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaFxINiaE9tj9VZicfLMjWBAjpoTib1j2kCwRlq5AbUiatzd1xfn1ODmE5lA/640?wx_fmt=png&from=appmsg)
+- *   物理层：UALink复用了IEEE802.3dj以太网的物理层，采用224G SerDes来实现200Gb/s的传输速率。在减少了协议IP设计成本的同时，又实现了远高于PCIe Gen5/6的传输速率。这里考虑了40Byte 前向纠错码（FEC）和256B/257B的信道编码所带来的带宽损耗。这一通道速率已经与NVLink 5.0齐平，相较于CXL带宽问题有了极大的缓解。此外，4条这样的通道一起构成了一个UALink Station，它可以是一个x4的UALink端口，也可以bifurcate成2个x2，或者4个x1的端口。UALink通过这样4通道汇集以及对Bifucation的支持兼顾了高带宽与连接的灵活性。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiawoFHDTD6w6L3ZmamkYCfk7K6c2CPicL0f4oKXQBC6S6xHRuj8yCwmHQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaQ5EpYlUE7PoblkTlJicNYnNlEFvHRa1mtiaibmZSVEWGyoz35ibZGRvxFw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaDEj46uUhn96GGZgvTpPYAKHBmcmeh1Alp6U0y7oPeiawPp17BurJKOQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiaXVZzpZo4SHDTRcY2LLlczOibUicJXNicdjY8emO7EgjJKqHMHcEYia72yQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiabljcJfNiaj86tte9YEbMPDED43NphuFmZ7H6qQ5s4W9NrJW1jNqKqZA/640?wx_fmt=png&from=appmsg)
+- *   NSCC综合考虑两个网络指标：ECN标识和Round-Trip Time（RTT）。与传统的DCQCN不同，ECN标识的拥塞信息不是通过CNP包反馈给源端，而是通过ACK包头上的Congestion Control（CC）State域来传递的，从这层意义上来说，它和DCTCP相似。不同的是，NSCC还综合考虑RTT，而RTT的测量是基于时间戳（Timestamp）来实现的：发送端会记录发送PDS请求的时间戳，同时也会记录对应ACK到达发送端的时间戳，两者的差再减去ACK包在接收端生成的时间，就是RTT较为精确的测量值。于是，我们就有了是否有ECN标识以及RTT高低所构成的四种不同状态组合，NSCC将根据这些状态组合来调整发送窗口的大小，从而实现拥塞控制。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiag3griblRlQsLgiaY11I9ib3WoHBT1yPNHnADcwON2NibjqaYibAOItJ2gWg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNiactjD3OrOMibbnUTXbS5Micy4LRYLxiaeoEymYsaJsI41Fy4EPDFQqBBoQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibTzyMQPwdumnU5sno8wvNia5vUHbJdPgtyXf3aJOMNKPojA0HMB6Zcwl7mj84wN4wj8gDzN4uCHWg/640?wx_fmt=png&from=appmsg)
+- 参考文献：
+- *   \[1\]. Yiren Zhao, Ran Shu, and Yongqiang Xiong. 2025. SRC: A Scalable Reliable Connection for RDMA with Decoupled QPs and Connections. In Proceedings of the 9th Asia-Pacific Workshop on Networking (APNET '25). Association for Computing Machinery, New York, NY, USA, 44–50. https://doi.org/10.1145/3735358.3735366
+- *   \[2\]. Hoefler T, Schramm K, Spada E, Underwood K, Alexander C, Alverson B, Bottorff P, Caulfield A, Handley M, Huang C, Raiciu C. Ultra Ethernet's Design Principles and Architectural Innovations. arXiv preprint arXiv:2508.08906. 2025 Aug 12.
+- *   \[3\]. Wu, X., 2025. Sailing by the Stars: A Survey on Reward Models and Learning Strategies for Learning from Rewards. arXiv preprint arXiv:2505.02686.
+- *   \[4\]. Hoefler, Torsten, Duncan Roweth, Keith Underwood, Bob Alverson, Mark Griswold, Vahid Tabatabaee, Mohan Kalkunte et al. "Datacenter ethernet and rdma: Issues at hyperscale." arXiv preprint arXiv:2302.03337 (2023). 
+- *   \[5\]. https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data
+- *   \[6\]. Zuo, P., Lin, H., Deng, J., Zou, N., Yang, X., Diao, Y., Gao, W., Xu, K., Chen, Z., Lu, S. and Qiu, Z., 2025. Serving Large Language Models on Huawei CloudMatrix384. arXiv preprint arXiv:2506.12708.
+- *   \[7\]. https://01.me/en/2023/09/towards-compute-native-networking/

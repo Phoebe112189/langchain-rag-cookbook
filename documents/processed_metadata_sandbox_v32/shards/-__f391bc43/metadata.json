@@ -1,0 +1,1772 @@
+{
+  "status": "ok",
+  "doc_id": "16d1772f7092",
+  "content_hash": "16d1772f70923454b4f23182455153965c4a7480a464d826e2b17de15e826994",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国互联网行业-闪购行业专家电话会议纪要",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国互联网行业-闪购行业专家电话会议纪要/中国互联网行业-闪购行业专家电话会议纪要.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国互联网行业-闪购行业专家电话会议纪要/中国互联网行业-闪购行业专家电话会议纪要+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国互联网行业-闪购行业专家电话会议纪要/中国互联网行业-闪购行业专家电话会议纪要+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/中国互联网行业-闪购行业专家电话会议纪要/b01fc5a4-5633-46af-9815-63005f1febff_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "中国互联网行业",
+  "subtitle": null,
+  "analyst_names": [
+    "证券",
+    "无论在过去"
+  ],
+  "analyst_emails": [
+    "alex.yao@jpmorgan.com",
+    "andre.ch.chang@jpmorgan.com",
+    "nancy.liu@jpmorgan.com"
+  ],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "2025年8月29日",
+  "publish_date_iso": "2025-08-29T00:00:00+08:00",
+  "publish_timezone": "CST",
+  "observation_time": 1756396800,
+  "ingest_time": 1772561474,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 89,
+      "list": 4,
+      "header": 69,
+      "footer": 5,
+      "image": 3,
+      "page_number": 8,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 3,
+    "text_count": 89,
+    "list_count": 4
+  },
+  "tickers": [
+    "APP",
+    "JPM"
+  ],
+  "primary_ticker": "APP",
+  "causal_signals": [
+    "tco",
+    "优于"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_87369e43",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "据专家称，2025年8月，中国外卖及闪购订单日均总量约1.8亿单，较去年同期的约1亿单增长超  $80\\%$  。",
+      "evidence_span": {
+        "start": 123,
+        "end": 180
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "中国外卖及闪购订单日均总量约1.8亿单",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_07e309f6",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "按平台来看，8月美团日均订单量约8,500万单，占市场总体的  $47\\%$  ，随后是淘宝的8,000万单（市场份额为  $45\\%$  ）和京东的约1,400万单（市场份额为  $8\\%$  ）。",
+      "evidence_span": {
+        "start": 180,
+        "end": 280
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "8月美团日均订单量约8,500万单",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_6ed7b491",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$47",
+      "numeric_value": 47.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "据专家称，美团成功保持领先地位，过去三个月市场份额稳定在  $47\\%$  。",
+      "evidence_span": {
+        "start": 280,
+        "end": 319
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_ac86b2f7",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": null,
+      "object": "comparative",
+      "value": "$50",
+      "numeric_value": 50.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "同时，阿里巴巴旨在通过发展闪购业务实现市场份额提升（目标是  $50\\%$  ，高于美团）及电商平台流量增长。",
+      "evidence_span": {
+        "start": 361,
+        "end": 416
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6284,
+        "calibrated": 0.6233,
+        "final": 0.6233
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_2a6c73c2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "201",
+      "numeric_value": 201.0,
+      "unit": null,
+      "currency": null,
+      "period": "2018年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 与2018年的竞争相比有哪些变化？",
+      "evidence_span": {
+        "start": 454,
+        "end": 473
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5511,
+        "calibrated": 0.549,
+        "final": 0.549
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_27819341",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "201",
+      "numeric_value": 201.0,
+      "unit": null,
+      "currency": null,
+      "period": "2018年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "2018年的竞争主要集中在外卖业务，而当前围绕发展闪购业务的竞争最为激烈，因为未来几年闪购业务预计将实现两位数增长（快于  $5\\%$  左右的整体零售增速），市场潜力巨大。",
+      "evidence_span": {
+        "start": 473,
+        "end": 560
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_0c3a43f8",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "201",
+      "numeric_value": 201.0,
+      "unit": null,
+      "currency": null,
+      "period": "2018年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2018年，阿里巴巴调动多个事业部（比如饿了么负责交易处理、淘宝和支付宝负责流量、口碑负责消费者认知）进军外卖市场。",
+      "evidence_span": {
+        "start": 562,
+        "end": 620
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_397d2768",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "APP",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2025年，阿里巴巴1）将饿了么和飞猪并入淘天集团；2）将闪购及外卖业务流量入口集中到淘宝App；3）一位高层（蒋凡）统一负责全部电商、外卖及闪购业务。",
+      "evidence_span": {
+        "start": 673,
+        "end": 749
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "app"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_21c106b6",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "APP",
+      "object": "forecast",
+      "value": "201",
+      "numeric_value": 201.0,
+      "unit": null,
+      "currency": null,
+      "period": "2018年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "我们预计组织协同效应、决心及投资意愿将超过2018年。",
+      "evidence_span": {
+        "start": 749,
+        "end": 776
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7503,
+        "calibrated": 0.7402,
+        "final": 0.7402
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_7b72046f",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "APP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "证券分析师：张致竑，CFA",
+      "evidence_span": {
+        "start": 815,
+        "end": 829
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3385,
+        "calibrated": 0.345,
+        "final": 0.345
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_15d0957f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "据专家称，2025年8月初迄今，中国外卖及网购日均订单总量约1.8亿单，较去年同期的约1亿单增长  $80\\%$  以上。",
+      "evidence_span": {
+        "start": 871,
+        "end": 932
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "中国外卖及网购日均订单总量约1.8亿单",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_81a17e6f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "原因是自4月以来竞争激烈，淘宝、美团和京东持续发放补贴。",
+      "evidence_span": {
+        "start": 932,
+        "end": 960
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5951,
+        "calibrated": 0.5913,
+        "final": 0.5913
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_237e80a3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "专家发言人表示，各平台单量方面，8月初迄今，美团日均订单量约8,500万单，占市场总体的  $47\\%$  ，随后是淘宝的8,000万单（市场份额为  $45\\%$  ）和京东的约1,400万单（市场份额为  $8\\%$  ）。",
+      "evidence_span": {
+        "start": 962,
+        "end": 1076
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "美团日均订单量约8,500万单",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_cf39a506",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$47",
+      "numeric_value": 47.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "美团过去三个月的市场份额一直稳定在  $47\\%$  ，阿里巴巴市场份额从6月的  $39\\%$  增至8月的  $45\\%$  ，而京东市场份额从  $14\\%$  降至  $8\\%$  。",
+      "evidence_span": {
+        "start": 1076,
+        "end": 1172
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_6d7fc62a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "图1：三大平台日均订单量（百万单，2025年6-8月）",
+      "evidence_span": {
+        "start": 1174,
+        "end": 1204
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "图1：三大平台日均订单量（百万单",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5951,
+        "calibrated": 0.5913,
+        "final": 0.5913
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_9da51683",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "资料来源：专家发言人，截至2025年8月29日",
+      "evidence_span": {
+        "start": 1287,
+        "end": 1311
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5951,
+        "calibrated": 0.5913,
+        "final": 0.5913
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_cba2bdbc",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "专家表示，从具体订单类型来看，2025年8月美团/阿里巴巴闪购业务日均订单量约为2,000万/1,200万单，分别占其订单总量的  $24\\% / 15\\%$",
+      "evidence_span": {
+        "start": 1312,
+        "end": 1392
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "2025年8月美团/阿里巴巴闪购业务日均订单量约为2,000万/1,200万单",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_e2a10ce0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "图2：美团和阿里巴巴的闪购日均订单量（百万单，2025年6-8月）",
+      "evidence_span": {
+        "start": 1393,
+        "end": 1429
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "图2：美团和阿里巴巴的闪购日均订单量（百万单",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_9da51683",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "资料来源：专家发言人，截至2025年8月29日",
+      "evidence_span": {
+        "start": 1429,
+        "end": 1453
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5951,
+        "calibrated": 0.5913,
+        "final": 0.5913
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_7f08773c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "就盈利能力而言，专家估算美团的外卖业务表现突出，8月初迄今每单平均亏损1.2元。",
+      "evidence_span": {
+        "start": 1454,
+        "end": 1494
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-29T00:00:00+08:00",
+        "observation_time": 1756396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "APP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_001",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "闪购行业专家电话会议纪要",
+      "evidence_span": {
+        "start": 11,
+        "end": 24
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "鉴于中国外卖及闪购市场竞争激烈并引发热议，我们与业内资深人士举行了专家电话会议，讨论该市场的最新动态与前景。",
+      "evidence_span": {
+        "start": 25,
+        "end": 79
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "基于专家在电话会议中阐述的观点，我们总结出核心要点如下：",
+      "evidence_span": {
+        "start": 79,
+        "end": 108
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 美团的市场份额仍然领先。",
+      "evidence_span": {
+        "start": 109,
+        "end": 123
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 各平台目标各异：美团着力利用其卓越效率及现有用户/商户规模来维持市场份额。",
+      "evidence_span": {
+        "start": 322,
+        "end": 361
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "京东则专注于提升用户活跃度/加强交叉销售，从而推动核心电商业务的增长。",
+      "evidence_span": {
+        "start": 416,
+        "end": 451
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "各事业部均为合作贡献了一份力量，并由内部核算系统将业绩分摊至各事业部。",
+      "evidence_span": {
+        "start": 620,
+        "end": 655
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这种合作方式容易产生利益冲突。",
+      "evidence_span": {
+        "start": 655,
+        "end": 670
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "中国证券研究主管及亚洲TMT研究联席主管",
+      "evidence_span": {
+        "start": 778,
+        "end": 799
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "证券分析师：姚橙AC",
+      "evidence_span": {
+        "start": 800,
+        "end": 811
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "摩根大通证券（中国）有限公司",
+      "evidence_span": {
+        "start": 847,
+        "end": 862
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/bf578c4694e9b1601434bdbd5faff4e69fe2bd912b55add94b058b864efb8165.jpg)",
+      "evidence_span": {
+        "start": 1205,
+        "end": 1287
+      },
+      "section_path": "关键数字",
+      "section_heading": "关键数字",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 16,
+      "COMPARATIVE_FACT": 1,
+      "FORECAST_FACT": 2,
+      "EVIDENCE_ONLY_FACT": 1
+    },
+    "avg_fact_confidence": 0.6249,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 2,
+    "low_confidence_count": 18,
+    "observation_count": 12,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 1,
+    "fact_candidate_count": 376,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 9,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "EQUIPMENT_ORDER": 7
+    },
+    "section_index_count": 10,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 68,
+      "pattern_counts": {
+        "phone": 30,
+        "email": 18,
+        "analyst_identity": 21
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "中国互联网行业",
+    "subtitle": null,
+    "source": "JPM",
+    "source_full_name": "J.P. Morgan",
+    "publish_date_iso": "2025-08-29T00:00:00+08:00",
+    "publish_timezone": "CST",
+    "observation_time": 1756396800,
+    "analyst_names": [
+      "证券",
+      "无论在过去"
+    ],
+    "analyst_emails": [
+      "alex.yao@jpmorgan.com",
+      "andre.ch.chang@jpmorgan.com",
+      "nancy.liu@jpmorgan.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

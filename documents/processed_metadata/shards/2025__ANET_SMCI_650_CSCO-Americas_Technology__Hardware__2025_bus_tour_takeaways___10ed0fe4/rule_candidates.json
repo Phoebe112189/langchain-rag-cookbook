@@ -1,0 +1,191 @@
+{
+  "status": "ok",
+  "doc_id": "fb167ab2d122",
+  "content_hash": "fb167ab2d122c911b5427811d55888ed4055fa7252f9d0aa0b37942112be15e4",
+  "source_folder": "documents/研报/美洲硬件行业_2025 年实地考察要点_ANET、SMCI、650 集团、CSCO-Americas Technology_ Hardware_ 2025 bus tour takeaways_ ANET, SMCI, 650 Group, CSCO",
+  "source_files": {
+    "md": "documents/研报/美洲硬件行业_2025 年实地考察要点_ANET、SMCI、650 集团、CSCO-Americas Technology_ Hardware_ 2025 bus tour takeaways_ ANET, SMCI, 650 Group, CSCO/美洲硬件行业_2025 年实地考察要点_ANET、SMCI、650 集团、CSCO-Americas Technology_ Hardware_ 2025 bus tour takeaways_ ANET, SMCI, 650 Group, CSCO.md",
+    "content_list": "documents/研报/美洲硬件行业_2025 年实地考察要点_ANET、SMCI、650 集团、CSCO-Americas Technology_ Hardware_ 2025 bus tour takeaways_ ANET, SMCI, 650 Group, CSCO/美洲硬件行业_2025 年实地考察要点_ANET、SMCI、650 集团、CSCO-Americas Technology_ Hardware_ 2025 bus tour takeaways_ ANET, SMCI, 650 Group, CSCO+内容列表.json",
+    "layout": "documents/研报/美洲硬件行业_2025 年实地考察要点_ANET、SMCI、650 集团、CSCO-Americas Technology_ Hardware_ 2025 bus tour takeaways_ ANET, SMCI, 650 Group, CSCO/美洲硬件行业_2025 年实地考察要点_ANET、SMCI、650 集团、CSCO-Americas Technology_ Hardware_ 2025 bus tour takeaways_ ANET, SMCI, 650 Group, CSCO+布局.json",
+    "model": "documents/研报/美洲硬件行业_2025 年实地考察要点_ANET、SMCI、650 集团、CSCO-Americas Technology_ Hardware_ 2025 bus tour takeaways_ ANET, SMCI, 650 Group, CSCO/9971cfd3-c8fd-4535-bb1e-f2ae26bf319c_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Management attendees: David Weigand, (Chief Financial Officer) Michael Staiger",
+  "subtitle": "Management attendees: Alan Weckel (Founder and Technology Analyst)",
+  "language": "en",
+  "publish_date_raw": "21 November 2025",
+  "publish_date_iso": "2025-11-21T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763683200,
+  "ingest_time": 1771156241,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 10,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 126,
+      "header": 32,
+      "footer": 10,
+      "page_number": 9,
+      "image": 4
+    },
+    "table_count": 0,
+    "image_count": 4,
+    "text_count": 126,
+    "list_count": 0
+  },
+  "tickers": [
+    "AAPL",
+    "AMD",
+    "ANET",
+    "AVGO",
+    "CSCO",
+    "DELL",
+    "FFIV",
+    "GS",
+    "META",
+    "MSFT",
+    "NVDA",
+    "REG",
+    "SMCI",
+    "XYZ"
+  ],
+  "primary_ticker": "SMCI",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "performance",
+    "latency",
+    "better"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMD",
+      "ANET",
+      "CSCO",
+      "DELL",
+      "FFIV",
+      "META",
+      "MSFT",
+      "SMCI"
+    ],
+    "candidate_count": 4,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 3,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 3,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 4,
+        "accepted_candidate_count": 4,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "ANET",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are Buy-rated on ANET with a 12-month target price of $170 reflecting 40X our NTM+1Y EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1763683200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CSCO",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are Neutral-rated on CSCO with a 12-month target price of \\(75 based on 16x our NTM+1Y (Q5-Q8) EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1763683200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "SMCI",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are Sell-rated on SMCI with a 12-month target price of \\(34 reflecting 11X NTM+1 EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1763683200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "SMCI",
+        "target_eid_candidate": "DELL",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Investment thesis: SMCI is a specialized supplier of high-performance server and storage systems with longstanding partnerships with key AI component suppliers (e.g., NVIDIA, AMD) that have helped it to transform itself into a leading AI infrastructure company",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1763683200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

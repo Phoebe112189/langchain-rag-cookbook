@@ -1,0 +1,231 @@
+{
+    "company_focus": "Goldman Sachs (US Equity Strategy)",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Macro"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "CH Robinson",
+            "type": "Company"
+        },
+        {
+            "name": "ServiceNow",
+            "type": "Company"
+        },
+        {
+            "name": "Bristol-Myers Squibb",
+            "type": "Company"
+        },
+        {
+            "name": "USA",
+            "type": "Macro"
+        },
+        {
+            "name": "Healthcare Sector",
+            "type": "Sector"
+        },
+        {
+            "name": "Consumer Staples Sector",
+            "type": "Sector"
+        },
+        {
+            "name": "Financials Sector",
+            "type": "Sector"
+        },
+        {
+            "name": "Cycle Stocks",
+            "type": "Sector"
+        },
+        {
+            "name": "Software Sector",
+            "type": "Sector"
+        },
+        {
+            "name": "Infrastructure Sector",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "MARKET_TARGET_PRICE",
+            "properties": {
+                "year": "2026",
+                "value": "7,600",
+                "numeric_value": 7600.0,
+                "unit": "index_points",
+                "logic": "Target price for S&P 500 in 2026 driven by healthy fundamentals and AI earnings.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "TOTAL_RETURN_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "12%",
+                "numeric_value": 0.12,
+                "unit": "percentage",
+                "logic": "Expected 12% total return for the S&P 500 index in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "EPS_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "$305",
+                "numeric_value": 305.0,
+                "unit": "USD",
+                "logic": "12% earnings growth leading to $305 EPS for the S&P 500.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "USA",
+            "type": "GDP_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "3%",
+                "numeric_value": 0.03,
+                "unit": "percentage",
+                "logic": "Goldman economists expect US real GDP growth to reach nearly 3% this year.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Application",
+            "target": "S&P 500",
+            "type": "PROFIT_CONTRIBUTION",
+            "properties": {
+                "year": "2026",
+                "value": "1.5%",
+                "numeric_value": 0.015,
+                "unit": "percentage",
+                "logic": "The profit lift from AI applications is expected to reach 1.5 percentage points in 2026.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Hyperscalers",
+            "target": "Capital Expenditure",
+            "type": "FINANCIAL_METRIC",
+            "properties": {
+                "year": "2025",
+                "value": "$400 billion",
+                "numeric_value": 400.0,
+                "unit": "USD_billion",
+                "logic": "Total capital expenditure of top hyperscalers in 2025.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Hyperscalers",
+            "target": "Capital Expenditure",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "$540 billion",
+                "numeric_value": 540.0,
+                "unit": "USD_billion",
+                "logic": "Expected hyperscaler capital expenditure in 2026 with a 36% YoY growth.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Hyperscalers",
+            "target": "Cash Flow",
+            "type": "FINANCIAL_RATIO",
+            "properties": {
+                "year": "2026",
+                "value": "75%",
+                "numeric_value": 0.75,
+                "unit": "percentage",
+                "logic": "CapEx as a percentage of cash flow is expected to rise to 75% in 2026.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Policy Rate",
+            "type": "MONETARY_POLICY_EXPECTATION",
+            "properties": {
+                "year": "2026",
+                "value": "Loosening",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Fed policy is expected to continue loosening in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "CH Robinson",
+            "target": "AI Influence",
+            "type": "PROFITABILITY_IMPACT",
+            "properties": {
+                "year": "2026",
+                "value": "Quantifiable efficiency gain",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "One of the few companies demonstrating quantifiable AI impact on operational efficiency.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "ServiceNow",
+            "target": "AI Influence",
+            "type": "PROFITABILITY_IMPACT",
+            "properties": {
+                "year": "2026",
+                "value": "Quantifiable efficiency gain",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "ServiceNow is identified as a leader in converting AI initiatives into actual financial results.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bristol-Myers Squibb",
+            "target": "AI Influence",
+            "type": "PROFITABILITY_IMPACT",
+            "properties": {
+                "year": "2026",
+                "value": "Quantifiable efficiency gain",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The company has demonstrated how AI enhances productivity and operational efficiency.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,1259 @@
+{
+  "run_id": "20260406_100703",
+  "batch_id": 1,
+  "generated_at": "2026-04-06T10:11:54.249190",
+  "runtime_config": {
+    "collection_name": "research-kb",
+    "scnet_model": "MiniMax-M2.5",
+    "scnet_primary_attempts": 1,
+    "scnet_request_timeout_sec": 8.0,
+    "ragas_timeout_sec": 240,
+    "ragas_max_workers": 1,
+    "ragas_max_retries": 2,
+    "ragas_retry_base_delay_sec": 2.0
+  },
+  "detailed_results": [
+    {
+      "id": "flowshow_jan_vs_mar_bull_bear",
+      "question": "2026年1月初的BofA Flow Show中，Bull & Bear指标处于什么水平？与3月底相比变化了多少？这对市场定位意味着什么？",
+      "question_en": "What was the BofA Bull & Bear indicator level in early January 2026, how did it change vs late March, and what does this imply for positioning?",
+      "ground_truth": "1月初 Bull & Bear 指标为 9.0（极度看多），全球 98% 国家指数在200日均线上方，基金经理现金仓位创纪录低点 3.3%。至3月底指标骤降至 7.4（降了1.6个点），逆向卖出信号结束。这意味着市场在不到3个月内从极度乐观转向谨慎防御，定位从满仓做多转为减仓避险。",
+      "ground_truth_en": null,
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 0,
+      "contexts": [
+        "# BofA Rules & Tools\n\nTable 6: BofA Global Investment Strategy Proprietary Indicators Current reading of all BofA Global Investment Strategy Proprietary Indicators\n\n<table><tr><td>Proprietary Indicators</td><td>Category</td><td>Current reading</td><td>Current signal</td><td>Duration of signal</td></tr><tr><td colspan=\"5\">Contrarian</td></tr><tr><td>BofA Bull &amp; Bear Indicator (B&amp;B)</td><td>Contrarian</td><td>9.0</td><td>Sell</td><td>1-3 months</td></tr><tr><td>Sell when investor sentiment &gt; 8.0; Buy when investor sentiment &lt; 2.0</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global FMS Cash Indicator</td><td>Contrarian</td><td>3.3%</td><td>Sell</td><td>4 weeks</td></tr><tr><td>Buy when cash at or above 5.0%; Sell when cash at or below 4.0%</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global Breadth Rule</td><td>Contrarian</td><td>97.7%</td><td>Sell</td><td>3 months</td></tr><tr><td>Buy when net 88% of markets in MSCI ACWI trading below 200-day moving &amp; 50-day moving averages</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global Flow Trading Rule</td><td>Contrarian</td><td>0.7%</td><td>Neutral</td><td>8 weeks</td></tr><tr><td>Buy when outflows from global equities &amp; HY &gt; 1.0% AUM over 4wks; Sell when inflows &gt; 1.0% AUM over 4wks</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA EM Flow Trading Rule</td><td>Contrarian</td><td>1.1%</td><td>Neutral</td><td>8 weeks</td></tr><tr><td>Buy when outflows from EM equities &gt; 3.0% of AUM; Sell when inflows &gt; 1.5% of AUM over 4wks</td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"5\">Macro</td></tr><tr><td>BofA Global EPS Growth Model</td><td>Macro</td><td>9%</td><td>EPS growth rising</td><td>6-12 months</td></tr></table>\n\nModel indicates trend in year-on-year change in 12-month forward global EPS growth.  \nSource: BofA Global Investment Strategy. See a guide to our trading models and BofA Bull & Bear Indicator revamp\n\nBofA GLOBAL RESEARCH",
+        "# BofA Bull & Bear Indicator (B&B)\n\nOur BofA Bull & Bear Indicator is at 9.0 signal which is Sell.\n\n![](images/a27841e58de65843c4379ff7916e75a6c99b028a19025856939c4ccd25517547.jpg)  \nChart 17: New BofA Bull & Bear at 9.0  \nStays at 9.0  \nSource: BofA Global Investment Strategy  \nBofA GLOBAL RESEARCH\n\nTable 7: BofA B&B Indicator  \nBofA Bull & Bear current component readings  \n\n<table><tr><td>Components</td><td>Percentile</td><td>Sentiment</td></tr><tr><td>Hedge Fund Positioning</td><td>76%</td><td>Bullish</td></tr><tr><td>Equity Flow</td><td>85%</td><td>V Bullish</td></tr><tr><td>Bond Flow</td><td>79%</td><td>Bullish</td></tr><tr><td>Credit Market Technicals</td><td>76%</td><td>Bullish</td></tr><tr><td>Global Stock Index Breadth</td><td>86%</td><td>V Bullish</td></tr><tr><td>FMS Positioning</td><td>97%</td><td>V Bullish</td></tr></table>\n\nSource: BofA Global Investment Strategy, Bloomberg, EPFR Global, Lipper FMI, Global FMS, CFTC, MSCI  \nBofA GLOBAL RESEARCH\n\n![](images/808dd97b5e8d211ed1f898b9881f644486a0971971331f3184526fb295ad182b.jpg)  \nChart 18: BofA Bull & Bear Indicator at 9.0 BofA Bull & Bear Indicator since 2002  \nSource: BofA Global Investment Strategy, EPFR Global, FMS, CFTC, MSCI.\n\nBofA GLOBAL RESEARCH\n\nDisclaimer: The indicators identified above as the BofA Bull & Bear Indicator, MVP Model, BofA Global Breadth Rule, BofA EM Flow Trading Rule, BofA Global Flow Trading Rule, BofA Global FMS Macro Indicator, BofA Global FMS Cash Rule, Global Wave, Sell-Side Indicator, and Global Financial Stress Indicator are intended to be indicative metrics only and may not be used for reference purposes or as a measure of performance for any financial instrument or contract, or otherwise relied upon by third parties for any other purpose, without the prior written consent of BofA Global Research. These indicators were not created to act as a benchmark. The analysis of the BofA Bull & Bear Indicator in this report is back-tested and does not represent the actual performance of any account or fund. Back-tested performance depicts the hypothetical back-tested performance of a particular strategy over the time period indicated. In future periods, market and economic conditions will differ and the same strategy will not necessarily produce the same results. No representation is being made that any actual portfolio is likely to have achieved returns similar to those shown herein. In fact, there are frequently sharp differences between back-tested returns and the actual results realized in the actual management of a portfolio. Back-tested performance results are created by applying an investment strategy or methodology to historical data and attempts to give an indication as to how a strategy might have performed during a certain period in the past if the product had been in existence during such time. Back-tested results have inherent limitations including the fact that they are calculated with the full benefit of hindsight, which allows the security selec",
+        "Our BofA Bull & Bear Indicator is at 9.0 signal which is Sell.\n\n![](images/a27841e58de65843c4379ff7916e75a6c99b028a19025856939c4ccd25517547.jpg)  \nChart 17: New BofA Bull & Bear at 9.0  \nStays at 9.0  \nSource: BofA Global Investment Strategy  \nBofA GLOBAL RESEARCH\n\nTable 7: BofA B&B Indicator  \nBofA Bull & Bear current component readings\n\n<table><tr><td>Components</td><td>Percentile</td><td>Sentiment</td></tr><tr><td>Hedge Fund Positioning</td><td>76%</td><td>Bullish</td></tr><tr><td>Equity Flow</td><td>85%</td><td>V Bullish</td></tr><tr><td>Bond Flow</td><td>79%</td><td>Bullish</td></tr><tr><td>Credit Market Technicals</td><td>76%</td><td>Bullish</td></tr><tr><td>Global Stock Index Breadth</td><td>86%</td><td>V Bullish</td></tr><tr><td>FMS Positioning</td><td>97%</td><td>V Bullish</td></tr></table>\n\nSource: BofA Global Investment Strategy, Bloomberg, EPFR Global, Lipper FMI, Global FMS, CFTC, MSCI  \nBofA GLOBAL RESEARCH\n\n![](images/808dd97b5e8d211ed1f898b9881f644486a0971971331f3184526fb295ad182b.jpg)  \nChart 18: BofA Bull & Bear Indicator at 9.0 BofA Bull & Bear Indicator since 2002  \nSource: BofA Global Investment Strategy, EPFR Global, FMS, CFTC, MSCI.\n\nBofA GLOBAL RESEARCH",
+        "# BofA Bull & Bear Indicator (B&B)\n\nOur BofA Bull & Bear Indicator is at 7.4... signal is Neutral.\n\n![](images/3429755816e861bb25c367380ab8834bb335b86d93b882fddb2642586843a0c9.jpg)  \nChart 25: BofA Bull & Bear at 7.4   \nDown to 7.4 from 8.4   \nSource: BofA Global Investment Strategy   \nBofA GLOBAL RESEARCH\n\nTable 9: BofA B&B Indicator   \nBofA Bull & Bear Current component readings   \n\n<table><tr><td>Components</td><td>Percentile</td><td>Sentiment</td></tr><tr><td>Hedge Fund Positioning</td><td>62%</td><td>Neutral</td></tr><tr><td>Equity Flow</td><td>73%</td><td>Bullish</td></tr><tr><td>Bond Flow</td><td>26%</td><td>Bearish</td></tr><tr><td>Credit Market Technicals</td><td>63%</td><td>Neutral</td></tr><tr><td>Global Stock Index Breadth</td><td>66%</td><td>Neutral</td></tr><tr><td>FMS Positioning</td><td>99%</td><td>V Bulish</td></tr></table>\n\nSource: BofA Global Investment Strategy, Bloomberg, EPFR Global, Lipper FMI, Global FMS, CETC, MSCI   \nBofA GLOBAL RESEARCH\n\n![](images/d5928a078332db038347fdabb36aa9d27c626ec7a22e039c1a29dcece77f7003.jpg)  \nChart 26: BofA Bull & Bear Indicator at 7.4 BofA Bull & Bear Indicator since 2002   \nSource: BofA Global Investment Strategy, EPFR Global, FMS, CFTC, MSCI.\n\nBofA GLOBAL RESEARCH\n\nDisclaimer: The indicators identified above as the BofA Bull & Bear Indicator, MVP Model, BofA Global Breadth Rule, BofA EM Flow Trading Rule, BofA Global Flow Trading Rule, BofA Global FMS Macro Indicator, BofA Global FMS Cash Rule, Global Wave, Sell-Side Indicator, and Global Financial Stress Indicator are intended to be indicative metrics only and may not be used for reference purposes or as a measure of performance for any financial instrument or contract, or otherwise relied upon by third parties for any other purpose, without the prior written consent of BofA Global Research. These indicators were not created to act as a benchmark. The analysis of the BofA Bull & Bear Indicator in this report is back-tested and does not represent the actual performance of any account or fund. Back-tested performance depicts the hypothetical back-tested performance of a particular strategy over the time period indicated. In future periods, market and economic conditions will differ and the same strategy will not necessarily produce the same results. No representation is being made that any actual portfolio is likely to have achieved returns similar to those shown herein. In fact, there are frequently sharp differences between back-tested returns and the actual results realized in the actual management of a portfolio. Back-tested performance results are created by applying an investment strategy or methodology to historical data and attempts to give an indication as to how a strategy might have performed during a certain period in the past if the product had been in existence during such time. Back-tested results have inherent limitations including the fact that they are calculated with the full benefit of hindsight, which allows the security",
+        "Our BofA Bull & Bear Indicator is at 7.4... signal is Neutral.\n\n![](images/3429755816e861bb25c367380ab8834bb335b86d93b882fddb2642586843a0c9.jpg)  \nChart 25: BofA Bull & Bear at 7.4   \nDown to 7.4 from 8.4   \nSource: BofA Global Investment Strategy   \nBofA GLOBAL RESEARCH\n\nTable 9: BofA B&B Indicator   \nBofA Bull & Bear Current component readings\n\n<table><tr><td>Components</td><td>Percentile</td><td>Sentiment</td></tr><tr><td>Hedge Fund Positioning</td><td>62%</td><td>Neutral</td></tr><tr><td>Equity Flow</td><td>73%</td><td>Bullish</td></tr><tr><td>Bond Flow</td><td>26%</td><td>Bearish</td></tr><tr><td>Credit Market Technicals</td><td>63%</td><td>Neutral</td></tr><tr><td>Global Stock Index Breadth</td><td>66%</td><td>Neutral</td></tr><tr><td>FMS Positioning</td><td>99%</td><td>V Bulish</td></tr></table>\n\nSource: BofA Global Investment Strategy, Bloomberg, EPFR Global, Lipper FMI, Global FMS, CETC, MSCI   \nBofA GLOBAL RESEARCH\n\n![](images/d5928a078332db038347fdabb36aa9d27c626ec7a22e039c1a29dcece77f7003.jpg)  \nChart 26: BofA Bull & Bear Indicator at 7.4 BofA Bull & Bear Indicator since 2002   \nSource: BofA Global Investment Strategy, EPFR Global, FMS, CFTC, MSCI.\n\nBofA GLOBAL RESEARCH",
+        "# BofA Rules & Tools\n\nTable 8: BofA Global Investment Strategy Proprietary Indicators Current reading of all BofA Global Investment Strategy Proprietary Indicators\n\n<table><tr><td>Proprietary Indicators</td><td>Category</td><td>Current reading</td><td>Current signal</td><td>Duration of signal</td></tr><tr><td>Contrarian</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Bull &amp; Bear Indicator (B&amp;B)</td><td>Contrarian</td><td>7.4</td><td>Neutral</td><td>1-3 months</td></tr><tr><td>Sell when investor sentiment &gt; 8.0; Buy when investor sentiment &lt; 2.0</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global FMS Cash Indicator</td><td>Contrarian</td><td>4.3%</td><td>Neutral</td><td>4 weeks</td></tr><tr><td>Buy when cash at or above 5.0%; Sell when cash at or below 4.0%</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global Breadth Rule</td><td>Contrarian</td><td>-15.9%</td><td>Neutral</td><td>3 months</td></tr><tr><td>Buy when net 88% of markets in MSCI ACWI trading below 200-day moving &amp; 50-day moving averages</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global Flow Trading Rule</td><td>Contrarian</td><td>-0.8%</td><td>Neutral</td><td>8 weeks</td></tr><tr><td>Buy when outflows from global equities &amp; HY &gt; 1.0% AUM over 4wks; Sell when inflows &gt; 1.0% AUM over 4wks</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA EM Flow Trading Rule</td><td>Contrarian</td><td>0.2%</td><td>Neutral</td><td>8 weeks</td></tr><tr><td>Buy when outflows from EM equities &gt; 3.0% of AUM; Sell when inflows &gt; 1.5% of AUM over 4 wks</td><td></td><td></td><td></td><td></td></tr><tr><td>Macro</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global EPS Growth Model</td><td>Macro</td><td>9%</td><td>EPS growth rising</td><td>6-12 months</td></tr></table>\n\nModel indicates trend in year-on-year change in 12-month forward global EPS growth.   \nSource: BofA Global Investment Strategy. See Global Investment Strategy: Rules & Tools, 12 November 2020 and BofA Bull & Bear Indicator revamp reports\n\nBofA GLOBAL RESEARCH"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gen digital",
+              "type": "Company",
+              "ticker": "GEN"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "美银：The Flow Show-Long Boom, short Bubble",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+          "load_time": "2026-04-05T09:59:11.918536+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "4f666515aae9225af0eb687308104de315b8dba494a61707bde7505af18b7183",
+          "section_path": "# BofA Rules & Tools",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "B",
+            "FMS",
+            "MSCI",
+            "ACWI",
+            "HY",
+            "EM",
+            "EPS"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1767830400,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-01-08",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_source": "fts5",
+          "fts5_eid": "PROD_BOFABULLBEARINDICATOR",
+          "fts5_rank": 1,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01974265388184349,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 0.8,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01974265388184349,
+          "score_after_scope_quality": 0.015794123105474792,
+          "decay_factor": 0.01222298698117614,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true,
+          "compare_window_label": "2026-01"
+        },
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gen digital",
+              "type": "Company",
+              "ticker": "GEN"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "美银：The Flow Show-Long Boom, short Bubble",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "load_time": "2026-04-05T09:31:31.470642+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "ea39fff44faca20b75e09ff22f7bbd078f051f72b234a4647f806693db5bac25",
+          "section_path": "# BofA Bull & Bear Indicator (B&B)",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "B",
+            "V",
+            "FMS",
+            "EPFR",
+            "FMI",
+            "CFTC",
+            "MSCI",
+            "MVP",
+            "EM"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1767830400,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-01-08",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01945709068776628,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 0.8,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01945709068776628,
+          "score_after_scope_quality": 0.015565672550213025,
+          "decay_factor": 0.01222298698117614,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true,
+          "compare_window_label": "2026-01"
+        },
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gen digital",
+              "type": "Company",
+              "ticker": "GEN"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "美银：The Flow Show-Long Boom, short Bubble",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "load_time": "2026-04-05T09:31:31.470642+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "3b73ec774c3791d095b8c583e457f48ec572d7ad9aea397632d9254eb536d49a",
+          "section_path": "# BofA Bull & Bear Indicator (B&B)",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "B",
+            "V",
+            "FMS",
+            "EPFR",
+            "FMI",
+            "CFTC",
+            "MSCI"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1767830400,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-01-08",
+          "date_parse_source": "header",
+          "parent_content_hash": "ea39fff44faca20b75e09ff22f7bbd078f051f72b234a4647f806693db5bac25",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017511792452830188,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.017161556603773585,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 0.8,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017161556603773585,
+          "score_after_scope_quality": 0.013729245283018868,
+          "decay_factor": 0.01222298698117614,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true,
+          "compare_window_label": "2026-01"
+        },
+        {
+          "doc_id": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "source": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "美银：The Flow Show-The Lame Buck",
+          "file_path": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "load_time": "2026-04-05T09:57:55.307052+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "9bb5ad9ee826fb756aa8f0a07fe293e6962bd5df293631e79428445a20f6ebd5",
+          "section_path": "# BofA Bull & Bear Indicator (B&B)",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "B",
+            "FMS",
+            "V",
+            "EPFR",
+            "FMI",
+            "CETC",
+            "MSCI",
+            "CFTC",
+            "MVP",
+            "EM"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "compare_window_label": "2026-03"
+        },
+        {
+          "doc_id": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "source": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "美银：The Flow Show-The Lame Buck",
+          "file_path": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "load_time": "2026-04-05T09:57:55.307052+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "54ff6a4a7ca2a9dbf7d5d7a0b0d28492a1cb25e3438d75bffdc4723189fca98e",
+          "section_path": "# BofA Bull & Bear Indicator (B&B)",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "B",
+            "FMS",
+            "V",
+            "EPFR",
+            "FMI",
+            "CETC",
+            "MSCI",
+            "CFTC"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "9bb5ad9ee826fb756aa8f0a07fe293e6962bd5df293631e79428445a20f6ebd5",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector",
+            "fts5"
+          ],
+          "rrf_score": 0.03269742848447961,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.032043479914790014,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 0.8,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.032043479914790014,
+          "score_after_scope_quality": 0.025634783931832012,
+          "decay_factor": 0.6038385033431009,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true,
+          "compare_window_label": "2026-03"
+        },
+        {
+          "doc_id": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "source": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "美银：The Flow Show-The Lame Buck",
+          "file_path": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "load_time": "2026-04-05T09:57:55.307052+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "afbd72dd9b35e34b7deb9b6d2b02342a6084b4fcd920c24a1d0f06bba6173472",
+          "section_path": "# BofA Rules & Tools",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "B",
+            "FMS",
+            "MSCI",
+            "ACWI",
+            "HY",
+            "EM",
+            "EPS"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_source": "fts5",
+          "fts5_eid": "PROD_BOFABULLBEARINDICATOR",
+          "fts5_rank": 1,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01974265388184349,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 0.8,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01974265388184349,
+          "score_after_scope_quality": 0.015794123105474792,
+          "decay_factor": 0.6038385033431009,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true,
+          "compare_window_label": "2026-03"
+        }
+      ],
+      "eval_context_text": "[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md]\npublish_date_iso: 2026-01-08\nobservation_time: 1767830400\ndoc_type: flow_show\ntemporal_untrusted: false\n# BofA Rules & Tools\n\nTable 6: BofA Global Investment Strategy Proprietary Indicators Current reading of all BofA Global Investment Strategy Proprietary Indicators\n\n<table><tr><td>Proprietary Indicators</td><td>Category</td><td>Current reading</td><td>Current signal</td><td>Duration of signal</td></tr><tr><td colspan=\"5\">Contrarian</td></tr><tr><td>BofA Bull &amp; Bear Indicator (B&amp;B)</td><td>Contrarian</td><td>9.0</td><td>Sell</td><td>1-3 months</td></tr><tr><td>Sell when investor sentiment &gt; 8.0; Buy when investor sentiment &lt; 2.0</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global FMS Cash Indicator</td><td>Contrarian</td><td>3.3%</td><td>Sell</td><td>4 weeks</td></tr><tr><td>Buy when cash at or above 5.0%; Sell when cash at or below 4.0%</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global Breadth Rule</td><td>Contrarian</td><td>97.7%</td><td>Sell</td><td>3 months</td></tr><tr><td>Buy when net 88% of markets in MSCI ACWI trading below 200-day moving &amp; 50-day moving averages</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global Flow Trading Rule</td><td>Contrarian</td><td>0.7%</td><td>Neutral</td><td>8 weeks</td></tr><tr><td>Buy when outflows from global equities &amp; HY &gt; 1.0% AUM over 4wks; Sell when inflows &gt; 1.0% AUM over 4wks</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA EM Flow Trading Rule</td><td>Contrarian</td><td>1.1%</td><td>Neutral</td><td>8 weeks</td></tr><tr><td>Buy when outflows from EM equities &gt; 3.0% of AUM; Sell when inflows &gt; 1.5% of AUM over 4wks</td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"5\">Macro</td></tr><tr><td>BofA Global EPS Growth Model</td><td>Macro</td><td>9%</td><td>EPS growth rising</td><td>6-12 months</td></tr></table>\n\nModel indicates trend in year-on-year change in 12-month forward global EPS growth.  \nSource: BofA Global Investment Strategy. See a guide to our trading models and BofA Bull & Bear Indicator revamp\n\nBofA GLOBAL RESEARCH\n\n[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md]\npublish_date_iso: 2026-01-08\nobservation_time: 1767830400\ndoc_type: flow_show\ntemporal_untrusted: false\n# BofA Bull & Bear Indicator (B&B)\n\nOur BofA Bull & Bear Indicator is at 9.0 signal which is Sell.\n\n![](images/a27841e58de65843c4379ff7916e75a6c99b028a19025856939c4ccd25517547.jpg)  \nChart 17: New BofA Bull & Bear at 9.0  \nStays at 9.0  \nSource: BofA Global Investment Strategy  \nBofA GLOBAL RESEARCH\n\nTable 7: BofA B&B Indicator  \nBofA Bull & Bear current component readings  \n\n<table><tr><td>Components</td><td>Percentile</td><td>Sentiment</td></tr><tr><td>Hedge Fund Positioning</td><td>76%</td><td>Bullish</td></tr><tr><td>Equity Flow</td><td>85%</td><td>V Bullish</td></tr><tr><td>Bond Flow</td><td>79%</td><td>Bullish</td></tr><tr><td>Credit Market Technicals</td><td>76%</td><td>Bullish</td></tr><tr><td>Global Stock Index Breadth</td><td>86%</td><td>V Bullish</td></tr><tr><td>FMS Positioning</td><td>97%</td><td>V Bullish</td></tr></table>\n\nSource: BofA Global Investment Strategy, Bloomberg, EPFR Global, Lipper FMI, Global FMS, CFTC, MSCI  \nBofA GLOBAL RESEARCH\n\n![](images/808dd97b5e8d211ed1f898b9881f644486a0971971331f3184526fb295ad182b.jpg)  \nChart 18: BofA Bull & Bear Indicator at 9.0 BofA Bull & Bear Indicator since 2002  \nSource: BofA Global Investment Strategy, EPFR Global, FMS, CFTC, MSCI.\n\nBofA GLOBAL RESEARCH\n\nDisclaimer: The indicators identified above as the BofA Bull & Bear Indicator, MVP Model, BofA Global Breadth Rule, BofA EM Flow Trading Rule, BofA Global Flow Trading Rule, BofA Global FMS Macro Indicator, BofA Global FMS Cash Rule, Global Wave, Sell-Side Indicator, and Global Financial Stress Indicator are intended to be indicative metrics only and may not be used for reference purposes or as a measure of performance for any financial instrument or contract, or otherwise relied upon by third parties for any other purpose, without the prior written consent of BofA Global Research. These indicators were not created to act as a benchmark. The analysis of the BofA Bull & Bear Indicator in this report is back-tested and does not represent the actual performance of any account or fund. Back-tested performance depicts the hypothetical back-tested performance of a particular strategy over the time period indicated. In future periods, market and economic conditions will differ and the same strategy will not necessarily produce the same results. No representation is being made that any actual portfolio is likely to have achieved returns similar to those shown herein. In fact, there are frequently sharp differences between back-tested returns and the actual results realized in the actual management of a portfolio. Back-tested performance results are created by applying an investment strategy or methodology to historical data and attempts to give an indication as to how a strategy might have performed during a certain period in the past if the product had been in existence during such time. Back-tested results have inherent limitations including the fact that they are calculated with the full benefit of hindsight, which allows the security selec\n\n[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md]\npublish_date_iso: 2026-01-08\nobservation_time: 1767830400\ndoc_type: flow_show\ntemporal_untrusted: false\nOur BofA Bull & Bear Indicator is at 9.0 signal which is Sell.\n\n![](images/a27841e58de65843c4379ff7916e75a6c99b028a19025856939c4ccd25517547.jpg)  \nChart 17: New BofA Bull & Bear at 9.0  \nStays at 9.0  \nSource: BofA Global Investment Strategy  \nBofA GLOBAL RESEARCH\n\nTable 7: BofA B&B Indicator  \nBofA Bull & Bear current component readings\n\n<table><tr><td>Components</td><td>Percentile</td><td>Sentiment</td></tr><tr><td>Hedge Fund Positioning</td><td>76%</td><td>Bullish</td></tr><tr><td>Equity Flow</td><td>85%</td><td>V Bullish</td></tr><tr><td>Bond Flow</td><td>79%</td><td>Bullish</td></tr><tr><td>Credit Market Technicals</td><td>76%</td><td>Bullish</td></tr><tr><td>Global Stock Index Breadth</td><td>86%</td><td>V Bullish</td></tr><tr><td>FMS Positioning</td><td>97%</td><td>V Bullish</td></tr></table>\n\nSource: BofA Global Investment Strategy, Bloomberg, EPFR Global, Lipper FMI, Global FMS, CFTC, MSCI  \nBofA GLOBAL RESEARCH\n\n![](images/808dd97b5e8d211ed1f898b9881f644486a0971971331f3184526fb295ad182b.jpg)  \nChart 18: BofA Bull & Bear Indicator at 9.0 BofA Bull & Bear Indicator since 2002  \nSource: BofA Global Investment Strategy, EPFR Global, FMS, CFTC, MSCI.\n\nBofA GLOBAL RESEARCH\n\n[来源: documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\n# BofA Bull & Bear Indicator (B&B)\n\nOur BofA Bull & Bear Indicator is at 7.4... signal is Neutral.\n\n![](images/3429755816e861bb25c367380ab8834bb335b86d93b882fddb2642586843a0c9.jpg)  \nChart 25: BofA Bull & Bear at 7.4   \nDown to 7.4 from 8.4   \nSource: BofA Global Investment Strategy   \nBofA GLOBAL RESEARCH\n\nTable 9: BofA B&B Indicator   \nBofA Bull & Bear Current component readings   \n\n<table><tr><td>Components</td><td>Percentile</td><td>Sentiment</td></tr><tr><td>Hedge Fund Positioning</td><td>62%</td><td>Neutral</td></tr><tr><td>Equity Flow</td><td>73%</td><td>Bullish</td></tr><tr><td>Bond Flow</td><td>26%</td><td>Bearish</td></tr><tr><td>Credit Market Technicals</td><td>63%</td><td>Neutral</td></tr><tr><td>Global Stock Index Breadth</td><td>66%</td><td>Neutral</td></tr><tr><td>FMS Positioning</td><td>99%</td><td>V Bulish</td></tr></table>\n\nSource: BofA Global Investment Strategy, Bloomberg, EPFR Global, Lipper FMI, Global FMS, CETC, MSCI   \nBofA GLOBAL RESEARCH\n\n![](images/d5928a078332db038347fdabb36aa9d27c626ec7a22e039c1a29dcece77f7003.jpg)  \nChart 26: BofA Bull & Bear Indicator at 7.4 BofA Bull & Bear Indicator since 2002   \nSource: BofA Global Investment Strategy, EPFR Global, FMS, CFTC, MSCI.\n\nBofA GLOBAL RESEARCH\n\nDisclaimer: The indicators identified above as the BofA Bull & Bear Indicator, MVP Model, BofA Global Breadth Rule, BofA EM Flow Trading Rule, BofA Global Flow Trading Rule, BofA Global FMS Macro Indicator, BofA Global FMS Cash Rule, Global Wave, Sell-Side Indicator, and Global Financial Stress Indicator are intended to be indicative metrics only and may not be used for reference purposes or as a measure of performance for any financial instrument or contract, or otherwise relied upon by third parties for any other purpose, without the prior written consent of BofA Global Research. These indicators were not created to act as a benchmark. The analysis of the BofA Bull & Bear Indicator in this report is back-tested and does not represent the actual performance of any account or fund. Back-tested performance depicts the hypothetical back-tested performance of a particular strategy over the time period indicated. In future periods, market and economic conditions will differ and the same strategy will not necessarily produce the same results. No representation is being made that any actual portfolio is likely to have achieved returns similar to those shown herein. In fact, there are frequently sharp differences between back-tested returns and the actual results realized in the actual management of a portfolio. Back-tested performance results are created by applying an investment strategy or methodology to historical data and attempts to give an indication as to how a strategy might have performed during a certain period in the past if the product had been in existence during such time. Back-tested results have inherent limitations including the fact that they are calculated with the full benefit of hindsight, which allows the security\n\n[来源: documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\nOur BofA Bull & Bear Indicator is at 7.4... signal is Neutral.\n\n![](images/3429755816e861bb25c367380ab8834bb335b86d93b882fddb2642586843a0c9.jpg)  \nChart 25: BofA Bull & Bear at 7.4   \nDown to 7.4 from 8.4   \nSource: BofA Global Investment Strategy   \nBofA GLOBAL RESEARCH\n\nTable 9: BofA B&B Indicator   \nBofA Bull & Bear Current component readings\n\n<table><tr><td>Components</td><td>Percentile</td><td>Sentiment</td></tr><tr><td>Hedge Fund Positioning</td><td>62%</td><td>Neutral</td></tr><tr><td>Equity Flow</td><td>73%</td><td>Bullish</td></tr><tr><td>Bond Flow</td><td>26%</td><td>Bearish</td></tr><tr><td>Credit Market Technicals</td><td>63%</td><td>Neutral</td></tr><tr><td>Global Stock Index Breadth</td><td>66%</td><td>Neutral</td></tr><tr><td>FMS Positioning</td><td>99%</td><td>V Bulish</td></tr></table>\n\nSource: BofA Global Investment Strategy, Bloomberg, EPFR Global, Lipper FMI, Global FMS, CETC, MSCI   \nBofA GLOBAL RESEARCH\n\n![](images/d5928a078332db038347fdabb36aa9d27c626ec7a22e039c1a29dcece77f7003.jpg)  \nChart 26: BofA Bull & Bear Indicator at 7.4 BofA Bull & Bear Indicator since 2002   \nSource: BofA Global Investment Strategy, EPFR Global, FMS, CFTC, MSCI.\n\nBofA GLOBAL RESEARCH\n\n[来源: documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\n# BofA Rules & Tools\n\nTable 8: BofA Global Investment Strategy Proprietary Indicators Current reading of all BofA Global Investment Strategy Proprietary Indicators\n\n<table><tr><td>Proprietary Indicators</td><td>Category</td><td>Current reading</td><td>Current signal</td><td>Duration of signal</td></tr><tr><td>Contrarian</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Bull &amp; Bear Indicator (B&amp;B)</td><td>Contrarian</td><td>7.4</td><td>Neutral</td><td>1-3 months</td></tr><tr><td>Sell when investor sentiment &gt; 8.0; Buy when investor sentiment &lt; 2.0</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global FMS Cash Indicator</td><td>Contrarian</td><td>4.3%</td><td>Neutral</td><td>4 weeks</td></tr><tr><td>Buy when cash at or above 5.0%; Sell when cash at or below 4.0%</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global Breadth Rule</td><td>Contrarian</td><td>-15.9%</td><td>Neutral</td><td>3 months</td></tr><tr><td>Buy when net 88% of markets in MSCI ACWI trading below 200-day moving &amp; 50-day moving averages</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global Flow Trading Rule</td><td>Contrarian</td><td>-0.8%</td><td>Neutral</td><td>8 weeks</td></tr><tr><td>Buy when outflows from global equities &amp; HY &gt; 1.0% AUM over 4wks; Sell when inflows &gt; 1.0% AUM over 4wks</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA EM Flow Trading Rule</td><td>Contrarian</td><td>0.2%</td><td>Neutral</td><td>8 weeks</td></tr><tr><td>Buy when outflows from EM equities &gt; 3.0% of AUM; Sell when inflows &gt; 1.5% of AUM over 4 wks</td><td></td><td></td><td></td><td></td></tr><tr><td>Macro</td><td></td><td></td><td></td><td></td></tr><tr><td>BofA Global EPS Growth Model</td><td>Macro</td><td>9%</td><td>EPS growth rising</td><td>6-12 months</td></tr></table>\n\nModel indicates trend in year-on-year change in 12-month forward global EPS growth.   \nSource: BofA Global Investment Strategy. See Global Investment Strategy: Rules & Tools, 12 November 2020 and BofA Bull & Bear Indicator revamp reports\n\nBofA GLOBAL RESEARCH",
+      "legacy_answer": "根据提供的上下文，无法回答这个问题。\n\n原因如下：\n1. 上下文中没有提及“early January 2026”这个时间点。所有数据都是报告发布时的“当前读数”，但报告本身没有标注具体日期。\n2. 上下文中提到了指标的两个读数：一个是9.0（发出“卖出”信号），另一个是7.4（发出“中性”信号）。虽然第二个读数提到“从8.4降至7.4”，但这并未明确与“late March”相关联。\n3. 问题中指定的时间（2026年1月初和3月底）在上下文中完全没有出现，因此无法确定该时间段内的指标水平、变化及其对仓位配置的含义。\n\n**结论**：上下文缺乏回答问题所必需的具体时间信息。",
+      "aligned_answer": "根据上下文：\n\n1.  **2026年1月初**，美银牛熊指标（BofA Bull & Bear Indicator）的水平为 **9.0**，发出“卖出”信号。\n2.  **到2026年3月下旬**，该指标水平降至 **7.4**，信号变为“中性”。图表说明明确指出其从8.4（一个未在提供上下文中直接显示的时间点读数）下降至7.4。\n3.  **对仓位布局的隐含意义**：该指标作为逆向指标，其变化意味着市场极端乐观情绪有所缓解。1月初处于9.0的“卖出”区间，通常暗示投资者应保持谨慎或减少风险暴露。而到3月底降至7.4的“中性”区间，表明尽管部分情绪指标仍偏高，但整体的市场狂热程度已较年初降温，逆向“卖出”的紧迫性下降。然而，指标仍高于8.0的“卖出”触发阈值，且多个成分（如FMS仓位）仍显示非常看涨，因此可能不支持激进的看涨布局。\n\n来源 + 时间锚点：美银：The Flow Show-Long Boom, short Bubble.md / 2026-01-08；美银：The Flow Show-The Lame Buck.md / 2026-03-27\n\n引用锚点: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08 ; /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08",
+      "answer": "根据上下文：\n\n1.  **2026年1月初**，美银牛熊指标（BofA Bull & Bear Indicator）的水平为 **9.0**，发出“卖出”信号。\n2.  **到2026年3月下旬**，该指标水平降至 **7.4**，信号变为“中性”。图表说明明确指出其从8.4（一个未在提供上下文中直接显示的时间点读数）下降至7.4。\n3.  **对仓位布局的隐含意义**：该指标作为逆向指标，其变化意味着市场极端乐观情绪有所缓解。1月初处于9.0的“卖出”区间，通常暗示投资者应保持谨慎或减少风险暴露。而到3月底降至7.4的“中性”区间，表明尽管部分情绪指标仍偏高，但整体的市场狂热程度已较年初降温，逆向“卖出”的紧迫性下降。然而，指标仍高于8.0的“卖出”触发阈值，且多个成分（如FMS仓位）仍显示非常看涨，因此可能不支持激进的看涨布局。\n\n来源 + 时间锚点：美银：The Flow Show-Long Boom, short Bubble.md / 2026-01-08；美银：The Flow Show-The Lame Buck.md / 2026-03-27\n\n引用锚点: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08 ; /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08",
+      "semantic_intent_eval": "compare",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 6,
+      "context_dates": [
+        "2026-01-08",
+        "2026-03-27"
+      ],
+      "context_sources_topk": [
+        "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+        "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+        "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md"
+      ],
+      "faithfulness": 0.15384615384615385,
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.5223784076813356,
+      "entity_match": 1.0,
+      "failure_reason_auto": "wrong_cluster_retrieved"
+    },
+    {
+      "id": "flowshow_private_client_allocation",
+      "question": "BofA私人客户（$4.2万亿AUM）的资产配置在3月底发生了什么变化？股票占比是多少？",
+      "question_en": "How did BofA Private Client allocation ($4.2tn AUM) shift by late March? What was the equity allocation?",
+      "ground_truth": "3月底 BofA 私人客户（$4.2万亿AUM）配置：股票 63.4%（2025年5月以来最低），债券 18.4%（2025年6月以来最高），现金 10.9%（2025年5月以来最高）。整体显示客户在减配权益、加配固收和现金。",
+      "ground_truth_en": null,
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 1,
+      "contexts": [
+        "# BofA private client flows & allocations\n\nChart 10: Private clients bought dividend, muni, and REITs ETFs\n\nBofA private clients 4-week ETF flows as % of AUM\n\n![](images/04980285107f6bd47aed5170562c08d6e8c02acd9f768c37f2e51696ca94e045.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 12: GWIM debt allocation at  $18\\%$\n\nBofA private client debt holdings as % of AUM\n\nChart 14: GWIM equity ETFs  $20\\%$ , debt ETFs  $17\\%$  of AUM\n\nBofA private client ETF holdings as % of AUM\n\nChart 11: GWIM equity allocation at  $64\\%$\n\nBofA private client equity holdings as % of AUM\n\n![](images/6d192f264301a0df34404f354f6993c4ed628f88c90eff96568a2c72257024ae.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 13: GWIM cash allocation at  $11\\%$\n\nBofA private client cash holdings as % of AUM\n\n![](images/3a4639e8456d54b42cb9ad6a9e55d98eccfbe601057e53c9a4a3e55b7e0a2e22.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 15:  $44bn to T-notes vs$ 33bn to T-bills since 2020\n\nBofA private client cumulative inflow to Treasuries since 2020 (\\$ bn)\n\n![](images/dfe51bd2ca18755a7a5f195f7fdcf43e9cc0d7885e207652c0a7026ab3fdbc45.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH",
+        "Chart 10: Private clients bought dividend, muni, and REITs ETFs\n\nBofA private clients 4-week ETF flows as % of AUM\n\n![](images/04980285107f6bd47aed5170562c08d6e8c02acd9f768c37f2e51696ca94e045.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 12: GWIM debt allocation at  $18\\%$\n\nBofA private client debt holdings as % of AUM\n\nChart 14: GWIM equity ETFs  $20\\%$ , debt ETFs  $17\\%$  of AUM\n\nBofA private client ETF holdings as % of AUM\n\nChart 11: GWIM equity allocation at  $64\\%$\n\nBofA private client equity holdings as % of AUM\n\n![](images/6d192f264301a0df34404f354f6993c4ed628f88c90eff96568a2c72257024ae.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 13: GWIM cash allocation at  $11\\%$\n\nBofA private client cash holdings as % of AUM\n\n![](images/3a4639e8456d54b42cb9ad6a9e55d98eccfbe601057e53c9a4a3e55b7e0a2e22.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 15:  $44bn to T-notes vs$ 33bn to T-bills since 2020\n\nBofA private client cumulative inflow to Treasuries since 2020 (\\$ bn)\n\n![](images/dfe51bd2ca18755a7a5f195f7fdcf43e9cc0d7885e207652c0a7026ab3fdbc45.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH",
+        "# BofA private client flows & allocations<sup>1</sup>\n\nChart 18: Private clients bought Japan, staples, and materials ETFs   \nBofA private clients 4-week ETF flows as % of AUM   \n![](images/45747a848a0d2ab0de733c4c3ad4544715dfef89bdd0ca7165a233aaa768e743.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 19: GWIM equity allocation at $63\\%$   \nBofA private client equity holdings as % of AUM   \n![](images/f93806fff73fcd244ca614f87fce09cc6fe616e3a81473b71e575e22cc85600a.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 20: GWIM debt allocation at $18\\%$   \nBofA private client debt holdings as % of AUM   \n![](images/105cb28acce7129c1b8c8bf8808fb725164e353cc8088b16ca4b70e0adddec65.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 21: GWIM cash allocation at $11\\%$   \nBofA private client cash holdings as % of AUM   \n![](images/cbc0088374d368180b639894eff9f1f3f6fab26d22a897755f777c180ed82445.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 22: GWIM equity ETFs $21\\%$ , debt ETFs $18\\%$ of AUM   \nBofA private client ETF holdings as $\\%$ of AUM   \n![](images/f26e62ca0a98447e6ac8d21af7256b31e8864255d0d7fab378655c0e1344cec1.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 23: $45bn to T-notes vs$ 31bn to T-bills since 2020   \nBofA private client cumulative inflow to Treasuries since 2020 (\\$bn)   \n![](images/286005998b812436a0a56c08852fb30ee30cd242466ba93736d252234d45d4e3.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH",
+        "Chart 18: Private clients bought Japan, staples, and materials ETFs   \nBofA private clients 4-week ETF flows as % of AUM   \n![](images/45747a848a0d2ab0de733c4c3ad4544715dfef89bdd0ca7165a233aaa768e743.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 19: GWIM equity allocation at $63\\%$   \nBofA private client equity holdings as % of AUM   \n![](images/f93806fff73fcd244ca614f87fce09cc6fe616e3a81473b71e575e22cc85600a.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 20: GWIM debt allocation at $18\\%$   \nBofA private client debt holdings as % of AUM   \n![](images/105cb28acce7129c1b8c8bf8808fb725164e353cc8088b16ca4b70e0adddec65.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 21: GWIM cash allocation at $11\\%$   \nBofA private client cash holdings as % of AUM   \n![](images/cbc0088374d368180b639894eff9f1f3f6fab26d22a897755f777c180ed82445.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 22: GWIM equity ETFs $21\\%$ , debt ETFs $18\\%$ of AUM   \nBofA private client ETF holdings as $\\%$ of AUM   \n![](images/f26e62ca0a98447e6ac8d21af7256b31e8864255d0d7fab378655c0e1344cec1.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gen digital",
+              "type": "Company",
+              "ticker": "GEN"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "美银：The Flow Show-Long Boom, short Bubble",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+          "load_time": "2026-04-05T09:59:11.918536+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "5d8f1b0bcb6a2c4032fcc82a5cb3b12729d84a1a9e42078e65c6f1cda3aa16bc",
+          "section_path": "# BofA private client flows & allocations",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "ETF",
+            "GWIM",
+            "T"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1767830400,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-01-08",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01945709068776628,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01945709068776628,
+          "score_after_scope_quality": 0.01945709068776628,
+          "decay_factor": 0.012222640385186308,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true,
+          "compare_window_label": "2026-01-early"
+        },
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gen digital",
+              "type": "Company",
+              "ticker": "GEN"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "美银：The Flow Show-Long Boom, short Bubble",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "load_time": "2026-04-05T09:31:31.470642+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "b9247c47ec39f84ba89e372e90de98d2cbdbc4fdf1d7997efbf388a89b118d77",
+          "section_path": "# BofA private client flows & allocations",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "ETF",
+            "GWIM",
+            "T"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1767830400,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-01-08",
+          "date_parse_source": "header",
+          "parent_content_hash": "5d8f1b0bcb6a2c4032fcc82a5cb3b12729d84a1a9e42078e65c6f1cda3aa16bc",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017511792452830188,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.017161556603773585,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017161556603773585,
+          "score_after_scope_quality": 0.017161556603773585,
+          "decay_factor": 0.012222640385186308,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true,
+          "compare_window_label": "2026-01-early"
+        },
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-The Lame Buck.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-The Lame Buck.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "美银：The Flow Show-The Lame Buck",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-The Lame Buck.md",
+          "load_time": "2026-04-05T09:59:12.019906+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "42543ec7c1f2c989f8d8cac510421a1778ae5bf4786cbb48a25c5d74fa820ddb",
+          "section_path": "# BofA private client flows & allocations<sup>1</sup>",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "ETF",
+            "GWIM",
+            "T"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01945709068776628,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01945709068776628,
+          "score_after_scope_quality": 0.01945709068776628,
+          "decay_factor": 0.6038213808505309,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true,
+          "compare_window_label": "2026-03-late"
+        },
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-The Lame Buck.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-The Lame Buck.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "美银：The Flow Show-The Lame Buck",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-The Lame Buck.md",
+          "load_time": "2026-04-05T09:59:12.019906+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "c78ea6be1b716ff6b956570dfeae401303e99c63bbfa67d63fced3d9de5ca5ab",
+          "section_path": "# BofA private client flows & allocations<sup>1</sup>",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "ETF",
+            "GWIM"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "42543ec7c1f2c989f8d8cac510421a1778ae5bf4786cbb48a25c5d74fa820ddb",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017511792452830188,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.017161556603773585,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017161556603773585,
+          "score_after_scope_quality": 0.017161556603773585,
+          "decay_factor": 0.6038213808505309,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true,
+          "compare_window_label": "2026-03-late"
+        }
+      ],
+      "eval_context_text": "[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md]\npublish_date_iso: 2026-01-08\nobservation_time: 1767830400\ndoc_type: flow_show\ntemporal_untrusted: false\n# BofA private client flows & allocations\n\nChart 10: Private clients bought dividend, muni, and REITs ETFs\n\nBofA private clients 4-week ETF flows as % of AUM\n\n![](images/04980285107f6bd47aed5170562c08d6e8c02acd9f768c37f2e51696ca94e045.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 12: GWIM debt allocation at  $18\\%$\n\nBofA private client debt holdings as % of AUM\n\nChart 14: GWIM equity ETFs  $20\\%$ , debt ETFs  $17\\%$  of AUM\n\nBofA private client ETF holdings as % of AUM\n\nChart 11: GWIM equity allocation at  $64\\%$\n\nBofA private client equity holdings as % of AUM\n\n![](images/6d192f264301a0df34404f354f6993c4ed628f88c90eff96568a2c72257024ae.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 13: GWIM cash allocation at  $11\\%$\n\nBofA private client cash holdings as % of AUM\n\n![](images/3a4639e8456d54b42cb9ad6a9e55d98eccfbe601057e53c9a4a3e55b7e0a2e22.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 15:  $44bn to T-notes vs$ 33bn to T-bills since 2020\n\nBofA private client cumulative inflow to Treasuries since 2020 (\\$ bn)\n\n![](images/dfe51bd2ca18755a7a5f195f7fdcf43e9cc0d7885e207652c0a7026ab3fdbc45.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\n[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md]\npublish_date_iso: 2026-01-08\nobservation_time: 1767830400\ndoc_type: flow_show\ntemporal_untrusted: false\nChart 10: Private clients bought dividend, muni, and REITs ETFs\n\nBofA private clients 4-week ETF flows as % of AUM\n\n![](images/04980285107f6bd47aed5170562c08d6e8c02acd9f768c37f2e51696ca94e045.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 12: GWIM debt allocation at  $18\\%$\n\nBofA private client debt holdings as % of AUM\n\nChart 14: GWIM equity ETFs  $20\\%$ , debt ETFs  $17\\%$  of AUM\n\nBofA private client ETF holdings as % of AUM\n\nChart 11: GWIM equity allocation at  $64\\%$\n\nBofA private client equity holdings as % of AUM\n\n![](images/6d192f264301a0df34404f354f6993c4ed628f88c90eff96568a2c72257024ae.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 13: GWIM cash allocation at  $11\\%$\n\nBofA private client cash holdings as % of AUM\n\n![](images/3a4639e8456d54b42cb9ad6a9e55d98eccfbe601057e53c9a4a3e55b7e0a2e22.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 15:  $44bn to T-notes vs$ 33bn to T-bills since 2020\n\nBofA private client cumulative inflow to Treasuries since 2020 (\\$ bn)\n\n![](images/dfe51bd2ca18755a7a5f195f7fdcf43e9cc0d7885e207652c0a7026ab3fdbc45.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\n[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-The Lame Buck.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\n# BofA private client flows & allocations<sup>1</sup>\n\nChart 18: Private clients bought Japan, staples, and materials ETFs   \nBofA private clients 4-week ETF flows as % of AUM   \n![](images/45747a848a0d2ab0de733c4c3ad4544715dfef89bdd0ca7165a233aaa768e743.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 19: GWIM equity allocation at $63\\%$   \nBofA private client equity holdings as % of AUM   \n![](images/f93806fff73fcd244ca614f87fce09cc6fe616e3a81473b71e575e22cc85600a.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 20: GWIM debt allocation at $18\\%$   \nBofA private client debt holdings as % of AUM   \n![](images/105cb28acce7129c1b8c8bf8808fb725164e353cc8088b16ca4b70e0adddec65.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 21: GWIM cash allocation at $11\\%$   \nBofA private client cash holdings as % of AUM   \n![](images/cbc0088374d368180b639894eff9f1f3f6fab26d22a897755f777c180ed82445.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 22: GWIM equity ETFs $21\\%$ , debt ETFs $18\\%$ of AUM   \nBofA private client ETF holdings as $\\%$ of AUM   \n![](images/f26e62ca0a98447e6ac8d21af7256b31e8864255d0d7fab378655c0e1344cec1.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 23: $45bn to T-notes vs$ 31bn to T-bills since 2020   \nBofA private client cumulative inflow to Treasuries since 2020 (\\$bn)   \n![](images/286005998b812436a0a56c08852fb30ee30cd242466ba93736d252234d45d4e3.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\n[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-The Lame Buck.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\nChart 18: Private clients bought Japan, staples, and materials ETFs   \nBofA private clients 4-week ETF flows as % of AUM   \n![](images/45747a848a0d2ab0de733c4c3ad4544715dfef89bdd0ca7165a233aaa768e743.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 19: GWIM equity allocation at $63\\%$   \nBofA private client equity holdings as % of AUM   \n![](images/f93806fff73fcd244ca614f87fce09cc6fe616e3a81473b71e575e22cc85600a.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 20: GWIM debt allocation at $18\\%$   \nBofA private client debt holdings as % of AUM   \n![](images/105cb28acce7129c1b8c8bf8808fb725164e353cc8088b16ca4b70e0adddec65.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 21: GWIM cash allocation at $11\\%$   \nBofA private client cash holdings as % of AUM   \n![](images/cbc0088374d368180b639894eff9f1f3f6fab26d22a897755f777c180ed82445.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 22: GWIM equity ETFs $21\\%$ , debt ETFs $18\\%$ of AUM   \nBofA private client ETF holdings as $\\%$ of AUM   \n![](images/f26e62ca0a98447e6ac8d21af7256b31e8864255d0d7fab378655c0e1344cec1.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH",
+      "legacy_answer": "根据上下文，无法确定 BofA Private Client（4.2 万亿美元资产管理规模）在 3 月底的具体资产配置变动情况。上下文提供了多个图表，显示了股权、债务和现金的配置百分比，但未明确标注这些数据对应的具体日期，也未说明这些配置在 3 月底是否发生了“转变”。\n\n关于股权配置：上下文在 Chart 11 中显示“GWIM equity allocation at 64%”，在 Chart 19 中显示“GWIM equity allocation at 63%”。然而，这些图表同样没有提供具体的时间点，因此无法确认其中哪一个（如果有）代表了 3 月底的情况。\n\n**结论**：上下文不足以回答该问题，因为缺乏明确的时间信息将所提供的配置数据与“3 月底”这一具体时点关联起来。",
+      "aligned_answer": "根据上下文，截至2026年3月27日（late March），美国银行私人客户（GWIM，管理资产约4.2万亿美元）的资产配置情况如下：\n- **股票配置（equity allocation）为63%**。\n- 债务配置为18%。\n- 现金配置为11%。\n- 在ETF持仓中，股票ETF占资产的21%，债务ETF占18%。\n\n与2026年1月8日的数据（股票配置64%）相比，股票配置略微下降了1个百分点。\n\n来源：美银：The Flow Show-The Lame Buck，publish_date_iso: 2026-03-27 / observation_time: 1774569600\n\n引用锚点: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08 ; /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08",
+      "answer": "根据上下文，截至2026年3月27日（late March），美国银行私人客户（GWIM，管理资产约4.2万亿美元）的资产配置情况如下：\n- **股票配置（equity allocation）为63%**。\n- 债务配置为18%。\n- 现金配置为11%。\n- 在ETF持仓中，股票ETF占资产的21%，债务ETF占18%。\n\n与2026年1月8日的数据（股票配置64%）相比，股票配置略微下降了1个百分点。\n\n来源：美银：The Flow Show-The Lame Buck，publish_date_iso: 2026-03-27 / observation_time: 1774569600\n\n引用锚点: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08 ; /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 4,
+      "context_dates": [
+        "2026-01-08",
+        "2026-03-27"
+      ],
+      "context_sources_topk": [
+        "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+        "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+        "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-The Lame Buck.md"
+      ],
+      "faithfulness": 0.45454545454545453,
+      "context_recall": 0.0,
+      "context_precision": 0.999999999975,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.27423652066401427,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "status": "ok",
+  "doc_id": "b165ee004407",
+  "content_hash": "b165ee0044072c83053c0a6d0ede36b49c3a95cd3e2681585f89b8b6462fb472",
+  "source_folder": "documents/研报/人工智能：绘制循环性-AI_ Mapping Circularity",
+  "source_files": {
+    "md": "documents/研报/人工智能：绘制循环性-AI_ Mapping Circularity/人工智能：绘制循环性-AI_ Mapping Circularity.md",
+    "content_list": "documents/研报/人工智能：绘制循环性-AI_ Mapping Circularity/人工智能：绘制循环性-AI_ Mapping Circularity+内容列表.json",
+    "layout": "documents/研报/人工智能：绘制循环性-AI_ Mapping Circularity/人工智能：绘制循环性-AI_ Mapping Circularity+布局.json",
+    "model": "documents/研报/人工智能：绘制循环性-AI_ Mapping Circularity/54960660-305e-489a-9a2c-4aa0e984cf7c_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Global Valuation, Accounting & Tax | North America",
+  "subtitle": "AI: Mapping Circularity",
+  "language": "en",
+  "publish_date_raw": "September 22, 2025",
+  "publish_date_iso": "2025-09-22T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1758499200,
+  "ingest_time": 1771155905,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 17,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 106,
+      "list": 5,
+      "header": 54,
+      "footer": 9,
+      "image": 10,
+      "page_number": 16,
+      "table": 4
+    },
+    "table_count": 4,
+    "image_count": 10,
+    "text_count": 106,
+    "list_count": 5
+  },
+  "tickers": [
+    "AMD",
+    "AMZN",
+    "APP",
+    "EBAY",
+    "FDS",
+    "GEV",
+    "GOOGL",
+    "META",
+    "MS",
+    "MSFT",
+    "NVDA",
+    "ORCL",
+    "PAYC"
+  ],
+  "primary_ticker": "APP",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMD",
+      "AMZN",
+      "GOOGL",
+      "META",
+      "MSFT",
+      "NVDA",
+      "ORCL"
+    ],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "RATING_ACTION": 1,
+      "SUPPLIES": 1,
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 1,
+      "SUPPLIES": 1,
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 10: Disclosures | Vendor Financing In vendor financing agreements a vendor will extend payment terms to its customer so that the customer has a longer period to pay for its purchases, often charging interest for this service. A vendor may be more willi",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1758499200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMD",
+        "target_eid_candidate": "ORCL",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "9. ORCL signed a contract with AMD in March 2025 valued at  $\\sim$ 0.75bn. Under the terms AMD is to supply ORCL with a cluster of at least 30,000 GPUs, according to Morgan Stanley Software analysts (based on an average MI355 GPU selling",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1758499200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MSFT",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "MSFT recently transitioned from providing Azure capacity to OpenAI in exchange for equity to selling Azure capacity to OpenAI as a customer. Upon this transition, MSFT has repeatedly mentioned OpenAI is driving Azure bookings ahead of expectations. While the c",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1758499200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

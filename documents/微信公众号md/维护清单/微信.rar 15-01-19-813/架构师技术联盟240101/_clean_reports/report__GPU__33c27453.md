@@ -1,0 +1,191 @@
+# 删除报告：同中有异_GPU训练与渲染技术探秘.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/同中有异_GPU训练与渲染技术探秘.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__GPU__33c27453.md
+
+## 统计
+- 原始行数: 715
+- 正则后行数: 604
+- 最终行数: 604
+- 正则删除行数(估算): 86
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 86
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDg9LN7qWCRau6dzVgNalZNBwZlhKcHVG3zvNxZllc5iaKxjaZrfbXKxb2JvKGX7twSOVOA0RxX7Kw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDg9LN7qWCRau6dzVgNalZNNHolDf1kjExicPcFjzkU1qnpm7999UsqgjiaaL8ZBKDkK2q59WselZSg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- **下载提醒：**《**人工智能芯片技术深度分析**》采用图文并茂，深入浅出，内容包括**人工智能芯片概述**、**人工智能芯片关键技术**、**GPU芯片技术分析**、**FPGA芯片技术分析**、**ASIC芯片技术分析**、**类脑芯片分析**、**人工智能芯片专利分析**、**人工智能芯片全球市场分析**、**人工智能芯片在国内发展情况**等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**，后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- 渲染技术总是伴随着显卡硬件的升级而发展的，从最初的GeForce 256开始支持T&L，到RTX支持光追，硬件和渲染技术都在不断更新。作为软件技术开发人员，平时更多是从软件视角去理解渲染。为了更进一步了解渲染的本质，本文换一个视角，收集并整理了一些资料，从GPU架构的角度来重新了解一下渲染。
+- GPU架构
+- GPU概括来讲，就是由显存和许多计算单元组成。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfT3QQbNM1OwB7taMeEhCbBibWMXdsc1rxSrouicJySt2bQaSbC7WSdw6Q/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfA73j2ykicTlZfBOAISb2jvI0rrpJFFnraPMaFymQX4xozsfRysdCT4Q/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfxv2pV24TWszqGt734bVkNng73IJ4w8LFDjUdPicejfO1mBiaZjqJxYhA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfXnaXJFR1pOxd9ibFTg4OMISQga6yy5GmXSrhSziawZibtKfhOFeP8kdyg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- *     
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfrG0ZOeicwqxKcopagibH8ujGiazXT3apGV3UM1icDibjp6xOwfAx2z4NiaJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfX8W2Hiatt4FwVHxh81iabQvZuEOtwJOaAU8IApFUMR9Ds3HUibWUf8hkg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZCdQL7GQ3ZWZUTostPXYj1rfZE3AYb2lnWzEmterJkWrsiaey7BTtWA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfs7P7MjWbeCrmWEdJaX0M35H4LSk3QoIRA3CaQ1UlAzcdiaJvhQ86KOQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfuWIFhpxkmnHILzId7UYx0DAGLde6x5ap5pRXoLC0z3m2C69RGsAzrg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmf1DCuEPtlmNubiaoCvUKkskLwGc6ct2Tb8FyQcKB9IciaCKaY6OJQq8Pw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfBZs7eGwvcee1Reiap6rrXdyZL3KPIEd6AZT7lg1TEd7qwXF1Iia2f7ZQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfDqVUfImsvrSNZwp1DxWdz1QnRGZyYsaYia1Fdu1VqK3jYrlLw9KWQng/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfwNsSc5CR7P2icicx6X5psDia3g0u4kh1xIX2k232R1M7qhU3fWwj9Ls4A/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- // warp id  
+- float lightness = gl\\\_WarpIDNV / gl\\\_WarpsPerSMNV;  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfWsXjokwC79xtvpYcRxRyt96MNXQJ8z9cRiawoiaosRU64lqBWwlqkSfg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfXGvOnnhNPt1Qke4y3AIGwG0GL24B1VrNSTYMtG9KzM1wibibI5VbEicPg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmf8Y5B2WI6fVCkVoxCpWiaqH9gOiaqaVAJjPVsQJY6cy0raIkjZiawibcNCA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- for (draw in renderPass)  
+- {  
+-     for (primitive in draw)  
+-     {  
+-         execute\\\_vertex\\\_shader(vertex);  
+-     }  
+-     if (primitive is culled)  
+-         break;  
+-     for (fragment in primitive)  
+-     {  
+-         execute\\\_fragment\\\_shader(fragment);  
+-     }  
+- }  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfUO7kA2ibTicd3GDMEDBsIrWzOAAQftGHXnib8v73VxmsbjILbMTuBkDGw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfvY4MPct08B5ia8WKwX5DQrQPyzA3q5lAXUJQZpq2eS512qmoIWLiciaEA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ADD c.x, a.x, b.x  
+- ADD c.y, a.y, b.y  
+- ADD c.z, a.z, b.z  
+- // Transforms 2D UV by scale/bias property  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZKefSRFWc9XGzaRBPKzlrV0kNjA8TKyYicl5EOSbb4tkY40h6ibe8oXg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfiaIgxGSfV5kO2E0LWImhmYT6yIsic73ib3ibKnR2Y0FL0rhF4dblZGMrFA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZ1kAY1pAkwP21fGn4oDZdTmaBkCx5zuy5DS1lQ1KvxOHl7WsYLzhTA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfACUt70uicNfYmuBhOZCbOdQrJCAjVboAVFicicyq202We7BuIagAjazOw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- long long sum = 0;  
+- for (unsigned i = 0; i < 1000000; ++i)  
+- {  
+-     for (unsigned c = 0; c < arraySize; ++c)  
+-     {  
+-         if (data\[c\] >= 128)  
+-             sum += data\[c\];  
+-     }  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfhvSrkXz3EKZ33EIUcc4CMAlqSDxyT1bLY7QXt6B3ymwSLDRqJI4znw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfYY2eMCL2ktmKibYHGe8QlNRHwgVpIkSnKdHZHibHia7ibyhZExJZyibE1Kg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfTg6HKQkvD4wUcC9zzlEOBmhaJ6N8zVs1OP2osgdMnxooPPFATZqUQw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDg9LN7qWCRau6dzVgNalZNBwZlhKcHVG3zvNxZllc5iaKxjaZrfbXKxb2JvKGX7twSOVOA0RxX7Kw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDg9LN7qWCRau6dzVgNalZNNHolDf1kjExicPcFjzkU1qnpm7999UsqgjiaaL8ZBKDkK2q59WselZSg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- **下载提醒：**《**人工智能芯片技术深度分析**》采用图文并茂，深入浅出，内容包括**人工智能芯片概述**、**人工智能芯片关键技术**、**GPU芯片技术分析**、**FPGA芯片技术分析**、**ASIC芯片技术分析**、**类脑芯片分析**、**人工智能芯片专利分析**、**人工智能芯片全球市场分析**、**人工智能芯片在国内发展情况**等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**，后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- 渲染技术总是伴随着显卡硬件的升级而发展的，从最初的GeForce 256开始支持T&L，到RTX支持光追，硬件和渲染技术都在不断更新。作为软件技术开发人员，平时更多是从软件视角去理解渲染。为了更进一步了解渲染的本质，本文换一个视角，收集并整理了一些资料，从GPU架构的角度来重新了解一下渲染。
+- GPU架构
+- GPU概括来讲，就是由显存和许多计算单元组成。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfT3QQbNM1OwB7taMeEhCbBibWMXdsc1rxSrouicJySt2bQaSbC7WSdw6Q/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfA73j2ykicTlZfBOAISb2jvI0rrpJFFnraPMaFymQX4xozsfRysdCT4Q/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfxv2pV24TWszqGt734bVkNng73IJ4w8LFDjUdPicejfO1mBiaZjqJxYhA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfXnaXJFR1pOxd9ibFTg4OMISQga6yy5GmXSrhSziawZibtKfhOFeP8kdyg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- *     
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfrG0ZOeicwqxKcopagibH8ujGiazXT3apGV3UM1icDibjp6xOwfAx2z4NiaJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfX8W2Hiatt4FwVHxh81iabQvZuEOtwJOaAU8IApFUMR9Ds3HUibWUf8hkg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZCdQL7GQ3ZWZUTostPXYj1rfZE3AYb2lnWzEmterJkWrsiaey7BTtWA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfs7P7MjWbeCrmWEdJaX0M35H4LSk3QoIRA3CaQ1UlAzcdiaJvhQ86KOQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfuWIFhpxkmnHILzId7UYx0DAGLde6x5ap5pRXoLC0z3m2C69RGsAzrg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmf1DCuEPtlmNubiaoCvUKkskLwGc6ct2Tb8FyQcKB9IciaCKaY6OJQq8Pw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfBZs7eGwvcee1Reiap6rrXdyZL3KPIEd6AZT7lg1TEd7qwXF1Iia2f7ZQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfDqVUfImsvrSNZwp1DxWdz1QnRGZyYsaYia1Fdu1VqK3jYrlLw9KWQng/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfwNsSc5CR7P2icicx6X5psDia3g0u4kh1xIX2k232R1M7qhU3fWwj9Ls4A/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- // warp id  
+- float lightness = gl\\\_WarpIDNV / gl\\\_WarpsPerSMNV;  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfWsXjokwC79xtvpYcRxRyt96MNXQJ8z9cRiawoiaosRU64lqBWwlqkSfg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfXGvOnnhNPt1Qke4y3AIGwG0GL24B1VrNSTYMtG9KzM1wibibI5VbEicPg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmf8Y5B2WI6fVCkVoxCpWiaqH9gOiaqaVAJjPVsQJY6cy0raIkjZiawibcNCA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- for (draw in renderPass)  
+- {  
+-     for (primitive in draw)  
+-     {  
+-         execute\\\_vertex\\\_shader(vertex);  
+-     }  
+-     if (primitive is culled)  
+-         break;  
+-     for (fragment in primitive)  
+-     {  
+-         execute\\\_fragment\\\_shader(fragment);  
+-     }  
+- }  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfUO7kA2ibTicd3GDMEDBsIrWzOAAQftGHXnib8v73VxmsbjILbMTuBkDGw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfvY4MPct08B5ia8WKwX5DQrQPyzA3q5lAXUJQZpq2eS512qmoIWLiciaEA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ADD c.x, a.x, b.x  
+- ADD c.y, a.y, b.y  
+- ADD c.z, a.z, b.z  
+- // Transforms 2D UV by scale/bias property  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZKefSRFWc9XGzaRBPKzlrV0kNjA8TKyYicl5EOSbb4tkY40h6ibe8oXg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfiaIgxGSfV5kO2E0LWImhmYT6yIsic73ib3ibKnR2Y0FL0rhF4dblZGMrFA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZ1kAY1pAkwP21fGn4oDZdTmaBkCx5zuy5DS1lQ1KvxOHl7WsYLzhTA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfACUt70uicNfYmuBhOZCbOdQrJCAjVboAVFicicyq202We7BuIagAjazOw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- long long sum = 0;  
+- for (unsigned i = 0; i < 1000000; ++i)  
+- {  
+-     for (unsigned c = 0; c < arraySize; ++c)  
+-     {  
+-         if (data\[c\] >= 128)  
+-             sum += data\[c\];  
+-     }  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfhvSrkXz3EKZ33EIUcc4CMAlqSDxyT1bLY7QXt6B3ymwSLDRqJI4znw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfYY2eMCL2ktmKibYHGe8QlNRHwgVpIkSnKdHZHibHia7ibyhZExJZyibE1Kg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfTg6HKQkvD4wUcC9zzlEOBmhaJ6N8zVs1OP2osgdMnxooPPFATZqUQw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp "null")
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

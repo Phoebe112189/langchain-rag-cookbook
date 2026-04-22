@@ -1,0 +1,125 @@
+# 删除报告：Sequoia_AI_Ascent_2025_AI的万亿美元机遇2（概要）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/Sequoia_AI_Ascent_2025_AI的万亿美元机遇2（概要）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Sequoia_AI_Ascent_2025_AI_2__dc84c0d7.md
+
+## 统计
+- 原始行数: 1056
+- 正则后行数: 1037
+- 最终行数: 1037
+- 正则删除行数(估算): 53
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 53
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9icv498Mwct4R7L3PCh2HGzBFqmiapicBXDUNL8CP0qUialegYsAAFEiaZ99NXlpxsCaf2ibQUMla2jFpA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 来源: https://www.youtube.com/playlist?list=PLOhHNjZItNnMEqGLRWkKjaMcdSJptkR08
+- 1\. AI市场潜力巨大，规模远超云转型初期  
+- 2\. 应用层是价值核心，垂直领域创业机会突出  
+- 3\. 代理经济崛起，重塑数字交互模式  
+- 4\. AI基础设施进入工业化时代，数据中心成新计算单元  
+- 5\. 仿真技术破解机器人与具身AI的数据瓶颈  
+- 6\. 模型能力突破预训练，强化学习与推理驱动进步  
+- 7\. 环境代理赋能复杂工作流，需新交互范式  
+- 8\. 开放源模型生态至关重要，定制化推动增长  
+- 9\. 以结果为导向的定价与数据飞轮构建竞争壁垒  
+- 10\. AI重塑组织与文化，需新管理思维  
+- 语音与编码的战略重要性 
+- 技术方向：开发者可投资语音+GUI混合交互，探索新型设备应用。 
+- Altman预测，2025年AI价值将来自三方面： 
+- 1\. 基础设施扩展：建设更多AI工厂（AI Factories），支持模型训练与推理。 
+- 2\. 更智能模型：通过RL与测试时计算提升模型性能。 
+- 战略意义：Ollama通过易用性推动开源模型的广泛采纳，适合初创公司与开发者构建AI驱动产品。 
+- 案例：Fireworks快速优化DeepSeek R1推理，应对其发布初期的服务器过载问题，捕获大量早期用户。 
+- 功能亮点：OpenRouter整合多种模型（如Gemma 7B、Llama 3.3 70B），支持开发者灵活选择。 
+- 案例：DeepSeek R1的开源推理Token（Reasoning Tokens）公开，增强开发者信任与社区反馈。 
+- 依据：开源模型如DeepSeek-Prover-V2-671B推动数学定理证明等前沿研究。 
+- 开源模型目前落后于闭源模型，推理Token（Inference Tokens）占比仅20-30%，常作为“最后一英里优化”（Last-Mile Optimization）服务特定客户（如拒绝闭源模型的企业）。闭源模型（如OpenAI o1、Claude 3.5 Sonnet）因强化学习（RL）规模化占据领先地位。 
+- 案例：DeepSeek R1虽性能接近o1，但推理循环（Looping）与指令遵循（Instruction Following）仍逊色。 
+- DeepSeek R1发布初期因推理需求激增导致服务器崩溃，凸显开源模型在基础设施支持上的短板。Fireworks通过分布式推理（Distributed Inference）与多GPU优化应对，但Atallah强调去中心化推理（Decentralized Inference）提供商的可持续性仍存疑。 
+- 案例：去中心化提供商每日赚取高额激励（如36万美元），但长期稳定性未知。 
+- DeepSeek R1（671亿参数，37亿活跃参数）因开源推理Token、透明用户体验（UX Innovation）与低成本（免费消费者访问）成为2025年初的焦点。其混合专家模型（MoE）工程优化推动性能接近OpenAI o1，引发社区热潮。 
+- 对比：Meta Llama 4（Scout、Maverick、Behemoth）因缺乏小型模型（Small Model）与基准测试问题（如奖励黑客, Reward Hacking）未达预期。 
+- 开源模型将形成“模型家族”（Families of Models）而非单一主导者，涵盖DeepSeek、Qwen（阿里巴巴）、Llama等。多样化微调与定制化（Customizations）将推动开源生态繁荣。 
+- 五年内（2030年）开源与闭源模型的推理Token占比约为50/50，基于混合模型策略（如RouteLLM、Minions项目）将工作负载分配至小型开源模型与大型闭源模型。 
+- 若去中心化推理提供商（如OpenRouter的合作伙伴）实现可持续运营，开源模型占比可能超过50%。去中心化通过“冷启动飞轮”（Cold-Start Flywheel）吸引新提供商，降低推理成本。 
+- 部分行业声音推动对开源模型的严格监管或禁止，担心安全与滥用风险。面板嘉宾一致反对，认为开源AI是通用技术，监管应聚焦应用而非技术本身。 
+- 案例：Meta的Llama因欧盟AI法案的开源豁免（Exemptions）而强调“开源”标签。 
+- 开源模型需平衡社区创新与商业可持续性。DeepSeek通过免费消费者访问与社区反馈获益，但推理基础设施需商业支持（如Fireworks）。 
+- 开源模型通过透明性、可定制性与社区反馈，长期有望挑战闭源模型，尤其在企业定制化与去中心化推理场景。DeepSeek R1的成功证明小团队通过工程优化可实现突破。 
+- 未来五年，混合模型策略（开源+闭源）将主导市场，路由层（如OpenRouter）与混合专家模型（MoE）将优化性能与成本。 
+- 去中心化推理可通过金融激励（如高额每日收益）推动开源模型普及，但需解决可持续性与监管问题。 
+- Listen Labs生成多类型研究成果，包括： 
+- 执行摘要（Executive Summary）：概述关键数据与用户引述（Quotes）。 
+- 详细报告：提供访谈记录（Transcripts）、视频反馈与上下文引述。 
+- 量化洞察（Quantitative Insights）：将开放式对话转化为图表（Charts）。 
+- 视频精华（Video Highlight Reels）：剪辑最具洞察力的访谈片段。 
+- 战略建议：开发者应构建支持长期数据积累的AI系统，增强产品竞争力和客户粘性。 
+- 数据支持：OpenEvidence于2023年7月成为首个人工智能通过美国医疗执照考试（USMLE）得分超90%的系统，显示其医学知识深度。 
+- 医生需信任AI建议，尤其在高风险场景（如紧急医疗）。OpenEvidence通过透明引证（Transparent Citations）与Mayo Clinic背书（Mayo Clinic Platform Accelerate）建立信任。 
+- 行动要点：开发者应聚焦高复杂性行业（如医疗、法律），开发支持长尾需求的AI代理。 
+- OpenEvidence于2024年完成7500万美元A轮融资，估值达10亿美元，显示市场对其潜力的认可。 
+- 平台由医生与计算机科学家联合开发，源于Mayo Clinic Platform Accelerate计划，获哈佛、康奈尔等机构支持。 
+- 案例：2024年4月，Forbes将其列为医疗AI创新先锋，凸显行业影响力。 
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9icv498Mwct4R7L3PCh2HGzBFqmiapicBXDUNL8CP0qUialegYsAAFEiaZ99NXlpxsCaf2ibQUMla2jFpA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 来源: https://www.youtube.com/playlist?list=PLOhHNjZItNnMEqGLRWkKjaMcdSJptkR08
+- 1\. AI市场潜力巨大，规模远超云转型初期  
+- 2\. 应用层是价值核心，垂直领域创业机会突出  
+- 3\. 代理经济崛起，重塑数字交互模式  
+- 4\. AI基础设施进入工业化时代，数据中心成新计算单元  
+- 5\. 仿真技术破解机器人与具身AI的数据瓶颈  
+- 6\. 模型能力突破预训练，强化学习与推理驱动进步  
+- 7\. 环境代理赋能复杂工作流，需新交互范式  
+- 8\. 开放源模型生态至关重要，定制化推动增长  
+- 9\. 以结果为导向的定价与数据飞轮构建竞争壁垒  
+- 10\. AI重塑组织与文化，需新管理思维  
+- 语音与编码的战略重要性 
+- 技术方向：开发者可投资语音+GUI混合交互，探索新型设备应用。 
+- Altman预测，2025年AI价值将来自三方面： 
+- 1\. 基础设施扩展：建设更多AI工厂（AI Factories），支持模型训练与推理。 
+- 2\. 更智能模型：通过RL与测试时计算提升模型性能。 
+- 战略意义：Ollama通过易用性推动开源模型的广泛采纳，适合初创公司与开发者构建AI驱动产品。 
+- 案例：Fireworks快速优化DeepSeek R1推理，应对其发布初期的服务器过载问题，捕获大量早期用户。 
+- 功能亮点：OpenRouter整合多种模型（如Gemma 7B、Llama 3.3 70B），支持开发者灵活选择。 
+- 案例：DeepSeek R1的开源推理Token（Reasoning Tokens）公开，增强开发者信任与社区反馈。 
+- 依据：开源模型如DeepSeek-Prover-V2-671B推动数学定理证明等前沿研究。 
+- 开源模型目前落后于闭源模型，推理Token（Inference Tokens）占比仅20-30%，常作为“最后一英里优化”（Last-Mile Optimization）服务特定客户（如拒绝闭源模型的企业）。闭源模型（如OpenAI o1、Claude 3.5 Sonnet）因强化学习（RL）规模化占据领先地位。 
+- 案例：DeepSeek R1虽性能接近o1，但推理循环（Looping）与指令遵循（Instruction Following）仍逊色。 
+- DeepSeek R1发布初期因推理需求激增导致服务器崩溃，凸显开源模型在基础设施支持上的短板。Fireworks通过分布式推理（Distributed Inference）与多GPU优化应对，但Atallah强调去中心化推理（Decentralized Inference）提供商的可持续性仍存疑。 
+- 案例：去中心化提供商每日赚取高额激励（如36万美元），但长期稳定性未知。 
+- DeepSeek R1（671亿参数，37亿活跃参数）因开源推理Token、透明用户体验（UX Innovation）与低成本（免费消费者访问）成为2025年初的焦点。其混合专家模型（MoE）工程优化推动性能接近OpenAI o1，引发社区热潮。 
+- 对比：Meta Llama 4（Scout、Maverick、Behemoth）因缺乏小型模型（Small Model）与基准测试问题（如奖励黑客, Reward Hacking）未达预期。 
+- 开源模型将形成“模型家族”（Families of Models）而非单一主导者，涵盖DeepSeek、Qwen（阿里巴巴）、Llama等。多样化微调与定制化（Customizations）将推动开源生态繁荣。 
+- 五年内（2030年）开源与闭源模型的推理Token占比约为50/50，基于混合模型策略（如RouteLLM、Minions项目）将工作负载分配至小型开源模型与大型闭源模型。 
+- 若去中心化推理提供商（如OpenRouter的合作伙伴）实现可持续运营，开源模型占比可能超过50%。去中心化通过“冷启动飞轮”（Cold-Start Flywheel）吸引新提供商，降低推理成本。 
+- 部分行业声音推动对开源模型的严格监管或禁止，担心安全与滥用风险。面板嘉宾一致反对，认为开源AI是通用技术，监管应聚焦应用而非技术本身。 
+- 案例：Meta的Llama因欧盟AI法案的开源豁免（Exemptions）而强调“开源”标签。 
+- 开源模型需平衡社区创新与商业可持续性。DeepSeek通过免费消费者访问与社区反馈获益，但推理基础设施需商业支持（如Fireworks）。 
+- 开源模型通过透明性、可定制性与社区反馈，长期有望挑战闭源模型，尤其在企业定制化与去中心化推理场景。DeepSeek R1的成功证明小团队通过工程优化可实现突破。 
+- 未来五年，混合模型策略（开源+闭源）将主导市场，路由层（如OpenRouter）与混合专家模型（MoE）将优化性能与成本。 
+- 去中心化推理可通过金融激励（如高额每日收益）推动开源模型普及，但需解决可持续性与监管问题。 
+- Listen Labs生成多类型研究成果，包括： 
+- 执行摘要（Executive Summary）：概述关键数据与用户引述（Quotes）。 
+- 详细报告：提供访谈记录（Transcripts）、视频反馈与上下文引述。 
+- 量化洞察（Quantitative Insights）：将开放式对话转化为图表（Charts）。 
+- 视频精华（Video Highlight Reels）：剪辑最具洞察力的访谈片段。 
+- 战略建议：开发者应构建支持长期数据积累的AI系统，增强产品竞争力和客户粘性。 
+- 数据支持：OpenEvidence于2023年7月成为首个人工智能通过美国医疗执照考试（USMLE）得分超90%的系统，显示其医学知识深度。 
+- 医生需信任AI建议，尤其在高风险场景（如紧急医疗）。OpenEvidence通过透明引证（Transparent Citations）与Mayo Clinic背书（Mayo Clinic Platform Accelerate）建立信任。 
+- 行动要点：开发者应聚焦高复杂性行业（如医疗、法律），开发支持长尾需求的AI代理。 
+- OpenEvidence于2024年完成7500万美元A轮融资，估值达10亿美元，显示市场对其潜力的认可。 
+- 平台由医生与计算机科学家联合开发，源于Mayo Clinic Platform Accelerate计划，获哈佛、康奈尔等机构支持。 
+- 案例：2024年4月，Forbes将其列为医疗AI创新先锋，凸显行业影响力。 
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

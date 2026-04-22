@@ -1,0 +1,131 @@
+{
+    "company_focus": "中金公司 (CICC)",
+    "entities": [
+        {
+            "name": "中金公司",
+            "type": "Company"
+        },
+        {
+            "name": "燃机余热锅炉 (HRSG)",
+            "type": "Product"
+        },
+        {
+            "name": "数据中心 (AIDC)",
+            "type": "Sector"
+        },
+        {
+            "name": "燃气发电",
+            "type": "Sector"
+        },
+        {
+            "name": "西子洁能",
+            "type": "Company"
+        },
+        {
+            "name": "博盈特焊",
+            "type": "Company"
+        },
+        {
+            "name": "北美电网",
+            "type": "Macro"
+        },
+        {
+            "name": "算力需求",
+            "type": "Metric"
+        },
+        {
+            "name": "装机容量",
+            "type": "Metric"
+        },
+        {
+            "name": "郭威秀",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "算力需求",
+            "target": "数据中心 (AIDC)",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2024-2030",
+                "value": "弹性增长",
+                "numeric_value": null,
+                "unit": "GW",
+                "logic": "人工智能产业高速迭代，算力需求规模远超历史水平，带动数据中心用电负荷建设需求。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "数据中心 (AIDC)",
+            "target": "燃气发电",
+            "type": "ENERGY_SOLUTION",
+            "properties": {
+                "year": "2026",
+                "value": "最优解",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "在北美电力需求激增背景下，燃气发电因其建设周期短、调节能力强成为最优选择，进入高景气度周期。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "燃气发电",
+            "target": "燃机余热锅炉 (HRSG)",
+            "type": "COMPONENT_DEMAND",
+            "properties": {
+                "year": "2024",
+                "value": "78亿美元市场",
+                "numeric_value": 7800000000.0,
+                "unit": "USD",
+                "logic": "余热锅炉是燃气蒸汽联合循环发电的关键组件，价值凸显，全球市场规模持续扩大。",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "中金公司",
+            "target": "西子洁能",
+            "type": "STOCK_ANALYSIS",
+            "properties": {
+                "year": "2026",
+                "value": "国内龙头",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "西子洁能作为国内燃机余热锅炉龙头，具备较强的市场竞争力和体系化能力。",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "中金公司",
+            "target": "博盈特焊",
+            "type": "STOCK_ANALYSIS",
+            "properties": {
+                "year": "2026",
+                "value": "出海先发优势",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "越南基地投产，进军北美市场具有明显的先发优势。",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "北美电网",
+            "target": "燃机余热锅炉 (HRSG)",
+            "type": "DEMAND_OUTFLOW",
+            "properties": {
+                "year": "2026-E",
+                "value": "需求外溢",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "北美AI及电网升级导致本地产能不足，需求外溢为中国领先厂商提供机遇。",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        }
+    ]
+}

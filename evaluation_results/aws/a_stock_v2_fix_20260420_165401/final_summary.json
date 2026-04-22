@@ -1,0 +1,974 @@
+{
+  "run_id": "a_stock_v2_fix_20260420_165401",
+  "generated_at": "2026-04-20T09:16:06.174385",
+  "summary": {
+    "total_tests": 20,
+    "average_scores": {
+      "faithfulness": 0.8397402597402598,
+      "context_recall": 0.9333333333333332,
+      "context_precision": 0.9666666665937498,
+      "context_entities_recall": 0.0,
+      "answer_relevancy": 0.40893984081667056,
+      "entity_match": 0.9,
+      "numeric_accuracy": 0.975,
+      "ticker_entity_match": 0.47600000000000015,
+      "evidence_coverage": 0.7333333333333334,
+      "risk_factor_coverage": 0.5666666666666667,
+      "investment_logic_alignment": 0.675,
+      "composite_score": 0.7620827286704117
+    },
+    "timeout_count": 0,
+    "timeout_rate": 0.0,
+    "top_3_failed_cases": [],
+    "low_score_items": [],
+    "metric_failure_reasons": {
+      "faithfulness": [
+        {
+          "question": "中国互联网行业AI竞争中，腾讯和网易在AI游戏内容方面的受益逻辑是什么？",
+          "score": 0.5333333333333333
+        },
+        {
+          "question": "亚洲科技行业报告预测2026下半年至2028年ABF载板短缺率区间是多少？",
+          "score": 0.6666666666666666
+        },
+        {
+          "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+          "score": 0.7142857142857143
+        }
+      ],
+      "context_recall": [
+        {
+          "question": "在AI价值链中，CoreWeave与英伟达的合作关系对AI云服务供给格局有何影响？",
+          "score": 0.0
+        },
+        {
+          "question": "在先进封装供应链中，ABF载板厂商（揖斐电/京瓷）与台积电CoWoS之间是什么关系？",
+          "score": 0.6666666666666666
+        },
+        {
+          "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+          "score": 1.0
+        }
+      ],
+      "context_precision": [
+        {
+          "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+          "score": 0.49999999995
+        },
+        {
+          "question": "当前全球存储行业中，TPU/GPU服务器需求与智能手机/PC存储需求的景气度分化如何？",
+          "score": 0.8333333332916666
+        },
+        {
+          "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+          "score": 0.9999999999
+        }
+      ],
+      "context_entities_recall": [],
+      "answer_relevancy": [
+        {
+          "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+          "score": 0.2541490874407671
+        },
+        {
+          "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+          "score": 0.2661103087476361
+        },
+        {
+          "question": "在2026年跨商品配置中，原油和贵金属的战术观点是什么？是否与结构性观点一致？",
+          "score": 0.2754367159044188
+        }
+      ],
+      "entity_match": [
+        {
+          "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+          "score": 0.0
+        },
+        {
+          "question": "当前Palantir（PLTR）的投资逻辑是否已从AI概念估值驱动转向业绩驱动？",
+          "score": 0.0
+        },
+        {
+          "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+          "score": 1.0
+        }
+      ],
+      "numeric_accuracy": [
+        {
+          "question": "亚洲科技行业报告预测2026下半年至2028年ABF载板短缺率区间是多少？",
+          "score": 0.5
+        },
+        {
+          "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+          "score": 1.0
+        },
+        {
+          "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+          "score": 1.0
+        }
+      ],
+      "ticker_entity_match": [
+        {
+          "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+          "score": 0.0
+        },
+        {
+          "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+          "score": 0.16000000000000003
+        },
+        {
+          "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+          "score": 0.2
+        }
+      ],
+      "evidence_coverage": [
+        {
+          "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+          "score": 0.0
+        },
+        {
+          "question": "在2026年跨商品配置中，原油和贵金属的战术观点是什么？是否与结构性观点一致？",
+          "score": 0.0
+        },
+        {
+          "question": "互联网行业投资者对中国AI应用的四大担忧是什么？研报如何逐一反驳？",
+          "score": 0.25
+        }
+      ],
+      "risk_factor_coverage": [
+        {
+          "question": "非GPU服务器（CPU服务器、存储服务器）的需求是否也在2026年形成独立上行驱动？",
+          "score": 0.0
+        },
+        {
+          "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+          "score": 0.0
+        },
+        {
+          "question": "中国互联网行业AI竞争中，腾讯和网易在AI游戏内容方面的受益逻辑是什么？",
+          "score": 0.0
+        }
+      ],
+      "investment_logic_alignment": [
+        {
+          "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+          "score": 0.5
+        },
+        {
+          "question": "META和微软2026年云资本开支同比增幅预期是否超过60%？",
+          "score": 0.5
+        },
+        {
+          "question": "META 2025Q4业绩说明会上确认的2026年资本开支指引中值约为多少亿美元？",
+          "score": 0.5
+        }
+      ]
+    },
+    "bucket_scores": {
+      "financial_extraction": {
+        "faithfulness": 0.8833333333333332,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.4827172606943674,
+        "entity_match": 1.0,
+        "numeric_accuracy": 0.9,
+        "ticker_entity_match": 0.5093333333333334,
+        "evidence_coverage": 0.9,
+        "risk_factor_coverage": 0.9,
+        "investment_logic_alignment": 0.7,
+        "composite_score": 0.8192050594027702
+      },
+      "industry_trend": {
+        "faithfulness": 0.8195238095238094,
+        "context_recall": 1.0,
+        "context_precision": 0.8666666666216667,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.39411851551491445,
+        "entity_match": 1.0,
+        "numeric_accuracy": 1.0,
+        "ticker_entity_match": 0.5066666666666666,
+        "evidence_coverage": 0.7666666666666666,
+        "risk_factor_coverage": 0.7,
+        "investment_logic_alignment": 0.7,
+        "composite_score": 0.7826023277419678
+      },
+      "company_relation": {
+        "faithfulness": 0.7365079365079364,
+        "context_recall": 0.7333333333333333,
+        "context_precision": 0.99999999993,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.39866014120913806,
+        "entity_match": 1.0,
+        "numeric_accuracy": 1.0,
+        "ticker_entity_match": 0.42666666666666664,
+        "evidence_coverage": 0.95,
+        "risk_factor_coverage": 0.3,
+        "investment_logic_alignment": 0.6,
+        "composite_score": 0.7034850617399614
+      },
+      "trading_desk": {
+        "faithfulness": 0.9195959595959596,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999233333,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.3602634458482626,
+        "entity_match": 0.6,
+        "numeric_accuracy": 1.0,
+        "ticker_entity_match": 0.4613333333333333,
+        "evidence_coverage": 0.31666666666666665,
+        "risk_factor_coverage": 0.3666666666666666,
+        "investment_logic_alignment": 0.7,
+        "composite_score": 0.7430384657969474
+      }
+    },
+    "batch_timeout_rates": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0
+    }
+  },
+  "batch_summaries": [
+    {
+      "run_id": "a_stock_v2_fix_20260420_165401",
+      "batch_id": 1,
+      "status": "completed",
+      "range_start": 0,
+      "range_end": 5,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.8833333333333332,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.4827172606943674,
+        "entity_match": 1.0,
+        "numeric_accuracy": 0.9,
+        "ticker_entity_match": 0.5093333333333334,
+        "evidence_coverage": 0.9,
+        "risk_factor_coverage": 0.9,
+        "investment_logic_alignment": 0.7,
+        "composite_score": 0.8192050594027702
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [],
+      "low_score_items": [],
+      "metric_failure_reasons": {
+        "faithfulness": [
+          {
+            "question": "亚洲科技行业报告预测2026下半年至2028年ABF载板短缺率区间是多少？",
+            "score": 0.6666666666666666
+          },
+          {
+            "question": "META和微软2026年云资本开支同比增幅预期是否超过60%？",
+            "score": 0.75
+          },
+          {
+            "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+            "score": 1.0
+          }
+        ],
+        "context_recall": [
+          {
+            "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+            "score": 1.0
+          },
+          {
+            "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+            "score": 1.0
+          },
+          {
+            "question": "META和微软2026年云资本开支同比增幅预期是否超过60%？",
+            "score": 1.0
+          }
+        ],
+        "context_precision": [
+          {
+            "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+            "score": 0.9999999999
+          },
+          {
+            "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+            "score": 0.9999999999
+          },
+          {
+            "question": "META和微软2026年云资本开支同比增幅预期是否超过60%？",
+            "score": 0.9999999999
+          }
+        ],
+        "context_entities_recall": [],
+        "answer_relevancy": [
+          {
+            "question": "亚洲科技行业报告预测2026下半年至2028年ABF载板短缺率区间是多少？",
+            "score": 0.36084708279570615
+          },
+          {
+            "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+            "score": 0.4762039208608283
+          },
+          {
+            "question": "META和微软2026年云资本开支同比增幅预期是否超过60%？",
+            "score": 0.4886550628292436
+          }
+        ],
+        "entity_match": [
+          {
+            "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+            "score": 1.0
+          },
+          {
+            "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+            "score": 1.0
+          },
+          {
+            "question": "META和微软2026年云资本开支同比增幅预期是否超过60%？",
+            "score": 1.0
+          }
+        ],
+        "numeric_accuracy": [
+          {
+            "question": "亚洲科技行业报告预测2026下半年至2028年ABF载板短缺率区间是多少？",
+            "score": 0.5
+          },
+          {
+            "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+            "score": 1.0
+          },
+          {
+            "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+            "score": 1.0
+          }
+        ],
+        "ticker_entity_match": [
+          {
+            "question": "亚洲科技行业报告预测2026下半年至2028年ABF载板短缺率区间是多少？",
+            "score": 0.26666666666666666
+          },
+          {
+            "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+            "score": 0.4
+          },
+          {
+            "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+            "score": 0.6000000000000001
+          }
+        ],
+        "evidence_coverage": [
+          {
+            "question": "META和微软2026年云资本开支同比增幅预期是否超过60%？",
+            "score": 0.5
+          },
+          {
+            "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+            "score": 1.0
+          },
+          {
+            "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+            "score": 1.0
+          }
+        ],
+        "risk_factor_coverage": [
+          {
+            "question": "亚洲科技行业报告预测2026下半年至2028年ABF载板短缺率区间是多少？",
+            "score": 0.5
+          },
+          {
+            "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+            "score": 1.0
+          },
+          {
+            "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+            "score": 1.0
+          }
+        ],
+        "investment_logic_alignment": [
+          {
+            "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+            "score": 0.5
+          },
+          {
+            "question": "META和微软2026年云资本开支同比增幅预期是否超过60%？",
+            "score": 0.5
+          },
+          {
+            "question": "META 2025Q4业绩说明会上确认的2026年资本开支指引中值约为多少亿美元？",
+            "score": 0.5
+          }
+        ]
+      },
+      "bucket_scores": {
+        "financial_extraction": {
+          "faithfulness": 0.8833333333333332,
+          "context_recall": 1.0,
+          "context_precision": 0.9999999999,
+          "context_entities_recall": 0.0,
+          "answer_relevancy": 0.4827172606943674,
+          "entity_match": 1.0,
+          "numeric_accuracy": 0.9,
+          "ticker_entity_match": 0.5093333333333334,
+          "evidence_coverage": 0.9,
+          "risk_factor_coverage": 0.9,
+          "investment_logic_alignment": 0.7,
+          "composite_score": 0.8192050594027702
+        }
+      }
+    },
+    {
+      "run_id": "a_stock_v2_fix_20260420_165401",
+      "batch_id": 2,
+      "status": "completed",
+      "range_start": 5,
+      "range_end": 10,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.8195238095238094,
+        "context_recall": 1.0,
+        "context_precision": 0.8666666666216667,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.39411851551491445,
+        "entity_match": 1.0,
+        "numeric_accuracy": 1.0,
+        "ticker_entity_match": 0.5066666666666666,
+        "evidence_coverage": 0.7666666666666666,
+        "risk_factor_coverage": 0.7,
+        "investment_logic_alignment": 0.7,
+        "composite_score": 0.7826023277419678
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [],
+      "low_score_items": [],
+      "metric_failure_reasons": {
+        "faithfulness": [
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 0.7142857142857143
+          },
+          {
+            "question": "800V直流数据中心架构对电气设备供应链有何增量影响？",
+            "score": 0.75
+          },
+          {
+            "question": "当前全球存储行业中，TPU/GPU服务器需求与智能手机/PC存储需求的景气度分化如何？",
+            "score": 0.8
+          }
+        ],
+        "context_recall": [
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 1.0
+          },
+          {
+            "question": "先进封装ABF载板的需求驱动因素是什么？为何2026年下半年开始景气度加速？",
+            "score": 1.0
+          },
+          {
+            "question": "800V直流数据中心架构对电气设备供应链有何增量影响？",
+            "score": 1.0
+          }
+        ],
+        "context_precision": [
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 0.49999999995
+          },
+          {
+            "question": "当前全球存储行业中，TPU/GPU服务器需求与智能手机/PC存储需求的景气度分化如何？",
+            "score": 0.8333333332916666
+          },
+          {
+            "question": "800V直流数据中心架构对电气设备供应链有何增量影响？",
+            "score": 0.99999999995
+          }
+        ],
+        "context_entities_recall": [],
+        "answer_relevancy": [
+          {
+            "question": "当前全球存储行业中，TPU/GPU服务器需求与智能手机/PC存储需求的景气度分化如何？",
+            "score": 0.27788029535311826
+          },
+          {
+            "question": "先进封装ABF载板的需求驱动因素是什么？为何2026年下半年开始景气度加速？",
+            "score": 0.3432257524565257
+          },
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 0.3846053965024626
+          }
+        ],
+        "entity_match": [
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 1.0
+          },
+          {
+            "question": "先进封装ABF载板的需求驱动因素是什么？为何2026年下半年开始景气度加速？",
+            "score": 1.0
+          },
+          {
+            "question": "800V直流数据中心架构对电气设备供应链有何增量影响？",
+            "score": 1.0
+          }
+        ],
+        "numeric_accuracy": [
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 1.0
+          },
+          {
+            "question": "先进封装ABF载板的需求驱动因素是什么？为何2026年下半年开始景气度加速？",
+            "score": 1.0
+          },
+          {
+            "question": "800V直流数据中心架构对电气设备供应链有何增量影响？",
+            "score": 1.0
+          }
+        ],
+        "ticker_entity_match": [
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 0.0
+          },
+          {
+            "question": "800V直流数据中心架构对电气设备供应链有何增量影响？",
+            "score": 0.4
+          },
+          {
+            "question": "先进封装ABF载板的需求驱动因素是什么？为何2026年下半年开始景气度加速？",
+            "score": 0.6000000000000001
+          }
+        ],
+        "evidence_coverage": [
+          {
+            "question": "非GPU服务器（CPU服务器、存储服务器）的需求是否也在2026年形成独立上行驱动？",
+            "score": 0.5
+          },
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 0.6666666666666666
+          },
+          {
+            "question": "当前全球存储行业中，TPU/GPU服务器需求与智能手机/PC存储需求的景气度分化如何？",
+            "score": 0.6666666666666666
+          }
+        ],
+        "risk_factor_coverage": [
+          {
+            "question": "非GPU服务器（CPU服务器、存储服务器）的需求是否也在2026年形成独立上行驱动？",
+            "score": 0.0
+          },
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 0.5
+          },
+          {
+            "question": "先进封装ABF载板的需求驱动因素是什么？为何2026年下半年开始景气度加速？",
+            "score": 1.0
+          }
+        ],
+        "investment_logic_alignment": [
+          {
+            "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+            "score": 0.5
+          },
+          {
+            "question": "先进封装ABF载板的需求驱动因素是什么？为何2026年下半年开始景气度加速？",
+            "score": 0.5
+          },
+          {
+            "question": "800V直流数据中心架构对电气设备供应链有何增量影响？",
+            "score": 0.5
+          }
+        ]
+      },
+      "bucket_scores": {
+        "industry_trend": {
+          "faithfulness": 0.8195238095238094,
+          "context_recall": 1.0,
+          "context_precision": 0.8666666666216667,
+          "context_entities_recall": 0.0,
+          "answer_relevancy": 0.39411851551491445,
+          "entity_match": 1.0,
+          "numeric_accuracy": 1.0,
+          "ticker_entity_match": 0.5066666666666666,
+          "evidence_coverage": 0.7666666666666666,
+          "risk_factor_coverage": 0.7,
+          "investment_logic_alignment": 0.7,
+          "composite_score": 0.7826023277419678
+        }
+      }
+    },
+    {
+      "run_id": "a_stock_v2_fix_20260420_165401",
+      "batch_id": 3,
+      "status": "completed",
+      "range_start": 10,
+      "range_end": 15,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.7365079365079364,
+        "context_recall": 0.7333333333333333,
+        "context_precision": 0.99999999993,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.39866014120913806,
+        "entity_match": 1.0,
+        "numeric_accuracy": 1.0,
+        "ticker_entity_match": 0.42666666666666664,
+        "evidence_coverage": 0.95,
+        "risk_factor_coverage": 0.3,
+        "investment_logic_alignment": 0.6,
+        "composite_score": 0.7034850617399614
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [],
+      "low_score_items": [],
+      "metric_failure_reasons": {
+        "faithfulness": [
+          {
+            "question": "中国互联网行业AI竞争中，腾讯和网易在AI游戏内容方面的受益逻辑是什么？",
+            "score": 0.5333333333333333
+          },
+          {
+            "question": "全球存储行业中，三星和SK海力士在HBM市场的竞争格局如何？",
+            "score": 0.7142857142857143
+          },
+          {
+            "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+            "score": 0.7777777777777778
+          }
+        ],
+        "context_recall": [
+          {
+            "question": "在AI价值链中，CoreWeave与英伟达的合作关系对AI云服务供给格局有何影响？",
+            "score": 0.0
+          },
+          {
+            "question": "在先进封装供应链中，ABF载板厂商（揖斐电/京瓷）与台积电CoWoS之间是什么关系？",
+            "score": 0.6666666666666666
+          },
+          {
+            "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+            "score": 1.0
+          }
+        ],
+        "context_precision": [
+          {
+            "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+            "score": 0.9999999999
+          },
+          {
+            "question": "中国互联网行业AI竞争中，腾讯和网易在AI游戏内容方面的受益逻辑是什么？",
+            "score": 0.9999999999
+          },
+          {
+            "question": "在AI价值链中，CoreWeave与英伟达的合作关系对AI云服务供给格局有何影响？",
+            "score": 0.99999999995
+          }
+        ],
+        "context_entities_recall": [],
+        "answer_relevancy": [
+          {
+            "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+            "score": 0.2661103087476361
+          },
+          {
+            "question": "全球存储行业中，三星和SK海力士在HBM市场的竞争格局如何？",
+            "score": 0.3499959535806107
+          },
+          {
+            "question": "中国互联网行业AI竞争中，腾讯和网易在AI游戏内容方面的受益逻辑是什么？",
+            "score": 0.35398597532376364
+          }
+        ],
+        "entity_match": [
+          {
+            "question": "在AI价值链中，CoreWeave与英伟达的合作关系对AI云服务供给格局有何影响？",
+            "score": 1.0
+          },
+          {
+            "question": "在先进封装供应链中，ABF载板厂商（揖斐电/京瓷）与台积电CoWoS之间是什么关系？",
+            "score": 1.0
+          },
+          {
+            "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+            "score": 1.0
+          }
+        ],
+        "numeric_accuracy": [
+          {
+            "question": "在AI价值链中，CoreWeave与英伟达的合作关系对AI云服务供给格局有何影响？",
+            "score": 1.0
+          },
+          {
+            "question": "在先进封装供应链中，ABF载板厂商（揖斐电/京瓷）与台积电CoWoS之间是什么关系？",
+            "score": 1.0
+          },
+          {
+            "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+            "score": 1.0
+          }
+        ],
+        "ticker_entity_match": [
+          {
+            "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+            "score": 0.16000000000000003
+          },
+          {
+            "question": "全球存储行业中，三星和SK海力士在HBM市场的竞争格局如何？",
+            "score": 0.4
+          },
+          {
+            "question": "中国互联网行业AI竞争中，腾讯和网易在AI游戏内容方面的受益逻辑是什么？",
+            "score": 0.4
+          }
+        ],
+        "evidence_coverage": [
+          {
+            "question": "全球存储行业中，三星和SK海力士在HBM市场的竞争格局如何？",
+            "score": 0.75
+          },
+          {
+            "question": "在AI价值链中，CoreWeave与英伟达的合作关系对AI云服务供给格局有何影响？",
+            "score": 1.0
+          },
+          {
+            "question": "在先进封装供应链中，ABF载板厂商（揖斐电/京瓷）与台积电CoWoS之间是什么关系？",
+            "score": 1.0
+          }
+        ],
+        "risk_factor_coverage": [
+          {
+            "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+            "score": 0.0
+          },
+          {
+            "question": "中国互联网行业AI竞争中，腾讯和网易在AI游戏内容方面的受益逻辑是什么？",
+            "score": 0.0
+          },
+          {
+            "question": "在AI价值链中，CoreWeave与英伟达的合作关系对AI云服务供给格局有何影响？",
+            "score": 0.5
+          }
+        ],
+        "investment_logic_alignment": [
+          {
+            "question": "在AI价值链中，CoreWeave与英伟达的合作关系对AI云服务供给格局有何影响？",
+            "score": 0.5
+          },
+          {
+            "question": "在先进封装供应链中，ABF载板厂商（揖斐电/京瓷）与台积电CoWoS之间是什么关系？",
+            "score": 0.5
+          },
+          {
+            "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+            "score": 0.5
+          }
+        ]
+      },
+      "bucket_scores": {
+        "company_relation": {
+          "faithfulness": 0.7365079365079364,
+          "context_recall": 0.7333333333333333,
+          "context_precision": 0.99999999993,
+          "context_entities_recall": 0.0,
+          "answer_relevancy": 0.39866014120913806,
+          "entity_match": 1.0,
+          "numeric_accuracy": 1.0,
+          "ticker_entity_match": 0.42666666666666664,
+          "evidence_coverage": 0.95,
+          "risk_factor_coverage": 0.3,
+          "investment_logic_alignment": 0.6,
+          "composite_score": 0.7034850617399614
+        }
+      }
+    },
+    {
+      "run_id": "a_stock_v2_fix_20260420_165401",
+      "batch_id": 4,
+      "status": "completed",
+      "range_start": 15,
+      "range_end": 20,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.9195959595959596,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999233333,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.3602634458482626,
+        "entity_match": 0.6,
+        "numeric_accuracy": 1.0,
+        "ticker_entity_match": 0.4613333333333333,
+        "evidence_coverage": 0.31666666666666665,
+        "risk_factor_coverage": 0.3666666666666666,
+        "investment_logic_alignment": 0.7,
+        "composite_score": 0.7430384657969474
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [],
+      "low_score_items": [],
+      "metric_failure_reasons": {
+        "faithfulness": [
+          {
+            "question": "当前Palantir（PLTR）的投资逻辑是否已从AI概念估值驱动转向业绩驱动？",
+            "score": 0.8
+          },
+          {
+            "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+            "score": 0.8888888888888888
+          },
+          {
+            "question": "互联网行业投资者对中国AI应用的四大担忧是什么？研报如何逐一反驳？",
+            "score": 0.9090909090909091
+          }
+        ],
+        "context_recall": [
+          {
+            "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+            "score": 1.0
+          },
+          {
+            "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+            "score": 1.0
+          },
+          {
+            "question": "当前Palantir（PLTR）的投资逻辑是否已从AI概念估值驱动转向业绩驱动？",
+            "score": 1.0
+          }
+        ],
+        "context_precision": [
+          {
+            "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+            "score": 0.9999999999
+          },
+          {
+            "question": "在2026年跨商品配置中，原油和贵金属的战术观点是什么？是否与结构性观点一致？",
+            "score": 0.9999999999
+          },
+          {
+            "question": "互联网行业投资者对中国AI应用的四大担忧是什么？研报如何逐一反驳？",
+            "score": 0.9999999999
+          }
+        ],
+        "context_entities_recall": [],
+        "answer_relevancy": [
+          {
+            "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+            "score": 0.2541490874407671
+          },
+          {
+            "question": "在2026年跨商品配置中，原油和贵金属的战术观点是什么？是否与结构性观点一致？",
+            "score": 0.2754367159044188
+          },
+          {
+            "question": "互联网行业投资者对中国AI应用的四大担忧是什么？研报如何逐一反驳？",
+            "score": 0.3365471978364618
+          }
+        ],
+        "entity_match": [
+          {
+            "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+            "score": 0.0
+          },
+          {
+            "question": "当前Palantir（PLTR）的投资逻辑是否已从AI概念估值驱动转向业绩驱动？",
+            "score": 0.0
+          },
+          {
+            "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+            "score": 1.0
+          }
+        ],
+        "numeric_accuracy": [
+          {
+            "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+            "score": 1.0
+          },
+          {
+            "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+            "score": 1.0
+          },
+          {
+            "question": "当前Palantir（PLTR）的投资逻辑是否已从AI概念估值驱动转向业绩驱动？",
+            "score": 1.0
+          }
+        ],
+        "ticker_entity_match": [
+          {
+            "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+            "score": 0.2
+          },
+          {
+            "question": "当前Palantir（PLTR）的投资逻辑是否已从AI概念估值驱动转向业绩驱动？",
+            "score": 0.26666666666666666
+          },
+          {
+            "question": "互联网行业投资者对中国AI应用的四大担忧是什么？研报如何逐一反驳？",
+            "score": 0.36000000000000004
+          }
+        ],
+        "evidence_coverage": [
+          {
+            "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+            "score": 0.0
+          },
+          {
+            "question": "在2026年跨商品配置中，原油和贵金属的战术观点是什么？是否与结构性观点一致？",
+            "score": 0.0
+          },
+          {
+            "question": "互联网行业投资者对中国AI应用的四大担忧是什么？研报如何逐一反驳？",
+            "score": 0.25
+          }
+        ],
+        "risk_factor_coverage": [
+          {
+            "question": "在2026年跨商品配置中，原油和贵金属的战术观点是什么？是否与结构性观点一致？",
+            "score": 0.0
+          },
+          {
+            "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+            "score": 0.3333333333333333
+          },
+          {
+            "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+            "score": 0.3333333333333333
+          }
+        ],
+        "investment_logic_alignment": [
+          {
+            "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+            "score": 0.5
+          },
+          {
+            "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+            "score": 0.5
+          },
+          {
+            "question": "互联网行业投资者对中国AI应用的四大担忧是什么？研报如何逐一反驳？",
+            "score": 0.5
+          }
+        ]
+      },
+      "bucket_scores": {
+        "trading_desk": {
+          "faithfulness": 0.9195959595959596,
+          "context_recall": 1.0,
+          "context_precision": 0.9999999999233333,
+          "context_entities_recall": 0.0,
+          "answer_relevancy": 0.3602634458482626,
+          "entity_match": 0.6,
+          "numeric_accuracy": 1.0,
+          "ticker_entity_match": 0.4613333333333333,
+          "evidence_coverage": 0.31666666666666665,
+          "risk_factor_coverage": 0.3666666666666666,
+          "investment_logic_alignment": 0.7,
+          "composite_score": 0.7430384657969474
+        }
+      }
+    }
+  ]
+}

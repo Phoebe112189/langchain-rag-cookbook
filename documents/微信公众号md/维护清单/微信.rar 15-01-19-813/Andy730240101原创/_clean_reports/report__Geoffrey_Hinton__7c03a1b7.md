@@ -1,0 +1,111 @@
+# 删除报告：Geoffrey_Hinton_数字智能是否会取代生物智能_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/Geoffrey_Hinton_数字智能是否会取代生物智能_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Geoffrey_Hinton__7c03a1b7.md
+
+## 统计
+- 原始行数: 488
+- 正则后行数: 428
+- 最终行数: 428
+- 正则删除行数(估算): 46
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 46
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooLictiau1VtjEfpOVhOoTweltC8zne6JvcTknm5gz8lXUUjpttV3TUj0Q/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooicXuC7bfd7IwLDZKuoow4ybicAJWVWQia9PRLlD8fuKeJkLbXX7M2jESA/640?wx_fmt=png&from=appmsg)
+- *   **数字计算 (Digital Computation):**  数字计算是当前计算机使用的主要计算方式，其程序或神经网络权重能够在不同硬件上运行。它的优势在于程序和数据可以独立于硬件存在，从而实现“永生”知识。然而，为了保持这一特性，数字计算需要高功耗来驱动晶体管，导致能效较低。  
+- *   **模拟计算 (Analog Computation):**  模拟计算可能是实现更高效人工智能的关键。它通过硬件的模拟特性（如电压和电导）进行计算，比数字计算具有更高的能效。例如，通过电压和电导的乘积来实现矩阵乘法。尽管如此，模拟计算在知识复制和反向传播等方面面临挑战。  
+- *   **有限寿命计算 (Mortal Computation):**  有限寿命计算是模拟计算的一种设想，其中知识与特定硬件的物理细节紧密相关。尽管牺牲了数字计算的“永生”特性，但它能够实现极低的功耗，并且硬件可以通过经济手段“生长”，如基因编辑改造生物神经元。  
+- *   **蒸馏 (Distillation):**  蒸馏是将知识从一个模型（教师）转移到另一个模型（学生）的技术。在模拟计算中，蒸馏可以解决硬件“死亡”导致的知识丧失问题，学生模型通过模仿教师模型的反应来学习，类似人类学习。尽管如此，蒸馏的效率较低，因为它传递的信息量较少。  
+- *   **权重共享 (Weight Sharing):**  权重共享是一种在多个模型副本之间共享知识的技术。通过平均每个副本的权重或梯度，可以高效地传递经验和知识，通常可以传递大量信息。然而，权重共享仅能在数字计算中使用，因为它要求所有模型副本完全一致。  
+- *   **大型语言模型 (LLM):**  大型语言模型（如GPT-4）是通过深度学习技术训练的语言模型，它们通过预测文本中的下一个词来生成流畅、连贯的内容。Hinton认为，LLM能够像人类一样理解它们所说的内容。  
+- *   **自动补全 (Autocomplete):**  一些人认为LLM仅是高级的自动补全工具，并不理解语言。Hinton反驳这种观点，认为构建出色的自动补全系统需要理解输入的内容，而非仅仅依赖统计规律生成文本。  
+- *   **幻觉 (Hallucinations):**  LLM有时会生成不真实的信息，被称为“幻觉”。Hinton认为这实际上是“编造”，是人类记忆的典型特征，尤其在回忆远久的事情时，人类也常常出错。LLM与人类类似，都是通过权重存储和重构知识，因此会出现“编造”现象。  
+- *   **超级智能 (Superintelligence):** 超级智能是指比人类更聪明的AI系统。Hinton认为超级智能可能失控，对人类构成威胁，尤其是它可能被恶意实体利用，或通过资源竞争导致最具攻击性的AI胜出，从而造成灾难。  
+- *   **主观体验 (Subjective Experience):**  一些人认为只有人类拥有主观体验，而AI无法拥有。Hinton不同意这一观点，他认为AI也能拥有主观体验。他指出，人类对主观体验的理解存在误区，认为它不是神秘的内心剧场，而是大脑状态的解释。例如，当AI的感知系统出现故障时，它可以通过描述正常情况下的世界状态来表达其主观体验。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo4mbic38mBCSGXcJuiaiaPjaElsrNaGyodSvdIgLCvLD7bibmsSI05MF3fA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoojiaCrrlmURFK4Fpyu45QPoULFh6CX3Oev8LyicudMc0zAEl4YiaTxibylA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooXC5XX6prIUErn1aNj44oy9qUfY92iauG3HmBLfkez6erwpNPeIH8Umw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooLVhXK42CIFXJOZK4VhP4jWtMfcb7lvtrPiaHE5jv938jTtE7jNPJPwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooicmFMT98hvR7UVic4H3ibR7nLraGibOLYpEmMStmMJkicphR4W0DjDia9RWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooNEtwms7K6BDPVwar7iauyB96kYFFnuuzz3WpXyIJ7kGyF1Pickpq2BMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo6nXmumjTsVLua9CqtRd9gyVV8IkK9rEqm5tfwzzfU7cqhZLtRMK9sQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo62Ny7X7ibzpIHhZ2hkOfiagefYBd5B4Aib0kibXmrCCLJPyz3jLLicxIaicg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooRiboibQCAlxM4k2t3Dm2GJibZE0hMNHkpDiatpRqTLUcc2VibvHCHjwRQaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooHRDqvwco0YK7KG9W3FmmyFQycbNtDAG3JZo1F7hpXfTTl3kPfNia2Dg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo0q07FWIf5wQaZ8mpicMQPhbsbvSHMHiaYlA7zAhEc2JgMpIRFic8VMyyw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooFAjsKibdvGML5Mic3vBWgOeS8beLVlnf9uD8iaa9gPnXm6TDbFS86l5WA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo8ydTN4ecNYbQ2b2yF2aVwTTQ3wFpzq0wLhSKicch1UOkSKO8pdANcSQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo1hH3RLG7y594fCyE9C1lic7s5hUiaRGYaeocyr12uqNGibGvB4icgeUglQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooHwycuEpZhudHrQbvdps5NFQdLBsANo2SQibRneuiar6bMlRvP9CzR5yQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoogcUa8ftP32ytJU0PDOMXiazJHJnG6VFrwBSVFu5modKic05zQuXEeoicA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOookNMW0okpr4rPUJ9lMH0NXkxsk1cm9Hy0HdMia0icUvCMdaQq7UQictvwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooPMYVJNp7w2QfdfJZZ8d3w1sLGMpENHmetYgkPLRXtmnSa3KJPNWh7A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooqUEUqf3noRkCmhMibj4VRhFISqDa5CPCIMEHtwOx58p7ImokBA2ZBWg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooXMIuzUXqtRMTZCpAibQxiaJ0lYPiaSZkV0LxkicuBh5GCK4ibGMhBxicqElA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooAFenhcgGibTK1XFjma7W9ialxdOc3d3kaj7fBzr5qcBXmKbFAbfTZJQA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo8lLLicAqmNY24AgiaSu6nNLdPSnJS2CibCI9W9K0ibVDgyic1Yx7MLBqtJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooQNuiazUHWxiahULgtpicQVJqMx2TQoM1UqmWD1ibo7QdnoeUJyym2PKTibw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooG7vDtVDBm4Py3ib1qSuJ7m8Kvic6mT4ibyYicY0hwokicDURKh3vEfa0Sbw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooUTUP6BwO6cyfLNvfqlB6GnWL81ic2G3PgP6b4k7AwzXr3iaKHJM8CyZA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooibPnoUDPTw6lJUgnDia9BQmibKlDibTV34Ql3bwia5MyOiaS4yMRJCrxyp3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooIiaIexia6eciaSFaBVATLRuDYdS7NBl4YA1kMOQESRI8cJia2uoH6rAF7w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoomAZ0PgBq2TuOPA2Vk0YWz9hVJYkv0fXEjEGpKwSaRNwWJibsckZBZBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooCYXu0VGvwx3HYy6szBLOwPhJGCO1iaDsaE7aTLfcWby8LiaIPHrQ8oBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooibKL48j5RF24HbHNgvoUozThNIibvNKTaSKXjMSd5aQBf2ODM0jfQyzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooLictiau1VtjEfpOVhOoTweltC8zne6JvcTknm5gz8lXUUjpttV3TUj0Q/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooicXuC7bfd7IwLDZKuoow4ybicAJWVWQia9PRLlD8fuKeJkLbXX7M2jESA/640?wx_fmt=png&from=appmsg)
+- *   **数字计算 (Digital Computation):**  数字计算是当前计算机使用的主要计算方式，其程序或神经网络权重能够在不同硬件上运行。它的优势在于程序和数据可以独立于硬件存在，从而实现“永生”知识。然而，为了保持这一特性，数字计算需要高功耗来驱动晶体管，导致能效较低。  
+- *   **模拟计算 (Analog Computation):**  模拟计算可能是实现更高效人工智能的关键。它通过硬件的模拟特性（如电压和电导）进行计算，比数字计算具有更高的能效。例如，通过电压和电导的乘积来实现矩阵乘法。尽管如此，模拟计算在知识复制和反向传播等方面面临挑战。  
+- *   **有限寿命计算 (Mortal Computation):**  有限寿命计算是模拟计算的一种设想，其中知识与特定硬件的物理细节紧密相关。尽管牺牲了数字计算的“永生”特性，但它能够实现极低的功耗，并且硬件可以通过经济手段“生长”，如基因编辑改造生物神经元。  
+- *   **蒸馏 (Distillation):**  蒸馏是将知识从一个模型（教师）转移到另一个模型（学生）的技术。在模拟计算中，蒸馏可以解决硬件“死亡”导致的知识丧失问题，学生模型通过模仿教师模型的反应来学习，类似人类学习。尽管如此，蒸馏的效率较低，因为它传递的信息量较少。  
+- *   **权重共享 (Weight Sharing):**  权重共享是一种在多个模型副本之间共享知识的技术。通过平均每个副本的权重或梯度，可以高效地传递经验和知识，通常可以传递大量信息。然而，权重共享仅能在数字计算中使用，因为它要求所有模型副本完全一致。  
+- *   **大型语言模型 (LLM):**  大型语言模型（如GPT-4）是通过深度学习技术训练的语言模型，它们通过预测文本中的下一个词来生成流畅、连贯的内容。Hinton认为，LLM能够像人类一样理解它们所说的内容。  
+- *   **自动补全 (Autocomplete):**  一些人认为LLM仅是高级的自动补全工具，并不理解语言。Hinton反驳这种观点，认为构建出色的自动补全系统需要理解输入的内容，而非仅仅依赖统计规律生成文本。  
+- *   **幻觉 (Hallucinations):**  LLM有时会生成不真实的信息，被称为“幻觉”。Hinton认为这实际上是“编造”，是人类记忆的典型特征，尤其在回忆远久的事情时，人类也常常出错。LLM与人类类似，都是通过权重存储和重构知识，因此会出现“编造”现象。  
+- *   **超级智能 (Superintelligence):** 超级智能是指比人类更聪明的AI系统。Hinton认为超级智能可能失控，对人类构成威胁，尤其是它可能被恶意实体利用，或通过资源竞争导致最具攻击性的AI胜出，从而造成灾难。  
+- *   **主观体验 (Subjective Experience):**  一些人认为只有人类拥有主观体验，而AI无法拥有。Hinton不同意这一观点，他认为AI也能拥有主观体验。他指出，人类对主观体验的理解存在误区，认为它不是神秘的内心剧场，而是大脑状态的解释。例如，当AI的感知系统出现故障时，它可以通过描述正常情况下的世界状态来表达其主观体验。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo4mbic38mBCSGXcJuiaiaPjaElsrNaGyodSvdIgLCvLD7bibmsSI05MF3fA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoojiaCrrlmURFK4Fpyu45QPoULFh6CX3Oev8LyicudMc0zAEl4YiaTxibylA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooXC5XX6prIUErn1aNj44oy9qUfY92iauG3HmBLfkez6erwpNPeIH8Umw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooLVhXK42CIFXJOZK4VhP4jWtMfcb7lvtrPiaHE5jv938jTtE7jNPJPwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooicmFMT98hvR7UVic4H3ibR7nLraGibOLYpEmMStmMJkicphR4W0DjDia9RWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooNEtwms7K6BDPVwar7iauyB96kYFFnuuzz3WpXyIJ7kGyF1Pickpq2BMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo6nXmumjTsVLua9CqtRd9gyVV8IkK9rEqm5tfwzzfU7cqhZLtRMK9sQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo62Ny7X7ibzpIHhZ2hkOfiagefYBd5B4Aib0kibXmrCCLJPyz3jLLicxIaicg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooRiboibQCAlxM4k2t3Dm2GJibZE0hMNHkpDiatpRqTLUcc2VibvHCHjwRQaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooHRDqvwco0YK7KG9W3FmmyFQycbNtDAG3JZo1F7hpXfTTl3kPfNia2Dg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo0q07FWIf5wQaZ8mpicMQPhbsbvSHMHiaYlA7zAhEc2JgMpIRFic8VMyyw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooFAjsKibdvGML5Mic3vBWgOeS8beLVlnf9uD8iaa9gPnXm6TDbFS86l5WA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo8ydTN4ecNYbQ2b2yF2aVwTTQ3wFpzq0wLhSKicch1UOkSKO8pdANcSQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo1hH3RLG7y594fCyE9C1lic7s5hUiaRGYaeocyr12uqNGibGvB4icgeUglQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooHwycuEpZhudHrQbvdps5NFQdLBsANo2SQibRneuiar6bMlRvP9CzR5yQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoogcUa8ftP32ytJU0PDOMXiazJHJnG6VFrwBSVFu5modKic05zQuXEeoicA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOookNMW0okpr4rPUJ9lMH0NXkxsk1cm9Hy0HdMia0icUvCMdaQq7UQictvwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooPMYVJNp7w2QfdfJZZ8d3w1sLGMpENHmetYgkPLRXtmnSa3KJPNWh7A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooqUEUqf3noRkCmhMibj4VRhFISqDa5CPCIMEHtwOx58p7ImokBA2ZBWg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooXMIuzUXqtRMTZCpAibQxiaJ0lYPiaSZkV0LxkicuBh5GCK4ibGMhBxicqElA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooAFenhcgGibTK1XFjma7W9ialxdOc3d3kaj7fBzr5qcBXmKbFAbfTZJQA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoo8lLLicAqmNY24AgiaSu6nNLdPSnJS2CibCI9W9K0ibVDgyic1Yx7MLBqtJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooQNuiazUHWxiahULgtpicQVJqMx2TQoM1UqmWD1ibo7QdnoeUJyym2PKTibw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooG7vDtVDBm4Py3ib1qSuJ7m8Kvic6mT4ibyYicY0hwokicDURKh3vEfa0Sbw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooUTUP6BwO6cyfLNvfqlB6GnWL81ic2G3PgP6b4k7AwzXr3iaKHJM8CyZA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooibPnoUDPTw6lJUgnDia9BQmibKlDibTV34Ql3bwia5MyOiaS4yMRJCrxyp3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooIiaIexia6eciaSFaBVATLRuDYdS7NBl4YA1kMOQESRI8cJia2uoH6rAF7w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOoomAZ0PgBq2TuOPA2Vk0YWz9hVJYkv0fXEjEGpKwSaRNwWJibsckZBZBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooCYXu0VGvwx3HYy6szBLOwPhJGCO1iaDsaE7aTLfcWby8LiaIPHrQ8oBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic9mRGl5Q3OKQsWypCIZOooibKL48j5RF24HbHNgvoUozThNIibvNKTaSKXjMSd5aQBf2ODM0jfQyzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

@@ -1,0 +1,121 @@
+# 删除报告：InfiniBand网络技术架构浅析.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/InfiniBand网络技术架构浅析.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__InfiniBand__b77ce3df.md
+
+## 统计
+- 原始行数: 410
+- 正则后行数: 245
+- 最终行数: 245
+- 正则删除行数(估算): 51
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 51
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZANjaqvwuHjKNSJIFy1qg82d8IufGFwISTuicfxLUpbjuj526eoY0WnY2KQNFVAGjiaXaSqiaY359hQg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCxiaacibhh82kx8NbsVe2ibhRZ1091A6lVNPvYh6ndM1y5MW6wcYYuynjxtz5bkuMEHSj8jga3hPOfQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- 提醒：更新下载，已领请忽略！
+- 服务器基础知识全解终极版（第二版)、存储系统基础知识全解、SSD闪存技术基础知识全解（含PPT和PDF）近期完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。由于打包资料持续增加，考虑已买读者权益价格也**即将**会随之上涨，**因此，买的早就是优势。**
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- 服务器基础知识全解(PPT版)
+- 服务器基础知识全解(PDF版)
+- SSD闪存技术基础知识全解（PPT版）
+- SSD闪存技术基础知识全解（PDF版）
+- （持续更新中...）
+- InfiniBand的网络架构，可以用来避免以下PCI总线一些缺陷：
+- *   4、PCI的总线上虽然有buffer作为数据的缓冲区，但是它不具备纠错的功能，如果在传输的过程中发生了数据丢失或损坏的情况，控制器只能触发一个NMI中断通知操作系统在PCI总线上发生了错误；
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhHlkqxURVArGDEicIIaOpia77nJuweKBPBS9cupwV9LicbhicAgE2xNF2Xg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhgUF1sln1EKssSUxGRnRjYVar8uv2btpfMU9TxSRGt6qzSyGFIuulEg/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhcCBckVwsx1poxUibwRtngiaicEvBpMqHqNKZfyDvISZMXejEolgbhb47g/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhZZ8eA56KlXu89zicmheZbBxtBwyyeEAoaha55ZNmssZiaImHU2iaYTI7Q/640?wx_fmt=png)
+-  **RDMA技术** 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhDh6CI0CtKpqgQBZyhsxJgWSzclSEPbibM4fs1AgNr8D1Y17S3YxGApA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhnpiaicIbSLhyrNFrDaQKf9bR8Bj3Fo42DNxfsNVbr2gia97b8V7XAGcVA/640?wx_fmt=jpeg)
+-  ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhaHWKEg04iaoZboWysAOrSzjvCzdPlXnDBp2MfQXJTVGprXCuNmuU1ew/640?wx_fmt=jpeg)
+- InfiniBand采用Cut-Through转发模式，减少转发时延，基于Credit流控机制，保证无丢包。RoCE性能与IB网络相当，DCB特性保证无丢包，需要网络支持DCB特性，但时延比IB交换机时延稍高一些。iWARP则是利用成熟IP网络，继承RDMA优点，但如果采用传统IP网络丢包对性能影响大。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhdzILLiaaqLamehDARlbiajCnvxFia81ZU3qRUzbJOuZs7ocmKzkEzvLOw/640?wx_fmt=jpeg)
+-  ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhcp5uiaQFjlpj4jj2gxfPmnicPNezgia2ePtQTl8y1V5nzVY8LGVnsxMMw/640?wx_fmt=jpeg)
+- ###   
+- ####   
+- 推荐阅读：
+- [Kubernetes和Docker云原生技术](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247496493&idx=1&sn=c0d8054c180d0f6f2ff29cfd6ca190e6&scene=21#wechat_redirect)  
+- ---
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZANjaqvwuHjKNSJIFy1qg82d8IufGFwISTuicfxLUpbjuj526eoY0WnY2KQNFVAGjiaXaSqiaY359hQg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCxiaacibhh82kx8NbsVe2ibhRZ1091A6lVNPvYh6ndM1y5MW6wcYYuynjxtz5bkuMEHSj8jga3hPOfQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- 提醒：更新下载，已领请忽略！
+- 服务器基础知识全解终极版（第二版)、存储系统基础知识全解、SSD闪存技术基础知识全解（含PPT和PDF）近期完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。由于打包资料持续增加，考虑已买读者权益价格也**即将**会随之上涨，**因此，买的早就是优势。**
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- 服务器基础知识全解(PPT版)
+- 服务器基础知识全解(PDF版)
+- SSD闪存技术基础知识全解（PPT版）
+- SSD闪存技术基础知识全解（PDF版）
+- （持续更新中...）
+- InfiniBand的网络架构，可以用来避免以下PCI总线一些缺陷：
+- *   4、PCI的总线上虽然有buffer作为数据的缓冲区，但是它不具备纠错的功能，如果在传输的过程中发生了数据丢失或损坏的情况，控制器只能触发一个NMI中断通知操作系统在PCI总线上发生了错误；
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhHlkqxURVArGDEicIIaOpia77nJuweKBPBS9cupwV9LicbhicAgE2xNF2Xg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhgUF1sln1EKssSUxGRnRjYVar8uv2btpfMU9TxSRGt6qzSyGFIuulEg/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhcCBckVwsx1poxUibwRtngiaicEvBpMqHqNKZfyDvISZMXejEolgbhb47g/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhZZ8eA56KlXu89zicmheZbBxtBwyyeEAoaha55ZNmssZiaImHU2iaYTI7Q/640?wx_fmt=png)
+-  **RDMA技术** 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhDh6CI0CtKpqgQBZyhsxJgWSzclSEPbibM4fs1AgNr8D1Y17S3YxGApA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhnpiaicIbSLhyrNFrDaQKf9bR8Bj3Fo42DNxfsNVbr2gia97b8V7XAGcVA/640?wx_fmt=jpeg)
+-  ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhaHWKEg04iaoZboWysAOrSzjvCzdPlXnDBp2MfQXJTVGprXCuNmuU1ew/640?wx_fmt=jpeg)
+- InfiniBand采用Cut-Through转发模式，减少转发时延，基于Credit流控机制，保证无丢包。RoCE性能与IB网络相当，DCB特性保证无丢包，需要网络支持DCB特性，但时延比IB交换机时延稍高一些。iWARP则是利用成熟IP网络，继承RDMA优点，但如果采用传统IP网络丢包对性能影响大。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhdzILLiaaqLamehDARlbiajCnvxFia81ZU3qRUzbJOuZs7ocmKzkEzvLOw/640?wx_fmt=jpeg)
+-  ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDrlIHTt3ZlrIXB8CLyYMUhcp5uiaQFjlpj4jj2gxfPmnicPNezgia2ePtQTl8y1V5nzVY8LGVnsxMMw/640?wx_fmt=jpeg)
+- ###   
+- ####   
+- 推荐阅读：
+- [Kubernetes和Docker云原生技术](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247496493&idx=1&sn=c0d8054c180d0f6f2ff29cfd6ca190e6&scene=21#wechat_redirect)  
+- ---
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)
+- [阅读原文](javascript:;)

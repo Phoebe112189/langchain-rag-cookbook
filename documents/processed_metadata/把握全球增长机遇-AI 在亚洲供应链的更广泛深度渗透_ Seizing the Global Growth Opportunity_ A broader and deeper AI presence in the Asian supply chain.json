@@ -1,0 +1,285 @@
+{
+    "company_focus": "Goldman Sachs Asia Technology (Hardware)",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Alibaba Group Holding",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung Electronics",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "Delta Electronics",
+            "type": "Company"
+        },
+        {
+            "name": "Murata Mfg.",
+            "type": "Company"
+        },
+        {
+            "name": "Hitachi",
+            "type": "Company"
+        },
+        {
+            "name": "Mitsubishi Electric",
+            "type": "Company"
+        },
+        {
+            "name": "Panasonic HD",
+            "type": "Company"
+        },
+        {
+            "name": "TDK",
+            "type": "Company"
+        },
+        {
+            "name": "Ibiden",
+            "type": "Company"
+        },
+        {
+            "name": "Hon Hai",
+            "type": "Company"
+        },
+        {
+            "name": "Wiwynn",
+            "type": "Company"
+        },
+        {
+            "name": "Tokyo Electron",
+            "type": "Company"
+        },
+        {
+            "name": "DISCO",
+            "type": "Company"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        },
+        {
+            "name": "AI Servers",
+            "type": "Product"
+        },
+        {
+            "name": "CPO",
+            "type": "Product"
+        },
+        {
+            "name": "MLCC",
+            "type": "Product"
+        },
+        {
+            "name": "ABF Substrate",
+            "type": "Product"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "WFE",
+            "type": "Metric"
+        },
+        {
+            "name": "TAM",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "TSMC",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "NT$2,330.00",
+                "numeric_value": 2330.0,
+                "unit": "TWD",
+                "logic": "Target price based on applying 22x target P/E to 2027 EPS.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Samsung Electronics",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "W 180,000",
+                "numeric_value": 180000.0,
+                "unit": "KRW",
+                "logic": "12m target price of W180,000 as of Jan 8, 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Servers",
+            "target": "TAM",
+            "type": "MARKET_SIZE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "US$606bn",
+                "numeric_value": 606.0,
+                "unit": "USD bn",
+                "logic": "Global server TAM expected to reach $606bn in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Servers",
+            "target": "TAM",
+            "type": "MARKET_SIZE_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "US$764bn",
+                "numeric_value": 764.0,
+                "unit": "USD bn",
+                "logic": "Global server TAM forecast to grow to $764bn by 2027.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "HBM",
+            "target": "TAM",
+            "type": "MARKET_SIZE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "US$50bn",
+                "numeric_value": 50.0,
+                "unit": "USD bn",
+                "logic": "HBM TAM to reach US$50bn this year, up 44% yoy.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MLCC",
+            "target": "AI Servers",
+            "type": "SUPPLY_CHAIN_DEPENDENCY",
+            "properties": {
+                "year": "2030-E",
+                "value": "¥920.9 bn",
+                "numeric_value": 920.9,
+                "unit": "JPY bn",
+                "logic": "AI server MLCC market to grow from ¥215bn in FY25 to ¥920.9bn in FY30.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Delta Electronics",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "NT$1,400.00",
+                "numeric_value": 1400.0,
+                "unit": "TWD",
+                "logic": "12m target price of NT$1,400.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "WFE",
+            "type": "MARKET_METRIC",
+            "properties": {
+                "year": "2026-E",
+                "value": "US$124 bn",
+                "numeric_value": 124.0,
+                "unit": "USD bn",
+                "logic": "Forecast CY26 WFE market growth of 11% yoy to $124bn.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Hitachi",
+            "target": "Physical AI",
+            "type": "STRATEGIC_FOCUS",
+            "properties": {
+                "year": "2026",
+                "value": "Railway/Power Grid",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Leveraging HMAX platform for railway and aiming for power grid business.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "HBM",
+            "target": "DRAM",
+            "type": "SEGMENT_SHARE",
+            "properties": {
+                "year": "2026-E",
+                "value": "10%",
+                "numeric_value": 0.10,
+                "unit": "percentage",
+                "logic": "HBM demand as % of total DRAM demand expected at 10% in 2026.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Hon Hai",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "NT$400.00",
+                "numeric_value": 400.0,
+                "unit": "TWD",
+                "logic": "12-month target price based on 21.0x 2026E P/E.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Fujikura",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "¥23,400",
+                "numeric_value": 23400.0,
+                "unit": "JPY",
+                "logic": "Target price based on EV/EBITDA of 19.0x.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "SK Hynix",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "W 700,000",
+                "numeric_value": 700000.0,
+                "unit": "KRW",
+                "logic": "12m target price of W700,000 as of Jan 8, 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

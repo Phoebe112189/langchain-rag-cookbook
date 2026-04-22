@@ -1,0 +1,71 @@
+{
+  "run_id": "20260329_223730",
+  "pipeline": "metadata",
+  "timestamp": "2026-03-29T22:37:32",
+  "force": true,
+  "fact_layer_version": "fact_layer_v2",
+  "metadata_layer_version": "metadata_layer_v2",
+  "max_facts_per_doc": 20,
+  "llm_sample_size": 0,
+  "llm_metadata_sample_size": 0,
+  "llm_max_facts_per_doc": 3,
+  "llm_model": "",
+  "feedback_threshold": 0.2,
+  "feedback_fewshot_count": 4,
+  "feedback_fewshot_loaded": 4,
+  "rule_layer_json": null,
+  "industry_primitives_enabled": true,
+  "graph_context_enabled": true,
+  "shadow_scoring_enabled": true,
+  "shadow_promotion": {
+    "enabled": true,
+    "p85": 0.08,
+    "p95": 0.08,
+    "promoted_count": 5,
+    "affected_doc_ids": [
+      "04ea3afc8ea3",
+      "cfabd0902060"
+    ]
+  },
+  "alias_matcher_enabled": true,
+  "alias_candidate_count": 1107,
+  "sentinel_enabled": true,
+  "denoise_hook_enabled": true,
+  "denoise_hook_script": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/scripts/build_doc_tree.py",
+  "noise_pattern_seed_count": 3,
+  "noise_patterns_path": "documents/processed_metadata/feedback/noise_patterns.jsonl",
+  "input_folders": [
+    "documents/研报/TMT 交易台260325",
+    "documents/研报/TMTB 日终摘要 - TMT 突破 --- TMTB EOD Wrap - TMT Breakout_260218085109.pdf-aac73612-0bd4-4b03-9328-668992a12ff6",
+    "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+    "documents/研报/美银：The Flow Show-Long Detroit, short Davos",
+    "documents/研报/盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路",
+    "documents/研报/美股：开始出现投降260327周报"
+  ],
+  "processed_count": 6,
+  "ok_count": 3,
+  "error_count": 3,
+  "llm_fact_reviewed_count": 0,
+  "llm_metadata_reviewed_count": 0,
+  "llm_reviewed_count": 0,
+  "feedback_case_count": 0,
+  "feedback_case_written_count": 0,
+  "feedback_path": null,
+  "noise_pattern_suggest_count": 0,
+  "noise_pattern_written_count": 0,
+  "shadow_slot_hotspots_run": {
+    "AI_ROI": 10,
+    "RATE_PATH": 5,
+    "INFLATION_EXPECTATION": 2,
+    "EQUIPMENT_ORDER": 1
+  },
+  "changed_hashes": [
+    "04ea3afc8ea341aaf21cfebbab8b30df337479a8b6eec57d1915189e41e1ab9e",
+    "cfabd0902060914d73f1b027a800e140a73a9f2f3326a08ed1aa8f45a39f7c6e",
+    "e2cc3d5b84f53f1f912616a36c66ca1a00e954c3f1cc0ef51d3086d79aa8d87d"
+  ],
+  "reused_hashes": [],
+  "latest_path": "documents/processed_metadata/metadata_latest.json",
+  "snapshot_path": "documents/processed_metadata/snapshots/20260329_223730_metadata.json",
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+    "company_focus": "South Korea Memory Semiconductors (DRAM/NAND)",
+    "entities": [
+        {
+            "name": "Samsung Electronics",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "TrendForce",
+            "type": "Company"
+        },
+        {
+            "name": "DRAM",
+            "type": "Metric"
+        },
+        {
+            "name": "NAND",
+            "type": "Metric"
+        },
+        {
+            "name": "Server DRAM",
+            "type": "Metric"
+        },
+        {
+            "name": "LPDDR5",
+            "type": "Metric"
+        },
+        {
+            "name": "eSSD",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "TrendForce",
+            "target": "DRAM",
+            "type": "Price_Forecast",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "+55-60% qoq",
+                "logic": "超大规模客户大幅增加AI推理服务器需求，导致供应受限"
+            }
+        },
+        {
+            "source": "Samsung Electronics",
+            "target": "DRAM",
+            "type": "Revenue_Driver",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "+24% qoq (GSe)",
+                "logic": "虽然TrendForce预测更高，但高盛维持其自身24%的季度增长预测"
+            }
+        },
+        {
+            "source": "SK Hynix",
+            "target": "P/B Multiple",
+            "type": "Valuation_Metric",
+            "properties": {
+                "year": "2026-E",
+                "value": "2.8X",
+                "logic": "基于2009-2010年最强周期峰值2.16X并赋予30%的AI溢价"
+            }
+        },
+        {
+            "source": "NAND",
+            "target": "eSSD",
+            "type": "Demand_Driver",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "+33-38% qoq",
+                "logic": "AI推理服务器建设带动eSSD强劲需求，且生产增长受限"
+            }
+        }
+    ]
+}

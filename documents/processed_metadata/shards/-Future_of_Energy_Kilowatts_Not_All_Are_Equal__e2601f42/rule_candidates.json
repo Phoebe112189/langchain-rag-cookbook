@@ -1,0 +1,213 @@
+{
+  "status": "ok",
+  "doc_id": "1428e3125513",
+  "content_hash": "1428e31255130aba0360b51fd0745a9cc3439874759bbbc0c5da5e7ba0d08e14",
+  "source_folder": "documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal",
+  "source_files": {
+    "md": "documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal.md",
+    "content_list": "documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal+内容列表.json",
+    "layout": "documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal+布局.json",
+    "model": "documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal/406fef06-9c83-448d-9741-06f6a10657d0_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Future of Energy: Kilowatts: Not All Are Equal",
+  "subtitle": "Mayank Maheshwari",
+  "language": "en",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771156257,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 186,
+      "header": 41,
+      "image": 31,
+      "page_number": 11,
+      "footer": 7,
+      "list": 3,
+      "table": 3
+    },
+    "table_count": 3,
+    "image_count": 31,
+    "text_count": 186,
+    "list_count": 3
+  },
+  "tickers": [
+    "AES",
+    "AMP",
+    "EQT",
+    "GEV",
+    "IEX",
+    "KIM",
+    "MAR",
+    "MMM",
+    "MS",
+    "MSFT",
+    "NEE",
+    "PAYC",
+    "SRE",
+    "VST"
+  ],
+  "primary_ticker": "IEX",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_observation_time"
+  ],
+  "quality_score": 0.75,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AES",
+      "EQT",
+      "IEX",
+      "MSFT",
+      "NEE",
+      "SRE",
+      "VST"
+    ],
+    "candidate_count": 6,
+    "relation_type_counts": {
+      "RATING_ACTION": 6
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 6
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 6,
+        "accepted_candidate_count": 6,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "NEE",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 6: Our list of preferred stocks to play the theme | 1 NextEra Energy NEE.N 176,668 197 Overweight 83.51 104.00 24.5% USA Diversified IPP Expanding renewable portfolio David Arcaro",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "VST",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 6: Our list of preferred stocks to play the theme | 6 Vistra Corp VST.N 60,402 182 Overweight 156.81 227.00 44.8% USA Diversified IPP Tight electricity markets + Nuclear David Arcaro",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AES",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 6: Our list of preferred stocks to play the theme | 13 AES Corp AES.N 10,020 34 Overweight 13.77 24.00 74.3% USA Diversified IPP Expanding renewable portfolio David Arcaro",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "SRE",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 6: Our list of preferred stocks to play the theme | 5 Sempra SRE.N 60,353 108 Overweight 88.43 95.00 7.4% USA Grid Operator Transmission infrastructure growth David Arcaro",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "EQT",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 6: Our list of preferred stocks to play the theme | 4 EQT Corp EQT.N 37,968 102 Overweight 51.49 69.00 34.0% USA Gas Producer LNG Export Demand Devin McDermott",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "GEV",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 6: Our list of preferred stocks to play the theme | 1 GE Vernova GEV.N 156,118 318 Overweight 684.86 822.00 20.0% USA Gas Turbines Higher demand for gas baseload drives turbine sales David Arcaro",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

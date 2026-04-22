@@ -1,0 +1,198 @@
+{
+  "status": "ok",
+  "doc_id": "f570f3dedd8c",
+  "content_hash": "f570f3dedd8c4d56d569baecf80fa169ca1f4d7409c609d823b47f5fd0b3b1d5",
+  "source_folder": "documents/研报/美国半导体-2025 年第三季度多元化半导体预览_保持稳定，但尚未出现广泛的拐点迹象",
+  "source_files": {
+    "md": "documents/研报/美国半导体-2025 年第三季度多元化半导体预览_保持稳定，但尚未出现广泛的拐点迹象/美国半导体-2025 年第三季度多元化半导体预览_保持稳定，但尚未出现广泛的拐点迹象.md",
+    "content_list": "documents/研报/美国半导体-2025 年第三季度多元化半导体预览_保持稳定，但尚未出现广泛的拐点迹象/美国半导体-2025 年第三季度多元化半导体预览_保持稳定，但尚未出现广泛的拐点迹象+内容列表.json",
+    "layout": "documents/研报/美国半导体-2025 年第三季度多元化半导体预览_保持稳定，但尚未出现广泛的拐点迹象/美国半导体-2025 年第三季度多元化半导体预览_保持稳定，但尚未出现广泛的拐点迹象+布局.json",
+    "model": "documents/研报/美国半导体-2025 年第三季度多元化半导体预览_保持稳定，但尚未出现广泛的拐点迹象/b2f23c20-c9e7-47b9-a447-f421b5feacc9_model.json"
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "US Semiconductors: 3Q Diversified Semi Preview: stability, but no sign of broad-based inflection yet",
+  "subtitle": "Expect in-line Q3/Q4 prints that are above seasonal trends",
+  "language": "en",
+  "publish_date_raw": "13 October 2025",
+  "publish_date_iso": "2025-10-13T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1760313600,
+  "ingest_time": 1771156219,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 27,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 281,
+      "header": 55,
+      "footer": 57,
+      "list": 21,
+      "page_number": 26,
+      "table": 18,
+      "image": 1
+    },
+    "table_count": 18,
+    "image_count": 1,
+    "text_count": 281,
+    "list_count": 21
+  },
+  "tickers": [
+    "AAPL",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AMP",
+    "AVGO",
+    "CDNS",
+    "GOOG",
+    "INTC",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "META",
+    "MRVL",
+    "MSFT",
+    "MU",
+    "NVDA",
+    "NXPI",
+    "SNPS",
+    "SPGI",
+    "SWKS",
+    "TER",
+    "TXN"
+  ],
+  "primary_ticker": "NXPI",
+  "causal_signals": [
+    "benefit",
+    "shortage",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "ADI",
+      "AVGO",
+      "GOOG",
+      "MCHP",
+      "META",
+      "MSFT",
+      "NVDA",
+      "NXPI",
+      "TXN"
+    ],
+    "candidate_count": 4,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 4
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 4
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 4,
+        "accepted_candidate_count": 4,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "MCHP",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We preview on-cycle diversified semi earnings where expectations for a broad-based recovery YTD have encountered a rapid demand backdrop suggesting relatively stable trends in CQ3/Q4. Diversified semi sales, in aggregate, are expected to grow  $6.5\\%$  QoQ in ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1760313600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NXPI",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "- DecQ guide also could meet estimates: We think DecQ's guide should come in-line with the Street's  $3.23bn sales, +2.3\\%$  QoQ, and  $\\$ 3.32$ pf-EPS which is above our  $\\$ 3.2bn sales, +1.7\\%$  QoQ, and  $\\$ 3.21$ earnings. Consensus is modeling DecQ sales",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1760313600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NXPI",
+        "target_eid_candidate": "METRIC_MARGIN",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "- Some M&A noise, but margins gradually improving: We expect gross margins in SepQ to be  $57\\%$ . This assumes mid- $70\\%$  utilization and we expect NXPI to remain at these levels in DecQ given a stable but not improving demand backdrop. On volumes, we expec",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1760313600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MCHP",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "- DecQ guide could have upside potential: We think DecQ's guide should come at least in-line with the Street's  $1.18bn (+4.4\\% \\text{QoQ})$  and  $\\$ 0.40$  (in-line with our view as well). This assumes sales growth only 120bps QoQ above typical seasonality o",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1760313600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

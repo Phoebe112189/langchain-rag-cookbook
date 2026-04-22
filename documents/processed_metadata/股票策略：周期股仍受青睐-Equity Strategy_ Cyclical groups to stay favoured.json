@@ -1,0 +1,277 @@
+{
+    "company_focus": "J.P. Morgan Global Equity Strategy",
+    "entities": [
+        {
+            "name": "J.P. Morgan",
+            "type": "Company"
+        },
+        {
+            "name": "ASML",
+            "type": "Company"
+        },
+        {
+            "name": "Infineon",
+            "type": "Company"
+        },
+        {
+            "name": "STMicroelectronics",
+            "type": "Company"
+        },
+        {
+            "name": "Melexis",
+            "type": "Company"
+        },
+        {
+            "name": "Solec",
+            "type": "Company"
+        },
+        {
+            "name": "Mislav Matejka",
+            "type": "Person"
+        },
+        {
+            "name": "Prabhav Bhadani",
+            "type": "Person"
+        },
+        {
+            "name": "Nitya Saldanha",
+            "type": "Person"
+        },
+        {
+            "name": "Karishma Manpuria",
+            "type": "Person"
+        },
+        {
+            "name": "Anamil Kochar",
+            "type": "Person"
+        },
+        {
+            "name": "ECB",
+            "type": "Macro"
+        },
+        {
+            "name": "BOE",
+            "type": "Macro"
+        },
+        {
+            "name": "Cyclical sectors",
+            "type": "Sector"
+        },
+        {
+            "name": "Defensive sectors",
+            "type": "Sector"
+        },
+        {
+            "name": "Technology",
+            "type": "Sector"
+        },
+        {
+            "name": "Semiconductors",
+            "type": "Sector"
+        },
+        {
+            "name": "Software",
+            "type": "Sector"
+        },
+        {
+            "name": "Financials",
+            "type": "Sector"
+        },
+        {
+            "name": "Banks",
+            "type": "Sector"
+        },
+        {
+            "name": "Insurance",
+            "type": "Sector"
+        },
+        {
+            "name": "Autos",
+            "type": "Sector"
+        },
+        {
+            "name": "Luxury",
+            "type": "Sector"
+        },
+        {
+            "name": "Utilities",
+            "type": "Sector"
+        },
+        {
+            "name": "Telecoms",
+            "type": "Sector"
+        },
+        {
+            "name": "Healthcare",
+            "type": "Sector"
+        },
+        {
+            "name": "EPS Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Bond Yields",
+            "type": "Metric"
+        },
+        {
+            "name": "DRAM prices",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "J.P. Morgan",
+            "target": "Cyclical sectors",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2026",
+                "value": "Outperformers",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Supportive Growth-Inflation tradeoff and earnings acceleration make Cyclical sectors likely outperformers in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "J.P. Morgan",
+            "target": "Semiconductors",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Bullish",
+                "numeric_value": 1.0,
+                "unit": "binary",
+                "logic": "J.P. Morgan is bullish on Semis, including AI names and traditional Cyclical Semi names.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "J.P. Morgan",
+            "target": "Software",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Cautious",
+                "numeric_value": 0.0,
+                "unit": "binary",
+                "logic": "J.P. Morgan maintains a cautious call on Software due to the risk of AI cannibalization.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "J.P. Morgan",
+            "target": "Banks",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Attractive",
+                "numeric_value": 1.0,
+                "unit": "binary",
+                "logic": "Banks look attractive as a top leveraged sector to credit and activity upcycle with high valuation discounts.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "J.P. Morgan",
+            "target": "Insurance",
+            "type": "SECTOR_RATING_DOWNGRADE",
+            "properties": {
+                "year": "2026",
+                "value": "Underweight",
+                "numeric_value": -1.0,
+                "unit": "rating_score",
+                "logic": "J.P. Morgan downgraded Insurance from Overweight to Underweight for 2026 on weaker pricing.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "J.P. Morgan",
+            "target": "Luxury",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": 1.0,
+                "unit": "binary",
+                "logic": "J.P. Morgan is bullish on Luxury and expects the sector to perform better in 2026, reiterating its upgrade to Overweight.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "J.P. Morgan",
+            "target": "Autos",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Neutralized bearish view",
+                "numeric_value": 0.0,
+                "unit": "binary",
+                "logic": "J.P. Morgan has neutralized its long-standing bearish view on Autos and added to the sector at attractive valuations.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "J.P. Morgan",
+            "target": "Healthcare",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Favour / Cheap",
+                "numeric_value": 1.0,
+                "unit": "binary",
+                "logic": "Healthcare looks cheap, with less significant tariff and pricing headwinds expected.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "J.P. Morgan",
+            "target": "Utilities",
+            "type": "SECTOR_RATING_DOWNGRADE",
+            "properties": {
+                "year": "2026",
+                "value": "Underweight",
+                "numeric_value": -1.0,
+                "unit": "rating_score",
+                "logic": "J.P. Morgan downgraded Utilities to Underweight after a strong rally, citing limited incremental AI-driven power demand.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "DRAM prices",
+            "target": "Semiconductors",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Multiyear upcycle",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Substantial increase in DRAM spot prices underpins the case for a multiyear upcycle in Semi capex.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "J.P. Morgan",
+            "target": "Bond Yields",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-Sep",
+                "value": "4.35 (US 10Y)",
+                "numeric_value": 4.35,
+                "unit": "percentage",
+                "logic": "J.P. Morgan fixed income team expects US 10Y bond yields to rise to 4.35% by end of Sep 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

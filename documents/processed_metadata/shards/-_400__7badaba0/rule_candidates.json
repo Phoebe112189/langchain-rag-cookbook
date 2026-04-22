@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "doc_id": "ab0123dc7f9e",
+  "content_hash": "ab0123dc7f9e0c14a9afd5c8de6f7b80d5d75b77760f4a44540c6a042ae6033b",
+  "source_folder": "documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+  "source_files": {
+    "md": "documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元.md",
+    "content_list": "documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元+内容列表.json",
+    "layout": "documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元+布局.json",
+    "model": "documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元/5ec861bf-105b-4f01-b195-8b0bd4ac26e4_model.json"
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "Broadcom Inc: \"Shock-and-Awe\": accelerating AI pipeline, solid leverage, $400 PO",
+  "subtitle": "Accelerating AI pipeline, ests.+20-35%, $17-20 EPS power",
+  "language": "en",
+  "publish_date_raw": "04 September 2025",
+  "publish_date_iso": "2025-09-04T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1756944000,
+  "ingest_time": 1771156094,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 14,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 144,
+      "table": 25,
+      "header": 27,
+      "footer": 25,
+      "page_number": 13,
+      "aside_text": 4,
+      "image": 1
+    },
+    "table_count": 25,
+    "image_count": 1,
+    "text_count": 144,
+    "list_count": 0
+  },
+  "tickers": [
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AMP",
+    "AVGO",
+    "BAC",
+    "CDNS",
+    "INTC",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "META",
+    "MRVL",
+    "MU",
+    "NVDA",
+    "NXPI",
+    "SNPS",
+    "SWKS",
+    "TER",
+    "TXN"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AVGO",
+      "NVDA"
+    ],
+    "candidate_count": 2,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 2
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 2,
+        "accepted_candidate_count": 2,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "AVGO",
+        "target_eid_candidate": "METRIC_EPS",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Reiterate Buy, our top pick as AVGO's custom AI chip (XPU) continues to build with a fourth large customer (OpenAI per media reports) likely joining the current three (Google, Meta, ByteDance). The ~$10bn addition (in 2HFY26E) to prior FY26 growth now puts AI ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1756944000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AVGO",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "While customer concentration risks are unavoidable in the capex-intensive AI market, AVGO's concentration at Google (15-20% overall and likely  $30\\%+$  in just semi sales, on FY25E) is noteworthy. Any unexpected change in orders, or introduction of competitio",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1756944000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

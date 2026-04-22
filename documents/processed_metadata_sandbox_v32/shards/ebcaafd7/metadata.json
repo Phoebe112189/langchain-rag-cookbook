@@ -1,0 +1,1824 @@
+{
+  "status": "ok",
+  "doc_id": "4c090c917c80",
+  "content_hash": "4c090c917c806aef82c347a73355ecb411f74cd5902c8d817b7e3828cbdbfee3",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况/ee5f1e34-e50b-4f74-be84-964b0abb8633_model.json"
+  },
+  "source": "GS",
+  "source_full_name": "Goldman Sachs",
+  "source_account": "GS",
+  "title": "Americas Machinery: Powering Data Centers: Generator supply-demand in context & CAT turbine orders",
+  "subtitle": "We estimate CAT & CMI will deliver data center backup generator supply of",
+  "analyst_names": [
+    "Financial Returns"
+  ],
+  "analyst_emails": [
+    "jerry_REVICH@gs.com",
+    "clay.c.williams@gs.com",
+    "jatin.x.khanna@gs.com",
+    "adam.bubes@gs.com",
+    "anuj.khandelwal@gs.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "11 July 2025",
+  "publish_date_iso": "2025-07-11T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1752192000,
+  "ingest_time": 1772561509,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 7,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 92,
+      "list": 2,
+      "header": 22,
+      "footer": 7,
+      "image": 4,
+      "page_number": 6,
+      "table": 2
+    },
+    "table_count": 2,
+    "image_count": 4,
+    "text_count": 92,
+    "list_count": 2
+  },
+  "tickers": [
+    "CAT",
+    "CMI",
+    "CRH",
+    "EME",
+    "GNRC",
+    "GS",
+    "META",
+    "MLM",
+    "PCAR",
+    "REG",
+    "RSG",
+    "TRMB",
+    "URI",
+    "WAB",
+    "WM"
+  ],
+  "primary_ticker": "CAT",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "capacity",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_42deadbb",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "CAT",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We come away from visits to CMI and CAT large engine facilities constructive on (i) the sustainability of data center demand at 2025E production levels (supply-demand below) and (ii) CAT's emerging opportunity to benefit from turbine prime power sales, as management has outlined last year and now data center specificat",
+      "evidence_span": {
+        "start": 104,
+        "end": 424
+      },
+      "section_path": "Powering Data Centers: Generator supply-demand in context & CAT turbine orders",
+      "section_heading": "Powering Data Centers: Generator supply-demand in context & CAT turbine orders",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cat",
+        "cmi",
+        "has",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_628a8944",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "CAT",
+      "object": "forecast",
+      "value": "6",
+      "numeric_value": 6.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "# We estimate CAT & CMI will deliver data center backup generator supply of  $\\sim 6 - 7$  GW this year compared to incremental data center computing",
+      "evidence_span": {
+        "start": 475,
+        "end": 625
+      },
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cat",
+        "cmi"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_4ee40c0f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "CAT",
+      "object": "pe",
+      "value": "13",
+      "numeric_value": 13.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "capacity of  $\\sim 13$  GW (per our global team). We come away from running this analysis incrementally positive on the sustainability of CMI & CAT data center earnings at 2025E production rates, as CAT & CMI are viewed as the primary options for data center backup in the market. We estimate  $\\sim 2,000 - 2,500$  tota",
+      "evidence_span": {
+        "start": 626,
+        "end": 946
+      },
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "cat",
+        "cmi",
+        "team"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_b07cfee5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "CAT",
+      "object": "pe",
+      "value": "3 M",
+      "numeric_value": 3.0,
+      "unit": "M",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "l backup power units shipped by CAT and CMI this year, and multiply that with backup power supply of 3 MW per unit, leading to our  $\\sim 6 - 7$  GW data center backup generator supply estimate. Historically, data centers have generally sought to back up over  $100\\%$  of their power needs, though leading edge configur",
+      "evidence_span": {
+        "start": 946,
+        "end": 1266
+      },
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cat",
+        "cmi"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_ca1759cc",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "CAT",
+      "object": "forecast",
+      "value": "13",
+      "numeric_value": 13.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "ations are now emerging with lower backup power use and the use of turbines. Based on 13 GW of net data center adds in 2025 we estimate backup power requirements ranging from 6.6 GW (50% backup coverage) to 15 GW (115% coverage)",
+      "evidence_span": {
+        "start": 1266,
+        "end": 1495
+      },
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_ff63aeb7",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "CAT",
+      "object": "capacity",
+      "value": "$150 m",
+      "numeric_value": 150.0,
+      "unit": "m",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Capacity additions high ROI for CAT & CMI. CMI is investing  $150 mn in machining to expand its capacity. CAT is investing$ 700+ mn based on regulatory filings, though the investment includes sharp productivity improvements as CAT upgrades 40 year old machines and adds assembly roofline.",
+      "evidence_span": {
+        "start": 1496,
+        "end": 1787
+      },
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cat",
+        "cmi"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_65e2c78c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "CAT",
+      "object": "pe",
+      "value": "130",
+      "numeric_value": 130.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "CAT Titan 130 turbines have been specified in regulatory filings by xAI in TN. We estimate the revenue at  $\\sim$ 250-300 mn based on 15 turbines. CAT turbines have been specified in an undisclosed Dublin site and in Meta's Ohio site, which also includes backup diesel and natural gas engines per press reports.",
+      "evidence_span": {
+        "start": 1787,
+        "end": 2099
+      },
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cat",
+        "meta"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_a42bbc09",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "CAT",
+      "object": "capacity",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: Annual capacity of backup power relative to end demand",
+      "evidence_span": {
+        "start": 2288,
+        "end": 2356
+      },
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_4a62c724",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "valuation",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Valuation: We maintain our 12-month price target of  $418 based on 22x our mid-cycle EPS estimate of$ 19.",
+      "evidence_span": {
+        "start": 2551,
+        "end": 2657
+      },
+      "section_path": "Caterpillar (CAT, Buy):",
+      "section_heading": "Caterpillar (CAT, Buy):",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.84,
+        "calibrated": 0.8264,
+        "final": 0.8264
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_ba68934d",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "COST",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Risks: (-) Broader economic slowdown, supply disruptions, and higher price/cost headwinds.",
+      "evidence_span": {
+        "start": 2658,
+        "end": 2749
+      },
+      "section_path": "Caterpillar (CAT, Buy):",
+      "section_heading": "Caterpillar (CAT, Buy):",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7095,
+        "calibrated": 0.7011,
+        "final": 0.7011
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_1ef25dd0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "valuation",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Valuation: Our 12-month price target of  $431 is based on 21x our mid-cycle EPS of$ 20.50.",
+      "evidence_span": {
+        "start": 2773,
+        "end": 2864
+      },
+      "section_path": "Cummins (CMI, Buy):",
+      "section_heading": "Cummins (CMI, Buy):",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.84,
+        "calibrated": 0.8264,
+        "final": 0.8264
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_a9b00fea",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "CAT",
+      "object": "valuation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "The Goldman Sachs Factor Profile provides investment context for a stock by comparing key attributes to the market (i.e. our universe of rated stocks) and its sector peers. The four key attributes depicted are: Growth, Financial Returns, Multiple (e.g. valuation) and Integrated (a composite of Growth, Financial Returns",
+      "evidence_span": {
+        "start": 3593,
+        "end": 3913
+      },
+      "section_path": "GS Factor Profile",
+      "section_heading": "GS Factor Profile",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "goldman sachs",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.67,
+        "calibrated": 0.6632,
+        "final": 0.6632
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_038_b78bf7fa",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "CAT",
+      "object": "pe",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "her percentile indicating a company with higher financial returns. Multiple is based on a stock's forward-looking P/E, P/B, price/dividend (P/D), EV/EBITDA, EV/FCF and EV/Debt Adjusted Cash Flow (DACF) (for financial stocks, only P/E, P/B and P/D), with a higher percentile indicating a stock trading at a higher multipl",
+      "evidence_span": {
+        "start": 4621,
+        "end": 4941
+      },
+      "section_path": "GS Factor Profile",
+      "section_heading": "GS Factor Profile",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7237,
+        "calibrated": 0.7148,
+        "final": 0.7148
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_039_290bf054",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "CAT",
+      "object": "pe",
+      "value": "100%",
+      "numeric_value": 100.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "e. The Integrated percentile is calculated as the average of the Growth percentile, Financial Returns percentile and (100% - Multiple percentile).",
+      "evidence_span": {
+        "start": 4941,
+        "end": 5088
+      },
+      "section_path": "GS Factor Profile",
+      "section_heading": "GS Factor Profile",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_044_3040ff9b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CAT",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "coverage from 1 to 3, with 1 representing high  $(30\\% -50\\%)$  probability of the company becoming an acquisition target, 2 representing medium  $(15\\% -30\\%)$  probability and 3 representing low  $(0\\% -15\\%)$  probability. For companies ranked 1 or 2, in line with our standard departmental guidelines we incorporate",
+      "evidence_span": {
+        "start": 5848,
+        "end": 6168
+      },
+      "section_path": "M&A Rank",
+      "section_heading": "M&A Rank",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "low",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_045_944574c0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "target price",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "an M&A component into our target price. M&A rank of 3 is considered immaterial and therefore does not factor into our price target, and may or may not be discussed in research.",
+      "evidence_span": {
+        "start": 6168,
+        "end": 6346
+      },
+      "section_path": "M&A Rank",
+      "section_heading": "M&A Rank",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.84,
+        "calibrated": 0.8264,
+        "final": 0.8264
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_049_f6d00966",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "CAT",
+      "object": "rating_recommendation",
+      "value": "$408.33",
+      "numeric_value": 408.33,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Caterpillar Inc. (Buy,  $408.33) and Cummins Inc. (Buy,$ 340.03).",
+      "evidence_span": {
+        "start": 6670,
+        "end": 6736
+      },
+      "section_path": "Rating and pricing information",
+      "section_heading": "Rating and pricing information",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "caterpillar",
+        "caterpillar inc.",
+        "cummins"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_050_6c5a80b7",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "CAT",
+      "object": "rating",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "The rating(s) for Caterpillar Inc. and Cummins Inc. is/are relative to the other companies in its/their coverage universe: AECOM, AGCO Corp., Amrize, Atmus Filtration Technologies Inc., CRH, Casella Waste Systems Inc., Caterpillar Inc., Clean Harbors Inc., Cummins Inc., Deere & Co., EMCOR Group Inc., Eagle Materials In",
+      "evidence_span": {
+        "start": 6737,
+        "end": 7057
+      },
+      "section_path": "Rating and pricing information",
+      "section_heading": "Rating and pricing information",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "caterpillar",
+        "caterpillar inc.",
+        "crh",
+        "cummins",
+        "emcor"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7095,
+        "calibrated": 0.7011,
+        "final": 0.7011
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_051_cfbf4d73",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "CAT",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "c., Fluor Corp., GFL Environmental, Gates Industrial Corp., Generac Holdings, Granite Construction Inc., Herc Holdings, Jacobs, KBR Inc., Manitowoc Co., Martin Marietta Materials, OPAL Fuels Inc., Oshkosh Corp., Paccar Inc., Primoris Services Corp., REV Group, Republic Services Inc., Terex Corp., Titan America, Trimble",
+      "evidence_span": {
+        "start": 7057,
+        "end": 7377
+      },
+      "section_path": "Rating and pricing information",
+      "section_heading": "Rating and pricing information",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "generac",
+        "martin marietta materials",
+        "paccar",
+        "republic services",
+        "trimble"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7095,
+        "calibrated": 0.7011,
+        "final": 0.7011
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_056_3418a335",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "CAT",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Powering Data Centers: Generator supply-demand in context & CAT turbine orders",
+      "evidence_span": {
+        "start": 7776,
+        "end": 7855
+      },
+      "section_path": "Company-specific regulatory disclosures",
+      "section_heading": "Company-specific regulatory disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "GS",
+        "publish_date_iso": "2025-07-11T00:00:00+00:00",
+        "observation_time": 1752192000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cat"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7033,
+        "calibrated": 0.6952,
+        "final": 0.6952
+      },
+      "industry_context": {
+        "ticker": "CAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "ions at xAI include CAT turbines (details below).",
+      "evidence_span": {
+        "start": 424,
+        "end": 474
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "Powering Data Centers: Generator supply-demand in context & CAT turbine orders",
+      "section_heading": "Powering Data Centers: Generator supply-demand in context & CAT turbine orders",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Jerry Revich, CFA",
+      "evidence_span": {
+        "start": 2100,
+        "end": 2118
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 2120,
+        "end": 2144
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Clay Williams, CFA",
+      "evidence_span": {
+        "start": 2145,
+        "end": 2164
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 2167,
+        "end": 2191
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs India SPL",
+      "evidence_span": {
+        "start": 2192,
+        "end": 2216
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Adam Bubes, CFA",
+      "evidence_span": {
+        "start": 2217,
+        "end": 2233
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 2235,
+        "end": 2259
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs India SPL",
+      "evidence_span": {
+        "start": 2263,
+        "end": 2287
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/b6b4aaef931e75c1b228daf769a0767f78e1c0d624e4240afe2c173c6e39f795.jpg)",
+      "evidence_span": {
+        "start": 2357,
+        "end": 2439
+      },
+      "section_path": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_heading": "We estimate CAT & CMI will deliver data center backup generator supply of $\\sim 6 - 7$ GW this year compared to incremental data center computing",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Risks: (-) Market share losses, deeper truck demand downturn than expected, weaker margins.",
+      "evidence_span": {
+        "start": 2865,
+        "end": 2957
+      },
+      "section_path": "Cummins (CMI, Buy):",
+      "section_heading": "Cummins (CMI, Buy):",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "We, Jerry Revich, CFA, Clay Williams, CFA, Jatin Khanna, Adam Bubes, CFA and Anuj Khandelwal, hereby certify that all of the views expressed in this report accurately reflect our personal views about the subject company or companies and its or their securities. We also certify that no part of our compensation was, is o",
+      "evidence_span": {
+        "start": 2991,
+        "end": 3311
+      },
+      "section_path": "Reg AC",
+      "section_heading": "Reg AC",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "r will be, directly or indirectly, related to the specific recommendations or views expressed in this report.",
+      "evidence_span": {
+        "start": 3311,
+        "end": 3421
+      },
+      "section_path": "Reg AC",
+      "section_heading": "Reg AC",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Unless otherwise stated, the individuals listed on the cover page of this report are analysts in Goldman Sachs' Global Investment Research division.",
+      "evidence_span": {
+        "start": 3422,
+        "end": 3571
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "Reg AC",
+      "section_heading": "Reg AC",
+      "section_level": 1,
+      "alias_ambiguity": true,
+      "matched_aliases": [
+        "are",
+        "goldman sachs"
+      ]
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "and Multiple). Growth, financial Returns and Multiple are calculated by using normalized ranks for specific metrics for each stock. The normalized ranks for the metrics are then averaged and converted into percentiles for the relevant attribute. The precise calculation of each metric may vary depending on the fiscal y",
+      "evidence_span": {
+        "start": 3913,
+        "end": 4233
+      },
+      "section_path": "GS Factor Profile",
+      "section_heading": "GS Factor Profile",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "ear, industry and region, but the standard approach is as follows:",
+      "evidence_span": {
+        "start": 4233,
+        "end": 4300
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "GS Factor Profile",
+      "section_heading": "GS Factor Profile",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_037",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Growth is based on a stock's forward-looking sales growth, EBITDA growth and EPS growth (for financial stocks, only EPS and sales growth), with a higher percentile indicating a higher growth company. Financial Returns is based on a stock's forward-looking ROE, ROCE and CROCI (for financial stocks, only ROE), with a hig",
+      "evidence_span": {
+        "start": 4301,
+        "end": 4621
+      },
+      "section_path": "GS Factor Profile",
+      "section_heading": "GS Factor Profile",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Financial Returns and Multiple use the Goldman Sachs analyst forecasts at the fiscal year-end at least three quarters in the future. Growth uses inputs for the fiscal year at least seven quarters in the future compared with the year at least three quarters in the future (on a per-share basis for all metrics).",
+      "evidence_span": {
+        "start": 5089,
+        "end": 5400
+      },
+      "section_path": "GS Factor Profile",
+      "section_heading": "GS Factor Profile",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_041",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "For a more detailed description of how we calculate the GS Factor Profile, please contact your GS representative.",
+      "evidence_span": {
+        "start": 5401,
+        "end": 5515
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "GS Factor Profile",
+      "section_heading": "GS Factor Profile",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_043",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Across our global coverage, we examine stocks using an M&A framework, considering both qualitative factors and quantitative factors (which may vary across sectors and regions) to incorporate the potential that certain companies could be acquired. We then assign a M&A rank as a means of scoring companies under our rated",
+      "evidence_span": {
+        "start": 5528,
+        "end": 5848
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "M&A Rank",
+      "section_heading": "M&A Rank",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_046",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "Quantum is Goldman Sachs' proprietary database providing access to detailed financial statement histories, forecasts and ratios. It can be used for in-depth analysis of a single company, or to make comparisons between companies in different sectors and markets.",
+      "evidence_span": {
+        "start": 6358,
+        "end": 6620
+      },
+      "section_path": "Quantum",
+      "section_heading": "Quantum",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_052",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "OBSERVED_METRIC_FACT",
+      "evidence_text": "Inc., United Rentals Inc., Vulcan Materials Co., Wabtec Corp., Waste Connections Inc., Waste Management Inc.",
+      "evidence_span": {
+        "start": 7377,
+        "end": 7487
+      },
+      "section_path": "Rating and pricing information",
+      "section_heading": "Rating and pricing information",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_054",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "The following disclosures relate to relationships between The Goldman Sachs Group, Inc. (with its affiliates, \"Goldman Sachs\") and companies covered by Goldman Sachs Global Investment Research and referred to in this research.",
+      "evidence_span": {
+        "start": 7531,
+        "end": 7758
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "Company-specific regulatory disclosures",
+      "section_heading": "Company-specific regulatory disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_055",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs ha",
+      "evidence_span": {
+        "start": 7759,
+        "end": 7776
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CAT",
+      "section_path": "Company-specific regulatory disclosures",
+      "section_heading": "Company-specific regulatory disclosures",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 10,
+      "FORECAST_FACT": 2,
+      "SUPPLY_CHAIN_FACT": 4,
+      "OBSERVED_METRIC_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 3
+    },
+    "avg_fact_confidence": 0.7649,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 20,
+    "low_confidence_count": 0,
+    "observation_count": 24,
+    "sentinel_block_count": 15,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 266,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 14,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 48,
+      "pattern_counts": {
+        "phone": 14,
+        "email": 14,
+        "analyst_identity": 24,
+        "disclaimer": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Americas Machinery: Powering Data Centers: Generator supply-demand in context & CAT turbine orders",
+    "subtitle": "We estimate CAT & CMI will deliver data center backup generator supply of",
+    "source": "GS",
+    "source_full_name": "Goldman Sachs",
+    "publish_date_iso": "2025-07-11T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1752192000,
+    "analyst_names": [
+      "Financial Returns"
+    ],
+    "analyst_emails": [
+      "jerry_REVICH@gs.com",
+      "clay.c.williams@gs.com",
+      "jatin.x.khanna@gs.com",
+      "adam.bubes@gs.com",
+      "anuj.khandelwal@gs.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

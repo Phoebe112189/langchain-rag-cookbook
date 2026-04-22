@@ -1,0 +1,122 @@
+{
+  "status": "ok",
+  "doc_id": "bfe9a7cee97d",
+  "content_hash": "bfe9a7cee97dfb633c1a80da54d69f53a28e47ddddcb432e4f6d03d4232a6dc0",
+  "source_folder": "documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update",
+  "source_files": {
+    "md": "documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update.md",
+    "content_list": "documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update+内容列表.json",
+    "layout": "documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update+布局.json",
+    "model": "documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update/8c032f47-f432-43a5-b039-3992a254ed77_model.json"
+  },
+  "source": "BERNSTEIN",
+  "source_full_name": "Bernstein",
+  "source_account": "BERNSTEIN",
+  "title": "U.S. Internet & U.S. SMID-Cap Software: AWS Web Metrics Data: Hint into the Print - Mid-Jan'26 Update",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "16 Jan 2026",
+  "publish_date_iso": "2026-01-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1768521600,
+  "ingest_time": 1771155619,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 26,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 196,
+      "image": 21,
+      "header": 101,
+      "footer": 54,
+      "table": 6,
+      "page_number": 25,
+      "list": 12
+    },
+    "table_count": 6,
+    "image_count": 21,
+    "text_count": 196,
+    "list_count": 12
+  },
+  "tickers": [
+    "AMP",
+    "AMZN",
+    "AVGO",
+    "DDOG",
+    "LH",
+    "MAR",
+    "MSFT"
+  ],
+  "primary_ticker": "AMZN",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMZN",
+      "DDOG"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

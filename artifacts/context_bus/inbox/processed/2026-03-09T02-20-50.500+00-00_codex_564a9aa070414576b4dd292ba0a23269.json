@@ -1,0 +1,27 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "thread_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "task_id": "legacy_migration_repair",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-09T02:20:50.500+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "repair_reimport",
+    "codex",
+    "role_assistant"
+  ],
+  "excerpt": "assistant: 你这次给的框架是对的。我按“金融可用、避免前视偏差、可审计”重写一版 **observation_time 规则 + 执行 plan**（不写代码）。\n\n**一、最终口径（必须先冻结）**\n1. `publish_date_iso`  \n- 定义：文档公开发布/分发时间（物理入库时间语义）。  \n- 用途：版本先后、最新优先排序。\n\n2. `observation_time`（建议拆成区间）  \n- 不再用单点，升级为：\n  - `observation_start`\n  - `observation_end`（主过滤字段）\n- 定义：文档所陈述事实的“归属时段/发生时段”，不是文档发布日期。  \n- 用途：时间对齐、回测过滤、防 look-ahead bias。\n\n3. `valid_thru`（新增）  \n- 定义：该信息有效截止时间（预测、策略观点必需）。  \n- 用途：过期预测自动降权/排除。\n\n---\n\n**二、文档类型到时间规则（核心）**\n1. 财报/宏观统计（Period-end 规则）  \n- `observation_start/end` = 报告期区间（如 Q4: 2024-10-01~2024-12-31）。  \n- `publish_date_iso` 保持报告发布日期。  \n- 禁止把“发布日”当“观测日”。\n\n2. 新闻/突发事件（Event-time 规则）  \n- 有明确事件时点：`observation_start=end=事件发生时刻`。  \n- 无明确时点：可退化为 `publish_date_iso`，但标记 `confidence=medium`。\n\n3. 预测/目标价（Forecast-window 规则）  \n- `observation_start` = 预测提出时点（通常接近 publish）。  \n- `observation_end` = 预测覆盖期终点（如未来12个月）。  \n- 必填 `valid_thru`，到期后不得与“已实现事实”同权。\n\n4. 政策/监管（Effective-date 规则）  \n- `publish_date_iso` = 公告日。  \n- `observation_start/end` = 生效日（或生效窗口）。  \n- 若公告与生效不一致，以生效日为 observation。\n",
+  "summary": "assistant: 你这次给的框架是对的。我按“金融可用、避免前视偏差、可审计”重写一版 **observation_time 规则 + 执行 plan**（不写代码）。\n\n**一、最终口径（必须先冻结）**\n1. `publish_date_iso`  \n- 定义：文档公开发布/分发时间（物理入库时间语义）。  \n- 用途：版本先后、最新优先排序。\n\n2. `observation_time`（建议拆成区间）  \n- 不再用单点，升级为：\n  - `observation_start`\n  - `observation_end`（主过滤字段）\n- 定义：文档所陈述事实的“归属时段/发生时段”，不是文档发布日期。  \n- 用途：时间对齐、回测过滤、防 look-ahead bias。\n\n3. `valid_thru`（新增）  \n- 定义：该信息有效截止时间（预测、策略观点必需）。  \n- 用途：过期预测自动降权/排除。\n\n---\n\n**二、文档类型到时间规则（核心）**\n1. 财报/宏观统计（Period-end 规则）  \n- `observation_start/end` = 报告期区间（如 Q4: 2024-10-01~2024-12-31）。  \n- `publish_date_iso` 保持报告发布日期。  \n- 禁止把“发布日”当“观测日”。\n\n2. 新闻/突发事件（Event-time 规则）  \n- 有明确事件时点：`observation_start=end=事件发生时刻`。  \n- 无明确时点：可退化为 `publish_date_iso`，但标记 `confidence=medium`。\n\n3. 预测/目标价（Forecast-window 规则）  \n- `observation_start` = 预测提出时点（通常接近 publish）。  \n- `observation_end` = 预测覆盖期终点（如未来12个月）。  \n- 必填 `valid_thru`，到期后不得与“已实现事实”同权。\n\n4. 政策/监管（Effective-date 规则）  \n- `publish_date_iso` = 公告日。  \n- `observation_start/end` = 生效日（或生效窗口）。  \n- 若公告与生效不一致，以生效日为 observation。\n",
+  "payload": {
+    "role": "assistant",
+    "user_text_excerpt": "",
+    "assistant_text_excerpt": "你这次给的框架是对的。我按“金融可用、避免前视偏差、可审计”重写一版 **observation_time 规则 + 执行 plan**（不写代码）。\n\n**一、最终口径（必须先冻结）**\n1. `publish_date_iso`  \n- 定义：文档公开发布/分发时间（物理入库时间语义）。  \n- 用途：版本先后、最新优先排序。\n\n2. `observation_time`（建议拆成区间）  \n- 不再用单点，升级为：\n  - `observation_start`\n  - `observation_end`（主过滤字段）\n- 定义：文档所陈述事实的“归属时段/发生时段”，不是文档发布日期。  \n- 用途：时间对齐、回测过滤、防 look-ahead bias。\n\n3. `valid_thru`（新增）  \n- 定义：该信息有效截止时间（预测、策略观点必需）。  \n- 用途：过期预测自动降权/排除。\n\n---\n\n**二、文档类型到时间规则（核心）**\n1. 财报/宏观统计（Period-end 规则）  \n- `observation_start/end` = 报告期区间（如 Q4: 2024-10-01~2024-12-31）。  \n- `publish_date_iso` 保持报告发布日期。  \n- 禁止把“发布日”当“观测日”。\n\n2. 新闻/突发事件（Event-time 规则）  \n- 有明确事件时点：`observation_start=end=事件发生时刻`。  \n- 无明确时点：可退化为 `publish_date_iso`，但标记 `confidence=medium`。\n\n3. 预测/目标价（Forecast-window 规则）  \n- `observation_start` = 预测提出时点（通常接近 publish）。  \n- `observation_end` = 预测覆盖期终点（如未来12个月）。  \n- 必填 `valid_thru`，到期后不得与“已实现事实”同权。\n\n4. 政策/监管（Effective-date 规则）  \n- `publish_date_iso` = 公告日。  \n- `observation_start/end` = 生效日（或生效窗口）。  \n- 若公告与生效不一致，以生效日为 observation。\n\n5. 调研纪要/专家访谈（Interview-time 规则）  \n- `observation_start/end` = 访谈发生时点（不是整理发布日）。  \n- 若只知“某周/某月”，按区间表达并降置信度。\n\n6. 另类数据/高频指标（Capture-time 规则）  \n- `observation_start/end` = 采集时间戳（分钟/秒级）。  \n- 必须保留时区并统一转 UTC。\n\n7. 重述/修正（Restatement 规则）  \n- `observation_*` 保持原归属期不变。  \n- `publish_date_iso` 更新为修正发布日。  \n- 冲突解析：同 observation 区间取 publish 更晚版本。\n\n---\n\n**三、证据分层与写入门槛**\n1. `L1` 结构化显式时间（最可信）  \n- 标题、封面、表格字段、正式日期栏。直接写入。\n\n2. `L2` 强模式推断  \n- `FY/Q/Month` + 上下文可映射区间，允许写入但记录映射规则。\n\n3. `L3` LLM 推断  \n- 仅用于 L1/L2 失败样本。  \n- 必须输出：`reason + evidence_snippet + confidence`。  \n- 低于阈值（如 0.75）不写主字段，仅存候选。\n\n4. `L4` 不可判定  \n- 允许为空，不强填（宁缺毋滥）。\n\n---\n\n**四、防前视偏差硬约束**\n1. 若仅有“日期”无时分，`observation_*` 不得置为当天 00:00。  \n2. 使用安全偏移（你提到的 T+N 逻辑）：  \n- 默认建议：`T+1` 交易时段可用点（并统一 UTC）。  \n3. 约束校验：\n- `observation_end >= observation_start`\n- `observation_end <= valid_thru`（若存在）\n- 若出现“报告期日期被误当发布日”，直接打回 `L4`。\n\n---\n\n**五、检索侧使用规则（RAG）**\n1. 时间过滤主键：`observation_end <= query_context_time`。  \n2. 同 observation 区间多版本冲突：取 `publish_date_iso` 最晚。  \n3. 预测类命中时，若 `query",
+    "source_file": "/Users/phoebewong/.codex/sessions/2026/02/25/rollout-2026-02-25T17-30-05-019c9422-5a95-7ea2-b0e2-11b029225890.jsonl"
+  },
+  "need_raw": false,
+  "importance": 40
+}

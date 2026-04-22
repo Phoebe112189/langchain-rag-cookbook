@@ -1,0 +1,109 @@
+# 删除报告：RAG技术综述_从基础到前沿.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/RAG技术综述_从基础到前沿.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__RAG__03a6f57c.md
+
+## 统计
+- 原始行数: 647
+- 正则后行数: 608
+- 最终行数: 608
+- 正则删除行数(估算): 45
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 45
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9Gwteh9ZHzYk7ibeLNVsnqYumoUecdzPfuOzljuLUv9t3AIxcdWB8DiaA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9vT6BYozpawuW8LruPXHW9vzKZ3XqYQJQWkzC4cxB019X2ttSibmMR8Q/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval Augmented Generation Evaluation in the Era of Large Language Models: A Comprehensive Survey
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9AlCnd5YXq8VDXBKOJ4mUFZ2BBkQp3FwecfUTcic9LpsoWHSlbSFUtjw/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ98T8CXicXLeO4dTIWaHPwWYYXD6MVjB2laTxWqicTVEhVLvfzYaKPhXFg/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9KzPFdvFwwRpz8seT8rkS1dT33kQjo9rficCzJYbmY4LmdmIiajW8Dzvw/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- 朴素RAG（Naive RAG）  
+- ·生成：将查询与检索块输入LLM，生成响应。            
+- 高级RAG（Advanced RAG）  
+- ·多跳检索（Multi-hop Retrieval）：支持跨文档推理，适应复杂查询。            
+- 模块化RAG（Modular RAG）  
+- ·递归检索：分解复杂查询为子查询，逐级细化。            
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9eD61jqKqODqriaaMGFlvbia5BLBWUsR5jzicEjgrhppI8Agse4YpsCohg/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- RAG通过融合LLM的固有知识与外部知识源的动态数据，显著提升性能。LLM虽表现卓越，但在特定领域或知识密集型任务中受限于静态训练数据。RAG通过检索相关外部知识，优化生成内容的准确性与可信度，缓解生成错误（hallucination）问题。            
+- ·将查询编码为向量，计算与索引文档的语义相似度，提取Top-k块。            
+- ·密集检索：结合神经排序提高精度.            
+- 图RAG利用图神经网络（Graph Neural Network, GNN）与图遍历算法（如广度优先搜索），捕捉节点-边关系，提升多跳推理。VideoRAG通过大型视频语言模型（Largecesso, Video Language Model, LVLM）处理视频帧与字幕，基于余弦相似度检索视频。            
+- ·微调集成：结合LLM微调提升生成质量。            
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9FicSgh5gq5vVrA66iaATUSOgeZltgdaxHwbxbRu7Y0zvgyqvVLs3xx1w/640?wx_fmt=png&from=appmsg)
+- 来源：Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG
+- ·冲突移除：自我评估比较LLM内部知识与外部信息，移除冲突内容。            
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9iae22m8OicslvgPQStWKn57OcffBGOhzskG6B8NGic9m8fV2JHro8q0eQ/640?wx_fmt=png&from=appmsg)
+- 来源：Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ99Wa6t4OtXf16JJFpwELBTo3PjGcRk2Nbib3e8XKp0sje7LxianZ1rE5A/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- 问答（QA）  
+- 信息提取（Information Extraction, IE）  
+- 对话生成  
+- 特定领域应用  
+- 个性化RAG  
+- ·动态窗口管理：根据查询复杂度调整上下文长度。            
+- ·冲突移除：通过LLM自我评估，比较内部知识与外部信息，移除冲突内容，降低攻击成功率（Attack Success Rate, ASR）至最低。            
+- ·图增强跨模态：代理RAG通过知识图谱整合多模态数据，应用于智能监控系统。            
+- ·挑战：多代理通信效率；决策透明性；大规模协作的计算开销。            
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9tEfbh4PO50rDkTPg3rXBZIibg8fAzrroORXBQHeEgr33QiazXYziaqoDw/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation with Graphs (GraphRAG)
+- ·现有工具：微软GraphRAG提供开源流水线，LangChain的图Transformer支持文档图处理。            
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9Gwteh9ZHzYk7ibeLNVsnqYumoUecdzPfuOzljuLUv9t3AIxcdWB8DiaA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9vT6BYozpawuW8LruPXHW9vzKZ3XqYQJQWkzC4cxB019X2ttSibmMR8Q/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval Augmented Generation Evaluation in the Era of Large Language Models: A Comprehensive Survey
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9AlCnd5YXq8VDXBKOJ4mUFZ2BBkQp3FwecfUTcic9LpsoWHSlbSFUtjw/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ98T8CXicXLeO4dTIWaHPwWYYXD6MVjB2laTxWqicTVEhVLvfzYaKPhXFg/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9KzPFdvFwwRpz8seT8rkS1dT33kQjo9rficCzJYbmY4LmdmIiajW8Dzvw/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- 朴素RAG（Naive RAG）  
+- ·生成：将查询与检索块输入LLM，生成响应。            
+- 高级RAG（Advanced RAG）  
+- ·多跳检索（Multi-hop Retrieval）：支持跨文档推理，适应复杂查询。            
+- 模块化RAG（Modular RAG）  
+- ·递归检索：分解复杂查询为子查询，逐级细化。            
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9eD61jqKqODqriaaMGFlvbia5BLBWUsR5jzicEjgrhppI8Agse4YpsCohg/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- RAG通过融合LLM的固有知识与外部知识源的动态数据，显著提升性能。LLM虽表现卓越，但在特定领域或知识密集型任务中受限于静态训练数据。RAG通过检索相关外部知识，优化生成内容的准确性与可信度，缓解生成错误（hallucination）问题。            
+- ·将查询编码为向量，计算与索引文档的语义相似度，提取Top-k块。            
+- ·密集检索：结合神经排序提高精度.            
+- 图RAG利用图神经网络（Graph Neural Network, GNN）与图遍历算法（如广度优先搜索），捕捉节点-边关系，提升多跳推理。VideoRAG通过大型视频语言模型（Largecesso, Video Language Model, LVLM）处理视频帧与字幕，基于余弦相似度检索视频。            
+- ·微调集成：结合LLM微调提升生成质量。            
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9FicSgh5gq5vVrA66iaATUSOgeZltgdaxHwbxbRu7Y0zvgyqvVLs3xx1w/640?wx_fmt=png&from=appmsg)
+- 来源：Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG
+- ·冲突移除：自我评估比较LLM内部知识与外部信息，移除冲突内容。            
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9iae22m8OicslvgPQStWKn57OcffBGOhzskG6B8NGic9m8fV2JHro8q0eQ/640?wx_fmt=png&from=appmsg)
+- 来源：Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ99Wa6t4OtXf16JJFpwELBTo3PjGcRk2Nbib3e8XKp0sje7LxianZ1rE5A/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation for Large Language Models: A Survey
+- 问答（QA）  
+- 信息提取（Information Extraction, IE）  
+- 对话生成  
+- 特定领域应用  
+- 个性化RAG  
+- ·动态窗口管理：根据查询复杂度调整上下文长度。            
+- ·冲突移除：通过LLM自我评估，比较内部知识与外部信息，移除冲突内容，降低攻击成功率（Attack Success Rate, ASR）至最低。            
+- ·图增强跨模态：代理RAG通过知识图谱整合多模态数据，应用于智能监控系统。            
+- ·挑战：多代理通信效率；决策透明性；大规模协作的计算开销。            
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9knepFbK7M31Yq7ohtzOZ9tEfbh4PO50rDkTPg3rXBZIibg8fAzrroORXBQHeEgr33QiazXYziaqoDw/640?wx_fmt=png&from=appmsg)
+- 来源：Retrieval-Augmented Generation with Graphs (GraphRAG)
+- ·现有工具：微软GraphRAG提供开源流水线，LangChain的图Transformer支持文档图处理。            
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

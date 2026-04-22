@@ -1,0 +1,135 @@
+{
+    "company_focus": "Citigroup (Citi Research)",
+    "entities": [
+        {
+            "name": "Citigroup",
+            "type": "Company"
+        },
+        {
+            "name": "DELL Technologies",
+            "type": "Company"
+        },
+        {
+            "name": "Sandisk",
+            "type": "Company"
+        },
+        {
+            "name": "HP Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "DRAM",
+            "type": "Sector"
+        },
+        {
+            "name": "NAND",
+            "type": "Sector"
+        },
+        {
+            "name": "Datacenter Infrastructure",
+            "type": "Sector"
+        },
+        {
+            "name": "PC & Devices",
+            "type": "Sector"
+        },
+        {
+            "name": "Memory Pricing",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Workloads",
+            "type": "Macro"
+        },
+        {
+            "name": "CES 2026",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citigroup",
+            "target": "Memory Pricing",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "DRAM +88%, NAND +74%",
+                "numeric_value": 0.88,
+                "unit": "ASP_increase",
+                "logic": "Elevated memory pricing and tight supply are expected throughout 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Workloads",
+            "target": "Datacenter Infrastructure",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Positive demand",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AI-related workloads continue to drive strong demand in the datacenter space.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Memory Pricing",
+            "target": "DELL Technologies",
+            "type": "COST_HEADWIND",
+            "properties": {
+                "year": "2026",
+                "value": "Profitability pressure",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Rising component costs create headwinds for OEMs, impacting purchasing behavior and configurations.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Memory Pricing",
+            "target": "Sandisk",
+            "type": "PROFIT_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Favorable pricing dynamics",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Storage vendors benefit from tight supply and elevated ASPs.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Memory Pricing",
+            "target": "HP Inc.",
+            "type": "MARKET_DRAG",
+            "properties": {
+                "year": "2026",
+                "value": "PC demand inflation",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Cost inflation impacts PC demand, especially at entry and mid-range price points.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "PC & Devices",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2026",
+                "value": "Muted environment",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Device market remains muted due to spending caution and rising commodity costs.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

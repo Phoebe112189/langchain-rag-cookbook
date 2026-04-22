@@ -1,0 +1,111 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "Federal Government",
+            "type": "Company"
+        },
+        {
+            "name": "US GDP",
+            "type": "Metric"
+        },
+        {
+            "name": "NVDA",
+            "type": "Company"
+        },
+        {
+            "name": "LLY",
+            "type": "Company"
+        },
+        {
+            "name": "NOVO",
+            "type": "Company"
+        },
+        {
+            "name": "Information Technology",
+            "type": "Sector"
+        },
+        {
+            "name": "Health Care",
+            "type": "Sector"
+        },
+        {
+            "name": "David Kostin",
+            "type": "Person"
+        },
+        {
+            "name": "Kash Rangan",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "S&P 500",
+            "target": "Price Return",
+            "type": "Forecast",
+            "properties": {
+                "year": "2025-E",
+                "value": "17%",
+                "logic": "截至2025年12月31日周三11:00AM的年度涨幅"
+            }
+        },
+        {
+            "source": "S&P 500",
+            "target": "EPS",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "$305",
+                "logic": "由于经济加速和AI采用，高盛策略团队将每股收益预期从288美元上调"
+            }
+        },
+        {
+            "source": "US GDP",
+            "target": "Growth Rate",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "2.6%",
+                "logic": "关税缓解、刺激措施和AI驱动的生产力提高推动增长高于2025年的2.1%"
+            }
+        },
+        {
+            "source": "S&P 500",
+            "target": "Year-end Target",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "7600",
+                "logic": "较当前水平上涨约11%"
+            }
+        },
+        {
+            "source": "David Kostin",
+            "target": "Goldman Sachs",
+            "type": "Retirement",
+            "properties": {
+                "year": "2026",
+                "value": "Retired",
+                "logic": "在公司任职31年后退休"
+            }
+        },
+        {
+            "source": "LLY",
+            "target": "Market Performance",
+            "type": "Outperform",
+            "properties": {
+                "year": "2025",
+                "value": "Outperforming NOVO",
+                "logic": "GLP-1市场转型，LLY药物表现优于NOVO"
+            }
+        }
+    ]
+}

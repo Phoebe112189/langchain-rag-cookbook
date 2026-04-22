@@ -1,0 +1,1703 @@
+{
+  "status": "ok",
+  "doc_id": "5105bfb1b354",
+  "content_hash": "5105bfb1b35419ba60f012f955ee6a2ac89bd38e9478b369e273551b0fbbf21a",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/汇丰：中国铜业_转折点",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/汇丰：中国铜业_转折点/汇丰：中国铜业_转折点.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/汇丰：中国铜业_转折点/汇丰：中国铜业_转折点+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/汇丰：中国铜业_转折点/汇丰：中国铜业_转折点+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/汇丰：中国铜业_转折点/9a575054-74c7-4a01-a51e-dd4879b46ae9_model.json"
+  },
+  "source": "HSBC",
+  "source_full_name": "HSBC",
+  "source_account": "HSBC",
+  "title": "China Copper: Turning point",
+  "subtitle": "Disclosures & Disclaimer",
+  "analyst_names": [],
+  "analyst_emails": [
+    "howard.h.b.lau@hsbc.com.hk",
+    "fred.wong@hsbc.com.hk"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "8 July 2025",
+  "publish_date_iso": "2025-07-08T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1751932800,
+  "ingest_time": 1772561521,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 20,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 128,
+      "list": 5,
+      "header": 94,
+      "table": 52,
+      "image": 25,
+      "page_number": 19,
+      "aside_text": 2
+    },
+    "table_count": 52,
+    "image_count": 25,
+    "text_count": 128,
+    "list_count": 5
+  },
+  "tickers": [
+    "AMP",
+    "MMM"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "roi",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_54f66824",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "$50",
+      "numeric_value": 50.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "$\\diamond$  The US plans to add a  $50 \\%$ copper tariff;",
+      "evidence_span": {
+        "start": 67,
+        "end": 124
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_11d1de78",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "arbitrage opportunity should reverse and is unfavourable to China/LME prices",
+      "evidence_span": {
+        "start": 124,
+        "end": 204
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_007_7c8bde92",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "$\\diamond$  Downgrade CMOC-H/A, CNM to Hold (from Buy);",
+      "evidence_span": {
+        "start": 317,
+        "end": 372
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "$\\diamond$  Downgrade CMOC-H/A, CNM to Hold (from Buy)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7717,
+        "calibrated": 0.7608,
+        "final": 0.7608
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_25677dc0",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "maintain Hold on MMG and JXC-H/A, and Buy on Zijin-H/A",
+      "evidence_span": {
+        "start": 372,
+        "end": 428
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.1,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Buy on Zijin-H/A",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7717,
+        "calibrated": 0.7608,
+        "final": 0.7608
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_92ae99db",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The long expected US import tax on copper is finally here: On Tuesday 8 July, US President Trump announced plans to implement a  $50\\%$  tariff on imported copper and the tariff may be implemented as soon as this month (see Copper. Trump announces  $50\\%$  import tariff, 9 July). The US imports around  $50\\%$  of its r",
+      "evidence_span": {
+        "start": 429,
+        "end": 749
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_b54e9c9b",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "pe",
+      "value": "65",
+      "numeric_value": 65.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "efined copper demand per year, predominantly from Chile  $(65\\%)$ , Canada  $(17\\%)$ , and Mexico  $(9\\%)$ . Given the impending tariffs, Comex copper prices have spiked over  $10\\%$  since the announcement. The Comex copper premium (over LME) has also increased, currently at  $c25\\%$  on one-month future, implying the",
+      "evidence_span": {
+        "start": 749,
+        "end": 1069
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_d528b6fb",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "HAS",
+      "object": "rating_recommendation",
+      "value": "$50",
+      "numeric_value": 50.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "market has assigned a  $50\\%$  probability of the tariffs. While the SHFE and LME prices have lagged, they remain higher by around  $8\\%$  and  $11\\%$  YTD, respectively, as volumes have been diverted away from the international market and towards the US as sellers rush to realise the premium and buyers look to procur",
+      "evidence_span": {
+        "start": 1069,
+        "end": 1389
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "LME prices have lagged, they remain higher by around  $8\\%$",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8328,
+        "calibrated": 0.8195,
+        "final": 0.8195
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_41558edb",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "50%",
+      "numeric_value": 50.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China and LME prices are likely to fall post-tariffs: Copper prices are likely to fall once there is more clarity on tariffs, in our view. We believe the arbitrage opportunity will reverse and copper prices in the US will trade on an import parity basis (i.e., c50% premium). The current excess flow of copper volume int",
+      "evidence_span": {
+        "start": 1424,
+        "end": 1744
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_0431c149",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "$60",
+      "numeric_value": 60.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Investment view: HK listed copper names have rallied by almost  $60\\%$  in the past three months vs  $16\\%$  for the Hang Seng China Enterprise Index. We believe the strong 2Q25 results expectation among the copper companies and the higher copper price globally driven by potential US import tariff are priced in. Now th",
+      "evidence_span": {
+        "start": 2221,
+        "end": 2541
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.0333,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Investment view: HK listed copper names have rallied by almost  $60\\%$  in the past three months vs  $16\\%$  for the Hang Seng China Enterprise Index. We believe the strong 2Q25 results expectation am",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_de0d0eab",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "target price",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "at there is more certainty of the magnitude and timing of the US copper tariff, copper inventory that is being built-up in the US should start to normalise and impact short-term demand. Therefore, we are cautious about the short-term outlook of the Chinese copper sector. With unchanged target prices and earnings, we do",
+      "evidence_span": {
+        "start": 2541,
+        "end": 2861
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.125,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "earnings, we do",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7202,
+        "calibrated": 0.7114,
+        "final": 0.7114
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_6117b3ca",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "wngrade CMOC-H/A and CNM to Hold (from Buy), and maintain Hold ratings on MMG and JXC-H/A, and Buy ratings on Zijin-H/A.",
+      "evidence_span": {
+        "start": 2861,
+        "end": 2982
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "CNM to Hold (from Buy),",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7855,
+        "calibrated": 0.7741,
+        "final": 0.7741
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_803a5ef3",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Howard Lau*, CFA",
+      "evidence_span": {
+        "start": 2983,
+        "end": 3000
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_188737d4",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "The Hong Kong and Shanghai Banking Corporation Limited",
+      "evidence_span": {
+        "start": 3027,
+        "end": 3084
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Shanghai Banking Corporation Limited",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_c7ab2b05",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Fred Wong*",
+      "evidence_span": {
+        "start": 3086,
+        "end": 3097
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3452,
+        "calibrated": 0.3514,
+        "final": 0.3514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_bd766292",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Associate, China Materials Research",
+      "evidence_span": {
+        "start": 3098,
+        "end": 3134
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_21efd0db",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Yaya Huang*",
+      "evidence_span": {
+        "start": 3192,
+        "end": 3204
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3452,
+        "calibrated": 0.3514,
+        "final": 0.3514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_95184f7a",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "* Employed by a non-US affiliate of HSBC Securities (USA) Inc, and is not registered/ qualified pursuant to FINRA regulations",
+      "evidence_span": {
+        "start": 3227,
+        "end": 3353
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "REGULATORY",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "is not registered/ qualified pursuant to FINRA regulations",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.502,
+        "calibrated": 0.5019,
+        "final": 0.5019
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_027_e09b7238",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "HSBC in Extel Survey 2025",
+      "evidence_span": {
+        "start": 3354,
+        "end": 3380
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7491,
+        "final": 0.7491
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_ee7b55cb",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Thank you for your support",
+      "evidence_span": {
+        "start": 3381,
+        "end": 3408
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_029_44cf58a3",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "See results",
+      "evidence_span": {
+        "start": 3409,
+        "end": 3421
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-07-08T00:00:00+00:00",
+        "observation_time": 1751932800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3452,
+        "calibrated": 0.3514,
+        "final": 0.3514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Metals & Mining",
+      "evidence_span": {
+        "start": 43,
+        "end": 59
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "$\\diamond$  Build up of the US copper inventory should start to decline negatively impacting short-term demand",
+      "evidence_span": {
+        "start": 204,
+        "end": 317
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INVENTORY_CYCLE",
+        "best_score": 0.0625,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "$\\diamond$  Build up of the US copper inventory should start to decline negatively impacting short-term demand",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "e volume before tariffs commence.",
+      "evidence_span": {
+        "start": 1389,
+        "end": 1423
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "o the US will likely reverse, loosening the global ex-US S/D fundamentals. The US copper inventory, which is currently being built-up, should start to decline to normalised levels, which would negatively impact short-term demand. Before the tariff announcement, there were signs that SHFE and LME inventory had started b",
+      "evidence_span": {
+        "start": 1744,
+        "end": 2064
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INVENTORY_CYCLE",
+        "best_score": 0.1429,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "LME inventory had started b",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "uilding. Furthermore, the operation rate of downstream copper producers in China show M-o-M production decline, indicating lower demand due to seasonality.",
+      "evidence_span": {
+        "start": 2064,
+        "end": 2220
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1326,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "uilding. Furthermore, the operation rate of downstream copper producers in China show M-o-M production decline, indicating lower demand due to seasonality.",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "The Hongkong and Shanghai Banking Corporation Limited",
+      "evidence_span": {
+        "start": 3135,
+        "end": 3189
+      },
+      "section_path": "Turning point",
+      "section_heading": "Turning point",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Shanghai Banking Corporation Limited",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 6,
+      "EVIDENCE_ONLY_FACT": 9,
+      "RATING_RECOMMENDATION_FACT": 4,
+      "OBSERVED_METRIC_FACT": 1
+    },
+    "avg_fact_confidence": 0.6294,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 11,
+    "low_confidence_count": 9,
+    "observation_count": 6,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 9,
+    "fact_candidate_count": 350,
+    "shadow_scored_fact_count": 17,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 6,
+    "shadow_high_alignment_observation_count": 2,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 3,
+      "WHISPER_NUMBER": 2,
+      "INVENTORY_CYCLE": 2,
+      "NODE_TRANSITION": 1,
+      "INFLATION_EXPECTATION": 1,
+      "EARNINGS_EXPECTATION": 1,
+      "REGULATORY": 1,
+      "RATE_PATH": 1
+    },
+    "section_index_count": 3,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 17,
+      "pattern_counts": {
+        "email": 6,
+        "phone": 7,
+        "analyst_identity": 4
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Copper: Turning point",
+    "subtitle": "Disclosures & Disclaimer",
+    "source": "HSBC",
+    "source_full_name": "HSBC",
+    "publish_date_iso": "2025-07-08T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1751932800,
+    "analyst_names": [],
+    "analyst_emails": [
+      "howard.h.b.lau@hsbc.com.hk",
+      "fred.wong@hsbc.com.hk"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

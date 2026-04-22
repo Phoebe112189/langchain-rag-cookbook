@@ -1,0 +1,197 @@
+{
+  "timestamp": "2026-03-15T03:00:54",
+  "golden_set": "tests/router_golden_set.json",
+  "golden_set_hash": "d93f6086a660a2881391101869f71c03bb498fbfaefa3b282518a862fe1ddcd1",
+  "master_entities": "config/master_entities.json",
+  "master_entities_hash": "3f661a7f4acfb73997858d939a274e1300bf763f082f026a98c12a0de0ed389b",
+  "router_mode": "active",
+  "trace_enabled": true,
+  "trace_path": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/router_trace.jsonl",
+  "metrics": {
+    "total": 12,
+    "primary_correct": 12,
+    "primary_accuracy": 100.0,
+    "expected_entity_total": 8,
+    "expected_entity_hit": 8,
+    "entity_recall": 100.0,
+    "pass_primary": true,
+    "pass_entity_recall": true,
+    "per_category": {
+      "compare": {
+        "total": 2,
+        "correct": 2,
+        "accuracy": 100.0
+      },
+      "event": {
+        "total": 1,
+        "correct": 1,
+        "accuracy": 100.0
+      },
+      "macro": {
+        "total": 3,
+        "correct": 3,
+        "accuracy": 100.0
+      },
+      "single_stock": {
+        "total": 4,
+        "correct": 4,
+        "accuracy": 100.0
+      },
+      "vague": {
+        "total": 2,
+        "correct": 2,
+        "accuracy": 100.0
+      }
+    },
+    "details": [
+      {
+        "query": "AAPL 最新季报分析",
+        "expected_primary": "graph",
+        "actual_primary": "graph",
+        "confidence": 0.6228,
+        "expected_entities": [
+          "AAPL"
+        ],
+        "predicted_entities": [
+          "AAPL"
+        ],
+        "category": "single_stock",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "MSFT 和 NVDA 在 AI 资本开支上的差异",
+        "expected_primary": "hybrid",
+        "actual_primary": "hybrid",
+        "confidence": 0.7191,
+        "expected_entities": [
+          "MSFT",
+          "NVDA"
+        ],
+        "predicted_entities": [
+          "MSFT",
+          "NVDA"
+        ],
+        "category": "compare",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "科技股整体估值水平",
+        "expected_primary": "vector",
+        "actual_primary": "vector",
+        "confidence": 0.6671,
+        "expected_entities": [],
+        "predicted_entities": [],
+        "category": "vague",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "高盛下调评级",
+        "expected_primary": "fts5",
+        "actual_primary": "fts5",
+        "confidence": 0.5491,
+        "expected_entities": [],
+        "predicted_entities": [],
+        "category": "event",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "美联储加息对纳斯达克影响",
+        "expected_primary": "hybrid",
+        "actual_primary": "hybrid",
+        "confidence": 0.6138,
+        "expected_entities": [],
+        "predicted_entities": [],
+        "category": "macro",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "AAPL 2024Q3 营收是多少",
+        "expected_primary": "graph",
+        "actual_primary": "graph",
+        "confidence": 0.5752,
+        "expected_entities": [
+          "AAPL"
+        ],
+        "predicted_entities": [
+          "AAPL"
+        ],
+        "category": "single_stock",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "CoWoS 产能瓶颈对 2026 年的影响",
+        "expected_primary": "graph",
+        "actual_primary": "graph",
+        "confidence": 1.0,
+        "expected_entities": [],
+        "predicted_entities": [],
+        "category": "macro",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "META 最新广告业务增长驱动",
+        "expected_primary": "graph",
+        "actual_primary": "graph",
+        "confidence": 0.6228,
+        "expected_entities": [
+          "META"
+        ],
+        "predicted_entities": [
+          "META"
+        ],
+        "category": "single_stock",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "英伟达和 AMD 成本效益对比",
+        "expected_primary": "hybrid",
+        "actual_primary": "hybrid",
+        "confidence": 1.0,
+        "expected_entities": [
+          "NVDA",
+          "AMD"
+        ],
+        "predicted_entities": [
+          "AMD",
+          "NVDA"
+        ],
+        "category": "compare",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "最近有什么市场大事",
+        "expected_primary": "hybrid",
+        "actual_primary": "hybrid",
+        "confidence": 0.4611,
+        "expected_entities": [],
+        "predicted_entities": [],
+        "category": "vague",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "AMZN 云业务季度增速",
+        "expected_primary": "graph",
+        "actual_primary": "graph",
+        "confidence": 0.5752,
+        "expected_entities": [
+          "AMZN"
+        ],
+        "predicted_entities": [
+          "AMZN"
+        ],
+        "category": "single_stock",
+        "cascade_layer_hit": 0
+      },
+      {
+        "query": "半导体行业趋势与风险",
+        "expected_primary": "graph",
+        "actual_primary": "graph",
+        "confidence": 0.8322,
+        "expected_entities": [],
+        "predicted_entities": [],
+        "category": "macro",
+        "cascade_layer_hit": 0
+      }
+    ]
+  }
+}

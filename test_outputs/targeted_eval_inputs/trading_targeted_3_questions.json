@@ -1,0 +1,43 @@
+[
+  {
+    "id": 9,
+    "question": "2026年1月初的BofA Flow Show中，Bull & Bear指标处于什么水平？与3月底相比变化了多少？这对市场定位意味着什么？",
+    "question_en": "What was the BofA Bull & Bear indicator level in early January 2026, how did it change vs late March, and what does this imply for positioning?",
+    "semantic_intent": "compare",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show - Long Boom short Bubble 260108 + The Lame Buck 260327",
+    "context": "January 8, 2026 Flow Show: BofA Bull & Bear Indicator stays at 9.0 (very bullish). Global equity breadth: 98% of country indices above 200-day moving average. BofA Global Fund Manager Survey cash: Record low 3.3%. March 27, 2026 Flow Show: BofA Bull & Bear Indicator dropped sharply from 8.4 to 7.4 (lowest since July 2025). Contrarian sell signal ended. SPX -5% since December 17.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_compare_prompt",
+      "A-2_no_scope_penalty"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+    "question_en": "What's been happening in the market lately? How's trading desk sentiment?",
+    "semantic_intent": "vague",
+    "doc_type": "mixed",
+    "source_doc": "multiple sources",
+    "context": "NDX +70 bps (March 25), then futures down 55 bps (March 27). Market volumes -10% below YTD average. Dispersion elevated in Semis + Hardware. BofA Bull & Bear dropped from 8.4 to 7.4. Cash outflows $35bn, US equities outflow $23.6bn. 67% of S&P 500 stocks down >10% since late October. Trump Iran deadline pushed. Oil up sharply. Security software sector under broad pressure.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_fallback_hard_template",
+      "A-2_no_scope_penalty"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "对比1月和3月的Flow Show数据，BofA私人客户的资产配置发生了哪些变化？这反映了什么风险偏好转变？",
+    "question_en": "Comparing January and March Flow Show data, how did BofA Private Client allocations shift, and what risk appetite change does this reflect?",
+    "semantic_intent": "compare",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show 260108 + 260327",
+    "context": "January: $4.3tn AUM, 64.2% stocks, 17.6% bonds, 11% cash, Mag 7 at 17% of AUM, international 4%. Bull & Bear at 9.0. March: $4.2tn AUM (down $100bn), 63.4% stocks, 18.4% bonds, 10.9% cash. Bull & Bear dropped to 7.4. Global fund manager cash at record low 3.3% in January vs elevated outflows by March.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_compare_prompt"
+    ]
+  }
+]

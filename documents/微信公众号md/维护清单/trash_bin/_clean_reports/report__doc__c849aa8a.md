@@ -1,0 +1,139 @@
+# 删除报告：连续思维机器.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/连续思维机器.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__doc__c849aa8a.md
+
+## 统计
+- 原始行数: 566
+- 正则后行数: 481
+- 最终行数: 481
+- 正则删除行数(估算): 60
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 60
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkju3qu5trvOn8tLTMfWrCxzf9GnUhmbJra05iahm5GcicgVGOX6w8CIow/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkiaUuVOQIJfVmQl8vG3FMvickQicGtdcJAibjlvD2dytnRsRDv0BzyBPGGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkR5OMNoNxOEpic5EHap4bAI2FbgRichFUiceIyicsMW5AuLnxxia1ic6YRyVg/640?wx_fmt=png&from=appmsg)
+- ![CTM架构](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkMLibdjjD6a5r9K2WV6yiavbrbyziaujZzpMia7DhPiaNZZrHuGVrAN4RuTw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkkkbYxINexjLtujB5dbDwDGFyr4bOrQoagzhX3jqF0FBOazz8HMPyqQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkpozIY31Zs1sjP7PgbdHNEX02jp9ibkot9RibibsHp93ibmjZvDAp8Iw83Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkSWC4l0q6y3ZzELh1HZyP60sAFARAicoBNZ8BGItSdcITxBPo9VOPSwg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkdiaCibfDmvJerO63ksYnts0hHZPw93hALpNRzEiclIGhREKWY4jicL0XxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkuWWGEsrDjMeETqIQkehibCcXmCJSkXLxISJliaMvz5ZF43IBwEQwmhsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkToBAaBLXN1YBD4J2bdyoghKXxDgS0TN3QEYpea3ZdsuT4cgMrhNSwg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkiaqaliaxBxFuAGNaYCAVy0ughDp9ic6fXyErowVibCCic8deicUch9ibahDiaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkgZqPSd1nsk41o6BEVlL7dialHGHcyR3r4iaA0wqDxHCtITNAjP7fxFLg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkm0lp55j15CBe8NMIwBE4lkGRCWTEg9qCXntsu9jKLka7EbOg9a5lBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkbIdbvLGSkyR5frHpoqfd9GIWoiaKrdKepb184J24Uo8ZF3icZ6ywtsBQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkQ8IacoHAicZJeTLayp7hmSGQhw1MVNUuKXMy0u8sJQeBLTWFUyeEIdw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkzT80Ikaz0e8IwflmOPqoXoTuKEAiaysNEZCVULZkt2uG3Lzia155iaIhw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkcib4zkHqVl44mE77urb23XqToka9Ebaex79CWuIQ9eFxUeOvvTqibibkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkOBfstdKaspSht4o2K3MicXSa0XtkiaPQDHicpzT0n9Gs6ibocyaBZBl56Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkUyupf7Ytfpp4jWWNhHDydedNbNL94uVhtR10k5puiaQ9UFnZ34PCqPQ/640?wx_fmt=png&from=appmsg)
+- ![设定 0.5 确定性的阈值](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkZykSRJrAoOK9GialSQja88Mqu1msXicrFpfZ04xR1FuIjtQVkeU4PcQA/640?wx_fmt=png&from=appmsg)
+- ![设定 0.8 确定性的阈值](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUksbwuKV1QeVE78VBYoB57qNhfEvnZgl27ICTolLQibFMNxQNoTy2QvSA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkeTKp9u9wwicRqxHyzWCCJia5Xz4dicGFzXKNDpLwPx4iauxaicah7OLoang/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUk2jgwHrXY3NibQD7VtbcwlsnWjmu9cS4aA5LNKLHfqRdRPpBvaWt8USw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkQJZUBbozKXuGZliaSzK1beOd8pyHBlKwyOpM62DaZjzKWgVrDxbHNpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUko5WqJiceKGU0gerTicLn9opGbrGIDP0emHvoQH6PAfSthJ2OIZMVib7HQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkFY8PqPGC7h9xQGZ0YuDpm3QqlN6EhiaPnuCXcRKdgR0LkFxc3DJZLUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUk3oMKsMefAk2ebd5rW3Wd6ol2EYzic21xBJnMyGtzDCrnUWy3DXM36vg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkgqn56GGTdrKOoKBZU5jicSD6iccjVzuDbezCSy1MiahGjmQObEDxmT9nA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkuicjxfyPEj5BA40mv8Wozmvdiche2Eg5sEln3QtTib75QoeyOEoJDvlNw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkTZUSzUWkzputheWAfcqXzBdo6HWjLLiaT3Fhj27mBuylIHdFFibOHplA/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_svg/78EkX665csCepR3YlcxdjxfiaA4LGyqmCk57eBJCRHad4MskGubibbZQEmKW1U8kJQOTG9bhGWX0vw5xBWqicGK0DRdFfJK92fw/640?wx_fmt=svg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkmRrDKJMJ1bcbE9siaoic8lqJMhIkaZ3XquGfBFqUldYUVAxRw3y1yEhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkib2sXkn41bZN1wxq8QlsobIlhNibsJyfEEVnb1DAZh8a5NeZGFghIgwA/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUk9wqEym383ytvnGicdeLu4GAoRztfN12w4QbNMEGGFxxAsQscFZ78yaQ/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkC17qNIPYZibaCLiarmibLJkm0eKTSulrXQx0BwTYJJVw43UGXr4Lrh3rA/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkAPAxJpibSTkszvV98nDUJlGPg1xOBBlcwicsNiclPLujxicSA7AyoDlUPw/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkqmAw5ujoJd0kx2WIHjiaVk4xRapwSic2iaSmibbT57d3aibudiaoanHCIQ7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkktI6K80xiapqnDJUzsaIfr75uIQwaqV2Kwomiahc1AibVh7iaNibTVldUqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkOrtpl3asw7GPbiciaUhDGwAuB4OjhlLhQUJSxBapANmKibia3zjhj2onMQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkkl9RvgdlRzoAh66BI3c1GS1ibpgw8jGKmJNE5MMIY2giaGUcicVBd4ibEA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkdB2LC5JDVaHGR6fYRrlBaIVBPBiaraAOiafQSfp9nQricaeQ6Nq9R1o4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkefQdoKY94ibnVSNcIAmEaPseX7yG66X7TegeAOuH5I4alCUqAmujOKg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkiaC8dF4Mx2Q8RkKiaruuqibwa13a3FoIiau1v2z159nN3jVWGoGSbdPbyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkibib0s9OLBMJ8mL0MHRBrbmOwIau80micahzbxR81TCEySM1ItCDTBHjA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkFKU899A2XdC7cSwePLLicnhmw6flsWrjMibibicSjbf2IcCmKyLcuicIwyA/640?wx_fmt=png&from=appmsg)
+- ![跨数据的神经元相似性](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkJhfQJvOG6U6KP4bbFF3uj0XV5VcxmXxkjibZvibZzWa6Ob3PtdgzqKfQ/640?wx_fmt=png&from=appmsg)
+- ![跨神经元的神经元相似性](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkZmQ4MzPK0Tcn0tyuQJwvTWyuibdIxTYXUzOcJsKR0UeKSiaBaURKnrzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkxkun5gl6FLJUKXavzicsmpRW3XTeBk0Ydq5Ovlj7IUDjbcFwOQZNmlw/640?wx_fmt=png&from=appmsg)
+- ![最确定指数的直方图](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkRgAAKyR0ARhoC2GNTrYoeC4qa1PNBzKuenbfCOO6I1ULCHGdGHJ7yw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkNwesdg7CdMaaPIcVljXk9NSD5jcsHx6GHakicHkNria8X5NxnLQ4PWsA/640?wx_fmt=png&from=appmsg)
+- ![等待时间与与前一项的间隔](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkBT1Xc4r4P8PkAfiaxgDdAKumq4aF6O43EaRQMoylSvFCXeVtmYHsMPA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkJRcbDkYlYv9KLQ0tl7ydCCo92RzPEkiahcrhN0NsAmadZG93oeEzNLA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkaoF54jfQ90U2fs4yuYLurBzD686JylHLJcFIZ3ibjsc71BgHHl1zWFw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUk7ULAa7snk3wFcyyl95TMibfSAV1rFxFJt669HQDR02hibiceaw3RtoBDg/640?wx_fmt=png&from=appmsg)
+- ![MiniGrid四室CTM训练曲线](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkmu4I5kyYicjeZic9q4CHlAWb65LI2RiaQ1M3E0RYUYnPwTXJcLibCyHQ3Q/640?wx_fmt=png&from=appmsg)
+- ###   
+-       \[链接\]  
+-       \[链接\]  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkju3qu5trvOn8tLTMfWrCxzf9GnUhmbJra05iahm5GcicgVGOX6w8CIow/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkiaUuVOQIJfVmQl8vG3FMvickQicGtdcJAibjlvD2dytnRsRDv0BzyBPGGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkR5OMNoNxOEpic5EHap4bAI2FbgRichFUiceIyicsMW5AuLnxxia1ic6YRyVg/640?wx_fmt=png&from=appmsg)
+- ![CTM架构](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkMLibdjjD6a5r9K2WV6yiavbrbyziaujZzpMia7DhPiaNZZrHuGVrAN4RuTw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkkkbYxINexjLtujB5dbDwDGFyr4bOrQoagzhX3jqF0FBOazz8HMPyqQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkpozIY31Zs1sjP7PgbdHNEX02jp9ibkot9RibibsHp93ibmjZvDAp8Iw83Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkSWC4l0q6y3ZzELh1HZyP60sAFARAicoBNZ8BGItSdcITxBPo9VOPSwg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkdiaCibfDmvJerO63ksYnts0hHZPw93hALpNRzEiclIGhREKWY4jicL0XxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkuWWGEsrDjMeETqIQkehibCcXmCJSkXLxISJliaMvz5ZF43IBwEQwmhsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkToBAaBLXN1YBD4J2bdyoghKXxDgS0TN3QEYpea3ZdsuT4cgMrhNSwg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkiaqaliaxBxFuAGNaYCAVy0ughDp9ic6fXyErowVibCCic8deicUch9ibahDiaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkgZqPSd1nsk41o6BEVlL7dialHGHcyR3r4iaA0wqDxHCtITNAjP7fxFLg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkm0lp55j15CBe8NMIwBE4lkGRCWTEg9qCXntsu9jKLka7EbOg9a5lBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkbIdbvLGSkyR5frHpoqfd9GIWoiaKrdKepb184J24Uo8ZF3icZ6ywtsBQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkQ8IacoHAicZJeTLayp7hmSGQhw1MVNUuKXMy0u8sJQeBLTWFUyeEIdw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkzT80Ikaz0e8IwflmOPqoXoTuKEAiaysNEZCVULZkt2uG3Lzia155iaIhw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkcib4zkHqVl44mE77urb23XqToka9Ebaex79CWuIQ9eFxUeOvvTqibibkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkOBfstdKaspSht4o2K3MicXSa0XtkiaPQDHicpzT0n9Gs6ibocyaBZBl56Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkUyupf7Ytfpp4jWWNhHDydedNbNL94uVhtR10k5puiaQ9UFnZ34PCqPQ/640?wx_fmt=png&from=appmsg)
+- ![设定 0.5 确定性的阈值](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkZykSRJrAoOK9GialSQja88Mqu1msXicrFpfZ04xR1FuIjtQVkeU4PcQA/640?wx_fmt=png&from=appmsg)
+- ![设定 0.8 确定性的阈值](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUksbwuKV1QeVE78VBYoB57qNhfEvnZgl27ICTolLQibFMNxQNoTy2QvSA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkeTKp9u9wwicRqxHyzWCCJia5Xz4dicGFzXKNDpLwPx4iauxaicah7OLoang/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUk2jgwHrXY3NibQD7VtbcwlsnWjmu9cS4aA5LNKLHfqRdRPpBvaWt8USw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkQJZUBbozKXuGZliaSzK1beOd8pyHBlKwyOpM62DaZjzKWgVrDxbHNpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUko5WqJiceKGU0gerTicLn9opGbrGIDP0emHvoQH6PAfSthJ2OIZMVib7HQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkFY8PqPGC7h9xQGZ0YuDpm3QqlN6EhiaPnuCXcRKdgR0LkFxc3DJZLUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUk3oMKsMefAk2ebd5rW3Wd6ol2EYzic21xBJnMyGtzDCrnUWy3DXM36vg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkgqn56GGTdrKOoKBZU5jicSD6iccjVzuDbezCSy1MiahGjmQObEDxmT9nA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkuicjxfyPEj5BA40mv8Wozmvdiche2Eg5sEln3QtTib75QoeyOEoJDvlNw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkTZUSzUWkzputheWAfcqXzBdo6HWjLLiaT3Fhj27mBuylIHdFFibOHplA/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_svg/78EkX665csCepR3YlcxdjxfiaA4LGyqmCk57eBJCRHad4MskGubibbZQEmKW1U8kJQOTG9bhGWX0vw5xBWqicGK0DRdFfJK92fw/640?wx_fmt=svg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkmRrDKJMJ1bcbE9siaoic8lqJMhIkaZ3XquGfBFqUldYUVAxRw3y1yEhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkib2sXkn41bZN1wxq8QlsobIlhNibsJyfEEVnb1DAZh8a5NeZGFghIgwA/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUk9wqEym383ytvnGicdeLu4GAoRztfN12w4QbNMEGGFxxAsQscFZ78yaQ/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkC17qNIPYZibaCLiarmibLJkm0eKTSulrXQx0BwTYJJVw43UGXr4Lrh3rA/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkAPAxJpibSTkszvV98nDUJlGPg1xOBBlcwicsNiclPLujxicSA7AyoDlUPw/640?wx_fmt=png&from=appmsg)
+- ![训练期间的准确率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkqmAw5ujoJd0kx2WIHjiaVk4xRapwSic2iaSmibbT57d3aibudiaoanHCIQ7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkktI6K80xiapqnDJUzsaIfr75uIQwaqV2Kwomiahc1AibVh7iaNibTVldUqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkOrtpl3asw7GPbiciaUhDGwAuB4OjhlLhQUJSxBapANmKibia3zjhj2onMQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkkl9RvgdlRzoAh66BI3c1GS1ibpgw8jGKmJNE5MMIY2giaGUcicVBd4ibEA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkdB2LC5JDVaHGR6fYRrlBaIVBPBiaraAOiafQSfp9nQricaeQ6Nq9R1o4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkefQdoKY94ibnVSNcIAmEaPseX7yG66X7TegeAOuH5I4alCUqAmujOKg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkiaC8dF4Mx2Q8RkKiaruuqibwa13a3FoIiau1v2z159nN3jVWGoGSbdPbyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkibib0s9OLBMJ8mL0MHRBrbmOwIau80micahzbxR81TCEySM1ItCDTBHjA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkFKU899A2XdC7cSwePLLicnhmw6flsWrjMibibicSjbf2IcCmKyLcuicIwyA/640?wx_fmt=png&from=appmsg)
+- ![跨数据的神经元相似性](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkJhfQJvOG6U6KP4bbFF3uj0XV5VcxmXxkjibZvibZzWa6Ob3PtdgzqKfQ/640?wx_fmt=png&from=appmsg)
+- ![跨神经元的神经元相似性](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkZmQ4MzPK0Tcn0tyuQJwvTWyuibdIxTYXUzOcJsKR0UeKSiaBaURKnrzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkxkun5gl6FLJUKXavzicsmpRW3XTeBk0Ydq5Ovlj7IUDjbcFwOQZNmlw/640?wx_fmt=png&from=appmsg)
+- ![最确定指数的直方图](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkRgAAKyR0ARhoC2GNTrYoeC4qa1PNBzKuenbfCOO6I1ULCHGdGHJ7yw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkNwesdg7CdMaaPIcVljXk9NSD5jcsHx6GHakicHkNria8X5NxnLQ4PWsA/640?wx_fmt=png&from=appmsg)
+- ![等待时间与与前一项的间隔](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkBT1Xc4r4P8PkAfiaxgDdAKumq4aF6O43EaRQMoylSvFCXeVtmYHsMPA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkJRcbDkYlYv9KLQ0tl7ydCCo92RzPEkiahcrhN0NsAmadZG93oeEzNLA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkaoF54jfQ90U2fs4yuYLurBzD686JylHLJcFIZ3ibjsc71BgHHl1zWFw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUk7ULAa7snk3wFcyyl95TMibfSAV1rFxFJt669HQDR02hibiceaw3RtoBDg/640?wx_fmt=png&from=appmsg)
+- ![MiniGrid四室CTM训练曲线](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIZyEiax6Jic3ZpEH5vZjYYUkmu4I5kyYicjeZic9q4CHlAWb65LI2RiaQ1M3E0RYUYnPwTXJcLibCyHQ3Q/640?wx_fmt=png&from=appmsg)
+- ###   
+-       \[链接\]  
+-       \[链接\]  

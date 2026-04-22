@@ -1,0 +1,135 @@
+# 删除报告：对冲基金各策略的Q1回顾.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/对冲基金各策略的Q1回顾.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__Q1__40d2a2e0.md
+
+## 统计
+- 原始行数: 220
+- 正则后行数: 215
+- 最终行数: 215
+- 正则删除行数(估算): 58
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 58
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/uELNJttk9dUfOflYI6S23hxLob7aTNbQO2WCdMxvLj4bHHZ49yRtG5hjnITbHdibvnzFwPiathSnFcBLdD2kLl9g/0?wx_fmt=jpeg)
+- 原创 赤兔一哥 赤兔一哥 [海外对冲](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/uELNJttk9dUfOflYI6S23hxLob7aTNbQ1RRicmGD7FoGGSr9zYHpApGypmxfWmpBTFggqcGrFu129eun8KKXmUg/640?wx_fmt=jpeg)
+- **描述  
+- **FY 2022  
+- **Q1 2023  
+- 纳指100  
+- \-32.6%  
+- 20.7%  
+- \-18.6%  
+- S&P 500  
+- \-18.2%  
+- 7.4%  
+- \-12.1%  
+- 罗素2000  
+- \-20.5%  
+- 2.7%  
+- \-18.4%  
+- HY ETF  
+- \-12.2%  
+- 4.2%  
+- \-8.5%  
+- IG ETF  
+- \-17.9%  
+- 4.6%  
+- \-14.1%  
+- 29.8%  
+- \-7.4%  
+- 20.2%  
+- 21.5%  
+- \-9.7%  
+- 9.7%  
+- CTA 
+- 19.3%  
+- \-5.1%  
+- 13.2%  
+- 2年IPO  
+- \-57.5%  
+- 18.4%  
+- \-49.7%  
+- 大宗  
+- 24.5%  
+- \-4.9%  
+- 18.3%  
+- **回顾**  
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- \---------------------------------------  
+- *     
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/uELNJttk9dUfOflYI6S23hxLob7aTNbQO2WCdMxvLj4bHHZ49yRtG5hjnITbHdibvnzFwPiathSnFcBLdD2kLl9g/0?wx_fmt=jpeg)
+- 原创 赤兔一哥 赤兔一哥 [海外对冲](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/uELNJttk9dUfOflYI6S23hxLob7aTNbQ1RRicmGD7FoGGSr9zYHpApGypmxfWmpBTFggqcGrFu129eun8KKXmUg/640?wx_fmt=jpeg)
+- **描述  
+- **FY 2022  
+- **Q1 2023  
+- 纳指100  
+- \-32.6%  
+- 20.7%  
+- \-18.6%  
+- S&P 500  
+- \-18.2%  
+- 7.4%  
+- \-12.1%  
+- 罗素2000  
+- \-20.5%  
+- 2.7%  
+- \-18.4%  
+- HY ETF  
+- \-12.2%  
+- 4.2%  
+- \-8.5%  
+- IG ETF  
+- \-17.9%  
+- 4.6%  
+- \-14.1%  
+- 29.8%  
+- \-7.4%  
+- 20.2%  
+- 21.5%  
+- \-9.7%  
+- 9.7%  
+- CTA 
+- 19.3%  
+- \-5.1%  
+- 13.2%  
+- 2年IPO  
+- \-57.5%  
+- 18.4%  
+- \-49.7%  
+- 大宗  
+- 24.5%  
+- \-4.9%  
+- 18.3%  
+- **回顾**  
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- *     
+- \---------------------------------------  
+- *     

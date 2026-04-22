@@ -1,0 +1,104 @@
+{
+  "company_focus": "Goldman Sachs",
+  "entities": [
+    {"name": "Goldman Sachs", "type": "Company"},
+    {"name": "AI Infrastructure", "type": "Sector"},
+    {"name": "NVIDIA (NVDA)", "type": "Company"},
+    {"name": "Google (GOOGL)", "type": "Company"},
+    {"name": "Broadcom (AVGO)", "type": "Company"},
+    {"name": "Micron (MU)", "type": "Company"},
+    {"name": "Tesla (TSLA)", "type": "Company"},
+    {"name": "Humanoid Robots", "type": "Sector"},
+    {"name": "Autonomous Driving", "type": "Sector"},
+    {"name": "Nuclear Power", "type": "Sector"},
+    {"name": "GE Vernova (GEV)", "type": "Company"},
+    {"name": "China Robot Supply Chain", "type": "Macro"},
+    {"name": "Robotaxi", "type": "Sector"}
+  ],
+  "relations": [
+    {
+      "source": "Goldman Sachs",
+      "target": "AI Infrastructure",
+      "type": "THEME_WATCH",
+      "properties": {
+        "year": "2026",
+        "value": "New Phase",
+        "numeric_value": null,
+        "unit": null,
+        "logic": "The AI infrastructure field is entering a new phase where winners beyond the core chipmakers (like Google) are emerging.",
+        "weight": 1.0,
+        "is_forecast": false
+      }
+    },
+    {
+      "source": "AI Infrastructure",
+      "target": "GE Vernova (GEV)",
+      "type": "BENEFICIARY",
+      "properties": {
+        "year": "2026",
+        "value": "Gas Turbine Growth",
+        "numeric_value": null,
+        "unit": null,
+        "logic": "As utilities stall, gas turbine suppliers like GEV continue to benefit from the 'power competition' in AI buildouts.",
+        "weight": 0.9,
+        "is_forecast": false
+      }
+    },
+    {
+      "source": "Tesla (TSLA)",
+      "target": "Humanoid Robots",
+      "type": "PROFIT_POTENTIAL",
+      "properties": {
+        "year": "2026",
+        "value": "Industrial Profit Impact",
+        "numeric_value": null,
+        "unit": null,
+        "logic": "Humanoid robot development has the potential to drive profit growth for industrial tech companies like Tesla.",
+        "weight": 0.8,
+        "is_forecast": true
+      }
+    },
+    {
+      "source": "China Robot Supply Chain",
+      "target": "Humanoid Robots",
+      "type": "SUPPLY_PREPARATION",
+      "properties": {
+        "year": "2026",
+        "value": "Optimistic Capacity",
+        "numeric_value": null,
+        "unit": null,
+        "logic": "China's humanoid robot supply chain is preparing capacity optimistically in anticipation of actual orders.",
+        "weight": 0.9,
+        "is_forecast": false
+      }
+    },
+    {
+      "source": "Autonomous Driving",
+      "target": "China",
+      "type": "MARKET_LEADERSHIP",
+      "properties": {
+        "year": "2035-E",
+        "value": "$47bn Robotaxi Market",
+        "numeric_value": 47000000000.0,
+        "unit": "USD",
+        "logic": "China is leading in autonomous vehicles, with the robotaxi market expected to reach $47bn by 2035.",
+        "weight": 0.8,
+        "is_forecast": true
+      }
+    },
+    {
+      "source": "Goldman Sachs",
+      "target": "Nuclear Power",
+      "type": "THEME_WATCH",
+      "properties": {
+        "year": "2026",
+        "value": "AI Power Source",
+        "numeric_value": null,
+        "unit": null,
+        "logic": "Nuclear power is identified as a significant theme for 2026, especially in the context of AI energy needs.",
+        "weight": 0.7,
+        "is_forecast": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+# 删除报告：神经音频编解码器_如何将音频导入_LLM.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/神经音频编解码器_如何将音频导入_LLM.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__LLM__c744c697.md
+
+## 统计
+- 原始行数: 562
+- 正则后行数: 500
+- 最终行数: 500
+- 正则删除行数(估算): 75
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 75
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJtiaVjT99bicKgbAj2tBr9K3x8kNEvibyx2WkMQ4eEjyOtv8mGnQkJJ8xw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ7dNrWO93YwdyEzQeRr8ibtW3zgr3MR34QN9zfpT5bvlPia6eibmRZY0mQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJwmicBbJiayatPTb5tSn6Vqv1MTsQdpLo7dGlEvBqrl1CibPIPygHaYdpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJuGOZXkr6fabPZLiceHoSqce8oN9E3DahqC8rgKibIicicV8jRh0LyTvmUw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJhvsWT8CRT7NKPeibCufJpZU3b6tKMh0v7c6jDVic3x2hSYM1vc8v4D1g/640?wx_fmt=png&from=appmsg)![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJCQD0zGpYBRJycibkhraRRczAQs6jAPmaIpnwKtw9s6XprMe1sZ8SwUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJRk1Q2U8l7XTJU9vAw9zrTibZf7I9ibPa3O2qZn0G3qkrL0A3LlL8zvxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJrzicQ589YpENFQYUGCVuY2oR7qzELYELLzy7tr2IRU0mEK1FOwJnMzA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJSSuTATJuehfRk3Ju2EVqFicLmP1r7Afv3TOiamV34xY2TlO0tazgkvyw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJtDFV6et67Ow8EdnodkiaUlXGfpiaG6tdkiaJzdvcnqyeVpspdnBvPEXow/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ9lXxTwnBzEJn9t037e8WQmvliau3TGYA4OfqhtT9f6RObm6GMEZib0LQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJGlWtrzpWoO7TByg3U1NJjjIibzjYTRsLKTtHIVAmxMBabibibGEn3NDyA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJoKqKau2icIEV2eLty0YKohicH02AKiaWIGSEqgUhl7Aj2icicqGOQUCuFUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ3rQMkCqwRVFuo4eb5WoM8TKE183gsaia2CuiayIlVESicSDA9mx04oepg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ0K7eyh7PFOUZ3rxDOLagGFu556vmbgpHcOeHCuPyTn9gjgXria1MDvw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ4cJup7x0hF06UaKGMpExQMMEa2RaoAxdVuWKYTiaf78diclwwlMAokVA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJfPHVcECic5Yb4TrQibyoftIU6uYP1I25z559PD8JqZVX35EtMOQILhcg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJhWz51Z0SZqv05HyNWgJL8KgLicjHaf5oheEw6WlMOOlhxqKfib6cjt3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJFtgW2WHlp1nAYQEhteoweSvPf1U4grwRTIiahUV53HzrIwko69Fe4gA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJib95cJs64Qiaj51v89PqsdCFaATJXMLUBC5HTDaia6LSaH1GWRdTLictkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJEBKwH24icjC8wJqevZksMU4rcicC5WjJf4UH6ebMdNqp1dfqicrJfJT9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJZibfJhdYx4ZXuOJq1A0X5nJRag4W7SCwEEqzLlEYV47X87hPqACGlZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJzibccF46z1ib99oemz9on6qMnT7dpoYLSWYaAyQwmB0ibv4STkUibt41vw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJm7onic2sCqMiaxibuScGKo78gKIbphicCaoWJPctkz7WO9JXUFY5rhK5cQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJpicyNWfLJLCCXTt56GCdNcLNvaLx5OZ1DibfaJ7bAUVOChsysc3E17cw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ0laSkMf57iaph8qY4815Rp7VkMAeJyyicASXBY84oU4MmWPo9aZSe2MQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJoupEbFOpF5RoWXe6rahRrMZ6BfibQjnmZRw7icPZOJFYn9Szicpz0pAlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ9QkkQIfN6AjqB0hjLfa2qObnla2GvnQywW7agVEwlNjgguOsks1EHQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJx507XNVhm2xiasaRtmt8yPZhK6dPr8IElBqRt7b3j62YIIBwicVlTlSw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJVlibC2F5iby7ZfX8kVGeKBVTXt6APL0CN3fmaj3iaDuEGGRRQ3qsrh5aQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJN6bCbCicYP2qSvp5IjGDIgDU424wfXGtfgL0AE1WgeC1oDia0djUjjlw/640?wx_fmt=png&from=appmsg)
+- > _当草枯萎  
+- > ，玉米地里仍长满青草；_  
+- > 疾病在毛皮中忧虑  
+- > ，在石头中忧虑，  
+- > 在图兰的西斯克  
+- > 里头前，保罗·吐温。  
+- > 他从中_看到了锌。_  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJN6bCbCicYP2qSvp5IjGDIgDU424wfXGtfgL0AE1WgeC1oDia0djUjjlw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJYsfy3xib5mHpibcg9jYV8NJ9L4Bjm5JjBqIMq3RR5srgiat4Uuz2IXY2w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJjua5ytmCfvPOc612IZvF83T3ZtrKQ0GyiczPYGvdjIkgph5qztibHhXA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJmNkibt2XQGZgFdibKCJK39qojrctNgdWVgOr2V7Lybvs4ibcyKfwkzleQ/640?wx_fmt=png&from=appmsg)
+- > _当草枯萎  
+- > ，玉米地依然长满青草；_  
+- > 那人再也听不到任何呻吟。她  
+- > 低垂的死亡和心，  
+- > 她来到了_树林_。  
+- > 最令人厌烦的，是一片秋天，  
+- > 所有的一切。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJmBia1vm6k4dwFrO3wYxCcf3U4zacP1xdKoh3ibHKRfNQV4uU4y5cibicKw/640?wx_fmt=png&from=appmsg)
+- > _当草消失  
+- > 而玉米地仍长满草时；_  
+- > 希望胜利了，而她  
+- > 只是 Tatan 的一个夜晚，  
+- > 在 doe ock-ohm？  
+- > 是谁？  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ8Yp9vRWFT5SlnMdMKBPerHdFYn4azzhqDPVuQ4dHticLcTDjZQgFF8w/640?wx_fmt=png&from=appmsg)
+- > 《创世纪》（The Founday）第六章，作者：R. Auclair。  
+- > 这是Librivox的录音。所有Librivox录音均属于公共领域。如需了解更多信息或志愿服务，请访问librivox.org。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJj8ltks9FUsicJQpLo3J66BxwHQXC8svOI2XoamsFYdczOORpAjTmASw/640?wx_fmt=png&from=appmsg)
+- > _当草枯萎  
+- > ，玉米仍长满草；_  
+- > 当我们可以说  
+- > ，在仙女有趣的妻子  
+- > 躺在那里，走了，  
+- > 拯救了玫瑰色的生命之光  
+- > 杰伊·迪恩，古老的软弱  
+- > 和软弱，灰色的野兽未能召唤  
+- > 
+- > 
+- > 
+- > \[不同的声音\]  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJlIVanYPs6HWjqlY98jnWUkNd6qy2icvcWNz8RKv2VojRMxR4EJgBk8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ53ib8icJSpv1lhibgzOE1kUBlwy09DyUXVJzgntjgiaV5Y0JicuL46kWqrg/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJtiaVjT99bicKgbAj2tBr9K3x8kNEvibyx2WkMQ4eEjyOtv8mGnQkJJ8xw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ7dNrWO93YwdyEzQeRr8ibtW3zgr3MR34QN9zfpT5bvlPia6eibmRZY0mQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJwmicBbJiayatPTb5tSn6Vqv1MTsQdpLo7dGlEvBqrl1CibPIPygHaYdpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJuGOZXkr6fabPZLiceHoSqce8oN9E3DahqC8rgKibIicicV8jRh0LyTvmUw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJhvsWT8CRT7NKPeibCufJpZU3b6tKMh0v7c6jDVic3x2hSYM1vc8v4D1g/640?wx_fmt=png&from=appmsg)![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJCQD0zGpYBRJycibkhraRRczAQs6jAPmaIpnwKtw9s6XprMe1sZ8SwUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJRk1Q2U8l7XTJU9vAw9zrTibZf7I9ibPa3O2qZn0G3qkrL0A3LlL8zvxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJrzicQ589YpENFQYUGCVuY2oR7qzELYELLzy7tr2IRU0mEK1FOwJnMzA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJSSuTATJuehfRk3Ju2EVqFicLmP1r7Afv3TOiamV34xY2TlO0tazgkvyw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJtDFV6et67Ow8EdnodkiaUlXGfpiaG6tdkiaJzdvcnqyeVpspdnBvPEXow/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ9lXxTwnBzEJn9t037e8WQmvliau3TGYA4OfqhtT9f6RObm6GMEZib0LQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJGlWtrzpWoO7TByg3U1NJjjIibzjYTRsLKTtHIVAmxMBabibibGEn3NDyA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJoKqKau2icIEV2eLty0YKohicH02AKiaWIGSEqgUhl7Aj2icicqGOQUCuFUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ3rQMkCqwRVFuo4eb5WoM8TKE183gsaia2CuiayIlVESicSDA9mx04oepg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ0K7eyh7PFOUZ3rxDOLagGFu556vmbgpHcOeHCuPyTn9gjgXria1MDvw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ4cJup7x0hF06UaKGMpExQMMEa2RaoAxdVuWKYTiaf78diclwwlMAokVA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJfPHVcECic5Yb4TrQibyoftIU6uYP1I25z559PD8JqZVX35EtMOQILhcg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJhWz51Z0SZqv05HyNWgJL8KgLicjHaf5oheEw6WlMOOlhxqKfib6cjt3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJFtgW2WHlp1nAYQEhteoweSvPf1U4grwRTIiahUV53HzrIwko69Fe4gA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJib95cJs64Qiaj51v89PqsdCFaATJXMLUBC5HTDaia6LSaH1GWRdTLictkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJEBKwH24icjC8wJqevZksMU4rcicC5WjJf4UH6ebMdNqp1dfqicrJfJT9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJZibfJhdYx4ZXuOJq1A0X5nJRag4W7SCwEEqzLlEYV47X87hPqACGlZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJzibccF46z1ib99oemz9on6qMnT7dpoYLSWYaAyQwmB0ibv4STkUibt41vw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJm7onic2sCqMiaxibuScGKo78gKIbphicCaoWJPctkz7WO9JXUFY5rhK5cQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJpicyNWfLJLCCXTt56GCdNcLNvaLx5OZ1DibfaJ7bAUVOChsysc3E17cw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ0laSkMf57iaph8qY4815Rp7VkMAeJyyicASXBY84oU4MmWPo9aZSe2MQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJoupEbFOpF5RoWXe6rahRrMZ6BfibQjnmZRw7icPZOJFYn9Szicpz0pAlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ9QkkQIfN6AjqB0hjLfa2qObnla2GvnQywW7agVEwlNjgguOsks1EHQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJx507XNVhm2xiasaRtmt8yPZhK6dPr8IElBqRt7b3j62YIIBwicVlTlSw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJVlibC2F5iby7ZfX8kVGeKBVTXt6APL0CN3fmaj3iaDuEGGRRQ3qsrh5aQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJN6bCbCicYP2qSvp5IjGDIgDU424wfXGtfgL0AE1WgeC1oDia0djUjjlw/640?wx_fmt=png&from=appmsg)
+- > _当草枯萎  
+- > ，玉米地里仍长满青草；_  
+- > 疾病在毛皮中忧虑  
+- > ，在石头中忧虑，  
+- > 在图兰的西斯克  
+- > 里头前，保罗·吐温。  
+- > 他从中_看到了锌。_  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJN6bCbCicYP2qSvp5IjGDIgDU424wfXGtfgL0AE1WgeC1oDia0djUjjlw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJYsfy3xib5mHpibcg9jYV8NJ9L4Bjm5JjBqIMq3RR5srgiat4Uuz2IXY2w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJjua5ytmCfvPOc612IZvF83T3ZtrKQ0GyiczPYGvdjIkgph5qztibHhXA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJmNkibt2XQGZgFdibKCJK39qojrctNgdWVgOr2V7Lybvs4ibcyKfwkzleQ/640?wx_fmt=png&from=appmsg)
+- > _当草枯萎  
+- > ，玉米地依然长满青草；_  
+- > 那人再也听不到任何呻吟。她  
+- > 低垂的死亡和心，  
+- > 她来到了_树林_。  
+- > 最令人厌烦的，是一片秋天，  
+- > 所有的一切。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJmBia1vm6k4dwFrO3wYxCcf3U4zacP1xdKoh3ibHKRfNQV4uU4y5cibicKw/640?wx_fmt=png&from=appmsg)
+- > _当草消失  
+- > 而玉米地仍长满草时；_  
+- > 希望胜利了，而她  
+- > 只是 Tatan 的一个夜晚，  
+- > 在 doe ock-ohm？  
+- > 是谁？  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ8Yp9vRWFT5SlnMdMKBPerHdFYn4azzhqDPVuQ4dHticLcTDjZQgFF8w/640?wx_fmt=png&from=appmsg)
+- > 《创世纪》（The Founday）第六章，作者：R. Auclair。  
+- > 这是Librivox的录音。所有Librivox录音均属于公共领域。如需了解更多信息或志愿服务，请访问librivox.org。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJj8ltks9FUsicJQpLo3J66BxwHQXC8svOI2XoamsFYdczOORpAjTmASw/640?wx_fmt=png&from=appmsg)
+- > _当草枯萎  
+- > ，玉米仍长满草；_  
+- > 当我们可以说  
+- > ，在仙女有趣的妻子  
+- > 躺在那里，走了，  
+- > 拯救了玫瑰色的生命之光  
+- > 杰伊·迪恩，古老的软弱  
+- > 和软弱，灰色的野兽未能召唤  
+- > 
+- > 
+- > 
+- > \[不同的声音\]  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJlIVanYPs6HWjqlY98jnWUkNd6qy2icvcWNz8RKv2VojRMxR4EJgBk8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIVX7azlSooqh7cCLl5hpAJ53ib8icJSpv1lhibgzOE1kUBlwy09DyUXVJzgntjgiaV5Y0JicuL46kWqrg/640?wx_fmt=png&from=appmsg)

@@ -1,0 +1,71 @@
+{
+    "company_focus": "Global Server Market",
+    "entities": [
+        {
+            "name": "AI Server Shipment",
+            "type": "Metric"
+        },
+        {
+            "name": "ASIC AI Chips",
+            "type": "Metric"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "AMD",
+            "type": "Company"
+        },
+        {
+            "name": "Cloud Capex",
+            "type": "Metric"
+        },
+        {
+            "name": "Full Rack AI Servers",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Full Rack AI Servers",
+            "target": "Goldman Sachs",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2026-E",
+                "value": "55k racks",
+                "logic": "Includes expanded platforms like AMD Helios alongside NVIDIA Blackwell."
+            }
+        },
+        {
+            "source": "ASIC AI Chips",
+            "target": "AI Chip Mix",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2027-E",
+                "value": "50%",
+                "logic": "Accelerating ASIC adoption in both US and Chinese suppliers."
+            }
+        },
+        {
+            "source": "Cloud Capex",
+            "target": "US CSPs",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2025-E",
+                "value": "+78% YoY",
+                "logic": "Aggregated budget growth from Microsoft, Amazon, Meta, Alphabet, and Oracle."
+            }
+        },
+        {
+            "source": "AI Server Revenue",
+            "target": "Goldman Sachs",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2027-E",
+                "value": "US$764bn",
+                "logic": "Total Global Server TAM including General and AI segments."
+            }
+        }
+    ]
+}

@@ -1,0 +1,135 @@
+# 删除报告：我如何使用_o3_找到_Linux_内核_SMB_实现中的远程零日漏洞_CVE_2025_37899.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/我如何使用_o3_找到_Linux_内核_SMB_实现中的远程零日漏洞_CVE_2025_37899.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__o3___Linux___SMB___CVE_2025_37899__b1a4c334.md
+
+## 统计
+- 原始行数: 154
+- 正则后行数: 145
+- 最终行数: 145
+- 正则删除行数(估算): 58
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 58
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONaVcQEoJ5fckodB8sjE5FZJqTRy6HKxXgaGSDbP2ReIkWq8sgP4Wcwg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONjibgDsbUSQNyFc2qegN4uVsxydfGzDpXhWNRy69cfa5PLvFAqRkzntQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONxxfbZPnpfEHaKcgAforWNfnTKDMq5oZ2bajYLHIBGC0sF15h7lgWOg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONSVm9nHgw7Nh4mHWekAbHQb6d45hpC5PNpNR9z1mUibicvR3jrCaWn0hA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONGHHjXo452EiclbwCOiaLIjyMwNFrZDe89iboLgc3zYAGoXU8fntCia92Rg/640?wx_fmt=png&from=appmsg)
+- 简短描述  
+- \==================  
+- 当一个 ksmbd 工作线程仍在执行使用  
+- sess->user 的请求时，处理同一  
+- 会话的 SMB2 LOGOFF 的另一个线程会释放该结构。 没有同步保护指针，  
+- 因此第一个线程取消引用已释放的内存 - 这是一个典型的  
+- 使用后释放行为，会导致内核内存损坏和  
+- 在内核上下文中执行任意代码。  
+- 受影响的代码路径  
+- \------------------   
+- 1\. 第二个传输绑定到现有会话    
+-     （SMB 3.0 或更高版本，“conn->binding == true”）。  
+- 2\. 工作线程 A（在连接 C2 上运行）接收任何正常请求  
+-     （例如 WRITE）。     
+-        • “smb2\_check\_user\_session()”将指向已经存在的“struct ksmbd\_session”的指针存储  
+-          在“work->sess”中并  
+-          增加会话引用计数，\*\*但它不会  
+-          对“sess->user”进行任何引用。\*\*     
+-        • 在整个请求处理过程中保留指向“sess”的指针  
+-          ；每个需要身份验证数据的帮助程序  
+-          都直接访问 \`sess->user\`。  
+- 3\. 在 Worker-A 完成之前，Worker-B（在第一个连接  
+-     C1 上运行）为同一会话处理 SMB2 LOGOFF 并执行  
+-     \`smb2\_session\_logoff()\`（smb2pdu.c）。  
+- smb2\_session\_logoff() 的相关部分  
+- \--------------------------------------   
+- \`\`\`c   
+-     ...   
+-     if (sess->user) {   
+-         ksmbd\_free\_user(sess->user); /\* (1) 释放内存 \*/   
+-         sess->user = NULL; /\* (2) 清除字段 \*/   
+-     }   
+-     ...   
+- \`\`\`   
+- \`ksmbd\_free\_user()\` 最终以简单的 \`kfree(user)\` 结束。  
+- 4\. Worker-B \*\*不等待仍在  
+-     使用会话的其他连接\*\*；它只等待在 \*其自己的\*  
+-     连接上运行的请求（\`ksmbd\_conn\_wait\_idle(conn)\`）。  
+- 5\. Worker-A 继续执行（例如在 \`smb2\_open()\`、  
+-    \`smb2\_write()\` 等内部）并取消引用 \`sess->user\`：  
+- \`\`\`c   
+- /\* examples (many of them) \*/   
+- if (user\_guest(sess->user)) ← 释放后取消引用  
+- ksmbd\_compare\_user(sess->user, …)   
+- sess->user->uid   
+- \`\`\`  
+- 因为内存在步骤 (1) 中已经 \`kfree()\`，所以访问的是已  
+- 释放的内存。根据确切时间，它要么是：  
+- • 释放后使用（指针仍然指向现在重用的 slab 对象），  
+-   从而实现受控的内核内存覆盖，要么是    
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONX63Rp7eEFOtfOrH2hvZibnjEDqb8LagJey6jBS0K60fRdk9oQR591Ww/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONaVcQEoJ5fckodB8sjE5FZJqTRy6HKxXgaGSDbP2ReIkWq8sgP4Wcwg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONjibgDsbUSQNyFc2qegN4uVsxydfGzDpXhWNRy69cfa5PLvFAqRkzntQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONxxfbZPnpfEHaKcgAforWNfnTKDMq5oZ2bajYLHIBGC0sF15h7lgWOg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONSVm9nHgw7Nh4mHWekAbHQb6d45hpC5PNpNR9z1mUibicvR3jrCaWn0hA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONGHHjXo452EiclbwCOiaLIjyMwNFrZDe89iboLgc3zYAGoXU8fntCia92Rg/640?wx_fmt=png&from=appmsg)
+- 简短描述  
+- \==================  
+- 当一个 ksmbd 工作线程仍在执行使用  
+- sess->user 的请求时，处理同一  
+- 会话的 SMB2 LOGOFF 的另一个线程会释放该结构。 没有同步保护指针，  
+- 因此第一个线程取消引用已释放的内存 - 这是一个典型的  
+- 使用后释放行为，会导致内核内存损坏和  
+- 在内核上下文中执行任意代码。  
+- 受影响的代码路径  
+- \------------------   
+- 1\. 第二个传输绑定到现有会话    
+-     （SMB 3.0 或更高版本，“conn->binding == true”）。  
+- 2\. 工作线程 A（在连接 C2 上运行）接收任何正常请求  
+-     （例如 WRITE）。     
+-        • “smb2\_check\_user\_session()”将指向已经存在的“struct ksmbd\_session”的指针存储  
+-          在“work->sess”中并  
+-          增加会话引用计数，\*\*但它不会  
+-          对“sess->user”进行任何引用。\*\*     
+-        • 在整个请求处理过程中保留指向“sess”的指针  
+-          ；每个需要身份验证数据的帮助程序  
+-          都直接访问 \`sess->user\`。  
+- 3\. 在 Worker-A 完成之前，Worker-B（在第一个连接  
+-     C1 上运行）为同一会话处理 SMB2 LOGOFF 并执行  
+-     \`smb2\_session\_logoff()\`（smb2pdu.c）。  
+- smb2\_session\_logoff() 的相关部分  
+- \--------------------------------------   
+- \`\`\`c   
+-     ...   
+-     if (sess->user) {   
+-         ksmbd\_free\_user(sess->user); /\* (1) 释放内存 \*/   
+-         sess->user = NULL; /\* (2) 清除字段 \*/   
+-     }   
+-     ...   
+- \`\`\`   
+- \`ksmbd\_free\_user()\` 最终以简单的 \`kfree(user)\` 结束。  
+- 4\. Worker-B \*\*不等待仍在  
+-     使用会话的其他连接\*\*；它只等待在 \*其自己的\*  
+-     连接上运行的请求（\`ksmbd\_conn\_wait\_idle(conn)\`）。  
+- 5\. Worker-A 继续执行（例如在 \`smb2\_open()\`、  
+-    \`smb2\_write()\` 等内部）并取消引用 \`sess->user\`：  
+- \`\`\`c   
+- /\* examples (many of them) \*/   
+- if (user\_guest(sess->user)) ← 释放后取消引用  
+- ksmbd\_compare\_user(sess->user, …)   
+- sess->user->uid   
+- \`\`\`  
+- 因为内存在步骤 (1) 中已经 \`kfree()\`，所以访问的是已  
+- 释放的内存。根据确切时间，它要么是：  
+- • 释放后使用（指针仍然指向现在重用的 slab 对象），  
+-   从而实现受控的内核内存覆盖，要么是    
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKBFLzoGLReWVJFLeGS0dONX63Rp7eEFOtfOrH2hvZibnjEDqb8LagJey6jBS0K60fRdk9oQR591Ww/640?wx_fmt=png&from=appmsg)

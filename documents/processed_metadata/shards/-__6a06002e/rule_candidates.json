@@ -1,0 +1,113 @@
+{
+  "status": "ok",
+  "doc_id": "16d1772f7092",
+  "content_hash": "16d1772f70923454b4f23182455153965c4a7480a464d826e2b17de15e826994",
+  "source_folder": "documents/研报/中国互联网行业-闪购行业专家电话会议纪要",
+  "source_files": {
+    "md": "documents/研报/中国互联网行业-闪购行业专家电话会议纪要/中国互联网行业-闪购行业专家电话会议纪要.md",
+    "content_list": "documents/研报/中国互联网行业-闪购行业专家电话会议纪要/中国互联网行业-闪购行业专家电话会议纪要+内容列表.json",
+    "layout": "documents/研报/中国互联网行业-闪购行业专家电话会议纪要/中国互联网行业-闪购行业专家电话会议纪要+布局.json",
+    "model": "documents/研报/中国互联网行业-闪购行业专家电话会议纪要/b01fc5a4-5633-46af-9815-63005f1febff_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "中国互联网行业",
+  "subtitle": null,
+  "language": "zh",
+  "publish_date_raw": "2025年8月29日",
+  "publish_date_iso": "2025-08-29T00:00:00+08:00",
+  "publish_timezone": "CST",
+  "observation_time": 1756396800,
+  "ingest_time": 1771155700,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 89,
+      "list": 4,
+      "header": 69,
+      "footer": 5,
+      "image": 3,
+      "page_number": 8,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 3,
+    "text_count": 89,
+    "list_count": 4
+  },
+  "tickers": [
+    "APP",
+    "JPM"
+  ],
+  "primary_ticker": "APP",
+  "causal_signals": [
+    "tco",
+    "优于"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

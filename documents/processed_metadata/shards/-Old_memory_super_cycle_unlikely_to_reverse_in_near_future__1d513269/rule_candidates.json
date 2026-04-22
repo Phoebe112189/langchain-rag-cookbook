@@ -1,0 +1,117 @@
+{
+  "status": "ok",
+  "doc_id": "fe188fab8930",
+  "content_hash": "fe188fab89303e4658e641146070d571d4a015c4f2540b96be2c73586c3e398b",
+  "source_folder": "documents/研报/旧存储超级周期短期内料难逆转-Old memory super cycle unlikely to reverse in near future",
+  "source_files": {
+    "md": "documents/研报/旧存储超级周期短期内料难逆转-Old memory super cycle unlikely to reverse in near future/旧存储超级周期短期内料难逆转-Old memory super cycle unlikely to reverse in near future.md",
+    "content_list": "documents/研报/旧存储超级周期短期内料难逆转-Old memory super cycle unlikely to reverse in near future/旧存储超级周期短期内料难逆转-Old memory super cycle unlikely to reverse in near future+内容列表.json",
+    "layout": "documents/研报/旧存储超级周期短期内料难逆转-Old memory super cycle unlikely to reverse in near future/旧存储超级周期短期内料难逆转-Old memory super cycle unlikely to reverse in near future+布局.json",
+    "model": "documents/研报/旧存储超级周期短期内料难逆转-Old memory super cycle unlikely to reverse in near future/e40c5439-55fe-43b8-aa5d-bc1b56d3614e_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Greater China Semiconductors | Asia Pacific",
+  "subtitle": "Old memory super cycle unlikely to reverse in near future",
+  "language": "en",
+  "publish_date_raw": "November 20, 2025 05:46 AM GMT",
+  "publish_date_iso": "2025-11-20T05:46:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1763617560,
+  "ingest_time": 1771156163,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 118,
+      "image": 3,
+      "header": 26,
+      "list": 2,
+      "page_number": 7,
+      "footer": 4,
+      "table": 3
+    },
+    "table_count": 3,
+    "image_count": 3,
+    "text_count": 118,
+    "list_count": 2
+  },
+  "tickers": [
+    "MS",
+    "TEL"
+  ],
+  "primary_ticker": "TEL",
+  "causal_signals": [
+    "tco",
+    "capacity",
+    "shortage",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "status": "ok",
+  "doc_id": "6fc08e6b62c5",
+  "content_hash": "6fc08e6b62c51a273ea6da666e52a60ff87d7a0df66374fcc3009395a43fb3bf",
+  "source_folder": "documents/研报/美洲半导体_Communacopia 与 2025 年科技大会 - 第三天要点-Americas Technology_ Semiconductors_ Communacopia and Technology Conference 2025 - Day 3 Takeaways",
+  "source_files": {
+    "md": "documents/研报/美洲半导体_Communacopia 与 2025 年科技大会 - 第三天要点-Americas Technology_ Semiconductors_ Communacopia and Technology Conference 2025 - Day 3 Takeaways/美洲半导体_Communacopia 与 2025 年科技大会 - 第三天要点-Americas Technology_ Semiconductors_ Communacopia and Technology Conference 2025 - Day 3 Takeaways.md",
+    "content_list": "documents/研报/美洲半导体_Communacopia 与 2025 年科技大会 - 第三天要点-Americas Technology_ Semiconductors_ Communacopia and Technology Conference 2025 - Day 3 Takeaways/美洲半导体_Communacopia 与 2025 年科技大会 - 第三天要点-Americas Technology_ Semiconductors_ Communacopia and Technology Conference 2025 - Day 3 Takeaways+内容列表.json",
+    "layout": "documents/研报/美洲半导体_Communacopia 与 2025 年科技大会 - 第三天要点-Americas Technology_ Semiconductors_ Communacopia and Technology Conference 2025 - Day 3 Takeaways/美洲半导体_Communacopia 与 2025 年科技大会 - 第三天要点-Americas Technology_ Semiconductors_ Communacopia and Technology Conference 2025 - Day 3 Takeaways+布局.json",
+    "model": "documents/研报/美洲半导体_Communacopia 与 2025 年科技大会 - 第三天要点-Americas Technology_ Semiconductors_ Communacopia and Technology Conference 2025 - Day 3 Takeaways/0c85b01f-5abf-4117-b9c0-2b67ae1ee7be_model.json"
+  },
+  "source": "GS",
+  "source_full_name": "Goldman Sachs",
+  "source_account": "GS",
+  "title": "Americas Technology: Semiconductors: Communacopia and Technology Conference 2025 - Day 3 Takeaways",
+  "subtitle": "Takeaways for US Semiconductors",
+  "language": "en",
+  "publish_date_raw": "10 September 2025",
+  "publish_date_iso": "2025-09-10T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1757462400,
+  "ingest_time": 1771156240,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 118,
+      "image": 2,
+      "header": 34,
+      "footer": 11,
+      "list": 10,
+      "page_number": 10,
+      "table": 2
+    },
+    "table_count": 2,
+    "image_count": 2,
+    "text_count": 118,
+    "list_count": 10
+  },
+  "tickers": [
+    "GS",
+    "KLAC",
+    "LRCX",
+    "SNPS",
+    "TXN",
+    "WDC"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "performance"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "KLAC",
+      "LRCX",
+      "SNPS",
+      "TXN",
+      "WDC"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

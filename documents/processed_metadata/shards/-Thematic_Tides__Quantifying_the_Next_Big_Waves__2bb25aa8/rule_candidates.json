@@ -1,0 +1,120 @@
+{
+  "status": "ok",
+  "doc_id": "c197f4c2fe67",
+  "content_hash": "c197f4c2fe671ddc911ed592d25d12a84ae44fa84e13246553724807def0cfcc",
+  "source_folder": "documents/研报/主题浪潮_量化下一波大趋势-Thematic Tides_ Quantifying the Next Big Waves",
+  "source_files": {
+    "md": "documents/研报/主题浪潮_量化下一波大趋势-Thematic Tides_ Quantifying the Next Big Waves/主题浪潮_量化下一波大趋势-Thematic Tides_ Quantifying the Next Big Waves.md",
+    "content_list": "documents/研报/主题浪潮_量化下一波大趋势-Thematic Tides_ Quantifying the Next Big Waves/主题浪潮_量化下一波大趋势-Thematic Tides_ Quantifying the Next Big Waves+内容列表.json",
+    "layout": "documents/研报/主题浪潮_量化下一波大趋势-Thematic Tides_ Quantifying the Next Big Waves/主题浪潮_量化下一波大趋势-Thematic Tides_ Quantifying the Next Big Waves+布局.json",
+    "model": "documents/研报/主题浪潮_量化下一波大趋势-Thematic Tides_ Quantifying the Next Big Waves/fd3c9b7b-68a8-4e34-8477-a0d2d6489ad5_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Quantitative Equity Research: Thematic Tides: Quantifying the Next Big Waves",
+  "subtitle": "Key Takeaways",
+  "language": "en",
+  "publish_date_raw": "5 May 2025",
+  "publish_date_iso": "2025-05-05T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1746403200,
+  "ingest_time": 1771155794,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 37,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 197,
+      "list": 12,
+      "header": 115,
+      "image": 36,
+      "footer": 19,
+      "page_number": 36,
+      "table": 14
+    },
+    "table_count": 14,
+    "image_count": 36,
+    "text_count": 197,
+    "list_count": 12
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "FDS",
+    "MS",
+    "MSCI"
+  ],
+  "primary_ticker": "MSCI",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

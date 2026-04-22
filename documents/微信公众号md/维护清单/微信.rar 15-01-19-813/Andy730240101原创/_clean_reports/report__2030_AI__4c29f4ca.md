@@ -1,0 +1,117 @@
+# 删除报告：2030年AI发展预测_计算扩展与科学研发影响.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/2030年AI发展预测_计算扩展与科学研发影响.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__2030_AI__4c29f4ca.md
+
+## 统计
+- 原始行数: 756
+- 正则后行数: 718
+- 最终行数: 718
+- 正则删除行数(估算): 49
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 49
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYDS4M6s2nH6wYXRwXx4A37o0NicENgyAHVALiapAHUAaRaTkAXy4wQNqA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYvicfLLQX3Ictkj4onPYrQ0lrAiaK9WKFEQGryfEhia98btdAJSkXTTJ4A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYeEVmEibsyK8n1SfRr80JibP9nLYtMhZFBpwFS16l0Ds8jUo6EzRoagow/640?wx_fmt=png&from=appmsg)
+- 这份Epoch AI报告由Google DeepMind委托撰写。所有观点和结论均为作者观点，并不一定反映Google DeepMind的立场或认可。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bY4BcZ8rwO1DViat0z3bCyCxwNY0a5caef2CVvBU0neR09oI7JM14ickKQ/640?wx_fmt=png&from=appmsg)
+- 推理计算扩展，同时，已最近看到重大进展。以前推理计算扩展的方法往往低效。新推理LLM支持远更成本有效的扩展推理计算。 
+- 推理扩展相关到一个重要考虑：我们计为训练计算什么。最近前沿模型越来越依赖后训练，据一些报告，后训练计算可能很快扩展到与预训练计算相同水平（Amodei 2025）。即使预训练扩展被数据缺乏挫败，几位著名研究者已预测转向合成数据后训练是AI开发的下一个时代。 
+- 这种方法的另一个重要挑战：计算是否将是限速因素？几位领先AI研究者预测先进AI将需要沿途更多算法创新，但这些将比必要计算硬件扩展更快被设计。因此，扩展很可能将是绑定瓶颈。当然，在这点上有分歧，AI研究者对先进AI时间线有广泛信念（Grace et al. 2024）。然而，鉴于最近进展，值得认真对待这种可能性。如果扩展将发挥关键作用，那么“图上直线推断”将是思考先进AI开发的富有成效方式。 
+- 总体，我们对扩展做一个简单预测：最可能结果是当前趋势大多持续。训练持续如自2010年以来增长，推理随之增长。为支持这，投资必须也增长，达到极端水平。然而，这些投资合理，因为投资者预测AI将提供相应经济价值。因此，行业持续部署更多AI芯片，消耗相应更多电力，类似于经济中其他关键部门。 
+- 我们进一步认为增长推理计算需求不太可能抑制训练计算增长。推理成本与模型使用次数成比例增长，而训练计算是对模型能力的预先投资。由于这个原因，以及迄今AI部署的证据，我们预期前沿AI实验室将训练和推理计算扩展约4-5倍每年。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYZibmiaRY3wCD3VxjcYuofWib2PYvd2p9Z2qTLZFNxOlsN2hdzc1NCO17g/640?wx_fmt=png&from=appmsg)
+- 投资是关键不确定性，与所有其他潜在瓶颈以及更广泛市场、社会和治理上下文交互。为持续投资扩展，有关行动者必须看到足够回报潜力。为这发生，扩展必须持续改进能力。能力是否足够改进以证明投资更不确定。这取决于关键AI能力的时间线（已挑战预测），但即使这些也不足以预测投资，因为投资可以在预期回报远前做出。我们在投资中进一步讨论，论证当前趋势和投资支持持续扩展，并且如果AI能够加速远程工作任务的有意义部分，这些趋势可以持续到2030年。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYsrgbbtLZUjxUgLvHqicIqU9ujVQkuEqaGTmYUdJS6jchQFntwfA5RBA/640?wx_fmt=png&from=appmsg)
+- 是否有任何原因推理可能不同扩展于训练？我们能预见的主要原因是如果推理和训练之间的权衡被耗尽。这难以基于现有数据预测，那里此类权衡持续可用。一个潜在例子是电力：如果大型训练运行被需要在少数数据中心集中计算的需要瓶颈，并且无法供应这些的电力，或更贵，那么平衡将转向推理。尽管如此，为推理积极减损训练扩展，此类障碍需要极端。在电力的特定情况下，我们看不到到2030年趋势扩展的阻碍。 
+- 投资必要提供计算。如果计算在其趋势上持续扩展，它将到2030年需要数千亿美元的投资。这是一个极端要求，但如果投资者相信AI将提供显著经济益处，它将是合理的。如果AI能够提高经济整体生产力，它最终将产生万亿美元经济价值，证明这些大型投资。这匹配当今AI收入增长趋势。而且，我们已经可以看到当今投资模式和支出计划与到2028年的扩展一致。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bY4nzZ5kNBNgHkDja7iaUqDRr3YFFG34ia4edTzobrkvo3wzPeiaqMia3qhg/640?wx_fmt=png&from=appmsg)
+- 总体，有相当强理由认为当前投资趋势将持续。投资趋势如果AI预期显著改进经济生产力，可以合理。而且，AI开发者和芯片制造商的当前支出计划与当前趋势一致，支持扩展将至少持续到2028年的预测。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYES6ScDnk4c2pMFUpRK0Zgibm6q5jMd7ib7fD7DoXlJuYSgv7ne6hcNaQ/640?wx_fmt=png&from=appmsg)
+- 模型开发成本的估计表明计算是最大单一成本。这包括实验计算以及大型训练运行。最大非计算贡献是劳动力成本：研究者补偿占支出显著部分（Cottier et al. 2024），最近报告表明研究者薪资可能进一步增加（Isaac et al. 2025）。如果计算扩展在其趋势上持续，它相对于研发员工将作为支出部分增长。这里有显著不确定性，因为研发员工成本增长的公共数据少。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYMYpo2H0YJGUuy1D0ShY5w5sAm4NlN8nHheXQn0qbv5Fq96Qdp0VprA/640?wx_fmt=png&from=appmsg)
+- 其次，有各种专家数据的必要。对于通用AI模型，专家数据用于后训练基础模型以创建更用户友好和安全的聊天模型。专家后训练数据也重要以改进广泛有用技能如推理、编码和规划。对于更窄应用，如蛋白结构预测，有对应领域特定数据的直截了当需要。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYrYqdjia56PxE5L6XNcFaaP0XfOjAybaWcowwwqNWxiaoibYb6WaicHPnow/640?wx_fmt=png&from=appmsg)
+- 为持续扩展训练计算，公司很可能持续增长数据集大小，虽然数据集确切组成可能显著变化，正如下面讨论。特别是，训练计算可能转向推理训练，这使用更小量人类生成数据。这表明数据集增长可能在未来几年放缓，至少当我们限制于计数人类生成数据时。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYnuibcJSRXSvibeWhne59aFomtHNII6oWoHafd9wrCUOfXwTiatCPoWJRw/640?wx_fmt=png&from=appmsg)
+- 对于更窄AI模型，通用答案是“覆盖应用的数据”。在本报告中，我们焦点于科学研发。一个相关例子是生物分子结构和相互作用数据。预存蛋白实验结构数据库对训练AlphaFold至关重要，类似数据库将需要覆盖更广分子范围及其属性。一般，此类数据很可能在(i)没有理由预期从其他数据转移学习；(ii)收集需要专家知识、技能或设备时至关重要。 
+- 专用硬件对现代AI开发至关重要，并保持进展的关键驱动。我们显示大多数训练计算增长来自扩展集群规模，并认为这很可能在下一代集群中持续。最后，我们讨论分布式训练如何使持续扩展更容易，减少计算共置需要。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYgokRRFpibmv9z9H9F1pDN7jjvToNjDzojORYODK4LFaniasW1vxc0DtQ/640?wx_fmt=png&from=appmsg)
+- 同时，AI硬件很可能持续改进。理论分析表明至少可以进一步改进50倍，远超当前趋势到2030年（Ho et al. 2023）。当然，实践中问题可能更早出现。类似于Dennard扩展如何对微处理器结束，AI芯片进展可能放缓。没有这的证据，并且即将芯片一代表明进展很可能持续。扩展部署AI芯片数量也很可能持续，正如下面讨论。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYicwrEvkrjY4BTTSzJF4FrWA7ib3z3CwFjIkTlTgvOibKDPHCibBLia3obYQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYcHvYzquoGtU4ljDmfMedG35qMrUuUMHIcpP25crzPUtmiaU7jfziaEmQ/640?wx_fmt=png&from=appmsg)
+- 取决于将供应数据中心的能源组合，计算和数据中心能源消耗的当前趋势表明AI可能构成全球排放的0.03-0.3%。这将是实质增加，但仍小于所有数据中心、AI和非AI的现有排放（2025年1.8亿吨CO2e）（IEA 2025c）。这范围的下端是一个激进下限，本质上依赖大规模太阳能供应。这范围的上端基于当前电网平均碳强度，这也接近天然气的碳强度。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYn8ERsFQmbqwPicEdujF4gViamgY1W23RFY0eMU0PV5wFa0HFYm7y1YQA/640?wx_fmt=png&from=appmsg)
+- 如果AI变得负责总排放的有意义部分，将具有挑战足够抵消其他领域的影响。相反，为AI达到此类难以置信的能源消耗水平，它将需要极端有价值，因此我们预期其社会影响大。系统考虑AI可能减少排放的所有可能方式困难。似乎合理AI可用于更好地预测电气电网中的电力供应和需求，支持更多可再生能源使用；或AI可用于优化运输共享和路由，减少汽车排放。当然这高度取决于部署和优先级，并依赖于可实现什么的激进估计。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYfGX1L5uOfw5yiaBicsR47OqicYqVGYk7gfNBu2rcRRW1TPicb9a4mU3OTA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYrDnOdBUgWgqjaBbKPwVrpU9jneh1tVj1EhFISUHMH0A4sDiaMLw4TibQ/640?wx_fmt=png&from=appmsg)
+- 正如在能力如何部署中将讨论，我们相信将有足够推理计算用于AI的广泛部署。根据当前趋势，将有足够AI计算为所有现有远程兼容工作分配一个H100等效。当然，在许多请求中供应和服务这计算将有巨大工程挑战；然而，这粗略计算表明将有足够物理计算可用。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYPXonTAIaKEIgwdlSb2xZ3e0tuZ9GANGoVEL8DSJOJgicGR89echB5ibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYoW0fpzvDibShsD3p8XlnnUiaU5etF7F5H041BfaLUaF7jrfMYBatUzhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYjNV9E8D99b7Bsrib1TdtvmibDVYgUr9fMtUhSCIuywYiaxdvszbM2LaZA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYCt6eY390Mmrl5J5ibvicWZ6oY4uu8o7nceDYic7oy7DlaTEGJJwxjWfMA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYUBpYHu7Pk652diajIrQNKjj2tE6vEgRGD3oPA9tevInJM9J3Idwicbeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYv1B1IAZWlRkpK6x3h4Ha9kPZPukUiaiaMObkpkYuUVicicxicCFb4DrGRjw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYr4YZOLw4EvphR7vJyBpf1slgXX8mnvCC82LPtMvOl7arcdwibib7lnGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYXE3x3ibibXibqWMnc2tw1ldFgI1crZ0L8ZjTts8voLx60zibzoU4q4Yf1Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYu0K1R5fxib6DLJxZpqYMBbCfTlkttp865xR0URJxGZxf5ayLKicLoiakg/640?wx_fmt=png&from=appmsg)
+- 到2030年，理论上能力将存在以用更准确、更好校准、更频繁更新的天气预测丰富天气预测系统。弄清楚如何利用此类预测的挑战正在进行，但即使悲观，现有决策过程将受益。 
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&randomid=07r52mg5&tp=webp#imgIndex=5)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYDS4M6s2nH6wYXRwXx4A37o0NicENgyAHVALiapAHUAaRaTkAXy4wQNqA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYvicfLLQX3Ictkj4onPYrQ0lrAiaK9WKFEQGryfEhia98btdAJSkXTTJ4A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYeEVmEibsyK8n1SfRr80JibP9nLYtMhZFBpwFS16l0Ds8jUo6EzRoagow/640?wx_fmt=png&from=appmsg)
+- 这份Epoch AI报告由Google DeepMind委托撰写。所有观点和结论均为作者观点，并不一定反映Google DeepMind的立场或认可。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bY4BcZ8rwO1DViat0z3bCyCxwNY0a5caef2CVvBU0neR09oI7JM14ickKQ/640?wx_fmt=png&from=appmsg)
+- 推理计算扩展，同时，已最近看到重大进展。以前推理计算扩展的方法往往低效。新推理LLM支持远更成本有效的扩展推理计算。 
+- 推理扩展相关到一个重要考虑：我们计为训练计算什么。最近前沿模型越来越依赖后训练，据一些报告，后训练计算可能很快扩展到与预训练计算相同水平（Amodei 2025）。即使预训练扩展被数据缺乏挫败，几位著名研究者已预测转向合成数据后训练是AI开发的下一个时代。 
+- 这种方法的另一个重要挑战：计算是否将是限速因素？几位领先AI研究者预测先进AI将需要沿途更多算法创新，但这些将比必要计算硬件扩展更快被设计。因此，扩展很可能将是绑定瓶颈。当然，在这点上有分歧，AI研究者对先进AI时间线有广泛信念（Grace et al. 2024）。然而，鉴于最近进展，值得认真对待这种可能性。如果扩展将发挥关键作用，那么“图上直线推断”将是思考先进AI开发的富有成效方式。 
+- 总体，我们对扩展做一个简单预测：最可能结果是当前趋势大多持续。训练持续如自2010年以来增长，推理随之增长。为支持这，投资必须也增长，达到极端水平。然而，这些投资合理，因为投资者预测AI将提供相应经济价值。因此，行业持续部署更多AI芯片，消耗相应更多电力，类似于经济中其他关键部门。 
+- 我们进一步认为增长推理计算需求不太可能抑制训练计算增长。推理成本与模型使用次数成比例增长，而训练计算是对模型能力的预先投资。由于这个原因，以及迄今AI部署的证据，我们预期前沿AI实验室将训练和推理计算扩展约4-5倍每年。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYZibmiaRY3wCD3VxjcYuofWib2PYvd2p9Z2qTLZFNxOlsN2hdzc1NCO17g/640?wx_fmt=png&from=appmsg)
+- 投资是关键不确定性，与所有其他潜在瓶颈以及更广泛市场、社会和治理上下文交互。为持续投资扩展，有关行动者必须看到足够回报潜力。为这发生，扩展必须持续改进能力。能力是否足够改进以证明投资更不确定。这取决于关键AI能力的时间线（已挑战预测），但即使这些也不足以预测投资，因为投资可以在预期回报远前做出。我们在投资中进一步讨论，论证当前趋势和投资支持持续扩展，并且如果AI能够加速远程工作任务的有意义部分，这些趋势可以持续到2030年。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYsrgbbtLZUjxUgLvHqicIqU9ujVQkuEqaGTmYUdJS6jchQFntwfA5RBA/640?wx_fmt=png&from=appmsg)
+- 是否有任何原因推理可能不同扩展于训练？我们能预见的主要原因是如果推理和训练之间的权衡被耗尽。这难以基于现有数据预测，那里此类权衡持续可用。一个潜在例子是电力：如果大型训练运行被需要在少数数据中心集中计算的需要瓶颈，并且无法供应这些的电力，或更贵，那么平衡将转向推理。尽管如此，为推理积极减损训练扩展，此类障碍需要极端。在电力的特定情况下，我们看不到到2030年趋势扩展的阻碍。 
+- 投资必要提供计算。如果计算在其趋势上持续扩展，它将到2030年需要数千亿美元的投资。这是一个极端要求，但如果投资者相信AI将提供显著经济益处，它将是合理的。如果AI能够提高经济整体生产力，它最终将产生万亿美元经济价值，证明这些大型投资。这匹配当今AI收入增长趋势。而且，我们已经可以看到当今投资模式和支出计划与到2028年的扩展一致。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bY4nzZ5kNBNgHkDja7iaUqDRr3YFFG34ia4edTzobrkvo3wzPeiaqMia3qhg/640?wx_fmt=png&from=appmsg)
+- 总体，有相当强理由认为当前投资趋势将持续。投资趋势如果AI预期显著改进经济生产力，可以合理。而且，AI开发者和芯片制造商的当前支出计划与当前趋势一致，支持扩展将至少持续到2028年的预测。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYES6ScDnk4c2pMFUpRK0Zgibm6q5jMd7ib7fD7DoXlJuYSgv7ne6hcNaQ/640?wx_fmt=png&from=appmsg)
+- 模型开发成本的估计表明计算是最大单一成本。这包括实验计算以及大型训练运行。最大非计算贡献是劳动力成本：研究者补偿占支出显著部分（Cottier et al. 2024），最近报告表明研究者薪资可能进一步增加（Isaac et al. 2025）。如果计算扩展在其趋势上持续，它相对于研发员工将作为支出部分增长。这里有显著不确定性，因为研发员工成本增长的公共数据少。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYMYpo2H0YJGUuy1D0ShY5w5sAm4NlN8nHheXQn0qbv5Fq96Qdp0VprA/640?wx_fmt=png&from=appmsg)
+- 其次，有各种专家数据的必要。对于通用AI模型，专家数据用于后训练基础模型以创建更用户友好和安全的聊天模型。专家后训练数据也重要以改进广泛有用技能如推理、编码和规划。对于更窄应用，如蛋白结构预测，有对应领域特定数据的直截了当需要。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYrYqdjia56PxE5L6XNcFaaP0XfOjAybaWcowwwqNWxiaoibYb6WaicHPnow/640?wx_fmt=png&from=appmsg)
+- 为持续扩展训练计算，公司很可能持续增长数据集大小，虽然数据集确切组成可能显著变化，正如下面讨论。特别是，训练计算可能转向推理训练，这使用更小量人类生成数据。这表明数据集增长可能在未来几年放缓，至少当我们限制于计数人类生成数据时。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYnuibcJSRXSvibeWhne59aFomtHNII6oWoHafd9wrCUOfXwTiatCPoWJRw/640?wx_fmt=png&from=appmsg)
+- 对于更窄AI模型，通用答案是“覆盖应用的数据”。在本报告中，我们焦点于科学研发。一个相关例子是生物分子结构和相互作用数据。预存蛋白实验结构数据库对训练AlphaFold至关重要，类似数据库将需要覆盖更广分子范围及其属性。一般，此类数据很可能在(i)没有理由预期从其他数据转移学习；(ii)收集需要专家知识、技能或设备时至关重要。 
+- 专用硬件对现代AI开发至关重要，并保持进展的关键驱动。我们显示大多数训练计算增长来自扩展集群规模，并认为这很可能在下一代集群中持续。最后，我们讨论分布式训练如何使持续扩展更容易，减少计算共置需要。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYgokRRFpibmv9z9H9F1pDN7jjvToNjDzojORYODK4LFaniasW1vxc0DtQ/640?wx_fmt=png&from=appmsg)
+- 同时，AI硬件很可能持续改进。理论分析表明至少可以进一步改进50倍，远超当前趋势到2030年（Ho et al. 2023）。当然，实践中问题可能更早出现。类似于Dennard扩展如何对微处理器结束，AI芯片进展可能放缓。没有这的证据，并且即将芯片一代表明进展很可能持续。扩展部署AI芯片数量也很可能持续，正如下面讨论。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYicwrEvkrjY4BTTSzJF4FrWA7ib3z3CwFjIkTlTgvOibKDPHCibBLia3obYQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYcHvYzquoGtU4ljDmfMedG35qMrUuUMHIcpP25crzPUtmiaU7jfziaEmQ/640?wx_fmt=png&from=appmsg)
+- 取决于将供应数据中心的能源组合，计算和数据中心能源消耗的当前趋势表明AI可能构成全球排放的0.03-0.3%。这将是实质增加，但仍小于所有数据中心、AI和非AI的现有排放（2025年1.8亿吨CO2e）（IEA 2025c）。这范围的下端是一个激进下限，本质上依赖大规模太阳能供应。这范围的上端基于当前电网平均碳强度，这也接近天然气的碳强度。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYn8ERsFQmbqwPicEdujF4gViamgY1W23RFY0eMU0PV5wFa0HFYm7y1YQA/640?wx_fmt=png&from=appmsg)
+- 如果AI变得负责总排放的有意义部分，将具有挑战足够抵消其他领域的影响。相反，为AI达到此类难以置信的能源消耗水平，它将需要极端有价值，因此我们预期其社会影响大。系统考虑AI可能减少排放的所有可能方式困难。似乎合理AI可用于更好地预测电气电网中的电力供应和需求，支持更多可再生能源使用；或AI可用于优化运输共享和路由，减少汽车排放。当然这高度取决于部署和优先级，并依赖于可实现什么的激进估计。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYfGX1L5uOfw5yiaBicsR47OqicYqVGYk7gfNBu2rcRRW1TPicb9a4mU3OTA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYrDnOdBUgWgqjaBbKPwVrpU9jneh1tVj1EhFISUHMH0A4sDiaMLw4TibQ/640?wx_fmt=png&from=appmsg)
+- 正如在能力如何部署中将讨论，我们相信将有足够推理计算用于AI的广泛部署。根据当前趋势，将有足够AI计算为所有现有远程兼容工作分配一个H100等效。当然，在许多请求中供应和服务这计算将有巨大工程挑战；然而，这粗略计算表明将有足够物理计算可用。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYPXonTAIaKEIgwdlSb2xZ3e0tuZ9GANGoVEL8DSJOJgicGR89echB5ibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYoW0fpzvDibShsD3p8XlnnUiaU5etF7F5H041BfaLUaF7jrfMYBatUzhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYjNV9E8D99b7Bsrib1TdtvmibDVYgUr9fMtUhSCIuywYiaxdvszbM2LaZA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYCt6eY390Mmrl5J5ibvicWZ6oY4uu8o7nceDYic7oy7DlaTEGJJwxjWfMA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYUBpYHu7Pk652diajIrQNKjj2tE6vEgRGD3oPA9tevInJM9J3Idwicbeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYv1B1IAZWlRkpK6x3h4Ha9kPZPukUiaiaMObkpkYuUVicicxicCFb4DrGRjw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYr4YZOLw4EvphR7vJyBpf1slgXX8mnvCC82LPtMvOl7arcdwibib7lnGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYXE3x3ibibXibqWMnc2tw1ldFgI1crZ0L8ZjTts8voLx60zibzoU4q4Yf1Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibiaG2ttGTjZa4e8EObHt7bYu0K1R5fxib6DLJxZpqYMBbCfTlkttp865xR0URJxGZxf5ayLKicLoiakg/640?wx_fmt=png&from=appmsg)
+- 到2030年，理论上能力将存在以用更准确、更好校准、更频繁更新的天气预测丰富天气预测系统。弄清楚如何利用此类预测的挑战正在进行，但即使悲观，现有决策过程将受益。 
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&randomid=07r52mg5&tp=webp#imgIndex=5)

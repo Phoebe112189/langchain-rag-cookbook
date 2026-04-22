@@ -1,0 +1,1863 @@
+{
+  "status": "ok",
+  "doc_id": "b60c993f9d0b",
+  "content_hash": "b60c993f9d0bcfd6c9f3ec1514b91f5a6ac14a0cc3996b918ca8397320e76dcf",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/股票 - 上行尾部 --- Equities - Upside Tails",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/股票 - 上行尾部 --- Equities - Upside Tails/股票 - 上行尾部 --- Equities - Upside Tails.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/股票 - 上行尾部 --- Equities - Upside Tails/股票 - 上行尾部 --- Equities - Upside Tails+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/股票 - 上行尾部 --- Equities - Upside Tails/股票 - 上行尾部 --- Equities - Upside Tails+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/股票 - 上行尾部 --- Equities - Upside Tails/57c78c4a-ded8-4885-b0a8-3fa89f2c5e87_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Equities - Upside Tails 股票市场的上行潜力",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "2025年8月11日",
+  "publish_date_iso": "2025-08-11T00:00:00+08:00",
+  "publish_timezone": "CST",
+  "observation_time": 1754841600,
+  "ingest_time": 1772561511,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 225,
+      "header": 15,
+      "image": 16,
+      "footer": 1,
+      "list": 1,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 16,
+    "text_count": 225,
+    "list_count": 1
+  },
+  "tickers": [
+    "AEP",
+    "APH",
+    "AVGO",
+    "BKR",
+    "CAT",
+    "CEG",
+    "CMI",
+    "D",
+    "EQT",
+    "ETN",
+    "EXE",
+    "FSLR",
+    "GEV",
+    "GNRC",
+    "JBL",
+    "KMI",
+    "MAR",
+    "META",
+    "NDAQ",
+    "NEE",
+    "NRG",
+    "PAYC",
+    "PEG",
+    "PWR",
+    "SO",
+    "SRE",
+    "TT",
+    "VST",
+    "WEC",
+    "WMB",
+    "XEL"
+  ],
+  "primary_ticker": "D",
+  "causal_signals": [
+    "roi",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_0b43fb2f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "D",
+      "object": "observed_metric",
+      "value": "5%",
+      "numeric_value": 5.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 5% wobble around this time of the yr is a feature not an anomaly in this Al cycle",
+      "evidence_span": {
+        "start": 37,
+        "end": 121
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INVENTORY_CYCLE",
+        "best_score": 0.0833,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "5% wobble around this time of the yr is a feature not an anomaly in this Al cycle",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7247,
+        "calibrated": 0.7157,
+        "final": 0.7157
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_003_a3f5538b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "D",
+      "object": "observed_metric",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "每年此时  $5\\%$  左右的波动是AI周期中的常态而非异常",
+      "evidence_span": {
+        "start": 122,
+        "end": 154
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "每年此时  $5\\%$  左右的波动是AI周期中的常态而非异常",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_7971fc46",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "D",
+      "object": "positioning",
+      "value": "$20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Don’t think big picture has changed...AI cycle still in early innings, institutional positioning is not full, fund flows in favor into end of yr, likely to have a more dovish fed board vs hawkish next yr, yes mega-cap tech is spending but they have strong B/S, trading at reasonable multiples & compounding EPS at  $20 +",
+      "evidence_span": {
+        "start": 155,
+        "end": 475
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1063,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Don’t think big picture has changed...AI cycle still in early innings, institutional positioning is not full, fund flows in favor into end of yr, likely to have a more dovish fed board vs hawkish next",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8479,
+        "calibrated": 0.834,
+        "final": 0.834
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_fcca2a77",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "D",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "\\%$  . Questions about ROI?",
+      "evidence_span": {
+        "start": 475,
+        "end": 503
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.2229,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "\\%$  . Questions about ROI",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_007_8849e7ff",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "D",
+      "object": "资金流",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "大格局未变...AI周期仍在初期，机构配置尚未饱和，资金流向年末将更有利，相比明年鹰派美联储可能更显鸽派。",
+      "evidence_span": {
+        "start": 620,
+        "end": 673
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "大格局未变...AI周期仍在初期",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6377,
+        "calibrated": 0.6322,
+        "final": 0.6322
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_8fa4604b",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "D",
+      "object": "估值",
+      "value": "$20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "没错，科技巨头正在加大投入，但它们资产负债表强劲，估值合理且每股收益复合增长率超  $20\\%$  。",
+      "evidence_span": {
+        "start": 673,
+        "end": 724
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_48afb126",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "D",
+      "object": "macro_policy",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Sure there is uncertainty with the federal shutdown but come on we know its temporary",
+      "evidence_span": {
+        "start": 772,
+        "end": 858
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Sure there is uncertainty with the federal shutdown",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5964,
+        "calibrated": 0.5925,
+        "final": 0.5925
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_be4d6fa9",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "D",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "(backbone of retail demand) but this again is not a problem for today",
+      "evidence_span": {
+        "start": 974,
+        "end": 1044
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "(backbone of retail demand)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_015_3fe1ebc7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "D",
+      "object": "pe",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "There is a good probability for another  $5 - 10\\%$  upside at index level with broad participation into year-end from here. There was a healthy dose of skepticism among my colleagues in SF when I brought up this view – I would imagine institutional positioning reflects the same. Most people are of the view that we hav",
+      "evidence_span": {
+        "start": 1096,
+        "end": 1416
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "broad"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_4dca0ff3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "35",
+      "numeric_value": 35.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "e seen the top for this yr and are positioned/trying to position accordingly. So I am convicted that there are decent odds for a sharp move higher in the remaining 35 trading days of the yr",
+      "evidence_span": {
+        "start": 1416,
+        "end": 1606
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "are positioned/trying to position accordingly. So I am convicted that there are decent odds for a sharp move higher in the remaining 35 trading days of the yr",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_0b4b8356",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "D",
+      "object": "risk_scenario",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "从现在到年底，指数层面很可能还有  $5 - 10\\%$  的上行空间，且上涨范围将扩大。",
+      "evidence_span": {
+        "start": 1607,
+        "end": 1652
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_020_1616b5b9",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": null,
+      "object": "causal_claim",
+      "value": "35",
+      "numeric_value": 35.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "因此我坚信，在今年剩余的35个交易日里，市场出现大幅上涨的概率相当可观",
+      "evidence_span": {
+        "start": 1724,
+        "end": 1760
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5807,
+        "calibrated": 0.5774,
+        "final": 0.5774
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_02d645ea",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "ALL",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "Conscious of all the focus on AI. Also in the note, I touch on dislocation in Alternative Asset managers, stand-out underperformance of Indian equities in a record EM year, the US",
+      "evidence_span": {
+        "start": 1761,
+        "end": 1941
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1217,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Conscious of all the focus on AI. Also in the note, I touch on dislocation in Alternative Asset managers, stand-out underperformance of Indian equities in a record EM year, the US",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6906,
+        "calibrated": 0.683,
+        "final": 0.683
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_f047bd4d",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "LOW",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "consumer & hedging for exuberance in low quality themes",
+      "evidence_span": {
+        "start": 1942,
+        "end": 1998
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_875bef88",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "HAS",
+      "object": "comparative",
+      "value": "23",
+      "numeric_value": 23.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "SPX & NDX in 23/24 vs 25. Yes there has been a scorching rally since Apr lows but no it doesn't look overdone",
+      "evidence_span": {
+        "start": 2086,
+        "end": 2196
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_4bce429e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "D",
+      "object": "observed_metric",
+      "value": "500",
+      "numeric_value": 500.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "标普500和纳斯达克100指数在23/24年与25年的对比。",
+      "evidence_span": {
+        "start": 2197,
+        "end": 2227
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_94f4607a",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "D",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Its hard to ignore favorable seasonals into year-end",
+      "evidence_span": {
+        "start": 2256,
+        "end": 2309
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_032_0e6e0585",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "D",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2025年8月11日。",
+      "evidence_span": {
+        "start": 2493,
+        "end": 2504
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5987,
+        "calibrated": 0.5947,
+        "final": 0.5947
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_65674738",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "D",
+      "object": "comparative",
+      "value": "199",
+      "numeric_value": 199.0,
+      "unit": null,
+      "currency": null,
+      "period": "2000",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Here is another punchy chart comparing NDX leading up to the tech bubble vs today. Question is if we are 1998 or 2000?",
+      "evidence_span": {
+        "start": 2517,
+        "end": 2635
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "tech"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_959dc811",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "D",
+      "object": "observed_metric",
+      "value": "100",
+      "numeric_value": 100.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "这张犀利图表对比了纳斯达克100指数在科技泡沫时期与当前的走势。",
+      "evidence_span": {
+        "start": 2637,
+        "end": 2669
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-08-11T00:00:00+08:00",
+        "observation_time": 1754841600
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "D",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Not today’s problem. Solving for spending & investing in what could be historic tech revolution is today’s problem",
+      "evidence_span": {
+        "start": 503,
+        "end": 619
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当前要务是解决支出问题，投资于可能成为历史性科技革命的领域",
+      "evidence_span": {
+        "start": 741,
+        "end": 771
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当然联邦政府停摆带来不确定性，但我们都清楚这只是暂时的",
+      "evidence_span": {
+        "start": 859,
+        "end": 887
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Jobs especially white collar job displacement on AI productivity gains does worry me",
+      "evidence_span": {
+        "start": 888,
+        "end": 973
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Jobs especially white collar job displacement on AI productivity gains does worry me",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "AI生产力提升导致的白领岗位流失确实令我担忧（这是零售需求的支柱），但这同样不是当前亟待解决的问题",
+      "evidence_span": {
+        "start": 1045,
+        "end": 1095
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "AI生产力提升导致的白领岗位流失确实令我担忧（这是零售需求的支柱）",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我在旧金山提出这个观点时，同事们普遍持怀疑态度——我想机构的仓位配置也反映了同样情绪。",
+      "evidence_span": {
+        "start": 1652,
+        "end": 1695
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "大多数人认为今年高点已现，并已据此调整仓位（或试图调整）。",
+      "evidence_span": {
+        "start": 1695,
+        "end": 1724
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我注意到市场焦点都集中在AI领域。",
+      "evidence_span": {
+        "start": 1999,
+        "end": 2016
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "我注意到市场焦点都集中在AI领域",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这份报告还探讨了：另类资产管理公司的错位表现、创纪录新兴市场年份中印度股市的异常疲软、美国消费者现状，以及对低质量主题过度狂欢的对冲策略",
+      "evidence_span": {
+        "start": 2016,
+        "end": 2085
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "虽然四月低点以来的反弹势头凶猛，但目前并未显现超买迹象",
+      "evidence_span": {
+        "start": 2227,
+        "end": 2255
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "年末季节性利好因素实在难以忽视",
+      "evidence_span": {
+        "start": 2310,
+        "end": 2326
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/e466cf211d206e3f4a39c3e82c969210d74edf37c2b9fd661c77d24751db2a1b.jpg)",
+      "evidence_span": {
+        "start": 2328,
+        "end": 2410
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "历史表现不代表未来结果",
+      "evidence_span": {
+        "start": 2504,
+        "end": 2516
+      },
+      "section_path": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_heading": "Equities - Upside Tails 股票市场的上行潜力",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 6,
+      "POSITIONING_FLOW_FACT": 2,
+      "EVIDENCE_ONLY_FACT": 4,
+      "VALUATION_FACT": 2,
+      "MACRO_POLICY_FACT": 1,
+      "RISK_SCENARIO_FACT": 1,
+      "CAUSAL_CLAIM_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "COMPARATIVE_FACT": 2
+    },
+    "avg_fact_confidence": 0.6476,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 11,
+    "low_confidence_count": 9,
+    "observation_count": 13,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 5,
+    "fact_candidate_count": 320,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 4,
+    "shadow_scored_observation_count": 11,
+    "shadow_high_alignment_observation_count": 3,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 11,
+      "INVENTORY_CYCLE": 1
+    },
+    "section_index_count": 9,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 4,
+      "pattern_counts": {
+        "phone": 3,
+        "analyst_identity": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Equities - Upside Tails 股票市场的上行潜力",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2025-08-11T00:00:00+08:00",
+    "publish_timezone": "CST",
+    "observation_time": 1754841600,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

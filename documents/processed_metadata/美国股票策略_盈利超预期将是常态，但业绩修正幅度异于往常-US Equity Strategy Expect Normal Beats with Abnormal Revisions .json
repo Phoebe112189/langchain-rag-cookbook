@@ -1,0 +1,163 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "US EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Earnings Revisions",
+            "type": "Metric"
+        },
+        {
+            "name": "Information Technology",
+            "type": "Sector"
+        },
+        {
+            "name": "Communication Services",
+            "type": "Sector"
+        },
+        {
+            "name": "Energy",
+            "type": "Sector"
+        },
+        {
+            "name": "Materials",
+            "type": "Sector"
+        },
+        {
+            "name": "Magnificent 7",
+            "type": "Sector"
+        },
+        {
+            "name": "Earnings Beat Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "Operating Margins",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "Earnings Beat Rate",
+            "type": "PERFORMANCE_ANALYSIS",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Normal (75%+)",
+                "numeric_value": 0.75,
+                "unit": "percentage",
+                "logic": "Expect typical high beat rates to continue as companies manage guidance.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Earnings Revisions",
+            "type": "TREND_ANALYSIS",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Abnormal (Negative Skew)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Revisions are trending more negatively than usual despite bottom-line beats.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "US EPS",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$283",
+                "numeric_value": 283.0,
+                "unit": "USD",
+                "logic": "Aggregate S&P 500 EPS forecast for 2026 supported by tech strength.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Information Technology",
+            "target": "Earnings Revisions",
+            "type": "SECTOR_DYNAMICS",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Positive breadth",
+                "numeric_value": 0.65,
+                "unit": "ratio",
+                "logic": "Tech remains one of the few sectors with positive revision momentum.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Energy",
+            "target": "Earnings Revisions",
+            "type": "SECTOR_DYNAMICS",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Significant downward revisions",
+                "numeric_value": -0.15,
+                "unit": "percentage",
+                "logic": "Falling commodity prices driving lower EPS estimates for Energy.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Magnificent 7",
+            "target": "Operating Margins",
+            "type": "PROFITABILITY_ANALYSIS",
+            "properties": {
+                "year": "2026",
+                "value": "Expanding",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Cost efficiencies and AI scale continue to support margin growth in top tech.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Communication Services",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strong revision trends and reasonable valuations relative to growth.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Materials",
+            "target": "US EPS",
+            "type": "SECTOR_CONTRIBUTION",
+            "properties": {
+                "year": "2026-E",
+                "value": "Headwind",
+                "numeric_value": -0.05,
+                "unit": "percentage",
+                "logic": "Weak global industrial demand impacting materials earnings.",
+                "weight": 0.6,
+                "is_forecast": true
+            }
+        }
+    ]
+}

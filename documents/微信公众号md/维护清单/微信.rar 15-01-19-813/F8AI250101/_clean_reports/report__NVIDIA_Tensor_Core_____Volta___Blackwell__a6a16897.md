@@ -1,0 +1,107 @@
+# 删除报告：NVIDIA_Tensor_Core_的演变_从_Volta_到_Blackwell.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/NVIDIA_Tensor_Core_的演变_从_Volta_到_Blackwell.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__NVIDIA_Tensor_Core_____Volta___Blackwell__a6a16897.md
+
+## 统计
+- 原始行数: 336
+- 正则后行数: 276
+- 最终行数: 276
+- 正则删除行数(估算): 44
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 44
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsrq3qzoBoTJxLWibAAbags5SYZs7EEncxEScZQeiafeCX3KCAd8kv706g/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsoUickhA8jmUdgicK1KFjG5yTS6WymnOxvSTicSX3k2ico1WT3hKvxXjklg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsOpDuyna9MtYSRoggJd7w6lKZViaONYBzbzwTbhBP3iaxwtbSLDS2nbfA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis，HC2023-K2：深度学习硬件
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsG5KdDLYaxd5IeDD7qgHXK4K5oOxibiaxGxhIJ32iaibNSO76fG4rIYI4Dw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibscekENCGdUUSkuPHXeRQufsl0Gz7libNibhcXNHGdHTUt6sS0Kl72ZaRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsww40UhiarKfTnXA9HJf2XIYScz3vk6VibKaPkghTANrsAicJcAuQW7hYA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsu4UUTcxPYnEoXP2brvTMytmiaDdMO1kUS6YiaW9bZibhqUx3bJWjCXdGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsEmcD1GfRibbSCtzrOpoQ3flTaZ0Sps6AGyuXOyPOEOWx5O4IsjspaEA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis，PTX ISA 文档 – 图 4
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibso4y1FyAAIWuEGibJOIPx7VFcfCGdG3BeFnqXB4ZVKxdHkyvHuDDt2hw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs3LefkZMWATR6pkiaua4IUy33xibRq3kya8b0RXRJbsRLtgVU0iasKguicQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsrftehoaZdQUvq5pqicN20odR6WptkDsmibGktKliaad5ibibg070iaSewJwA/640?wx_fmt=png&from=appmsg)
+- 来源：Volta Tensor核心训练
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs9WcVPKtyicV1ibbMenw5TUkQ3UNYD7a5GtVQ5CbHqCBlV90Y94picq83g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsOH0cGzuHEZ3drdquZ5YWuoVic2kR5pnVNLgpcz65KoiaxH201YJzzPXw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs1dXch40w65QHXjC6caKFblB0jxepXyQQpUibnQcnKqaAg3kYxmZVJZQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsQyaODZ5JWnum3yUKlquGlINlDfrr4qNF5NXloDr069vqWjCbTUBeHg/640?wx_fmt=png&from=appmsg)
+- 为了提高数据获取效率，NVIDIA 为每个 Hopper SM 添加了张量内存加速器 (TMA)。TMA 是一个专用硬件单元，可加速全局内存和共享内存之间的大量异步数据传输（批量异步复制）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs36Dbc3gRPVNKVgCicYbLt6RDlwrSibZiadxmElRX26S4zjLgj1ibRWHYTw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsicnEvqIze94mWmibLnqruXqqibuc7Va9eEwsPT1GqhzicZyJKxbyXFnBIw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsUK0XlibibnmaSpYwu2Vibib74FazSib8hvpHPGA3EBuFvL8JfHsNvThrkFQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsQMqIlRicnuWSkib7IT0jdiaFJmW8XxoMHEibKia70K1ZnEibFUrlU1OiarkHg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsByWdQlUszTI4l5rdWsOxZltyzcE79lbOJicSib1Kw6MJRwR2nia9gKU4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsMyGHXCw8vvJ5AMiclJmRSrib8nWdXc32hkeWWhxbdynnI4ibJV7GCWvRw/640?wx_fmt=png&from=appmsg)
+- 来源：NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibshgI1MNHBxpc5Oibt33wDU9KabZlkP4flSkibpsdfsLJVMK31pA3LT97A/640?wx_fmt=png&from=appmsg)
+- 来源：NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsYED61FDQgEicic3kHq81wfs8DiclC0s5hUsRicxMO37n77FXqoZ07GQHmQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsYdC89bicFH9W2Onxn99JSO6YB3UNDQH5WaGwT9sUlRk86h7v9qClib1w/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsu7GYwUSM7jtC2h2XahbKo4GdiazpIIbBfYC7XZxACIFaGpnMf1iagXNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsb2nDiaTnzVM1llWPiclcr4WlDhaGia3AJd3icpDQjm1MSUzyWPVLeYfCPw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsuhIMFAWW2xH13eb9sGniaZjicBqlatGBtscJ9ssJGrmGuNibmKa8FPRmw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsEJvY6R4597B8InIOCnrxT5QPNGeMjFqOPjYNQNet43l7iaX1yuP47zA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs5Z4gIicCa4VHQ9NKnEGRNKhqeicic7G6ENp9TFTcuEJIyYXG7AorTGO6A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsNYJlttfSvXdNuE3j3J80icUibavvkoAAoQl9gvbqicrvHrdULQh1j7fBQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsrq3qzoBoTJxLWibAAbags5SYZs7EEncxEScZQeiafeCX3KCAd8kv706g/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsoUickhA8jmUdgicK1KFjG5yTS6WymnOxvSTicSX3k2ico1WT3hKvxXjklg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsOpDuyna9MtYSRoggJd7w6lKZViaONYBzbzwTbhBP3iaxwtbSLDS2nbfA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis，HC2023-K2：深度学习硬件
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsG5KdDLYaxd5IeDD7qgHXK4K5oOxibiaxGxhIJ32iaibNSO76fG4rIYI4Dw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibscekENCGdUUSkuPHXeRQufsl0Gz7libNibhcXNHGdHTUt6sS0Kl72ZaRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsww40UhiarKfTnXA9HJf2XIYScz3vk6VibKaPkghTANrsAicJcAuQW7hYA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsu4UUTcxPYnEoXP2brvTMytmiaDdMO1kUS6YiaW9bZibhqUx3bJWjCXdGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsEmcD1GfRibbSCtzrOpoQ3flTaZ0Sps6AGyuXOyPOEOWx5O4IsjspaEA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis，PTX ISA 文档 – 图 4
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibso4y1FyAAIWuEGibJOIPx7VFcfCGdG3BeFnqXB4ZVKxdHkyvHuDDt2hw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs3LefkZMWATR6pkiaua4IUy33xibRq3kya8b0RXRJbsRLtgVU0iasKguicQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsrftehoaZdQUvq5pqicN20odR6WptkDsmibGktKliaad5ibibg070iaSewJwA/640?wx_fmt=png&from=appmsg)
+- 来源：Volta Tensor核心训练
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs9WcVPKtyicV1ibbMenw5TUkQ3UNYD7a5GtVQ5CbHqCBlV90Y94picq83g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsOH0cGzuHEZ3drdquZ5YWuoVic2kR5pnVNLgpcz65KoiaxH201YJzzPXw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs1dXch40w65QHXjC6caKFblB0jxepXyQQpUibnQcnKqaAg3kYxmZVJZQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsQyaODZ5JWnum3yUKlquGlINlDfrr4qNF5NXloDr069vqWjCbTUBeHg/640?wx_fmt=png&from=appmsg)
+- 为了提高数据获取效率，NVIDIA 为每个 Hopper SM 添加了张量内存加速器 (TMA)。TMA 是一个专用硬件单元，可加速全局内存和共享内存之间的大量异步数据传输（批量异步复制）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs36Dbc3gRPVNKVgCicYbLt6RDlwrSibZiadxmElRX26S4zjLgj1ibRWHYTw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsicnEvqIze94mWmibLnqruXqqibuc7Va9eEwsPT1GqhzicZyJKxbyXFnBIw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsUK0XlibibnmaSpYwu2Vibib74FazSib8hvpHPGA3EBuFvL8JfHsNvThrkFQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsQMqIlRicnuWSkib7IT0jdiaFJmW8XxoMHEibKia70K1ZnEibFUrlU1OiarkHg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsByWdQlUszTI4l5rdWsOxZltyzcE79lbOJicSib1Kw6MJRwR2nia9gKU4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsMyGHXCw8vvJ5AMiclJmRSrib8nWdXc32hkeWWhxbdynnI4ibJV7GCWvRw/640?wx_fmt=png&from=appmsg)
+- 来源：NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibshgI1MNHBxpc5Oibt33wDU9KabZlkP4flSkibpsdfsLJVMK31pA3LT97A/640?wx_fmt=png&from=appmsg)
+- 来源：NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsYED61FDQgEicic3kHq81wfs8DiclC0s5hUsRicxMO37n77FXqoZ07GQHmQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsYdC89bicFH9W2Onxn99JSO6YB3UNDQH5WaGwT9sUlRk86h7v9qClib1w/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsu7GYwUSM7jtC2h2XahbKo4GdiazpIIbBfYC7XZxACIFaGpnMf1iagXNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsb2nDiaTnzVM1llWPiclcr4WlDhaGia3AJd3icpDQjm1MSUzyWPVLeYfCPw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsuhIMFAWW2xH13eb9sGniaZjicBqlatGBtscJ9ssJGrmGuNibmKa8FPRmw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsEJvY6R4597B8InIOCnrxT5QPNGeMjFqOPjYNQNet43l7iaX1yuP47zA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibs5Z4gIicCa4VHQ9NKnEGRNKhqeicic7G6ENp9TFTcuEJIyYXG7AorTGO6A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIvY2VYqKvXmvJf9kS1pcibsNYJlttfSvXdNuE3j3J80icUibavvkoAAoQl9gvbqicrvHrdULQh1j7fBQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、NVIDIA

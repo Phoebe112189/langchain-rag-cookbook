@@ -1,0 +1,105 @@
+# 删除报告：如何_榨干_本地服务器or数据中心.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/如何_榨干_本地服务器or数据中心.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__or__75c66889.md
+
+## 统计
+- 原始行数: 435
+- 正则后行数: 384
+- 最终行数: 384
+- 正则删除行数(估算): 43
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 43
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA1nb1ATN8n3vKxpNYC7s8dIwibNXpEibdCuGA3TQgnvicqaeDicX6iaXnlpCX74L9eQLAzaOuRwGSKoTg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于速石科技 ，作者灵魂工作室
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM5hbEVckVk7Ln2E61jbKEeKGwCziaeAia8KosqP5BPZ1p8Q/0)
+- **速石科技** .
+- 速石科技致力于成为一家提供"端到端统一计算解决方案"的公司，为创新驱动型用户提供为应用优化的新一代融合智算研发平台，满足高科技企业多样化研发场景需求。同时打造高校新质生产力教学科研创新平台，以产业经验赋能高校教学与科研场景，培养实战型人才。
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA1nb1ATN8n3vKxpNYC7s8dGbN40b9ngTHgDNyvqoraRQWqEUyibv3r8FgRwJYdek3U2bEMduD3DRQ/640?wx_fmt=jpeg)
+- *   本地**资源利用率**为什么这么低？？  
+- *   **如何搭建一个****研发集群**？LSF、Slurm、OpenLava、SGE？没有经验？  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibw8QK2Aa34FAuTibKl9o6B9yQDCRicsZDpax8Xdml2km9ibclLa0IlsEz3w/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/LvBvh6zibfT3qWWHE32y7WnXbLr2WX9BCRiaib0h0HJLPia0XeiaWT8qjUFZSnNbWHvrDxIViay2Fbd5UlWebwmRtFuQ/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 单机变集群，研发效率提升50% 
+- 海内外多site研发协同与统一管理 
+- [**蓝箭航天**](https://mp.weixin.qq.com/s?__biz=MzU2MzcwMDM5OA==&mid=2247526807&idx=1&sn=3b77677f1297c759c8da91ca4b9401a4&chksm=fc541e56cb23974093f4007a4006c31d4ac4c423207847dfd014c45aed442fe7419b5cf55dfa&scene=21#wechat_redirect)——单核时成本下降73% 
+- 先说FCP有啥用  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibw0LHl9B5CyJ9fUTmQPDAhfs9WoicicrbpPzRgMcAVaKPxhIaMh1NhU4Bg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwHtl4MAibfYE6TH4bfCqRO59kkEtXwwMnYM7fy84KawMDC6MOU1Fe6CQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwsXeZ8aRYgIFeCNyxHeKhl7yd1kOOlHaOnn2Gx6FQEQheWZlSnj6wIA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 更长期来看，**国产合规**这个问题，不少企业已经开始早作打算了。  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf5tUlRXu8qtwwQlzGibgWAM5YLNeeX0ibiaGsO5gJdrUeicaTB6GB18woZJ0UItia0Yib9bkmiclu0xY0gTw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 速石两大产品线：  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwqG5JZ0kPT9zzS5I3eUowexzEgk6JPqU4b3yDJJ1QHM1Tf3zuT2ta3Q/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 选择适合你的FCP版本：  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwVEEU6DibR86UlmUS7p5ibol4rib72jcicYejS3C8s8icKgmTrXkTicWw4j5A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+-   **二者相同点**  
+-   **二者的区别**  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwX2iaaY1PTBbJ03HWic5g6q5ibRGbXibAG0cXyo7whQUHkmdSHXRHZAJk7Q/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 单机变集群，研发效率提升50% 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf57ROxh6TTW9pk79e1uK4AyOlhyuQgKEYaCsfK0lKtdvqfY0r6VofLN1un5iaibQicsrAcg719A3Kic3w/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf57ROxh6TTW9pk79e1uK4AyAbnqvLAk0YddibMv8b2ZBuf62Y7zib9NzJhVUoFb4lsAqsHSsSHoY6QQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 海内外多site研发协同与统一管理 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwXIbs5QPHsk59FibB18Xl7VINb1S7N2ZNSicaf7us6In7hjTHmws4KQHg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 混合云架构，无需动辄六位数投入 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwcC0dQCbwdZwkGyl8EoRcRj0rMMt35Cicn0ViabJ1H5Lqv92ZXhW25zicA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- CSM专业服务——单核时成本下降73% 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwxHqLnEJApJnF8r5X9zSLj5wdTQib7E3NrMIMA6LR4eKnQQoSzcwojIg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZA1nb1ATN8n3vKxpNYC7s8d3niaPfxOXd0mtbKVJjbQXpMIAFeiaZXUbcXibZzVyMNKPaSlViaSuBq9hw/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwiaT8jG1ibxYefGCAoRV0kCzUkyQWrDK4Yqrqr6EOdCianr4XkiaicGwWicjQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- [**普冉半导体逐步布局自主可控，渐次提升研发效率**](https://mp.weixin.qq.com/s?__biz=MzU2MzcwMDM5OA==&mid=2247522591&idx=1&sn=2e951248571f688f296bfa0bfa09050c&chksm=fc54eedecb2367c80d63beac14cf3b0507958b8c6ab0e34ca534791165182a8c13d460b8ed36&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA1nb1ATN8n3vKxpNYC7s8dyibVVSthlfoHUXOZezPhqI6NicHuMgL6PXKiaXEAfU8MPlbvJPicY7UIZQ/640?wx_fmt=jpeg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA1nb1ATN8n3vKxpNYC7s8dIwibNXpEibdCuGA3TQgnvicqaeDicX6iaXnlpCX74L9eQLAzaOuRwGSKoTg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于速石科技 ，作者灵魂工作室
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM5hbEVckVk7Ln2E61jbKEeKGwCziaeAia8KosqP5BPZ1p8Q/0)
+- **速石科技** .
+- 速石科技致力于成为一家提供"端到端统一计算解决方案"的公司，为创新驱动型用户提供为应用优化的新一代融合智算研发平台，满足高科技企业多样化研发场景需求。同时打造高校新质生产力教学科研创新平台，以产业经验赋能高校教学与科研场景，培养实战型人才。
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA1nb1ATN8n3vKxpNYC7s8dGbN40b9ngTHgDNyvqoraRQWqEUyibv3r8FgRwJYdek3U2bEMduD3DRQ/640?wx_fmt=jpeg)
+- *   本地**资源利用率**为什么这么低？？  
+- *   **如何搭建一个****研发集群**？LSF、Slurm、OpenLava、SGE？没有经验？  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibw8QK2Aa34FAuTibKl9o6B9yQDCRicsZDpax8Xdml2km9ibclLa0IlsEz3w/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/LvBvh6zibfT3qWWHE32y7WnXbLr2WX9BCRiaib0h0HJLPia0XeiaWT8qjUFZSnNbWHvrDxIViay2Fbd5UlWebwmRtFuQ/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 单机变集群，研发效率提升50% 
+- 海内外多site研发协同与统一管理 
+- [**蓝箭航天**](https://mp.weixin.qq.com/s?__biz=MzU2MzcwMDM5OA==&mid=2247526807&idx=1&sn=3b77677f1297c759c8da91ca4b9401a4&chksm=fc541e56cb23974093f4007a4006c31d4ac4c423207847dfd014c45aed442fe7419b5cf55dfa&scene=21#wechat_redirect)——单核时成本下降73% 
+- 先说FCP有啥用  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibw0LHl9B5CyJ9fUTmQPDAhfs9WoicicrbpPzRgMcAVaKPxhIaMh1NhU4Bg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwHtl4MAibfYE6TH4bfCqRO59kkEtXwwMnYM7fy84KawMDC6MOU1Fe6CQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwsXeZ8aRYgIFeCNyxHeKhl7yd1kOOlHaOnn2Gx6FQEQheWZlSnj6wIA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 更长期来看，**国产合规**这个问题，不少企业已经开始早作打算了。  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf5tUlRXu8qtwwQlzGibgWAM5YLNeeX0ibiaGsO5gJdrUeicaTB6GB18woZJ0UItia0Yib9bkmiclu0xY0gTw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 速石两大产品线：  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwqG5JZ0kPT9zzS5I3eUowexzEgk6JPqU4b3yDJJ1QHM1Tf3zuT2ta3Q/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 选择适合你的FCP版本：  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwVEEU6DibR86UlmUS7p5ibol4rib72jcicYejS3C8s8icKgmTrXkTicWw4j5A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+-   **二者相同点**  
+-   **二者的区别**  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwX2iaaY1PTBbJ03HWic5g6q5ibRGbXibAG0cXyo7whQUHkmdSHXRHZAJk7Q/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 单机变集群，研发效率提升50% 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf57ROxh6TTW9pk79e1uK4AyOlhyuQgKEYaCsfK0lKtdvqfY0r6VofLN1un5iaibQicsrAcg719A3Kic3w/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf57ROxh6TTW9pk79e1uK4AyAbnqvLAk0YddibMv8b2ZBuf62Y7zib9NzJhVUoFb4lsAqsHSsSHoY6QQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 海内外多site研发协同与统一管理 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwXIbs5QPHsk59FibB18Xl7VINb1S7N2ZNSicaf7us6In7hjTHmws4KQHg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 混合云架构，无需动辄六位数投入 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwcC0dQCbwdZwkGyl8EoRcRj0rMMt35Cicn0ViabJ1H5Lqv92ZXhW25zicA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- CSM专业服务——单核时成本下降73% 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwxHqLnEJApJnF8r5X9zSLj5wdTQib7E3NrMIMA6LR4eKnQQoSzcwojIg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZA1nb1ATN8n3vKxpNYC7s8d3niaPfxOXd0mtbKVJjbQXpMIAFeiaZXUbcXibZzVyMNKPaSlViaSuBq9hw/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/ebEicFpS8Uf6iat2KibzAUw0VRKvkgBVKibwiaT8jG1ibxYefGCAoRV0kCzUkyQWrDK4Yqrqr6EOdCianr4XkiaicGwWicjQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- [**普冉半导体逐步布局自主可控，渐次提升研发效率**](https://mp.weixin.qq.com/s?__biz=MzU2MzcwMDM5OA==&mid=2247522591&idx=1&sn=2e951248571f688f296bfa0bfa09050c&chksm=fc54eedecb2367c80d63beac14cf3b0507958b8c6ab0e34ca534791165182a8c13d460b8ed36&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA1nb1ATN8n3vKxpNYC7s8dyibVVSthlfoHUXOZezPhqI6NicHuMgL6PXKiaXEAfU8MPlbvJPicY7UIZQ/640?wx_fmt=jpeg)

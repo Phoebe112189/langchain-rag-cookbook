@@ -1,0 +1,1456 @@
+{
+  "status": "ok",
+  "doc_id": "2b2b4a599da2",
+  "content_hash": "2b2b4a599da28ed572749a7928564f3ffdf7e3adabc647026664d60ff00a80d2",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/OpenAI重新设定 6000 亿美金算力开支.pdf-c78b302a-a489-4ade-bc96-27b80037df80",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/OpenAI重新设定 6000 亿美金算力开支.pdf-c78b302a-a489-4ade-bc96-27b80037df80/OpenAI重新设定 6000 亿美金算力开支.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/OpenAI重新设定 6000 亿美金算力开支.pdf-c78b302a-a489-4ade-bc96-27b80037df80/OpenAI重新设定 6000 亿美金算力开支+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/OpenAI重新设定 6000 亿美金算力开支.pdf-c78b302a-a489-4ade-bc96-27b80037df80/OpenAI重新设定 6000 亿美金算力开支+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/OpenAI重新设定 6000 亿美金算力开支.pdf-c78b302a-a489-4ade-bc96-27b80037df80/63ebf877-4117-4ff3-91e8-09fea2e93073_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "KEY POINTS",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "fallback_mtime:2026-02-21",
+  "publish_date_iso": "2026-02-21T17:05:13+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1771693513,
+  "ingest_time": 1772363614,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 1,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 15,
+      "image": 2,
+      "header": 9
+    },
+    "table_count": 0,
+    "image_count": 2,
+    "text_count": 15,
+    "list_count": 0
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "cost",
+    "成本"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_1c7564d4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "pe",
+      "value": "$1.4",
+      "numeric_value": 1.4,
+      "unit": null,
+      "currency": "$",
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "After previously boasting $1.4 trillion in infrastructure commitments, OpenAI is now telling investors that it plans to spend $600 billion by 2030.",
+      "evidence_span": {
+        "start": 14,
+        "end": 162
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_003_e8294aaa",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "1.4 万",
+      "numeric_value": 1.4,
+      "unit": "万",
+      "currency": null,
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在此前曾吹嘘有 1.4 万亿美元的基础设施承诺之后，OpenAI 现在告诉投资者其计划到 2030 年花费6000 亿美元。",
+      "evidence_span": {
+        "start": 163,
+        "end": 225
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_4187a436",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "$280 b",
+      "numeric_value": 280.0,
+      "unit": "b",
+      "currency": "$",
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ". OpenAI is now targeting about $280 billion in revenue in 2030 after reeling in $13.1 billion last year, CNBC has learned.",
+      "evidence_span": {
+        "start": 380,
+        "end": 504
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "has",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_23f3b4a9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "131 亿美元",
+      "numeric_value": 131.0,
+      "unit": "亿美元",
+      "currency": "USD",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "据 CNBC 获悉，OpenAI 在去年实现了 131 亿美元收⼊后，现在将2030 年的收⼊⽬标调整为约 2800亿美元。",
+      "evidence_span": {
+        "start": 505,
+        "end": 567
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_5be875d7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "25",
+      "numeric_value": 25.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Sam Altman, CEO of OpenAI, is pictured on Sept. 25, 2025, in Berlin.OpenAI ⾸席执⾏官 Sam Altman 于 2025 年 9 ⽉ 25 ⽇在柏林的照⽚。",
+      "evidence_span": {
+        "start": 651,
+        "end": 767
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_f0bcc884",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "pe",
+      "value": "$600 b",
+      "numeric_value": 600.0,
+      "unit": "b",
+      "currency": "$",
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "OpenAI is telling investors that it’s now targeting roughly $600 billion in total compute spend by 2030, months after CEO Sam Altman touted $1.4 trillion in infrastructure commitments.",
+      "evidence_span": {
+        "start": 814,
+        "end": 999
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_2e5a9b43",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "203",
+      "numeric_value": 203.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "OpenAI 正在告诉投资者，它现在将到2030 年的总算⼒⽀出⽬标定在⼤约6,000 亿美元，⼏个⽉前⾸席执⾏官Sam Altman 曾宣称基础设施承诺为1.4 万亿美元。",
+      "evidence_span": {
+        "start": 1000,
+        "end": 1087
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_1048d646",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": null,
+      "object": "causal_claim",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as causal claim based on explicit driver/causality wording.",
+      "evidence_text": "知情⼈⼠告诉 CNBC，这家⼈⼯智能公司正在提供⼀个更低的数字和更明确的时间表⽤于其计划中的⽀出，因为⼈们普遍担⼼扩张雄⼼可能过⼤，超出了随之⽽来的潜在收⼊。",
+      "evidence_span": {
+        "start": 1336,
+        "end": 1415
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.472,
+        "calibrated": 0.4731,
+        "final": 0.4731
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_c4c6742f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "203",
+      "numeric_value": 203.0,
+      "unit": null,
+      "currency": null,
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "OpenAI is projecting that its total revenue for 2030 will be more than $280 billion, with nearly equal contributions from its consumer and enterprise businesses, said the sources, who asked not to be named because the information is private. The spending plan the company is oPering is meant to more directly tie to its",
+      "evidence_span": {
+        "start": 1418,
+        "end": 1738
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_485c9ade",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "203",
+      "numeric_value": 203.0,
+      "unit": null,
+      "currency": null,
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "知情⼈⼠表示（因信息属于私⼈性质⽽要求匿名），OpenAI 预测其 2030 年的总收⼊将超过 2,800 亿美元，消费者业务和企业业务将⼏乎各贡献⼀半。",
+      "evidence_span": {
+        "start": 1781,
+        "end": 1858
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_1c7564d4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "pe",
+      "value": "$1.4",
+      "numeric_value": 1.4,
+      "unit": null,
+      "currency": "$",
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "After previously boasting $1.4 trillion in infrastructure commitments, OpenAI is now telling investors that it plans to spend $600 billion by 2030.",
+      "evidence_span": {
+        "start": 1898,
+        "end": 2046
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_e8294aaa",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "1.4 万",
+      "numeric_value": 1.4,
+      "unit": "万",
+      "currency": null,
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在此前曾吹嘘有 1.4 万亿美元的基础设施承诺之后，OpenAI 现在告诉投资者其计划到 2030 年花费6000 亿美元。",
+      "evidence_span": {
+        "start": 2046,
+        "end": 2108
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_4187a436",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "$280 b",
+      "numeric_value": 280.0,
+      "unit": "b",
+      "currency": "$",
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ". OpenAI is now targeting about $280 billion in revenue in 2030 after reeling in $13.1 billion last year, CNBC has learned.",
+      "evidence_span": {
+        "start": 2260,
+        "end": 2384
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "has",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_23f3b4a9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "131 亿美元",
+      "numeric_value": 131.0,
+      "unit": "亿美元",
+      "currency": "USD",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "据 CNBC 获悉，OpenAI 在去年实现了 131 亿美元收⼊后，现在将2030 年的收⼊⽬标调整为约 2800亿美元。",
+      "evidence_span": {
+        "start": 2384,
+        "end": 2446
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_5be875d7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "25",
+      "numeric_value": 25.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Sam Altman, CEO of OpenAI, is pictured on Sept. 25, 2025, in Berlin.OpenAI ⾸席执⾏官 Sam Altman 于 2025 年 9 ⽉ 25 ⽇在柏林的照⽚。",
+      "evidence_span": {
+        "start": 2447,
+        "end": 2563
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_f0bcc884",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "pe",
+      "value": "$600 b",
+      "numeric_value": 600.0,
+      "unit": "b",
+      "currency": "$",
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "OpenAI is telling investors that it’s now targeting roughly $600 billion in total compute spend by 2030, months after CEO Sam Altman touted $1.4 trillion in infrastructure commitments.",
+      "evidence_span": {
+        "start": 2608,
+        "end": 2793
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_2e5a9b43",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "203",
+      "numeric_value": 203.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "OpenAI 正在告诉投资者，它现在将到2030 年的总算⼒⽀出⽬标定在⼤约6,000 亿美元，⼏个⽉前⾸席执⾏官Sam Altman 曾宣称基础设施承诺为1.4 万亿美元。",
+      "evidence_span": {
+        "start": 2793,
+        "end": 2880
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_1048d646",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": null,
+      "object": "causal_claim",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as causal claim based on explicit driver/causality wording.",
+      "evidence_text": "知情⼈⼠告诉 CNBC，这家⼈⼯智能公司正在提供⼀个更低的数字和更明确的时间表⽤于其计划中的⽀出，因为⼈们普遍担⼼扩张雄⼼可能过⼤，超出了随之⽽来的潜在收⼊。",
+      "evidence_span": {
+        "start": 3127,
+        "end": 3206
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.472,
+        "calibrated": 0.4731,
+        "final": 0.4731
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_c4c6742f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "203",
+      "numeric_value": 203.0,
+      "unit": null,
+      "currency": null,
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "OpenAI is projecting that its total revenue for 2030 will be more than $280 billion, with nearly equal contributions from its consumer and enterprise businesses, said the sources, who asked not to be named because the information is private. The spending plan the company is oPering is meant to more directly tie to its",
+      "evidence_span": {
+        "start": 3207,
+        "end": 3527
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_485c9ade",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "203",
+      "numeric_value": 203.0,
+      "unit": null,
+      "currency": null,
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "知情⼈⼠表示（因信息属于私⼈性质⽽要求匿名），OpenAI 预测其 2030 年的总收⼊将超过 2,800 亿美元，消费者业务和企业业务将⼏乎各贡献⼀半。",
+      "evidence_span": {
+        "start": 3569,
+        "end": 3646
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-21T17:05:13+00:00",
+        "observation_time": 1771693513
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "The AI company has faced mounting concerns about whether it can ever generate enough revenue to cover its costs.",
+      "evidence_span": {
+        "start": 227,
+        "end": 340
+      },
+      "reflow_candidate": true,
+      "subject_hint": null
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这家⼈⼯智能公司⾯临越来越多的担忧，即其是否能够产⽣⾜够的收⼊来覆盖成本。",
+      "evidence_span": {
+        "start": 341,
+        "end": 378
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/0ccfa5125a0b507b29078e186da741a604d8747dfff2a973f53206f8df505481.jpg)",
+      "evidence_span": {
+        "start": 570,
+        "end": 650
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Florian Gaertner | Photothek | Getty Images",
+      "evidence_span": {
+        "start": 769,
+        "end": 813
+      },
+      "reflow_candidate": true,
+      "subject_hint": null
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "The artiHcial intelligence company is providing a lower number and more deHned timeline for its planned spending, sources told CNBC, as broader concerns mounted that expansion ambitions were too great for the potential revenue that would follow.",
+      "evidence_span": {
+        "start": 1089,
+        "end": 1335
+      }
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "expected revenue growth, the people said.",
+      "evidence_span": {
+        "start": 1738,
+        "end": 1780
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "该公司提供的⽀出计划旨在更直接地与其预期的收⼊增⻓挂钩。",
+      "evidence_span": {
+        "start": 1858,
+        "end": 1886
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "KEY POINTS",
+      "evidence_span": {
+        "start": 1887,
+        "end": 1898
+      },
+      "reflow_candidate": true,
+      "subject_hint": null
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "The AI company has faced mounting concerns about whether it can ever generate enough revenue to cover its costs.",
+      "evidence_span": {
+        "start": 2109,
+        "end": 2222
+      },
+      "reflow_candidate": true,
+      "subject_hint": null
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这家⼈⼯智能公司⾯临越来越多的担忧，即其是否能够产⽣⾜够的收⼊来覆盖成本。",
+      "evidence_span": {
+        "start": 2222,
+        "end": 2259
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Florian Gaertner | Photothek | Getty Images",
+      "evidence_span": {
+        "start": 2564,
+        "end": 2608
+      },
+      "reflow_candidate": true,
+      "subject_hint": null
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "The artiHcial intelligence company is providing a lower number and more deHned timeline for its planned spending, sources told CNBC, as broader concerns mounted that expansion ambitions were too great for the potential revenue that would follow.",
+      "evidence_span": {
+        "start": 2881,
+        "end": 3127
+      }
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "expected revenue growth, the people said.",
+      "evidence_span": {
+        "start": 3527,
+        "end": 3569
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 18,
+      "CAUSAL_CLAIM_FACT": 2
+    },
+    "avg_fact_confidence": 0.6205,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 4,
+    "low_confidence_count": 16,
+    "observation_count": 13,
+    "sentinel_block_count": 5,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 41,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 1,
+      "pattern_counts": {
+        "phone": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "KEY POINTS",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-02-21T17:05:13+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1771693513,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source",
+    "missing_tickers"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block"
+}

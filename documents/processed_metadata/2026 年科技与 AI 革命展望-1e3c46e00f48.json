@@ -1,0 +1,209 @@
+{
+    "company_focus": "Wedbush Securities",
+    "entities": [
+      {"name": "Wedbush Securities", "type": "Company"},
+      {"name": "NVIDIA", "type": "Company"},
+      {"name": "Microsoft", "type": "Company"},
+      {"name": "Apple", "type": "Company"},
+      {"name": "Tesla", "type": "Company"},
+      {"name": "Google", "type": "Company"},
+      {"name": "Amazon", "type": "Company"},
+      {"name": "Meta", "type": "Company"},
+      {"name": "Palantir", "type": "Company"},
+      {"name": "Broadcom", "type": "Company"},
+      {"name": "TSMC", "type": "Company"},
+      {"name": "AMD", "type": "Company"},
+      {"name": "Micron", "type": "Company"},
+      {"name": "CoreWeave", "type": "Company"},
+      {"name": "Iren Limited", "type": "Company"},
+      {"name": "Shopify", "type": "Company"},
+      {"name": "Salesforce", "type": "Company"},
+      {"name": "ServiceNow", "type": "Company"},
+      {"name": "SoundHound", "type": "Company"},
+      {"name": "Oracle", "type": "Company"},
+      {"name": "IBM", "type": "Company"},
+      {"name": "Snowflake", "type": "Company"},
+      {"name": "MongoDB", "type": "Company"},
+      {"name": "Palo Alto Networks", "type": "Company"},
+      {"name": "CrowdStrike", "type": "Company"},
+      {"name": "Zscaler", "type": "Company"},
+      {"name": "GE Vernova", "type": "Company"},
+      {"name": "Oklo", "type": "Company"},
+      {"name": "AI Revolution", "type": "Sector"},
+      {"name": "Big Tech Cap-Ex", "type": "Metric"},
+      {"name": "Tech Stocks Return", "type": "Metric"},
+      {"name": "Global Semiconductor Market", "type": "Metric"},
+      {"name": "Cybercrime Cost", "type": "Metric"},
+      {"name": "Global Autonomous Vehicle Market", "type": "Metric"}
+    ],
+    "relations": [
+      {
+        "source": "Big Tech",
+        "target": "Big Tech Cap-Ex",
+        "type": "FORECAST_SPENDING",
+        "properties": {
+          "year": "2026E",
+          "value": "$550 billion to $600 billion",
+          "numeric_value": 575000000000.0,
+          "unit": "USD",
+          "logic": "Wedbush forecasts Big Tech cap-ex to be in the $550B-$600B range for 2026.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Tech Sector",
+        "target": "Tech Stocks Return",
+        "type": "MARKET_OUTLOOK",
+        "properties": {
+          "year": "2026E",
+          "value": "up 20%",
+          "numeric_value": 0.2,
+          "unit": "percentage",
+          "logic": "Wedbush expects tech stocks to be up another 20% in 2026 as AI hits its stride.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "NVIDIA",
+        "target": "AI Revolution",
+        "type": "MARKET_LEADERSHIP",
+        "properties": {
+          "year": "2025-2026",
+          "value": "undisputed leading supplier",
+          "numeric_value": null,
+          "unit": null,
+          "logic": "NVIDIA remains the undisputed leading supplier of GPUs; its chips are the heart of the AI Revolution.",
+          "weight": 1.0,
+          "is_forecast": false
+        }
+      },
+      {
+        "source": "Wedbush Securities",
+        "target": "CoreWeave",
+        "type": "LIST_ADDITION",
+        "properties": {
+          "year": "2026E",
+          "value": "Added to IVES AI 30",
+          "numeric_value": null,
+          "unit": null,
+          "logic": "CoreWeave added to IVES AI 30 list for providing critical AI infrastructure.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Wedbush Securities",
+        "target": "Salesforce",
+        "type": "LIST_REMOVAL",
+        "properties": {
+          "year": "2026E",
+          "value": "Removed from IVES AI 30",
+          "numeric_value": null,
+          "unit": null,
+          "logic": "Removed due to slower than expected monetization of Agentforce strategy.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "NVIDIA",
+        "target": "Revenue Multiplier",
+        "type": "ECONOMIC_IMPACT",
+        "properties": {
+          "year": "2026E",
+          "value": "$8-$10",
+          "numeric_value": 9.0,
+          "unit": "USD",
+          "logic": "For every $1 spent on an Nvidia GPU chip there is an $8-$10 multiplier across the tech sector.",
+          "weight": 0.5,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Global Semiconductor Market",
+        "target": "Market Size",
+        "type": "MARKET_FORECAST",
+        "properties": {
+          "year": "2040E",
+          "value": "$1.7 trillion - $2.4 trillion",
+          "numeric_value": 2050000000000.0,
+          "unit": "USD",
+          "logic": "Expected market reach by 2040 driven by AI, 5G, and IoT.",
+          "weight": 0.5,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Broadcom",
+        "target": "AI Revenue Growth",
+        "type": "REVENUE_DRIVER",
+        "properties": {
+          "year": "2026E",
+          "value": "> 50%-60%",
+          "numeric_value": 0.55,
+          "unit": "percentage",
+          "logic": "2026 AI revenue expected to exceed 2025's growth rate of 50%-60%.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Tesla",
+        "target": "Market Cap",
+        "type": "VALUATION_FORECAST",
+        "properties": {
+          "year": "2026E",
+          "value": "$1 trillion (Autonomous segment)",
+          "numeric_value": 1000000000000.0,
+          "unit": "USD",
+          "logic": "The autonomous piece alone is worth $1 trillion to the Tesla story.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Palantir",
+        "target": "Market Cap",
+        "type": "VALUATION_FORECAST",
+        "properties": {
+          "year": "2028E",
+          "value": "$1 trillion",
+          "numeric_value": 1000000000000.0,
+          "unit": "USD",
+          "logic": "Wedbush sees Palantir as a trillion-market cap over the next three years.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Cybercrime",
+        "target": "Cybercrime Cost",
+        "type": "MACRO_THREAT",
+        "properties": {
+          "year": "2027E",
+          "value": "$23 trillion",
+          "numeric_value": 23000000000000.0,
+          "unit": "USD",
+          "logic": "Cost of cybercrime expected to reach $23 trillion by 2027.",
+          "weight": 0.5,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Microsoft",
+        "target": "Capex Growth",
+        "type": "FORECAST_SPENDING",
+        "properties": {
+          "year": "FY26E",
+          "value": "higher than FY25",
+          "numeric_value": null,
+          "unit": null,
+          "logic": "MSFT looks to bring more data center capacity online to capitalize on strong demand.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      }
+    ]
+  }

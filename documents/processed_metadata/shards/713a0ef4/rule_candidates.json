@@ -1,0 +1,186 @@
+{
+  "status": "ok",
+  "doc_id": "4c090c917c80",
+  "content_hash": "4c090c917c806aef82c347a73355ecb411f74cd5902c8d817b7e3828cbdbfee3",
+  "source_folder": "documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况",
+  "source_files": {
+    "md": "documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况.md",
+    "content_list": "documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况+内容列表.json",
+    "layout": "documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况+布局.json",
+    "model": "documents/研报/高盛：为数据中心供能_发电机供需背景及卡特彼勒涡轮机订单情况/ee5f1e34-e50b-4f74-be84-964b0abb8633_model.json"
+  },
+  "source": "GS",
+  "source_full_name": "Goldman Sachs",
+  "source_account": "GS",
+  "title": "Americas Machinery: Powering Data Centers: Generator supply-demand in context & CAT turbine orders",
+  "subtitle": "We estimate CAT & CMI will deliver data center backup generator supply of",
+  "language": "en",
+  "publish_date_raw": "11 July 2025",
+  "publish_date_iso": "2025-07-11T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1752192000,
+  "ingest_time": 1771156275,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 7,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 92,
+      "list": 2,
+      "header": 22,
+      "footer": 7,
+      "image": 4,
+      "page_number": 6,
+      "table": 2
+    },
+    "table_count": 2,
+    "image_count": 4,
+    "text_count": 92,
+    "list_count": 2
+  },
+  "tickers": [
+    "CAT",
+    "CMI",
+    "CRH",
+    "EME",
+    "GNRC",
+    "GS",
+    "META",
+    "MLM",
+    "PCAR",
+    "REG",
+    "RSG",
+    "TRMB",
+    "URI",
+    "WAB",
+    "WM"
+  ],
+  "primary_ticker": "CAT",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "capacity",
+    "performance"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "CAT",
+      "CMI",
+      "CRH"
+    ],
+    "candidate_count": 4,
+    "relation_type_counts": {
+      "SUPPLIES": 3,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "SUPPLIES": 3,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 4,
+        "accepted_candidate_count": 4,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "CMI",
+        "target_eid_candidate": "CAT",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "We come away from visits to CMI and CAT large engine facilities constructive on (i) the sustainability of data center demand at 2025E production levels (supply-demand below) and (ii) CAT's emerging opportunity to benefit from turbine prime power sales, as mana",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1752192000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CAT",
+        "target_eid_candidate": "CMI",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "# We estimate CAT & CMI will deliver data center backup generator supply of  $\\sim 6 - 7$  GW this year compared to incremental data center computing",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1752192000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CMI",
+        "target_eid_candidate": "CAT",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "capacity of  $\\sim 13$  GW (per our global team). We come away from running this analysis incrementally positive on the sustainability of CMI & CAT data center earnings at 2025E production rates, as CAT & CMI are viewed as the primary options for data center b",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1752192000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CMI",
+        "target_eid_candidate": "CAT",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "capacity of  $\\sim 13$  GW (per our global team). We come away from running this analysis incrementally positive on the sustainability of CMI & CAT data center earnings at 2025E production rates, as CAT & CMI are viewed as the primary options for data center b",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1752192000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

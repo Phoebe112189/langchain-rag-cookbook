@@ -1,0 +1,137 @@
+# 删除报告：CPU芯片_中国ARM架构CPU占比提升_海外品牌仍占主导.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/CPU芯片_中国ARM架构CPU占比提升_海外品牌仍占主导.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__CPU___ARM_CPU__753b98c1.md
+
+## 统计
+- 原始行数: 149
+- 正则后行数: 31
+- 最终行数: 31
+- 正则删除行数(估算): 59
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 59
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOpZW7icWiasUNsfAW7db8ZLvoQR1Ewj34XLTiaGic2S0OH7vuJianicTniaN4g/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOooGXcBqnWY6laK5jQT4S0KjvrszTSLIX9gLkNwmiczYD28puTJxVkyQ/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 更新下载，如已领取请忽略！《服务器基础知识全解终极版（第二版)》（含PPT和PDF）近日完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SlSjgzo4xMQ8lT8CuEwjbZAB3g9Swh9iaG5KKX8oMPGNP6pq8dpvREG9O6X5yVFLuJEjAfCPzpiaf5g/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SlSjgzo4xMQ8lT8CuEwjbZASiawqfWKcyCEvLudOfibb7cBoRR1q8ZLfWB7Hu55L1Ukv6741Gmot82Q/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 中国CPU市场稳步增长。根据中商情报网披露数据，24年中国CPU市场规模约为2300亿元，对应20-24年CAGR为8.6%，市场稳步增长。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SlSjgzo4xMQ8lT8CuEwjbZAPqUFcS5MXHj5k6MlBvWMTtp3aMRcvXSdNQEFwSsDqJ8ibtHAmTmne9Q/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOh5sacHRFzMGSNUgSPe7HIMhGN14UcghWvDOXJmlRVH5Fk7E8JRItbQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaONnKWkNCJvuf48iaaFJ7gHXyTRGO9eRxQZYQkZ7ic1PXb4rda2ELze5rg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaORzBiauqo4k8YV3evTPZXkrUv3qty1ZkFBwDYNvufiaiauYQrp6H9f4aiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOyVJsh88ZibV8zCPJia61BJlCkTibm2T893CssBSAmK0IYdMUsUXyCTNdA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOqhozDMPaJQr6Ln9yfoUkKaVthFv6pFurfZSdbO7nNjsY13W97ayicRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOecvNC2RD94ZJZkUNqwWVguphLBzDvQnibjByrM7mk1wichfA6J6wVFkg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOs3lZ1acMWh5wFQriaPkFR6B5CWMge5ib68TGpgwIY0WyQstnZ0MyOxKA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaODP6micEx3vECLHhRH9RfdX3b3kwGffC07jzrVNFbJyiajeSDbOct8qYQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOfcGUW6uc4WN3DnCBmJ5M1jf0icDus31aXGxcw9Kb5n04qWQIHC7yoFg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOP7rZB1Mwu5vMHTX4SaNyvAEDFC4Licfl0n2SuJeDBticbKgacEbvHuQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOnct06jibv8zrZqb3GhXmibK0drIlop3q5z4fSaC9TeCKBrgfl0qGCIjQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOAsAeCCAPoNCUBiaTZFRjRDFDD3Q9yYrVm2qOw0HpicB9C7zQaqz0LkeQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOD7ia2QU4hJq7kn6hgXXop95AX2XVRE1KOSYbKG4j8zbpAwPS8uhe4Jg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaODuZtlhdziaYv6pudY5ibI8W91libxhZAwjkZttwwaUdicnuHBP1FDD9rfQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaONllzEaugUqVXtVDEe0BpDNOIaQ0YAvHuCMNsENAXKZNCfVhoLibC1cA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaO1xzKmbjzo5hIwew1eX63UaxoibHH1R5yKh6UmFIXibUvkibfZy71p0ibeA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOPRfkPsyyRIia5qZ2FkTrvvj70s63Gsme2bKjicjYHV6lbEiaTZS1nXNhA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOQkpFLa7leOMUCDDZk274UwMhBFFVM448XxkwrmXJMeiauJMfDcsEQtQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOmsnA61DVDKHJVzszMe2f001dmowcjoichJFQvQSibGzHU0OLDJd2EBRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaORHpDS8IXP8zfwjGv3ibyVz1UFd7Aqfrkric67PNc0FtywAnHCe0voCPg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOPVRqYrvOibaLBx6auzha8tybDhtG0yUnUgRoDovkmczGwYKpKnd4HTQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOeWR4wsnu4JribVsqMF7rRAcXq3jfSiaA9hccSicL2EXFwCGJTVXiaMoCzw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaO5dECgVPRapWMb26ViaeyT5KNpq04Yyg4vm2GzuAic3l3bwO5FEPxVjkg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaO5HMMNIlglTOACeEKjibQD4M8UOqfwWs0erlxxXhzUwFptk0kuxEtKbA/640?wx_fmt=png&from=appmsg)
+- 更多内容参考“**重磅报告：2024-2026年中国信创硬件产业发展建议报告**”，第一篇“[2024-2026信创硬件图谱和发展现状](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754883&idx=1&sn=049f9a2b5446c5690f9d2a7161a7774d&scene=21#wechat_redirect)”，第二篇“[2024-2026信创六大CPU架构发展洞察](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754997&idx=1&sn=6c58a5450e1fde1cd05c411ab157a9d4&scene=21#wechat_redirect)”，第三篇“[2024-2026信创整机产业和生态图谱](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754998&idx=1&sn=b728c497d9aed51446a10340dbf7ec56&scene=21#wechat_redirect)”，第四篇“[2024-2026信创六大玩家战略蓝图](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754999&idx=1&sn=8d588bb67eac71e936c9f604263afab7&scene=21#wechat_redirect)”。
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOpZW7icWiasUNsfAW7db8ZLvoQR1Ewj34XLTiaGic2S0OH7vuJianicTniaN4g/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOooGXcBqnWY6laK5jQT4S0KjvrszTSLIX9gLkNwmiczYD28puTJxVkyQ/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 更新下载，如已领取请忽略！《服务器基础知识全解终极版（第二版)》（含PPT和PDF）近日完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SlSjgzo4xMQ8lT8CuEwjbZAB3g9Swh9iaG5KKX8oMPGNP6pq8dpvREG9O6X5yVFLuJEjAfCPzpiaf5g/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SlSjgzo4xMQ8lT8CuEwjbZASiawqfWKcyCEvLudOfibb7cBoRR1q8ZLfWB7Hu55L1Ukv6741Gmot82Q/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 中国CPU市场稳步增长。根据中商情报网披露数据，24年中国CPU市场规模约为2300亿元，对应20-24年CAGR为8.6%，市场稳步增长。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SlSjgzo4xMQ8lT8CuEwjbZAPqUFcS5MXHj5k6MlBvWMTtp3aMRcvXSdNQEFwSsDqJ8ibtHAmTmne9Q/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOh5sacHRFzMGSNUgSPe7HIMhGN14UcghWvDOXJmlRVH5Fk7E8JRItbQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaONnKWkNCJvuf48iaaFJ7gHXyTRGO9eRxQZYQkZ7ic1PXb4rda2ELze5rg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaORzBiauqo4k8YV3evTPZXkrUv3qty1ZkFBwDYNvufiaiauYQrp6H9f4aiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOyVJsh88ZibV8zCPJia61BJlCkTibm2T893CssBSAmK0IYdMUsUXyCTNdA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOqhozDMPaJQr6Ln9yfoUkKaVthFv6pFurfZSdbO7nNjsY13W97ayicRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOecvNC2RD94ZJZkUNqwWVguphLBzDvQnibjByrM7mk1wichfA6J6wVFkg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOs3lZ1acMWh5wFQriaPkFR6B5CWMge5ib68TGpgwIY0WyQstnZ0MyOxKA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaODP6micEx3vECLHhRH9RfdX3b3kwGffC07jzrVNFbJyiajeSDbOct8qYQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOfcGUW6uc4WN3DnCBmJ5M1jf0icDus31aXGxcw9Kb5n04qWQIHC7yoFg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOP7rZB1Mwu5vMHTX4SaNyvAEDFC4Licfl0n2SuJeDBticbKgacEbvHuQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOnct06jibv8zrZqb3GhXmibK0drIlop3q5z4fSaC9TeCKBrgfl0qGCIjQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOAsAeCCAPoNCUBiaTZFRjRDFDD3Q9yYrVm2qOw0HpicB9C7zQaqz0LkeQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOD7ia2QU4hJq7kn6hgXXop95AX2XVRE1KOSYbKG4j8zbpAwPS8uhe4Jg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaODuZtlhdziaYv6pudY5ibI8W91libxhZAwjkZttwwaUdicnuHBP1FDD9rfQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaONllzEaugUqVXtVDEe0BpDNOIaQ0YAvHuCMNsENAXKZNCfVhoLibC1cA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaO1xzKmbjzo5hIwew1eX63UaxoibHH1R5yKh6UmFIXibUvkibfZy71p0ibeA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOPRfkPsyyRIia5qZ2FkTrvvj70s63Gsme2bKjicjYHV6lbEiaTZS1nXNhA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOQkpFLa7leOMUCDDZk274UwMhBFFVM448XxkwrmXJMeiauJMfDcsEQtQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOmsnA61DVDKHJVzszMe2f001dmowcjoichJFQvQSibGzHU0OLDJd2EBRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaORHpDS8IXP8zfwjGv3ibyVz1UFd7Aqfrkric67PNc0FtywAnHCe0voCPg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOPVRqYrvOibaLBx6auzha8tybDhtG0yUnUgRoDovkmczGwYKpKnd4HTQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaOeWR4wsnu4JribVsqMF7rRAcXq3jfSiaA9hccSicL2EXFwCGJTVXiaMoCzw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaO5dECgVPRapWMb26ViaeyT5KNpq04Yyg4vm2GzuAic3l3bwO5FEPxVjkg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjkcg3K2H9rRsbe44vfIiaO5HMMNIlglTOACeEKjibQD4M8UOqfwWs0erlxxXhzUwFptk0kuxEtKbA/640?wx_fmt=png&from=appmsg)
+- 更多内容参考“**重磅报告：2024-2026年中国信创硬件产业发展建议报告**”，第一篇“[2024-2026信创硬件图谱和发展现状](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754883&idx=1&sn=049f9a2b5446c5690f9d2a7161a7774d&scene=21#wechat_redirect)”，第二篇“[2024-2026信创六大CPU架构发展洞察](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754997&idx=1&sn=6c58a5450e1fde1cd05c411ab157a9d4&scene=21#wechat_redirect)”，第三篇“[2024-2026信创整机产业和生态图谱](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754998&idx=1&sn=b728c497d9aed51446a10340dbf7ec56&scene=21#wechat_redirect)”，第四篇“[2024-2026信创六大玩家战略蓝图](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754999&idx=1&sn=8d588bb67eac71e936c9f604263afab7&scene=21#wechat_redirect)”。
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

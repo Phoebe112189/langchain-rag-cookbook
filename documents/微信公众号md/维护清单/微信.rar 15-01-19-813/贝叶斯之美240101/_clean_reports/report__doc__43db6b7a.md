@@ -1,0 +1,101 @@
+# 删除报告：复利商业模式_八大特征因子与典型赛道范式.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/复利商业模式_八大特征因子与典型赛道范式.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/_clean_reports/report__doc__43db6b7a.md
+
+## 统计
+- 原始行数: 594
+- 正则后行数: 566
+- 最终行数: 566
+- 正则删除行数(估算): 41
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 41
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcqicnFaBIRAY88eqeItXWD7bU6gFFAT1tPXJCxOAds14AC2ibdwMQZoRQ/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTc2NAFueMwDTfVDlLgxriaibt816o9RMcYzZiaw5EGib8GibSuGeqicWtqD5jA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcdMmQWZoeDg4diaUs0gNooamyZ8HytiaUtJwpWuLWQHVUTDGQYeseyhDw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcxQnNpUMZic2XA8fw70IN0jshQ0vAa1XRWbYoakS7gH50GIEHAD7xOMA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTceXibSIe8blQ9tlqrZeOMbNibLAKdTKTA1zpV5WiahpiaicmibwkNdskgicJuQ/640?wx_fmt=png&from=appmsg)
+- * * *
+- ###   
+- ###   
+- ###   
+- * * *
+- ###   
+- * * *
+- ###   
+- * * *
+- ###   
+- * * *
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- *   ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTc8c7OX13wz1E5DZTfcWu6JaGoyoFwv6eCovSUyjICs8e2BIlS3nYKxw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcCaZleJuKF0s3Ok8Jr9LJib6poyJJ5QnDRgHjz0GViahIFvYZErOCPd6Q/640?wx_fmt=png&from=appmsg)
+- > **外圈曲线**：顾客‑产品‑商业‑竞争‑资本像五节车厢，确保企业眼下运力通顺。  
+- > **内圈曲线**：Loops‑Leverage‑Longevity 三支镜头不断衡量“车厢连接处”是否松动、是否还能继续加速。  
+- **五个 W** 告诉我们_现象_，**三支 L** 揭示_动因_ ——  
+- 用 Loops 找飞轮、用 Leverage 找杠杆、用 Longevity 找半衰期，  
+- 拿出顾客‑产品‑商业‑竞争‑资本的全景视野，  
+- 你就能在复杂商业地图里迅速判断：  
+- “这家公司是在 _加速上坡_，还是已进 _刹车下坡_ ——  
+- > 
+- **财务飞轮**  
+- **飞轮公式**  
+- 从 1987 收购 Dior 开始，Arnault 通过 70 次并购织就奢侈矩阵；每年拿出营收两位数比率砸向创意、门店体验和微电影，让 Louis Vuitton 的毛利年年站稳 **65 %+**。  
+- *   超 700 家子公司整合复杂度；  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcicibyYKOZZzQDnSabbPjoBhtxVzH0yBXEgZKsM06GYZ9tm24ibbMsgxxw/640?wx_fmt=jpeg&from=appmsg)  
+- **技术飞轮**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcMKGAoCclB1vqZsRiatN7uYqLQq40IB7M5UZckHWomqey3gQmLo1JntA/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcqicnFaBIRAY88eqeItXWD7bU6gFFAT1tPXJCxOAds14AC2ibdwMQZoRQ/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTc2NAFueMwDTfVDlLgxriaibt816o9RMcYzZiaw5EGib8GibSuGeqicWtqD5jA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcdMmQWZoeDg4diaUs0gNooamyZ8HytiaUtJwpWuLWQHVUTDGQYeseyhDw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcxQnNpUMZic2XA8fw70IN0jshQ0vAa1XRWbYoakS7gH50GIEHAD7xOMA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTceXibSIe8blQ9tlqrZeOMbNibLAKdTKTA1zpV5WiahpiaicmibwkNdskgicJuQ/640?wx_fmt=png&from=appmsg)
+- * * *
+- ###   
+- ###   
+- ###   
+- * * *
+- ###   
+- * * *
+- ###   
+- * * *
+- ###   
+- * * *
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- *   ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTc8c7OX13wz1E5DZTfcWu6JaGoyoFwv6eCovSUyjICs8e2BIlS3nYKxw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcCaZleJuKF0s3Ok8Jr9LJib6poyJJ5QnDRgHjz0GViahIFvYZErOCPd6Q/640?wx_fmt=png&from=appmsg)
+- > **外圈曲线**：顾客‑产品‑商业‑竞争‑资本像五节车厢，确保企业眼下运力通顺。  
+- > **内圈曲线**：Loops‑Leverage‑Longevity 三支镜头不断衡量“车厢连接处”是否松动、是否还能继续加速。  
+- **五个 W** 告诉我们_现象_，**三支 L** 揭示_动因_ ——  
+- 用 Loops 找飞轮、用 Leverage 找杠杆、用 Longevity 找半衰期，  
+- 拿出顾客‑产品‑商业‑竞争‑资本的全景视野，  
+- 你就能在复杂商业地图里迅速判断：  
+- “这家公司是在 _加速上坡_，还是已进 _刹车下坡_ ——  
+- > 
+- **财务飞轮**  
+- **飞轮公式**  
+- 从 1987 收购 Dior 开始，Arnault 通过 70 次并购织就奢侈矩阵；每年拿出营收两位数比率砸向创意、门店体验和微电影，让 Louis Vuitton 的毛利年年站稳 **65 %+**。  
+- *   超 700 家子公司整合复杂度；  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcicibyYKOZZzQDnSabbPjoBhtxVzH0yBXEgZKsM06GYZ9tm24ibbMsgxxw/640?wx_fmt=jpeg&from=appmsg)  
+- **技术飞轮**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTpuBt7dsXMkHmveVhgnicTcMKGAoCclB1vqZsRiatN7uYqLQq40IB7M5UZckHWomqey3gQmLo1JntA/640?wx_fmt=png&from=appmsg)

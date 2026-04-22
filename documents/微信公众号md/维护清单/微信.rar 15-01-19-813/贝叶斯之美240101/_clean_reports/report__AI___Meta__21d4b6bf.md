@@ -1,0 +1,123 @@
+# 删除报告：证明自己_云与AI应用皆提速_微软与Meta不惧关税.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/证明自己_云与AI应用皆提速_微软与Meta不惧关税.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/_clean_reports/report__AI___Meta__21d4b6bf.md
+
+## 统计
+- 原始行数: 442
+- 正则后行数: 423
+- 最终行数: 423
+- 正则删除行数(估算): 52
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 52
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibP8gnicNwy8kTPeu0f8Ea6BXA5pLYla3IjBejvK4Y8BCibucpLkNiblMcw/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ####   
+- * * *
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDiby9V7MLEt1elkxbSFkloOwvcASl2mXjZobrtV4BAicjGmWNhvesLB2KA/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibzIicDK0jvYWbkktxXkNJAMIQrzfVibKBHpp7GdyrozYSBZsIDf7xwKXg/640?wx_fmt=png&from=appmsg)
+- * * *
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibsGxcoYSbtOeU1VRjicJ4bxa0Pe5PXBqHCxQwHc2tlRedzvQUHv9j6ng/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibbVIug6FTWkswqVf1by93G7Vd2TazMpibLOyFNicbsw3N1Fa3suw4ZNGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibtaYSjC8xMN9T9TH0eecR7TJp8u1YaoEWSbtsT4OTz50E1esJ14rdTA/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibBLZfjt07ictbfoH7RgY9HAT9Sw5jcV3ZxQPtOONp1WPcdaGkyYcgUIg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibCUpic8YuXbuc58VasaicJfQ4cQGvVBnjrFscM8sKoUdIntia5ySZcsYKQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibogDmExOkax7c7FibnGU3t5liaP258R5dZPs3smWic8vqZ6YbiblIr2Kdaw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibVtQ38Hxm0D1w0YkUSbal4jQqZXOWOA8fSrJR8Z2QSYSW5x7lwTj2IA/640?wx_fmt=png&from=appmsg)
+- ###   
+- * * *
+- ###   
+- ###   
+- ###   
+- * * *
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibBAMz04cNdmic1BJaeVPR1G30XbMXuxbzw4Vcu2Wy2jZ0vePHkg7b5icw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDiby9mKkWar1qTCrv1Y0zRMNkNGyW2lym97Cb4nElpHW6GnrbiccicuFgCg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- * * *
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDib9KqpSOq2x5WTOxHicnXjoRPmFw2EiaSdPal5TDM1ZpjlsoibBgvSib6d1w/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibVicb4Z6QaiauB6sBCzlnHhUtv11dCAWveQItPibfOv0eDsdmqC6MFHByA/640?wx_fmt=png&from=appmsg)
+- ###   
+- * * *
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibnvnlxD1yicbiauRj7Cmz9zt1e6ibhPAdibT1I1RpSqql80jViaVcaY48ALQ/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibP8gnicNwy8kTPeu0f8Ea6BXA5pLYla3IjBejvK4Y8BCibucpLkNiblMcw/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ####   
+- * * *
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDiby9V7MLEt1elkxbSFkloOwvcASl2mXjZobrtV4BAicjGmWNhvesLB2KA/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibzIicDK0jvYWbkktxXkNJAMIQrzfVibKBHpp7GdyrozYSBZsIDf7xwKXg/640?wx_fmt=png&from=appmsg)
+- * * *
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibsGxcoYSbtOeU1VRjicJ4bxa0Pe5PXBqHCxQwHc2tlRedzvQUHv9j6ng/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibbVIug6FTWkswqVf1by93G7Vd2TazMpibLOyFNicbsw3N1Fa3suw4ZNGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibtaYSjC8xMN9T9TH0eecR7TJp8u1YaoEWSbtsT4OTz50E1esJ14rdTA/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibBLZfjt07ictbfoH7RgY9HAT9Sw5jcV3ZxQPtOONp1WPcdaGkyYcgUIg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibCUpic8YuXbuc58VasaicJfQ4cQGvVBnjrFscM8sKoUdIntia5ySZcsYKQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibogDmExOkax7c7FibnGU3t5liaP258R5dZPs3smWic8vqZ6YbiblIr2Kdaw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibVtQ38Hxm0D1w0YkUSbal4jQqZXOWOA8fSrJR8Z2QSYSW5x7lwTj2IA/640?wx_fmt=png&from=appmsg)
+- ###   
+- * * *
+- ###   
+- ###   
+- ###   
+- * * *
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibBAMz04cNdmic1BJaeVPR1G30XbMXuxbzw4Vcu2Wy2jZ0vePHkg7b5icw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDiby9mKkWar1qTCrv1Y0zRMNkNGyW2lym97Cb4nElpHW6GnrbiccicuFgCg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- * * *
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDib9KqpSOq2x5WTOxHicnXjoRPmFw2EiaSdPal5TDM1ZpjlsoibBgvSib6d1w/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibVicb4Z6QaiauB6sBCzlnHhUtv11dCAWveQItPibfOv0eDsdmqC6MFHByA/640?wx_fmt=png&from=appmsg)
+- ###   
+- * * *
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRictRYv9G8KlhtSyZ4IWfDibnvnlxD1yicbiauRj7Cmz9zt1e6ibhPAdibT1I1RpSqql80jViaVcaY48ALQ/640?wx_fmt=png&from=appmsg)

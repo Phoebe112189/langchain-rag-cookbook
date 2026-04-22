@@ -1,0 +1,26 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "62face1e-e9c9-4a11-9df5-f32d5a5b6991",
+  "thread_id": null,
+  "task_id": null,
+  "run_id": null,
+  "source_app": "claude",
+  "ts": "2026-03-29T13:36:20.029107+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "claude",
+    "auto-import",
+    "62face1e-e9c"
+  ],
+  "excerpt": "user: 全文文本匹配（Entity Alignment Check）绕过了元数据缺失的问题，实现了“逻辑上的找回”。具体是如何实现的，是稳定的机制还是你用LLM实现的。是否存在过拟合，可复现性如何？\nassistant: 好问题。让我直接读代码确认实际实现。\nNow let me check where it's called in the retrieve flow and the init config:\n代码全部读完了。回答你的问题：\n\n---\n\n## Entity Alignment 机制分析\n\n### 实现方式：**纯规则，零 LLM，完全确定性**\n\n整条链路没有任何 LLM 调用，全是字符串匹配：\n\n```\n查询 → _extract_entity_names(regex) → _check_entity_alignment(字符串比对) → 分数 × 0.3\n```\n\n具体两步：\n\n**① 实体提取** `_extract_entity_names()` — 4 条正则规则：\n- 全大写词 `[A-Z]{2,8}`：提取 `NVDA`, `TSMC`, `AMD`\n- 大小写无关匹配 `nvda|nvidia`\n- 首字母大写 `[A-Z][a-z]{2,15}`：提取 `Goldman`, `Copper`\n- 硬编码的 22 个中→英映射表：`\"英伟达\"→\"NVIDIA\"`, `\"半导体\"→\"Semiconductor\"` 等\n\n**② 文档对齐检查** `_check_entity_alignment()` — 3 层回退：\n1. metadata 精确匹配：`eid`, `primary_eid`, `primary_ticker` 字段 `.upper() in set`\n2. `entity_eids` 数组遍历匹配\n3. **内容回退**：`doc.page_content[:500].upper()` 中做子串 `in` 匹配\n\n这就是你说的\"绕过 metadata 缺失\"的核心——第 3 层。对那 8473 个 `eid=None` 的 chunk，只要正文",
+  "summary": "user: 全文文本匹配（Entity Alignment Check）绕过了元数据缺失的问题，实现了“逻辑上的找回”。具体是如何实现的，是稳定的机制还是你用LLM实现的。是否存在过拟合，可复现性如何？\nassistant: 好问题。让我直接读代码确认实际实现。\nNow let me check where it's called in the retrieve flow and the init config:\n代码全部读完了。回答你的问题：\n\n---\n\n## Entity Alignment 机制分析\n\n### 实现方式：**纯规则，零 LLM，完全确定性**\n\n整条链路没有任何 LLM 调用，全是字符串匹配：\n\n```\n查询 → _extract_entity_names(regex) → _check_entity_alignment(字符串比对) → 分数 × 0.3\n```\n\n具体两步：\n\n**① 实体提取** `_extract_entity_names()` — 4 条正则规则：\n- 全大写词 `[A-Z]{2,8}`：提取 `NVDA`, `TSMC`, `AMD`\n- 大小写无关匹配 `nvda|nvidia`\n- 首字母大写 `[A-Z][a-z]{2,15}`：提取 `Goldman`, `Copper`\n- 硬编码的 22 个中→英映射表：`\"英伟达\"→\"NVIDIA\"`, `\"半导体\"→\"Semiconductor\"` 等\n\n**② 文档对齐检查** `_check_entity_alignment()` — 3 层回退：\n1. metadata 精确匹配：`eid`, `primary_eid`, `primary_ticker` 字段 `.upper() in set`\n2. `entity_eids` 数组遍历匹配\n3. **内容回退**：`doc.page_content[:500].upper()` 中做子串 `in` 匹配\n\n这就是你说的\"绕过 metadata 缺失\"的核心——第 3 层。对那 8473 个 `eid=None` 的 chunk，只要正文",
+  "payload": {
+    "user_text_excerpt": "全文文本匹配（Entity Alignment Check）绕过了元数据缺失的问题，实现了“逻辑上的找回”。具体是如何实现的，是稳定的机制还是你用LLM实现的。是否存在过拟合，可复现性如何？",
+    "assistant_text_excerpt": "好问题。让我直接读代码确认实际实现。\nNow let me check where it's called in the retrieve flow and the init config:\n代码全部读完了。回答你的问题：\n\n---\n\n## Entity Alignment 机制分析\n\n### 实现方式：**纯规则，零 LLM，完全确定性**\n\n整条链路没有任何 LLM 调用，全是字符串匹配：\n\n```\n查询 → _extract_entity_names(regex) → _check_entity_alignment(字符串比对) → 分数 × 0.3\n```\n\n具体两步：\n\n**① 实体提取** `_extract_entity_names()` — 4 条正则规则：\n- 全大写词 `[A-Z]{2,8}`：提取 `NVDA`, `TSMC`, `AMD`\n- 大小写无关匹配 `nvda|nvidia`\n- 首字母大写 `[A-Z][a-z]{2,15}`：提取 `Goldman`, `Copper`\n- 硬编码的 22 个中→英映射表：`\"英伟达\"→\"NVIDIA\"`, `\"半导体\"→\"Semiconductor\"` 等\n\n**② 文档对齐检查** `_check_entity_alignment()` — 3 层回退：\n1. metadata 精确匹配：`eid`, `primary_eid`, `primary_ticker` 字段 `.upper() in set`\n2. `entity_eids` 数组遍历匹配\n3. **内容回退**：`doc.page_content[:500].upper()` 中做子串 `in` 匹配\n\n这就是你说的\"绕过 metadata 缺失\"的核心——第 3 层。对那 8473 个 `eid=None` 的 chunk，只要正文前 500 字符里出现了 `NVDA` 或 `NVIDIA`，就算对齐。\n\n---\n\n### 稳定性评估\n\n| 维度 | 评价 | 说明 |\n|------|------|------|\n| **确定性** | ✅ 完全确定 | 同一 query + 同一文档集，结果 100% 可复现 |\n| **延迟** | ✅ <1ms | 纯字符串操作，无网络/模型调用 |\n| **安全兜底** | ✅ 有 | `aligned_count == 0` 时保持原序，不破坏结果 |\n| **LLM 依赖** | ✅ 零 | 这一层完全无 LLM |\n\n### 过拟合风险\n\n**存在，但范围可控：**\n\n| 风险点 | 严重度 | 说明 |\n|--------|--------|------|\n| **中→英映射表硬编码 22 个** | 🟡 中 | 覆盖当前文档集的主要实体，但新实体（如新入库的 `META`, `AMZN` 研报）需手动加 |\n| **正则规则偏向英文 ticker** | 🟡 中 | `[A-Z]{2,8}` 对 `NVDA` 完美，但对中文公司简称（\"宁德时代\"）无效 |\n| **前 500 字符截断** | 🟢 低 | 大部分研报标题/摘要在前 500 字符内，但长文档的实体可能在后半段 |\n| **penalty_factor=0.3 是经验值** | 🟢 低 | 没有调参过程，直接设了一个\"大幅下降但不归零\"的值 |\n\n**最大风险**：`_CN_ENTITY_MAP` 的 22 个映射是为当前 `documents/` 目录里的研报量身写的。如果文档集变化（比如加入日股、港股研报），这个映射表就会缺失。\n\n---\n\n### 结论\n\n- **机制本身是稳定可复现的**——纯规则、纯字符串、有兜底\n- **但不具备泛化能力**——中→英映射表和正则规则对当前 NVDA-scope 数据集表现好，换数据集可能需要扩展\n- **25/25 的测试结果**有一定\"数据集内验证\"的性质，不算过拟合但也不算真正的泛化验证\n\n如果要提升泛化性，后续可以：把硬编码的 `_CN_ENTITY_MAP` 改为从 `entity_registry` SQLite 表动态加载（那里有 1112 个实体），就不再依赖手写映射。这算是 Phase 7 plan 里值得补充的一点。需要我更新 plan 加上这个改进吗？\n## 当前 Entity Alignment 机制原理（完整链路）\n\n### 数据流\n\n```\n用户查询 (中/英混合)\n    │\n    ▼\n_extract_entity_names(query)          ← 纯正则，4条规则\n    │ 输出: [\"NVDA\", \"NVIDIA\", \"Semiconductor\"]\n    ▼\n对每个 t"
+  },
+  "need_raw": false,
+  "importance": 40,
+  "blob_ref": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/context_bus/blobs/0f86d2b583fe4c65b3da23a04c8844bb.zst",
+  "blob_size_bytes": 4782
+}

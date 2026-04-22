@@ -1,0 +1,193 @@
+{
+    "company_focus": "J.P. Morgan (Global Macro & Market Strategy)",
+    "entities": [
+        {
+            "name": "J.P. Morgan",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Fannie Mae",
+            "type": "Company"
+        },
+        {
+            "name": "Freddie Mac",
+            "type": "Company"
+        },
+        {
+            "name": "Donald Trump",
+            "type": "Person"
+        },
+        {
+            "name": "Fabio Bassi",
+            "type": "Person"
+        },
+        {
+            "name": "USA",
+            "type": "Macro"
+        },
+        {
+            "name": "Venezuela",
+            "type": "Macro"
+        },
+        {
+            "name": "Greenland",
+            "type": "Macro"
+        },
+        {
+            "name": "Nonfarm Payrolls",
+            "type": "Metric"
+        },
+        {
+            "name": "Unemployment Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "VIX",
+            "type": "Metric"
+        },
+        {
+            "name": "Economic Policy Uncertainty Index",
+            "type": "Metric"
+        },
+        {
+            "name": "Mortgage Spreads",
+            "type": "Metric"
+        },
+        {
+            "name": "Policy Rate",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "USA",
+            "target": "Nonfarm Payrolls",
+            "type": "MACRO_DATA_RELEASE",
+            "properties": {
+                "year": "2025-12",
+                "value": "+50k",
+                "numeric_value": 50000.0,
+                "unit": "count",
+                "logic": "The December labour market report in the U.S. delivered +50k nonfarm payrolls.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "USA",
+            "target": "Unemployment Rate",
+            "type": "MACRO_DATA_RELEASE",
+            "properties": {
+                "year": "2025-12",
+                "value": "4.4%",
+                "numeric_value": 0.044,
+                "unit": "percentage",
+                "logic": "The unemployment rate declined to 4.4% in December 2025.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Policy Rate",
+            "type": "POLICY_EXPECTATION",
+            "properties": {
+                "year": "2026",
+                "value": "On hold",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "J.P. Morgan no longer expects the Fed to cut rates in January and expects policy rates to remain on hold for the remainder of 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Donald Trump",
+            "target": "Mortgage Spreads",
+            "type": "POLICY_INTERVENTION",
+            "properties": {
+                "year": "2026",
+                "value": "Tightening through purchases",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "President Trump indicated Fannie Mae and Freddie Mac would purchase $200bn of mortgage bonds to tackle housing affordability.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Fannie Mae",
+            "target": "Mortgage Bonds",
+            "type": "ASSET_PURCHASE",
+            "properties": {
+                "year": "2026",
+                "value": "$200 billion",
+                "numeric_value": 200.0,
+                "unit": "USD_billion",
+                "logic": "Plan to purchase $200bn of mortgage bonds collectively with Freddie Mac.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Freddie Mac",
+            "target": "Mortgage Bonds",
+            "type": "ASSET_PURCHASE",
+            "properties": {
+                "year": "2026",
+                "value": "$200 billion",
+                "numeric_value": 200.0,
+                "unit": "USD_billion",
+                "logic": "Plan to purchase $200bn of mortgage bonds collectively with Fannie Mae.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Venezuela",
+            "target": "Geopolitical Risk",
+            "type": "RISK_EVENT",
+            "properties": {
+                "year": "2026",
+                "value": "Increasing tension",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Events in Venezuela contributing to fresh momentum in geopolitical risk.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Greenland",
+            "target": "Geopolitical Risk",
+            "type": "RISK_EVENT",
+            "properties": {
+                "year": "2026",
+                "value": "Headlines",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Greenland headlines contributing to increasing geopolitical strains.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Economic Policy Uncertainty Index",
+            "target": "VIX",
+            "type": "MARKET_DIVERGENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Wide gap",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The wide gap between U.S. Economic Policy Uncertainty and VIX suggests markets are buoyed by procyclical environment.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

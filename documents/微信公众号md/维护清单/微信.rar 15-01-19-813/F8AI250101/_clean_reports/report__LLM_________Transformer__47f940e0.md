@@ -1,0 +1,121 @@
+# 删除报告：超越标准LLM____线性注意力混合模型_文本扩散模型_代码世界模型和小递归Transformer模型.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/超越标准LLM____线性注意力混合模型_文本扩散模型_代码世界模型和小递归Transformer模型.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__LLM_________Transformer__47f940e0.md
+
+## 统计
+- 原始行数: 695
+- 正则后行数: 548
+- 最终行数: 548
+- 正则删除行数(估算): 51
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 51
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfrDM6uRG0cwtGYoFYCDuOlWb6lG9MdlC1C3f2qCiarBibHL8hmO2eqPag/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfEVHtjY05XWVqn1y7nMGRf0QIa5ib42EQGLlk8WeucJiaxXKlGVG2Gn2A/640?wx_fmt=jpeg&from=appmsg)图 1：LLM 架构概览。本文主要介绍图中黑色方框内的架构。解码器式 Transformer 架构已在我的文章《架构大对比》中介绍。其他非框架式架构可能会在以后的文章中进行介绍。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfJhzzrhCDRc7zRFicicUS2KCk7RskufeiajUfToljGpJLVj1jz3B9VS0UA/640?wx_fmt=jpeg&from=appmsg)图 2：过去一年中发布的最值得关注的解码器式变压器概览。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPf9pSUtfBOLrlSRlwJVE0IX2ibYPYWlZ8GOxHCQ1q2ajVtjHnVY2bK3zA/640?wx_fmt=jpeg&from=appmsg)图 3. 我在《大型架构比较》（https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison）一文中讨论的架构子集。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfnZe3R0rNchXu3oYVzBibWXMuicmVQ14WicBykzIJMpmBb8uZpxbttajDw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfZnM2WzLHgGPqlcS9IibA8oBYPH3LASbOBNO4X5QHydSziciapwYlKkgyA/640?wx_fmt=jpeg&from=appmsg)图 4：多头注意力中传统的缩放点积注意力机制的示意图；由于序列长度 n 引起的注意力的二次方成本。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfqKbFo3ebcvlFBLxp3hukkN9P2ewrcUNKVoZHibEC2JsMdFXaIFEDkeQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfpUkIU8EqJwSdrAczG5NzlJhqtPJ5tsUhqYOVgibRlBn4HocuVkatGbw/640?wx_fmt=jpeg&from=appmsg)图 5：线性注意力混合架构概述。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfTab3bSH0lRs3zlY9PiciaPN48fd92u1OMt5vFXXmvMGG2s51qIDYFs0Q/640?wx_fmt=jpeg&from=appmsg)图 6：带有门控注意力和门控 DeltaNet 的 Qwen3-Next。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfvo92leqoibMcqrPPcmDlYbJ0WYL5xOTEn31gNYLA7aaSicavqybYkNQw/640?wx_fmt=png&from=appmsg)图 7：之前的“常规”Qwen3 模型（左）与 Qwen3-Next（右）并排显示。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfT4OCEoayL5nicbJYVaeiaZOibyAzJYK0CMRLNLwVbW4Jy5qBFddW8Yic7w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfBdPukdIyvsGT4vez1j5pjRKHRBC2Gcp4JtweRtRNRMVW1ibSqzlF0WQ/640?wx_fmt=jpeg&from=appmsg)图 8：门控注意力与门控 DeltaNet 的比较。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPf9LKKYwo72iaGpTw7haIAjk5zmTU7OnVkvjeF2jpajcJGrqaLic4Zk0QQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfy6Uno843iaYdQr0NUC0ibS2ExTJEkhuEfaP21MlCzZd8BuWvULRr6Bhw/640?wx_fmt=jpeg&from=appmsg)图 9：传统的注意力机制（再次），其规模随标记数_n的增加而扩大_。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPftWO4hkyYXBjq1iceRDibeVjkQgWqcspZ3Oc6dmF3noobWBAUbv2tu7yw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfj3VibojF51IDiaJDyWVdVibCT7jkM7luzTFYefjk9haqln1EUqxAibAIfw/640?wx_fmt=jpeg&from=appmsg)图 10：KV 缓存大小增长的比较。3:1 的比例指的是门控 DeltaNet 与完整注意力层的比例。计算假设 emb\_dim=2048，n\_heads=16，n\_layers=48，bf16。您可以在这里找到重现此问题的代码：https://github.com/rasbt/LLMs-from-scratch/tree/main/ch04/08\_deltanet。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfRwibyIS08xqG3j4a4nXwjpbmUERRlJkmXBGPtyHl1BCnEOKAicFwBwaA/640?wx_fmt=png&from=appmsg)图 11：Qwen3-Next 和 Kimi Linear 并排显示。
+- Kimi Linear 通过 Kimi Delta Attention (KDA) 机制改进了 Qwen3-Next 的线性注意力机制，而 KDA 本质上是 Gated DeltaNet 的改进版。Qwen3  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPflKrsX0BWMOuR9p5iboeCMIewZDnjsjzicFAiaBSnVgO90ibbhQuzbwAxqQ/640?wx_fmt=jpeg&from=appmsg)图 12：来自 Kimi Linear 论文 (arxiv.org/abs/2510.26692) 的带注释的图，显示 Kimi Linear 与 GatedDeltaNet 一样快，并且比具有多头潜在注意力的架构（如 DeepSeek V3/R1）快得多，同时具有更高的基准性能。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPftXrdX77sMTM2frwZ917JU35PwIvlrDobjwB47oJ6VQEhZOQqXaCFnQ/640?wx_fmt=jpeg&from=appmsg)图 13：这是我在 2022 年发表的第一篇 Substack 文章中的图像扩散过程示意图。在这里，高斯噪声从左到右添加，模型的任务是学习如何去除噪声（从右到左）。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPf1zt4dnLFC6gffWialp6KwqBolJQSW1cr4z7krV957kLfJn90GvE12LQ/640?wx_fmt=jpeg&from=appmsg)图 14：本节介绍文本扩散模型。
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhIUh507BdBQSz19ciawe3TPf5Rugqn5pguibMExya0r5poicRXzsr31wly9jmAxbNTS5O4ic5jVLwYaLw/640?wx_fmt=gif&from=appmsg)图 15：使用 8B LLaDA 模型的去噪过程示意图。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfvNUpGXRNBpkpa1hHDzylhf9M2ibMw49TtgIgcH0tBJ0f7vHX1FyMDEQ/640?wx_fmt=jpeg&from=appmsg)图 16：来自 ParallelBench：理解扩散 LLM 中并行解码的权衡论文（arxiv.org/abs/2510.04767）的带注释的图，显示了并行解码的问题。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfP2kbP3xr8icZyyxAhgvunTg3Hia8RFwPJvCmdz3ic0wY8wxtAtl7RFnlw/640?wx_fmt=png&from=appmsg)图 17：（更快的）扩散 LLM（Gemini Diffusion）与快速自回归 LLM（Gemini 2.0 Flash-Lite）的基准性能比较。数据来自 https://deepmind.google/models/gemini-diffusion/#capabilities。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfb6vSJ3wGzTicmNJGeEXozxQ1MeP5sPuYYHec1GfeoEkepl6iahhvy7Og/640?wx_fmt=jpeg&from=appmsg)图 18：世界模型系统的概念概述。智能体通过观察其当前状态 (t) 并采取行动 (t) 来实现既定目标，从而与环境进行交互。同时，智能体学习一个内部世界模型**l** ，该模型作为环境的心理模拟，使其能够预测结果并在现实世界中执行行动之前进行规划。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfHzt7lygNC5s4cfjLHqKzfogkCjlA7kz3KLKvXicoyDdL4e0W5xXUtzg/640?wx_fmt=png&from=appmsg)图 19：代码世界模型 (CWM) 中的代码执行跟踪示例。该模型预测变量状态如何随着每行代码的执行而逐步演变。在此，该模型有效地模拟了代码的行为。_注释图来自 arxiv.org/abs/2510.02387。_
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfZezkh3XibvHp2U7qaYQ2B3oc5icQcR8HYYz1Oiag8I6mCw8AL332dtibJw/640?wx_fmt=jpeg&from=appmsg)图 20：代码世界模型 (CWM) 与其他流行的 LLM 在编码基准测试 (SWE-bench) 上的性能比较。注释图来自 arxiv.org/abs/2510.02387。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfyr539zC9QI0rUP5OQjNQLRPj79wpBsEibHMbHCOMuLWJOibtVf9Nia8aQ/640?wx_fmt=jpeg&from=appmsg)图 21：LLM 概览；本节为小型递归转换器。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfnpxhtwtl8KwlcUibXhOLtUCMuDibzDsmmotoC1EIiacnJEMGUAg61QHNA/640?wx_fmt=jpeg&from=appmsg)图 22：来自 arcprize.org/arc-agi/1 的示例 ARC-AGI 1 任务（上）和来自 arcprize.org/blog/hrm-analysis 的排行榜上的层次推理模型 (HRM)（下）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfeh55L4BvIPtEDWVLZPcxLPWIX5bdRNHnZWuBr3icQlWsKnibiaA2D3r7A/640?wx_fmt=png&from=appmsg)图 23：微型递归模型 (TRM)。注释图来自 arxiv.org/abs/2510.04871。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfO8bzSHpBXjiaLQOprXiauHxDxH7A45Sib6aB6UZj3c9trzuZ2JF5wXlTw/640?wx_fmt=jpeg&from=appmsg)
+- \+ 成熟可靠的工具  
+- \+ “易于理解”  
+- \+ 可扩展性规律+ 最先进技术\- 昂贵的训练  
+- 成本\- 昂贵的推理成本（上述技巧除外）  
+- \+ 与解码器式转换器相同  
+- \+ 降低长上下文任务的浮点运算/KV内存消耗  
+- \- 增加了复杂性  
+- \+ 迭代去噪是文本处理领域的新思路  
+- \+ 更好的并行性（不依赖下一个标记）  
+- \- 无法流式处理结果  
+- \- 无法从CoT中受益？  
+- \- 工具调用复杂？  
+- \+ 提高代码理解能力的有效方法  
+- \+ 可验证的中间状态  
+- \- 包含可执行代码跟踪会使训练复杂化  
+- \+ 架构非常小巧  
+- \+ 对谜题具有良好的泛化能力  
+- \- 特殊用途模型  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfrDM6uRG0cwtGYoFYCDuOlWb6lG9MdlC1C3f2qCiarBibHL8hmO2eqPag/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfEVHtjY05XWVqn1y7nMGRf0QIa5ib42EQGLlk8WeucJiaxXKlGVG2Gn2A/640?wx_fmt=jpeg&from=appmsg)图 1：LLM 架构概览。本文主要介绍图中黑色方框内的架构。解码器式 Transformer 架构已在我的文章《架构大对比》中介绍。其他非框架式架构可能会在以后的文章中进行介绍。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfJhzzrhCDRc7zRFicicUS2KCk7RskufeiajUfToljGpJLVj1jz3B9VS0UA/640?wx_fmt=jpeg&from=appmsg)图 2：过去一年中发布的最值得关注的解码器式变压器概览。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPf9pSUtfBOLrlSRlwJVE0IX2ibYPYWlZ8GOxHCQ1q2ajVtjHnVY2bK3zA/640?wx_fmt=jpeg&from=appmsg)图 3. 我在《大型架构比较》（https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison）一文中讨论的架构子集。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfnZe3R0rNchXu3oYVzBibWXMuicmVQ14WicBykzIJMpmBb8uZpxbttajDw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfZnM2WzLHgGPqlcS9IibA8oBYPH3LASbOBNO4X5QHydSziciapwYlKkgyA/640?wx_fmt=jpeg&from=appmsg)图 4：多头注意力中传统的缩放点积注意力机制的示意图；由于序列长度 n 引起的注意力的二次方成本。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfqKbFo3ebcvlFBLxp3hukkN9P2ewrcUNKVoZHibEC2JsMdFXaIFEDkeQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfpUkIU8EqJwSdrAczG5NzlJhqtPJ5tsUhqYOVgibRlBn4HocuVkatGbw/640?wx_fmt=jpeg&from=appmsg)图 5：线性注意力混合架构概述。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfTab3bSH0lRs3zlY9PiciaPN48fd92u1OMt5vFXXmvMGG2s51qIDYFs0Q/640?wx_fmt=jpeg&from=appmsg)图 6：带有门控注意力和门控 DeltaNet 的 Qwen3-Next。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfvo92leqoibMcqrPPcmDlYbJ0WYL5xOTEn31gNYLA7aaSicavqybYkNQw/640?wx_fmt=png&from=appmsg)图 7：之前的“常规”Qwen3 模型（左）与 Qwen3-Next（右）并排显示。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfT4OCEoayL5nicbJYVaeiaZOibyAzJYK0CMRLNLwVbW4Jy5qBFddW8Yic7w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfBdPukdIyvsGT4vez1j5pjRKHRBC2Gcp4JtweRtRNRMVW1ibSqzlF0WQ/640?wx_fmt=jpeg&from=appmsg)图 8：门控注意力与门控 DeltaNet 的比较。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPf9LKKYwo72iaGpTw7haIAjk5zmTU7OnVkvjeF2jpajcJGrqaLic4Zk0QQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfy6Uno843iaYdQr0NUC0ibS2ExTJEkhuEfaP21MlCzZd8BuWvULRr6Bhw/640?wx_fmt=jpeg&from=appmsg)图 9：传统的注意力机制（再次），其规模随标记数_n的增加而扩大_。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPftWO4hkyYXBjq1iceRDibeVjkQgWqcspZ3Oc6dmF3noobWBAUbv2tu7yw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfj3VibojF51IDiaJDyWVdVibCT7jkM7luzTFYefjk9haqln1EUqxAibAIfw/640?wx_fmt=jpeg&from=appmsg)图 10：KV 缓存大小增长的比较。3:1 的比例指的是门控 DeltaNet 与完整注意力层的比例。计算假设 emb\_dim=2048，n\_heads=16，n\_layers=48，bf16。您可以在这里找到重现此问题的代码：https://github.com/rasbt/LLMs-from-scratch/tree/main/ch04/08\_deltanet。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfRwibyIS08xqG3j4a4nXwjpbmUERRlJkmXBGPtyHl1BCnEOKAicFwBwaA/640?wx_fmt=png&from=appmsg)图 11：Qwen3-Next 和 Kimi Linear 并排显示。
+- Kimi Linear 通过 Kimi Delta Attention (KDA) 机制改进了 Qwen3-Next 的线性注意力机制，而 KDA 本质上是 Gated DeltaNet 的改进版。Qwen3  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPflKrsX0BWMOuR9p5iboeCMIewZDnjsjzicFAiaBSnVgO90ibbhQuzbwAxqQ/640?wx_fmt=jpeg&from=appmsg)图 12：来自 Kimi Linear 论文 (arxiv.org/abs/2510.26692) 的带注释的图，显示 Kimi Linear 与 GatedDeltaNet 一样快，并且比具有多头潜在注意力的架构（如 DeepSeek V3/R1）快得多，同时具有更高的基准性能。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPftXrdX77sMTM2frwZ917JU35PwIvlrDobjwB47oJ6VQEhZOQqXaCFnQ/640?wx_fmt=jpeg&from=appmsg)图 13：这是我在 2022 年发表的第一篇 Substack 文章中的图像扩散过程示意图。在这里，高斯噪声从左到右添加，模型的任务是学习如何去除噪声（从右到左）。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPf1zt4dnLFC6gffWialp6KwqBolJQSW1cr4z7krV957kLfJn90GvE12LQ/640?wx_fmt=jpeg&from=appmsg)图 14：本节介绍文本扩散模型。
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhIUh507BdBQSz19ciawe3TPf5Rugqn5pguibMExya0r5poicRXzsr31wly9jmAxbNTS5O4ic5jVLwYaLw/640?wx_fmt=gif&from=appmsg)图 15：使用 8B LLaDA 模型的去噪过程示意图。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfvNUpGXRNBpkpa1hHDzylhf9M2ibMw49TtgIgcH0tBJ0f7vHX1FyMDEQ/640?wx_fmt=jpeg&from=appmsg)图 16：来自 ParallelBench：理解扩散 LLM 中并行解码的权衡论文（arxiv.org/abs/2510.04767）的带注释的图，显示了并行解码的问题。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfP2kbP3xr8icZyyxAhgvunTg3Hia8RFwPJvCmdz3ic0wY8wxtAtl7RFnlw/640?wx_fmt=png&from=appmsg)图 17：（更快的）扩散 LLM（Gemini Diffusion）与快速自回归 LLM（Gemini 2.0 Flash-Lite）的基准性能比较。数据来自 https://deepmind.google/models/gemini-diffusion/#capabilities。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfb6vSJ3wGzTicmNJGeEXozxQ1MeP5sPuYYHec1GfeoEkepl6iahhvy7Og/640?wx_fmt=jpeg&from=appmsg)图 18：世界模型系统的概念概述。智能体通过观察其当前状态 (t) 并采取行动 (t) 来实现既定目标，从而与环境进行交互。同时，智能体学习一个内部世界模型**l** ，该模型作为环境的心理模拟，使其能够预测结果并在现实世界中执行行动之前进行规划。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfHzt7lygNC5s4cfjLHqKzfogkCjlA7kz3KLKvXicoyDdL4e0W5xXUtzg/640?wx_fmt=png&from=appmsg)图 19：代码世界模型 (CWM) 中的代码执行跟踪示例。该模型预测变量状态如何随着每行代码的执行而逐步演变。在此，该模型有效地模拟了代码的行为。_注释图来自 arxiv.org/abs/2510.02387。_
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfZezkh3XibvHp2U7qaYQ2B3oc5icQcR8HYYz1Oiag8I6mCw8AL332dtibJw/640?wx_fmt=jpeg&from=appmsg)图 20：代码世界模型 (CWM) 与其他流行的 LLM 在编码基准测试 (SWE-bench) 上的性能比较。注释图来自 arxiv.org/abs/2510.02387。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfyr539zC9QI0rUP5OQjNQLRPj79wpBsEibHMbHCOMuLWJOibtVf9Nia8aQ/640?wx_fmt=jpeg&from=appmsg)图 21：LLM 概览；本节为小型递归转换器。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfnpxhtwtl8KwlcUibXhOLtUCMuDibzDsmmotoC1EIiacnJEMGUAg61QHNA/640?wx_fmt=jpeg&from=appmsg)图 22：来自 arcprize.org/arc-agi/1 的示例 ARC-AGI 1 任务（上）和来自 arcprize.org/blog/hrm-analysis 的排行榜上的层次推理模型 (HRM)（下）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIUh507BdBQSz19ciawe3TPfeh55L4BvIPtEDWVLZPcxLPWIX5bdRNHnZWuBr3icQlWsKnibiaA2D3r7A/640?wx_fmt=png&from=appmsg)图 23：微型递归模型 (TRM)。注释图来自 arxiv.org/abs/2510.04871。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIUh507BdBQSz19ciawe3TPfO8bzSHpBXjiaLQOprXiauHxDxH7A45Sib6aB6UZj3c9trzuZ2JF5wXlTw/640?wx_fmt=jpeg&from=appmsg)
+- \+ 成熟可靠的工具  
+- \+ “易于理解”  
+- \+ 可扩展性规律+ 最先进技术\- 昂贵的训练  
+- 成本\- 昂贵的推理成本（上述技巧除外）  
+- \+ 与解码器式转换器相同  
+- \+ 降低长上下文任务的浮点运算/KV内存消耗  
+- \- 增加了复杂性  
+- \+ 迭代去噪是文本处理领域的新思路  
+- \+ 更好的并行性（不依赖下一个标记）  
+- \- 无法流式处理结果  
+- \- 无法从CoT中受益？  
+- \- 工具调用复杂？  
+- \+ 提高代码理解能力的有效方法  
+- \+ 可验证的中间状态  
+- \- 包含可执行代码跟踪会使训练复杂化  
+- \+ 架构非常小巧  
+- \+ 对谜题具有良好的泛化能力  
+- \- 特殊用途模型  

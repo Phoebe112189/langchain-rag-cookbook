@@ -1,0 +1,103 @@
+# 删除报告：2025_LLM_之年.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/2025_LLM_之年.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__2025_LLM__1ddec9a5.md
+
+## 统计
+- 原始行数: 559
+- 正则后行数: 529
+- 最终行数: 529
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuicp1ZfXTNI8ZyYslErAazV1BpUdLluqSMNhgiayGtRicFk4XKiaPujVq5g/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- #### “推理”之年# 
+- > 
+- #### 智能代理之年# 
+- #### 编码代理和Claude Code之年# 
+- #### 命令行LLM之年# 
+- #### YOLO之年与偏差正则化# 
+- #### 每月200美元订阅服务的一年# 
+- ChatGPT Plus 最初的定价为每月 20 美元，这是Nick Turley根据 Discord 上 Google 表单投票的结果临时决定的。此后，这个价格一直保持不变。
+- OpenAI 也提供类似的 200 美元套餐，名为 ChatGPT Pro。Gemini 的 Google AI Ultra 套餐每月 249 美元，前三个月可享受每月 124.99 美元的优惠价。
+- 我之前每月花100美元订阅Claude，等我目前这笔免费额度（感谢Anthropic公司赠送的预览款）用完后，我会升级到每月200美元的套餐。我也听说很多人愿意支付这个价格。
+- 你需要_频繁_使用模型才能消耗掉价值 200 美元的 API 额度，所以你可能会觉得对大多数人来说，按代币付费更划算。但事实证明，像 Claude Code 和 Codex CLI 这样的工具，一旦你开始给它们布置更复杂的任务，就会消耗大量的代币，以至于每月 200 美元的套餐反而能提供相当可观的折扣。
+- #### 中国顶级开源模型之年# 
+- ![标题为“智能”的柱状图显示了“人工智能分析智能指数；越高越好”，用于比较开放权重的人工智能模型。从左到右的分数：GLM-4.7（68，蓝色）、Kimi K2 Thinking（67，橙色）、MiMo-V2-Flash（66，红色）、DeepSeek V3.2（66，粉色）、MiniMax-M2.1（64，青色）、gpt-oss-120B（高）（61，黑色）、Qwen3 235B A22B 2507（57，橙色）、Apriel-v1.6-15B-Thinker（57，绿色）、gpt-oss-20B（高）（52，黑色）、DeepSeek R1 0528（52，蓝色）、NVIDIA Nemotron 3 Nano（52，绿色）、K2-V2（高）（46，深蓝色）、Mistral Large 3（38，蓝色方格）、QwQ-32B（38，橙色条纹，标记为估计值）、NVIDIA Nemotron 9B V2（37，绿色），OLMo 3 32B Think（36，粉色）。页脚注释：“估算（即将进行独立评估）”，带有条纹图标。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuWUvLYWgjmo9hKgvjlg2j9rz4lM2SRA8WPXx82lgtOK3ia9Bon3BUmoQ/640?wx_fmt=jpeg&from=appmsg)
+- ![英伟达公司股价图表显示，1月27日股价大幅下跌，我已标注为-6000亿美元。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuuPU6feOPd1aTWb4sRUD0icpLV5icOM10CSicjLsAvoRFRRdpsqibHwibEVQ/640?wx_fmt=jpeg&from=appmsg)
+- #### 漫长任务之年# 
+- ![METR 提供的散点图展示了“不同 LLM 完成软件工程任务的时间范围（50% 成功率）”，其中 x 轴为 LLM 发布日期（2020-2025 年），y 轴为人类完成任务的持续时间（30 分钟至 5 小时）。y 轴副标题为“根据我们的数据进行逻辑回归预测，AI 成功率达到 50% 的时间点”。左侧的任务难度标签包括“训练分类器”、“修复小型 Python 库中的错误”、“利用 libiec61850 中的缓冲区溢出漏洞”和“训练对抗鲁棒的图像模型”。绿色圆点表示从 GPT-2（2019 年）接近零完成时间开始，到 GPT-3、GPT-3.5、GPT-4，再到 Claude Opus 4.5（2025 年）接近 5 小时完成时间的指数级提升。灰色圆点表示其他模型，包括 o4-mini、GPT-5 和 GPT-5.1-Codex-Max。虚线趋势线连接数据点，显示能力增长加速。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuormagKbGRb8qmVJUq4zpbVrJHicvqhL6Q8jXub14bCtCcBKYQfNrEGA/640?wx_fmt=jpeg&from=appmsg)
+- #### 提示驱动图像编辑之年# 
+- ![工艺品市场摊位上摆放着陶瓷制品，还有两只鸮鹦鹉。一只鸮鹦鹉在桌子中央，正好奇地看着彩虹花盆附近的陶瓷杯；另一只鸮鹦鹉在桌子右侧边缘的植物标签附近，似乎在查看或啃咬桌角的物品。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSufQDcp00zzm5iaKSKdV3YKOHKPvboCOXFda0tib67udaNp4ygEialibU75A/640?wx_fmt=jpeg&from=appmsg)
+- #### 模型在学术竞赛中荣获金奖之年# 
+- #### Llama 迷路的一年# 
+- #### OpenAI失去领先地位的一年# 
+- #### Gemini 之年# 
+- #### 鹈鹕骑自行车的一年# 
+- ![这辆自行车真不错，车轮是辐条的，车架形状也很好，脚踏板也很棒。鹈鹕的喙是鹈鹕的标志性特征，长长的腿一直延伸到脚踏板。](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSursyyHEMeKoRC2BAWiaOuygRgldvAeQVG0cM6kaYic8DQyj8YHg7mHLHg/640?wx_fmt=png&from=appmsg)
+- #### 我打造110件工具的一年# 
+- ![分析仪表盘截图，顶部显示四个紫色统计卡片：“总访问量 824”、“独立页面数 97”、“今日访问量 26”、“本周访问量 94”。左下方是“访问量随时间变化”折线图，带有“小时/每日”切换按钮（已选择“每日”），显示 12 月 18 日至 12 月 30 日的访问量，峰值出现在 12 月 22 日至 23 日左右，约为 50。右下方是“热门页面”环形图，图例按受欢迎程度排序：terminal-to-html、claude-code-timeline、svg-render、render-markdown、zip-wheel-explorer、codex-timeline、github-ratelimit、image-resize-quality、github-issue-to-markdown、analytics。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuan1ypicz7KhPTBPApm03FrwYwcEQJibicVbYgMx9zVSn1uUntx7oVncEw/640?wx_fmt=jpeg&from=appmsg)
+- #### 告密者之年！# 
+- #### 氛围编码之年# 
+- #### 人工智能浏览器令人担忧的一年# 
+- #### 致命三连胜之年# 
+- ![致命三重威胁（图示）。三个圆圈：获取私人数据、对外沟通能力、接触不可信内容。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuMd9NPLDNaPKjA96jT6OOWgO1h9ohm2bzeKmvkXIl3nsBP0VCN3jj1g/640?wx_fmt=jpeg&from=appmsg)
+- #### 我用手机编程的一年# 
+- #### 合规套件之年# 
+- #### 本地模型已经很好了，但云模型变得更好的一年# 
+- #### 烂泥之年# 
+- #### 数据中心变得极其不受欢迎的一年# 
+- 人工智能实验室不断寻找新的效率方法，以帮助提高模型质量，同时减少每个代币的能源消耗，但这带来的影响是经典的杰文斯悖论——随着代币价格下降，我们找到了更密集的使用方式，例如每月花费 200 美元购买数百万个代币来运行编码代理。
+- #### 我今年的年度金句# 
+- #### 2025年的工作就到此结束了。# 
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuicp1ZfXTNI8ZyYslErAazV1BpUdLluqSMNhgiayGtRicFk4XKiaPujVq5g/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- #### “推理”之年# 
+- > 
+- #### 智能代理之年# 
+- #### 编码代理和Claude Code之年# 
+- #### 命令行LLM之年# 
+- #### YOLO之年与偏差正则化# 
+- #### 每月200美元订阅服务的一年# 
+- ChatGPT Plus 最初的定价为每月 20 美元，这是Nick Turley根据 Discord 上 Google 表单投票的结果临时决定的。此后，这个价格一直保持不变。
+- OpenAI 也提供类似的 200 美元套餐，名为 ChatGPT Pro。Gemini 的 Google AI Ultra 套餐每月 249 美元，前三个月可享受每月 124.99 美元的优惠价。
+- 我之前每月花100美元订阅Claude，等我目前这笔免费额度（感谢Anthropic公司赠送的预览款）用完后，我会升级到每月200美元的套餐。我也听说很多人愿意支付这个价格。
+- 你需要_频繁_使用模型才能消耗掉价值 200 美元的 API 额度，所以你可能会觉得对大多数人来说，按代币付费更划算。但事实证明，像 Claude Code 和 Codex CLI 这样的工具，一旦你开始给它们布置更复杂的任务，就会消耗大量的代币，以至于每月 200 美元的套餐反而能提供相当可观的折扣。
+- #### 中国顶级开源模型之年# 
+- ![标题为“智能”的柱状图显示了“人工智能分析智能指数；越高越好”，用于比较开放权重的人工智能模型。从左到右的分数：GLM-4.7（68，蓝色）、Kimi K2 Thinking（67，橙色）、MiMo-V2-Flash（66，红色）、DeepSeek V3.2（66，粉色）、MiniMax-M2.1（64，青色）、gpt-oss-120B（高）（61，黑色）、Qwen3 235B A22B 2507（57，橙色）、Apriel-v1.6-15B-Thinker（57，绿色）、gpt-oss-20B（高）（52，黑色）、DeepSeek R1 0528（52，蓝色）、NVIDIA Nemotron 3 Nano（52，绿色）、K2-V2（高）（46，深蓝色）、Mistral Large 3（38，蓝色方格）、QwQ-32B（38，橙色条纹，标记为估计值）、NVIDIA Nemotron 9B V2（37，绿色），OLMo 3 32B Think（36，粉色）。页脚注释：“估算（即将进行独立评估）”，带有条纹图标。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuWUvLYWgjmo9hKgvjlg2j9rz4lM2SRA8WPXx82lgtOK3ia9Bon3BUmoQ/640?wx_fmt=jpeg&from=appmsg)
+- ![英伟达公司股价图表显示，1月27日股价大幅下跌，我已标注为-6000亿美元。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuuPU6feOPd1aTWb4sRUD0icpLV5icOM10CSicjLsAvoRFRRdpsqibHwibEVQ/640?wx_fmt=jpeg&from=appmsg)
+- #### 漫长任务之年# 
+- ![METR 提供的散点图展示了“不同 LLM 完成软件工程任务的时间范围（50% 成功率）”，其中 x 轴为 LLM 发布日期（2020-2025 年），y 轴为人类完成任务的持续时间（30 分钟至 5 小时）。y 轴副标题为“根据我们的数据进行逻辑回归预测，AI 成功率达到 50% 的时间点”。左侧的任务难度标签包括“训练分类器”、“修复小型 Python 库中的错误”、“利用 libiec61850 中的缓冲区溢出漏洞”和“训练对抗鲁棒的图像模型”。绿色圆点表示从 GPT-2（2019 年）接近零完成时间开始，到 GPT-3、GPT-3.5、GPT-4，再到 Claude Opus 4.5（2025 年）接近 5 小时完成时间的指数级提升。灰色圆点表示其他模型，包括 o4-mini、GPT-5 和 GPT-5.1-Codex-Max。虚线趋势线连接数据点，显示能力增长加速。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuormagKbGRb8qmVJUq4zpbVrJHicvqhL6Q8jXub14bCtCcBKYQfNrEGA/640?wx_fmt=jpeg&from=appmsg)
+- #### 提示驱动图像编辑之年# 
+- ![工艺品市场摊位上摆放着陶瓷制品，还有两只鸮鹦鹉。一只鸮鹦鹉在桌子中央，正好奇地看着彩虹花盆附近的陶瓷杯；另一只鸮鹦鹉在桌子右侧边缘的植物标签附近，似乎在查看或啃咬桌角的物品。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSufQDcp00zzm5iaKSKdV3YKOHKPvboCOXFda0tib67udaNp4ygEialibU75A/640?wx_fmt=jpeg&from=appmsg)
+- #### 模型在学术竞赛中荣获金奖之年# 
+- #### Llama 迷路的一年# 
+- #### OpenAI失去领先地位的一年# 
+- #### Gemini 之年# 
+- #### 鹈鹕骑自行车的一年# 
+- ![这辆自行车真不错，车轮是辐条的，车架形状也很好，脚踏板也很棒。鹈鹕的喙是鹈鹕的标志性特征，长长的腿一直延伸到脚踏板。](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSursyyHEMeKoRC2BAWiaOuygRgldvAeQVG0cM6kaYic8DQyj8YHg7mHLHg/640?wx_fmt=png&from=appmsg)
+- #### 我打造110件工具的一年# 
+- ![分析仪表盘截图，顶部显示四个紫色统计卡片：“总访问量 824”、“独立页面数 97”、“今日访问量 26”、“本周访问量 94”。左下方是“访问量随时间变化”折线图，带有“小时/每日”切换按钮（已选择“每日”），显示 12 月 18 日至 12 月 30 日的访问量，峰值出现在 12 月 22 日至 23 日左右，约为 50。右下方是“热门页面”环形图，图例按受欢迎程度排序：terminal-to-html、claude-code-timeline、svg-render、render-markdown、zip-wheel-explorer、codex-timeline、github-ratelimit、image-resize-quality、github-issue-to-markdown、analytics。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuan1ypicz7KhPTBPApm03FrwYwcEQJibicVbYgMx9zVSn1uUntx7oVncEw/640?wx_fmt=jpeg&from=appmsg)
+- #### 告密者之年！# 
+- #### 氛围编码之年# 
+- #### 人工智能浏览器令人担忧的一年# 
+- #### 致命三连胜之年# 
+- ![致命三重威胁（图示）。三个圆圈：获取私人数据、对外沟通能力、接触不可信内容。](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIibiaJBRaOwxssh9cncMTvSuMd9NPLDNaPKjA96jT6OOWgO1h9ohm2bzeKmvkXIl3nsBP0VCN3jj1g/640?wx_fmt=jpeg&from=appmsg)
+- #### 我用手机编程的一年# 
+- #### 合规套件之年# 
+- #### 本地模型已经很好了，但云模型变得更好的一年# 
+- #### 烂泥之年# 
+- #### 数据中心变得极其不受欢迎的一年# 
+- 人工智能实验室不断寻找新的效率方法，以帮助提高模型质量，同时减少每个代币的能源消耗，但这带来的影响是经典的杰文斯悖论——随着代币价格下降，我们找到了更密集的使用方式，例如每月花费 200 美元购买数百万个代币来运行编码代理。
+- #### 我今年的年度金句# 
+- #### 2025年的工作就到此结束了。# 

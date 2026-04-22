@@ -1,0 +1,233 @@
+{
+    "company_focus": "Digital Semiconductor Sector / Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Cadence Design Systems",
+            "type": "Company"
+        },
+        {
+            "name": "Advanced Micro Devices",
+            "type": "Company"
+        },
+        {
+            "name": "ARM Holdings",
+            "type": "Company"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "Broadcom",
+            "type": "Company"
+        },
+        {
+            "name": "Synopsys",
+            "type": "Company"
+        },
+        {
+            "name": "OpenAI",
+            "type": "Company"
+        },
+        {
+            "name": "WDC",
+            "type": "Company"
+        },
+        {
+            "name": "AI Infrastructure",
+            "type": "Sector"
+        },
+        {
+            "name": "PC Market",
+            "type": "Sector"
+        },
+        {
+            "name": "Smartphone Market",
+            "type": "Sector"
+        },
+        {
+            "name": "Revenue",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Operating Margin",
+            "type": "Metric"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Licensing Revenue",
+            "type": "Metric"
+        },
+        {
+            "name": "Royalty Revenue",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Cadence Design Systems",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$410",
+                "numeric_value": 410.0,
+                "unit": "USD",
+                "logic": "Goldman Sachs 12-month target price based on 45X multiple applied to normalized EPS of $9.10",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Advanced Micro Devices",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$210",
+                "numeric_value": 210.0,
+                "unit": "USD",
+                "logic": "Goldman Sachs 12-month target price based on 30X P/E multiple applied to normalized EPS of $7.00",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "ARM Holdings",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$120",
+                "numeric_value": 120.0,
+                "unit": "USD",
+                "logic": "Goldman Sachs 12-month target price based on 60X P/E multiple applied to normalized EPS of $2.00",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Cadence Design Systems",
+            "target": "Revenue",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "11%-13% YoY",
+                "numeric_value": 0.12,
+                "unit": "percentage",
+                "logic": "Goldman Sachs expectation for Cadence 2026 YoY revenue growth",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Cadence Design Systems",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$8.55",
+                "numeric_value": 8.55,
+                "unit": "USD",
+                "logic": "Goldman Sachs estimate for Cadence 2026 EPS (excl. SBC)",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Advanced Micro Devices",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$6.55",
+                "numeric_value": 6.55,
+                "unit": "USD",
+                "logic": "Goldman Sachs estimate for AMD 2026 EPS (excl. SBC)",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ARM Holdings",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$2.03",
+                "numeric_value": 2.03,
+                "unit": "USD",
+                "logic": "Goldman Sachs estimate for ARM 2026 EPS (excl. SBC)",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Cadence Design Systems",
+            "target": "Operating Margin",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "47.2%",
+                "numeric_value": 0.472,
+                "unit": "percentage",
+                "logic": "Goldman Sachs estimate for Cadence 2026 operating margin",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ARM Holdings",
+            "target": "Licensing Revenue",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$2,515 mn",
+                "numeric_value": 2515.0,
+                "unit": "USD mn",
+                "logic": "Goldman Sachs estimate for ARM 2026 Licensing revenue",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ARM Holdings",
+            "target": "Royalty Revenue",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$3,020 mn",
+                "numeric_value": 3020.0,
+                "unit": "USD mn",
+                "logic": "Goldman Sachs estimate for ARM 2026 Royalty revenue",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Advanced Micro Devices",
+            "target": "OpenAI",
+            "type": "STRATEGIC_DEPENDENCY",
+            "properties": {
+                "year": "2026-2H",
+                "value": "Deployment",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AMD stock has priced in OpenAI deployments to begin late in 2026",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

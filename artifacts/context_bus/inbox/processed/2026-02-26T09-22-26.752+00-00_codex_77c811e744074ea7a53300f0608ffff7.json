@@ -1,0 +1,27 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "thread_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "task_id": "legacy_migration_repair",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-02-26T09:22:26.752+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "repair_reimport",
+    "codex",
+    "role_assistant"
+  ],
+  "excerpt": "assistant: **实施计划（仅方案，不写代码）**\n1. 统一目标与边界（Day 0）\n- 确认双层目标：`metadata_layer` 只做准确性校验；`logic_fact_layer` 才参与置信度与质量均分。\n- 固化输出契约：`facts_v2` 只保留逻辑事实；`observations_v2` 承接描述性/背景性信息。\n- 产出：一页 `Schema Contract v3`（字段、类型、是否参与评分、回溯兼容策略）。\n\n2. 行业原语层（Sector Primitives）设计（Day 1-2）\n- 定义两套原语包：半导体/AI、宏观/策略。\n- 每条原语写成“可执行逻辑模板”：触发条件、允许推断、禁止推断、证据阈值。\n- 产出：`primitives_registry` 设计稿（版本化、按 `doc_type/sector` 路由）。\n\n3. 图谱增强提取（Graph-Augmented）方案（Day 2-3）\n- 定义预取协议：按 `primary_ticker` 取 top-k 邻居（供应链、竞品、客户）+ 边类型 + 置信阈值。\n- 定义注入方式：图谱上下文只做“背景约束”，不允许直接当事实证据。\n- 产出：`graph_context_contract`（输入 JSON 结构、token 预算、降级策略）。\n\n4. 事实层“软硬分离”与因果评分重构（Day 3-4）\n- 强制迁移：原 `EVIDENCE_ONLY_FACT` 默认转 `observations_v2`，仅在满足最小逻辑结构时回到 `facts_v2`。\n- 新增 `logic_coherence` 分量（仅因果类强制计算）。\n- 评分规则：文本直接证据强 => `grounding` 高；原语补全强 => `logic_coherence` 高但 `grounding` 受控下调。\n- 产出：`confidence_formula_v3`（含 doc_type 自适应参数与边界案例）。\n\n5. 负反馈升级为“逻辑哨兵”（Day 4-5）\n- 错题分桶：`metadata_noise`、`entity_mismatch`、`numeric_misalignment`、`causal_overreach`、`temporal_vs_causal`。\n- 动态 few-shot：按 `doc",
+  "summary": "assistant: **实施计划（仅方案，不写代码）**\n1. 统一目标与边界（Day 0）\n- 确认双层目标：`metadata_layer` 只做准确性校验；`logic_fact_layer` 才参与置信度与质量均分。\n- 固化输出契约：`facts_v2` 只保留逻辑事实；`observations_v2` 承接描述性/背景性信息。\n- 产出：一页 `Schema Contract v3`（字段、类型、是否参与评分、回溯兼容策略）。\n\n2. 行业原语层（Sector Primitives）设计（Day 1-2）\n- 定义两套原语包：半导体/AI、宏观/策略。\n- 每条原语写成“可执行逻辑模板”：触发条件、允许推断、禁止推断、证据阈值。\n- 产出：`primitives_registry` 设计稿（版本化、按 `doc_type/sector` 路由）。\n\n3. 图谱增强提取（Graph-Augmented）方案（Day 2-3）\n- 定义预取协议：按 `primary_ticker` 取 top-k 邻居（供应链、竞品、客户）+ 边类型 + 置信阈值。\n- 定义注入方式：图谱上下文只做“背景约束”，不允许直接当事实证据。\n- 产出：`graph_context_contract`（输入 JSON 结构、token 预算、降级策略）。\n\n4. 事实层“软硬分离”与因果评分重构（Day 3-4）\n- 强制迁移：原 `EVIDENCE_ONLY_FACT` 默认转 `observations_v2`，仅在满足最小逻辑结构时回到 `facts_v2`。\n- 新增 `logic_coherence` 分量（仅因果类强制计算）。\n- 评分规则：文本直接证据强 => `grounding` 高；原语补全强 => `logic_coherence` 高但 `grounding` 受控下调。\n- 产出：`confidence_formula_v3`（含 doc_type 自适应参数与边界案例）。\n\n5. 负反馈升级为“逻辑哨兵”（Day 4-5）\n- 错题分桶：`metadata_noise`、`entity_mismatch`、`numeric_misalignment`、`causal_overreach`、`temporal_vs_causal`。\n- 动态 few-shot：按 `doc",
+  "payload": {
+    "role": "assistant",
+    "user_text_excerpt": "",
+    "assistant_text_excerpt": "**实施计划（仅方案，不写代码）**\n1. 统一目标与边界（Day 0）\n- 确认双层目标：`metadata_layer` 只做准确性校验；`logic_fact_layer` 才参与置信度与质量均分。\n- 固化输出契约：`facts_v2` 只保留逻辑事实；`observations_v2` 承接描述性/背景性信息。\n- 产出：一页 `Schema Contract v3`（字段、类型、是否参与评分、回溯兼容策略）。\n\n2. 行业原语层（Sector Primitives）设计（Day 1-2）\n- 定义两套原语包：半导体/AI、宏观/策略。\n- 每条原语写成“可执行逻辑模板”：触发条件、允许推断、禁止推断、证据阈值。\n- 产出：`primitives_registry` 设计稿（版本化、按 `doc_type/sector` 路由）。\n\n3. 图谱增强提取（Graph-Augmented）方案（Day 2-3）\n- 定义预取协议：按 `primary_ticker` 取 top-k 邻居（供应链、竞品、客户）+ 边类型 + 置信阈值。\n- 定义注入方式：图谱上下文只做“背景约束”，不允许直接当事实证据。\n- 产出：`graph_context_contract`（输入 JSON 结构、token 预算、降级策略）。\n\n4. 事实层“软硬分离”与因果评分重构（Day 3-4）\n- 强制迁移：原 `EVIDENCE_ONLY_FACT` 默认转 `observations_v2`，仅在满足最小逻辑结构时回到 `facts_v2`。\n- 新增 `logic_coherence` 分量（仅因果类强制计算）。\n- 评分规则：文本直接证据强 => `grounding` 高；原语补全强 => `logic_coherence` 高但 `grounding` 受控下调。\n- 产出：`confidence_formula_v3`（含 doc_type 自适应参数与边界案例）。\n\n5. 负反馈升级为“逻辑哨兵”（Day 4-5）\n- 错题分桶：`metadata_noise`、`entity_mismatch`、`numeric_misalignment`、`causal_overreach`、`temporal_vs_causal`。\n- 动态 few-shot：按 `doc_type + error_bucket` 取 top-n 负样例；再叠加 3 条静态哨兵。\n- 产出：`sentinel_policy`（何时降级为 observation、何时禁止因果标签）。\n\n6. 评估体系改版与40篇大样本实验（Day 5-7）\n- 新权重：Metadata 20% / Causal Integrity 30% / Numeric Accuracy 30% / Logic Scaffolding Match 20%。\n- 设计 A/B：`v2当前` vs `v3方案`，样本 `Fixed 20 + Random 20`。\n- 产出：分布图与误差分解（按 `doc_type/source/error_bucket`）。\n\n7. 决策闸门（Go/No-Go）\n- `avg_fact_confidence` 跨类型可比性提升（方差收敛）。\n- `causal_overreach` 桶占比显著下降。\n- `metadata` 不再拉低逻辑层指标，且 `numeric_accuracy` 不退化。\n\n---\n\n**给 Claude Code 的讨论说明（可直接转发）**\n\n请先阅读以下文档（按顺序）：\n1. [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)  \n2. [evaluate_report_metadata_agent.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/evaluate_report_metadata_agent.py)  \n3. [factv2_archfix4_resume.json](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/output/factv2_archfix4_resume.json)  \n4. [fact",
+    "source_file": "/Users/phoebewong/.codex/sessions/2026/02/25/rollout-2026-02-25T17-30-05-019c9422-5a95-7ea2-b0e2-11b029225890.jsonl"
+  },
+  "need_raw": false,
+  "importance": 40
+}

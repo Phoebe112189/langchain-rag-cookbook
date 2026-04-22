@@ -1,0 +1,2138 @@
+{
+  "status": "ok",
+  "doc_id": "76ea5187aa41",
+  "doc_id_v2": "9bf988a81bea6566c513",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "76ea5187aa41da48d918985cd9e34a7a31fe4a947563427438ee44b0778e6f2a",
+  "source_path_canonical": "documents/研报/高盛闭门会-伊朗对石油市场的影响20260304/高盛闭门会-伊朗对石油市场的影响20260304.md",
+  "source_folder": "documents/研报/高盛闭门会-伊朗对石油市场的影响20260304",
+  "source_files": {
+    "md": "documents/研报/高盛闭门会-伊朗对石油市场的影响20260304/高盛闭门会-伊朗对石油市场的影响20260304.md",
+    "content_list": "documents/研报/高盛闭门会-伊朗对石油市场的影响20260304/高盛闭门会-伊朗对石油市场的影响20260304+高盛闭门会-伊朗对石油市场的影响20260304+内容列表.json",
+    "layout": "documents/研报/高盛闭门会-伊朗对石油市场的影响20260304/高盛闭门会-伊朗对石油市场的影响20260304+高盛闭门会-伊朗对石油市场的影响20260304+布局.json",
+    "model": "documents/研报/高盛闭门会-伊朗对石油市场的影响20260304/af33c3fd-53b8-4e13-9c48-1d9eed9ba20f_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "高盛闭门会：伊朗对石油市场的影响20260304: 摘要",
+  "subtitle": "Q&A",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "fallback_mtime:2026-03-15",
+  "publish_date_iso": "2026-03-15T14:25:19+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1773584719,
+  "ingest_time": 1774436495,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 4,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 25,
+      "list": 1,
+      "header": 4
+    },
+    "table_count": 0,
+    "image_count": 0,
+    "text_count": 25,
+    "list_count": 1
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "产能",
+    "延迟"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_2d6c2900",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预期",
+      "value": "78",
+      "numeric_value": 78.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- 霍尔木兹海峡流量收缩推升油价，当前78美元价格已计入8-13美元风险溢价，基本对应海峡完全关闭4周的预期。",
+      "evidence_span": {
+        "start": 6,
+        "end": 61
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.553,
+        "calibrated": 0.5509,
+        "final": 0.5509
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_002_6c182770",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "60万",
+      "numeric_value": 60.0,
+      "unit": "万",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 核心矛盾在于运输端而非产量端，沙特60万桶/日炼厂及卡塔尔LNG工厂已关停，伊拉克减产20万桶/日。",
+      "evidence_span": {
+        "start": 64,
+        "end": 116
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.553,
+        "calibrated": 0.5509,
+        "final": 0.5509
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_90e23b36",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "通胀",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 油价每上涨 $10\\%$ 推升美欧通胀 $0.3\\%$ 并削减同值可支配收入，需大幅且持续上涨方能扭转2026年宏观增长基准。",
+      "evidence_span": {
+        "start": 176,
+        "end": 241
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "油价每上涨 $10\\%$ 推升美欧通胀 $0.3\\%$ 并削减同值可支配收入",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.553,
+        "calibrated": 0.5509,
+        "final": 0.5509
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_408fbec0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "4.15亿",
+      "numeric_value": 4.15,
+      "unit": "亿",
+      "currency": null,
+      "period": "2022年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 美国SPR当前约4.15亿桶，较2022年前减少2亿桶，缓冲能力削弱且官方目前尚未开启动用储备的讨论。",
+      "evidence_span": {
+        "start": 245,
+        "end": 298
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.553,
+        "calibrated": 0.5509,
+        "final": 0.5509
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_02917438",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "供应",
+      "value": "$8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "油价自上周五以来上涨 $8\\%$ 、2026年以来累计上涨 $25\\%$ ，与能源供应面临的地缘政治风险上升相匹配。",
+      "evidence_span": {
+        "start": 513,
+        "end": 571
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.577,
+        "calibrated": 0.5739,
+        "final": 0.5739
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_55d262bb",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "20万",
+      "numeric_value": 20.0,
+      "unit": "万",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在产量层面，伊拉克据报道出现产量下降，日产量减少约20万桶；沙",
+      "evidence_span": {
+        "start": 794,
+        "end": 826
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_d12ad514",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "产能",
+      "value": "60万",
+      "numeric_value": 60.0,
+      "unit": "万",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "特最大炼油厂已关闭，日产能约60万桶。",
+      "evidence_span": {
+        "start": 827,
+        "end": 846
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "特最大炼油厂已关闭，日产能约60万桶。",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5181,
+        "calibrated": 0.5174,
+        "final": 0.5174
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_192c59ee",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "对海湾合作委员会（GCC）国家资产与供给安全意味着什么？",
+      "evidence_span": {
+        "start": 940,
+        "end": 968
+      },
+      "section_path": "本轮紧张局势与2025年夏季相比，区域外溢的关键差异是什么？对海湾合作委员会（GCC）国家资产与供给安全意味着什么？",
+      "section_heading": "本轮紧张局势与2025年夏季相比，区域外溢的关键差异是什么？对海湾合作委员会（GCC）国家资产与供给安全意味着什么？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.2526,
+        "calibrated": 0.2625,
+        "final": 0.2625
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_d678a9a0",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "关键差异在于冲突外溢范围扩大：伊朗的袭击已波及海湾合作委员会（GCC）国家的资产，包括沙特阿拉伯和阿联酋。",
+      "evidence_span": {
+        "start": 970,
+        "end": 1023
+      },
+      "section_path": "本轮紧张局势与2025年夏季相比，区域外溢的关键差异是什么？对海湾合作委员会（GCC）国家资产与供给安全意味着什么？",
+      "section_heading": "本轮紧张局势与2025年夏季相比，区域外溢的关键差异是什么？对海湾合作委员会（GCC）国家资产与供给安全意味着什么？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3001,
+        "calibrated": 0.3081,
+        "final": 0.3081
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_028_4984f6c4",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "78",
+      "numeric_value": 78.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "在基准情形下，当前约78美元的布伦特原油价格预计将在本轮周期触底至60美元，时间节点为2026年年底第四季度。",
+      "evidence_span": {
+        "start": 1197,
+        "end": 1252
+      },
+      "section_path": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_heading": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "时间节点为2026年年底第四季度",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_36b7b988",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "供应",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "例如，若霍尔木兹海峡完全关闭约1个月且可利用约400万桶/日的估计备用管道产能绕行，模型显示油价约有12美元的上行空间；若中断仅持续几天或一周，影响可能小得多，因为原油可以先储存在中东等产油国陆地上、后续仍可交付，本质上更多体现为交付延迟，对全球累计供应量的影响有限。",
+      "evidence_span": {
+        "start": 1295,
+        "end": 1429
+      },
+      "section_path": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_heading": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "若霍尔木兹海峡完全关闭约1个月且可利用约400万桶/日的估计备用管道产能绕行",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6943,
+        "calibrated": 0.6866,
+        "final": 0.6866
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_63041f80",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "供应",
+      "value": "65",
+      "numeric_value": 65.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在假设供应无持续中断的情况下，当前原油的公允价值约为65美元/桶。",
+      "evidence_span": {
+        "start": 1617,
+        "end": 1650
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.577,
+        "calibrated": 0.5739,
+        "final": 0.5739
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_065c89b2",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": null,
+      "object": "风险",
+      "value": "78",
+      "numeric_value": 78.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "市场价格为78美元/桶，意味着已计入约8至13美元/桶的风险溢价。",
+      "evidence_span": {
+        "start": 1650,
+        "end": 1683
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.577,
+        "calibrated": 0.5739,
+        "final": 0.5739
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_b1c6421a",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预期",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "按模型测算，这一溢价水平基本对应“霍尔木兹海峡完全关闭约4周”的预期——前提是市场对该情景有 $100\\%$ 的信心。",
+      "evidence_span": {
+        "start": 1683,
+        "end": 1742
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_040_e68537f3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在2026年的宏观背景下，需达到何种程度的能源价格冲击才可能改变基准宏观判断？",
+      "evidence_span": {
+        "start": 1846,
+        "end": 1885
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_042_cf5f6aba",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "通胀",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "对美国和欧洲有一条经验法则：油价每持续上涨 $10\\%$ ，会推动整体通胀上升约0.3个百分点，并导致经价格调整后的可支配收入下降约 $0.3\\%$ 。",
+      "evidence_span": {
+        "start": 1911,
+        "end": 1987
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "会推动整体通胀上升约0.3个百分点",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_043_0277b318",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2022年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2022年的经验具有参考意义：当时油价大幅上涨，但美国和欧洲均避免衰退，原因在于经济存在其他多重利好因素，且私营部门基本面保持健康。",
+      "evidence_span": {
+        "start": 1987,
+        "end": 2053
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_044_eefe60de",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "政策",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2026年的基准判断也类似：消费者与私营部门健康、金融环境支持、美国还有减税政策。",
+      "evidence_span": {
+        "start": 2053,
+        "end": 2094
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_050_318930e4",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "战略石油储备（SPR）在什么条件下更可能被动用？",
+      "evidence_span": {
+        "start": 2307,
+        "end": 2331
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.2526,
+        "calibrated": 0.2625,
+        "final": 0.2625
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_051_45be9752",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "政策",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2022年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "美国SPR的当前规模与2022年前相比处于什么水平，政策层面是否已有讨论迹象？",
+      "evidence_span": {
+        "start": 2331,
+        "end": 2370
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:25:19+00:00",
+        "observation_time": 1773584719
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 中东闲置产能因地理位置受困，若海峡持续封锁，沙特、阿联酋等产能无法转化为有效供给，需油价破百以抑制需求。",
+      "evidence_span": {
+        "start": 119,
+        "end": 173
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "沙特、阿联酋等产能无法转化为有效供给",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 配置建议：黄金作为对冲地缘风险与负面供给冲击的核心资产；后续需高频跟踪船东保险费率及海峡卫星运输数据。",
+      "evidence_span": {
+        "start": 301,
+        "end": 354
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "美国与以色列对伊朗采取军事行动、伊朗最高领袖阿亚图拉·阿里·哈梅内伊遇袭身亡后，石油基础设施与供应端的现实情况如何，最核心的扰动来自哪里？",
+      "evidence_span": {
+        "start": 363,
+        "end": 432
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这些事态发展意义重大，尤其体现在霍尔木兹海峡的石油流量大幅下降。",
+      "evidence_span": {
+        "start": 434,
+        "end": 466
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "正常情况下，该海峡的石油流量约占全球石油供应的五分之一；目前据称仅有部分中国船只仍在通过海峡。",
+      "evidence_span": {
+        "start": 466,
+        "end": 513
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当前石油市场的主要矛盾在于出口与运输端的“流量”冲击，而非立即、广泛的产量塌陷。",
+      "evidence_span": {
+        "start": 571,
+        "end": 611
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "是否已确认除霍尔木兹海峡通行受阻外，其他国家的石油与天然气基础设施也出现了实质性受损或停运？",
+      "evidence_span": {
+        "start": 613,
+        "end": 659
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "油田、炼厂、港口与LNG出口端的具体影响有哪些？",
+      "evidence_span": {
+        "start": 659,
+        "end": 683
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在石油市场，影响最显著的是出口流量：通过霍尔木兹海峡的原油运输量大幅下降。",
+      "evidence_span": {
+        "start": 685,
+        "end": 722
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "运输端并非简单意义上的“行政性封闭”，而是在三艘船受损的相关报道出现后，船东与石油生产商选择观望，且保险费显著飙升，导致通行意愿下降、流量收缩。",
+      "evidence_span": {
+        "start": 722,
+        "end": 794
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "整体而言，出口与物流受阻对市场的影响远大于当下产量端的影响。",
+      "evidence_span": {
+        "start": 846,
+        "end": 876
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "天然气方面，卡塔尔“全球最大液化天然气出口工厂”目前已关闭。",
+      "evidence_span": {
+        "start": 876,
+        "end": 906
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "由此带来一种更典型的“尾部风险”：不仅出口流量可能受损，生产本身也可能受到影响。",
+      "evidence_span": {
+        "start": 1023,
+        "end": 1063
+      },
+      "section_path": "本轮紧张局势与2025年夏季相比，区域外溢的关键差异是什么？对海湾合作委员会（GCC）国家资产与供给安全意味着什么？",
+      "section_heading": "本轮紧张局势与2025年夏季相比，区域外溢的关键差异是什么？对海湾合作委员会（GCC）国家资产与供给安全意味着什么？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "考虑到沙特阿拉伯是全球最大的原油出口国，油价的上行反映了冲突可能持续、并进一步扩大的概率。",
+      "evidence_span": {
+        "start": 1063,
+        "end": 1108
+      },
+      "section_path": "本轮紧张局势与2025年夏季相比，区域外溢的关键差异是什么？对海湾合作委员会（GCC）国家资产与供给安全意味着什么？",
+      "section_heading": "本轮紧张局势与2025年夏季相比，区域外溢的关键差异是什么？对海湾合作委员会（GCC）国家资产与供给安全意味着什么？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "evidence_span": {
+        "start": 1130,
+        "end": 1160
+      },
+      "section_path": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_heading": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "基准情形假设不会出现持续的供应中断，因此维持基准情形下的能源价格预测。",
+      "evidence_span": {
+        "start": 1162,
+        "end": 1197
+      },
+      "section_path": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_heading": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "但上行风险非常显著，且价格影响可能呈非线性特征，即供应中断持续时间的影响是“凸函数”。",
+      "evidence_span": {
+        "start": 1252,
+        "end": 1295
+      },
+      "section_path": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_heading": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "相反，若冲突持续、时间拉长，储存设施耗尽、生产被迫关停，或霍尔木兹海峡长期关闭，库存无法无限消耗，市场可能需要通过大幅推升油价来抑制需求以实现再平衡；要对各市场产生显著需求抑制，油价可能需要升至三位数区间。",
+      "evidence_span": {
+        "start": 1429,
+        "end": 1532
+      },
+      "section_path": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_heading": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当前石油市场最需关注的核心变量是运输供应中断的持续时长。",
+      "evidence_span": {
+        "start": 1532,
+        "end": 1560
+      },
+      "section_path": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_heading": "对短期至中期油价的情景框架如何设定？当前基准情形与上行风险分别对应怎样的供给扰动假设与价格路径？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "风险溢价规模如何刻画？",
+      "evidence_span": {
+        "start": 1604,
+        "end": 1615
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "若霍尔木兹海峡关闭数周，价格将达到当前水平；但在实际交易中，交易员会同时评估更短期的中断情景，并纳入局势升级及更长期中断的可能性。",
+      "evidence_span": {
+        "start": 1742,
+        "end": 1807
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "若市场所预期的供应中断兑现并持续，对全球宏观的传导机制与冲击强度如何评估？",
+      "evidence_span": {
+        "start": 1809,
+        "end": 1846
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_041",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "若供应中断持续且规模较大，宏观影响可能相当显著。",
+      "evidence_span": {
+        "start": 1887,
+        "end": 1911
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_045",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，需要能源价格出现相对大幅且持续的上涨，才可能把仍属良性的基准情形转变为对全球经济更不利的结果。",
+      "evidence_span": {
+        "start": 2094,
+        "end": 2144
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_046",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "闲置产能在本轮冲击中是否仍构成有效缓冲？",
+      "evidence_span": {
+        "start": 2146,
+        "end": 2166
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "闲置产能在本轮冲击中是否仍构成有效缓冲",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_047",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "其有效性的关键约束是什么？",
+      "evidence_span": {
+        "start": 2166,
+        "end": 2179
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_048",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "闲置产能是一个关键前提，但其集中在中东。",
+      "evidence_span": {
+        "start": 2181,
+        "end": 2201
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "闲置产能是一个关键前提，但其集中在中东。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_049",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "只要霍尔木兹海峡关闭，这些闲置产能就无法实际动用，因为相关产能主要集中在沙特、阿联酋和科威特，其原油通常通过霍尔木兹海峡运往全球市场；在海峡受阻的情形下，原油将被“困住”，难以转化为对全球市场的有效增量供给。",
+      "evidence_span": {
+        "start": 2201,
+        "end": 2305
+      },
+      "section_path": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_heading": "周末油价已上涨 $8\\%$ ，当前78美元的油价隐含了市场对供应中断的何种预期？风险溢价规模如何刻画？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "因为相关产能主要集中在沙特、阿联酋和科威特",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 3,
+      "OBSERVED_METRIC_FACT": 5,
+      "MACRO_POLICY_FACT": 4,
+      "SUPPLY_CHAIN_FACT": 4,
+      "EVIDENCE_ONLY_FACT": 3,
+      "RISK_SCENARIO_FACT": 1
+    },
+    "avg_fact_confidence": 0.5354,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 1,
+    "low_confidence_count": 19,
+    "observation_count": 28,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 3,
+    "fact_candidate_count": 143,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 26,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "CAPACITY_BOTTLENECK": 6,
+      "INFLATION_EXPECTATION": 2,
+      "NODE_TRANSITION": 1
+    },
+    "section_index_count": 6,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 5,
+      "pattern_counts": {
+        "phone": 3,
+        "analyst_identity": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "高盛闭门会：伊朗对石油市场的影响20260304: 摘要",
+    "subtitle": "Q&A",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-15T14:25:19+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1773584719,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source",
+    "missing_tickers"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block"
+}

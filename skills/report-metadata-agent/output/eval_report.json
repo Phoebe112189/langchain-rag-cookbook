@@ -1,0 +1,726 @@
+{
+  "config": {
+    "root": "documents/研报",
+    "fixed_file": "skills/report-metadata-agent/references/fixed_testset_paths.txt",
+    "random_count": 5,
+    "seed": 20260215
+  },
+  "summary": {
+    "fixed": {
+      "total": 5,
+      "ok": 5,
+      "error": 0,
+      "avg_quality_score": 0.92,
+      "required_completeness": 0.9714,
+      "date_parse_rate": 1.0,
+      "source_detection_rate": 0.8,
+      "page_consistency_rate": 1.0,
+      "page_consistency_known": 2,
+      "ticker_coverage_rate": 1.0,
+      "depth_distribution": {
+        "DYNAMIC": 5
+      },
+      "doc_type_distribution": {
+        "Earnings Preview": 1,
+        "Macro Research": 2,
+        "Equity Research": 2
+      },
+      "quality_action_distribution": {
+        "pass": 5
+      },
+      "cohort": "fixed",
+      "sample_size": 5
+    },
+    "random": {
+      "total": 5,
+      "ok": 5,
+      "error": 0,
+      "avg_quality_score": 0.92,
+      "required_completeness": 0.9714,
+      "date_parse_rate": 1.0,
+      "source_detection_rate": 0.8,
+      "page_consistency_rate": null,
+      "page_consistency_known": 0,
+      "ticker_coverage_rate": 1.0,
+      "depth_distribution": {
+        "DYNAMIC": 5
+      },
+      "doc_type_distribution": {
+        "Equity Research": 2,
+        "Market Data": 1,
+        "Macro Research": 1,
+        "Weekly Report": 1
+      },
+      "quality_action_distribution": {
+        "pass": 5
+      },
+      "cohort": "random",
+      "sample_size": 5
+    }
+  },
+  "details": {
+    "fixed": [
+      {
+        "status": "ok",
+        "doc_id": "6e753c72cf84",
+        "content_hash": "6e753c72cf84d189091cb1ffe603fa69dd874fe88e41ef0cb2735475e29b1f4e",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks",
+        "source_files": {
+          "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks.md",
+          "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks+内容列表.json",
+          "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks+布局.json",
+          "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/32a364c9-72c0-4a86-b7bc-d0318d557219_model.json"
+        },
+        "source": "CITI",
+        "source_full_name": "Citi",
+        "source_account": "CITI",
+        "title": "US Semiconductors: CITI'S TAKE",
+        "subtitle": "Atif Malik AC",
+        "language": "en",
+        "publish_date_raw": "20 Jan 2026 05:00:00 ET",
+        "publish_date_iso": "2026-01-20T05:00:00-05:00",
+        "publish_timezone": "ET",
+        "observation_time": 1768903200,
+        "ingest_time": 1771148676,
+        "doc_type": "Earnings Preview",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 26,
+        "page_count_header": 26,
+        "page_count_consistent": true,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 119,
+            "header": 103,
+            "footer": 2,
+            "list": 8,
+            "table": 18,
+            "page_number": 25,
+            "image": 14
+          },
+          "table_count": 18,
+          "image_count": 14,
+          "text_count": 119,
+          "list_count": 8
+        },
+        "tickers": [
+          "AAPL",
+          "ADI",
+          "AMD",
+          "AMP",
+          "AMZN",
+          "APH",
+          "AVGO",
+          "C",
+          "ETR",
+          "FDS",
+          "INTC",
+          "MCHP",
+          "META",
+          "MPWR",
+          "MRVL",
+          "MSFT",
+          "MU",
+          "NVDA",
+          "NXPI",
+          "ORCL",
+          "QCOM",
+          "SWKS",
+          "TSLA",
+          "TXN"
+        ],
+        "primary_ticker": "C",
+        "causal_signals": [
+          "cost",
+          "roi",
+          "yield",
+          "shortage",
+          "performance",
+          "vs"
+        ],
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "d04e014cf2b3",
+        "content_hash": "d04e014cf2b359125330f31e79f9226e78bc9af3ffe68d5d6c121c37133e1511",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble",
+        "source_files": {
+          "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble.md",
+          "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble+内容列表.json",
+          "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble+布局.json",
+          "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/fe8fb059-d8bd-43ef-bc4d-d89629106c85_model.json"
+        },
+        "source": null,
+        "source_full_name": null,
+        "source_account": null,
+        "title": "Al Versus the 1990s—The Path from Macro Boom to Macro Bubble",
+        "subtitle": null,
+        "language": "en",
+        "publish_date_raw": "9 November 2025",
+        "publish_date_iso": "2025-11-09T00:00:00+00:00",
+        "publish_timezone": "UTC",
+        "observation_time": 1762646400,
+        "ingest_time": 1771148677,
+        "doc_type": "Macro Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 19,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 118,
+            "list": 4,
+            "header": 58,
+            "footer": 19,
+            "page_number": 18,
+            "image": 33
+          },
+          "table_count": 0,
+          "image_count": 33,
+          "text_count": 118,
+          "list_count": 4
+        },
+        "tickers": [
+          "AVGO",
+          "GS",
+          "NDAQ"
+        ],
+        "primary_ticker": "GS",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "yield",
+          "capacity",
+          "performance",
+          "better"
+        ],
+        "quality_flags": [
+          "missing_source"
+        ],
+        "quality_score": 0.8,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "0b33bc248fe1",
+        "content_hash": "0b33bc248fe12fb063dd95e4850e9794dc61b19caabd89d70425a39bd27d049d",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference",
+        "source_files": {
+          "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference.md",
+          "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P+内容列表.json",
+          "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P+布局.json",
+          "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/a0822592-438e-47c7-84e4-681d60c38b2b_model.json"
+        },
+        "source": "JPM",
+        "source_full_name": "J.P. Morgan",
+        "source_account": "JPM",
+        "title": "Shaky Optimism: Short-term tailwinds, long-term risks",
+        "subtitle": "Top 10 Takeaways: Shaky optimism as time remains the ultimate judge",
+        "language": "en",
+        "publish_date_raw": "24 November 2025",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "publish_timezone": "UTC",
+        "observation_time": 1763942400,
+        "ingest_time": 1771148677,
+        "doc_type": "Macro Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 30,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 203,
+            "list": 7,
+            "header": 113,
+            "footer": 1,
+            "page_number": 29,
+            "image": 21,
+            "table": 7
+          },
+          "table_count": 7,
+          "image_count": 21,
+          "text_count": 203,
+          "list_count": 7
+        },
+        "tickers": [
+          "AVGO",
+          "V"
+        ],
+        "primary_ticker": "AVGO",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "tco",
+          "yield",
+          "capacity",
+          "performance",
+          "vs"
+        ],
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "725bbe78022a",
+        "content_hash": "725bbe78022ac35a463808222b75f1982a617c1e20f3ca35208729bb67897e72",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology",
+        "source_files": {
+          "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology.md",
+          "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology+内容列表.json",
+          "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology+布局.json",
+          "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology/0195682d-a7a4-4e53-80dd-b9ddbe333eb3_model.json"
+        },
+        "source": "MS",
+        "source_full_name": "Morgan Stanley",
+        "source_account": "MS",
+        "title": "Greater China Technology Hardware | Asia Pacific Thermal/Cooling Solutions - Implications from Microfluidics Technology",
+        "subtitle": "Key Takeaways",
+        "language": "en",
+        "publish_date_raw": "September 24, 2025 01:23 AM GMT",
+        "publish_date_iso": "2025-09-24T01:23:00+00:00",
+        "publish_timezone": "GMT",
+        "observation_time": 1758676980,
+        "ingest_time": 1771148678,
+        "doc_type": "Equity Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 11,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 131,
+            "list": 10,
+            "header": 35,
+            "page_number": 10,
+            "footer": 5,
+            "table": 6,
+            "image": 4
+          },
+          "table_count": 6,
+          "image_count": 4,
+          "text_count": 131,
+          "list_count": 10
+        },
+        "tickers": [
+          "LH",
+          "MS",
+          "MSFT",
+          "TEL",
+          "TFC"
+        ],
+        "primary_ticker": "TEL",
+        "causal_signals": [
+          "cost",
+          "tco",
+          "performance",
+          "better",
+          "vs"
+        ],
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "814ca0bc7e92",
+        "content_hash": "814ca0bc7e92284ba5738ecb6c84550617140daf359012c59f1f2ed01c56d5e7",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司（AVGO.O）-宣布第四家人工智能客户，我们认为可能是 OpenAI，2026 年下半年有 100 亿美元订单。上调预期，重申买入",
+        "source_files": {
+          "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司（AVGO.O）-宣布第四家人工智能客户，我们认为可能是 OpenAI，2026 年下半年有 100 亿美元订单。上调预期，重申买入/博通公司（AVGO.O）-宣布第四家人工智能客户，我们认为可能是 OpenAI，2026 年下半年有 100 亿美元订单。上调预期，重申买入.md",
+          "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司（AVGO.O）-宣布第四家人工智能客户，我们认为可能是 OpenAI，2026 年下半年有 100 亿美元订单。上调预期，重申买入/博通公司（AVGO+内容列表.json",
+          "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司（AVGO.O）-宣布第四家人工智能客户，我们认为可能是 OpenAI，2026 年下半年有 100 亿美元订单。上调预期，重申买入/博通公司（AVGO+布局.json",
+          "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司（AVGO.O）-宣布第四家人工智能客户，我们认为可能是 OpenAI，2026 年下半年有 100 亿美元订单。上调预期，重申买入/d24944b1-ccfc-4b71-99c5-11fd75d6403d_model.json"
+        },
+        "source": "CITI",
+        "source_full_name": "Citi",
+        "source_account": "CITI",
+        "title": "Broadcom Inc (AVGO.O): CITI'S TAKE",
+        "subtitle": "Christopher Danely",
+        "language": "en",
+        "publish_date_raw": "05 Sep 2025 06:59:29 ET",
+        "publish_date_iso": "2025-09-05T06:59:29-05:00",
+        "publish_timezone": "ET",
+        "observation_time": 1757073569,
+        "ingest_time": 1771148678,
+        "doc_type": "Equity Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 15,
+        "page_count_header": 15,
+        "page_count_consistent": true,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 129,
+            "table": 14,
+            "image": 7,
+            "header": 58,
+            "page_number": 14,
+            "list": 2
+          },
+          "table_count": 14,
+          "image_count": 7,
+          "text_count": 129,
+          "list_count": 2
+        },
+        "tickers": [
+          "AMP",
+          "AVGO",
+          "C",
+          "MAR"
+        ],
+        "primary_ticker": "AVGO",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "tco",
+          "yield",
+          "performance",
+          "vs"
+        ],
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      }
+    ],
+    "random": [
+      {
+        "status": "ok",
+        "doc_id": "33bf630e1079",
+        "content_hash": "33bf630e107929aeca48645c785552e858524cc7d2567696357b8478ed1bba3e",
+        "source_folder": "documents/研报/中国数据中心：2026 年增速放缓，2027 年重拾动能-China Data Centres_ 2026 slowdown, regain momentum in 2027",
+        "source_files": {
+          "md": "documents/研报/中国数据中心：2026 年增速放缓，2027 年重拾动能-China Data Centres_ 2026 slowdown, regain momentum in 2027/中国数据中心：2026 年增速放缓，2027 年重拾动能-China Data Centres_ 2026 slowdown, regain momentum in 2027.md",
+          "content_list": "documents/研报/中国数据中心：2026 年增速放缓，2027 年重拾动能-China Data Centres_ 2026 slowdown, regain momentum in 2027/中国数据中心：2026 年增速放缓，2027 年重拾动能-China Data Centres_ 2026 slowdown, regain momentum in 2027+内容列表.json",
+          "layout": "documents/研报/中国数据中心：2026 年增速放缓，2027 年重拾动能-China Data Centres_ 2026 slowdown, regain momentum in 2027/中国数据中心：2026 年增速放缓，2027 年重拾动能-China Data Centres_ 2026 slowdown, regain momentum in 2027+布局.json",
+          "model": "documents/研报/中国数据中心：2026 年增速放缓，2027 年重拾动能-China Data Centres_ 2026 slowdown, regain momentum in 2027/cb5286c4-9132-4ba4-aa4f-6db42391b97d_model.json"
+        },
+        "source": "HSBC",
+        "source_full_name": "HSBC",
+        "source_account": "HSBC",
+        "title": "China Data Centres: 2026 slowdown, regain momentum in 2027",
+        "subtitle": "Equities IT Services",
+        "language": "en",
+        "publish_date_raw": "5 Dec 2025",
+        "publish_date_iso": "2025-12-05T00:00:00+00:00",
+        "publish_timezone": "UTC",
+        "observation_time": 1764892800,
+        "ingest_time": 1771148679,
+        "doc_type": "Equity Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 18,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 95,
+            "list": 6,
+            "table": 33,
+            "header": 84,
+            "image": 15,
+            "page_number": 17
+          },
+          "table_count": 33,
+          "image_count": 15,
+          "text_count": 95,
+          "list_count": 6
+        },
+        "tickers": [
+          "AMP",
+          "FANG",
+          "MMM",
+          "NVDA"
+        ],
+        "primary_ticker": "AMP",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "roi",
+          "tco",
+          "yield",
+          "capacity",
+          "shortage",
+          "performance",
+          "better",
+          "vs"
+        ],
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "208c3114282c",
+        "content_hash": "208c3114282cf9589f74b66f902893a6cd81f3c73814036482e17826243472d4",
+        "source_folder": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July",
+        "source_files": {
+          "md": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July.md",
+          "content_list": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July+内容列表.json",
+          "layout": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July+布局.json",
+          "model": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July/2f0ffc7a-b2f6-4ff6-a494-3c23b2244f31_model.json"
+        },
+        "source": "NOMURA",
+        "source_full_name": "Nomura",
+        "source_account": "NOMURA",
+        "title": "Pharmaceuticals and biotech sectors: Overseas companies' earnings releases through 31 July",
+        "subtitle": "AbbVie : Skyrizi and other in-house products benefiting from switches from Humira",
+        "language": "en",
+        "publish_date_raw": "31 August 2025",
+        "publish_date_iso": "2025-08-31T00:00:00+00:00",
+        "publish_timezone": "UTC",
+        "observation_time": 1756598400,
+        "ingest_time": 1771148680,
+        "doc_type": "Market Data",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 9,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 106,
+            "header": 20,
+            "footer": 1,
+            "page_number": 8,
+            "table": 1,
+            "list": 1,
+            "image": 1
+          },
+          "table_count": 1,
+          "image_count": 1,
+          "text_count": 106,
+          "list_count": 1
+        },
+        "tickers": [
+          "ABBV",
+          "BIIB",
+          "BMY",
+          "FDS",
+          "KEYS",
+          "MAR",
+          "NSC",
+          "PAYC"
+        ],
+        "primary_ticker": "ABBV",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "yield",
+          "capacity",
+          "performance",
+          "better",
+          "vs"
+        ],
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "6420dfe80677",
+        "content_hash": "6420dfe806779e69541914ddbdca8a8f0d423de7e9ddab6603ff0eedf5f6b026",
+        "source_folder": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery",
+        "source_files": {
+          "md": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery.md",
+          "content_list": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery+内容列表.json",
+          "layout": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery+布局.json",
+          "model": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery/49ebb09f-917b-4c25-af5e-bbbfef63ac25_model.json"
+        },
+        "source": "BERNSTEIN",
+        "source_full_name": "Bernstein",
+        "source_account": "BERNSTEIN",
+        "title": "U.S. Machinery: 2026 Machinery & Electricals Outlook: New year, new gear - the case for a cyclical recovery",
+        "subtitle": "Specialist Sales",
+        "language": "en",
+        "publish_date_raw": "18 December 2025",
+        "publish_date_iso": "2025-12-18T00:00:00+00:00",
+        "publish_timezone": "UTC",
+        "observation_time": 1766016000,
+        "ingest_time": 1771148685,
+        "doc_type": "Macro Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 135,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 267,
+            "image": 167,
+            "header": 406,
+            "footer": 272,
+            "table": 68,
+            "page_number": 134,
+            "list": 20
+          },
+          "table_count": 68,
+          "image_count": 167,
+          "text_count": 267,
+          "list_count": 20
+        },
+        "tickers": [
+          "AMD",
+          "AMP",
+          "CAT",
+          "CMI",
+          "EME",
+          "ETN",
+          "HUBB",
+          "J",
+          "MAR",
+          "META",
+          "MSFT",
+          "NVDA",
+          "PCAR",
+          "PWR",
+          "RTX",
+          "TRMB",
+          "URI"
+        ],
+        "primary_ticker": "J",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "tco",
+          "capacity",
+          "performance",
+          "vs"
+        ],
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "c9fe1dc62122",
+        "content_hash": "c9fe1dc62122c20aa6a6bbe5f21ba6df6817610999032d4c25952080ccdd7d62",
+        "source_folder": "documents/研报/肥胖症演进_2025 年肥胖周聚焦新兴胰淀素领域-The Obesity Evolution_ The Emerging Amylin Field in Focus Heading In Obesity Week 2025",
+        "source_files": {
+          "md": "documents/研报/肥胖症演进_2025 年肥胖周聚焦新兴胰淀素领域-The Obesity Evolution_ The Emerging Amylin Field in Focus Heading In Obesity Week 2025/肥胖症演进_2025 年肥胖周聚焦新兴胰淀素领域-The Obesity Evolution_ The Emerging Amylin Field in Focus Heading In Obesity Week 2025.md",
+          "content_list": "documents/研报/肥胖症演进_2025 年肥胖周聚焦新兴胰淀素领域-The Obesity Evolution_ The Emerging Amylin Field in Focus Heading In Obesity Week 2025/肥胖症演进_2025 年肥胖周聚焦新兴胰淀素领域-The Obesity Evolution_ The Emerging Amylin Field in Focus Heading In Obesity Week 2025+内容列表.json",
+          "layout": "documents/研报/肥胖症演进_2025 年肥胖周聚焦新兴胰淀素领域-The Obesity Evolution_ The Emerging Amylin Field in Focus Heading In Obesity Week 2025/肥胖症演进_2025 年肥胖周聚焦新兴胰淀素领域-The Obesity Evolution_ The Emerging Amylin Field in Focus Heading In Obesity Week 2025+布局.json",
+          "model": "documents/研报/肥胖症演进_2025 年肥胖周聚焦新兴胰淀素领域-The Obesity Evolution_ The Emerging Amylin Field in Focus Heading In Obesity Week 2025/60072767-ce28-48d2-a89e-ddb16e9da2bf_model.json"
+        },
+        "source": null,
+        "source_full_name": null,
+        "source_account": null,
+        "title": "The Obesity Evolution: The Emerging Amylin Field in Focus Heading In Obesity Week 2025",
+        "subtitle": "What We Are Watching in Obesity",
+        "language": "en",
+        "publish_date_raw": "3 November 2025",
+        "publish_date_iso": "2025-11-03T00:00:00+00:00",
+        "publish_timezone": "UTC",
+        "observation_time": 1762128000,
+        "ingest_time": 1771148685,
+        "doc_type": "Weekly Report",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 9,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 100,
+            "header": 28,
+            "footer": 9,
+            "list": 5,
+            "page_number": 8,
+            "table": 2,
+            "image": 1
+          },
+          "table_count": 2,
+          "image_count": 1,
+          "text_count": 100,
+          "list_count": 5
+        },
+        "tickers": [
+          "ABBV",
+          "AMGN",
+          "AZN",
+          "GS",
+          "LLY",
+          "REG"
+        ],
+        "primary_ticker": "LLY",
+        "causal_signals": [
+          "cost",
+          "capacity",
+          "performance",
+          "vs"
+        ],
+        "quality_flags": [
+          "missing_source"
+        ],
+        "quality_score": 0.8,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "3645a840652d",
+        "content_hash": "3645a840652ddeb1a2b55d3a9194343d6cba130246da77b345c37ba12003948e",
+        "source_folder": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips",
+        "source_files": {
+          "md": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips.md",
+          "content_list": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips+内容列表.json",
+          "layout": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips+布局.json",
+          "model": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips/171e0b3e-3307-4c12-b43e-d30b692b3ff0_model.json"
+        },
+        "source": "NOMURA",
+        "source_full_name": "Nomura",
+        "source_account": "NOMURA",
+        "title": "ANCHOR REPORT: Asia AI Thermal",
+        "subtitle": "Cooling revolutions for next-gen AI chips",
+        "language": "en",
+        "publish_date_raw": "16 October 2025",
+        "publish_date_iso": "2025-10-16T00:00:00+00:00",
+        "publish_timezone": "UTC",
+        "observation_time": 1760572800,
+        "ingest_time": 1771148687,
+        "doc_type": "Equity Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 58,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 376,
+            "image": 94,
+            "list": 6,
+            "header": 125,
+            "footer": 6,
+            "page_number": 53,
+            "table": 38
+          },
+          "table_count": 38,
+          "image_count": 94,
+          "text_count": 376,
+          "list_count": 6
+        },
+        "tickers": [
+          "AMD",
+          "AMP",
+          "CNC",
+          "IBM",
+          "LIN",
+          "MAR",
+          "MMM",
+          "MSFT",
+          "NVDA",
+          "PGR"
+        ],
+        "primary_ticker": "LIN",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "tco",
+          "yield",
+          "capacity",
+          "performance",
+          "better",
+          "vs"
+        ],
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      }
+    ]
+  }
+}

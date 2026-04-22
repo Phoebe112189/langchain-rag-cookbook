@@ -1,0 +1,175 @@
+{
+    "company_focus": "GF Securities (Hong Kong)",
+    "entities": [
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "GF Securities (Hong Kong)",
+            "type": "Company"
+        },
+        {
+            "name": "Google",
+            "type": "Company"
+        },
+        {
+            "name": "OpenAI",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Broadcom",
+            "type": "Company"
+        },
+        {
+            "name": "H200",
+            "type": "Product"
+        },
+        {
+            "name": "Vera Rubin (VR200)",
+            "type": "Product"
+        },
+        {
+            "name": "Blackwell",
+            "type": "Product"
+        },
+        {
+            "name": "TPU v7/v8AX",
+            "type": "Product"
+        },
+        {
+            "name": "CoWoS-S Build Plan",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Jeff Pu",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "GF Securities (Hong Kong)",
+            "target": "NVIDIA",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy (Reiterated)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Driven by H200 demand and intact Vera Rubin schedule which widens product leadership.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "GF Securities (Hong Kong)",
+            "target": "Target Price",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "US$ 286",
+                "numeric_value": 286.0,
+                "unit": "USD",
+                "logic": "TP lifted from $270 to $286 based on 36x FY27 P/E and revised H200 unit assumptions.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "H200",
+            "target": "CoWoS-S Build Plan",
+            "type": "CAPACITY_REVISION",
+            "properties": {
+                "year": "2026-Q2",
+                "value": "+30k wafers",
+                "numeric_value": 30000.0,
+                "unit": "wafers",
+                "logic": "Raised TSMC CoWoS-S plan by 30k for H200, suggesting ~800k packages.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "NVIDIA",
+            "target": "H200",
+            "type": "SHIPMENT_FORECAST",
+            "properties": {
+                "year": "FY2027",
+                "value": "1.1 million units",
+                "numeric_value": 1100000.0,
+                "unit": "count",
+                "logic": "Modeling 1.1m H200 units for FY27, with a majority expected for the China market.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Vera Rubin (VR200)",
+            "target": "Blackwell",
+            "type": "PERFORMANCE_COMPARISON",
+            "properties": {
+                "year": "2026",
+                "value": "5x Inference",
+                "numeric_value": 5.0,
+                "unit": "multiplier",
+                "logic": "Vera Rubin delivers 5x better inference and 3.5x training performance over Blackwell.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Vera Rubin (VR200)",
+            "target": "NVIDIA",
+            "type": "PRODUCT_SCHEDULE",
+            "properties": {
+                "year": "2026-Q3",
+                "value": "Full Ramp",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Vera Rubin production starts in June with a full ramp expected in 3Q26.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "OpenAI",
+            "target": "NVIDIA",
+            "type": "CUSTOMER_DEMAND",
+            "properties": {
+                "year": "2026",
+                "value": "Blackwell Training",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Investors focus on OpenAI's upcoming models trained by Blackwell.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "NVIDIA",
+            "target": "EPS",
+            "type": "EARNINGS_FORECAST",
+            "properties": {
+                "year": "FY2027-E",
+                "value": "7.9",
+                "numeric_value": 7.9,
+                "unit": "USD",
+                "logic": "Revised FY27 EPS up by 6% due to H200 strength.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

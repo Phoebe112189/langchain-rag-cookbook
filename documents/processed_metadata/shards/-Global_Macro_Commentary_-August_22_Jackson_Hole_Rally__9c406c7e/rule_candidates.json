@@ -1,0 +1,113 @@
+{
+  "status": "ok",
+  "doc_id": "f93de80b73f7",
+  "content_hash": "f93de80b73f7dede61c42e0443e8acf1fc7ed67b88dbc04f68d364bbf6a9c263",
+  "source_folder": "documents/研报/全球宏观：杰克逊霍尔研讨会要点-Global Macro Commentary -August 22 Jackson Hole Rally",
+  "source_files": {
+    "md": "documents/研报/全球宏观：杰克逊霍尔研讨会要点-Global Macro Commentary -August 22 Jackson Hole Rally/全球宏观：杰克逊霍尔研讨会要点-Global Macro Commentary -August 22 Jackson Hole Rally.md",
+    "content_list": "documents/研报/全球宏观：杰克逊霍尔研讨会要点-Global Macro Commentary -August 22 Jackson Hole Rally/全球宏观：杰克逊霍尔研讨会要点-Global Macro Commentary -August 22 Jackson Hole Rally+内容列表.json",
+    "layout": "documents/研报/全球宏观：杰克逊霍尔研讨会要点-Global Macro Commentary -August 22 Jackson Hole Rally/全球宏观：杰克逊霍尔研讨会要点-Global Macro Commentary -August 22 Jackson Hole Rally+布局.json",
+    "model": "documents/研报/全球宏观：杰克逊霍尔研讨会要点-Global Macro Commentary -August 22 Jackson Hole Rally/f915ea11-05b1-4949-bc05-bc64d1d56ee2_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Global Macro Commentary | Global: August 22: Jackson Hole Rally",
+  "subtitle": "Major Moves & Catalysts",
+  "language": "en",
+  "publish_date_raw": "August 22, 2025 10:50 PM GMT",
+  "publish_date_iso": "2025-08-22T22:50:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1755903000,
+  "ingest_time": 1771156035,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 134,
+      "list": 10,
+      "header": 38,
+      "table": 8,
+      "page_number": 11,
+      "footer": 5
+    },
+    "table_count": 8,
+    "image_count": 0,
+    "text_count": 134,
+    "list_count": 10
+  },
+  "tickers": [
+    "AMP",
+    "MS"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

@@ -1,0 +1,1808 @@
+{
+  "status": "ok",
+  "doc_id": "9f1b5eab4caa",
+  "content_hash": "9f1b5eab4caa862019bf1d2f446338ab08245b97644315ee60aaa1cec47da2a9",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元/博通公司-为何不长期持有-2026 年新增 100 亿美元.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元/博通公司-为何不长期持有-2026 年新增 100 亿美元+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元/博通公司-为何不长期持有-2026 年新增 100 亿美元+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元/6fc8737f-92a9-4c59-91ef-c72bd70420ac_model.json"
+  },
+  "source": "BARC",
+  "source_full_name": "Barclays",
+  "source_account": "BARC",
+  "title": "Why Not Stay For Longer- $10B Added in '26",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [
+    "thomas.omalley@barclays.com",
+    "kyle.bleustein@barclays.com",
+    "matthew.pan@barclays.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "4 September 2025",
+  "publish_date_iso": "2025-09-04T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1756944000,
+  "ingest_time": 1772561516,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 14,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 202,
+      "table": 11,
+      "image": 3,
+      "header": 26,
+      "footer": 18,
+      "page_number": 13,
+      "list": 4
+    },
+    "table_count": 11,
+    "image_count": 3,
+    "text_count": 202,
+    "list_count": 4
+  },
+  "tickers": [
+    "AAPL",
+    "AMP",
+    "AVGO",
+    "MAR",
+    "MRVL",
+    "MU",
+    "NDAQ",
+    "NVDA",
+    "NXPI",
+    "QCOM",
+    "STX",
+    "SWKS",
+    "TXN",
+    "WDC"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "benefit",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_71d08f02",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "$10B",
+      "numeric_value": 10.0,
+      "unit": "B",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "$10B from 4th confirmed customer (likely OpenAI) next year, and CEO Hock Tan stays through the end of the decade.",
+      "evidence_span": {
+        "start": 61,
+        "end": 175
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_cbf8ea02",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "New ASIC customer coming in the 2H of FY26 (likely split $5B each in FQ3/FQ4). Outside of the new customer, the core 3 ASIC customers are also doing better than expected and likely surpass the  $60\\%$  Y/Y AI revenue target even before the new customer layers in. Intra-quarter, we heard from the company that two potent",
+      "evidence_span": {
+        "start": 176,
+        "end": 496
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_986c6385",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "NOW",
+      "object": "capacity",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ial customers were taping out chips through the end of this year with potential to go into production next year. One is now confirmed, and we would flag the potential for a 5th to soon join the ranks. Outside of ASICs, the company is currently short on EMLs (explains transceiver constraints) and is doubling capacity ov",
+      "evidence_span": {
+        "start": 496,
+        "end": 816
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_ae8925db",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ALL",
+      "object": "observed_metric",
+      "value": "9 m",
+      "numeric_value": 9.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "er the next 9 months. The company is firing on all cylinders with clear line of sight for growth supported by significant backlog.",
+      "evidence_span": {
+        "start": 816,
+        "end": 947
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_00d00ef9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "actual",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td></td><td>2024</td><td colspan=\"3\">2025</td><td colspan=\"3\">2026</td><td colspan=\"2\">Change y/y</td></tr><tr><td>FY Oct</td><td>Actual</td><td>Old</td><td>New</td><td>Cons</td><td>Old</td><td>New</td><td>Cons</td><td>2025</td><td>2026</td></tr><tr><td>Q1</td><td>1.10A</td><td>1.60A</td><td>1.60A</td><td>1",
+      "evidence_span": {
+        "start": 988,
+        "end": 1308
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8381,
+        "final": 0.8381
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_c34411e6",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "60",
+      "numeric_value": 60.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ".60A</td><td>1.92E</td><td>2.01E</td><td>1.92E</td><td>45%</td><td>26%</td></tr><tr><td>Q2</td><td>1.10A</td><td>1.58A</td><td>1.58A</td><td>1.58A</td><td>1.93E</td><td>2.05E</td><td>1.97E</td><td>44%</td><td>30%</td></tr><tr><td>Q3</td><td>1.24A</td><td>1.67E</td><td>1.69A</td><td>1.67E</td><td>2.10E</td><td>2.61E</td",
+      "evidence_span": {
+        "start": 1308,
+        "end": 1628
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_80074528",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "2.12",
+      "numeric_value": 2.12,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "><td>2.12E</td><td>36%</td><td>54%</td></tr><tr><td>Q4</td><td>1.42A</td><td>1.82E</td><td>1.88E</td><td>1.81E</td><td>2.32E</td><td>2.85E</td><td>2.30E</td><td>32%</td><td>52%</td></tr><tr><td>Year</td><td>4.86A</td><td>6.67E</td><td>6.75E</td><td>6.65E</td><td>8.26E</td><td>9.51E</td><td>8.30E</td><td>39%</td><td>41%",
+      "evidence_span": {
+        "start": 1628,
+        "end": 1948
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_a64e24fc",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "valuation",
+      "value": "62.9",
+      "numeric_value": 62.9,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</td></tr><tr><td>P/E</td><td>62.9</td><td></td><td>45.4</td><td></td><td></td><td>32.2</td><td></td><td></td><td></td></tr></table>",
+      "evidence_span": {
+        "start": 1948,
+        "end": 2081
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_92a580db",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "04",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Consensus numbers are from Bloomberg received on 04-Sep-2025;",
+      "evidence_span": {
+        "start": 2082,
+        "end": 2143
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_8687a36f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "400.00",
+      "numeric_value": 400.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "USD 400.00",
+      "evidence_span": {
+        "start": 2268,
+        "end": 2279
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6559,
+        "calibrated": 0.6796,
+        "final": 0.6796
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_319bcd1f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "$51",
+      "numeric_value": 51.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "raised  $51\\%$  from USD 265.00",
+      "evidence_span": {
+        "start": 2280,
+        "end": 2312
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_39db475b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "04",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Price (04-Sep-25)",
+      "evidence_span": {
+        "start": 2313,
+        "end": 2331
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7622,
+        "calibrated": 0.7818,
+        "final": 0.7818
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_99ca7c47",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "306.10",
+      "numeric_value": 306.1,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "USD 306.10",
+      "evidence_span": {
+        "start": 2332,
+        "end": 2343
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6559,
+        "calibrated": 0.6796,
+        "final": 0.6796
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_2f900c58",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "143",
+      "numeric_value": 143.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Market Cap (USD mn) 1439732",
+      "evidence_span": {
+        "start": 2417,
+        "end": 2445
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7622,
+        "calibrated": 0.7818,
+        "final": 0.7818
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_ec8c1e80",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "52",
+      "numeric_value": 52.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "52 Wk Avg Daily Volume (mn)",
+      "evidence_span": {
+        "start": 2507,
+        "end": 2535
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7622,
+        "calibrated": 0.7818,
+        "final": 0.7818
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_e347b715",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "52",
+      "numeric_value": 52.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "52 Week range",
+      "evidence_span": {
+        "start": 2665,
+        "end": 2679
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6559,
+        "calibrated": 0.6796,
+        "final": 0.6796
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_a02b898b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "317.35",
+      "numeric_value": 317.35,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "USD 317.35-134.90",
+      "evidence_span": {
+        "start": 2680,
+        "end": 2698
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7622,
+        "calibrated": 0.7818,
+        "final": 0.7818
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_040_089748ed",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Income statement (US$mn)</td><td>2024A</td><td>2025E</td><td>2026E</td><td>2027E</td><td>CAGR</td></tr><tr><td>Revenue</td><td>51,574</td><td>63,319</td><td>88,040</td><td>N/A</td><td>N/A</td></tr><tr><td>EBITDA (adj)</td><td>31,479</td><td>42,251</td><td>57,773</td><td>N/A</td><td>N/A</td></tr><tr><td>E",
+      "evidence_span": {
+        "start": 2948,
+        "end": 3268
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_e1b1e1cf",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "30,736",
+      "numeric_value": 30736.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "BIT (adj)</td><td>30,736</td><td>41,577</td><td>57,205</td><td>N/A</td><td>N/A</td></tr><tr><td>Pre-tax income (adj)</td><td>23,733</td><td>33,351</td><td>47,050</td><td>N/A</td><td>N/A</td></tr><tr><td>Net income (adj)</td><td>23,733</td><td>33,351</td><td>47,050</td><td>N/A</td><td>N/A</td></tr><tr><td>EPS (adj) (US$",
+      "evidence_span": {
+        "start": 3268,
+        "end": 3588
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_042_a7582a8a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "4.86",
+      "numeric_value": 4.86,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ")</td><td>4.86</td><td>6.75</td><td>9.51</td><td>N/A</td><td>N/A</td></tr><tr><td>Diluted shares (mn)</td><td>0.8</td><td>0.8</td><td>0.7</td><td>N/A</td><td>N/A</td></tr><tr><td>DPS (US$)</td><td>2.11</td><td>2.36</td><td>2.36</td><td>N/A</td><td>N/A</td></tr><tr><td>Margin and return data</td><td>2024A</td><td>2025E<",
+      "evidence_span": {
+        "start": 3588,
+        "end": 3908
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-09-04T00:00:00+00:00",
+        "observation_time": 1756944000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8206,
+        "final": 0.8206
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_001",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Broadcom Inc.",
+      "evidence_span": {
+        "start": 0,
+        "end": 14
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "AVGO: Quarterly and Annual EPS (USD)",
+      "evidence_span": {
+        "start": 948,
+        "end": 987
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "OVERWEIGHT",
+      "evidence_span": {
+        "start": 2189,
+        "end": 2200
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "U.S. Semiconductors &",
+      "evidence_span": {
+        "start": 2212,
+        "end": 2234
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Potential Upside/Downside",
+      "evidence_span": {
+        "start": 2344,
+        "end": 2370
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Shares Outstanding (mn)",
+      "evidence_span": {
+        "start": 2446,
+        "end": 2470
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Free Float  $(\\%)$",
+      "evidence_span": {
+        "start": 2480,
+        "end": 2499
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Dividend Yield (%)",
+      "evidence_span": {
+        "start": 2542,
+        "end": 2561
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Return on Equity TTM (%)",
+      "evidence_span": {
+        "start": 2568,
+        "end": 2593
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Current BVPS (USD)",
+      "evidence_span": {
+        "start": 2601,
+        "end": 2620
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Exchange-Nasdaq",
+      "evidence_span": {
+        "start": 2648,
+        "end": 2664
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Link to Barclays Live for interactive charting",
+      "evidence_span": {
+        "start": 2713,
+        "end": 2760
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "U.S. Semiconductors & Semiconductor",
+      "evidence_span": {
+        "start": 2761,
+        "end": 2797
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Tom O'Malley",
+      "evidence_span": {
+        "start": 2799,
+        "end": 2812
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_037",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "U.S. Semiconductors & Semiconductor Capital Equipment",
+      "evidence_span": {
+        "start": 2848,
+        "end": 2902
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "OVERWEIGHT",
+      "evidence_span": {
+        "start": 2912,
+        "end": 2923
+      },
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Broadcom Inc. (AVGO)",
+      "evidence_span": {
+        "start": 2924,
+        "end": 2947
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "Why Not Stay For Longer- $10B Added in '26",
+      "section_heading": "Why Not Stay For Longer- $10B Added in '26",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 3,
+      "SUPPLY_CHAIN_FACT": 1,
+      "OBSERVED_METRIC_FACT": 16
+    },
+    "avg_fact_confidence": 0.7824,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 20,
+    "low_confidence_count": 0,
+    "observation_count": 17,
+    "sentinel_block_count": 9,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 361,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 4,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 0.9412,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 42,
+      "pattern_counts": {
+        "analyst_identity": 22,
+        "phone": 10,
+        "email": 9,
+        "disclaimer": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Why Not Stay For Longer- $10B Added in '26",
+    "subtitle": null,
+    "source": "BARC",
+    "source_full_name": "Barclays",
+    "publish_date_iso": "2025-09-04T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1756944000,
+    "analyst_names": [],
+    "analyst_emails": [
+      "thomas.omalley@barclays.com",
+      "kyle.bleustein@barclays.com",
+      "matthew.pan@barclays.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

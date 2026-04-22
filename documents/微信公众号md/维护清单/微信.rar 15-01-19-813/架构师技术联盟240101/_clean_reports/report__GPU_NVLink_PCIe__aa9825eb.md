@@ -1,0 +1,145 @@
+# 删除报告：GPU高速互联NVLink和PCIe技术.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/GPU高速互联NVLink和PCIe技术.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__GPU_NVLink_PCIe__aa9825eb.md
+
+## 统计
+- 原始行数: 342
+- 正则后行数: 266
+- 最终行数: 266
+- 正则删除行数(估算): 63
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 63
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBo5SAtNdSJVw7mL5iccy039lZkTuJjEGPrcBXYQibnUiatZJ8nodSr7qicibfeTmb0nHjFib2axjQnF8LQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBo5SAtNdSJVw7mL5iccy039Ev8H5Yic63yqfmvzInUic1ZDp38jw0NV4FAXQCtFj60uNtAeP2G1nWOg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- 提醒：更新下载，已领请忽略！
+- 数据中心4件套姊妹篇已全部发布：可购买“架构师技术全店资料打包汇总(全)”，或单独购买《服务器基础知识全解(终极版 第二版)》、《存储系统基础知识全解（终极版）》，《SSD闪存技术基础知识全解（终极版）》和《数据中心网络基础知识全解（精编版）》获取完整版。
+- 之前购买过“架构师技术全店资料打包汇总(全)（已持续更新至48本）”的读者免费发放全店更新（请在发货的汇总链接下载），或请凭借购买记录在微店留言获取（PDF阅读版本）。
+- ——以下正文——
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kic4n4OmJxiaYxBwrU2Fc3UwhfAv1X04icEVrHGdIlXkqJZiceYDW6ww8ia4ZdmmQ5GGrvRLAjTguVL2OLGscc61GkA/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhwdDoRn3Q7H0BL6ricRdV5GfRcoiavuVb7St5pCPyAjmezoaBmDIb2UWA/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhymVHfIrrib2YgJFklTZ7KZoiagsjOXykZQNG0vvaJzsMibrYB9vVicM9Xg/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/9icLIH7dw1tFVq7CQxmDn1oT01fBMRVINS6R8VD6Eg0Xlb8XsjPCDD8FicTHoW4wCuA8j1LrDYhsKBzjYibtaqFsQ/640?wx_fmt=png)          ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kic4n4OmJxiaYxBwrU2Fc3UwhfAv1X04icEb0rbD8dHp6BB2Oe1ACPNIIqUib8Pib8fgSMy7k4piaODopwm4nQvPeBMg/640?wx_fmt=png)从2022年正式发布PCIe 6.0，PCIe SIG组织好像也急不可耐地直接启动了PCIe 8.0规范，把PCIe 8.0提上日程。根据PCIe SIG的计划，2028年实现256 GT/s的速率和x16双向1 TB/s带宽。
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwh87tBQiccjwzAIKEsrsSzq9Ndd1iaVqS95W2JEdSIcW1wVvgjXkcVFwng/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhHxOqGuqDVXSkuBW5udwm7t52cCdXx9cpYic2gBPjQLmpiaRH1zaZaQNQ/640?wx_fmt=png)
+- ![PCIe互连芯片行业重点企业](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhiamoxylLJaIaadWov7M3sgAfzUgkEhFt93YuK8QMnysa7qzJKaz3GcQ/640?wx_fmt=png)
+- ![NVLink1-serve](https://mmbiz.qpic.cn/sz_mmbiz_jpg/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhxHAdmPGhDuFVAfcLbpWCgBPpia6moMVcxEbae0JaMJOYfzYcm56R1MQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kic4n4OmJxiaawKqIibqOHT8ZicAVROMGFSuzibiaaxibBicic4XrOXRLCKxH3HxsbMjiaUibvm7dkST2h9ObJiaBsdJ3S6iahw/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kic4n4OmJxiaawKqIibqOHT8ZicAVROMGFSufbkhic1gCskRwA2mO4Dr1ficWyZfNiaLXbV7icV8jq3FcR3CqDJaibVkvWw/640?wx_fmt=png)
+- **  
+- 01  
+- 物理层结构与SerDes技术  
+- Technology  
+- 02  
+- 协议栈设计  
+- Technology  
+- 03  
+- Technology  
+- 04  
+- Technology  
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_jpg/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwhw0WY8oKliajoprhavWF8XI0pDb3DazCJV6MJw6LK08gKZxmVPUAqosQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwh2TcRsZTansOmDVSoW4TSghpJXZVPicDd8JY99AumboMX1LWZartKqag/640?wx_fmt=png)
+- ### 
+- ###   
+- SerDes速率作为高速传输的底层技术，SerDes的速率发展一直是跑在最前面的，这就好像只有掌握了高速路/高架桥/高速铁轨的修造技术，才可能有实际的高速车/高铁运行一样。所以，包括以太网在内，PCIe与NVlink单通道的速率一般都小于同时期的SerDes速率。与PCIe等应用速率的提升不一样，SerDes的速率发展主要取决于物理层芯片制程的发展，芯片制程越高，栅极越小，功耗越低，SerDes速率越高。当前SerDes速率已经由112Gbps向224Gbps发展，其芯片也由5-7nm向3nm发展。    
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/fb4PIaDoZm3lWro6uwOlkSS0jtOus0XaCwCsU7bOWXMowqmiam2C35BDibAPX39EEzEk5hnZnS00Uzv9aicTpaC3Q/640?wx_fmt=png)
+- ### ![图片](https://mmbiz.qpic.cn/mmbiz_png/c8oZyObexvu8efSYdYIQOmVEF5hEkZibtqvnTzFpMzCge8ibqqyqRFB8M9ywbPncYsLPBlziaQQiadZ9y9T58amtWQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/c8oZyObexvv442jtwvAY1Aa9lDVZib7zCuwKicb9ZkvIU6bbBICMjica64sMo45vS8AqksBCJpGmb0avMISFMPJcA/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/c8oZyObexvukdJ8gIfyZ5KiaibOArNMdSKGBKODibduavYMJmibye1iaXZficvMeFynWWQDhxKGDwqVcYLq5lnfdyYqA/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhnBWkfnGOJLqHH7BqjwFSRHTAxsVu1Mm3OFPa1iac1K5aQk1r0ZYvM3w/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhO3qK4vTYMMf5DOofnQbPS6pF57M7G8hA0PiaZtUDhxHibxHMR0nEtibbg/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhDfbgsiaBprney6lHriaR7HIrFVhgZicIGrAv5nw7LuRytfdo1EXNk4cOQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwh8pKUhc7SjulHia5agHibh3AOibaf6AjI3IqichKrfaZvWzsf3CTb2R9kAQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhAvGo09A8XZvKYpQqxnhiaGovG4rfGqhU6Wia2v6nCh20HqtoEI31zjeg/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhgLxdpwCB773vHQKJ2PjTypRhGpUwVwPY29LmlR98NIDATpOZ7GnZPA/640?wx_fmt=png)
+- UALink预计首款产品将在12~18个月内推向市场。值得注意的是，在UALink 1.0标准诞生之前，新思科技就推出了UALink的IP解决方案。新思的UALink IP 解决方案将提供每通道高达200 Gbps的带宽和内存共享功能，以扩展（向上）加速器连接。  
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhIRAqCoicdV5MYyOKzEDKPEthsCFl9bvHiciaVEf7TLs3k1WkaCa6IuNLA/640?wx_fmt=png)
+- UB-Mesh架构采用低基数交换机聚合四路接口，以无阻塞的方式管理跨机架连接。通过横向扩展2D的full mesh结构下的四个机架，形成4D层级互联。四个机架形成的pod总规模可达1024个NPU。也就是说，在大规模集群中，UB-Mesh能够实现1024张NPU的全互联，这么来看，数量和上面的NVLink 1.0相当。不过，UB-Mesh还可以可通过super pod扩展至8000张NPU，这是一个非常惊人的数字。  
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwhuicw6Sia5yFIbscqltHYGJvOicibrqL1uem0cSyLsxfcwIicbraBpML6xyg/640?wx_fmt=png)
+- 但是华为却不同，华为的思路则是“一统天下”，提出了UB-Mesh的统一框架，使任何端口无需转换即可与任何其他端口通信。这种简单性减少了转换延迟，简化了设计，并且仍然在需要时留出了通过以太网运行的空间，从本质上将整个数据中心转换为UB-Mesh 连接的相干超级节点。  
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhZIbx17MZDEh7OKVm70V4NCMAT7Htq3XZibpibIYhGVBZrrWKoe7ZzFZw/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhJggCo7AcKtJaVwficRibQPuVibDW4P5yicwQbabJ04ANqWeibMUVRmUEr6Q/640?wx_fmt=png)
+- 来源：ITCAD
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBo5SAtNdSJVw7mL5iccy039lZkTuJjEGPrcBXYQibnUiatZJ8nodSr7qicibfeTmb0nHjFib2axjQnF8LQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBo5SAtNdSJVw7mL5iccy039Ev8H5Yic63yqfmvzInUic1ZDp38jw0NV4FAXQCtFj60uNtAeP2G1nWOg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- 提醒：更新下载，已领请忽略！
+- 数据中心4件套姊妹篇已全部发布：可购买“架构师技术全店资料打包汇总(全)”，或单独购买《服务器基础知识全解(终极版 第二版)》、《存储系统基础知识全解（终极版）》，《SSD闪存技术基础知识全解（终极版）》和《数据中心网络基础知识全解（精编版）》获取完整版。
+- 之前购买过“架构师技术全店资料打包汇总(全)（已持续更新至48本）”的读者免费发放全店更新（请在发货的汇总链接下载），或请凭借购买记录在微店留言获取（PDF阅读版本）。
+- ——以下正文——
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kic4n4OmJxiaYxBwrU2Fc3UwhfAv1X04icEVrHGdIlXkqJZiceYDW6ww8ia4ZdmmQ5GGrvRLAjTguVL2OLGscc61GkA/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhwdDoRn3Q7H0BL6ricRdV5GfRcoiavuVb7St5pCPyAjmezoaBmDIb2UWA/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhymVHfIrrib2YgJFklTZ7KZoiagsjOXykZQNG0vvaJzsMibrYB9vVicM9Xg/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/9icLIH7dw1tFVq7CQxmDn1oT01fBMRVINS6R8VD6Eg0Xlb8XsjPCDD8FicTHoW4wCuA8j1LrDYhsKBzjYibtaqFsQ/640?wx_fmt=png)          ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kic4n4OmJxiaYxBwrU2Fc3UwhfAv1X04icEb0rbD8dHp6BB2Oe1ACPNIIqUib8Pib8fgSMy7k4piaODopwm4nQvPeBMg/640?wx_fmt=png)从2022年正式发布PCIe 6.0，PCIe SIG组织好像也急不可耐地直接启动了PCIe 8.0规范，把PCIe 8.0提上日程。根据PCIe SIG的计划，2028年实现256 GT/s的速率和x16双向1 TB/s带宽。
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwh87tBQiccjwzAIKEsrsSzq9Ndd1iaVqS95W2JEdSIcW1wVvgjXkcVFwng/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhHxOqGuqDVXSkuBW5udwm7t52cCdXx9cpYic2gBPjQLmpiaRH1zaZaQNQ/640?wx_fmt=png)
+- ![PCIe互连芯片行业重点企业](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhiamoxylLJaIaadWov7M3sgAfzUgkEhFt93YuK8QMnysa7qzJKaz3GcQ/640?wx_fmt=png)
+- ![NVLink1-serve](https://mmbiz.qpic.cn/sz_mmbiz_jpg/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhxHAdmPGhDuFVAfcLbpWCgBPpia6moMVcxEbae0JaMJOYfzYcm56R1MQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kic4n4OmJxiaawKqIibqOHT8ZicAVROMGFSuzibiaaxibBicic4XrOXRLCKxH3HxsbMjiaUibvm7dkST2h9ObJiaBsdJ3S6iahw/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kic4n4OmJxiaawKqIibqOHT8ZicAVROMGFSufbkhic1gCskRwA2mO4Dr1ficWyZfNiaLXbV7icV8jq3FcR3CqDJaibVkvWw/640?wx_fmt=png)
+- **  
+- 01  
+- 物理层结构与SerDes技术  
+- Technology  
+- 02  
+- 协议栈设计  
+- Technology  
+- 03  
+- Technology  
+- 04  
+- Technology  
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_jpg/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwhw0WY8oKliajoprhavWF8XI0pDb3DazCJV6MJw6LK08gKZxmVPUAqosQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwh2TcRsZTansOmDVSoW4TSghpJXZVPicDd8JY99AumboMX1LWZartKqag/640?wx_fmt=png)
+- ### 
+- ###   
+- SerDes速率作为高速传输的底层技术，SerDes的速率发展一直是跑在最前面的，这就好像只有掌握了高速路/高架桥/高速铁轨的修造技术，才可能有实际的高速车/高铁运行一样。所以，包括以太网在内，PCIe与NVlink单通道的速率一般都小于同时期的SerDes速率。与PCIe等应用速率的提升不一样，SerDes的速率发展主要取决于物理层芯片制程的发展，芯片制程越高，栅极越小，功耗越低，SerDes速率越高。当前SerDes速率已经由112Gbps向224Gbps发展，其芯片也由5-7nm向3nm发展。    
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/fb4PIaDoZm3lWro6uwOlkSS0jtOus0XaCwCsU7bOWXMowqmiam2C35BDibAPX39EEzEk5hnZnS00Uzv9aicTpaC3Q/640?wx_fmt=png)
+- ### ![图片](https://mmbiz.qpic.cn/mmbiz_png/c8oZyObexvu8efSYdYIQOmVEF5hEkZibtqvnTzFpMzCge8ibqqyqRFB8M9ywbPncYsLPBlziaQQiadZ9y9T58amtWQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/c8oZyObexvv442jtwvAY1Aa9lDVZib7zCuwKicb9ZkvIU6bbBICMjica64sMo45vS8AqksBCJpGmb0avMISFMPJcA/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/c8oZyObexvukdJ8gIfyZ5KiaibOArNMdSKGBKODibduavYMJmibye1iaXZficvMeFynWWQDhxKGDwqVcYLq5lnfdyYqA/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhnBWkfnGOJLqHH7BqjwFSRHTAxsVu1Mm3OFPa1iac1K5aQk1r0ZYvM3w/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhO3qK4vTYMMf5DOofnQbPS6pF57M7G8hA0PiaZtUDhxHibxHMR0nEtibbg/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhDfbgsiaBprney6lHriaR7HIrFVhgZicIGrAv5nw7LuRytfdo1EXNk4cOQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwh8pKUhc7SjulHia5agHibh3AOibaf6AjI3IqichKrfaZvWzsf3CTb2R9kAQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhAvGo09A8XZvKYpQqxnhiaGovG4rfGqhU6Wia2v6nCh20HqtoEI31zjeg/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhgLxdpwCB773vHQKJ2PjTypRhGpUwVwPY29LmlR98NIDATpOZ7GnZPA/640?wx_fmt=png)
+- UALink预计首款产品将在12~18个月内推向市场。值得注意的是，在UALink 1.0标准诞生之前，新思科技就推出了UALink的IP解决方案。新思的UALink IP 解决方案将提供每通道高达200 Gbps的带宽和内存共享功能，以扩展（向上）加速器连接。  
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhIRAqCoicdV5MYyOKzEDKPEthsCFl9bvHiciaVEf7TLs3k1WkaCa6IuNLA/640?wx_fmt=png)
+- UB-Mesh架构采用低基数交换机聚合四路接口，以无阻塞的方式管理跨机架连接。通过横向扩展2D的full mesh结构下的四个机架，形成4D层级互联。四个机架形成的pod总规模可达1024个NPU。也就是说，在大规模集群中，UB-Mesh能够实现1024张NPU的全互联，这么来看，数量和上面的NVLink 1.0相当。不过，UB-Mesh还可以可通过super pod扩展至8000张NPU，这是一个非常惊人的数字。  
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5Gzwhuicw6Sia5yFIbscqltHYGJvOicibrqL1uem0cSyLsxfcwIicbraBpML6xyg/640?wx_fmt=png)
+- 但是华为却不同，华为的思路则是“一统天下”，提出了UB-Mesh的统一框架，使任何端口无需转换即可与任何其他端口通信。这种简单性减少了转换延迟，简化了设计，并且仍然在需要时留出了通过以太网运行的空间，从本质上将整个数据中心转换为UB-Mesh 连接的相干超级节点。  
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhZIbx17MZDEh7OKVm70V4NCMAT7Htq3XZibpibIYhGVBZrrWKoe7ZzFZw/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/qz8fvRpeibvOBiamwuVGDrorgkZKG5GzwhJggCo7AcKtJaVwficRibQPuVibDW4P5yicwQbabJ04ANqWeibMUVRmUEr6Q/640?wx_fmt=png)
+- 来源：ITCAD
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)

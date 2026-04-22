@@ -1,0 +1,140 @@
+{
+  "status": "ok",
+  "doc_id": "f6f0d27ccb51",
+  "content_hash": "f6f0d27ccb512c3481461db3e980797cf3dc25cefe5ea7e5fe4061222206bb2c",
+  "source_folder": "documents/研报/量化市场对人工智能及数据中心相关股票的预期-Quantifying Market Expectations on AI and Data Centre Exposed Stocks",
+  "source_files": {
+    "md": "documents/研报/量化市场对人工智能及数据中心相关股票的预期-Quantifying Market Expectations on AI and Data Centre Exposed Stocks/量化市场对人工智能及数据中心相关股票的预期-Quantifying Market Expectations on AI and Data Centre Exposed Stocks.md",
+    "content_list": "documents/研报/量化市场对人工智能及数据中心相关股票的预期-Quantifying Market Expectations on AI and Data Centre Exposed Stocks/量化市场对人工智能及数据中心相关股票的预期-Quantifying Market Expectations on AI and Data Centre Exposed Stocks+内容列表.json",
+    "layout": "documents/研报/量化市场对人工智能及数据中心相关股票的预期-Quantifying Market Expectations on AI and Data Centre Exposed Stocks/量化市场对人工智能及数据中心相关股票的预期-Quantifying Market Expectations on AI and Data Centre Exposed Stocks+布局.json",
+    "model": "documents/研报/量化市场对人工智能及数据中心相关股票的预期-Quantifying Market Expectations on AI and Data Centre Exposed Stocks/f858bb2c-c394-4195-8c18-f1ffcf0fb0fe_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "HOLT SMID: Quantifying Market Expectations on AI and Data Centre Exposed Stocks",
+  "subtitle": "Elevated CERCI expectations, but SMID AI Infrastructure & Data Centre exposed Industrials trade at a discount vs Large Caps (1)",
+  "language": "en",
+  "publish_date_raw": "16 September 2025",
+  "publish_date_iso": "2025-09-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1757980800,
+  "ingest_time": 1771156270,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 22,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 137,
+      "list": 2,
+      "header": 26,
+      "page_footnote": 2,
+      "footer": 40,
+      "image": 27,
+      "page_number": 3,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 27,
+    "text_count": 137,
+    "list_count": 2
+  },
+  "tickers": [
+    "EME",
+    "FIX",
+    "TER"
+  ],
+  "primary_ticker": "EME",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "EME",
+      "FIX",
+      "TER"
+    ],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "EME",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "- Spotlight on US Construction/Services - EME and FIX stand out with low market implied sales CAGR expectations (5.8% and 8.9% respectively) vs consensus driven 3yr sales CAGR forecasts.",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1757980800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

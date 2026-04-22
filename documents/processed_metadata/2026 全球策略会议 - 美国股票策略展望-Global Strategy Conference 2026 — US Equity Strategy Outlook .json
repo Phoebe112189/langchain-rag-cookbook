@@ -1,0 +1,199 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "P/E Ratio",
+            "type": "Metric"
+        },
+        {
+            "name": "Ben Snider",
+            "type": "Person"
+        },
+        {
+            "name": "AI Adoption",
+            "type": "Macro"
+        },
+        {
+            "name": "US GDP",
+            "type": "Macro"
+        },
+        {
+            "name": "Fed Funds Rate",
+            "type": "Macro"
+        },
+        {
+            "name": "Hyperscaler Capex",
+            "type": "Metric"
+        },
+        {
+            "name": "Health Care",
+            "type": "Sector"
+        },
+        {
+            "name": "Alternative Asset Managers",
+            "type": "Sector"
+        },
+        {
+            "name": "Buybacks",
+            "type": "Metric"
+        },
+        {
+            "name": "Nonresidential Construction",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "FORECAST_TARGET",
+            "properties": {
+                "year": "2026E",
+                "value": "2026 EPS growth driver",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Healthy economy, strength of largest stocks, and increasing AI adoption drive 2026 EPS growth.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US GDP",
+            "target": "S&P 500",
+            "type": "MACRO_DRIVER",
+            "properties": {
+                "year": "2026-Q1/E",
+                "value": "Above-consensus and accelerating",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "GS macro outlook indicates upside risk to equity valuation multiples due to accelerating real GDP growth.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "EPS",
+            "type": "GROWTH_DRIVER",
+            "properties": {
+                "year": "2026E",
+                "value": "Primary driver",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Increasing AI adoption is listed as a core driver for 2026 EPS growth.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Hyperscaler Capex",
+            "target": "Goldman Sachs",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2026E",
+                "value": "$550 billion",
+                "numeric_value": 550000000000.0,
+                "unit": "USD",
+                "logic": "Analysts expect hyperscaler capex to total nearly $550 billion in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Hyperscaler Capex",
+            "target": "Cash Flows",
+            "type": "RATIO_FORECAST",
+            "properties": {
+                "year": "2026E",
+                "value": "75%",
+                "numeric_value": 0.75,
+                "unit": "percentage",
+                "logic": "Hyperscaler capex is on pace to reach 75% of cash flows in 2026.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Fed Funds Rate",
+            "target": "P/E Ratio",
+            "type": "VALUATION_IMPACT",
+            "properties": {
+                "year": "2026E",
+                "value": "15% (Cutting) / 7% (Stable)",
+                "numeric_value": 0.15,
+                "unit": "percentage",
+                "logic": "Historical sensitivity shows P/E expands most (15%) when GDP accelerates and Fed is cutting.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Alternative Asset Managers",
+            "target": "Deal Activity",
+            "type": "SECTOR_BENEFICIARY",
+            "properties": {
+                "year": "2026E",
+                "value": "Boosted by increased deal activity",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Increased deal activity in 2026 should boost alternative asset managers.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Health Care",
+            "target": "P/B Ratio",
+            "type": "VALUATION_DISCOUNT",
+            "properties": {
+                "year": "2026E",
+                "value": "Discount to ROE-implied P/B",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Health Care trades at a discount to ROE-implied P/B valuation.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Nonresidential Construction",
+            "target": "S&P 500",
+            "type": "UPTURN_INDICATOR",
+            "properties": {
+                "year": "2026E",
+                "value": "Cycle upturn",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Forward-looking indicators point to upturn in the nonresidential construction cycle.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Buybacks",
+            "target": "S&P 500",
+            "type": "STALLED_GROWTH",
+            "properties": {
+                "year": "2025/2026",
+                "value": "Stalled",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "S&P 500 buyback growth has recently stalled.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

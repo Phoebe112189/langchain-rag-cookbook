@@ -1,0 +1,3050 @@
+{
+  "node_id": "doc_200",
+  "title": "root",
+  "depth": 0,
+  "heading_type": "root",
+  "children": [
+    {
+      "node_id": "doc_200.s1_1",
+      "title": "Observing TSMC's SiC Strategy : SiC Enters the Advanced Packaging Mainstage",
+      "depth": 1,
+      "heading_type": "h1",
+      "children": [
+        {
+          "node_id": "doc_200.s2_1",
+          "title": "观察台积电的碳化硅战略：碳化硅进入先进封装的主舞台",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p1",
+              "title": "Original Articles By SemiVision Research (Nvidia, TSMC, Glob...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Original Articles By SemiVision Research (Nvidia, TSMC, Globalwafers, Wolfspeed)  \nSemiVision Research 原创文章（英伟达、台积电、环球晶圆、Wolfspeed）",
+              "text_length": 131
+            },
+            {
+              "node_id": "doc_200.p2",
+              "title": "As the complexity and power demands of AI chip designs conti...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As the complexity and power demands of AI chip designs continue to escalate, Power Delivery Networks (PDNs) and thermal management have emerged as unavoidable core challenges for the industry. Traditi...",
+              "text_length": 365
+            },
+            {
+              "node_id": "doc_200.p3",
+              "title": "transient voltage droops. With single GPUs now requiring ove...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "transient voltage droops. With single GPUs now requiring over 1000A of current, these legacy approaches are approaching their limits.",
+              "text_length": 133
+            },
+            {
+              "node_id": "doc_200.p4",
+              "title": "随着AI芯片设计的复杂性和功耗需求不断增加，电源传输网络（PDNs）和热管理已成为行业不可避免的核心挑战。传统通过PCB...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "随着AI芯片设计的复杂性和功耗需求不断增加，电源传输网络（PDNs）和热管理已成为行业不可避免的核心挑战。传统通过PCB或ABF基板进行供电的方法，由于电源路径长和寄生电感高，逐渐变得不够用，导致压降和瞬态电压波动。如今，单个GPU的电流需求已超过1000A，这些传统方法正逐渐接近其极限。",
+              "text_length": 145
+            },
+            {
+              "node_id": "doc_200.p5",
+              "title": "To address these challenges, foundries and OSAT (Outsourced ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "To address these challenges, foundries and OSAT (Outsourced Semiconductor Assembly and Test) providers are actively proposing solutions across different integration levels. For instance, Marvell has i...",
+              "text_length": 305
+            },
+            {
+              "node_id": "doc_200.p6",
+              "title": "shorten the power path and reduce PDN impedance, enabling fa...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "shorten the power path and reduce PDN impedance, enabling faster voltage response. ASE, through its VIPack and FOCoS-Bridge (with TSV) platforms, is optimizing PDN, signal interconnects, and thermal p...",
+              "text_length": 362
+            },
+            {
+              "node_id": "doc_200.p7",
+              "title": "为应对这些挑战，晶圆厂和OSAT（封装测试）供应商积极提出不同集成层级的解决方案。例如，Marvell推出了PIVR（封...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "为应对这些挑战，晶圆厂和OSAT（封装测试）供应商积极提出不同集成层级的解决方案。例如，Marvell推出了PIVR（封装集成电压调节器），将VRM直接集成到封装中，以缩短电源路径并降低PDN阻抗，从而实现更快的电压响应。ASE通过其VIPack和FOCoS-Bridge（带有TSV）平台，同时优化PDN、信号互连和热性能——特别是针对需要高带宽和I/O的Chiplet + HBM封装，实现降低能...",
+              "text_length": 208
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_2",
+          "title": "Leveraging VIPack™:",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p8",
+              "title": "an advanced packaging platform designed to enable vertically...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "an advanced packaging platform designed to enable vertically integrated package solutions, featuring six technology pillars and underpinned with ASE's Integrated Design EcosystemTM (IDE)",
+              "text_length": 186
+            },
+            {
+              "node_id": "doc_200.p9",
+              "title": "![](images/0ded53a8962ff6475b30d6a29a0dea3c5131ba326f9c996c9...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/0ded53a8962ff6475b30d6a29a0dea3c5131ba326f9c996c93e0868056679a3a.jpg)  \nCo-Packaged Optics  \nFOPoP  \nFOCoS",
+              "text_length": 117
+            },
+            {
+              "node_id": "doc_200.p10",
+              "title": "TSMC, on the other hand, is pursuing a more diversified inte...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "TSMC, on the other hand, is pursuing a more diversified integration strategy. In its CoWoS-L platform, TSMC embeds IVRs and eDTCs (embedded Deep Trench Capacitors) to enhance on-die decoupling density...",
+              "text_length": 600
+            },
+            {
+              "node_id": "doc_200.p11",
+              "title": "台积电则采取了更为多元化的集成策略。在其 CoWoS-L 平台中，台积电嵌入了 IVR（电压调节器模块）和 eDTC（嵌...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "台积电则采取了更为多元化的集成策略。在其 CoWoS-L 平台中，台积电嵌入了 IVR（电压调节器模块）和 eDTC（嵌入式深沟电容器），以增强芯片内的去耦密度和电源稳定性，同时还开发了 BSPDN（背面电源传输网络），以在物理上分离电源层和信号层。这不仅减少了电压降，还释放了宝贵的前端布线资源。台积电还在引领热设计的协同创新，结合直接液冷（DLC）、微通道技术，并探索新型 TIM（热界面材料）和...",
+              "text_length": 223
+            },
+            {
+              "node_id": "doc_200.p12",
+              "title": "![](images/c3de9a83bed9d845dcafe318a5a274723e527e94f81321c12...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/c3de9a83bed9d845dcafe318a5a274723e527e94f81321c12f024c21536777f0.jpg)  \n更多一手调研纪要和海外投行报告加V：shuibu9870",
+              "text_length": 111
+            },
+            {
+              "node_id": "doc_200.p13",
+              "title": "Under these trends, NVIDIA and other hyperscalers are beginn...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Under these trends, NVIDIA and other hyperscalers are beginning to view materials as a critical pillar in AI chip and system design, actively pushing the supply chain to explore diversified material o...",
+              "text_length": 290
+            },
+            {
+              "node_id": "doc_200.p14",
+              "title": "Proven over the past three decades in the power electronics ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Proven over the past three decades in the power electronics sector, SiC has emerged as a star material due to its wide bandgap (WBG), high thermal conductivity, high breakdown field strength, excellen...",
+              "text_length": 524
+            },
+            {
+              "node_id": "doc_200.p15",
+              "title": "在过去三十年的电力电子领域中，碳化硅（SiC）凭借其宽禁带（WBG）、高热导率、高击穿场强、优异的热稳定性和高杨氏模量，...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "在过去三十年的电力电子领域中，碳化硅（SiC）凭借其宽禁带（WBG）、高热导率、高击穿场强、优异的热稳定性和高杨氏模量，已成为一颗明星材料。它已在电动汽车逆变器、工业电源模块和高压电网系统中成功实现商业化。如今，随着人工智能计算需求的爆炸性增长，碳化硅的应用正迅速扩展到先进封装和异构集成领域。",
+              "text_length": 147
+            },
+            {
+              "node_id": "doc_200.p16",
+              "title": "![](images/ff114207e7dd5ab06158275ef5521147779aed056cad340dd...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/ff114207e7dd5ab06158275ef5521147779aed056cad340dd2e849cff56baca2.jpg)  \nEvolution Roadmap of Next-Generation Power Semiconductor Materials",
+              "text_length": 149
+            },
+            {
+              "node_id": "doc_200.p17",
+              "title": "SiC holds the potential to become the substrate material for...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "SiC holds the potential to become the substrate material for high-voltage ICs (HVICs) and on-chip power delivery, supporting developments in BSPDN and IVR architectures. It also shows great promise as...",
+              "text_length": 530
+            },
+            {
+              "node_id": "doc_200.p18",
+              "title": "碳化硅有望成为高压集成电路（HVIC）和片上电源的基板材料，支持BSPDN和IVR架构的发展。它在光学中介层方面也展现出...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "碳化硅有望成为高压集成电路（HVIC）和片上电源的基板材料，支持BSPDN和IVR架构的发展。它在光学中介层方面也展现出巨大潜力，提供一种热导性强、低损耗的平台，用于硅光子（SiPh）和铌酸锂（LN）调制器。此外，其高刚性和热导率对于大面积芯片堆叠（Chiplets）和高带宽存储（HBM）具有积极作用，有助于减少封装翘曲，同时提升机械可靠性。",
+              "text_length": 172
+            },
+            {
+              "node_id": "doc_200.p19",
+              "title": "These unique properties position SiC as a key material linki...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "These unique properties position SiC as a key material linking PDN, thermal, and optical interconnect domains, driving strong investment and development efforts from the Taiwanese supply chain. The go...",
+              "text_length": 268
+            },
+            {
+              "node_id": "doc_200.p20",
+              "title": "Driven by generative AI and large-scale model training, comp...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Driven by generative AI and large-scale model training, companies like NVIDIA, AMD, Google, and AWS are successively launching ultra-large-scale GPUs and ASICs priced at tens of thousands of dollars e...",
+              "text_length": 462
+            },
+            {
+              "node_id": "doc_200.p21",
+              "title": "在生成式人工智能和大规模模型训练的推动下，英伟达（NVIDIA）、AMD、谷歌（Google）和亚马逊（AWS）等公司相...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "在生成式人工智能和大规模模型训练的推动下，英伟达（NVIDIA）、AMD、谷歌（Google）和亚马逊（AWS）等公司相继推出了超大规模GPU和ASIC，每台价格高达数万美元。这些芯片包含数百亿甚至数万亿个晶体管，功耗常常超过1千瓦——对热管理、电源供应和信号互连提出了远超传统高性能计算（HPC）和服务器芯片的要求。",
+              "text_length": 159
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_3",
+          "title": "Key Players Power Requirement Roadmap for AI",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p22",
+              "title": "AI accelerator & processors increasing power demand from 300...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "AI accelerator & processors increasing power demand from 300W to 3000W (10x) in 2~3 years  \n$\\rightarrow$  Nvidia A100 (400 W) to H100 (700 W) to current B200 (1000 W) to R300 (3000W) in 2028",
+              "text_length": 191
+            },
+            {
+              "node_id": "doc_200.p23",
+              "title": "This exponential growth has revealed three critical bottlene...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "This exponential growth has revealed three critical bottlenecks in process and packaging technologies:",
+              "text_length": 102
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_4",
+          "title": "Thermal Challenges: 热挑战：",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p24",
+              "title": "Al chips now generate heat flux densities that push conventi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Al chips now generate heat flux densities that push conventional thermal interface and substrate materials to their limits. Whether it's silicon",
+              "text_length": 144
+            },
+            {
+              "node_id": "doc_200.p25",
+              "title": "interposers, glass cores, or ABF substrates, existing materi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "interposers, glass cores, or ABF substrates, existing materials are increasingly unable to meet the thermal conductivity and long-term reliability requirements.",
+              "text_length": 160
+            },
+            {
+              "node_id": "doc_200.p26",
+              "title": "This challenge also extends to optical components such as la...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "This challenge also extends to optical components such as lasers and modulators, whose performance is highly temperature-sensitive—minor thermal fluctuations can lead to bandwidth degradation and syst...",
+              "text_length": 692
+            },
+            {
+              "node_id": "doc_200.p27",
+              "title": "这一挑战也扩展到激光器和调制器等光学元件，其性能对温度高度敏感——微小的热波动可能导致带宽下降和系统级错误。为应对这些热...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "这一挑战也扩展到激光器和调制器等光学元件，其性能对温度高度敏感——微小的热波动可能导致带宽下降和系统级错误。为应对这些热限制，台积电正专注于通过光罩缩放不断优化其 CoWoS-L 平台，将封装尺寸从 5.5 倍扩大到 9.5 倍，以支持更高的集成密度。台积电还在推进其 SoW-X（晶圆系统）架构，以进一步增强 3DFabric 的集成，同时探索 CoPoS（芯片在面板上的封装）及其他超大面积封装技...",
+              "text_length": 222
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_5",
+          "title": "TSMC-SoW™ (System-on-Wafer) Boosts AI Compute",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/79c4de2da483409167e7563a8a58d326a09a910e9238703c7b6ee9bcb88d9cc6.jpg)\n\nUnleash Innovation\n\nWafer-scale integration maximizes computing power  \nSoW-X technology for wafer-scale logic and HBM...",
+          "text_length": 234
+        },
+        {
+          "node_id": "doc_200.s2_6",
+          "title": "1X",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/1d366db95541f7842cf210f48fa61efb55fa65f81574e941c4fcdd0c5d6f4b9b.jpg)\n\nCoWoS (SoC)\n\n3.3-ret., 8x HBM\n\n80x80mm substrate\n\n![](images/c1abe3112c13c51d84e89cad5f87d89f300624d391f6375d04905c30b...",
+          "text_length": 989
+        },
+        {
+          "node_id": "doc_200.s2_7",
+          "title": "Power Delivery Bottlenecks:",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_8",
+          "title": "电源传输瓶颈：",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p28",
+              "title": "As AI chip power demands rise, power delivery through packag...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As AI chip power demands rise, power delivery through packaging layers or PCBs alone is no longer sufficient. Backside Power Delivery Networks (BSPDNs), Integrated Voltage Regulators (IVRs), and verti...",
+              "text_length": 373
+            },
+            {
+              "node_id": "doc_200.p29",
+              "title": "随着AI芯片的功耗需求增加，仅通过封装层或PCB进行电源传输已不再足够。背面电源传输网络（BSPDNs）、集成电压调节器...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "随着AI芯片的功耗需求增加，仅通过封装层或PCB进行电源传输已不再足够。背面电源传输网络（BSPDNs）、集成电压调节器（IVRs）以及垂直供电架构正变得至关重要。这些方法需要基板材料具有高耐压性能和低电阻导电能力。",
+              "text_length": 108
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_9",
+          "title": "Electro-Optical Integration Demands:",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_10",
+          "title": "光电集成需求：",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p30",
+              "title": "To overcome the physical limits of SerDes bandwidth, optical...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "To overcome the physical limits of SerDes bandwidth, optical interconnects have become a critical direction for Al chip architecture. Efficient integration of silicon photonics (SiPh) components, germ...",
+              "text_length": 560
+            },
+            {
+              "node_id": "doc_200.p31",
+              "title": "photonic materials and platforms. TSMC is now actively devel...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "photonic materials and platforms. TSMC is now actively developing next-gen silicon photonics to meet the extreme bandwidth, latency, and power efficiency requirements of AI/HPC systems—while tightly i...",
+              "text_length": 284
+            },
+            {
+              "node_id": "doc_200.p32",
+              "title": "为了突破 SerDes 带宽的物理极限，光互连已成为人工智能芯片架构的关键方向。高效集成硅光子（SiPh）器件、锗光电探...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "为了突破 SerDes 带宽的物理极限，光互连已成为人工智能芯片架构的关键方向。高效集成硅光子（SiPh）器件、锗光电探测器和铌酸锂（ $\\mathrm{LiNbO}_3$ ，LN）调制器与逻辑芯片和高带宽存储器，对于推动 3D 封装和异构集成至关重要。据 SemiVision 报道，目前的 SerDes 技术已在 448G 处遇到瓶颈，突破这一限制将需要下一代光子材料和平台。台积电（TSMC）正...",
+              "text_length": 269
+            },
+            {
+              "node_id": "doc_200.p33",
+              "title": "As artificial intelligence (AI) and high-performance computi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As artificial intelligence (AI) and high-performance computing (HPC) drive explosive demand for memory bandwidth, chip interconnect density, and power-thermal management, the traditional monolithic si...",
+              "text_length": 572
+            },
+            {
+              "node_id": "doc_200.p34",
+              "title": "随着人工智能（AI）和高性能计算（HPC）推动对存储带宽、芯片互连密度和功耗热管理的爆炸性需求，传统的整体硅片系统级芯片...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "随着人工智能（AI）和高性能计算（HPC）推动对存储带宽、芯片互连密度和功耗热管理的爆炸性需求，传统的整体硅片系统级芯片（SoC）架构以及硅中介层的尺寸限制，日益成为系统设计中的瓶颈。台积电的3DFabric战略通过多样化的封装解决方案，如InFO、WMCM和SoW，以及以CoWoS系列为代表的技术，解决了这些挑战——重点在于如何在先进封装中集成高I/O密度、低延迟、高效散热和强大可靠性。",
+              "text_length": 196
+            },
+            {
+              "node_id": "doc_200.p35",
+              "title": "In CoWoS-S, the use of silicon interposers combined with TSV...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In CoWoS-S, the use of silicon interposers combined with TSVs provides exceptional signal and power integrity. However, once the interposer size surpasses the reticle boundary, yield and mechanical fr...",
+              "text_length": 737
+            },
+            {
+              "node_id": "doc_200.p36",
+              "title": "在 CoWoS-S 中，采用硅中介层结合 TSV 技术，提供了卓越的信号和电源完整性。然而，一旦中介层尺寸超过光罩边界，...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "在 CoWoS-S 中，采用硅中介层结合 TSV 技术，提供了卓越的信号和电源完整性。然而，一旦中介层尺寸超过光罩边界，良率和机械脆弱性风险会急剧上升。为缓解这些限制，CoWoS-R 引入了基于 RDL 的有机中介层架构，利用聚酰亚胺/聚合物介电层和精细铜布线来重新分配信号和电源。这不仅保持了强大的电气性能，还减轻了热膨胀不匹配和机械应力。在此基础上，CoWoS-L 集成了局部硅互连芯片与更高阶的...",
+              "text_length": 249
+            },
+            {
+              "node_id": "doc_200.p37",
+              "title": "Recently, breakthroughs in materials have emerged as a poten...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Recently, breakthroughs in materials have emerged as a potential game-changer. TSMC is exploring the use of single-crystal silicon carbide (SiC) as an interposer or substrate, aiming to capitalize on ...",
+              "text_length": 585
+            },
+            {
+              "node_id": "doc_200.p38",
+              "title": "近年来，材料方面的突破已成为潜在的变革者。台积电正在探索使用单晶碳化硅（SiC）作为中介层或基板，旨在利用 SiC 优越...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "近年来，材料方面的突破已成为潜在的变革者。台积电正在探索使用单晶碳化硅（SiC）作为中介层或基板，旨在利用 SiC 优越的导热性和机械强度，提升散热和可靠性，同时克服硅中介层在尺寸和材料上的固有限制。与此同时，面板级和 PCB 级封装技术如 CoWoP 和 CoPoS 正逐渐浮现，作为对 CoWoS 的补充或竞争方案，特别适用于对成本敏感、但仍需高性能的大型封装市场。",
+              "text_length": 185
+            },
+            {
+              "node_id": "doc_200.p39",
+              "title": "This article will systematically examine the role of RDL in ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "This article will systematically examine the role of RDL in the CoWoS family with respect to power integrity, signal integrity, reliability, and stress control, assess the feasibility of SiC as an int...",
+              "text_length": 346
+            },
+            {
+              "node_id": "doc_200.p40",
+              "title": "本文将系统性地探讨RDL在CoWoS系列中的作用，涉及电源完整性、信号完整性、可靠性和应力控制，评估碳化硅（SiC）作为...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "本文将系统性地探讨RDL在CoWoS系列中的作用，涉及电源完整性、信号完整性、可靠性和应力控制，评估碳化硅（SiC）作为中介层或基板的可行性，并评估新兴的封装形式如CoPoS和CoWoP是否可能重新定义台积电（TSMC）3DFabric生态系统的发展轨迹。",
+              "text_length": 128
+            },
+            {
+              "node_id": "doc_200.p41",
+              "title": "Possible Layout of Passive and Active Components in an Optic...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Possible Layout of Passive and Active Components in an Optical Interposer (SiC)光学中介层中被动和主动元件的可能布局（碳化硅）",
+              "text_length": 102
+            },
+            {
+              "node_id": "doc_200.p42",
+              "title": "Possible Layout of Passive and Active Components in an Optic...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Possible Layout of Passive and Active Components in an Optical Interposer (SiC)光学中介层中被动和主动元件的可能布局（碳化硅）",
+              "text_length": 102
+            },
+            {
+              "node_id": "doc_200.p43",
+              "title": "Intersection of SiC and TSMC Advanced Packaging: Material Pr...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Intersection of SiC and TSMC Advanced Packaging: Material Properties, Supply Chain, AI Mega-Chip Demands, and Strategic Outlook碳化硅与台积电先进封装的交汇点：材料特性、供应链、AI 超级芯片需求与战略展望",
+              "text_length": 166
+            },
+            {
+              "node_id": "doc_200.p44",
+              "title": "6-inch Era: The Starting Point for Power Electronics",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "6-inch Era: The Starting Point for Power Electronics  \n6 英寸时代：电力电子的起点  \n8-inch Era: Cost Scaling and Supply Chain Expansion  \n8英寸时代：成本扩展与供应链扩张",
+              "text_length": 142
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_11",
+          "title": "The Role of SiC: A Cross-Domain Enabler 碳化硅的作用：跨领域的推动者",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p45",
+              "title": "In the midst of these three converging challenges, Silicon C...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In the midst of these three converging challenges, Silicon Carbide (SiC) is emerging as a potential ultimate solution due to its high thermal conductivity, mechanical strength, and wide bandgap proper...",
+              "text_length": 271
+            },
+            {
+              "node_id": "doc_200.p46",
+              "title": "Optical interposers 光学中介层",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Optical interposers 光学中介层  \n- Electrical interposers 电气中介层  \n- Vertically integrated power delivery platforms垂直集成的电源管理平台",
+              "text_length": 122
+            },
+            {
+              "node_id": "doc_200.p47",
+              "title": "This positions SiC as a hybrid integration enabler, capable ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "This positions SiC as a hybrid integration enabler, capable of linking power delivery, thermal dissipation, and optical interconnects into a unified platform. 这使得碳化硅成为一种混合集成的推动者，能够将电源管理、热散发和光学互连整合到一个统...",
+              "text_length": 206
+            },
+            {
+              "node_id": "doc_200.p48",
+              "title": "<table><tr><td>Category</td><td>Challenge</td><td>Industry R...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "<table><tr><td>Category</td><td>Challenge</td><td>Industry Response / Technology Direction</td><td>Role of SiC</td></tr><tr><td>Thermal Management</td><td>- Heat flux density exceeds limits of traditi...",
+              "text_length": 1481
+            },
+            {
+              "node_id": "doc_200.p49",
+              "title": "As the world's largest foundry and a leader in advanced pack...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As the world's largest foundry and a leader in advanced packaging, TSMC is proactively exploring this material transition. Its platforms—CoWoS, SolC,",
+              "text_length": 149
+            },
+            {
+              "node_id": "doc_200.p50",
+              "title": "and InFO—have already established a robust ecosystem for hig...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "and InFO—have already established a robust ecosystem for high-performance packaging. More recently, TSMC introduced the COUPE platform, offering a clearer strategic vision for the development of large...",
+              "text_length": 216
+            },
+            {
+              "node_id": "doc_200.p51",
+              "title": "作为全球最大的晶圆代工厂和先进封装的领导者，台积电积极探索这一材料转型。其平台——CoWoS、SolC 和 InFO——...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "作为全球最大的晶圆代工厂和先进封装的领导者，台积电积极探索这一材料转型。其平台——CoWoS、SolC 和 InFO——已经建立了一个强大的高性能封装生态系统。最近，台积电推出了 COUPE 平台，为大规模人工智能芯片的发展提供了更为清晰的战略愿景：",
+              "text_length": 125
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_12",
+          "title": "光电集成：",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p52",
+              "title": "Integrating components such as silicon photonics (SiPh), lit...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Integrating components such as silicon photonics (SiPh), lithium niobate (LN) thin films, and lasers at the packaging level to reduce optical interconnect latency and power consumption.",
+              "text_length": 185
+            },
+            {
+              "node_id": "doc_200.p53",
+              "title": "Combining BSPDN (Backside Power Delivery Network) with on-di...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Combining BSPDN (Backside Power Delivery Network) with on-die inductors and capacitors to shorten power transmission paths and enhance",
+              "text_length": 134
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_13",
+          "title": "异构集成:",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p54",
+              "title": "Utilizing 3D packaging and chiplet architectures to stack lo...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Utilizing 3D packaging and chiplet architectures to stack logic, memory, and photonic components in a tightly integrated form.",
+              "text_length": 126
+            },
+            {
+              "node_id": "doc_200.p55",
+              "title": "![](images/b2a5340c8ad6473dcd0b8259921c98c24fcb8331707e97868...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/b2a5340c8ad6473dcd0b8259921c98c24fcb8331707e97868803dabc5dddea59.jpg)  \nTSMC's COUPE Platform for AI Chips",
+              "text_length": 117
+            },
+            {
+              "node_id": "doc_200.p56",
+              "title": "If SiC substrates are introduced into COUPE or future platfo...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "If SiC substrates are introduced into COUPE or future platforms like CoWoS- Next or SolC-X, TSMC could be the first to simultaneously address the triad of thermal, electrical, and optical challenges, ...",
+              "text_length": 366
+            },
+            {
+              "node_id": "doc_200.p57",
+              "title": "如果将碳化硅（SiC）基板引入 COUPE 或未来的平台，如 CoWoS-Next 或 SolC-X，台积电可能会成为首...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "如果将碳化硅（SiC）基板引入 COUPE 或未来的平台，如 CoWoS-Next 或 SolC-X，台积电可能会成为首家同时解决热、电和光挑战的企业，从而在 AI 封装领域形成独特的竞争优势。这一举措不仅会改变材料选择，还将重塑整个 AI 半导体供应链。",
+              "text_length": 128
+            },
+            {
+              "node_id": "doc_200.p58",
+              "title": "Meanwhile, Intel is actively advancing PowerVia backside pow...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Meanwhile, Intel is actively advancing PowerVia backside power delivery and Foveros/EMIB technologies, while Samsung is investing heavily in HBM stacking and glass core substrates. In comparison, if T...",
+              "text_length": 342
+            },
+            {
+              "node_id": "doc_200.p59",
+              "title": "与此同时，英特尔正积极推进PowerVia背面供电技术和Foveros/EMIB技术，而三星则在高带宽存储（HBM）堆叠...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "与此同时，英特尔正积极推进PowerVia背面供电技术和Foveros/EMIB技术，而三星则在高带宽存储（HBM）堆叠和玻璃芯片基板方面投入大量资金。相比之下，如果台积电成功实现碳化硅的量产，有望在热管理和光电集成方面取得压倒性优势。",
+              "text_length": 118
+            },
+            {
+              "node_id": "doc_200.p60",
+              "title": "Currently, industry sources report that NVIDIA is collaborat...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Currently, industry sources report that NVIDIA is collaborating with TSMC to explore SiC as an interposer material, aiming to meet the increasing bandwidth and power demands of AI/HPC packaging. Howev...",
+              "text_length": 367
+            },
+            {
+              "node_id": "doc_200.p61",
+              "title": "Currently, in addition to NVIDIA, which is actively explorin...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Currently, in addition to NVIDIA, which is actively exploring the use of ceramic materials, AMD is reportedly pursuing similar ideas. However, the two companies differ in their material selection stra...",
+              "text_length": 207
+            },
+            {
+              "node_id": "doc_200.p62",
+              "title": "Looking at the current roadmap for advanced packaging techno...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Looking at the current roadmap for advanced packaging technologies, vertical interconnect (via) solutions remain at the core:",
+              "text_length": 125
+            },
+            {
+              "node_id": "doc_200.p63",
+              "title": "The most mature and widely adopted solution, especially for ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The most mature and widely adopted solution, especially for 2.5D/3D stacking and HBM (High Bandwidth Memory) integration.",
+              "text_length": 121
+            },
+            {
+              "node_id": "doc_200.p64",
+              "title": "Uses glass as a substrate, offering low signal loss and low ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Uses glass as a substrate, offering low signal loss and low thermal expansion, making it suitable for large-area substrates. However, improvements in process yield and reliability are still ongoing.",
+              "text_length": 198
+            },
+            {
+              "node_id": "doc_200.p65",
+              "title": "A low-cost solution implemented through molding technology, ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "A low-cost solution implemented through molding technology, commonly used in substrate-level packaging, well-suited for high-volume production.",
+              "text_length": 143
+            },
+            {
+              "node_id": "doc_200.p66",
+              "title": "A recent focus in the industry. Leveraging Silicon Carbide's...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "A recent focus in the industry. Leveraging Silicon Carbide's (SiC) high thermal conductivity and voltage tolerance, this approach aims to overcome thermal and PDN (Power Delivery Network) bottlenecks ...",
+              "text_length": 251
+            },
+            {
+              "node_id": "doc_200.p67",
+              "title": "At the cutting edge of research, SemiVision has identified m...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "At the cutting edge of research, SemiVision has identified multiple papers presented at IEEE and other international academic conferences evaluating the feasibility of TSV (SiC). These studies cover t...",
+              "text_length": 309
+            },
+            {
+              "node_id": "doc_200.p68",
+              "title": "has real potential as a packaging substrate—particularly for...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "has real potential as a packaging substrate—particularly for high current density and large-scale AI chip PDN optimization.",
+              "text_length": 123
+            },
+            {
+              "node_id": "doc_200.p69",
+              "title": "Meanwhile, TSMC has also demonstrated a clear direction in i...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Meanwhile, TSMC has also demonstrated a clear direction in its patent portfolio, with several patents focusing on the integration of SiC substrates with TSV structures. These filings emphasize how SiC...",
+              "text_length": 329
+            },
+            {
+              "node_id": "doc_200.p70",
+              "title": "Although the SiC interposer has clear strategic potential, m...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Although the SiC interposer has clear strategic potential, mass production requires overcoming three key challenges:",
+              "text_length": 116
+            },
+            {
+              "node_id": "doc_200.p71",
+              "title": "1. Defect density control in large-size SiC wafers",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "1. Defect density control in large-size SiC wafers  \n2. Process compatibility with existing TSV/TGV technologies  \n3. Cost structure and yield improvement",
+              "text_length": 154
+            },
+            {
+              "node_id": "doc_200.p72",
+              "title": "The resolution of these issues will directly determine how q...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The resolution of these issues will directly determine how quickly and broadly SiC can be adopted in NVIDIA's and TSMC's advanced packaging roadmaps.",
+              "text_length": 149
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_14",
+          "title": "The Value of SiC in Optical Waveguides",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.s3_1",
+              "title": "Waveguide Technology Best Suited for AR Glasses Design Goals",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p73",
+                  "title": "Currently, the optical solutions for AR glasses include free...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Currently, the optical solutions for AR glasses include freeform optics, BirdBath, and optical waveguides. Among them, diffractive optical waveguides are considered one of the most promising technolog...",
+                  "text_length": 347
+                },
+                {
+                  "node_id": "doc_200.p74",
+                  "title": "A diffractive waveguide works by utilizing the principle of ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "A diffractive waveguide works by utilizing the principle of Total Internal Reflection (TIR), which traps light within the material itself, like a tiny transparent tunnel, guiding light from the displa...",
+                  "text_length": 223
+                },
+                {
+                  "node_id": "doc_200.p75",
+                  "title": "When light enters from a denser material (such as glass) int...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "When light enters from a denser material (such as glass) into a less dense medium (such as air), TIR occurs. When the angle of incidence at the boundary between the two materials is sufficiently large...",
+                  "text_length": 460
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_15",
+          "title": "Development Background of SiC Waveguides for AR Glasses",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p76",
+              "title": "In AR head-mounted devices based on waveguide technology, li...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In AR head-mounted devices based on waveguide technology, light from the display enters the edge of the waveguide through a coupler, propagates within the waveguide via Total Internal Reflection (TIR)...",
+              "text_length": 271
+            },
+            {
+              "node_id": "doc_200.p77",
+              "title": "As the refractive index of the material increases, TIR can o...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As the refractive index of the material increases, TIR can occur at smaller incident angles. In other words, the higher the refractive index, the wider the range of incident angles that can be interna...",
+              "text_length": 260
+            },
+            {
+              "node_id": "doc_200.p78",
+              "title": "FOV is the key to enhancing immersion in AR glasses. Using w...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "FOV is the key to enhancing immersion in AR glasses. Using waveguide materials with a higher refractive index can expand the FOV.",
+              "text_length": 129
+            },
+            {
+              "node_id": "doc_200.p79",
+              "title": "In the optical systems of AR glasses, diffractive waveguides...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In the optical systems of AR glasses, diffractive waveguides are one of the most promising display technologies, capable of delivering a wide field of view (FOV) while significantly reducing lens thic...",
+              "text_length": 579
+            },
+            {
+              "node_id": "doc_200.p80",
+              "title": "First, under the same design conditions, an SiC waveguide ca...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "First, under the same design conditions, an SiC waveguide can achieve an ultra-wide  $70^{\\circ} - 80^{\\circ}$  FOV with a single-layer structure, while keeping the lens thickness at only  $\\sim 0.55$...",
+              "text_length": 503
+            },
+            {
+              "node_id": "doc_200.p81",
+              "title": "In addition, SiC's high thermal conductivity ( $\\sim$ 490 W/...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In addition, SiC's high thermal conductivity ( $\\sim$ 490 W/m $\\cdot$ K) allows it to efficiently dissipate the heat generated by Micro LED light sources during high-brightness operation, ensuring sta...",
+              "text_length": 394
+            },
+            {
+              "node_id": "doc_200.p82",
+              "title": "Taken together, applying SiC to optical waveguides addresses...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Taken together, applying SiC to optical waveguides addresses multiple challenges in AR glasses, including lightweight design, extended battery life, high-definition display, and durability. This makes...",
+              "text_length": 465
+            },
+            {
+              "node_id": "doc_200.p83",
+              "title": "The concept of applying SiC materials to waveguides and inte...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The concept of applying SiC materials to waveguides and interposers is not only feasible but also indispensable in high-frequency, low-loss heterogeneous integration. Here, the interposer should be re...",
+              "text_length": 550
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_16",
+          "title": "1. Integration of LN Modulator on SiC Waveguides",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "○ Pattern or epitaxially grow an LN modulator structure inside the SiC waveguide (or use heterogeneous bonding/film transfer).  \n○ Achieve phase or intensity modulation with waveguide-mode matching to...",
+          "text_length": 253
+        },
+        {
+          "node_id": "doc_200.s2_17",
+          "title": "2. Integration of Photodetectors (PDs)",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "○ Place detectors such as Ge PDs at the waveguide end or branch points to receive modulated optical signals.  \n○ Careful coupling interface design is critical: mode-size converters, tapers, reflective...",
+          "text_length": 344,
+          "children": [
+            {
+              "node_id": "doc_200.s3_2",
+              "title": "3. Coexistence of Electrical and Optical Architectures in the Interposer",
+              "depth": 3,
+              "heading_type": "h3",
+              "text_preview": "Power delivery, driver signal lines, and passive/active components (e.g., decoupling capacitors) should be arranged in layers or regions that do not conflict with the optical waveguide.  \no. Leverage ...",
+              "text_length": 399
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_18",
+          "title": "4. Environmental and Process Robustness",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "○ Address challenges such as differences in refractive index temperature coefficients between SiC waveguides and LN/PDs, coefficient of thermal expansion (CTE) mismatch, packaging-induced mechanical s...",
+          "text_length": 3104,
+          "children": [
+            {
+              "node_id": "doc_200.s3_3",
+              "title": "Broadband Single-Mode Planar Waveguides in Monolithic 4H-SiC (Bosma et al.)",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p84",
+                  "title": "Waveguides and p-i-n structures fabricated in monocrystallin...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Waveguides and p-i-n structures fabricated in monocrystalline 4H-SiC can be used for optical signal transmission and color center control with low loss.",
+                  "text_length": 152
+                },
+                {
+                  "node_id": "doc_200.p85",
+                  "title": "This work demonstrates that SiC optical waveguides can opera...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "This work demonstrates that SiC optical waveguides can operate in the near-infrared/visible band and can be integrated with electronic components (e.g., p-i-n structures). This aligns with the concept...",
+                  "text_length": 272
+                }
+              ]
+            },
+            {
+              "node_id": "doc_200.s3_4",
+              "title": "Racetrack Microresonator-Based EO Phase Shifters on a 3C-SiC-on-Insulator Platform",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p86",
+                  "title": "On a 3C-SiC-on-insulator platform, racetrack-shaped microres...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "On a 3C-SiC-on-insulator platform, racetrack-shaped microresonators have been fabricated as electro-optic (EO) phase shifters.",
+                  "text_length": 126
+                },
+                {
+                  "node_id": "doc_200.p87",
+                  "title": "This represents a form of active modulator. Although current...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "This represents a form of active modulator. Although current performance (e.g.,  $\\mathbf{V}\\pi \\cdot \\mathbf{L}\\pi$ ) has not yet reached commercial state-of-the-art levels, it shows the potential of...",
+                  "text_length": 229
+                }
+              ]
+            },
+            {
+              "node_id": "doc_200.s3_5",
+              "title": "SiC Substrate-Integrated Waveguides for High-Power MC above 110 GHz",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p88",
+                  "title": "Substrate-integrated waveguides (SIW) fabricated on SiC wafe...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Substrate-integrated waveguides (SIW) fabricated on SiC wafers show low loss and high power-handling capabilities, suitable for microwave/millimeter-wave frequencies above 110 GHz.",
+                  "text_length": 180
+                },
+                {
+                  "node_id": "doc_200.p89",
+                  "title": "This demonstrates that SiC can serve as both a substrate and...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "This demonstrates that SiC can serve as both a substrate and waveguide structure for high-frequency signal applications—not just for passive transmission. Such SIW structures overlap in potential with...",
+                  "text_length": 256
+                },
+                {
+                  "node_id": "doc_200.p90",
+                  "title": "Explores the material and structural requirements of SiC in ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Explores the material and structural requirements of SiC in optical waveguides and photonic applications—for example, SiC-on-insulator (SiCOI) stacks and exposing waveguides to low-index cladding mate...",
+                  "text_length": 230
+                },
+                {
+                  "node_id": "doc_200.p91",
+                  "title": "It highlights that SiC optical waveguides must ensure good i...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "It highlights that SiC optical waveguides must ensure good index contrast (vs.  $\\mathrm{SiO}_2$  or air), and that thickness, surface roughness, and waveguide fabrication quality (etching, polishing)...",
+                  "text_length": 291
+                }
+              ]
+            },
+            {
+              "node_id": "doc_200.s3_6",
+              "title": "Possible Layout of Passive and Active Components in an Optical Interposer (SiC)",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p92",
+                  "title": "SiC core surrounded by low-index cladding (e.g.,  $\\mathrm{S...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "SiC core surrounded by low-index cladding (e.g.,  $\\mathrm{SiO}_2$  or air trenches) to form optical confinement.",
+                  "text_length": 113
+                },
+                {
+                  "node_id": "doc_200.p93",
+                  "title": "Integrate LN thin films or chips with SiC waveguides using m...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Integrate LN thin films or chips with SiC waveguides using microtransfer printing or heterogeneous bonding.",
+                  "text_length": 107
+                },
+                {
+                  "node_id": "doc_200.p94",
+                  "title": "• Structures can be Mach-Zehnder or micro-ring, providing ph...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "• Structures can be Mach-Zehnder or micro-ring, providing phase or amplitude modulation.  \nDrive voltage and bandwidth must align with SiC waveguide/interposer optical loss and dispersion characterist...",
+                  "text_length": 204
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_19",
+          "title": "Photodetector (PD) Integration:",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "○ Ge or III-V materials (e.g., InGaAs) can be fabricated as PDs and flip-chipped onto SiC waveguide ends.  \nKey considerations: optical-electrical coupling loss, latency, and power consumption.  \n• Cr...",
+          "text_length": 282
+        },
+        {
+          "node_id": "doc_200.s2_20",
+          "title": "Familiarity of SiC in Foundry Equipment",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p95",
+              "title": "In CMP (Chemical Mechanical Polishing) processes, achieving ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In CMP (Chemical Mechanical Polishing) processes, achieving a high-planarity surface often requires removing metal layers (Cu, W, Al) or dielectric layers  $(\\mathrm{SiO}_2,\\mathrm{SiN})$ . Over-polis...",
+              "text_length": 242
+            },
+            {
+              "node_id": "doc_200.p96",
+              "title": "Due to its high chemical inertness, SiC has an extremely low...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Due to its high chemical inertness, SiC has an extremely low removal rate in common CMP slurries, effectively preventing damage to underlying materials.",
+              "text_length": 152
+            },
+            {
+              "node_id": "doc_200.p97",
+              "title": "With high hardness and superior mechanical selectivity compa...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "With high hardness and superior mechanical selectivity compared to  $\\mathrm{SiO}_2 / \\mathrm{SiN}$ , SiC enables precise process control in Cu CMP or STI CMP. SiC also serves as a barrier layer, sign...",
+              "text_length": 479
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_21",
+          "title": "SiCN in Advanced Packaging (Hybrid Bonding)",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "In Hybrid Bonding (die-to-die or wafer-to-wafer direct bonding), SiCN plays a key role.\n\nThis technology is central to 3D ICs, HBM, SolC, and co-packaged optics (CPO).\n\n- Functions of SiCN:\n\n- Deposit...",
+          "text_length": 1078,
+          "children": [
+            {
+              "node_id": "doc_200.s3_7",
+              "title": "Why TSMC Think about the opportunities and challenges of SIC issues",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p98",
+                  "title": "Therefore, this report will take the intersection of SiC and...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Therefore, this report will take the intersection of SiC and TSMC as its core focus, and conduct an in-depth exploration of the following topics:",
+                  "text_length": 145
+                },
+                {
+                  "node_id": "doc_200.p99",
+                  "title": "Material properties of SiC and a comparison between single-c...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Material properties of SiC and a comparison between single-crystal and polycrystalline forms;  \n- Technological progress and current supply chain status of 12-inch SiC wafers;  \n- Core requirements ...",
+                  "text_length": 282
+                },
+                {
+                  "node_id": "doc_200.p100",
+                  "title": "The four major roles of SiC in advanced packaging: thermal s...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- The four major roles of SiC in advanced packaging: thermal substrate, optical interposer, electrical interposer, and vertical power delivery substrate;  \n- Alignment between TSMC's platforms (CoWoS,...",
+                  "text_length": 416
+                },
+                {
+                  "node_id": "doc_200.p101",
+                  "title": "Through the above analysis, we will see that silicon carbide...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Through the above analysis, we will see that silicon carbide is no longer just synonymous with the power electronics era, but is gradually becoming the core substrate material of the AI boom era. In t...",
+                  "text_length": 328
+                }
+              ]
+            },
+            {
+              "node_id": "doc_200.s3_8",
+              "title": "Intersection of SiC and TSMC Advanced Packaging: Material Properties, Supply Chain, AI Mega-Chip Demands, and Strategic Outlook",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p102",
+                  "title": "Artificial Intelligence (AI) training and inference models a...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Artificial Intelligence (AI) training and inference models are expanding at an astonishing pace, posing unprecedented challenges for chip power",
+                  "text_length": 143
+                },
+                {
+                  "node_id": "doc_200.p103",
+                  "title": "consumption, thermal management, and interconnect bandwidth....",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "consumption, thermal management, and interconnect bandwidth. On one hand, increasing computational density has driven chip power consumption to several hundred watts or even beyond a kilowatt. On the ...",
+                  "text_length": 791
+                },
+                {
+                  "node_id": "doc_200.p104",
+                  "title": "SiC material properties",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "SiC material properties  \n12-inch SiC wafer technologies and supply chain status  \n- Thermal and power delivery requirements of Al mega-chips  \n- The four major roles of SiC in advanced packaging  \n- ...",
+                  "text_length": 375
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_22",
+          "title": "Silicon Carbide (SiC) Material Technology Foundation",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p105",
+              "title": "As one of the representative wide-bandgap semiconductors (WB...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As one of the representative wide-bandgap semiconductors (WBGs), silicon carbide (SiC) was initially applied mainly in high-voltage, high-current power electronics. However, with the continuous growth...",
+              "text_length": 412
+            },
+            {
+              "node_id": "doc_200.p106",
+              "title": "To understand the potential of SiC in AI mega-chip packaging...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "To understand the potential of SiC in AI mega-chip packaging, it is first necessary to review its material fundamentals and contrast them with other mainstream substrate materials.",
+              "text_length": 180
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_23",
+          "title": "Material Properties of SiC",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_24",
+          "title": "Bandgap and Breakdown Field",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p107",
+              "title": "Wide Bandgap: The bandgap of 4H-SiC is about  $3.2 \\mathrm{e...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Wide Bandgap: The bandgap of 4H-SiC is about  $3.2 \\mathrm{eV}$ , significantly wider than silicon  $(1.1 \\mathrm{eV})$  and gallium arsenide  $(1.4 \\mathrm{eV})$ , which translates into higher volt...",
+              "text_length": 638
+            },
+            {
+              "node_id": "doc_200.p108",
+              "title": "SiC's thermal conductivity ranges between  $370 - 490 \\mathr...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- SiC's thermal conductivity ranges between  $370 - 490 \\mathrm{~W} / \\mathrm{m} \\cdot \\mathrm{K}$  (depending on polytype and purity), which is much higher than silicon ( $150 \\mathrm{~W} / \\mathrm{m...",
+              "text_length": 660
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_25",
+          "title": "Mechanical Strength and Thermal Expansion",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- SiC's Young's modulus reaches 410 GPa, with hardness second only to diamond, meaning it can withstand the mechanical stress of multi-layer stacking and large-area dies.  \n- Its coefficient of therma...",
+          "text_length": 662
+        },
+        {
+          "node_id": "doc_200.s2_26",
+          "title": "The trade-off between performance and cost:",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p109",
+              "title": "Single-crystal SiC = high performance, low yield, high cost.",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Single-crystal SiC = high performance, low yield, high cost.  \n- Polycrystalline SiC = cost-effective, scalable, but limited in optical/electrical uniformity.",
+              "text_length": 160
+            },
+            {
+              "node_id": "doc_200.p110",
+              "title": "SiC sits uniquely between diamond-level thermal/mechanical p...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- SiC sits uniquely between diamond-level thermal/mechanical properties and silicon-like processability, making it the only realistic candidate that can simultaneously support heat dissipation, struct...",
+              "text_length": 517
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_27",
+          "title": "Core Value of SiC in Packaging Applications",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "SiC efficiently transfers heat from GPUs/Al ASICs to external cooling systems, addressing the thermal bottlenecks of conventional Si interposers.",
+          "text_length": 145
+        },
+        {
+          "node_id": "doc_200.s2_28",
+          "title": "Optical Waveguide Interconnects",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "SiC can be co-integrated with silicon photonics and LN modulators to form a high-speed optoelectronic interconnect platform.",
+          "text_length": 124
+        },
+        {
+          "node_id": "doc_200.s2_29",
+          "title": "Vertical Power Delivery Integration",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Leveraging its wide bandgap (WBG) characteristics, SiC can embed capacitors/inductors to realize HVIC, supporting BSPDN architectures.",
+          "text_length": 134
+        },
+        {
+          "node_id": "doc_200.s2_30",
+          "title": "Multi-layer Stacking Support",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p111",
+              "title": "Yield and Cost: 12-inch single-crystal SiC wafers still suff...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Yield and Cost: 12-inch single-crystal SiC wafers still suffer from high defect density and immature slicing processes.  \n• CTE Mismatch: Differences with HBM and GPU dies require additional bufferi...",
+              "text_length": 317
+            },
+            {
+              "node_id": "doc_200.p112",
+              "title": "Supply Chain Constraints: 12-inch SiC remains in R&D or smal...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Supply Chain Constraints: 12-inch SiC remains in R&D or small-volume pilot production, lacking a fully scaled ecosystem.",
+              "text_length": 122
+            },
+            {
+              "node_id": "doc_200.p113",
+              "title": "SiC combines high thermal conductivity, high mechanical stre...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "SiC combines high thermal conductivity, high mechanical strength, and high voltage tolerance, positioning it as a potential \"3-in-1 substrate material\" for the Al boom—simultaneously solving thermal m...",
+              "text_length": 270
+            },
+            {
+              "node_id": "doc_200.p114",
+              "title": "However, the cost-performance divide between single-crystal ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "However, the cost-performance divide between single-crystal and polycrystalline SiC will shape near- to mid-term adoption. Compared with silicon and glass, SiC is far more expensive, but its market al...",
+              "text_length": 326
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_31",
+          "title": "Next Phase: 12-inch SiC Wafer Breakthrough",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "With breakthroughs in 12-inch SiC wafer technology, companies like TSMC are poised to introduce it into advanced packaging platforms such as CoWoS-Next, SolC-X, and COUPE. This marks a critical turnin...",
+          "text_length": 234
+        },
+        {
+          "node_id": "doc_200.s2_32",
+          "title": "Industry Progress of 12-inch SiC Substrates",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p115",
+              "title": "As Al megachips continue to scale in both power consumption ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As Al megachips continue to scale in both power consumption and die size, traditional 6-inch and 8-inch SiC wafers are no longer sufficient to meet the demands of next-generation packaging and substra...",
+              "text_length": 308
+            },
+            {
+              "node_id": "doc_200.p116",
+              "title": "![](images/a7c9ae3067e57cf374abbdaba1415db7b647a4032a506ea19...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/a7c9ae3067e57cf374abbdaba1415db7b647a4032a506ea19929d8eba00f53bf.jpg)  \n30 year of SiC industry continuous improvement",
+              "text_length": 129
+            },
+            {
+              "node_id": "doc_200.p117",
+              "title": "For leading players such as TSMC, Intel, and Samsung, this i...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "For leading players such as TSMC, Intel, and Samsung, this is not only an evolution of the materials supply chain but also the foundation for solving",
+              "text_length": 149
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_33",
+          "title": "thermal, electrical, and optical challenges in advanced packaging.",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Current status: 6-inch wafers dominate today's commercial market.  \n- 8-inch wafers are rapidly expanding, serving as the cost-scaling milestone.  \n- According to Mordor Intelligence, 6-inch SiC waf...",
+          "text_length": 530
+        },
+        {
+          "node_id": "doc_200.s2_34",
+          "title": "Global SiC Wafer Technology Roadmap",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p118",
+              "title": "As AI/HPC chip areas and power requirements surge, 12-inch (...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As AI/HPC chip areas and power requirements surge, 12-inch (300 mm) SiC wafers have become the focal point of industry attention. Traditional 6-inch and 8-inch formats can no longer support ultra-larg...",
+              "text_length": 263
+            },
+            {
+              "node_id": "doc_200.p119",
+              "title": "6-inch SiC: Still mainstream in 2024.",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "6-inch SiC: Still mainstream in 2024.  \n8-inch SiC: Expanding rapidly, already in pilot and early volume adoption.  \n12-inch SiC: In early R&D, considered the next critical inflection point.",
+              "text_length": 190
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_35",
+          "title": "Leading industry movers include:",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/456b90d99b3bef3d551830a853ff8fb6f12b1ad98eed94ffafeaf40854fda35d.jpg)\n\n![](images/1ddd1306ee67073f89540dee168f88c383fdc7acac6441491f47b49fdfd35df2.jpg)\n\n- Wolfspeed (U.S.): The world's larg...",
+          "text_length": 564
+        },
+        {
+          "node_id": "doc_200.s2_36",
+          "title": "summer 2025.",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "However, Wolfspeed faces growing competition from the rise of Chinese SiC manufacturers.",
+          "text_length": 88,
+          "children": [
+            {
+              "node_id": "doc_200.s3_9",
+              "title": "Wolfspeed's Business Challenges and the Rise of China's SiC Industry",
+              "depth": 3,
+              "heading_type": "h3",
+              "text_preview": "News and industry analyses point to multiple factors behind Wolfspeed's current struggles, with the rise of Chinese SiC suppliers being one of the most critical sources of pressure.",
+              "text_length": 181
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_37",
+          "title": "1. Rising Cost and Price Competition",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_38",
+          "title": "成本上升与价格竞争",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p120",
+              "title": "The rapid expansion of Chinese SiC substrate and wafer suppl...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- The rapid expansion of Chinese SiC substrate and wafer suppliers has increased global supply and intensified competition.",
+              "text_length": 123
+            },
+            {
+              "node_id": "doc_200.p121",
+              "title": "With the maturing of China's manufacturing ecosystem and fal...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- With the maturing of China's manufacturing ecosystem and falling costs, SiC substrate/wafer prices have shown a sharp downward trend. Some reports indicate that SiC substrate prices dropped by about...",
+              "text_length": 217
+            },
+            {
+              "node_id": "doc_200.p122",
+              "title": "Wolfspeed, after committing heavy capital investments in 8-i...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Wolfspeed, after committing heavy capital investments in 8-inch fabs and epitaxy capacity, now bears a heavy cost burden. When orders or selling prices fail to meet expectations, profit margins shri...",
+              "text_length": 212
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_39",
+          "title": "2. Weaker-than-Expected Demand",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_40",
+          "title": "2.需求低于预期",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Although demand for SiC in AI, EVs, and renewable energy is theoretically growing, several automotive OEMs have delayed or reduced orders, dragging down Wolfspeed's sales outlook.\n\n尽管在人工智能、电动车和可再生能源...",
+          "text_length": 570
+        },
+        {
+          "node_id": "doc_200.s2_41",
+          "title": "3. Heavy Financial Structure and Debt Burden",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_42",
+          "title": "3. 沉重的财务结构和债务负担",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p123",
+              "title": "Wolfspeed carries about $6.5 billion in debt, creating signi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Wolfspeed carries about $6.5 billion in debt, creating significant pressure from interest payments and capital costs.",
+              "text_length": 119
+            },
+            {
+              "node_id": "doc_200.p124",
+              "title": "With only about \\(1.3 billion in cash reserves, its ability ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- With only about \\(1.3 billion in cash reserves, its ability to cover ongoing capex and operating costs is constrained.",
+              "text_length": 120
+            },
+            {
+              "node_id": "doc_200.p125",
+              "title": "Wolfspeed has relied in part on U.S. federal or local subsid...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Wolfspeed has relied in part on U.S. federal or local subsidies. If these incentives fail to materialize as expected, or if policy shifts occur, its financial plans may be disrupted.",
+              "text_length": 184
+            },
+            {
+              "node_id": "doc_200.p126",
+              "title": "By contrast, Chinese policies strongly promote self-sufficie...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- By contrast, Chinese policies strongly promote self-sufficiency in SiC, with heavy subsidies and investment flows into local companies. While not directly targeted at Wolfspeed, these policies inten...",
+              "text_length": 236
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_43",
+          "title": "Global Competitive Landscape",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_44",
+          "title": "全球竞争格局",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- ROHM / SiCrystal (Japan/Europe): Brought 8-inch production online at a new Japanese fab in 2024, with some capacity shifted to 8-inch by year-end. Collaborates with San'an, and patents suggest a roa...",
+          "text_length": 469
+        },
+        {
+          "node_id": "doc_200.s2_45",
+          "title": "SiCrystal",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "A ROHM Group Company",
+          "text_length": 20
+        },
+        {
+          "node_id": "doc_200.s2_46",
+          "title": "Single Crystalline Silicon",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "since 1997\n\n- Chinese players (San'an, SICC):\n\n中国企业（三安、SICC）：\n\n![](images/df7bd4943d72717f42a1b8af363720885eac805ba559a80baf1d86da4681d4af.jpg)\n\nSan An Optoelectronics",
+          "text_length": 167
+        },
+        {
+          "node_id": "doc_200.s2_47",
+          "title": "SICC",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p127",
+              "title": "○ SiCC launched the world's first 12-inch SiC wafer in 2024,...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "○ SiCC launched the world's first 12-inch SiC wafer in 2024, expanding in 2025 to cover n-type, semi-insulating, and p-type wafers, supported",
+              "text_length": 141
+            },
+            {
+              "node_id": "doc_200.p128",
+              "title": "Soitec (France): Its SmartSiC technology bonds high-quality ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Soitec (France): Its SmartSiC technology bonds high-quality single-crystal SiC (BPD-free) onto conductive poly-SiC substrates, enabling epi-ready wafers with improved flatness and reduced RDS(on). C...",
+              "text_length": 421
+            },
+            {
+              "node_id": "doc_200.p129",
+              "title": "索泰克（法国）：其SmartSiC技术将高品质的单晶SiC（无BPD）与导电多晶硅C基底结合，制造出具有更好平整度和降低...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "索泰克（法国）：其SmartSiC技术将高品质的单晶SiC（无BPD）与导电多晶硅C基底结合，制造出具有更好平整度和降低RDS(on)的片上晶圆，已在伯尔尼4厂实现150/200毫米的量产，计划推出300毫米（12英寸）试产线。与Resonac（昭和电工）合作进行晶体和外延生产，同时从Mersen和东海碳素采购多晶硅C基底。",
+              "text_length": 163
+            },
+            {
+              "node_id": "doc_200.p130",
+              "title": "SmartSiC™ = Smart Cut™ & SiC",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "SmartSiC™ = Smart Cut™ & SiC  \n![](images/40fd0a05bd42cd7629807bffe85e38bcb333bb89cdb94ea777350e3a3e0af556.jpg)  \n© Soke 2022. No copying or distribution permitted.",
+              "text_length": 164
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_48",
+          "title": "sitec",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Others: Coherent (II-VI), Dow Corning, and Japanese firms like Showa Denko are pursuing 12-inch SiC projects, focusing on epitaxy and substrate processing as potential critical supply nodes.\n\n其他公司：C...",
+          "text_length": 269
+        },
+        {
+          "node_id": "doc_200.s2_49",
+          "title": "Market Status: 8-inch and 12-inch SiC",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_50",
+          "title": "市场现状：8英寸和12英寸SiC",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/f1a2c15d2a2671756ffd56619514046095d1bec4f14802003e54a3f0a3546c09.jpg)\n\n- 8-inch SiC wafers: Currently limited global supply, with Wolfspeed as the only short-term high-volume producer. Othe...",
+          "text_length": 477,
+          "children": [
+            {
+              "node_id": "doc_200.s3_10",
+              "title": "TSMC's Role in 12-inch SiC Adoption 台积电在 12 英寸碳化硅应用中的角色",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p131",
+                  "title": "In September 2025, reports indicated TSMC was actively explo...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- In September 2025, reports indicated TSMC was actively exploring 12-inch single-crystal SiC thermal substrates with equipment makers and compound semiconductor partners.",
+                  "text_length": 171
+                },
+                {
+                  "node_id": "doc_200.p132",
+                  "title": "These wafers demonstrate thermal conductivity of  $400 - 500...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- These wafers demonstrate thermal conductivity of  $400 - 500 \\mathrm{~W} / \\mathrm{m} \\cdot \\mathrm{K}$ , far exceeding ceramic substrates (200 - 230 W/m·K) and second only to",
+                  "text_length": 177
+                },
+                {
+                  "node_id": "doc_200.p133",
+                  "title": "• Initial trials with conductive SiC for thermal substrates....",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "• Initial trials with conductive SiC for thermal substrates. 最初使用导电 SiC 进行热基板的试验。  \n○ Later integration of semi-insulating SiC for electro-optical interposers. 随后将半绝缘 SiC 集成到光电中介层中。",
+                  "text_length": 181
+                },
+                {
+                  "node_id": "doc_200.p134",
+                  "title": "Current barrier: wafer slicing still produces wavy surfaces,...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Current barrier: wafer slicing still produces wavy surfaces, requiring breakthroughs in yield and cost optimization.",
+                  "text_length": 118
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_51",
+          "title": "6-inch Era: The Starting Point for Power Electronics",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_52",
+          "title": "6英寸时代：电力电子的起点",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p135",
+              "title": "Early SiC applications were primarily focused on EV inverter...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Early SiC applications were primarily focused on EV inverters, high-voltage power modules, and industrial power conversion.",
+              "text_length": 123
+            },
+            {
+              "node_id": "doc_200.p136",
+              "title": "Companies such as Wolfspeed, ROHM, and II-VI were among the ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Companies such as Wolfspeed, ROHM, and II-VI were among the first to mass-produce 6-inch single-crystal SiC wafers.",
+              "text_length": 117
+            },
+            {
+              "node_id": "doc_200.p137",
+              "title": "These wafers were sufficient for MOSFETs and Schottky Barrie...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- These wafers were sufficient for MOSFETs and Schottky Barrier Diodes (SBDs) but fell short of the needs of AI/HPC packaging, as their size, cost, and yield could not support large-area substrates.",
+              "text_length": 198
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_53",
+          "title": "8-inch Era: Cost Scaling and Supply Chain Expansion",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p138",
+              "title": "8-inch SiC improved manufacturing efficiency and expanded th...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- 8-inch SiC improved manufacturing efficiency and expanded the ecosystem.  \n- However, for large-area AI packaging, it remained limited:",
+              "text_length": 137
+            },
+            {
+              "node_id": "doc_200.p139",
+              "title": "○ The effective area was still insufficient to support inter...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "○ The effective area was still insufficient to support interposer designs spanning several hundred mm².",
+              "text_length": 103
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_54",
+          "title": "12-inch Era: The Inevitable Choice for AI Megachips",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p140",
+              "title": "The arrival of 12-inch SiC wafers offers AI/HPC vendors the ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The arrival of 12-inch SiC wafers offers AI/HPC vendors the possibility of supporting larger chiplets, HBM stacks, and photonic modules.",
+              "text_length": 136
+            },
+            {
+              "node_id": "doc_200.p141",
+              "title": "While still in the R&D or small-volume pilot stage, 12-inch ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- While still in the R&D or small-volume pilot stage, 12-inch has already become a focal point for the semiconductor supply chain.",
+              "text_length": 130
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_55",
+          "title": "Yield Challenges and Technical Bottlenecks",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p142",
+              "title": "Single-crystal growth of SiC remains difficult.",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Single-crystal growth of SiC remains difficult.  \n- Micropipe defects and high dislocation densities on 12-inch wafers continue to be a major issue.  \n- This directly leads to low yields, making it ...",
+              "text_length": 244
+            },
+            {
+              "node_id": "doc_200.p143",
+              "title": "With hardness approaching that of diamond, SiC is extremely ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- With hardness approaching that of diamond, SiC is extremely costly to process in slicing, CMP polishing, and via drilling.  \n- For AI packaging, which requires high-density TSVs and thermal vias, th...",
+              "text_length": 230
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_56",
+          "title": "Thermal Expansion Mismatch",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- SiC's CTE ( $\\sim$ 4 ppm/K) differs from silicon (2.6 ppm/K), glass (0.5 ppm/K), and copper (16 ppm/K).  \n- When integrated with GPU dies or HBM stacks, additional buffer layers, underfill materials...",
+          "text_length": 415
+        },
+        {
+          "node_id": "doc_200.s2_57",
+          "title": "Market Size Forecast",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p144",
+              "title": "The global SiC wafer market is projected to reach $970 milli...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The global SiC wafer market is projected to reach $970 million in 2025 and expand to $2.65 billion by 2030, representing a 22.24% CAGR. Growth drivers include the adoption of 800 V EV platforms, indus...",
+              "text_length": 276
+            },
+            {
+              "node_id": "doc_200.p145",
+              "title": "6-inch wafers will remain dominant.",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- 6-inch wafers will remain dominant.  \n- 8-inch wafers are expected to attract more investment as capacity expands and yields improve.  \n12-inch wafers are not yet in mass production but ongoing R&D ...",
+              "text_length": 243
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_58",
+          "title": "Capacity Bottlenecks and Investment Outlook",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p146",
+              "title": "Global 12-inch SiC wafer production remains limited to small...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Global 12-inch SiC wafer production remains limited to small-scale R&D.  \n- Wolfspeed, ROHM, and Chinese suppliers will continue to focus mainly on 8-inch wafers through 2026-2027.",
+              "text_length": 182
+            },
+            {
+              "node_id": "doc_200.p147",
+              "title": "The U.S. and Japanese governments are actively subsidizing S...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- The U.S. and Japanese governments are actively subsidizing SiC production lines to ensure supply chain security in the EV and HPC era.  \n- China is accelerating self-sufficiency, with plans to achie...",
+              "text_length": 239
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_59",
+          "title": "Implications for the AI Industry",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/1793ecab160ddfd4fd886889a3e5bd2796b5521479073234f3b4dc2fb2e20b98.jpg)\n\n- If 12-inch SiC wafer capacity fails to scale on time, it may become a bottleneck for HPC and AI packaging.  \n- TSMC,...",
+          "text_length": 1192,
+          "children": [
+            {
+              "node_id": "doc_200.s3_11",
+              "title": "Core Requirements of AI Megachips: Thermal, Power, Optical, and 3D Integration",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p148",
+                  "title": "Driven by Generative AI and High-Performance Computing (HPC)...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Driven by Generative AI and High-Performance Computing (HPC), single-chip design and manufacturing are pushing beyond historical limits. For example, NVIDIA's GB200 and GB300 GPUs now approach or even...",
+                  "text_length": 311
+                },
+                {
+                  "node_id": "doc_200.p149",
+                  "title": "In this environment, designers of AI megachips must confront...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "In this environment, designers of AI megachips must confront four fundamental challenges—thermal management, power delivery, optical interconnect, and 3D stacking. These are not only decisive factors ...",
+                  "text_length": 269
+                },
+                {
+                  "node_id": "doc_200.p150",
+                  "title": "Modern AI/HPC chips now exceed 800–1000 mm² in area, with po...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Modern AI/HPC chips now exceed 800–1000 mm² in area, with power consumption in the hundreds of watts to kilowatt-class, placing unprecedented demands on substrate materials.",
+                  "text_length": 173
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_60",
+          "title": "1. Thermal Management",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p151",
+              "title": "At such high power densities, traditional silicon interposer...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "At such high power densities, traditional silicon interposers ( $\\sim$ 150 W/m·K thermal conductivity) cannot dissipate heat effectively. If heat is not removed rapidly, chips face performance degrada...",
+              "text_length": 276
+            },
+            {
+              "node_id": "doc_200.p152",
+              "title": "AI packaging must handle both internal cooling (GPU + HBM st...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "AI packaging must handle both internal cooling (GPU + HBM stacks) and external cooling (liquid cold plates, immersion systems), while keeping optical modules (lasers, modulators, etc.) within  $\\pm 0....",
+              "text_length": 233
+            },
+            {
+              "node_id": "doc_200.p153",
+              "title": "SiC, with thermal conductivity of  $400 - 500 \\mathrm{~W} / ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- SiC, with thermal conductivity of  $400 - 500 \\mathrm{~W} / \\mathrm{m} \\cdot \\mathrm{K}$  (approaching copper levels), serves as an excellent thermal substrate, capable of rapidly channeling heat to...",
+              "text_length": 271
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_61",
+          "title": "2. Power Delivery",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p154",
+              "title": "Power currents for megachips can exceed 1,000 A. Traditional...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Power currents for megachips can exceed 1,000 A. Traditional PCB/ABF substrates introduce long current paths, leading to IR drop and transient voltage noise.",
+              "text_length": 157
+            },
+            {
+              "node_id": "doc_200.p155",
+              "title": "Solutions include Backside Power Delivery Networks (BSPDN), ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Solutions include Backside Power Delivery Networks (BSPDN), which move power planes to the wafer backside, reducing path length and improving integrity.  \n- Future designs will integrate embedded de...",
+              "text_length": 498
+            },
+            {
+              "node_id": "doc_200.p156",
+              "title": "capacitors/inductors to support multi-layer BSPDN, enabling ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "capacitors/inductors to support multi-layer BSPDN, enabling shorter and more efficient power delivery.",
+              "text_length": 102
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_62",
+          "title": "3. Optical Interconnect",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p157",
+              "title": "As AI clusters scale to hundreds of GPUs, traditional high-s...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As AI clusters scale to hundreds of GPUs, traditional high-speed copper SerDes (112G/224G) face physical limits, with latency and power skyrocketing.",
+              "text_length": 149
+            },
+            {
+              "node_id": "doc_200.p158",
+              "title": "Optical interconnects—Co-Packaged Optics (CPO) and Optical I...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Optical interconnects—Co-Packaged Optics (CPO) and Optical I/O (OIO)—are emerging as the shared direction for NVIDIA, Intel, and Broadcom.  \nKey requirements include laser temperature stability, hig...",
+              "text_length": 280
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_63",
+          "title": "Role of SiC:",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p159",
+              "title": "With high resistivity and low dielectric constant, SiC enabl...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- With high resistivity and low dielectric constant, SiC enables low-loss high-speed signal transmission.  \n- Its high thermal conductivity supports TFLN  $\\left(\\mathrm{LiNbO}_{3}\\right)$  modulators...",
+              "text_length": 412
+            },
+            {
+              "node_id": "doc_200.p160",
+              "title": "At multi-Tb/s bandwidths, copper wiring becomes prohibitivel...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "At multi-Tb/s bandwidths, copper wiring becomes prohibitively inefficient. CPO modules place optical devices within the 3D package, connecting fibers directly",
+              "text_length": 158
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_64",
+          "title": "to switches/GPUs.",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p161",
+              "title": "By reducing DSP count and electro-optical conversion steps, ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- By reducing DSP count and electro-optical conversion steps, interconnect energy can drop below 1 pJ/bit.  \nStudies show Broadcom and Cisco's early CPO designs save  $30 - 50\\%$  power, while Ayar La...",
+              "text_length": 252
+            },
+            {
+              "node_id": "doc_200.p162",
+              "title": "The challenge: photonic circuits inside packages introduce t...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The challenge: photonic circuits inside packages introduce thermal coupling—heat alters optical paths, while silicon-based cooling shifts laser wavelengths. Thus, materials with high thermal conductiv...",
+              "text_length": 279
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_65",
+          "title": "4. 3D Stacking",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p163",
+              "title": "AI GPUs typically stack 6-12 HBM chips tightly with the logi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "AI GPUs typically stack 6-12 HBM chips tightly with the logic die, forming advanced 2.5D/3D packages.",
+              "text_length": 101
+            },
+            {
+              "node_id": "doc_200.p164",
+              "title": "This demands substrates with sufficient area, thickness, and...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- This demands substrates with sufficient area, thickness, and mechanical strength.  \n- Large-area stacks suffer from warpage, while ABF lacks sufficient rigidity and silicon interposers are expensive...",
+              "text_length": 436
+            },
+            {
+              "node_id": "doc_200.p165",
+              "title": "Thus, integrating SiC into unified chip packages addresses b...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Thus, integrating SiC into unified chip packages addresses both structural reliability and thermal challenges for large-scale stacking.",
+              "text_length": 135
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_66",
+          "title": "5. Materials Innovation Outlook",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p166",
+              "title": "Traditional copper and tungsten interconnects face scaling b...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Traditional copper and tungsten interconnects face scaling bottlenecks (resistivity increase, electromigration). The industry is exploring molybdenum (Mo) for its lower resistivity and higher thermal ...",
+              "text_length": 237
+            },
+            {
+              "node_id": "doc_200.p167",
+              "title": "In packaging, backside power delivery via through-silicon ba...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In packaging, backside power delivery via through-silicon backside vias is under study. However, removing silicon heat spreaders introduces new thermal challenges, reinforcing the need for materials l...",
+              "text_length": 245
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_67",
+          "title": "TSMC Advanced Packaging Platforms and SiC Alignment",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p168",
+              "title": "TSMC's CoWoS® (Chip-on-Wafer-on-Substrate) employs silicon i...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "TSMC's CoWoS® (Chip-on-Wafer-on-Substrate) employs silicon interposers to enable 2.5D high-bandwidth integration, while SolC® (System on Integrated Chips) leverages TSVs and hybrid bonding for vertica...",
+              "text_length": 417
+            },
+            {
+              "node_id": "doc_200.p169",
+              "title": "TSMC has been investigating the use of conductive SiC as a t...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "TSMC has been investigating the use of conductive SiC as a thermal substrate, with a roadmap to adopt semi-insulating SiC as an interposer in the future. If manufacturing and cost barriers can be over...",
+              "text_length": 297
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_68",
+          "title": "Integration Potential Across TSMC's Platforms",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p170",
+              "title": "In CoWoS-Next, SiC could replace silicon/ceramic as the inte...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In CoWoS-Next, SiC could replace silicon/ceramic as the interposer, with superior thermal conductivity overcoming silicon's thermal bottleneck.  \n○ SiC layers could also integrate passive components (...",
+              "text_length": 288
+            },
+            {
+              "node_id": "doc_200.p171",
+              "title": "○ TSMC's 3D vertical stacking platform, covering both multi-...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "○ TSMC's 3D vertical stacking platform, covering both multi-die and heterogeneous integration.  \n• COUPE (CoMPact Universal Photonic Engine) is built on SolC, using hybrid bonding to directly stack EI...",
+              "text_length": 485
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_69",
+          "title": "COUPE® (Compact Universal Photonic Engine)",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p172",
+              "title": "○ TSMC's next-gen co-packaged optics platform, designed for ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "○ TSMC's next-gen co-packaged optics platform, designed for ultra-high-bandwidth optical interconnect.",
+              "text_length": 102
+            },
+            {
+              "node_id": "doc_200.p173",
+              "title": "Semi-insulating SiC provides a stable optical waveguide plat...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Semi-insulating SiC provides a stable optical waveguide platform, dissipates heat rapidly, and reduces photonic device thermal drift.",
+              "text_length": 135
+            },
+            {
+              "node_id": "doc_200.p174",
+              "title": "This would extend the technical lifetime of TSMC's CoWoS, So...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "This would extend the technical lifetime of TSMC's CoWoS, SolC, and COUPE platforms, ensuring they meet the thermal, electrical, and optical demands of AI packaging.  \nHowever, as of today, COUPE stil...",
+              "text_length": 283
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_70",
+          "title": "Competitive Strategies: Intel vs. Samsung",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_71",
+          "title": "Intel",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Actively advancing multi-layer advanced packaging, including Foveros and EMIB, and was an early mover in co-packaged optics (CPO).  \n- In 2024, Intel showcased its first Optical Compute Interconnect...",
+          "text_length": 813,
+          "children": [
+            {
+              "node_id": "doc_200.s3_12",
+              "title": "EMIB Meets Photonics: Building Reliable CPO for Zettascale AI Networks",
+              "depth": 3,
+              "heading_type": "h3",
+              "text_preview": "SEMIVISION·6月3日\n\nRead full story  $\\rightarrow$",
+              "text_length": 47
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_72",
+          "title": "Samsung",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p175",
+              "title": "Pursuing a different path in interconnect materials.",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Pursuing a different path in interconnect materials.  \n- Reports in 2025 indicated that Samsung plans to adopt glass interposer layers for AI chip 2.5D packaging by 2028.  \n- Glass offers higher dim...",
+              "text_length": 507
+            },
+            {
+              "node_id": "doc_200.p176",
+              "title": "Intel: Focused on optical interconnect leadership (OCI, CPO)...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Intel: Focused on optical interconnect leadership (OCI, CPO), enhancing bandwidth and efficiency for AI systems.  \n- Samsung: Focused on glass interposers and panel-level packaging for cost-efficien...",
+              "text_length": 334
+            },
+            {
+              "node_id": "doc_200.p177",
+              "title": "By contrast, TSMC and select high-end applications (e.g., NV...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- By contrast, TSMC and select high-end applications (e.g., NVIDIA) are exploring SiC as a differentiated enabler in the domains of thermal, power, and optical integration.",
+              "text_length": 172
+            },
+            {
+              "node_id": "doc_200.p178",
+              "title": "While the value of 12-inch SiC is undeniable, its industrial...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "While the value of 12-inch SiC is undeniable, its industrialization still faces multiple bottlenecks:",
+              "text_length": 101
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_73",
+          "title": "1. Crystal Defects and Yield",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Growing single-crystal SiC is extremely challenging. Micropipe defects and high dislocation density remain significant issues at 12-inch wafer size, with yields still low even at  $150 \\mathrm{~mm}$...",
+          "text_length": 918
+        },
+        {
+          "node_id": "doc_200.s2_74",
+          "title": "2. Processing Difficulty and Cost",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p179",
+              "title": "SiC's hardness approaches diamond. Growth is slow (a 4-6 inc...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- SiC's hardness approaches diamond. Growth is slow (a 4-6 inch boule yields only 15-20 wafers).  \n- Etching, CMP polishing, and via drilling are time- and energy-intensive, raising costs far above si...",
+              "text_length": 370
+            },
+            {
+              "node_id": "doc_200.p180",
+              "title": "For example, a 200 mm SiC growth furnace costs  $15 - 20 mil...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "For example, a 200 mm SiC growth furnace costs  $15 - 20 million, versus$ 8- 12 million for 150 mm, with 8-inch wafers offering ~2.2× chip output.  \nYet 12-inch wafers often suffer wavy surface morpho...",
+              "text_length": 313
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_75",
+          "title": "3. Coefficient of Thermal Expansion (CTE) Mismatch",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p181",
+              "title": "SiC's CTE is  $\\sim 4.0$  ppm/K, compared to  $\\sim 2.6$  fo...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- SiC's CTE is  $\\sim 4.0$  ppm/K, compared to  $\\sim 2.6$  for silicon,  $< 1$  for glass, and  $\\sim 16$  for copper.  \n- In heterogeneous packaging (chiplet + HBM), these mismatches induce warpage ...",
+              "text_length": 224
+            },
+            {
+              "node_id": "doc_200.p182",
+              "title": "Solutions include buffer layers, invar structures, or void-f...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Solutions include buffer layers, invar structures, or void-free underfill to mitigate stress.  \nOrganic interposers have high CTE but are low-cost and mature.  \n- Glass interposers, with CTE of  $3 ...",
+              "text_length": 602
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_76",
+          "title": "4. Capacity and Economics",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p183",
+              "title": "Global 12-inch SiC remains in small-scale R&D, with no true ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Global 12-inch SiC remains in small-scale R&D, with no true mass-production capacity yet.  \n- Despite its high price, SiC is economically feasible in AI GPUs/ASICs costing tens of thousands of dolla...",
+              "text_length": 462
+            },
+            {
+              "node_id": "doc_200.p184",
+              "title": "If 12-inch SiC capacity remains insufficient, foundry leader...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- If 12-inch SiC capacity remains insufficient, foundry leaders may be forced to lock in suppliers or co-invest directly to secure demand.",
+              "text_length": 138
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_77",
+          "title": "Future Market Scale and Strategic Implications",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "The SiC wafer market is projected to grow at a  $22.24\\%$  CAGR between 2025 and 2030.\n\n- Asia is the largest market, accounting for  $\\sim 63.4\\%$  of revenue in 2024, driven by vertically integrated...",
+          "text_length": 663
+        },
+        {
+          "node_id": "doc_200.s2_78",
+          "title": "Growth Drivers and Regional Initiatives",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p185",
+              "title": "The SiC substrate market is entering a high-growth phase, ex...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The SiC substrate market is entering a high-growth phase, expected to be several times larger by 2030 than it is today. The main growth drivers are:",
+              "text_length": 148
+            },
+            {
+              "node_id": "doc_200.p186",
+              "title": "United States: CHIPS Act funding supports SiC production.",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "United States: CHIPS Act funding supports SiC production.  \n- Japan & U.S.: Subsidies for SiC materials and equipment.  \nChina: Promotes self-sufficiency, with plans to achieve 12-inch SiC mass produc...",
+              "text_length": 213
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_79",
+          "title": "Strategic Implications for AI Packaging",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- If 12-inch SiC capacity lags, it may become a bottleneck for AI packaging.  \n- Whoever achieves high-yield 12-inch SiC mass production first will gain a decisive edge in thermal management, power de...",
+          "text_length": 582
+        },
+        {
+          "node_id": "doc_200.s2_80",
+          "title": "Strategic Implications for TSMC",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/8a8c0c1d789ca596d441db9e426e9a1f7d9a490c56fd594470560f530546f4a9.jpg)\n\nThrough CoWoS®, SolC®, and COUPE®, TSMC has built a comprehensive heterogeneous integration platform. The introduction...",
+          "text_length": 596
+        },
+        {
+          "node_id": "doc_200.s2_81",
+          "title": "1. Thermal Management and Performance Gains",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "○ SiC's high thermal conductivity enables efficient heat dissipation from Al chips, reducing temperature gradients and increasing both frequency\n\nand power limits.",
+          "text_length": 163
+        },
+        {
+          "node_id": "doc_200.s2_82",
+          "title": "2. Differentiated Packaging Capability",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "In an era where customers focus on power and bandwidth, offering SiC substrates can create competitive barriers, differentiating TSMC from Intel and Samsung, which emphasize glass-based solutions.",
+          "text_length": 196
+        },
+        {
+          "node_id": "doc_200.s2_83",
+          "title": "3. Vertical Supply Chain Control",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- By collaborating with suppliers such as Soitec to develop 12-inch SiC, TSMC can secure material sources and strengthen bargaining power, while also expanding partnerships with power semiconductor co...",
+          "text_length": 238
+        },
+        {
+          "node_id": "doc_200.s2_84",
+          "title": "4. Integration with Photonic Platforms",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- The COUPE platform requires a high-thermal-conductivity, insulating optical interposer. Semi-insulating SiC wafers are promising candidates. Combined with SolC and CoWoS, TSMC could deliver a comple...",
+          "text_length": 253
+        },
+        {
+          "node_id": "doc_200.s2_85",
+          "title": "Risks and Challenges",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Entering SiC packaging requires substantial equipment and R&D investment, while 12-inch yield rates remain uncertain. Any delay in mass production could impact customer adoption timelines.\n\n![](imag...",
+          "text_length": 1753,
+          "children": [
+            {
+              "node_id": "doc_200.s3_13",
+              "title": "Key Challenges in AI Megachip Packaging and the Role of SiC",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p187",
+                  "title": "As AI GPUs and custom ASICs scale larger, the current demand...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "As AI GPUs and custom ASICs scale larger, the current demand per chip can exceed 1,000 A. Traditional power delivery through PCBs or ABF substrates suffers from excessively long power paths and large ...",
+                  "text_length": 316
+                },
+                {
+                  "node_id": "doc_200.p188",
+                  "title": "To address PDN voltage drop issues, the industry is advancin...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "To address PDN voltage drop issues, the industry is advancing Backside Power Delivery Networks (BSPDN):",
+                  "text_length": 103
+                },
+                {
+                  "node_id": "doc_200.p189",
+                  "title": "Intel has introduced PowerVia, delivering power directly thr...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Intel has introduced PowerVia, delivering power directly through backside metal layers to shorten transmission distance.  \n- TSMC is exploring the combination of SolC + BSPDN, further reducing volta...",
+                  "text_length": 260
+                }
+              ]
+            },
+            {
+              "node_id": "doc_200.s3_14",
+              "title": "The Thermal Frontier of BSPDN: IITC 2025 Highlights from NYCU",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p190",
+                  "title": "Looking ahead, AI GPUs/ASICs will need to integrate deep tre...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Looking ahead, AI GPUs/ASICs will need to integrate deep trench capacitors (DTCs), inductors, and other passive devices directly into the package or substrate, reducing reliance on external power deli...",
+                  "text_length": 205
+                },
+                {
+                  "node_id": "doc_200.p191",
+                  "title": "With its high breakdown field and wide bandgap properties, S...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- With its high breakdown field and wide bandgap properties, SiC can serve as the substrate for High-Voltage Integrated Circuits (HVICs).  \n- This enables support for on-chip power architectures, redu...",
+                  "text_length": 283
+                },
+                {
+                  "node_id": "doc_200.p192",
+                  "title": "This shows that SiC is not just a substitute material, but t...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "This shows that SiC is not just a substitute material, but the only substrate candidate capable of simultaneously addressing all four challenges—thermal, electrical, optical, and mechanical—in AI mega...",
+                  "text_length": 215
+                }
+              ]
+            },
+            {
+              "node_id": "doc_200.s3_15",
+              "title": "TSiCV (Through-SiC Via) Technology and Highlights from Three Papers",
+              "depth": 3,
+              "heading_type": "h3"
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_86",
+          "title": "1. Background: 3D Interconnect and Vertical Via Technologies",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p193",
+              "title": "To meet the demands of high-performance computing, artificia...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "To meet the demands of high-performance computing, artificial intelligence (AI), and communications systems for high frequency, wide bandwidth, and low power consumption, semiconductor packaging has e...",
+              "text_length": 283
+            },
+            {
+              "node_id": "doc_200.p194",
+              "title": "3D packaging enables vertical signal and power transmission ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "3D packaging enables vertical signal and power transmission by forming through-vias within the substrate. Common via technologies include:",
+              "text_length": 138
+            },
+            {
+              "node_id": "doc_200.p195",
+              "title": "Summary of Three Research Papers on TSiCV Technology: Electr...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Summary of Three Research Papers on TSiCV Technology: Electrical Properties, Fabrication Processes, and Optimization Methods, with Comparisons to TSV/TGV/TCV and Potential Applications in AI Co-Packag...",
+              "text_length": 229
+            },
+            {
+              "node_id": "doc_200.p196",
+              "title": "Through-SiC via (TSiCV) structures take the form of metal-in...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Through-SiC via (TSiCV) structures take the form of metal-insulator-semiconductor systems, with RF performance strongly dependent on substrate resistivity, dielectric constant, insulation thickness,...",
+              "text_length": 635
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_87",
+          "title": "2. Geometry and Material Properties",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/75f562400a5f0ca69e9c8de42c2ec8283d6521a456ea30bc083e8e5f3ef9eceb.jpg)\n\n![](images/d4fa543dd2947b380ed0802baaca8787359f4932a83e9321e4c9ee8d55a8d7e5.jpg)\n\n- TSiCVs:  $\\sim 20 \\mu \\mathrm{m}$ ...",
+          "text_length": 532
+        },
+        {
+          "node_id": "doc_200.s2_88",
+          "title": "3. Electrical Modeling and Results",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p197",
+              "title": "An equivalent circuit model was built using series R/L and p...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- An equivalent circuit model was built using series R/L and parallel C/G elements to analyze the effects of insulation thickness and via pitch on characteristic frequency and insertion loss.",
+              "text_length": 191
+            },
+            {
+              "node_id": "doc_200.p198",
+              "title": "Example: For  $20~\\mu \\mathrm{m}$  diameter vias at  $40~{\\m...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Example: For  $20~\\mu \\mathrm{m}$  diameter vias at  $40~{\\mu\\mathrm{m}}$  pitch with  $0.1~{\\mu\\mathrm{m}}$  insulation thickness, the characteristic frequency was  $\\sim 34\\mathrm{GHz}$ .  \n- High...",
+              "text_length": 528
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_89",
+          "title": "4. Conclusion",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- For RF applications, high-resistivity TSiCVs demonstrate transmission performance comparable to, or even better than, silicon TSVs.  \n- With optimized via pitch and insulation thickness, insertion l...",
+          "text_length": 385
+        },
+        {
+          "node_id": "doc_200.s2_90",
+          "title": "Paper 2: TSiCV-Based Silicon Carbide Interposer Technology",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_91",
+          "title": "1. Fabrication Process",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/81c90b4e80ccfb69fea944eafa68c463e3b4be5427e6baabdce37f525ac0006d.jpg)\n\nSince SiC front-end processing requires high-temperature annealing at  $1600 - 2100^{\\circ} \\mathrm{C}$ , the conventi...",
+          "text_length": 443
+        },
+        {
+          "node_id": "doc_200.s2_92",
+          "title": "Via etching:",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "High-hardness SiC was etched using high-power reactive ion etching (RIE) with  $\\mathsf{SF}_6 / \\mathsf{O}_2 / \\mathsf{He}$  gases. Coil power and platen power were found to be the dominant factors af...",
+          "text_length": 487
+        },
+        {
+          "node_id": "doc_200.s2_93",
+          "title": "Via insulation:",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p199",
+              "title": "For small, high-aspect-ratio TSiCVs, inorganic PECVD layers ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "For small, high-aspect-ratio TSiCVs, inorganic PECVD layers of  $\\mathrm{SiO}_2 / \\mathrm{Si}_3\\mathrm{N}_4$  were used.  \n- For larger diameters ( $\\geq 80 \\mu \\mathrm{m}$ ), organic polyimide or BCB...",
+              "text_length": 414
+            },
+            {
+              "node_id": "doc_200.p200",
+              "title": "After depositing a Ti/Cu seed layer on the insulation, vias ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "After depositing a Ti/Cu seed layer on the insulation, vias were filled via electroplating. Backside grinding and CMP or dry etching were performed to expose the vias. Finally, redistribution layers (...",
+              "text_length": 235
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_94",
+          "title": "2. Performance and Applications",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- The study demonstrated  $40 - 120 \\mu \\mathrm{m}$  vias fabricated in  $200 \\mu \\mathrm{m}$ -thick SiC substrates, meeting both current-carrying and thermal dissipation requirements for high-power m...",
+          "text_length": 667,
+          "children": [
+            {
+              "node_id": "doc_200.s3_16",
+              "title": "Paper 3: Investigation and Modeling of Etching Through Silicon Carbide Vias (TSiCV) for SiC Interposer and Deep SiC Etching for Harsh Environment MEMS by DoE",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p201",
+                  "title": "The study conducted 29 Design of Experiment (DoE) runs to ev...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- The study conducted 29 Design of Experiment (DoE) runs to evaluate the impact of RIE parameters on etch rate and sidewall angle.  \n- Results showed that coil power was the most critical factor:",
+                  "text_length": 195
+                },
+                {
+                  "node_id": "doc_200.p202",
+                  "title": "For an  $80 \\mu \\mathrm{m}$  via, increasing coil power from...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- For an  $80 \\mu \\mathrm{m}$  via, increasing coil power from  $1000 \\mathrm{~W}$  to  $2000 \\mathrm{~W}$  improved the etch rate from  $\\sim 1.42 \\mu \\mathrm{m} / \\mathrm{min}$  to  $1.81 \\mu \\mathr...",
+                  "text_length": 334
+                },
+                {
+                  "node_id": "doc_200.p203",
+                  "title": "As via density increased, etch rates decreased due to limite...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "As via density increased, etch rates decreased due to limited plasma distribution.  \n- Helium (He) flow reduced micro-trenching effects, while platen power increased etch rate but lowered mask selecti...",
+                  "text_length": 205
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_95",
+          "title": "2. Insulation and Metallization",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p204",
+              "title": "• BCB could achieve filling thicknesses  $>8 \\mu \\mathrm{m}$...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "• BCB could achieve filling thicknesses  $>8 \\mu \\mathrm{m}$ , making it suitable for large-diameter vias.  \n- PECVD oxide layers were thinner, better suited for small-diameter vias.",
+              "text_length": 182
+            },
+            {
+              "node_id": "doc_200.p205",
+              "title": "Following Ti/Cu seed layer deposition, copper electroplating...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Following Ti/Cu seed layer deposition, copper electroplating was performed, wafers were thinned, and RDLs were fabricated.  \n- A MEMS pressure sensor was integrated on a SiC interposer for testing:",
+              "text_length": 199
+            },
+            {
+              "node_id": "doc_200.p206",
+              "title": "○ Series resistance increased by only  $\\sim 1\\Omega$",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "○ Series resistance increased by only  $\\sim 1\\Omega$  \n- Output bias shift was  $< 0.5 \\mathrm{mV}$ , demonstrating minimal parasitic impact.",
+              "text_length": 142
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_96",
+          "title": "3. Conclusion",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- The DoE-derived model provided predictive insights into the etching process, showing etch rates of up to  $2 \\mu \\mathrm{m} / \\mathrm{min}$  under optimized parameters, and up to  $3 - 4 \\mu \\mathrm...",
+          "text_length": 524
+        },
+        {
+          "node_id": "doc_200.s2_97",
+          "title": "Comparison of TSiCV with TSV, TGV, and TCV",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_98",
+          "title": "Electrical Performance and Thermal Management",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_99",
+          "title": "Dielectric properties:",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p207",
+              "title": "The dielectric constant of SiC ( $\\sim$ 9.66) is slightly hi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The dielectric constant of SiC ( $\\sim$ 9.66) is slightly higher than glass but lower than silicon. Combined with high-resistivity substrates, TSiCVs can effectively reduce via capacitance and transmi...",
+              "text_length": 374
+            },
+            {
+              "node_id": "doc_200.p208",
+              "title": "SiC has  $2 - 3 \\times$  higher thermal conductivity than si...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "SiC has  $2 - 3 \\times$  higher thermal conductivity than silicon, enabling TSiCVs to carry larger currents and handle higher heat loads. Glass TGVs, with extremely low thermal conductivity, require c...",
+              "text_length": 391
+            },
+            {
+              "node_id": "doc_200.p209",
+              "title": "Both SiC and ceramics offer high hardness and thermal stabil...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Both SiC and ceramics offer high hardness and thermal stability, resistant to high temperature and corrosion. Glass TGVs, however, are prone to radial cracking due to CTE mismatch with copper and requ...",
+              "text_length": 263
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_100",
+          "title": "High-frequency applications:",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "TGVs, being insulating with low dielectric loss, are excellent for mmWave and RF communications, though PDN noise suppression is challenging without ground vias or EBG structures. TSiCVs on high-resis...",
+          "text_length": 486
+        },
+        {
+          "node_id": "doc_200.s2_101",
+          "title": "Potential Applications of SiC in Co-Packaged Optics (CPO)",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_102",
+          "title": "CPO Demands and Technical Challenges",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p210",
+              "title": "With the exponential growth of AI model scale and datacenter...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "With the exponential growth of AI model scale and datacenter traffic, Co-Packaged Optics (CPO) has emerged as a key solution by integrating electronic ICs (EICs) and photonic ICs (PICs) within the sam...",
+              "text_length": 356
+            },
+            {
+              "node_id": "doc_200.p211",
+              "title": "International initiatives such as DARPA and PhotonixFAB are ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "International initiatives such as DARPA and PhotonixFAB are actively advancing this trend. According to ASE, vertical interconnects in photonic systems are typically achieved using silicon TSVs or tal...",
+              "text_length": 439
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_103",
+          "title": "Why Introduce SiC Interposers?",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_104",
+          "title": "1. Thermal bottlenecks and power demand",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "○ As AI GPU power continues to rise, conventional silicon interposers struggle with thermal resistance. Reports indicate that SiC substrates are being explored to overcome this limitation.  \nMedia sou...",
+          "text_length": 813
+        },
+        {
+          "node_id": "doc_200.s2_105",
+          "title": "2. Power delivery efficiency",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "o Reports note that SiC interposers can support smaller, more efficient voltage regulation modules, shortening PDN paths and improving power integrity—aligning well with the needs of high-power Al chi...",
+          "text_length": 203
+        },
+        {
+          "node_id": "doc_200.s2_106",
+          "title": "3. High-frequency and photonic interconnects",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "○ SiC's high-resistivity substrates and low dielectric constant enable low-loss, high-speed transmission within the package.  \n- Its mechanical hardness and thermal stability allow it to withstand the...",
+          "text_length": 455
+        },
+        {
+          "node_id": "doc_200.s2_107",
+          "title": "4. Industry trends and challenges",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Supply-chain reports suggest a transition phase: silicon interposers will remain in use for Rubin GPUs (2025-2026), with SiC interposers introduced from 2027 onward.  \no Barriers include SiC's diamond...",
+          "text_length": 489
+        },
+        {
+          "node_id": "doc_200.s2_108",
+          "title": "Role and Outlook of SiC in CPO Packaging",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_200.s2_109",
+          "title": "Thermal management and system reliability",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "CPO packages combine Al processors and photonic engines, both of which generate substantial heat.  \n○ SiC interposers provide superior thermal pathways, stabilizing PIC operating temperatures and prev...",
+          "text_length": 241
+        },
+        {
+          "node_id": "doc_200.s2_110",
+          "title": "Vertical interconnect and photonic integration",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p212",
+              "title": "By employing TSiCVs, SiC interposers can form vertical vias ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- By employing TSiCVs, SiC interposers can form vertical vias to connect stacked dies or photonic engines, capable of handling high currents and high-frequency signals.  \nGiven their superior RF perfo...",
+              "text_length": 276
+            },
+            {
+              "node_id": "doc_200.p213",
+              "title": "SiC can also be used to manufacture power devices or MEMS se...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "SiC can also be used to manufacture power devices or MEMS sensors.  \nOne study demonstrated a SiC MEMS pressure sensor mounted on a SiC interposer, showing TSiCV packaging's potential for harsh-",
+              "text_length": 194
+            },
+            {
+              "node_id": "doc_200.p214",
+              "title": "In the future, if voltage regulators, photonic engines, and ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In the future, if voltage regulators, photonic engines, and AI chips can all be integrated on a single SiC interposer, this would enable highly functional electro-optical-power 3-in-1 modules.",
+              "text_length": 192
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_111",
+          "title": "Conclusion",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- The three papers together present a complete research pathway for Through-SiC Vias (TSiCV)—from theoretical modeling, to process development, to experimental validation. High-resistivity SiC offers ...",
+          "text_length": 1746
+        },
+        {
+          "node_id": "doc_200.s2_112",
+          "title": "Top schematic illustration:",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p215",
+              "title": "Left and right sides show Source/Drain, with standard CMOS d...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Left and right sides show Source/Drain, with standard CMOS devices such as P-well and N-well in the middle.  \n- Below is the power device block integrating wide-bandgap (WBG) materials such as SiC o...",
+              "text_length": 206
+            },
+            {
+              "node_id": "doc_200.p216",
+              "title": "The Bonding  $\\mathrm{SiO}_2$  interface is highlighted, sho...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- The Bonding  $\\mathrm{SiO}_2$  interface is highlighted, showing how heterogeneous materials are combined through wafer bonding.  \n- The technology path represents BCD (Bipolar-CMOS-DMOS) integratio...",
+              "text_length": 279
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_113",
+          "title": "Bottom cross-sectional SEM image:",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Clearly shows the stacked structure of a GaN HEMT device over the CMOS layer.  \n- M1-M6 denote the metal interconnect layers; the GaN transistor is placed on top and integrated with Si CMOS through ...",
+          "text_length": 344
+        },
+        {
+          "node_id": "doc_200.s2_114",
+          "title": "Significance:",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Demonstrates monolithic integration of GaN/SiC with Si CMOS.  \n- The core objective is to combine high-speed logic (CMOS) with high-voltage power devices (GaN/SiC) on the same chip or module, thereb...",
+          "text_length": 510,
+          "children": [
+            {
+              "node_id": "doc_200.s3_17",
+              "title": "PDN and Thermal Management – Industry Solutions Overview: Marvell × ASE × TSMC",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_200.p217",
+                  "title": "In mid-2025, Marvell officially launched its PIVR (Package-I...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "In mid-2025, Marvell officially launched its PIVR (Package-Integrated Voltage Regulator) architecture, which places the VRM under, near, or inside the package—closer to the load.",
+                  "text_length": 178
+                },
+                {
+                  "node_id": "doc_200.p218",
+                  "title": "This approach shortens the power delivery path, lowers PDN i...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "This approach shortens the power delivery path, lowers PDN impedance, and reduces IR drop and transient droop. Marvell emphasizes that this method improves efficiency and ROI for hyperscale cloud oper...",
+                  "text_length": 228
+                },
+                {
+                  "node_id": "doc_200.p219",
+                  "title": "This direction is consistent with the \"embedded IVR in CoWoS...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "This direction is consistent with the \"embedded IVR in CoWoS-L\" concept (though here it is presented as Marvell's general-purpose platform). In addition, Marvell and Empower Semiconductor announced a ...",
+                  "text_length": 375
+                },
+                {
+                  "node_id": "doc_200.p220",
+                  "title": "The key point: IVR requires fewer capacitors, enables near-l...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "The key point: IVR requires fewer capacitors, enables near-load regulation, and improves both bandwidth and efficiency.",
+                  "text_length": 119
+                },
+                {
+                  "node_id": "doc_200.p221",
+                  "title": "Marvell also introduced an advanced packaging platform for c...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Marvell also introduced an advanced packaging platform for custom AI accelerators, supporting integration of passive components (e.g., decoupling and filtering capacitors) directly into the package.",
+                  "text_length": 198
+                },
+                {
+                  "node_id": "doc_200.p222",
+                  "title": "This reduces PDN noise inside the package while maintaining ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "This reduces PDN noise inside the package while maintaining expandability for HBM3/3E integration via RDL and multi-chip design.",
+                  "text_length": 128
+                },
+                {
+                  "node_id": "doc_200.p223",
+                  "title": "With PIVR, point-of-load regulation is moving from the board...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "With PIVR, point-of-load regulation is moving from the board level into the package level. By relocating fast, high-frequency VRMs right next to—or directly under—the load, the PDN target impedance re...",
+                  "text_length": 235
+                },
+                {
+                  "node_id": "doc_200.p224",
+                  "title": "High-bandwidth regulation reduces the need for large bulk ca...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "High-bandwidth regulation reduces the need for large bulk capacitors. Only a small number of compact capacitors are required inside the package to meet PDN targets.",
+                  "text_length": 164
+                },
+                {
+                  "node_id": "doc_200.p225",
+                  "title": "This strategy complements the CoWoS-L / eDTC approach, where...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "This strategy complements the CoWoS-L / eDTC approach, where embedded decoupling capacitors further enhance system-level PDN stability.",
+                  "text_length": 135
+                },
+                {
+                  "node_id": "doc_200.p226",
+                  "title": "TSMC: CoWoS-L with Embedded IVR / eDTC + BSPDN + Advanced Co...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "TSMC: CoWoS-L with Embedded IVR / eDTC + BSPDN + Advanced Cooling (DLC, Microchannel, TIM/Underfill)",
+                  "text_length": 100
+                }
+              ]
+            },
+            {
+              "node_id": "doc_200.s3_18",
+              "title": "Next-Gen Optics Need Next-Gen Materials: CPO Challenges and the Path Forward",
+              "depth": 3,
+              "heading_type": "h3",
+              "text_preview": "SEMIVISION·5月27日\n\nRead full story  $\\rightarrow$",
+              "text_length": 48
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_115",
+          "title": "CoWoS-L with Embedded IVR / eDTC",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "At its technology forum and IEDM presentations, TSMC highlighted its roadmap for kilowatt-class IVR and eDTC (embedded Deep Trench Capacitor), aimed at boosting vertical power density and near-load de...",
+          "text_length": 514
+        },
+        {
+          "node_id": "doc_200.s2_116",
+          "title": "BSPDN (Backside Power Delivery Network)",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "For advanced nodes, TSMC is also pushing SPR (Super Power Rail) backside power, conceptually similar to Intel's PowerVia: moving thick power rails to the wafer backside while signal routing remains on...",
+          "text_length": 355
+        },
+        {
+          "node_id": "doc_200.s2_117",
+          "title": "Thermal Solutions: DLC, Microchannel, TIM/Underfill",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p227",
+              "title": "Together with ecosystem partners (system OEMs, cold-plate su...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Together with ecosystem partners (system OEMs, cold-plate suppliers), TSMC is evaluating direct-to-chip liquid cooling (DLC) and microchannel structures to",
+              "text_length": 155
+            },
+            {
+              "node_id": "doc_200.p228",
+              "title": "bring coolant closer to the heat source and lower thermal re...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "bring coolant closer to the heat source and lower thermal resistance. Such approaches are often co-designed with BSPDN packaging, as backside metal layers and backside cooling are synergistic.",
+              "text_length": 192
+            },
+            {
+              "node_id": "doc_200.p229",
+              "title": "TIM (thermal interface materials) and underfill selection ar...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "TIM (thermal interface materials) and underfill selection are also being revisited, with new requirements for higher thermal conductivity, adhesion strength, CTE matching, and vacuum fill reliability ...",
+              "text_length": 255
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_118",
+          "title": "Integration Perspective: IVR + eDTC + BSPDN",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Power delivery, decoupling, and routing unified at the package / wafer backside.  \n- Thermal path co-optimized: DLC and microchannels bring coolant closer to hot spots, while TIM/underfill upgrades ...",
+          "text_length": 249
+        },
+        {
+          "node_id": "doc_200.s2_119",
+          "title": "Material  $\\times$  PDN  $\\times$  Thermal: A Three-in-One Approach",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p230",
+              "title": "SiC × PDN: As a high-voltage, high-thermal-conductivity subs...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- SiC × PDN: As a high-voltage, high-thermal-conductivity substrate, SiC can act as the foundation for HVIC and packaging bases. Coupled with IVR / eDTC, it enables near-load power delivery with dense...",
+              "text_length": 349
+            },
+            {
+              "node_id": "doc_200.p231",
+              "title": "SiC × Optical Interconnect: In CPO / SiPh / LN modulator con...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- SiC × Optical Interconnect: In CPO / SiPh / LN modulator contexts, SiC's high thermal conductivity and high resistivity balance thermal stability with low high-frequency loss. This aligns naturally ...",
+              "text_length": 264
+            },
+            {
+              "node_id": "doc_200.p232",
+              "title": "NVIDIA and hyperscalers are already treating power and therm...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "NVIDIA and hyperscalers are already treating power and thermal as first-principles design problems, pushing the supply chain (TSMC / ASE / Marvell / Empower, etc.) to co-innovate in package-level PDN ...",
+              "text_length": 358
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_120",
+          "title": "GlobalWafers: 12-Inch SiC Wafer Breakthrough",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p233",
+              "title": "In mid-September, GlobalWafers announced a new 12-inch SiC w...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In mid-September, GlobalWafers announced a new 12-inch SiC wafer technology, highlighting SiC's superior thermal conductivity ( $\\sim$ 490 W/m $\\cdot$ K). This directly addresses the industry's growin...",
+              "text_length": 238
+            },
+            {
+              "node_id": "doc_200.p234",
+              "title": "Earlier, some had proposed plating or coating approaches for...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Earlier, some had proposed plating or coating approaches for integrating SiC into thermal layers. However, experiments showed poor heat transfer efficiency and high interfacial thermal resistance, lea...",
+              "text_length": 230
+            },
+            {
+              "node_id": "doc_200.p235",
+              "title": "GlobalWafers' new concept instead resembles a carrier wafer ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "GlobalWafers' new concept instead resembles a carrier wafer architecture: inserting a full SiC carrier wafer directly into the package stack as a structural and thermal layer.",
+              "text_length": 175
+            },
+            {
+              "node_id": "doc_200.p236",
+              "title": "This eliminates interface resistance issues from coating sch...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- This eliminates interface resistance issues from coating schemes.  \n- It maximizes SiC's intrinsic conductivity, ensuring massive GPU + HBM heat flux can be conducted and spread efficiently.",
+              "text_length": 192
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_121",
+          "title": "Division of Functions: Conduction vs. Heat Dissipation",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_200.p237",
+              "title": "Electrical interconnect remains on the silicon interposer, p...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Electrical interconnect remains on the silicon interposer, preserving mature electrical compatibility.  \n- The SiC carrier wafer focuses purely on heat conduction—acting as a \"thermal acceleration l...",
+              "text_length": 206
+            },
+            {
+              "node_id": "doc_200.p238",
+              "title": "This \"electrical-thermal separation\" strategy reduces yield ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "This \"electrical-thermal separation\" strategy reduces yield risk and avoids disrupting the mature silicon interposer supply chain.",
+              "text_length": 130
+            },
+            {
+              "node_id": "doc_200.p239",
+              "title": "Effectively, a new SiC carrier layer is added at the package...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Effectively, a new SiC carrier layer is added at the package bottom, relieving vertical thermal bottlenecks. Initial tests show it can significantly reduce heat buildup under high workloads, stabilizi...",
+              "text_length": 285
+            }
+          ]
+        },
+        {
+          "node_id": "doc_200.s2_122",
+          "title": "SEMICON Taiwan 2025 Material Forum Review",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "SEMIVISION·9月16日\n\nRead full story  $\\rightarrow$\n\nsubstack\n\n![](images/2087f7dcd39955b97301a0407004e65c32a22a6a61fc4e82982158d60eecd089.jpg)\n\nSEMIVISION",
+          "text_length": 152
+        },
+        {
+          "node_id": "doc_200.s2_123",
+          "title": "Recommend SEMIVISION to your readers",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "更多一手调研纪要和海外投行报告加V：shuibu9870\n\n![](images/47823e15aef1091357b31f5705267b5424466b488d46d11cab13f534732a6a14.jpg)\n\nSemiVision is a semiconductor industry research institution committed to transforming an...",
+          "text_length": 283
+        },
+        {
+          "node_id": "doc_200.s2_124",
+          "title": "Recommend",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/ab28401c6eef61d97fe3f0f19a1ffb2c499e9149c213c279cbde8d3dbf949b4c.jpg)\n\n20 Likes · 7 Restacks\n\nPrevious\n\nNext  $\\rightarrow$\n\n![](images/059ea5be63db89a231ab13570bc26dcb7227ace70d46017e68ca6...",
+          "text_length": 345
+        }
+      ]
+    }
+  ]
+}

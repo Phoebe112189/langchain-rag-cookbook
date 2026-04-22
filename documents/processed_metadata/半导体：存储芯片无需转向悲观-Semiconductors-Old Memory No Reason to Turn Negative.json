@@ -1,0 +1,233 @@
+{
+    "company_focus": "Winbond Electronics Corp (Top Pick)",
+    "entities": [
+        {
+            "name": "Winbond Electronics Corp",
+            "type": "Company"
+        },
+        {
+            "name": "Nanya Technology Corp",
+            "type": "Company"
+        },
+        {
+            "name": "Macronix International Co Ltd",
+            "type": "Company"
+        },
+        {
+            "name": "Powerchip Semiconductor Manufacturing Co",
+            "type": "Company"
+        },
+        {
+            "name": "GigaDevice Semiconductor",
+            "type": "Company"
+        },
+        {
+            "name": "Longsys Electronics",
+            "type": "Company"
+        },
+        {
+            "name": "AP Memory Technology Corp",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung",
+            "type": "Company"
+        },
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "DDR4",
+            "type": "Product"
+        },
+        {
+            "name": "DDR3",
+            "type": "Product"
+        },
+        {
+            "name": "NOR Flash",
+            "type": "Product"
+        },
+        {
+            "name": "MLC NAND",
+            "type": "Product"
+        },
+        {
+            "name": "SLC NAND",
+            "type": "Product"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Pricing",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "Winbond Electronics Corp",
+            "type": "TARGET_PRICE_REVISION",
+            "properties": {
+                "year": "2026",
+                "value": "NT$130.00",
+                "numeric_value": 130.0,
+                "unit": "NT$",
+                "logic": "Price Target raised to NT$130.00 from NT$88.00; Top Pick conviction on specialty DRAM/NOR pricing upside.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Nanya Technology Corp",
+            "type": "TARGET_PRICE_REVISION",
+            "properties": {
+                "year": "2026",
+                "value": "NT$298.00",
+                "numeric_value": 298.0,
+                "unit": "NT$",
+                "logic": "Price Target raised to NT$298.00 from NT$198.00.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Macronix International Co Ltd",
+            "type": "TARGET_PRICE_REVISION",
+            "properties": {
+                "year": "2026",
+                "value": "NT$72.50",
+                "numeric_value": 72.5,
+                "unit": "NT$",
+                "logic": "Price Target raised to NT$72.50 from NT$48.00.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "GigaDevice Semiconductor",
+            "type": "TARGET_PRICE_REVISION",
+            "properties": {
+                "year": "2026",
+                "value": "Rmb288.00",
+                "numeric_value": 288.0,
+                "unit": "Rmb",
+                "logic": "Price Target raised to Rmb288.00 from Rmb255.00.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "DDR4",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "+50%",
+                "numeric_value": 0.5,
+                "unit": "percentage",
+                "logic": "The pricing hike magnitude could be 50% in 1Q, and continue into 2Q.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "NOR Flash",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "20-30%",
+                "numeric_value": 0.25,
+                "unit": "percentage",
+                "logic": "We believe NOR Flash pricing could hike 20-30% in 1Q, with further upside in 2Q.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Samsung",
+            "target": "MLC NAND",
+            "type": "SUPPLY_REDUCTION",
+            "properties": {
+                "year": "2026",
+                "value": "Ramp down",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The ongoing ramp down from Samsung could push up MLC pricing by 50%.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Winbond Electronics Corp",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "10.68",
+                "numeric_value": 10.68,
+                "unit": "NT$",
+                "logic": "Morgan Stanley Research (E) estimates for Reported EPS in FY26e.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Nanya Technology Corp",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "55.73",
+                "numeric_value": 55.73,
+                "unit": "NT$",
+                "logic": "Morgan Stanley Research (E) estimates for EPS in FY26e.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Powerchip Semiconductor Manufacturing Co",
+            "target": "HBM",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "WoW/hybrid bonding",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "PSMC's P5 fab has sufficient capacity for WoW/hybrid bonding stacking, required for HBM4e.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AP Memory Technology Corp",
+            "target": "CoWoS",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Strong IPD growth",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AP Memory could enjoy strong IPD growth in 2026 contributed from a key US customer using CoWoS-S.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

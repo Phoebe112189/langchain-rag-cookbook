@@ -1,0 +1,118 @@
+{
+  "status": "ok",
+  "doc_id": "a1774b5fc25c",
+  "content_hash": "a1774b5fc25cf4f0dd6d228c331f3a71d22bc78dcd0303da80f389000e13f473",
+  "source_folder": "documents/研报/中国股票策略 - 中国 香港主动型只做多基金经理的持仓情况-China Equity Strategy-Positions of Active Long-only Managers in ChinaHK",
+  "source_files": {
+    "md": "documents/研报/中国股票策略 - 中国 香港主动型只做多基金经理的持仓情况-China Equity Strategy-Positions of Active Long-only Managers in ChinaHK/中国股票策略 - 中国 香港主动型只做多基金经理的持仓情况-China Equity Strategy-Positions of Active Long-only Managers in ChinaHK.md",
+    "content_list": "documents/研报/中国股票策略 - 中国 香港主动型只做多基金经理的持仓情况-China Equity Strategy-Positions of Active Long-only Managers in ChinaHK/中国股票策略 - 中国 香港主动型只做多基金经理的持仓情况-China Equity Strategy-Positions of Active Long-only Managers in ChinaHK+内容列表.json",
+    "layout": "documents/研报/中国股票策略 - 中国 香港主动型只做多基金经理的持仓情况-China Equity Strategy-Positions of Active Long-only Managers in ChinaHK/中国股票策略 - 中国 香港主动型只做多基金经理的持仓情况-China Equity Strategy-Positions of Active Long-only Managers in ChinaHK+布局.json",
+    "model": "documents/研报/中国股票策略 - 中国 香港主动型只做多基金经理的持仓情况-China Equity Strategy-Positions of Active Long-only Managers in ChinaHK/ecf01ac8-a1ae-4494-b0ae-4ef6f93cdf52_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Positions of Active Long-only Managers in China/HK",
+  "subtitle": "Key Takeaways",
+  "language": "en",
+  "publish_date_raw": "September 30, 2025",
+  "publish_date_iso": "2025-09-30T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1759190400,
+  "ingest_time": 1771155775,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 19,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 117,
+      "list": 4,
+      "image": 17,
+      "header": 65,
+      "page_number": 18,
+      "footer": 9,
+      "table": 11
+    },
+    "table_count": 11,
+    "image_count": 17,
+    "text_count": 117,
+    "list_count": 4
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "FDS",
+    "MS",
+    "MSCI",
+    "PDD"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MSCI",
+      "PDD"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

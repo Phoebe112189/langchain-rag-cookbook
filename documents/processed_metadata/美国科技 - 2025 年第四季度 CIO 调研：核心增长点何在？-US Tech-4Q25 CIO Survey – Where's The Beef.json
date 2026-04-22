@@ -1,0 +1,175 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "CIOs",
+            "type": "Sector"
+        },
+        {
+            "name": "IT Budget",
+            "type": "Metric"
+        },
+        {
+            "name": "Generative AI",
+            "type": "Product"
+        },
+        {
+            "name": "Cloud Computing",
+            "type": "Sector"
+        },
+        {
+            "name": "Cybersecurity",
+            "type": "Sector"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "Google",
+            "type": "Company"
+        },
+        {
+            "name": "ServiceNow",
+            "type": "Company"
+        },
+        {
+            "name": "Palo Alto Networks",
+            "type": "Company"
+        },
+        {
+            "name": "Snowflake",
+            "type": "Company"
+        },
+        {
+            "name": "Datadog",
+            "type": "Company"
+        },
+        {
+            "name": "Software",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "IT Budget",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "+4.3%",
+                "numeric_value": 0.043,
+                "unit": "percentage",
+                "logic": "CIOs expect IT budget growth to accelerate in 2026 as macro uncertainty clears.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Generative AI",
+            "target": "IT Budget",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Top Priority",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Generative AI remains the #1 priority for CIOs, moving from testing to production.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "CIOs",
+            "target": "Microsoft",
+            "type": "VENDOR_PREFERENCE",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "Market Leader",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Microsoft continues to gain the largest share of IT budget wallet among surveyed CIOs.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Cybersecurity",
+            "target": "IT Budget",
+            "type": "SPENDING_PRIORITY",
+            "properties": {
+                "year": "2026",
+                "value": "Defensive Priority",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Security remains a top-3 spending priority regardless of macro conditions.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Cloud Computing",
+            "target": "IT Budget",
+            "type": "SPENDING_PRIORITY",
+            "properties": {
+                "year": "2026",
+                "value": "Accelerating",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Cloud migration projects are seeing renewed interest to support AI workloads.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Software",
+            "type": "SECTOR_VIEW",
+            "properties": {
+                "year": "2026",
+                "value": "Constructive",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Positive survey results support a constructive view on high-quality software names.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "ServiceNow",
+            "target": "Generative AI",
+            "type": "PRODUCT_ADOPTION",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "High momentum",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "ServiceNow is frequently cited as a key beneficiary of GenAI workflow automation.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Palo Alto Networks",
+            "target": "Cybersecurity",
+            "type": "MARKET_LEADERSHIP",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "Consolidator",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Palo Alto Networks is benefiting from platform consolidation trends in security.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        }
+    ]
+}

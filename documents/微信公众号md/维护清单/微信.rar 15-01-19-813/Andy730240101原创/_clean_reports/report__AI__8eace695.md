@@ -1,0 +1,261 @@
+# 删除报告：美国国会听证会_AI创新与监管_中美竞争与美国政策路径（概要）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/美国国会听证会_AI创新与监管_中美竞争与美国政策路径（概要）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AI__8eace695.md
+
+## 统计
+- 原始行数: 843
+- 正则后行数: 816
+- 最终行数: 816
+- 正则删除行数(估算): 235
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 235
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYETYibEDJZYKm4bRwudP6z6G7C9x9K720sxYgOUpXZWaqF2rNn1mez1Q/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYdSibdZ5EWNCibOanqZgLicvDYmuXTtNWDJfianNQ4LicQIT9Q4lxF6S4xyQ/640?wx_fmt=png&from=appmsg)
+- *   日期：2025年5月8日（星期四） 
+- *   主办机构：美国参议院商务、科学与运输委员会 (Senate Committee on Commerce, Science, and Transportation) 
+- *   委员会成员： 
+- *   Ted Cruz（德克萨斯州共和党，委员会主席） 
+- *   Maria Cantwell（华盛顿州民主党，排名靠前成员） 
+- *   Tim Sheey（蒙大拿州共和党） 
+- *   Bernie Moreno（俄亥俄州共和党） 
+- *   Amy Klobuchar（明尼苏达州民主党） 
+- *   Ben Ray Luján（新墨西哥州民主党） 
+- *   Cynthia Lummis（怀俄明州共和党） 
+- *   Jacky Rosen（内华达州民主党） 
+- *   Dan Sullivan（阿拉斯加州共和党） 
+- *   Ed Markey（马萨诸塞州民主党） 
+- *   Gary Peters（密歇根州民主党） 
+- *   证人： 
+- *   Sam Altman（OpenAI联合创始人兼首席执行官） 
+- *   Brad Smith（微软副主席兼总裁） 
+- *   Lisa Su（AMD主席兼首席执行官） 
+- 主题： 
+- *   AI监管框架（联邦 vs. 州级、轻触式监管、标准制定） 
+- *   技术创新与基础设施（数据中心、能源、供应链本地化） 
+- *   社会影响（算法偏见、深伪造、反犹主义、儿童保护） 
+- *   国家安全与全球竞争（出口控制、DeepSeek等对抗性AI） 
+- *   人才培养与劳动力发展 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYFaT3gldWq93lmvVWwzThcicNFRYzWjfYeYR2ZXrggN74MPQLf7LWnHg/640?wx_fmt=png&from=appmsg)
+- 国会议员： 
+- *   Ted Cruz（德克萨斯州共和党）： 
+- *   强调美国必须在AI竞赛中击败中国，称“引领AI的国家将塑造21世纪全球秩序”。问谁领先、差距多大、如何保持优势。 
+- *   问DeepSeek是否为中国震慑性发展，以及取代AI扩散规则 (AI Diffusion Rule) 的建议规则。 
+- *   Dan Sullivan（阿拉斯加州共和党）： 
+- *   视AI为国家安全和经济安全的关键，问美国是否领先及政府需提供哪些支持以击败中国。 
+- *   Maria Cantwell（华盛顿州民主党）： 
+- *   主张通过广泛分发美国AI技术击败中国，提出“科技北约”理念，确保盟友采用美国技术而非中国技术（如华为）。 
+- *   强调出口控制应防止供应链流入中国，确保美国公司市场准入，防止类似华为的后门问题。 
+- *   Jacky Rosen（内华达州民主党）： 
+- 证人回应： 
+- *   Sam Altman（OpenAI）： 
+- *   美国 vs. 中国：坚信美国模型（OpenAI、谷歌等）全球最佳，但领先优势有限，称“时间差不大”。强调需通过基础设施投资、轻触式监管、创业精神保持领先，确保世界采用美国技术以巩固影响力。表示：“美国模型是最好的……我们需继续做有效的事，避免愚蠢错误。” 
+- *   出口控制：支持废除AI扩散规则 (AI Diffusion Rule)，主张“促进扩散”而非阻止，建议在美国建核心数据中心和研发，在盟友国家建推理中心，推动全球使用美国技术。称“让世界用ChatGPT而非DeepSeek是美国的胜利”。 
+- *   Brad Smith（微软）： 
+- *   美国 vs. 中国：强调美国需在基础设施、平台、应用上协同领先，人才和风险资本是优势。警告中国快速建电厂的能力，称“永远不要低估中国建设电厂的速度，我们必须跟上”。 
+- *   出口控制：支持简化规则，取消复杂限制，支持先进GPU出口到可信数据中心，需安全标准、防转移措施，禁止有害用途（如中国军方使用）。主张平衡安全与全球扩散。 
+- *   Lisa Su（AMD）： 
+- *   美国 vs. 中国：确认美国芯片领先，但领导地位非必然，需加速创新、开放生态、供应链、人才培养以击败中国。 
+- *   出口控制：支持简单规则，保护技术并促进盟友采用，称“简单规则让盟友利用美国技术，是好的开始”。强调与政府合作制定稳定政策。 
+- *   Michael Intrator（CoreWeave）： 
+- *   美国 vs. 中国：称DeepSeek唤醒公众对中国AI能力的关注，提醒美国需团结努力，非“板上钉钉”的胜利。 
+- *   出口控制：主张国家安全优先，需与监管机构合作制定框架，促进技术扩散以对抗中国。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyY1XMTic0QwQUVX77QVjDAulaxPo8sfRZDtDFXcWBPGiaedUy63JogItWg/640?wx_fmt=png&from=appmsg)
+- AI监管沙盒法案 (AI Regulatory Sandbox Act) 
+- *   提出者：Ted Cruz（德克萨斯州共和党） 
+- *   描述：Cruz提议的法案，旨在创建宽松的AI监管环境，消除采用障碍，防止州级碎片化监管，借鉴互联网初期的轻触式监管（如1996年电信法）。 
+- *   证人回应：Sam Altman支持统一联邦框架，反对州级碎片化，称50套规定“非常糟糕”。Brad Smith认同互联网类比，支持联邦主导。Lisa Su和Michael Intrator赞同一致监管。 
+- 科技北约 (Tech NATO) 
+- *   提出者：Maria Cantwell（华盛顿州民主党） 
+- *   描述：Cantwell提出由五个先进科技民主国家组成联盟，设定AI和芯片全球标准，确保盟友采用美国技术而非中国技术（如华为）。 
+- *   证人回应：Altman支持全球扩散美国技术，Smith强调美国标准需全球采纳，Su和Intrator认同盟友采用美国技术的重要性。 
+- 联邦设备和承包商禁用法 (DeepSeek Prohibition Act) 
+- *   提出者：Jacky Rosen（内华达州民主党） 
+- *   描述：Rosen与Husted、Cassidy提出法案，禁止联邦设备和承包商使用中国开发的DeepSeek AI模型，担忧其推广意识形态或收集敏感数据。 
+- *   证人回应：Smith称微软禁用DeepSeek应用，因数据和宣传风险，修改其开源模型移除有害影响。Altman认为DeepSeek非重大威胁，但支持警惕。 
+- AI扩散规则 (AI Diffusion Rule) 
+- *   提出者：Ted Cruz、Maria Cantwell等（讨论废除） 
+- *   描述：拜登政府限制AI芯片和模型权重销售的规则，被批评阻碍美国技术扩散，特朗普确认废除。 
+- *   证人回应：Altman支持废除，主张“促进扩散”，在美国建核心设施，盟友建推理中心。Smith支持简化规则，支持可信出口。Su和Intrator强调简单规则促进盟友采用。 
+- 芯片与科学法案 (CHIPS and Science Act) 
+- *   提出者：Maria Cantwell（华盛顿州民主党） 
+- *   描述：Cantwell强调该法案通过资助国内半导体制造和研究（如华盛顿大学1000万美元项目），增强供应链，降低对中国依赖。 
+- *   证人回应：Su支持国内制造，称需更多美国生产。Altman和Smith未直接回应，但支持供应链本地化。 
+- AI民权法案 (AI Civil Rights Act) 
+- *   提出者：Ed Markey（马萨诸塞州民主党） 
+- *   描述：Markey提出法案，要求企业在部署AI算法前消除偏见，防止对边缘化群体的歧视（如抵押贷款、就业）。 
+- *   证人回应：Altman承认偏见风险，称OpenAI努力防止歧视。Smith称微软测试算法以避免偏见，未明确支持法案。 
+- 移除法案 (Take It Down Act) 
+- *   提出者：Amy Klobuchar（明尼苏达州民主党） 
+- *   描述：Klobuchar与Blackburn、Coons、Tillis提出法案，保护个人免受未经许可的深伪造，提及名人案例和7.5万首伪造歌曲，已获广泛支持。 
+- *   证人回应：Altman支持保护数字权利，称需平台管理和社会教育。Smith称行业开发识别技术，支持禁止非法用途。 
+- AI服务奖学金法案 (AI Scholarship for Service Act) 和 AI培训法案 (AI Training Act) 
+- *   提出者：Gary Peters（密歇根州民主党） 
+- *   描述：Peters提出两项2022年成法的法案，资助AI人才培养，另提出AI和关键技术劳动力框架法案 (AI and Critical Technology Workforce Framework Act)。 
+- *   证人回应：Altman支持吸引全球研究人员，Smith强调教育投资，Su和Intrator支持公私合作培养人才。 
+- 测试AI法案 (Test AI Act) 
+- *   提出者：Ben Ray Luján（新墨西哥州民主党） 
+- *   描述：Luján提出法案，提升联邦政府测试和评估AI能力，确保安全和可持续性。 
+- *   证人回应：未直接回应，Altman和Smith支持研究和标准制定，间接认同评估需求。 
+- 监管学习期 (Regulatory Learning Period) 
+- *   提出者：Ted Cruz（德克萨斯州共和党） 
+- *   描述：Cruz问是否支持为州级AI监管设10年学习期，或通过联邦优先权创造公平竞争环境。 
+- *   证人回应：Altman不解其含义，但支持联邦框架。Smith、Su、Intrator赞同统一监管，避免碎片化。 
+- 开放生态系统 (Open Ecosystem) 
+- *   提出者：Lisa Su（AMD）、Sam Altman（OpenAI）、Brad Smith（微软） 
+- *   描述：证人强调开放生态系统作为美国AI领导力的基石，支持多方创新，降低进入壁垒，增强安全和竞争力。 
+- *   证人回应：Su称开放标准（如芯片接口）促全球主导，Altman支持开源模型扩散，Smith强调生态协同。 
+- 迭代部署 (Iterative Deployment) 
+- *   提出者：Sam Altman（OpenAI） 
+- *   描述：Altman提出逐步发布技术，让社会尽早适应，平滑AI对工作的冲击。 
+- *   证人回应：Altman称编程效率提升证明AI增强工作，需让用户熟悉技术。 
+- AI技术栈 (AI Tech Stack) 
+- *   提出者：Brad Smith（微软） 
+- *   描述：Smith展示AI技术栈图，强调基础设施、平台、应用协同，需整体成功以保持领导力。 
+- *   证人回应：Smith称微软与OpenAI、AMD、CoreWeave合作，成功依赖彼此。 
+- 水正效益 (Water Positive) 
+- *   提出者：Brad Smith（微软） 
+- *   描述：Smith称微软目标实现数据中心水正效益，为社区提供比消耗更多的水，通过90多个项目补充水资源。 
+- *   证人回应：Smith称液冷系统降低水耗，圣胡安河项目为范例。 
+- 社会韧性 (Societal Resilience) 
+- *   提出者：Sam Altman（OpenAI） 
+- *   描述：Altman强调需通过教育增强社会对深伪造等AI滥用的防御能力，应对心理影响。 
+- *   证人回应：Altman称“伪造求助电话影响心理，需社会防御”，支持教育和平台管理。 
+- AI驱动的未来 (AI-Driven Future) 
+- *   提出者：Michael Intrator（CoreWeave） 
+- *   描述：Intrator称公私合作（如新泽西AI中心）为社区准备AI驱动的未来，培养技能和经济机会。 
+- *   证人回应：Intrator强调技能培训，Smith和Su支持人才培养。 
+- 技术安全优先 (Security First) 
+- *   提出者：Brad Smith（微软） 
+- *   描述：Smith称应对DeepSeek等威胁需“安全第一”，如禁用其应用并修改开源模型。 
+- ...(其余 115 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYETYibEDJZYKm4bRwudP6z6G7C9x9K720sxYgOUpXZWaqF2rNn1mez1Q/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYdSibdZ5EWNCibOanqZgLicvDYmuXTtNWDJfianNQ4LicQIT9Q4lxF6S4xyQ/640?wx_fmt=png&from=appmsg)
+- *   日期：2025年5月8日（星期四） 
+- *   主办机构：美国参议院商务、科学与运输委员会 (Senate Committee on Commerce, Science, and Transportation) 
+- *   委员会成员： 
+- *   Ted Cruz（德克萨斯州共和党，委员会主席） 
+- *   Maria Cantwell（华盛顿州民主党，排名靠前成员） 
+- *   Tim Sheey（蒙大拿州共和党） 
+- *   Bernie Moreno（俄亥俄州共和党） 
+- *   Amy Klobuchar（明尼苏达州民主党） 
+- *   Ben Ray Luján（新墨西哥州民主党） 
+- *   Cynthia Lummis（怀俄明州共和党） 
+- *   Jacky Rosen（内华达州民主党） 
+- *   Dan Sullivan（阿拉斯加州共和党） 
+- *   Ed Markey（马萨诸塞州民主党） 
+- *   Gary Peters（密歇根州民主党） 
+- *   证人： 
+- *   Sam Altman（OpenAI联合创始人兼首席执行官） 
+- *   Brad Smith（微软副主席兼总裁） 
+- *   Lisa Su（AMD主席兼首席执行官） 
+- 主题： 
+- *   AI监管框架（联邦 vs. 州级、轻触式监管、标准制定） 
+- *   技术创新与基础设施（数据中心、能源、供应链本地化） 
+- *   社会影响（算法偏见、深伪造、反犹主义、儿童保护） 
+- *   国家安全与全球竞争（出口控制、DeepSeek等对抗性AI） 
+- *   人才培养与劳动力发展 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYFaT3gldWq93lmvVWwzThcicNFRYzWjfYeYR2ZXrggN74MPQLf7LWnHg/640?wx_fmt=png&from=appmsg)
+- 国会议员： 
+- *   Ted Cruz（德克萨斯州共和党）： 
+- *   强调美国必须在AI竞赛中击败中国，称“引领AI的国家将塑造21世纪全球秩序”。问谁领先、差距多大、如何保持优势。 
+- *   问DeepSeek是否为中国震慑性发展，以及取代AI扩散规则 (AI Diffusion Rule) 的建议规则。 
+- *   Dan Sullivan（阿拉斯加州共和党）： 
+- *   视AI为国家安全和经济安全的关键，问美国是否领先及政府需提供哪些支持以击败中国。 
+- *   Maria Cantwell（华盛顿州民主党）： 
+- *   主张通过广泛分发美国AI技术击败中国，提出“科技北约”理念，确保盟友采用美国技术而非中国技术（如华为）。 
+- *   强调出口控制应防止供应链流入中国，确保美国公司市场准入，防止类似华为的后门问题。 
+- *   Jacky Rosen（内华达州民主党）： 
+- 证人回应： 
+- *   Sam Altman（OpenAI）： 
+- *   美国 vs. 中国：坚信美国模型（OpenAI、谷歌等）全球最佳，但领先优势有限，称“时间差不大”。强调需通过基础设施投资、轻触式监管、创业精神保持领先，确保世界采用美国技术以巩固影响力。表示：“美国模型是最好的……我们需继续做有效的事，避免愚蠢错误。” 
+- *   出口控制：支持废除AI扩散规则 (AI Diffusion Rule)，主张“促进扩散”而非阻止，建议在美国建核心数据中心和研发，在盟友国家建推理中心，推动全球使用美国技术。称“让世界用ChatGPT而非DeepSeek是美国的胜利”。 
+- *   Brad Smith（微软）： 
+- *   美国 vs. 中国：强调美国需在基础设施、平台、应用上协同领先，人才和风险资本是优势。警告中国快速建电厂的能力，称“永远不要低估中国建设电厂的速度，我们必须跟上”。 
+- *   出口控制：支持简化规则，取消复杂限制，支持先进GPU出口到可信数据中心，需安全标准、防转移措施，禁止有害用途（如中国军方使用）。主张平衡安全与全球扩散。 
+- *   Lisa Su（AMD）： 
+- *   美国 vs. 中国：确认美国芯片领先，但领导地位非必然，需加速创新、开放生态、供应链、人才培养以击败中国。 
+- *   出口控制：支持简单规则，保护技术并促进盟友采用，称“简单规则让盟友利用美国技术，是好的开始”。强调与政府合作制定稳定政策。 
+- *   Michael Intrator（CoreWeave）： 
+- *   美国 vs. 中国：称DeepSeek唤醒公众对中国AI能力的关注，提醒美国需团结努力，非“板上钉钉”的胜利。 
+- *   出口控制：主张国家安全优先，需与监管机构合作制定框架，促进技术扩散以对抗中国。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyY1XMTic0QwQUVX77QVjDAulaxPo8sfRZDtDFXcWBPGiaedUy63JogItWg/640?wx_fmt=png&from=appmsg)
+- AI监管沙盒法案 (AI Regulatory Sandbox Act) 
+- *   提出者：Ted Cruz（德克萨斯州共和党） 
+- *   描述：Cruz提议的法案，旨在创建宽松的AI监管环境，消除采用障碍，防止州级碎片化监管，借鉴互联网初期的轻触式监管（如1996年电信法）。 
+- *   证人回应：Sam Altman支持统一联邦框架，反对州级碎片化，称50套规定“非常糟糕”。Brad Smith认同互联网类比，支持联邦主导。Lisa Su和Michael Intrator赞同一致监管。 
+- 科技北约 (Tech NATO) 
+- *   提出者：Maria Cantwell（华盛顿州民主党） 
+- *   描述：Cantwell提出由五个先进科技民主国家组成联盟，设定AI和芯片全球标准，确保盟友采用美国技术而非中国技术（如华为）。 
+- *   证人回应：Altman支持全球扩散美国技术，Smith强调美国标准需全球采纳，Su和Intrator认同盟友采用美国技术的重要性。 
+- 联邦设备和承包商禁用法 (DeepSeek Prohibition Act) 
+- *   提出者：Jacky Rosen（内华达州民主党） 
+- *   描述：Rosen与Husted、Cassidy提出法案，禁止联邦设备和承包商使用中国开发的DeepSeek AI模型，担忧其推广意识形态或收集敏感数据。 
+- *   证人回应：Smith称微软禁用DeepSeek应用，因数据和宣传风险，修改其开源模型移除有害影响。Altman认为DeepSeek非重大威胁，但支持警惕。 
+- AI扩散规则 (AI Diffusion Rule) 
+- *   提出者：Ted Cruz、Maria Cantwell等（讨论废除） 
+- *   描述：拜登政府限制AI芯片和模型权重销售的规则，被批评阻碍美国技术扩散，特朗普确认废除。 
+- *   证人回应：Altman支持废除，主张“促进扩散”，在美国建核心设施，盟友建推理中心。Smith支持简化规则，支持可信出口。Su和Intrator强调简单规则促进盟友采用。 
+- 芯片与科学法案 (CHIPS and Science Act) 
+- *   提出者：Maria Cantwell（华盛顿州民主党） 
+- *   描述：Cantwell强调该法案通过资助国内半导体制造和研究（如华盛顿大学1000万美元项目），增强供应链，降低对中国依赖。 
+- *   证人回应：Su支持国内制造，称需更多美国生产。Altman和Smith未直接回应，但支持供应链本地化。 
+- AI民权法案 (AI Civil Rights Act) 
+- *   提出者：Ed Markey（马萨诸塞州民主党） 
+- *   描述：Markey提出法案，要求企业在部署AI算法前消除偏见，防止对边缘化群体的歧视（如抵押贷款、就业）。 
+- *   证人回应：Altman承认偏见风险，称OpenAI努力防止歧视。Smith称微软测试算法以避免偏见，未明确支持法案。 
+- 移除法案 (Take It Down Act) 
+- *   提出者：Amy Klobuchar（明尼苏达州民主党） 
+- *   描述：Klobuchar与Blackburn、Coons、Tillis提出法案，保护个人免受未经许可的深伪造，提及名人案例和7.5万首伪造歌曲，已获广泛支持。 
+- *   证人回应：Altman支持保护数字权利，称需平台管理和社会教育。Smith称行业开发识别技术，支持禁止非法用途。 
+- AI服务奖学金法案 (AI Scholarship for Service Act) 和 AI培训法案 (AI Training Act) 
+- *   提出者：Gary Peters（密歇根州民主党） 
+- *   描述：Peters提出两项2022年成法的法案，资助AI人才培养，另提出AI和关键技术劳动力框架法案 (AI and Critical Technology Workforce Framework Act)。 
+- *   证人回应：Altman支持吸引全球研究人员，Smith强调教育投资，Su和Intrator支持公私合作培养人才。 
+- 测试AI法案 (Test AI Act) 
+- *   提出者：Ben Ray Luján（新墨西哥州民主党） 
+- *   描述：Luján提出法案，提升联邦政府测试和评估AI能力，确保安全和可持续性。 
+- *   证人回应：未直接回应，Altman和Smith支持研究和标准制定，间接认同评估需求。 
+- 监管学习期 (Regulatory Learning Period) 
+- *   提出者：Ted Cruz（德克萨斯州共和党） 
+- *   描述：Cruz问是否支持为州级AI监管设10年学习期，或通过联邦优先权创造公平竞争环境。 
+- *   证人回应：Altman不解其含义，但支持联邦框架。Smith、Su、Intrator赞同统一监管，避免碎片化。 
+- 开放生态系统 (Open Ecosystem) 
+- *   提出者：Lisa Su（AMD）、Sam Altman（OpenAI）、Brad Smith（微软） 
+- *   描述：证人强调开放生态系统作为美国AI领导力的基石，支持多方创新，降低进入壁垒，增强安全和竞争力。 
+- *   证人回应：Su称开放标准（如芯片接口）促全球主导，Altman支持开源模型扩散，Smith强调生态协同。 
+- 迭代部署 (Iterative Deployment) 
+- *   提出者：Sam Altman（OpenAI） 
+- *   描述：Altman提出逐步发布技术，让社会尽早适应，平滑AI对工作的冲击。 
+- *   证人回应：Altman称编程效率提升证明AI增强工作，需让用户熟悉技术。 
+- AI技术栈 (AI Tech Stack) 
+- *   提出者：Brad Smith（微软） 
+- *   描述：Smith展示AI技术栈图，强调基础设施、平台、应用协同，需整体成功以保持领导力。 
+- *   证人回应：Smith称微软与OpenAI、AMD、CoreWeave合作，成功依赖彼此。 
+- 水正效益 (Water Positive) 
+- *   提出者：Brad Smith（微软） 
+- *   描述：Smith称微软目标实现数据中心水正效益，为社区提供比消耗更多的水，通过90多个项目补充水资源。 
+- *   证人回应：Smith称液冷系统降低水耗，圣胡安河项目为范例。 
+- 社会韧性 (Societal Resilience) 
+- *   提出者：Sam Altman（OpenAI） 
+- *   描述：Altman强调需通过教育增强社会对深伪造等AI滥用的防御能力，应对心理影响。 
+- *   证人回应：Altman称“伪造求助电话影响心理，需社会防御”，支持教育和平台管理。 
+- AI驱动的未来 (AI-Driven Future) 
+- *   提出者：Michael Intrator（CoreWeave） 
+- *   描述：Intrator称公私合作（如新泽西AI中心）为社区准备AI驱动的未来，培养技能和经济机会。 
+- *   证人回应：Intrator强调技能培训，Smith和Su支持人才培养。 
+- 技术安全优先 (Security First) 
+- *   提出者：Brad Smith（微软） 
+- *   描述：Smith称应对DeepSeek等威胁需“安全第一”，如禁用其应用并修改开源模型。 
+- ...(其余 115 行省略)

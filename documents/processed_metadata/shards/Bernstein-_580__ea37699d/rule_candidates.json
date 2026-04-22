@@ -1,0 +1,198 @@
+{
+  "status": "ok",
+  "doc_id": "90e9a3bfd7de",
+  "content_hash": "90e9a3bfd7dedc7036b59f5e8dc1b52bd553ef3964595e6de096784bc05a7220",
+  "source_folder": "documents/研报/Bernstein-上调闪迪 580",
+  "source_files": {
+    "md": "documents/研报/Bernstein-上调闪迪 580/Bernstein-上调闪迪 580.md",
+    "content_list": "documents/研报/Bernstein-上调闪迪 580/Bernstein-上调闪迪 580+内容列表.json",
+    "layout": "documents/研报/Bernstein-上调闪迪 580/Bernstein-上调闪迪 580+布局.json",
+    "model": "documents/研报/Bernstein-上调闪迪 580/8b4b0fd9-84ff-4b28-b49f-5d8984d0f71e_model.json"
+  },
+  "source": "BERNSTEIN",
+  "source_full_name": "Bernstein",
+  "source_account": "BERNSTEIN",
+  "title": "U.S. IT Hardware: US IT Hardware 2026 Outlook: Winners and losers in the AI driven data explosion - Top picks SNDK (TP",
+  "subtitle": "\\$ 580",
+  "language": "en",
+  "publish_date_raw": "13 Jan 2026",
+  "publish_date_iso": "2026-01-13T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1768262400,
+  "ingest_time": 1771155631,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 33,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 207,
+      "image": 26,
+      "header": 68,
+      "footer": 67,
+      "table": 14,
+      "page_number": 32,
+      "page_footnote": 2,
+      "list": 14
+    },
+    "table_count": 14,
+    "image_count": 26,
+    "text_count": 207,
+    "list_count": 14
+  },
+  "tickers": [
+    "AAPL",
+    "AMP",
+    "AVGO",
+    "DELL",
+    "FIX",
+    "HPE",
+    "HPQ",
+    "IBM",
+    "MAR",
+    "NVDA",
+    "PAYC",
+    "POOL",
+    "SMCI",
+    "STX",
+    "WDC"
+  ],
+  "primary_ticker": "STX",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "capacity",
+    "shortage",
+    "performance",
+    "latency",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "DELL",
+      "HPE",
+      "HPQ",
+      "IBM",
+      "SMCI",
+      "STX",
+      "WDC"
+    ],
+    "candidate_count": 4,
+    "relation_type_counts": {
+      "USES_TECHNOLOGY": 1,
+      "COMPETES_WITH": 1,
+      "FORECAST_METRIC": 2
+    },
+    "mapped_enum_counts": {
+      "USES_TECHNOLOGY": 1,
+      "COMPETES_WITH": 1,
+      "FORECAST_METRIC": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 4,
+        "accepted_candidate_count": 4,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "STX",
+        "target_eid_candidate": "HPE",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "We view the Intelligence Revolution as structurally positive for AI server and memory vendors. As model size and complexity continue to expand, larger workloads and the growing need for nearline storage will further drive the demand for memory, which is positi",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1768262400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AAPL",
+        "target_eid_candidate": "TSLA",
+        "relation_type_candidate": "COMPETES_WITH",
+        "mapped_enum_type": "COMPETES_WITH",
+        "evidence": "EXHIBIT 28: EV26 FCF vs. 26-28 FCFShare CAGR (AAPL vs. Mag 7 ex. TSLA)",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_compare_pair",
+        "observation_time": 1768262400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AAPL",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Following Apple recent confirmation that they are working with Google on AI models, there is growing anticipation of the upcoming iOS26.4 (expected by April 2026) with significant upgrades to Apple Intelligence and Siri. While we see Apple as a good defensive ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768262400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "STX",
+        "target_eid_candidate": "METRIC_EPS",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Top picks for 2026: SNDK and STX (both Outperform). For SanDisk we raise estimates on the back of unprecedented NAND shortages and price increases and increase TP to $580 based on 11x our FY27 EPS of $52.66 (129% above consensus). We think SNDK continues to ha",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768262400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

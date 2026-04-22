@@ -1,0 +1,278 @@
+{
+  "status": "ok",
+  "doc_id": "0842502bfc56",
+  "content_hash": "0842502bfc5667184a3203173a9958c219ed7f333a5e709b5ac173f589497ed4",
+  "source_folder": "documents/研报/2025 年第一季度数据中心租赁及全市场财报季梳理",
+  "source_files": {
+    "md": "documents/研报/2025 年第一季度数据中心租赁及全市场财报季梳理/2025 年第一季度数据中心租赁及全市场财报季梳理.md",
+    "content_list": "documents/研报/2025 年第一季度数据中心租赁及全市场财报季梳理/2025 年第一季度数据中心租赁及全市场财报季梳理+内容列表.json",
+    "layout": "documents/研报/2025 年第一季度数据中心租赁及全市场财报季梳理/2025 年第一季度数据中心租赁及全市场财报季梳理+布局.json",
+    "model": "documents/研报/2025 年第一季度数据中心租赁及全市场财报季梳理/185b4a45-32df-400a-a164-a5ba640a215d_model.json"
+  },
+  "source": "JEFF",
+  "source_full_name": "Jefferies",
+  "source_account": "JEFF",
+  "title": "Jefferies: 1Q25 Data Center Leasing & Earnings Season Tidbits Across the Market",
+  "subtitle": "Commentary Across Sectors Highlight Positive Demand Signals for Data Centers",
+  "language": "en",
+  "publish_date_raw": "May 18,2025",
+  "publish_date_iso": "2025-05-18T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1747526400,
+  "ingest_time": 1771155482,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 23,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 196,
+      "list": 11,
+      "image": 24,
+      "header": 101,
+      "footer": 46,
+      "page_number": 22,
+      "table": 5
+    },
+    "table_count": 5,
+    "image_count": 24,
+    "text_count": 196,
+    "list_count": 11
+  },
+  "tickers": [
+    "AAPL",
+    "AMD",
+    "AMP",
+    "AMZN",
+    "APH",
+    "AVGO",
+    "CARR",
+    "CAT",
+    "CEG",
+    "CMI",
+    "DLR",
+    "EQIX",
+    "ETN",
+    "EVRG",
+    "EXC",
+    "FDS",
+    "GOOG",
+    "GOOGL",
+    "HOOD",
+    "IBM",
+    "JCI",
+    "META",
+    "MOS",
+    "MRVL",
+    "MSFT",
+    "NI",
+    "NRG",
+    "NVDA",
+    "ORCL",
+    "PPL",
+    "TEL",
+    "VST",
+    "XYZ"
+  ],
+  "primary_ticker": "NI",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "capacity",
+    "latency",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMD",
+      "AMZN",
+      "APH",
+      "AVGO",
+      "CARR",
+      "CAT",
+      "CEG",
+      "CMI",
+      "DLR",
+      "EQIX",
+      "ETN",
+      "EVRG",
+      "EXC",
+      "GOOG",
+      "GOOGL",
+      "JCI",
+      "META",
+      "MRVL",
+      "MSFT",
+      "NRG",
+      "NVDA",
+      "ORCL",
+      "PPL",
+      "TEL",
+      "VST"
+    ],
+    "candidate_count": 8,
+    "relation_type_counts": {
+      "SUPPLIES": 3,
+      "USES_TECHNOLOGY": 2,
+      "FORECAST_METRIC": 3
+    },
+    "mapped_enum_counts": {
+      "SUPPLIES": 3,
+      "USES_TECHNOLOGY": 2,
+      "FORECAST_METRIC": 3
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 8,
+        "accepted_candidate_count": 8,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "META",
+        "target_eid_candidate": "AMZN",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "Mega Cap Tech (Brent Thill): We now expect Big 3 + META & ORCL to spend $357B in CY25 capex, up 129% from '23 and roughly ~1% from Q4 ests. We note that AI is already paying off with rev. backlog up $241B since '22 vs. $91B capex ramp from '22 to '24. Our top ",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1747526400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "AVGO",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "Semiconductors (Blayne Curtis): The bulk of our compute/DC coverage has yet to report (NVDA, AVGO, MRVL) but readthroughs from hyperscaler earnings were notably positive and reports from Optical Transceiver providers (COHR/LITE) suggest AI buildout remains on ",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1747526400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "DLR",
+        "target_eid_candidate": "EQIX",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "Data Center Developers (Jonathan Petersen): We continue to see a material dislocation between demand and supply, which favors landlords and developers with access to power. This demand is not subsiding, and digestion periods of hyperscalers may occur, but they",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1747526400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "DLR",
+        "target_eid_candidate": "NVDA",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "1Q25 leasing volume for the top North American markets decreased to 607 MW, which was the lowest level since 1Q23, and about half of the prior 4-qtr average of 1,143 MW. However, an additional 1 GW of leases in tertiary markets puts the total North American le",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1747526400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "AVGO",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Semiconductors (Blayne Curtis): The bulk of our compute/DC coverage has yet to report (NVDA, AVGO, MRVL) but readthroughs from hyperscaler earnings were notably positive and reports from Optical Transceiver providers (COHR/LITE) suggest AI buildout remains on ",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1747526400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "APH",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Industrials (Stephen Volkmann, Saree Boroditsky): 1Q results largely calmed fears around growth of the data center \"picks and shovels.\" VRT results saw organic growth up  $25\\%$  YoY driven by demand in both colocation and hyperscale. More importantly, orders ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1747526400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "In conjunction with our Semiconductor team, we took a granular look at NVDA's chip sales and the required power to run all of those servers. The results validate the seismic shift in data center demand that we've seen in the past few years and our forecast for",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1747526400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MSFT",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Microsoft reported CapEx (incl. leases) for its F3Q that decreased QoQ by  $1B to$ 21.4B. Mgmt. reiterated its target of $80B for FY25 and offered some guidance of growth more in-line with revenue growth for FY 2026. MSFT was the prime suspect of data center p",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1747526400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

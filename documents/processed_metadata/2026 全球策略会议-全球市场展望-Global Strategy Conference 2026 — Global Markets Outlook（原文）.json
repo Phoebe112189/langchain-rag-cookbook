@@ -1,0 +1,159 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "EFFR",
+            "type": "Metric"
+        },
+        {
+            "name": "SOFR",
+            "type": "Metric"
+        },
+        {
+            "name": "FFF6",
+            "type": "Metric"
+        },
+        {
+            "name": "2y UST swap spreads",
+            "type": "Metric"
+        },
+        {
+            "name": "Tri-party repo",
+            "type": "Metric"
+        },
+        {
+            "name": "Bill auction sizes",
+            "type": "Metric"
+        },
+        {
+            "name": "GSE buy program",
+            "type": "Macro"
+        },
+        {
+            "name": "Fed reserve management purchases",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "FFF6",
+            "type": "INVESTMENT_RECOMMENDATION",
+            "properties": {
+                "year": "2026",
+                "value": "Buy longs",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "FFF6 longs offer compelling value after the market impact of a large futures block trade and softer funding conditions.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "2y UST swap spreads",
+            "type": "INVESTMENT_RECOMMENDATION",
+            "properties": {
+                "year": "2026",
+                "value": "Buy any dips",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Suggest buying dips from concerns about GSE buy program funding or GSIB-related issuance.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "EFFR",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-01",
+                "value": "<= 3.64%",
+                "numeric_value": 0.0364,
+                "unit": "percentage",
+                "logic": "Unlikely EFFR sets above 3.64% given softer funding and Fed holding rates in January.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Interest_Rate",
+            "type": "POLICY_FORECAST",
+            "properties": {
+                "year": "2026-01",
+                "value": "Hold",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Morgan Stanley economists expect the Fed to hold rates at the January meeting.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Fed reserve management purchases",
+            "target": "SOFR",
+            "type": "PRICE_DRIVER",
+            "properties": {
+                "year": "2025-12",
+                "value": "Lowered prints",
+                "numeric_value": -0.0006,
+                "unit": "percentage",
+                "logic": "Surprisingly early Fed purchase announcement allowed implied funding to improve (lower SOFR).",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bill auction sizes",
+            "target": "SOFR",
+            "type": "SUPPLY_CHAIN",
+            "properties": {
+                "year": "2025-12",
+                "value": "Cuts",
+                "numeric_value": null,
+                "unit": "USD",
+                "logic": "Cuts to bill auction sizes resulted in paydowns in December, improving funding conditions.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Tri-party repo",
+            "target": "EFFR",
+            "type": "MARKET_DYNAMICS",
+            "properties": {
+                "year": "2026-01",
+                "value": "Further below EFFR",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Small-scale net settlements should keep repo setting below EFFR, potentially pulling it lower.",
+                "weight": 0.6,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "GSE buy program",
+            "target": "2y UST swap spreads",
+            "type": "MARKET_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "Funding concerns",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "GSE buy program funding is a source of potential widening pressure on swap spreads.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

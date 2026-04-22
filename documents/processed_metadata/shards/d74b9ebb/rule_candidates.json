@@ -1,0 +1,117 @@
+{
+  "status": "ok",
+  "doc_id": "d4a7c4fd2247",
+  "content_hash": "d4a7c4fd22471f4d52e554d8bd312170be2f863eeab3bc21e5d208d1218fd6e1",
+  "source_folder": "documents/研报/美股波动率策略综合分析报告：跨资产视角与实战应用",
+  "source_files": {
+    "md": "documents/研报/美股波动率策略综合分析报告：跨资产视角与实战应用/美股波动率策略综合分析报告：跨资产视角与实战应用.md",
+    "content_list": "documents/研报/美股波动率策略综合分析报告：跨资产视角与实战应用/美股波动率策略综合分析报告：跨资产视角与实战应用+内容列表.json",
+    "layout": "documents/研报/美股波动率策略综合分析报告：跨资产视角与实战应用/美股波动率策略综合分析报告：跨资产视角与实战应用+布局.json",
+    "model": "documents/研报/美股波动率策略综合分析报告：跨资产视角与实战应用/06f7d2da-efc9-4cf3-bed8-d995c2f619bf_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "美股波动率策略综合分析报告：跨资产视角与实战应用: 1. 市场环境分析",
+  "subtitle": "1.1VIX指数现状与历史定位",
+  "language": "zh",
+  "publish_date_raw": "2025年11月19日",
+  "publish_date_iso": "2025-11-19T00:00:00+08:00",
+  "publish_timezone": "CST",
+  "observation_time": 1763481600,
+  "ingest_time": 1771156247,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 102,
+      "list": 28,
+      "table": 8
+    },
+    "table_count": 8,
+    "image_count": 0,
+    "text_count": 102,
+    "list_count": 28
+  },
+  "tickers": [
+    "AMP",
+    "CBOE",
+    "CME",
+    "ETN",
+    "IBKR"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "tco",
+    "vs",
+    "成本"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "CBOE",
+      "CME",
+      "IBKR"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

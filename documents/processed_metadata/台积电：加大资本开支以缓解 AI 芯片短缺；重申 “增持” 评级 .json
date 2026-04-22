@@ -1,0 +1,159 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Global CSPs",
+            "type": "Company"
+        },
+        {
+            "name": "AI Semiconductors",
+            "type": "Sector"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Gross Margin",
+            "type": "Metric"
+        },
+        {
+            "name": "CAGR",
+            "type": "Metric"
+        },
+        {
+            "name": "Charlie Chan",
+            "type": "Person"
+        },
+        {
+            "name": "Apple",
+            "type": "Company"
+        },
+        {
+            "name": "Capital Expenditure",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "TSMC",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight (Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "TSMC remains Top Pick; earnings estimates raised to reflect Gross Margin upside",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "TSMC",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "NT$ 2,088.00",
+                "numeric_value": 2088.0,
+                "unit": "TWD",
+                "logic": "Price target raised from NT$1,988 to reflect EPS revisions and attractive valuation",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "EPS",
+            "type": "EARNINGS_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "NT$ 92.88",
+                "numeric_value": 92.88,
+                "unit": "TWD",
+                "logic": "Estimate raised by 8% for 2026",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "EPS",
+            "type": "EARNINGS_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "NT$ 112.46",
+                "numeric_value": 112.46,
+                "unit": "TWD",
+                "logic": "Estimate raised by 7% for 2027",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "AI Semiconductors",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2024-2029",
+                "value": "55%-59% CAGR",
+                "numeric_value": 0.57,
+                "unit": "percentage",
+                "logic": "Raised AI semi CAGR assumption from prior 45% based on strong demand visibility",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "TSMC",
+            "type": "PRODUCTIVITY_IMPACT",
+            "properties": {
+                "year": "Long-term",
+                "value": "1-2% improvement",
+                "numeric_value": 0.015,
+                "unit": "percentage",
+                "logic": "AI adoption estimated to drive US$1bn-2bn additional annual profits through productivity gains",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Global CSPs",
+            "target": "AI Semiconductors",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Chip bottleneck",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Chip supply is identified as the major bottleneck for AI developers rather than power supply",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "Capital Expenditure",
+            "type": "STRATEGIC_PLAN",
+            "properties": {
+                "year": "2026",
+                "value": "Stronger capex",
+                "numeric_value": null,
+                "unit": "USD",
+                "logic": "Increased investment planned to narrow the chip shortage for AI despite clean room space constraints",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        }
+    ]
+}

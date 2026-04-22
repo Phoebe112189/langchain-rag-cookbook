@@ -1,0 +1,179 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "Application SaaS",
+            "type": "Sector"
+        },
+        {
+            "name": "HUBS (HubSpot)",
+            "type": "Company"
+        },
+        {
+            "name": "KVYO (Klaviyo)",
+            "type": "Company"
+        },
+        {
+            "name": "BL (BlackLine)",
+            "type": "Company"
+        },
+        {
+            "name": "DSGX (Descartes Systems)",
+            "type": "Company"
+        },
+        {
+            "name": "WIX",
+            "type": "Company"
+        },
+        {
+            "name": "AMPL (Amplitude)",
+            "type": "Company"
+        },
+        {
+            "name": "NAVN (Navan)",
+            "type": "Company"
+        },
+        {
+            "name": "Revenue Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Valuation Discount",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Risks",
+            "type": "Macro"
+        },
+        {
+            "name": "CIO Survey",
+            "type": "Macro"
+        },
+        {
+            "name": "AI Success Framework",
+            "type": "Macro"
+        },
+        {
+            "name": "Elizabeth Porter",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "Application SaaS",
+            "type": "INDUSTRY_VIEW",
+            "properties": {
+                "year": "2026",
+                "value": "Attractive",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "2026 offers scope for improving sentiment as AI risks prove less material than expected.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Application SaaS",
+            "target": "Valuation Discount",
+            "type": "PERFORMANCE_RECORD",
+            "properties": {
+                "year": "2025",
+                "value": "~37%",
+                "numeric_value": 0.37,
+                "unit": "percentage",
+                "logic": "Valuation discount relative to broader software nearly doubled in 2025 due to AI fears.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "BL (BlackLine)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "New Top Pick",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Favored as a back-office application software leader with idiosyncratic growth acceleration.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "AMPL (Amplitude)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Upgrade to Overweight (OW)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Upgraded from Equal-weight (EW) based on positioning within the front-office application software group.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "DSGX (Descartes Systems)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Upgrade to Overweight (OW)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Upgraded to OW as part of the favored back-office application software selection.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "CIO Survey",
+            "target": "AI Risks",
+            "type": "EVIDENCE_COLLECTION",
+            "properties": {
+                "year": "2026",
+                "value": "Less adverse",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Survey results support the view that AI risks are less severe than feared, which can improve sentiment.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Success Framework",
+            "target": "HUBS (HubSpot)",
+            "type": "STRATEGIC_ALIGNMENT",
+            "properties": {
+                "year": "2026",
+                "value": "Well-positioned",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Favored as a well-positioned vendor within the Morgan Stanley 'AI Success Framework'.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Revenue Growth",
+            "target": "Application SaaS",
+            "type": "PERFORMANCE_DRAG",
+            "properties": {
+                "year": "2025",
+                "value": "Muted",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Muted revenue growth and limited upward estimate revisions undermined performance in 2025.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,261 @@
+# 删除报告：使用大型语言模型进行引导文本生成.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/使用大型语言模型进行引导文本生成.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__doc__16fc55dd.md
+
+## 统计
+- 原始行数: 355
+- 正则后行数: 335
+- 最终行数: 335
+- 正则删除行数(估算): 124
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 124
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLfa5ibDFBibg2iaKP1Px2xfjSTU8hbJIDupu24uLyWRXqk4aXw276hkD2EwArClFNPl3MNOsohOicnLQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLfa5ibDFBibg2iaKP1Px2xfjSia9rSwBdYbPejwN6WcmE1MAiaqM27AImLYID0tu1ziaB6FAJNibOxjNGOg/640?wx_fmt=png&from=appmsg)
+- from pydantic import BaseModel, Field  
+- from langchain.output\_parsers import PydanticOutputParser   
+- \# Define your data structure  
+- class Joke(BaseModel):  
+-     setup: str = Field(description="question to set up a joke")  
+-     punchline: str = Field(description="answer to resolve the joke")  
+- \# Set up a parser  
+- parser = PydanticOutputParser(pydantic\_object=Joke)  
+- The output should be formatted as a JSON instance that conforms to the JSON schema below.  
+- As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": \["foo"\]}  
+- the object {"foo": \["bar", "baz"\]} is a well-formatted instance of the schema. The object {"properties": {"foo": \["bar", "baz"\]}} is not well-formatted.  
+- Here is the output schema:  
+- prompt\_template = f"""  
+- Answer the user query.  
+- {query}  
+- Output format:  
+- {format\_instructions}\\n  
+- """  
+- \# And a query intended to prompt a language model to populate the data structure.  
+- prompt = prompt\_template.format({  
+-    query="Tell me a joke.",  
+-    format\_instructions=parser.get\_format\_instructions()  
+-    })  
+- from langchain.llms import OpenAI  
+- model = OpenAI(model\_name='text-davinci-003', temperature=0.0)  
+- {  
+- "setup":"Why did the chicken cross the road?",  
+- "punchline":"To get to the other side!"  
+- Joke(setup='Why did the chicken cross the road?',   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLfa5ibDFBibg2iaKP1Px2xfjS8Jg4DraBLfUx7Qn8NgIxYA94gwbn31VrSng9fics8bEglGG0XXQa0bw/640?wx_fmt=png&from=appmsg)
+- from jsonformer import Jsonformer  
+- from transformers import AutoModelForCausalLM, AutoTokenizer  
+- model = AutoModelForCausalLM.from\_pretrained("databricks/dolly-v2-3b")  
+- tokenizer = AutoTokenizer.from\_pretrained("databricks/dolly-v2-3b")  
+- json\_schema = {  
+-     "type": "object",  
+-     "properties": {  
+-         "name": {"type": "string"},  
+-         "age": {"type": "number"},  
+-         "is\_student": {"type": "boolean"},  
+-         "courses": {  
+-             "type": "array",  
+-             "items": {"type": "string"}  
+-         }  
+-     }  
+- }  
+- prompt = "Generate a person's information based on the following schema:"  
+- jsonformer = Jsonformer(model, tokenizer, json\_schema, prompt)  
+- from typing importList  
+- from enum import Enum  
+- from pydantic import BaseModel, constr  
+- import outlines.models as models  
+- import outlines.text.generate as generate  
+- classWeapon(str, Enum):  
+-     sword = "sword"  
+-     axe = "axe"  
+-     mace = "mace"  
+-     spear = "spear"  
+-     bow = "bow"  
+-     crossbow = "crossbow"  
+- classArmor(str, Enum):  
+-     leather = "leather"  
+-     chainmail = "chainmail"  
+-     plate = "plate"  
+- classCharacter(BaseModel):  
+-     name: constr(max\_length=10)  
+-     age: int  
+-     armor: Armor  
+-     weapon: Weapon  
+-     strength: int  
+- model = models.transformers("gpt2-medium")  
+- #specific method to generate json  
+- sequence = generate.json(model, Character)("Give me a character description")  
+- {  
+-    "name": "ranbelt",  
+-    "age": 26,  
+-    "armor": "chainmail",  
+-    "weapon": "bow",  
+-    "strength": 5  
+- Character(name=' City of W',   
+- age=50,   
+- armor=<Armor.chainmail: 'chainmail'>,   
+- weapon=<Weapon.mace: 'mace'>,   
+- \# load a model locally. GPT-style model will do  
+- guidance.llm = guidance.llms.Transformers("databricks/dolly-v2-7b", device=0)  
+- \# we can pre-define valid option sets  
+- valid\_weapons = \["sword", "axe", "mace", "spear", "bow", "crossbow"\]  
+- \# define the prompt  
+- program = guidance("""The following is a character profile for an RPG game in JSON format.  
+- \`\`\`json  
+- {  
+-     "description": "{{description}}",  
+-     "name": "{{gen 'name'}}",  
+-     "age": {{gen 'age' pattern='\[0-9\]+' stop=','}},  
+-     "armor": "{{#select 'armor'}}leather{{or}}chainmail{{or}}plate{{/select}}",  
+-     "weapon": "{{select 'weapon' options=valid\_weapons}}",  
+-     "class": "{{gen 'class'}}",  
+-     "mantra": "{{gen 'mantra'}}",  
+-     "strength": {{gen 'strength' pattern='\[0-9\]+' stop=','}},  
+-     "items": \[{{#geneach 'items' num\_iterations=3}}  
+-         "{{gen 'this'}}",{{/geneach}}  
+-     \]  
+- }\`\`\`""")  
+- \# execute the prompt  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLfa5ibDFBibg2iaKP1Px2xfjSv7IWiaqkaBibmbdicLTtnHDSSRq7QccpFqJRPWAMDWs4VhsGicCSSrKX4w/640?wx_fmt=png&from=appmsg)
+- out.variables()  
+- {  
+-     "description": "A quick and nimble fighter.",  
+-     "name": "Ranger",  
+-     "age": 20,  
+-     "armor": "plate",  
+-     "weapon": "sword",  
+-     "class": "fighter",  
+-     "mantra": "I am the ranger.",  
+-     "strength": 10,  
+-     "items": \[  
+- ...(其余 4 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLfa5ibDFBibg2iaKP1Px2xfjSTU8hbJIDupu24uLyWRXqk4aXw276hkD2EwArClFNPl3MNOsohOicnLQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLfa5ibDFBibg2iaKP1Px2xfjSia9rSwBdYbPejwN6WcmE1MAiaqM27AImLYID0tu1ziaB6FAJNibOxjNGOg/640?wx_fmt=png&from=appmsg)
+- from pydantic import BaseModel, Field  
+- from langchain.output\_parsers import PydanticOutputParser   
+- \# Define your data structure  
+- class Joke(BaseModel):  
+-     setup: str = Field(description="question to set up a joke")  
+-     punchline: str = Field(description="answer to resolve the joke")  
+- \# Set up a parser  
+- parser = PydanticOutputParser(pydantic\_object=Joke)  
+- The output should be formatted as a JSON instance that conforms to the JSON schema below.  
+- As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": \["foo"\]}  
+- the object {"foo": \["bar", "baz"\]} is a well-formatted instance of the schema. The object {"properties": {"foo": \["bar", "baz"\]}} is not well-formatted.  
+- Here is the output schema:  
+- prompt\_template = f"""  
+- Answer the user query.  
+- {query}  
+- Output format:  
+- {format\_instructions}\\n  
+- """  
+- \# And a query intended to prompt a language model to populate the data structure.  
+- prompt = prompt\_template.format({  
+-    query="Tell me a joke.",  
+-    format\_instructions=parser.get\_format\_instructions()  
+-    })  
+- from langchain.llms import OpenAI  
+- model = OpenAI(model\_name='text-davinci-003', temperature=0.0)  
+- {  
+- "setup":"Why did the chicken cross the road?",  
+- "punchline":"To get to the other side!"  
+- Joke(setup='Why did the chicken cross the road?',   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLfa5ibDFBibg2iaKP1Px2xfjS8Jg4DraBLfUx7Qn8NgIxYA94gwbn31VrSng9fics8bEglGG0XXQa0bw/640?wx_fmt=png&from=appmsg)
+- from jsonformer import Jsonformer  
+- from transformers import AutoModelForCausalLM, AutoTokenizer  
+- model = AutoModelForCausalLM.from\_pretrained("databricks/dolly-v2-3b")  
+- tokenizer = AutoTokenizer.from\_pretrained("databricks/dolly-v2-3b")  
+- json\_schema = {  
+-     "type": "object",  
+-     "properties": {  
+-         "name": {"type": "string"},  
+-         "age": {"type": "number"},  
+-         "is\_student": {"type": "boolean"},  
+-         "courses": {  
+-             "type": "array",  
+-             "items": {"type": "string"}  
+-         }  
+-     }  
+- }  
+- prompt = "Generate a person's information based on the following schema:"  
+- jsonformer = Jsonformer(model, tokenizer, json\_schema, prompt)  
+- from typing importList  
+- from enum import Enum  
+- from pydantic import BaseModel, constr  
+- import outlines.models as models  
+- import outlines.text.generate as generate  
+- classWeapon(str, Enum):  
+-     sword = "sword"  
+-     axe = "axe"  
+-     mace = "mace"  
+-     spear = "spear"  
+-     bow = "bow"  
+-     crossbow = "crossbow"  
+- classArmor(str, Enum):  
+-     leather = "leather"  
+-     chainmail = "chainmail"  
+-     plate = "plate"  
+- classCharacter(BaseModel):  
+-     name: constr(max\_length=10)  
+-     age: int  
+-     armor: Armor  
+-     weapon: Weapon  
+-     strength: int  
+- model = models.transformers("gpt2-medium")  
+- #specific method to generate json  
+- sequence = generate.json(model, Character)("Give me a character description")  
+- {  
+-    "name": "ranbelt",  
+-    "age": 26,  
+-    "armor": "chainmail",  
+-    "weapon": "bow",  
+-    "strength": 5  
+- Character(name=' City of W',   
+- age=50,   
+- armor=<Armor.chainmail: 'chainmail'>,   
+- weapon=<Weapon.mace: 'mace'>,   
+- \# load a model locally. GPT-style model will do  
+- guidance.llm = guidance.llms.Transformers("databricks/dolly-v2-7b", device=0)  
+- \# we can pre-define valid option sets  
+- valid\_weapons = \["sword", "axe", "mace", "spear", "bow", "crossbow"\]  
+- \# define the prompt  
+- program = guidance("""The following is a character profile for an RPG game in JSON format.  
+- \`\`\`json  
+- {  
+-     "description": "{{description}}",  
+-     "name": "{{gen 'name'}}",  
+-     "age": {{gen 'age' pattern='\[0-9\]+' stop=','}},  
+-     "armor": "{{#select 'armor'}}leather{{or}}chainmail{{or}}plate{{/select}}",  
+-     "weapon": "{{select 'weapon' options=valid\_weapons}}",  
+-     "class": "{{gen 'class'}}",  
+-     "mantra": "{{gen 'mantra'}}",  
+-     "strength": {{gen 'strength' pattern='\[0-9\]+' stop=','}},  
+-     "items": \[{{#geneach 'items' num\_iterations=3}}  
+-         "{{gen 'this'}}",{{/geneach}}  
+-     \]  
+- }\`\`\`""")  
+- \# execute the prompt  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLfa5ibDFBibg2iaKP1Px2xfjSv7IWiaqkaBibmbdicLTtnHDSSRq7QccpFqJRPWAMDWs4VhsGicCSSrKX4w/640?wx_fmt=png&from=appmsg)
+- out.variables()  
+- {  
+-     "description": "A quick and nimble fighter.",  
+-     "name": "Ranger",  
+-     "age": 20,  
+-     "armor": "plate",  
+-     "weapon": "sword",  
+-     "class": "fighter",  
+-     "mantra": "I am the ranger.",  
+-     "strength": 10,  
+-     "items": \[  
+- ...(其余 4 行省略)

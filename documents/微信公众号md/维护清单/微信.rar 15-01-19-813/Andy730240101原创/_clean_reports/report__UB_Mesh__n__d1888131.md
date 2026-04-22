@@ -1,0 +1,105 @@
+# 删除报告：UB_Mesh_一种分层局部化的n维全互连数据中心网络架构.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/UB_Mesh_一种分层局部化的n维全互连数据中心网络架构.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__UB_Mesh__n__d1888131.md
+
+## 统计
+- 原始行数: 474
+- 正则后行数: 426
+- 最终行数: 426
+- 正则删除行数(估算): 43
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 43
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qKxQf4vFTMoeb0FYzTpPtJae3YIQib2x7mbpQODzKG79SyTKVGr5JKkA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   作者：Heng Liao, Bingyang Liu, Xianping Chen, Zhigang Guo, Chuanning Cheng, Jianbing Wang, Xiangyu Chen, Peng Dong, Rui Meng, Wenjie Liu, Zhe Zhou, Ziyang Zhang, Yuhang Gai, Cunle Qian, Yi Xiong, Zhongwu Cheng, Jing Xia, Yuli Ma, Xi Chen, Wenhua Du, Shizhong Xiao, Chungang Li, Yong Qin, Liudong Xiong, Zhou Yu, Lv Chen, Lei Chen, Buyun Wang, Pei Wu, Junen Gao, Xiaochu Li, Jian He, Shizhuan Yan, Bill McColl
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qlp3kn02ZMxSSjBZ7G7K1f4TicnhibhvGqhS0bnJBr66ibAtKeibBacgj6A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qia5H9XzPNu53y2AR4zF0Of74z15iapkqnlJKdPcHL0CsnicX5FyTH505A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qlZddghwribrAzfjWsn66Cavf0DEvUbtQJpXntuGfjzVORr5CMuRSarw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qspbeooASablxpt19FibticTGo7RM2bOYGX2ibqIoA8WsRibGbRibpJzuT7Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q9RLhHn6dFk4aibD37gwNciah7VKOEroiacZdGricLpgwHZoZfOibHM86dBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qZP6O6WKQPG3ulSRPoeiaJPgOYGfOlQEnc3JFM2PJuCS1u2nHbQFOZGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qPGjBdaN1dABuN6M4n2UNibpcb4YCOfK9umfKbXiaDibwoqtsTcKRGOfNg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qciaHlaaqNR6MWbD6OKDMHKJyibywYWFIFnsRGhzwUkiaibApdWUklznicgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qyzOQaicSeM2vEZlMqywpyAhnA9GRSsSqCsYRlM2hHxqQVFoSj3zEtlQ/640?wx_fmt=png&from=appmsg)
+- 连接这些异构硬件模块需要特定的互连技术。如图6-(a)所示，传统的基于GPU的LLM系统通常采用多种互连方式，而UB-Mesh通过统一总线（UB）技术实现所有组件的互连，其优势包括：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qYCK4aV9xyia5rDiaJKBtY7A1Tib9m0nt1jEFtcHDxWia5xl6rhibXMLlIZg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qoqsHg5IFgnJRozxonYzqnTYFOKcMPaDLJMIHibjt2xFNpgg4icUBwRgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q4wq0fq95OCfZ6M8DXk10PKicM1OsdibVWgKYvTsZr96z9ySiaU88Pjg9g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qaXPgc2MxHToO3xVFXgkN0kRcDd3Bz2G6xgeeUK8w81OfQvzoJFLQfw/640?wx_fmt=png&from=appmsg)
+- 在UB-Mesh-SuperPod中，4D全互连与Clos混合拓扑迫切需要高效的混合路由支持：除了通过LRS和HRS进行的基于交换机的路由外，NPU本身通过UB控制器也具备路由能力。UB-Mesh中大量路由器和层次化拓扑为路由系统引入了新的复杂性。我们认为，路由系统必须满足以下五个关键要求：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qqgaRh3U6wGibWEeaNfG2ltos1AbicWu1TohEyRjQE9XrEXOYAhABY9HA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1ql0c8kDuIGibhxDVrKAPeKibA1xfOibx79smMkEeicm1PqHzqPjIDdPfDsQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q9YrusdnB11l2KsichM9Srm1TO9yHNE1A1uElpI4LlG6PsTR0TlzNmvQ/640?wx_fmt=png&from=appmsg)
+- 为减少每个NPU的UB IO控制器中的路由表查询和转发开销，APR路由系统利用UB-Mesh拓扑的结构，采用结构化寻址和线性表查询机制。具体而言，地址空间根据网络元素的物理位置（如Pod、机架和板）划分为多个段。由于同一段内的NPU共享相同前缀，仅需存储短段地址，NPU可通过相对于段地址的线性偏移进行寻址。此设计显著减少表空间，加速路由表生成和分发，提升收敛速度，并支持快速响应状态变化，例如故障恢复操作。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qPPIFzDJ85Xqyu6dITDB6wZI00WroLiaL3wVJAicuZGNBYOTgzh6vQjOw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qsyGltibpBtBpDxMdpgJicGYwJBrQEeziaj71tzHbkia5xiajc8XEDHGyRzA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qphCbNO1ay11rkbq5via0zNF4P6uxhfeKPIrmZr5CHtoAjxV2ZY9qzOA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qIUvLdsVpsibQryVzuj78d0ibuHYuAcMibQltKT5MY0W5ghquShJOqnvOQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qmYkmtjwEW4DRevic5EtuKoJBicx2XnkaiaXaU23vNh6VFicPNdImnVwPBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q9MNo7FOAh6Q0PPZuQzzDiaDQuC3dWEIMq7tcb2dvl5CdV2fcb2nYT2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qxWYLK8ubHCmEqcyic9aWiaDEyjxwLmYhp4S01zcOibtdwVmyToIcyCiaDw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q5H4vX69LfEtyUDHLRVqGia9PhUPJJSqkV3w5yztyKPNjhqVwKL8kiaMw/640?wx_fmt=png&from=appmsg)
+- (a) 2D-FM：16个机架在水平和垂直方向直接互连，形成2D全互连直接连接。所有机架连接到HRS交换机，支持跨Pod互连。在UB-Mesh-Pod中，可支持三种路由策略：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qEyriatxEeWtib7iaT6ia0cUf8QX8UoAYlKSjHzm8AN1lJ5hVicjlPtvR93g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qTQE6GFxk5Nu6Lvhmmrb6JY1oBBgUqJ3pFQThrcxePyNAINL4nyzwdA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qIQoRR39PQ7l4Nianz1cRVyF4ia3pgybFAvXxeoOaSHyrCtBdJqnagtGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qibV6TOfNSfvpia5TRa06Y9MV9WuBDYqJPuG2Z87Ezu70qyPqrV8McyHw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qFYIBw4MHzn7kPSgdkl1h9Wzc3W4TNCI6KLVPhCW7XvAZvHBoDTo42g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qQvicbdMlO8zZJfFCcZapWwvRTamstR4HhSKnQ7VXiahAc1yQbmDzxEeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qiaYEhbUtFzvNYqqIeY76q7bSzU8NrCDg4FM0oIbF25HYqBsiaT4xClLQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q0jAKdT2OzKOEM8zqTR1ymtzQopicbGNaiaMHVhBOhbwGZWKUqpmEuSiaw/640?wx_fmt=png&from=appmsg)
+- 然后，我们计算两种架构的MTBF![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q4EmSJUKCJQtQTj8ZzicKOW981y8NfmRjpia5Nqnx3iaP13GsK4FKv9ELA/640?wx_fmt=png&from=appmsg)：基线Clos在8000个NPU集群中为13.8小时，而UB-Mesh达到98.5小时，提升了7.14倍。最终，根据公式(3)（我们根据现有统计数据假设MTTR为75分钟），UB-Mesh的可用性为98.8%，显著优于Clos的91.6%（提升7.2%）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qKxQf4vFTMoeb0FYzTpPtJae3YIQib2x7mbpQODzKG79SyTKVGr5JKkA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   作者：Heng Liao, Bingyang Liu, Xianping Chen, Zhigang Guo, Chuanning Cheng, Jianbing Wang, Xiangyu Chen, Peng Dong, Rui Meng, Wenjie Liu, Zhe Zhou, Ziyang Zhang, Yuhang Gai, Cunle Qian, Yi Xiong, Zhongwu Cheng, Jing Xia, Yuli Ma, Xi Chen, Wenhua Du, Shizhong Xiao, Chungang Li, Yong Qin, Liudong Xiong, Zhou Yu, Lv Chen, Lei Chen, Buyun Wang, Pei Wu, Junen Gao, Xiaochu Li, Jian He, Shizhuan Yan, Bill McColl
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qlp3kn02ZMxSSjBZ7G7K1f4TicnhibhvGqhS0bnJBr66ibAtKeibBacgj6A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qia5H9XzPNu53y2AR4zF0Of74z15iapkqnlJKdPcHL0CsnicX5FyTH505A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qlZddghwribrAzfjWsn66Cavf0DEvUbtQJpXntuGfjzVORr5CMuRSarw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qspbeooASablxpt19FibticTGo7RM2bOYGX2ibqIoA8WsRibGbRibpJzuT7Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q9RLhHn6dFk4aibD37gwNciah7VKOEroiacZdGricLpgwHZoZfOibHM86dBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qZP6O6WKQPG3ulSRPoeiaJPgOYGfOlQEnc3JFM2PJuCS1u2nHbQFOZGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qPGjBdaN1dABuN6M4n2UNibpcb4YCOfK9umfKbXiaDibwoqtsTcKRGOfNg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qciaHlaaqNR6MWbD6OKDMHKJyibywYWFIFnsRGhzwUkiaibApdWUklznicgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qyzOQaicSeM2vEZlMqywpyAhnA9GRSsSqCsYRlM2hHxqQVFoSj3zEtlQ/640?wx_fmt=png&from=appmsg)
+- 连接这些异构硬件模块需要特定的互连技术。如图6-(a)所示，传统的基于GPU的LLM系统通常采用多种互连方式，而UB-Mesh通过统一总线（UB）技术实现所有组件的互连，其优势包括：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qYCK4aV9xyia5rDiaJKBtY7A1Tib9m0nt1jEFtcHDxWia5xl6rhibXMLlIZg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qoqsHg5IFgnJRozxonYzqnTYFOKcMPaDLJMIHibjt2xFNpgg4icUBwRgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q4wq0fq95OCfZ6M8DXk10PKicM1OsdibVWgKYvTsZr96z9ySiaU88Pjg9g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qaXPgc2MxHToO3xVFXgkN0kRcDd3Bz2G6xgeeUK8w81OfQvzoJFLQfw/640?wx_fmt=png&from=appmsg)
+- 在UB-Mesh-SuperPod中，4D全互连与Clos混合拓扑迫切需要高效的混合路由支持：除了通过LRS和HRS进行的基于交换机的路由外，NPU本身通过UB控制器也具备路由能力。UB-Mesh中大量路由器和层次化拓扑为路由系统引入了新的复杂性。我们认为，路由系统必须满足以下五个关键要求：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qqgaRh3U6wGibWEeaNfG2ltos1AbicWu1TohEyRjQE9XrEXOYAhABY9HA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1ql0c8kDuIGibhxDVrKAPeKibA1xfOibx79smMkEeicm1PqHzqPjIDdPfDsQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q9YrusdnB11l2KsichM9Srm1TO9yHNE1A1uElpI4LlG6PsTR0TlzNmvQ/640?wx_fmt=png&from=appmsg)
+- 为减少每个NPU的UB IO控制器中的路由表查询和转发开销，APR路由系统利用UB-Mesh拓扑的结构，采用结构化寻址和线性表查询机制。具体而言，地址空间根据网络元素的物理位置（如Pod、机架和板）划分为多个段。由于同一段内的NPU共享相同前缀，仅需存储短段地址，NPU可通过相对于段地址的线性偏移进行寻址。此设计显著减少表空间，加速路由表生成和分发，提升收敛速度，并支持快速响应状态变化，例如故障恢复操作。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qPPIFzDJ85Xqyu6dITDB6wZI00WroLiaL3wVJAicuZGNBYOTgzh6vQjOw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qsyGltibpBtBpDxMdpgJicGYwJBrQEeziaj71tzHbkia5xiajc8XEDHGyRzA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qphCbNO1ay11rkbq5via0zNF4P6uxhfeKPIrmZr5CHtoAjxV2ZY9qzOA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qIUvLdsVpsibQryVzuj78d0ibuHYuAcMibQltKT5MY0W5ghquShJOqnvOQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qmYkmtjwEW4DRevic5EtuKoJBicx2XnkaiaXaU23vNh6VFicPNdImnVwPBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q9MNo7FOAh6Q0PPZuQzzDiaDQuC3dWEIMq7tcb2dvl5CdV2fcb2nYT2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qxWYLK8ubHCmEqcyic9aWiaDEyjxwLmYhp4S01zcOibtdwVmyToIcyCiaDw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q5H4vX69LfEtyUDHLRVqGia9PhUPJJSqkV3w5yztyKPNjhqVwKL8kiaMw/640?wx_fmt=png&from=appmsg)
+- (a) 2D-FM：16个机架在水平和垂直方向直接互连，形成2D全互连直接连接。所有机架连接到HRS交换机，支持跨Pod互连。在UB-Mesh-Pod中，可支持三种路由策略：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qEyriatxEeWtib7iaT6ia0cUf8QX8UoAYlKSjHzm8AN1lJ5hVicjlPtvR93g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qTQE6GFxk5Nu6Lvhmmrb6JY1oBBgUqJ3pFQThrcxePyNAINL4nyzwdA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qIQoRR39PQ7l4Nianz1cRVyF4ia3pgybFAvXxeoOaSHyrCtBdJqnagtGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qibV6TOfNSfvpia5TRa06Y9MV9WuBDYqJPuG2Z87Ezu70qyPqrV8McyHw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qFYIBw4MHzn7kPSgdkl1h9Wzc3W4TNCI6KLVPhCW7XvAZvHBoDTo42g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qQvicbdMlO8zZJfFCcZapWwvRTamstR4HhSKnQ7VXiahAc1yQbmDzxEeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1qiaYEhbUtFzvNYqqIeY76q7bSzU8NrCDg4FM0oIbF25HYqBsiaT4xClLQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q0jAKdT2OzKOEM8zqTR1ymtzQopicbGNaiaMHVhBOhbwGZWKUqpmEuSiaw/640?wx_fmt=png&from=appmsg)
+- 然后，我们计算两种架构的MTBF![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p92Lzo3n1jarpfg9Th7Dg1q4EmSJUKCJQtQTj8ZzicKOW981y8NfmRjpia5Nqnx3iaP13GsK4FKv9ELA/640?wx_fmt=png&from=appmsg)：基线Clos在8000个NPU集群中为13.8小时，而UB-Mesh达到98.5小时，提升了7.14倍。最终，根据公式(3)（我们根据现有统计数据假设MTTR为75分钟），UB-Mesh的可用性为98.8%，显著优于Clos的91.6%（提升7.2%）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

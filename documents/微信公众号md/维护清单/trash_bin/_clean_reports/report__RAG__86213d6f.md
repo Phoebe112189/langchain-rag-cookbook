@@ -1,0 +1,163 @@
+# 删除报告：为什么在构建非英语_RAG_系统时嵌入很重要___多语言嵌入.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/为什么在构建非英语_RAG_系统时嵌入很重要___多语言嵌入.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__RAG__86213d6f.md
+
+## 统计
+- 原始行数: 228
+- 正则后行数: 213
+- 最终行数: 213
+- 正则删除行数(估算): 72
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 72
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIcvMCtvMsrmCyE8J24L2ZSIzk3tKeRBQ6cBZDibboEfhS1kArg44PVicMW594tW5e6K1lTHbRKrhAw/0?wx_fmt=jpeg)
+- 洛雷·范·奥登霍夫 洛雷·范·奥登霍夫 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIcvMCtvMsrmCyE8J24L2ZSNBiaU1YZaU31DUujz5WDfaaE2quf8C5yUibDLM7kO1SI3icscKSDNVH7Q/640?wx_fmt=png&from=appmsg)
+- 1.  大量高质量训练数据  
+- 2.  模型优化偏差  
+- 3.  语言复杂性和多样性  
+- 4.  语义和文化对齐  
+- 5.  基准测试和评估偏差  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIcvMCtvMsrmCyE8J24L2ZSXRRVLXknLuE9EEP7yQq61hqElSia5akU2Nz05pyfHVDCWIt5HjD1Qiag/640?wx_fmt=png&from=appmsg)
+- import os  
+- from langchain\_community.document\_loaders import DirectoryLoader  
+- from langchain.text\_splitter import RecursiveCharacterTextSplitter  
+- from langchain.vectorstores import FAISS  
+- from langchain\_aws import BedrockEmbeddings  
+- import boto3  
+- \# Step 1: Load documents  
+- loader = DirectoryLoader('data', glob="\*\*/\*.pdf")  \# Adjust 'data' to your document directory  
+- documents = loader.load()  
+- print(f"You have {len(documents)} documents")  
+- print(f"Document 1 contains {len(documents\[0\].page\_content)} characters")  
+- \# Step 2: Split documents into smaller chunks  
+- text\_splitter = RecursiveCharacterTextSplitter(chunk\_size=400, chunk\_overlap=50)  
+- chunks = text\_splitter.split\_documents(documents)  
+- print(f"You have {len(chunks)} chunks")  
+- print(f"The first chunk is {len(chunks\[0\].page\_content)} characters long")  
+- \# Step 3: Set up Bedrock embeddings  
+- bedrock\_client = boto3.client("bedrock-runtime", region\_name='us-east-1')  
+- bedrock\_embeddings = BedrockEmbeddings(model\_id="cohere.embed-multilingual-v3", client=bedrock\_client)  
+- \# Step 4: Build the FAISS vectorstore  
+- vectorstore = FAISS.from\_documents(chunks, bedrock\_embeddings)  
+- \# Save the vectorstore locally for reuse  
+- 1.  文档加载：  
+- 2.  文本分割：  
+- 3.  嵌入模型：  
+- 4.  本地向量存储：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIcvMCtvMsrmCyE8J24L2ZSI3HBJV026SNO5cZcYtN4ibtXn2brqfpwnh7QcaZz2B0p1fpRJMD3oew/640?wx_fmt=png&from=appmsg)
+- from langchain.prompts import ChatPromptTemplate  
+- from langchain\_aws import ChatBedrock  
+- from langchain\_core.runnables import RunnablePassthrough  
+- from langchain\_core.output\_parsers import StrOutputParser  
+- instructions = """Je bent een brandweer expert. Beantwoord de vraag, maak gebruik van de context"""  
+- human = """  
+- Dit is de context: {context}  
+- Dit is de vraag: {question}  
+- """  
+- prompt = ChatPromptTemplate(  
+-     messages=\[  
+-         SystemMessagePromptTemplate.from\_template(instructions),  
+-         HumanMessagePromptTemplate.from\_template(human), #User query will go here  
+-     \],  
+-     input\_variables=\['context','question'\], \# context provided by retriever and question by the user  
+- )  
+- model = ChatOpenAI(  
+-     model="gpt-4",  \# or "gpt-3.5-turbo" based on your needs  
+-     temperature=0,  
+-     max\_tokens=512  
+- )  
+- \# Function to merge text chunks  
+- def format\_docs(docs):  
+-     return "\\n\\n".join(doc.page\_content for doc in docs)  
+- \# RAG chain  
+- rag\_chain = (  
+-         {"context": vectorstore.as\_retriever(k=10) | format\_docs, "question": RunnablePassthrough()}  
+-         | prompt  
+-         | model  
+-         | StrOutputParser()  
+- )  
+- 回应：  
+- 分析：  
+- 回应：  
+- 分析：  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIcvMCtvMsrmCyE8J24L2ZSIzk3tKeRBQ6cBZDibboEfhS1kArg44PVicMW594tW5e6K1lTHbRKrhAw/0?wx_fmt=jpeg)
+- 洛雷·范·奥登霍夫 洛雷·范·奥登霍夫 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIcvMCtvMsrmCyE8J24L2ZSNBiaU1YZaU31DUujz5WDfaaE2quf8C5yUibDLM7kO1SI3icscKSDNVH7Q/640?wx_fmt=png&from=appmsg)
+- 1.  大量高质量训练数据  
+- 2.  模型优化偏差  
+- 3.  语言复杂性和多样性  
+- 4.  语义和文化对齐  
+- 5.  基准测试和评估偏差  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIcvMCtvMsrmCyE8J24L2ZSXRRVLXknLuE9EEP7yQq61hqElSia5akU2Nz05pyfHVDCWIt5HjD1Qiag/640?wx_fmt=png&from=appmsg)
+- import os  
+- from langchain\_community.document\_loaders import DirectoryLoader  
+- from langchain.text\_splitter import RecursiveCharacterTextSplitter  
+- from langchain.vectorstores import FAISS  
+- from langchain\_aws import BedrockEmbeddings  
+- import boto3  
+- \# Step 1: Load documents  
+- loader = DirectoryLoader('data', glob="\*\*/\*.pdf")  \# Adjust 'data' to your document directory  
+- documents = loader.load()  
+- print(f"You have {len(documents)} documents")  
+- print(f"Document 1 contains {len(documents\[0\].page\_content)} characters")  
+- \# Step 2: Split documents into smaller chunks  
+- text\_splitter = RecursiveCharacterTextSplitter(chunk\_size=400, chunk\_overlap=50)  
+- chunks = text\_splitter.split\_documents(documents)  
+- print(f"You have {len(chunks)} chunks")  
+- print(f"The first chunk is {len(chunks\[0\].page\_content)} characters long")  
+- \# Step 3: Set up Bedrock embeddings  
+- bedrock\_client = boto3.client("bedrock-runtime", region\_name='us-east-1')  
+- bedrock\_embeddings = BedrockEmbeddings(model\_id="cohere.embed-multilingual-v3", client=bedrock\_client)  
+- \# Step 4: Build the FAISS vectorstore  
+- vectorstore = FAISS.from\_documents(chunks, bedrock\_embeddings)  
+- \# Save the vectorstore locally for reuse  
+- 1.  文档加载：  
+- 2.  文本分割：  
+- 3.  嵌入模型：  
+- 4.  本地向量存储：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIcvMCtvMsrmCyE8J24L2ZSI3HBJV026SNO5cZcYtN4ibtXn2brqfpwnh7QcaZz2B0p1fpRJMD3oew/640?wx_fmt=png&from=appmsg)
+- from langchain.prompts import ChatPromptTemplate  
+- from langchain\_aws import ChatBedrock  
+- from langchain\_core.runnables import RunnablePassthrough  
+- from langchain\_core.output\_parsers import StrOutputParser  
+- instructions = """Je bent een brandweer expert. Beantwoord de vraag, maak gebruik van de context"""  
+- human = """  
+- Dit is de context: {context}  
+- Dit is de vraag: {question}  
+- """  
+- prompt = ChatPromptTemplate(  
+-     messages=\[  
+-         SystemMessagePromptTemplate.from\_template(instructions),  
+-         HumanMessagePromptTemplate.from\_template(human), #User query will go here  
+-     \],  
+-     input\_variables=\['context','question'\], \# context provided by retriever and question by the user  
+- )  
+- model = ChatOpenAI(  
+-     model="gpt-4",  \# or "gpt-3.5-turbo" based on your needs  
+-     temperature=0,  
+-     max\_tokens=512  
+- )  
+- \# Function to merge text chunks  
+- def format\_docs(docs):  
+-     return "\\n\\n".join(doc.page\_content for doc in docs)  
+- \# RAG chain  
+- rag\_chain = (  
+-         {"context": vectorstore.as\_retriever(k=10) | format\_docs, "question": RunnablePassthrough()}  
+-         | prompt  
+-         | model  
+-         | StrOutputParser()  
+- )  
+- 回应：  
+- 分析：  
+- 回应：  
+- 分析：  

@@ -1,0 +1,264 @@
+{
+  "status": "ok",
+  "doc_id": "f923de3b61ad",
+  "content_hash": "f923de3b61ad0f681592392b57cdab57e8f0b1d21cb9752329fca3c9e32e9080",
+  "source_folder": "documents/研报/美国半导体及半导体设备：半导体资讯：SEMICON West 回顾、盈利预览US Semiconductors and Semi Equipment：SemiBytes： SEMICON West Recap， Earnings Previews",
+  "source_files": {
+    "md": "documents/研报/美国半导体及半导体设备：半导体资讯：SEMICON West 回顾、盈利预览US Semiconductors and Semi Equipment：SemiBytes： SEMICON West Recap， Earnings Previews/美国半导体及半导体设备：半导体资讯：SEMICON West 回顾、盈利预览US Semiconductors and Semi Equipment：SemiBytes： SEMICON West Recap， Earnings Previews.md",
+    "content_list": "documents/研报/美国半导体及半导体设备：半导体资讯：SEMICON West 回顾、盈利预览US Semiconductors and Semi Equipment：SemiBytes： SEMICON West Recap， Earnings Previews/美国半导体及半导体设备：半导体资讯：SEMICON West 回顾、盈利预览US Semiconductors and Semi Equipment：SemiBytes： SEMICON West Recap， Earnings Previews+内容列表.json",
+    "layout": "documents/研报/美国半导体及半导体设备：半导体资讯：SEMICON West 回顾、盈利预览US Semiconductors and Semi Equipment：SemiBytes： SEMICON West Recap， Earnings Previews/美国半导体及半导体设备：半导体资讯：SEMICON West 回顾、盈利预览US Semiconductors and Semi Equipment：SemiBytes： SEMICON West Recap， Earnings Previews+布局.json",
+    "model": "documents/研报/美国半导体及半导体设备：半导体资讯：SEMICON West 回顾、盈利预览US Semiconductors and Semi Equipment：SemiBytes： SEMICON West Recap， Earnings Previews/d58a1b16-dfb1-40f5-a3b0-353234ec53a7_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "US Semiconductors and Semi Equipment: SemiBytes: SEMICON West Recap, Earnings Previews (TXN, LRCX, INTC)",
+  "subtitle": "Takeaways from SEMICON West - memory orders are inflecting higher",
+  "language": "en",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771156222,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 33,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 159,
+      "header": 47,
+      "footer": 32,
+      "page_number": 25,
+      "table": 25,
+      "image": 24,
+      "aside_text": 7
+    },
+    "table_count": 25,
+    "image_count": 24,
+    "text_count": 159,
+    "list_count": 0
+  },
+  "tickers": [
+    "AAPL",
+    "ADI",
+    "ADP",
+    "AMP",
+    "AVGO",
+    "EQT",
+    "FDS",
+    "INTC",
+    "LH",
+    "LRCX",
+    "MAR",
+    "MCHP",
+    "NVDA",
+    "QCOM",
+    "TXN",
+    "WSM"
+  ],
+  "primary_ticker": "INTC",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "latency",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_observation_time"
+  ],
+  "quality_score": 0.75,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "ADP",
+      "INTC",
+      "LRCX",
+      "MCHP",
+      "NVDA",
+      "QCOM",
+      "TXN"
+    ],
+    "candidate_count": 9,
+    "relation_type_counts": {
+      "RATING_ACTION": 3,
+      "SUPPLIES": 1,
+      "MANUFACTURES": 1,
+      "FORECAST_METRIC": 3,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 3,
+      "SUPPLIES": 1,
+      "MANUFACTURES": 1,
+      "FORECAST_METRIC": 3,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 9,
+        "accepted_candidate_count": 9,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "INTC",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Company Disclosures | Intel Corp.\\(^{16,6,28,7}\\) INTC.O Neutral US$36.37 10 Oct 2025",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "LRCX",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Company Disclosures | LAM Research Corp\\(^{16,28,8}\\) LRCX.O Buy US$131.37 10 Oct 2025",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "TXN",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Company Disclosures | Texas Instruments Inc\\(^{16,28}\\) TXN.O Buy US$171.70 10 Oct 2025",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AAPL",
+        "target_eid_candidate": "LRCX",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "LRCX (reports 10/22 AMC): All signs point to a strong FQ1:26 (Sep) print and, despite having some impact from the recent BIS affiliates rule, we still see a slight upward bias to FQ2:26 (Dec) guidance as management's soft guide for December from last earnings ",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "INTC",
+        "target_eid_candidate": "NVDA",
+        "relation_type_candidate": "MANUFACTURES",
+        "mapped_enum_type": "MANUFACTURES",
+        "evidence": "INTC (reports 10/23 AMC): We see in-line results with modest upside bias to CQ4 guidance due mostly to recent improvements in the PC and server markets (and we think INTC took a rather conservative stance in guiding a below-seasonal 2H25). We note that recent ",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_mfg_directional_pair",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "LRCX",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Our price target of  $155 (up from$ 120) is derived by applying a ~24x multiple to an average CY26/27E non-GAAP EPS of $6.31 (up from $5.70). In doing so, we move to an S&P-implied multiple basis that better reflects the substantial re-rating of US equities in",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "LRCX",
+        "target_eid_candidate": "AAPL",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "LRCX (reports 10/22 AMC): All signs point to a strong FQ1:26 (Sep) print and, despite having some impact from the recent BIS affiliates rule, we still see a slight upward bias to FQ2:26 (Dec) guidance as management's soft guide for December from last earnings ",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "TXN",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "TXN (reports 10/21 AMC): We see revenue landing at \\(4.8B as TXN traditionally reports toward or at the high-end of the guidance range (Figure 8) - and we saw guidance quite conservative to begin with - while we expect CQ4 revenue to be guided down mid single ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "LRCX",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "LRCX (reports 10/22 AMC): All signs point to a strong FQ1:26 (Sep) print and, despite having some impact from the recent BIS affiliates rule, we still see a slight upward bias to FQ2:26 (Dec) guidance as management's soft guide for December from last earnings ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

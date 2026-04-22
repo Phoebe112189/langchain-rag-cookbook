@@ -1,0 +1,167 @@
+{
+    "company_focus": "Goldman Sachs & Co. LLC",
+    "entities": [
+        {
+            "name": "Goldman Sachs & Co. LLC",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "OpenAI",
+            "type": "Company"
+        },
+        {
+            "name": "Anthropic",
+            "type": "Company"
+        },
+        {
+            "name": "Azure",
+            "type": "Product"
+        },
+        {
+            "name": "Copilot",
+            "type": "Product"
+        },
+        {
+            "name": "Microsoft Foundry",
+            "type": "Product"
+        },
+        {
+            "name": "AI Compute",
+            "type": "Sector"
+        },
+        {
+            "name": "Agentic Workflow",
+            "type": "Macro"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Gabriela Borges",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Microsoft",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "High-quality long-term growth story in Tech; best positioned to benefit from compounding AI product cycles.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Microsoft",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$655",
+                "numeric_value": 655.0,
+                "unit": "USD",
+                "logic": "12-month price target representing 37% upside, raised from $630 prior.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "EPS",
+            "type": "EARNINGS_FORECAST",
+            "properties": {
+                "year": "FY30-E",
+                "value": ">$35",
+                "numeric_value": 35.0,
+                "unit": "USD",
+                "logic": "Upside scenario projects over $35 in EPS by FY2030, implying >20% EPS growth.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "AI Compute",
+            "type": "MARKET_LEADERSHIP",
+            "properties": {
+                "year": "2025-2026",
+                "value": "Leader",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Microsoft is seen as best positioned to benefit from leadership in AI compute and platform layers.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Agentic Workflow",
+            "target": "Azure",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Vertical Integration",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Effective agentic workflows span Infrastructure, Platform, and Applications (IPA), benefiting Microsoft's full-stack integration.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "OpenAI",
+            "type": "INVESTMENT",
+            "properties": {
+                "year": "2026",
+                "value": "Strategic Partner",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Internal investments in Microsoft AI are built on top of the strategic investment in OpenAI.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "Anthropic",
+            "type": "INVESTMENT",
+            "properties": {
+                "year": "2026",
+                "value": "Diversified Bets",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Microsoft invests in Anthropic alongside its own AI efforts to maximize its 'Sharpe ratio' of earnings power.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Microsoft Foundry",
+            "target": "AI Adoption",
+            "type": "ENABLING_LAYER",
+            "properties": {
+                "year": "2026",
+                "value": "Multi-LLM Support",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Foundry serves as the enabling layer for customers to work with multiple LLMs.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

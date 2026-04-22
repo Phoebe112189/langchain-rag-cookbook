@@ -1,0 +1,2652 @@
+{
+  "run_id": "20260406_161024",
+  "batch_id": 3,
+  "generated_at": "2026-04-06T16:35:47.340586",
+  "runtime_config": {
+    "collection_name": "research-kb",
+    "scnet_model": "MiniMax-M2.5",
+    "scnet_primary_attempts": 1,
+    "scnet_request_timeout_sec": 20.0,
+    "ragas_timeout_sec": 240,
+    "ragas_max_workers": 1,
+    "ragas_max_retries": 2,
+    "ragas_retry_base_delay_sec": 2.0
+  },
+  "detailed_results": [
+    {
+      "id": 15,
+      "question": "CRWD盘前为什么大跌？交易台和TMTB Wrap分别提供了什么信息？",
+      "question_en": "Why did CRWD drop heavily pre-market? What context did the trading desk and TMTB Wrap each provide?",
+      "semantic_intent": "compound",
+      "doc_type": "tmtb_wrap",
+      "source_doc": "TMTB 早盘综述 260327 + TMT 交易台 260325",
+      "context": "TMTB Morning Wrap: CRWD -6.5% pre-market (largest loser among TMT). TMT Trading Desk (March 25): RSA Security Software Conference upcoming with CRWD keynote. Software pockets weak: MDB, INTU, NOW, WDAY. Security sector broadly under pressure alongside PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+      "ticker": "CRWD",
+      "tests_phase_a": [
+        "A-1_fallback_hard_template",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "CRWD 盘前跌 -6.5%，是 TMT 板块最大跌幅。背景是安全软件板块整体承压（PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%）。交易台前两天提到 RSA 安全软件大会即将举行且 CRWD 有主题演讲，但软件板块多个子领域（MDB, INTU, NOW, WDAY）普遍疲软。",
+      "ground_truth_en": "CRWD was down 6.5% pre-market, the largest decline in TMT. The backdrop was broad pressure across security software, with PANW down 5.0%, ZS down 4.1%, OKTA down 4.0%, and NET down 3.6%. The desk had noted two days earlier that the RSA security conference was approaching and that CRWD had a keynote, but multiple software subsectors, including MDB, INTU, NOW, and WDAY, were broadly weak.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 8,
+      "contexts": [
+        "#\n\n3 March 2026 | 5:23 AM China Standard Time\n\n\n\nare\n\n\n\nP\n\nS&P +4bps closing @ 6,882 w/ a MOC of $2.8bn to BUY. NDX +13bps @ 24,993. R2K +90bps @ 2,656 and Dow -15bps @ 48,905. 20.96b shares traded across all US equity exchanges vs ytd daily avg of 19.34b shares. VIX +8.01% @ 21.47, WTI Crude +6.48% @ $71.36, US 10YR +10bps @ 4.04%, gold +113bps @ 5,339, dxy +96bps @ 98.55 and Bitcoin +5.40% @ $69,210.\n\n标普指数上涨 4 个基点，收于 6,882，收盘买⼊委托量（MOC）为 28 亿美元。纳指上涨 13 个基点，报 24,993。罗素 2000 上涨 90 个基点，报 2,656，道指下跌 15 个基点，报 48,905。全美股票交易所成交量为 209.6 亿股，年初⾄今⽇均为 193.4 亿股。VIX 上涨 8.01%，报 21.47；WTI 原油上涨 6.48%，报 71.36 美元；美国 10年期国债收益率上⾏ 10 个基点，报 4.04%；⻩⾦上涨 113 个基点，报 5,339；美元指数上涨96 个基点，报 98.55；⽐特币上涨 5.40%，报69,210 美元。\n\nMkt clearly looking past US/Israel weekend events and fading geopolitical risk moves. Lots of head-scratching ‘wrong way’ moves out there as we rebounded >1% from early session lows. The feedback we consistently heard was the 'subsectors I thought would o/p or u/p to start the day have done the complete opposite’. Defensives traded DOWN while RTY and Non-Proftable tech pockets out-performed.\n\n市场明显在回避美国/以⾊列周末事件并逐步消化地缘政治⻛险的影响。出现了许多令⼈费解的“逆向”⾛势，我们从盘中早盘低点反弹超过 1%。我们持续听到的反馈是“我以为会超额表现或跑赢的⼤类/⼦板块，结果完全相反”。防御性板块下跌，⽽ RTY 和⽆盈利科技板块表现优于⼤盘。\n\nBitcoin traded well og the weekend lows (+6% at $69k) causing a squeeze in crypto-adjacent equities (think CRCL COIN GLXY etc). Plenty of positioning / momentum unwinds (SW up, Semi leadership down).\n\n⽐特币从周末低点⼤幅回升（上涨约 6%，⾄69,000 美元），导致与加密相关的股票被挤压（如 CRCL、COIN、GLXY 等）。⼤量仓位平仓/势头回撤（短仓上涨，半导体领涨位置回落）。\n\nOil names underwhelmed despite the commodity +7%. Eerily quiet with Volumes DOWN (NDX constituent volumes tracking down 10%+) as investors understandably a bit reluctant to make wholesale changes after the intra-day bounce.\n\n尽管⼤宗商品上涨约 7%，⽯油类个股表现平淡。市场出奇地安静，成交量下降（纳指成分股成交量跟踪下滑逾 10%），因为投资者在盘中反弹后对⼤幅调整仓位持谨慎态度。\n\nFew questions on the backup in rates with US 10yr +11bps at 4.04%. Felt like combination of 1) inpationary readthrough from a higher Crude environment; 2) rates saw large month end buying on Friday (10YR closed < 4% frst time since Nov) with credit worries + layog headlines also feeding into Fed cut expectations (June still a coin toss with frst cut being price in by Sept).\n\n关于利率回升有⼏个问题，美国 10 年期国债上涨11 个基点⾄ 4.04%。感觉是以下因素的组合：1）更⾼的原油环境带来的通胀外溢；2）周五出现⼤量⽉末买盘（10 年期收益率收于 4%以下，为⾃ 11 ⽉以来⾸次），加上信⽤担忧和裁员头条也推动了对美联储降息预期的调整（6 ⽉仍然悬⽽未决，⾸次降息被定价在 9 ⽉之前）。\n\nISM Manufacturing this AM came in 52.4 vs. 51.5, staying relatively similar to last month. New orders stepped back but remain strong 56 vs. 57 last month. Prices paid the outlier jumping 70.5 vs. 60, rising to the highest level since 2022 (frst ISM above 50 for two months in a row since 2022). Qualitative commentary in the report suggested that tarigs continue to apply upward pressure on costs.\n\n今晨 ISM 制造业指数为 52.4，前值 51.5，与上⽉相对接近。新订单有所回落但仍强劲，为 56，前⽉为 57。⽀付价格是异常值，跃升⾄ 70.5，前值 60，上升到⾃ 2022 年以来的最⾼⽔平（⾃2022 年以来⾸次连续两个⽉ ISM ⾼于 50）。报告中的定性评论表明关税持续对成本施加上⾏压⼒。\n\nOur poor was a 3 on a 1-10 scale in terms of overall activity level",
+        "S&P -123bps closing @ 6,798 w/ a MOC of $160m to BUY. NDX -138bps @ 24,549. R2K -179bps @ 2,578 and Dow -120bps @ 48,909. 23.39b shares traded across all US equity exchanges vs ytd daily avg of 19.53b shares. VIX +17.76% @ 21.88, WTI Crude -298bps @ $63.20, US 10YR -8bps @ 4.19%, gold -315bps @ 4,810, dxy +32bps @ 97.93 and Bitcoin -12.5% @ $63,430.\n\n标普下跌 123 个基点，收于 6,798，盘后买盘 MOC 为 1.6 亿美元。纳指下跌 138 个基点，报 24,549。罗素 2000 下跌 179 个基点，报 2,578，道指下跌 120 个基点，报48,909。美国所有股票交易所成交量为233.9 亿股，⽽年初⾄今⽇均成交为 195.3亿股。VIX +17.76%，报 21.88；WTI 原油-298 个基点，报 63.20 美元；美国 10 年期国债收益率 -8 个基点，报 4.19%；⻩⾦-315 个基点，报 4,810；美元指数 +32 个基点，报 97.93；⽐特币 -12.5%，报 63,430美元。\n\nAnother ugly session with mkt breadth also deteriorating (Equal Weight -92bps) and SPX through 50dma and 100dma (6,794 AH). Momentum traded -140bps following one of its worst sessions in 10+ years driven by continued weakness in tech as mkt digested GOOGL’s massive capex number (despite rev growth well above cons) and weaker Jobs data (Challenger jobs cuts were the highest start the year since 2009 and Jobless claims touch higher). Eyes remained on Bitcoin in free fall mode, trading -13% at $63k.  POST BELL: AMZN -14% on higher capex ~$200bn in CY26 and moving pieces on OI. We are seeing long supply in the post mkt. In Hcare, MOH -27% AH on earnings miss and guide below.\n\n⼜⼀个糟糕的交易⽇，市场⼴度也在恶化（等权重下跌 92 个基点），标普穿过 50 ⽇均线和 100 ⽇均线（盘后报 6,794）。在经历了过去 10 多年中最糟糕的交易⽇之⼀后，动能板块下跌 140 个基点，受科技股持续⾛弱影响，市场消化了 GOOGL 巨额资本⽀出数据（尽管收⼊增⻓远⾼于共识）以及疲弱的就业数据（Challenger Challenger 裁员是⾃ 2009 年以来年初最⾼，失业救济申请有所上升）。市场关注仍集中在暴跌中的⽐特币，跌约13%，报 63 千美元。收盘后：AMZN 因2026 年⽇历年资本⽀出约 2,000 亿美元且公开持仓变动，盘后跌 14%。我们在盘后看到⼤量卖出持仓。在医疗保健板块，MOH 因盈利不及预期且指引低于预期，盘后下跌27%。",
+        "S&P -123bps closing @ 6,798 w/ a MOC of $160m to BUY. NDX -138bps @ 24,549. R2K -179bps @ 2,578 and Dow -120bps @ 48,909. 23.39b shares traded across all US equity exchanges vs ytd daily avg of 19.53b shares. VIX +17.76% @ 21.88, WTI Crude -298bps @ $63.20, US 10YR -8bps @ 4.19%, gold -315bps @ 4,810, dxy +32bps @ 97.93 and Bitcoin -12.5% @ $63,430.\n\n标普下跌 123 个基点，收于 6,798，盘后买盘 MOC 为 1.6 亿美元。纳指下跌 138 个基点，报 24,549。罗素 2000 下跌 179 个基点，报 2,578，道指下跌 120 个基点，报48,909。美国所有股票交易所成交量为233.9 亿股，⽽年初⾄今⽇均成交为 195.3亿股。VIX +17.76%，报 21.88；WTI 原油-298 个基点，报 63.20 美元；美国 10 年期国债收益率 -8 个基点，报 4.19%；⻩⾦-315 个基点，报 4,810；美元指数 +32 个基点，报 97.93；⽐特币 -12.5%，报 63,430美元。\n\nAnother ugly session with mkt breadth also deteriorating (Equal Weight -92bps) and SPX through 50dma and 100dma (6,794 AH). Momentum traded -140bps following one of its worst sessions in 10+ years driven by continued weakness in tech as mkt digested GOOGL’s massive capex number (despite rev growth well above cons) and weaker Jobs data (Challenger jobs cuts were the highest start the year since 2009 and Jobless claims touch higher). Eyes remained on Bitcoin in free fall mode, trading -13% at $63k.  POST BELL: AMZN -14% on higher capex ~$200bn in CY26 and moving pieces on OI. We are seeing long supply in the post mkt. In Hcare, MOH -27% AH on earnings miss and guide below."
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "company": "昨夜美股",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "realty income",
+              "type": "Company",
+              "ticker": "O"
+            },
+            {
+              "name": "smurfit westrock",
+              "type": "Company",
+              "ticker": "SW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股_260303073724",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "load_time": "2026-04-05T07:10:23.809325+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "ca0c99cac116e3159fb46a8675dffcf6485721352610014c96093ae92f5a4c8b",
+          "section_path": "# 3 March 2026 | 5:23 AM China Standard Time",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "AM",
+            "P",
+            "S",
+            "MOC",
+            "BUY",
+            "NDX",
+            "VIX",
+            "WTI",
+            "I",
+            "DOWN",
+            "RTY",
+            "CRCL",
+            "COIN",
+            "GLXY",
+            "SW",
+            "ISM"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016592674805771365,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.017920088790233074,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.017920088790233074,
+          "score_after_scope_quality": 0.010752053274139844,
+          "decay_factor": 0.3438197534424027,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "molina healthcare",
+              "type": "Company",
+              "ticker": "MOH"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股：丑陋",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "load_time": "2026-04-05T03:11:41.201560+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "4b64991bf86095dd4a63c4eb37f5a11b75ea49da05aac4383e516648c4f401ec",
+          "section_path": "preamble",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "S",
+            "P",
+            "MOC",
+            "BUY",
+            "NDX",
+            "VIX",
+            "WTI",
+            "SPX",
+            "AH",
+            "GOOGL",
+            "POST",
+            "BELL",
+            "AMZN",
+            "OI",
+            "MOH"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "molina healthcare",
+              "type": "Company",
+              "ticker": "MOH"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股：丑陋",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "load_time": "2026-04-05T07:10:24.074803+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "fbd9f31462ee25e27b0a3e277e908c8713ed9faed2f7ac2afcaac981ee4a2998",
+          "section_path": "preamble",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "S",
+            "P",
+            "MOC",
+            "BUY",
+            "NDX",
+            "VIX",
+            "WTI",
+            "SPX",
+            "AH",
+            "GOOGL",
+            "POST",
+            "BELL",
+            "AMZN",
+            "OI",
+            "MOH"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "4b64991bf86095dd4a63c4eb37f5a11b75ea49da05aac4383e516648c4f401ec",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01703830760434534,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016697541452258432,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.016697541452258432,
+          "score_after_scope_quality": 0.010018524871355058,
+          "decay_factor": 0.3438197534424027,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": false
+        }
+      ],
+      "eval_context_text": "[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n#\n\n3 March 2026 | 5:23 AM China Standard Time\n\n\n\nare\n\n\n\nP\n\nS&P +4bps closing @ 6,882 w/ a MOC of $2.8bn to BUY. NDX +13bps @ 24,993. R2K +90bps @ 2,656 and Dow -15bps @ 48,905. 20.96b shares traded across all US equity exchanges vs ytd daily avg of 19.34b shares. VIX +8.01% @ 21.47, WTI Crude +6.48% @ $71.36, US 10YR +10bps @ 4.04%, gold +113bps @ 5,339, dxy +96bps @ 98.55 and Bitcoin +5.40% @ $69,210.\n\n标普指数上涨 4 个基点，收于 6,882，收盘买⼊委托量（MOC）为 28 亿美元。纳指上涨 13 个基点，报 24,993。罗素 2000 上涨 90 个基点，报 2,656，道指下跌 15 个基点，报 48,905。全美股票交易所成交量为 209.6 亿股，年初⾄今⽇均为 193.4 亿股。VIX 上涨 8.01%，报 21.47；WTI 原油上涨 6.48%，报 71.36 美元；美国 10年期国债收益率上⾏ 10 个基点，报 4.04%；⻩⾦上涨 113 个基点，报 5,339；美元指数上涨96 个基点，报 98.55；⽐特币上涨 5.40%，报69,210 美元。\n\nMkt clearly looking past US/Israel weekend events and fading geopolitical risk moves. Lots of head-scratching ‘wrong way’ moves out there as we rebounded >1% from early session lows. The feedback we consistently heard was the 'subsectors I thought would o/p or u/p to start the day have done the complete opposite’. Defensives traded DOWN while RTY and Non-Proftable tech pockets out-performed.\n\n市场明显在回避美国/以⾊列周末事件并逐步消化地缘政治⻛险的影响。出现了许多令⼈费解的“逆向”⾛势，我们从盘中早盘低点反弹超过 1%。我们持续听到的反馈是“我以为会超额表现或跑赢的⼤类/⼦板块，结果完全相反”。防御性板块下跌，⽽ RTY 和⽆盈利科技板块表现优于⼤盘。\n\nBitcoin traded well og the weekend lows (+6% at $69k) causing a squeeze in crypto-adjacent equities (think CRCL COIN GLXY etc). Plenty of positioning / momentum unwinds (SW up, Semi leadership down).\n\n⽐特币从周末低点⼤幅回升（上涨约 6%，⾄69,000 美元），导致与加密相关的股票被挤压（如 CRCL、COIN、GLXY 等）。⼤量仓位平仓/势头回撤（短仓上涨，半导体领涨位置回落）。\n\nOil names underwhelmed despite the commodity +7%. Eerily quiet with Volumes DOWN (NDX constituent volumes tracking down 10%+) as investors understandably a bit reluctant to make wholesale changes after the intra-day bounce.\n\n尽管⼤宗商品上涨约 7%，⽯油类个股表现平淡。市场出奇地安静，成交量下降（纳指成分股成交量跟踪下滑逾 10%），因为投资者在盘中反弹后对⼤幅调整仓位持谨慎态度。\n\nFew questions on the backup in rates with US 10yr +11bps at 4.04%. Felt like combination of 1) inpationary readthrough from a higher Crude environment; 2) rates saw large month end buying on Friday (10YR closed < 4% frst time since Nov) with credit worries + layog headlines also feeding into Fed cut expectations (June still a coin toss with frst cut being price in by Sept).\n\n关于利率回升有⼏个问题，美国 10 年期国债上涨11 个基点⾄ 4.04%。感觉是以下因素的组合：1）更⾼的原油环境带来的通胀外溢；2）周五出现⼤量⽉末买盘（10 年期收益率收于 4%以下，为⾃ 11 ⽉以来⾸次），加上信⽤担忧和裁员头条也推动了对美联储降息预期的调整（6 ⽉仍然悬⽽未决，⾸次降息被定价在 9 ⽉之前）。\n\nISM Manufacturing this AM came in 52.4 vs. 51.5, staying relatively similar to last month. New orders stepped back but remain strong 56 vs. 57 last month. Prices paid the outlier jumping 70.5 vs. 60, rising to the highest level since 2022 (frst ISM above 50 for two months in a row since 2022). Qualitative commentary in the report suggested that tarigs continue to apply upward pressure on costs.\n\n今晨 ISM 制造业指数为 52.4，前值 51.5，与上⽉相对接近。新订单有所回落但仍强劲，为 56，前⽉为 57。⽀付价格是异常值，跃升⾄ 70.5，前值 60，上升到⾃ 2022 年以来的最⾼⽔平（⾃2022 年以来⾸次连续两个⽉ ISM ⾼于 50）。报告中的定性评论表明关税持续对成本施加上⾏压⼒。\n\nOur poor was a 3 on a 1-10 scale in terms of overall activity level\n\n[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\nS&P -123bps closing @ 6,798 w/ a MOC of $160m to BUY. NDX -138bps @ 24,549. R2K -179bps @ 2,578 and Dow -120bps @ 48,909. 23.39b shares traded across all US equity exchanges vs ytd daily avg of 19.53b shares. VIX +17.76% @ 21.88, WTI Crude -298bps @ $63.20, US 10YR -8bps @ 4.19%, gold -315bps @ 4,810, dxy +32bps @ 97.93 and Bitcoin -12.5% @ $63,430.\n\n标普下跌 123 个基点，收于 6,798，盘后买盘 MOC 为 1.6 亿美元。纳指下跌 138 个基点，报 24,549。罗素 2000 下跌 179 个基点，报 2,578，道指下跌 120 个基点，报48,909。美国所有股票交易所成交量为233.9 亿股，⽽年初⾄今⽇均成交为 195.3亿股。VIX +17.76%，报 21.88；WTI 原油-298 个基点，报 63.20 美元；美国 10 年期国债收益率 -8 个基点，报 4.19%；⻩⾦-315 个基点，报 4,810；美元指数 +32 个基点，报 97.93；⽐特币 -12.5%，报 63,430美元。\n\nAnother ugly session with mkt breadth also deteriorating (Equal Weight -92bps) and SPX through 50dma and 100dma (6,794 AH). Momentum traded -140bps following one of its worst sessions in 10+ years driven by continued weakness in tech as mkt digested GOOGL’s massive capex number (despite rev growth well above cons) and weaker Jobs data (Challenger jobs cuts were the highest start the year since 2009 and Jobless claims touch higher). Eyes remained on Bitcoin in free fall mode, trading -13% at $63k.  POST BELL: AMZN -14% on higher capex ~$200bn in CY26 and moving pieces on OI. We are seeing long supply in the post mkt. In Hcare, MOH -27% AH on earnings miss and guide below.\n\n⼜⼀个糟糕的交易⽇，市场⼴度也在恶化（等权重下跌 92 个基点），标普穿过 50 ⽇均线和 100 ⽇均线（盘后报 6,794）。在经历了过去 10 多年中最糟糕的交易⽇之⼀后，动能板块下跌 140 个基点，受科技股持续⾛弱影响，市场消化了 GOOGL 巨额资本⽀出数据（尽管收⼊增⻓远⾼于共识）以及疲弱的就业数据（Challenger Challenger 裁员是⾃ 2009 年以来年初最⾼，失业救济申请有所上升）。市场关注仍集中在暴跌中的⽐特币，跌约13%，报 63 千美元。收盘后：AMZN 因2026 年⽇历年资本⽀出约 2,000 亿美元且公开持仓变动，盘后跌 14%。我们在盘后看到⼤量卖出持仓。在医疗保健板块，MOH 因盈利不及预期且指引低于预期，盘后下跌27%。\n\n[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\nS&P -123bps closing @ 6,798 w/ a MOC of $160m to BUY. NDX -138bps @ 24,549. R2K -179bps @ 2,578 and Dow -120bps @ 48,909. 23.39b shares traded across all US equity exchanges vs ytd daily avg of 19.53b shares. VIX +17.76% @ 21.88, WTI Crude -298bps @ $63.20, US 10YR -8bps @ 4.19%, gold -315bps @ 4,810, dxy +32bps @ 97.93 and Bitcoin -12.5% @ $63,430.\n\n标普下跌 123 个基点，收于 6,798，盘后买盘 MOC 为 1.6 亿美元。纳指下跌 138 个基点，报 24,549。罗素 2000 下跌 179 个基点，报 2,578，道指下跌 120 个基点，报48,909。美国所有股票交易所成交量为233.9 亿股，⽽年初⾄今⽇均成交为 195.3亿股。VIX +17.76%，报 21.88；WTI 原油-298 个基点，报 63.20 美元；美国 10 年期国债收益率 -8 个基点，报 4.19%；⻩⾦-315 个基点，报 4,810；美元指数 +32 个基点，报 97.93；⽐特币 -12.5%，报 63,430美元。\n\nAnother ugly session with mkt breadth also deteriorating (Equal Weight -92bps) and SPX through 50dma and 100dma (6,794 AH). Momentum traded -140bps following one of its worst sessions in 10+ years driven by continued weakness in tech as mkt digested GOOGL’s massive capex number (despite rev growth well above cons) and weaker Jobs data (Challenger jobs cuts were the highest start the year since 2009 and Jobless claims touch higher). Eyes remained on Bitcoin in free fall mode, trading -13% at $63k.  POST BELL: AMZN -14% on higher capex ~$200bn in CY26 and moving pieces on OI. We are seeing long supply in the post mkt. In Hcare, MOH -27% AH on earnings miss and guide below.",
+      "legacy_answer": "根据提供的上下文，无法回答“Why did CRWD drop heavily pre-market?”这个问题。上下文中没有提及CRWD（CrowdStrike）这只股票，也没有任何关于其盘前大幅下跌的原因。\n\n上下文主要提供了：\n1.  整体市场表现和宏观经济数据（如股指、原油、黄金、比特币等）。\n2.  市场情绪和板块轮动分析（如防御性板块下跌，非盈利科技股跑赢）。\n3.  一些特定事件（如GOOGL的资本支出、AMZN的盘后下跌、MOH的业绩不佳）。\n\n因此，关于CRWD的具体情况，所给信息不足。",
+      "aligned_answer": "根据提供的上下文，无法回答“Why did CRWD drop heavily pre-market?”这个问题。上下文中没有提及CRWD（CrowdStrike）在盘前大幅下跌的具体原因。\n\n关于交易台（trading desk）和TMTB Wrap提供的背景：\n1.  **交易台（trading desk）** 提供的背景（2026年3月16日发布的报告）主要描述了市场整体状况，包括：市场消化地缘政治风险、出现“逆向”走势、比特币波动带动相关股票、油价上涨但石油股反应平淡、利率上升的原因分析以及ISM制造业数据。这些是宏观市场背景，未具体指向CRWD。\n2.  **上下文未提供TMTB Wrap的任何信息**。\n\n因此，对于CRWD盘前重挫的原因，证据不足。上下文中未包含TMTB Wrap的观点。\n\n来源: 昨夜美股_260303073724.md / publish_date_iso: 2026-03-16, observation_time: 1773619200；来源: 昨夜美股：丑陋.md / publish_date_iso: 2026-03-16, observation_time: 1773619200\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md | 2026-03-16 ; output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md | 2026-03-16",
+      "answer": "根据提供的上下文，无法回答“Why did CRWD drop heavily pre-market?”这个问题。上下文中没有提及CRWD（CrowdStrike）在盘前大幅下跌的具体原因。\n\n关于交易台（trading desk）和TMTB Wrap提供的背景：\n1.  **交易台（trading desk）** 提供的背景（2026年3月16日发布的报告）主要描述了市场整体状况，包括：市场消化地缘政治风险、出现“逆向”走势、比特币波动带动相关股票、油价上涨但石油股反应平淡、利率上升的原因分析以及ISM制造业数据。这些是宏观市场背景，未具体指向CRWD。\n2.  **上下文未提供TMTB Wrap的任何信息**。\n\n因此，对于CRWD盘前重挫的原因，证据不足。上下文中未包含TMTB Wrap的观点。\n\n来源: 昨夜美股_260303073724.md / publish_date_iso: 2026-03-16, observation_time: 1773619200；来源: 昨夜美股：丑陋.md / publish_date_iso: 2026-03-16, observation_time: 1773619200\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md | 2026-03-16 ; output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md | 2026-03-16",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 3,
+      "context_dates": [
+        "2026-03-16"
+      ],
+      "context_sources_topk": [
+        "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+        "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md"
+      ],
+      "faithfulness": 0.5769230769230769,
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    },
+    {
+      "id": 16,
+      "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+      "question_en": "What's been happening in the market lately? How's trading desk sentiment?",
+      "semantic_intent": "vague",
+      "doc_type": "mixed",
+      "source_doc": "multiple sources",
+      "context": "NDX +70 bps (March 25), then futures down 55 bps (March 27). Market volumes -10% below YTD average. Dispersion elevated in Semis + Hardware. BofA Bull & Bear dropped from 8.4 to 7.4. Cash outflows $35bn, US equities outflow $23.6bn. 67% of S&P 500 stocks down >10% since late October. Trump Iran deadline pushed. Oil up sharply. Security software sector under broad pressure.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_fallback_hard_template",
+        "A-2_no_scope_penalty"
+      ],
+      "ground_truth": "近期市场主要动态：NDX 先涨70bps（3/25）后期货跌55bps（3/27），成交量低于均值10%。BofA 牛熊指标从8.4降至7.4，资金大规模流出美股（$23.6bn）和黄金（$6.3bn），转入短久期债券。标普500中67%个股跌超10%。地缘方面，特朗普伊朗截止日期延期，油价飙升。安全软件板块承压。整体情绪转向谨慎防守。",
+      "ground_truth_en": "Recent market developments included the NDX rising 70 bps on March 25 and futures then falling 55 bps on March 27, with volume running 10% below average. The BofA Bull & Bear indicator fell from 8.4 to 7.4, while large outflows hit US equities at $23.6bn and gold at $6.3bn, with inflows going into short-duration bonds. Sixty-seven percent of S&P 500 stocks were down more than 10%. Geopolitically, Trump's Iran deadline was extended and oil surged. Security software remained under pressure, and overall sentiment turned more cautious and defensive.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 9,
+      "contexts": [
+        "![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴",
+        "#\n\n3 March 2026 | 5:23 AM China Standard Time\n\n\n\nare\n\n\n\nP\n\nS&P +4bps closing @ 6,882 w/ a MOC of $2.8bn to BUY. NDX +13bps @ 24,993. R2K +90bps @ 2,656 and Dow -15bps @ 48,905. 20.96b shares traded across all US equity exchanges vs ytd daily avg of 19.34b shares. VIX +8.01% @ 21.47, WTI Crude +6.48% @ $71.36, US 10YR +10bps @ 4.04%, gold +113bps @ 5,339, dxy +96bps @ 98.55 and Bitcoin +5.40% @ $69,210.\n\n标普指数上涨 4 个基点，收于 6,882，收盘买⼊委托量（MOC）为 28 亿美元。纳指上涨 13 个基点，报 24,993。罗素 2000 上涨 90 个基点，报 2,656，道指下跌 15 个基点，报 48,905。全美股票交易所成交量为 209.6 亿股，年初⾄今⽇均为 193.4 亿股。VIX 上涨 8.01%，报 21.47；WTI 原油上涨 6.48%，报 71.36 美元；美国 10年期国债收益率上⾏ 10 个基点，报 4.04%；⻩⾦上涨 113 个基点，报 5,339；美元指数上涨96 个基点，报 98.55；⽐特币上涨 5.40%，报69,210 美元。\n\nMkt clearly looking past US/Israel weekend events and fading geopolitical risk moves. Lots of head-scratching ‘wrong way’ moves out there as we rebounded >1% from early session lows. The feedback we consistently heard was the 'subsectors I thought would o/p or u/p to start the day have done the complete opposite’. Defensives traded DOWN while RTY and Non-Proftable tech pockets out-performed.\n\n市场明显在回避美国/以⾊列周末事件并逐步消化地缘政治⻛险的影响。出现了许多令⼈费解的“逆向”⾛势，我们从盘中早盘低点反弹超过 1%。我们持续听到的反馈是“我以为会超额表现或跑赢的⼤类/⼦板块，结果完全相反”。防御性板块下跌，⽽ RTY 和⽆盈利科技板块表现优于⼤盘。\n\nBitcoin traded well og the weekend lows (+6% at $69k) causing a squeeze in crypto-adjacent equities (think CRCL COIN GLXY etc). Plenty of positioning / momentum unwinds (SW up, Semi leadership down).\n\n⽐特币从周末低点⼤幅回升（上涨约 6%，⾄69,000 美元），导致与加密相关的股票被挤压（如 CRCL、COIN、GLXY 等）。⼤量仓位平仓/势头回撤（短仓上涨，半导体领涨位置回落）。\n\nOil names underwhelmed despite the commodity +7%. Eerily quiet with Volumes DOWN (NDX constituent volumes tracking down 10%+) as investors understandably a bit reluctant to make wholesale changes after the intra-day bounce.\n\n尽管⼤宗商品上涨约 7%，⽯油类个股表现平淡。市场出奇地安静，成交量下降（纳指成分股成交量跟踪下滑逾 10%），因为投资者在盘中反弹后对⼤幅调整仓位持谨慎态度。\n\nFew questions on the backup in rates with US 10yr +11bps at 4.04%. Felt like combination of 1) inpationary readthrough from a higher Crude environment; 2) rates saw large month end buying on Friday (10YR closed < 4% frst time since Nov) with credit worries + layog headlines also feeding into Fed cut expectations (June still a coin toss with frst cut being price in by Sept).\n\n关于利率回升有⼏个问题，美国 10 年期国债上涨11 个基点⾄ 4.04%。感觉是以下因素的组合：1）更⾼的原油环境带来的通胀外溢；2）周五出现⼤量⽉末买盘（10 年期收益率收于 4%以下，为⾃ 11 ⽉以来⾸次），加上信⽤担忧和裁员头条也推动了对美联储降息预期的调整（6 ⽉仍然悬⽽未决，⾸次降息被定价在 9 ⽉之前）。\n\nISM Manufacturing this AM came in 52.4 vs. 51.5, staying relatively similar to last month. New orders stepped back but remain strong 56 vs. 57 last month. Prices paid the outlier jumping 70.5 vs. 60, rising to the highest level since 2022 (frst ISM above 50 for two months in a row since 2022). Qualitative commentary in the report suggested that tarigs continue to apply upward pressure on costs.\n\n今晨 ISM 制造业指数为 52.4，前值 51.5，与上⽉相对接近。新订单有所回落但仍强劲，为 56，前⽉为 57。⽀付价格是异常值，跃升⾄ 70.5，前值 60，上升到⾃ 2022 年以来的最⾼⽔平（⾃2022 年以来⾸次连续两个⽉ ISM ⾼于 50）。报告中的定性评论表明关税持续对成本施加上⾏压⼒。\n\nOur poor was a 3 on a 1-10 scale in terms of overall activity level",
+        "aight line. Our vol panic index ticked higher as a result of this weekend's news, coming in at ~8.5.\n\n衍⽣品：全场关注点仍集中在伊朗及地缘政治头条，消息最初将我们推低，但午间回升⾄持平，波动率溢价呈直线回落。由于本周末的消息，我们的波动率恐慌指数⼩幅上升，约为 8.5。\n\nPrior to the weekend, we had seen a lot of risk premium added to the surface in advance of the strikes with a lot of demand for downside. In the front end, skew remains steep at elevated levels on a multiyear lookback. We saw index hedges monetized out of the gates, mainly in SPX, with the desk quiet otherwise.\n\n在周末之前，我们已在袭击前看到⼤量⻛险溢价被加⼊表⾯，且对下⾏的需求旺盛。在短端，偏度在多年回溯来看仍处于陡峭且抬升的⽔平。我们看到指数对冲在开盘即被兑现，主要在 SPX，⽽交易台其他⽅⾯保持沉寂。\n\nEyes turn to further clarity on Iran as well as NFP Friday, with the implied move through the rest of the week ~1.60%. (TY Shayna Peart)\n\n⽬光转向对伊朗局势以及周五⾮农就业数据的进⼀步明晰，预计本周余下时间的隐含波动约为1.60%。(TY Shayna Peart) (TY Shayna\n\nFebruary Edition - GS Trading + Sector Specialist February - Trading Sector collab on Sentiment, Flows, Views and more (link) ⼆⽉版 - GS 交易与⾏业专家就情绪、资⾦流、观 点等⽅⾯的合作（link）\n\nSentiment Trends represent a subjective desk view on MoM changes in investor sentiment.\n\n情绪趋势反映了交易台对投资者情绪环⽐变化的主观看法。",
+        "# GS PB Performance Estimates for today: PB Estimates for\n\nGS PB 今⽇业绩预估：\n\nSystematic L/S  L/S slightly up (+0.2%). A small rebound from yesterday with US driving the positive returns partially onset by EM Asia and Europe.\n\n系统性多空策略微涨（+0.2%）。从昨⽇⼩幅反弹，美国市场推动的正收益被新兴市场亚洲和欧洲部分抵消。\n\nFundamental L/S down 0.8% mainly driven by\n\n基本⾯多空策略下跌 0.8%，主要受市场/⻉塔影响。TMT 经理⼈今⽇再跌 1.7%。\n\nMultiStrats MultiStrats down 1.2% volatility, crowded shorts and profitabilityamong negative drivers\n\n多策略基⾦下跌 1.2%，波动性、拥挤空头和盈利能⼒是负⾯驱动因素。\n\nOur poor was a 8 on a 1-10 scale in terms of overall activity levels. Our poor onished -635bps for sale vs a 30-day avg of -101bps. LOs onished -$1b net sellers, primarily by macro products vs some demand in software from clients trying to pick a bottom in this group. HFs onished -$2b net sellers driven by supply in macro expressions and tech vs demand in industrials and comm services. Elsewhere, it was a very successful debut for Forgent Power Solutions (FPS) priced at $27, opened at $26 on 7.5m shares, and closed at $29.\n\n我们的“底线”在整体活动⽔平上为 1-10 量表中的 8。我们的底线以-635 个基点收盘出售，⽽ 30 天平均为-101 个基点。贷款机构（LOs）以净卖出 10 亿美元收盘，主要是宏观类产品被抛售，客户在软件板块尝试抄底带来了⼀些需求。对冲基⾦以净卖出 20 亿美元收盘，主要由宏观相关表达和科技供给推动，对⼯业和⼤众传媒服务存在需求。其他⽅⾯，Forgent Power Solutions (FPS) Power Solutions (FPS) ⾸次公开亮相⾮常成功，定价为 27 美元，7.5 万⼿（7.5m shares7.5m ）成交量下以 26 美元开盘，收盘价为 29 美元。\n\nExpect CTA supply estimates to ramp with SPX, NDX, and RTY all through short term thresholds and medium term (where most notional lives) within reach SPX (6704), NDX (24,708 already below), and RTY (2467).\n\n预计随着 SPX、NDX 和 RTY 全部在短期阈值位穿越且中期（⼤部分名义在此存续）触及SPX（6704）、NDX（24,708 已下穿）和RTY（2467），CTA 的供给估算将会上升。\n\nDERIVS: DERIVS:DERIVS: Following an extended move lower across all three major indices today, desk continued to see the monetization and unwinding of index hedges. It feels like clients are slowly repositioning themselves now that we're below the 100d moving average in SPX, and an aggressive rally back to all-time highs feels less priced into the distribution of outcomes. Moves under the surface have been extreme this week with sparse liquidity at these levels, and we see dealers patter gamma here, getting shorter on continued sellons. Yesterday's momentum unwind impacted the vol market, causing our US Panic Index to hit 8.3 (89th percentile on 3yr lookback). Flow wise, we saw several clients selling puts to monetize on the hopes of a potential end to the current sellon. The implied move through tomorrow is 1.10%. (ty Shayna Peart)\n\n衍⽣品：在今天三⼤指数均出现延续性下⾏之后，交易台继续观察到指数对冲头⼨的变现与解除。感觉客户在我们跌破 SPX 的 100⽇均线后正在缓慢重新配置仓位，激进反弹回历史⾼点的情形在结果分布中被定价的程度减弱。本周盘⾯下⽅的变动⾮常极端，在这些价位流动性稀薄，我们看到做市商在此处放平伽⻢，在持续抛售时变得更偏空。昨⽇动量的解除影响了波动率市场，致使我们的美国恐慌指数升⾄ 8.3（基于 3 年回溯位于第 89 百分位）。在成交⽅⾯，我们看到若⼲客户卖出认沽以变现，寄望当前抛售可能接近尾声。明⽇的隐含波动幅度为 1.10%。(tyShayna Peart)Shayna Peart)Shayna Peart)",
+        "erm (where most notional lives) within reach SPX (6704), NDX (24,708 already below), and RTY (2467).\n\n预计随着 SPX、NDX 和 RTY 全部在短期阈值位穿越且中期（⼤部分名义在此存续）触及SPX（6704）、NDX（24,708 已下穿）和RTY（2467），CTA 的供给估算将会上升。\n\nDERIVS: DERIVS:DERIVS: Following an extended move lower across all three major indices today, desk continued to see the monetization and unwinding of index hedges. It feels like clients are slowly repositioning themselves now that we're below the 100d moving average in SPX, and an aggressive rally back to all-time highs feels less priced into the distribution of outcomes. Moves under the surface have been extreme this week with sparse liquidity at these levels, and we see dealers patter gamma here, getting shorter on continued sellons. Yesterday's momentum unwind impacted the vol market, causing our US Panic Index to hit 8.3 (89th percentile on 3yr lookback). Flow wise, we saw several clients selling puts to monetize on the hopes of a potential end to the current sellon. The implied move through tomorrow is 1.10%. (ty Shayna Peart)\n\n衍⽣品：在今天三⼤指数均出现延续性下⾏之后，交易台继续观察到指数对冲头⼨的变现与解除。感觉客户在我们跌破 SPX 的 100⽇均线后正在缓慢重新配置仓位，激进反弹回历史⾼点的情形在结果分布中被定价的程度减弱。本周盘⾯下⽅的变动⾮常极端，在这些价位流动性稀薄，我们看到做市商在此处放平伽⻢，在持续抛售时变得更偏空。昨⽇动量的解除影响了波动率市场，致使我们的美国恐慌指数升⾄ 8.3（基于 3 年回溯位于第 89 百分位）。在成交⽅⾯，我们看到若⼲客户卖出认沽以变现，寄望当前抛售可能接近尾声。明⽇的隐含波动幅度为 1.10%。(tyShayna Peart)Shayna Peart)Shayna Peart)"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "source": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class c)",
+              "type": "Company",
+              "ticker": "GOOG"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dell technologies",
+              "type": "Company",
+              "ticker": "DELL"
+            },
+            {
+              "name": "doordash",
+              "type": "Company",
+              "ticker": "DASH"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "hewlett packard enterprise",
+              "type": "Company",
+              "ticker": "HPE"
+            },
+            {
+              "name": "hp",
+              "type": "Company",
+              "ticker": "HPQ"
+            },
+            {
+              "name": "intuit",
+              "type": "Company",
+              "ticker": "INTU"
+            },
+            {
+              "name": "mettler toledo",
+              "type": "Company",
+              "ticker": "MTD"
+            },
+            {
+              "name": "micron technology",
+              "type": "Company",
+              "ticker": "MU"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "sandisk",
+              "type": "Company",
+              "ticker": "SNDK"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "marvell technology",
+              "type": "Company",
+              "ticker": "MRVL"
+            }
+          ],
+          "file_name": "TMT 交易台260325",
+          "file_path": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "load_time": "2026-04-06T08:09:22.423703+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7a808469962cefbde955cac566b977f382c031683d62fa8e2717a92771593176",
+          "section_path": "root",
+          "date_conflict": false,
+          "quality_score": 0.63,
+          "scope_entities": [
+            "AM",
+            "GS",
+            "TMT",
+            "NDX",
+            "AI",
+            "EPS",
+            "CHWY",
+            "BRZE",
+            "MTD",
+            "HW",
+            "YTD",
+            "MSFT",
+            "GOOG",
+            "AVGO",
+            "DASH",
+            "SPOT",
+            "MRVL",
+            "HPE",
+            "HPQ",
+            "DELL",
+            "SNDK",
+            "ML",
+            "MDD",
+            "INTU",
+            "NOW",
+            "WDAY",
+            "HPO",
+            "MU",
+            "MDB",
+            "PONY",
+            "ZG",
+            "WBTN",
+            "RSA",
+            "CRWD",
+            "GIR",
+            "PC",
+            "ASP"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1774483200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-26",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016592674805771365,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.017920088790233074,
+          "doc_type_bias_applied": false,
+          "recency_bias_applied": true,
+          "recency_window_days": 7,
+          "score_before_recency_bias": 0.017920088790233074,
+          "score_after_recency_bias": 0.017920088790233074,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.017920088790233074,
+          "score_after_scope_quality": 0.010752053274139844,
+          "decay_factor": 0.5668580201234701,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "company": "昨夜美股",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "realty income",
+              "type": "Company",
+              "ticker": "O"
+            },
+            {
+              "name": "smurfit westrock",
+              "type": "Company",
+              "ticker": "SW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股_260303073724",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "load_time": "2026-04-05T03:11:41.137424+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "ca0c99cac116e3159fb46a8675dffcf6485721352610014c96093ae92f5a4c8b",
+          "section_path": "# 3 March 2026 | 5:23 AM China Standard Time",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "AM",
+            "P",
+            "S",
+            "MOC",
+            "BUY",
+            "NDX",
+            "VIX",
+            "WTI",
+            "I",
+            "DOWN",
+            "RTY",
+            "CRCL",
+            "COIN",
+            "GLXY",
+            "SW",
+            "ISM"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "company": "昨夜美股",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "realty income",
+              "type": "Company",
+              "ticker": "O"
+            },
+            {
+              "name": "smurfit westrock",
+              "type": "Company",
+              "ticker": "SW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股_260303073724",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "load_time": "2026-04-05T03:11:41.137424+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 3,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "4154e9205ce30c8114ff35d99271aed8d4efaccaf8e5feafedac5f0dca60310e",
+          "section_path": "# 3 March 2026 | 5:23 AM China Standard Time",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "SPX",
+            "NFP",
+            "TY",
+            "GS"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "ca0c99cac116e3159fb46a8675dffcf6485721352610014c96093ae92f5a4c8b",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017511792452830188,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.017161556603773585,
+          "doc_type_bias_applied": false,
+          "recency_bias_applied": true,
+          "recency_window_days": 7,
+          "score_before_recency_bias": 0.017161556603773585,
+          "score_after_recency_bias": 0.01287116745283019,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.01287116745283019,
+          "score_after_scope_quality": 0.007722700471698114,
+          "decay_factor": 0.3438167689088856,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "molina healthcare",
+              "type": "Company",
+              "ticker": "MOH"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股：丑陋",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "load_time": "2026-04-05T03:11:41.201560+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "3aedfa571091ba0390e2295322020047bc86cb8f2f806ebeeca3ba00593b5850",
+          "section_path": "# GS PB Performance Estimates for today: PB Estimates for",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "GS",
+            "PB",
+            "L",
+            "S",
+            "A",
+            "EM",
+            "TMT",
+            "FPS",
+            "CTA",
+            "SPX",
+            "NDX",
+            "RTY"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "molina healthcare",
+              "type": "Company",
+              "ticker": "MOH"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股：丑陋",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "load_time": "2026-04-05T07:10:24.074803+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 1,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "fbcb1cbdd80bf7b83cc439852519fb5f5ef135b3c2fe11283cdc43a550a0db6e",
+          "section_path": "# GS PB Performance Estimates for today: PB Estimates for",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "SPX",
+            "NDX",
+            "RTY",
+            "CTA"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "3aedfa571091ba0390e2295322020047bc86cb8f2f806ebeeca3ba00593b5850",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01703830760434534,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016697541452258432,
+          "doc_type_bias_applied": false,
+          "recency_bias_applied": true,
+          "recency_window_days": 7,
+          "score_before_recency_bias": 0.016697541452258432,
+          "score_after_recency_bias": 0.012523156089193823,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.012523156089193823,
+          "score_after_scope_quality": 0.007513893653516294,
+          "decay_factor": 0.3438167689088856,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": false
+        }
+      ],
+      "eval_context_text": "[来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md]\npublish_date_iso: 2026-03-26\nobservation_time: 1774483200\ndoc_type: trading_desk\ntemporal_untrusted: false\n![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴\n\n[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n#\n\n3 March 2026 | 5:23 AM China Standard Time\n\n\n\nare\n\n\n\nP\n\nS&P +4bps closing @ 6,882 w/ a MOC of $2.8bn to BUY. NDX +13bps @ 24,993. R2K +90bps @ 2,656 and Dow -15bps @ 48,905. 20.96b shares traded across all US equity exchanges vs ytd daily avg of 19.34b shares. VIX +8.01% @ 21.47, WTI Crude +6.48% @ $71.36, US 10YR +10bps @ 4.04%, gold +113bps @ 5,339, dxy +96bps @ 98.55 and Bitcoin +5.40% @ $69,210.\n\n标普指数上涨 4 个基点，收于 6,882，收盘买⼊委托量（MOC）为 28 亿美元。纳指上涨 13 个基点，报 24,993。罗素 2000 上涨 90 个基点，报 2,656，道指下跌 15 个基点，报 48,905。全美股票交易所成交量为 209.6 亿股，年初⾄今⽇均为 193.4 亿股。VIX 上涨 8.01%，报 21.47；WTI 原油上涨 6.48%，报 71.36 美元；美国 10年期国债收益率上⾏ 10 个基点，报 4.04%；⻩⾦上涨 113 个基点，报 5,339；美元指数上涨96 个基点，报 98.55；⽐特币上涨 5.40%，报69,210 美元。\n\nMkt clearly looking past US/Israel weekend events and fading geopolitical risk moves. Lots of head-scratching ‘wrong way’ moves out there as we rebounded >1% from early session lows. The feedback we consistently heard was the 'subsectors I thought would o/p or u/p to start the day have done the complete opposite’. Defensives traded DOWN while RTY and Non-Proftable tech pockets out-performed.\n\n市场明显在回避美国/以⾊列周末事件并逐步消化地缘政治⻛险的影响。出现了许多令⼈费解的“逆向”⾛势，我们从盘中早盘低点反弹超过 1%。我们持续听到的反馈是“我以为会超额表现或跑赢的⼤类/⼦板块，结果完全相反”。防御性板块下跌，⽽ RTY 和⽆盈利科技板块表现优于⼤盘。\n\nBitcoin traded well og the weekend lows (+6% at $69k) causing a squeeze in crypto-adjacent equities (think CRCL COIN GLXY etc). Plenty of positioning / momentum unwinds (SW up, Semi leadership down).\n\n⽐特币从周末低点⼤幅回升（上涨约 6%，⾄69,000 美元），导致与加密相关的股票被挤压（如 CRCL、COIN、GLXY 等）。⼤量仓位平仓/势头回撤（短仓上涨，半导体领涨位置回落）。\n\nOil names underwhelmed despite the commodity +7%. Eerily quiet with Volumes DOWN (NDX constituent volumes tracking down 10%+) as investors understandably a bit reluctant to make wholesale changes after the intra-day bounce.\n\n尽管⼤宗商品上涨约 7%，⽯油类个股表现平淡。市场出奇地安静，成交量下降（纳指成分股成交量跟踪下滑逾 10%），因为投资者在盘中反弹后对⼤幅调整仓位持谨慎态度。\n\nFew questions on the backup in rates with US 10yr +11bps at 4.04%. Felt like combination of 1) inpationary readthrough from a higher Crude environment; 2) rates saw large month end buying on Friday (10YR closed < 4% frst time since Nov) with credit worries + layog headlines also feeding into Fed cut expectations (June still a coin toss with frst cut being price in by Sept).\n\n关于利率回升有⼏个问题，美国 10 年期国债上涨11 个基点⾄ 4.04%。感觉是以下因素的组合：1）更⾼的原油环境带来的通胀外溢；2）周五出现⼤量⽉末买盘（10 年期收益率收于 4%以下，为⾃ 11 ⽉以来⾸次），加上信⽤担忧和裁员头条也推动了对美联储降息预期的调整（6 ⽉仍然悬⽽未决，⾸次降息被定价在 9 ⽉之前）。\n\nISM Manufacturing this AM came in 52.4 vs. 51.5, staying relatively similar to last month. New orders stepped back but remain strong 56 vs. 57 last month. Prices paid the outlier jumping 70.5 vs. 60, rising to the highest level since 2022 (frst ISM above 50 for two months in a row since 2022). Qualitative commentary in the report suggested that tarigs continue to apply upward pressure on costs.\n\n今晨 ISM 制造业指数为 52.4，前值 51.5，与上⽉相对接近。新订单有所回落但仍强劲，为 56，前⽉为 57。⽀付价格是异常值，跃升⾄ 70.5，前值 60，上升到⾃ 2022 年以来的最⾼⽔平（⾃2022 年以来⾸次连续两个⽉ ISM ⾼于 50）。报告中的定性评论表明关税持续对成本施加上⾏压⼒。\n\nOur poor was a 3 on a 1-10 scale in terms of overall activity level\n\n[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\naight line. Our vol panic index ticked higher as a result of this weekend's news, coming in at ~8.5.\n\n衍⽣品：全场关注点仍集中在伊朗及地缘政治头条，消息最初将我们推低，但午间回升⾄持平，波动率溢价呈直线回落。由于本周末的消息，我们的波动率恐慌指数⼩幅上升，约为 8.5。\n\nPrior to the weekend, we had seen a lot of risk premium added to the surface in advance of the strikes with a lot of demand for downside. In the front end, skew remains steep at elevated levels on a multiyear lookback. We saw index hedges monetized out of the gates, mainly in SPX, with the desk quiet otherwise.\n\n在周末之前，我们已在袭击前看到⼤量⻛险溢价被加⼊表⾯，且对下⾏的需求旺盛。在短端，偏度在多年回溯来看仍处于陡峭且抬升的⽔平。我们看到指数对冲在开盘即被兑现，主要在 SPX，⽽交易台其他⽅⾯保持沉寂。\n\nEyes turn to further clarity on Iran as well as NFP Friday, with the implied move through the rest of the week ~1.60%. (TY Shayna Peart)\n\n⽬光转向对伊朗局势以及周五⾮农就业数据的进⼀步明晰，预计本周余下时间的隐含波动约为1.60%。(TY Shayna Peart) (TY Shayna\n\nFebruary Edition - GS Trading + Sector Specialist February - Trading Sector collab on Sentiment, Flows, Views and more (link) ⼆⽉版 - GS 交易与⾏业专家就情绪、资⾦流、观 点等⽅⾯的合作（link）\n\nSentiment Trends represent a subjective desk view on MoM changes in investor sentiment.\n\n情绪趋势反映了交易台对投资者情绪环⽐变化的主观看法。\n\n[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n# GS PB Performance Estimates for today: PB Estimates for\n\nGS PB 今⽇业绩预估：\n\nSystematic L/S  L/S slightly up (+0.2%). A small rebound from yesterday with US driving the positive returns partially onset by EM Asia and Europe.\n\n系统性多空策略微涨（+0.2%）。从昨⽇⼩幅反弹，美国市场推动的正收益被新兴市场亚洲和欧洲部分抵消。\n\nFundamental L/S down 0.8% mainly driven by\n\n基本⾯多空策略下跌 0.8%，主要受市场/⻉塔影响。TMT 经理⼈今⽇再跌 1.7%。\n\nMultiStrats MultiStrats down 1.2% volatility, crowded shorts and profitabilityamong negative drivers\n\n多策略基⾦下跌 1.2%，波动性、拥挤空头和盈利能⼒是负⾯驱动因素。\n\nOur poor was a 8 on a 1-10 scale in terms of overall activity levels. Our poor onished -635bps for sale vs a 30-day avg of -101bps. LOs onished -$1b net sellers, primarily by macro products vs some demand in software from clients trying to pick a bottom in this group. HFs onished -$2b net sellers driven by supply in macro expressions and tech vs demand in industrials and comm services. Elsewhere, it was a very successful debut for Forgent Power Solutions (FPS) priced at $27, opened at $26 on 7.5m shares, and closed at $29.\n\n我们的“底线”在整体活动⽔平上为 1-10 量表中的 8。我们的底线以-635 个基点收盘出售，⽽ 30 天平均为-101 个基点。贷款机构（LOs）以净卖出 10 亿美元收盘，主要是宏观类产品被抛售，客户在软件板块尝试抄底带来了⼀些需求。对冲基⾦以净卖出 20 亿美元收盘，主要由宏观相关表达和科技供给推动，对⼯业和⼤众传媒服务存在需求。其他⽅⾯，Forgent Power Solutions (FPS) Power Solutions (FPS) ⾸次公开亮相⾮常成功，定价为 27 美元，7.5 万⼿（7.5m shares7.5m ）成交量下以 26 美元开盘，收盘价为 29 美元。\n\nExpect CTA supply estimates to ramp with SPX, NDX, and RTY all through short term thresholds and medium term (where most notional lives) within reach SPX (6704), NDX (24,708 already below), and RTY (2467).\n\n预计随着 SPX、NDX 和 RTY 全部在短期阈值位穿越且中期（⼤部分名义在此存续）触及SPX（6704）、NDX（24,708 已下穿）和RTY（2467），CTA 的供给估算将会上升。\n\nDERIVS: DERIVS:DERIVS: Following an extended move lower across all three major indices today, desk continued to see the monetization and unwinding of index hedges. It feels like clients are slowly repositioning themselves now that we're below the 100d moving average in SPX, and an aggressive rally back to all-time highs feels less priced into the distribution of outcomes. Moves under the surface have been extreme this week with sparse liquidity at these levels, and we see dealers patter gamma here, getting shorter on continued sellons. Yesterday's momentum unwind impacted the vol market, causing our US Panic Index to hit 8.3 (89th percentile on 3yr lookback). Flow wise, we saw several clients selling puts to monetize on the hopes of a potential end to the current sellon. The implied move through tomorrow is 1.10%. (ty Shayna Peart)\n\n衍⽣品：在今天三⼤指数均出现延续性下⾏之后，交易台继续观察到指数对冲头⼨的变现与解除。感觉客户在我们跌破 SPX 的 100⽇均线后正在缓慢重新配置仓位，激进反弹回历史⾼点的情形在结果分布中被定价的程度减弱。本周盘⾯下⽅的变动⾮常极端，在这些价位流动性稀薄，我们看到做市商在此处放平伽⻢，在持续抛售时变得更偏空。昨⽇动量的解除影响了波动率市场，致使我们的美国恐慌指数升⾄ 8.3（基于 3 年回溯位于第 89 百分位）。在成交⽅⾯，我们看到若⼲客户卖出认沽以变现，寄望当前抛售可能接近尾声。明⽇的隐含波动幅度为 1.10%。(tyShayna Peart)Shayna Peart)Shayna Peart)\n\n[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\nerm (where most notional lives) within reach SPX (6704), NDX (24,708 already below), and RTY (2467).\n\n预计随着 SPX、NDX 和 RTY 全部在短期阈值位穿越且中期（⼤部分名义在此存续）触及SPX（6704）、NDX（24,708 已下穿）和RTY（2467），CTA 的供给估算将会上升。\n\nDERIVS: DERIVS:DERIVS: Following an extended move lower across all three major indices today, desk continued to see the monetization and unwinding of index hedges. It feels like clients are slowly repositioning themselves now that we're below the 100d moving average in SPX, and an aggressive rally back to all-time highs feels less priced into the distribution of outcomes. Moves under the surface have been extreme this week with sparse liquidity at these levels, and we see dealers patter gamma here, getting shorter on continued sellons. Yesterday's momentum unwind impacted the vol market, causing our US Panic Index to hit 8.3 (89th percentile on 3yr lookback). Flow wise, we saw several clients selling puts to monetize on the hopes of a potential end to the current sellon. The implied move through tomorrow is 1.10%. (ty Shayna Peart)\n\n衍⽣品：在今天三⼤指数均出现延续性下⾏之后，交易台继续观察到指数对冲头⼨的变现与解除。感觉客户在我们跌破 SPX 的 100⽇均线后正在缓慢重新配置仓位，激进反弹回历史⾼点的情形在结果分布中被定价的程度减弱。本周盘⾯下⽅的变动⾮常极端，在这些价位流动性稀薄，我们看到做市商在此处放平伽⻢，在持续抛售时变得更偏空。昨⽇动量的解除影响了波动率市场，致使我们的美国恐慌指数升⾄ 8.3（基于 3 年回溯位于第 89 百分位）。在成交⽅⾯，我们看到若⼲客户卖出认沽以变现，寄望当前抛售可能接近尾声。明⽇的隐含波动幅度为 1.10%。(tyShayna Peart)Shayna Peart)Shayna Peart)",
+      "legacy_answer": "根据上下文，近期市场动态和交易台情绪可以总结如下：\n\n**市场近期动态：**\n1. **指数表现**：NDX（纳斯达克100指数）在3月26日上涨70个基点，试图以正面收官本月，本周上涨约1%。市场出现从地缘政治冲突焦点转向微观故事线（如AI辩论、私募信贷、个股财报）的迹象。\n2. **波动与分化**：市场仍感觉“非常波动”，尤其是半导体和硬件板块分化加剧。Mag7（大型科技股）的持续疲软对整体市场情绪构成压制，例如MSFT、GOOG等表现不佳。\n3. **成交量**：市场成交量“一般”，低于年初至今平均水平。\n4. **其他资产**：比特币从周末低点反弹，带动加密相关股票上涨；原油价格上涨但石油股表现平淡；利率上升（10年期美债收益率升至4.04%），部分由于通胀预期和月末买盘。\n5. **事件驱动**：市场关注伊朗局势、周五非农就业数据以及企业财报（如Delivery Hero、美团等）。\n\n**交易台情绪：**\n1. **整体情绪**：交易台情绪显示投资者情绪环比变化，但上下文未提供具体数值。从描述看，市场存在不确定性，客户在重新调整仓位。\n2. **衍生品市场**：波动率恐慌指数在周末事件后上升至约8.5（3月26日），显示紧张情绪。客户在减持指数对冲头寸，并卖出看跌期权以变现，寄望市场抛售接近尾声。\n3. **资金流**：对冲基金和机构投资者净卖出，主要集中于宏观和科技板块，但工业及通信服务有需求。新股Forgent Power Solutions上市表现良好。\n4. **交易台观察**：客户在SPX跌破100日均线后缓慢重新定位，激进反弹至历史高点的预期减弱。流动性稀疏，做市商在持续抛售中变得更偏空。\n\n**结论**：市场近期呈现波动、分化格局，从地缘政治风险转向微观基本面，但大型科技股疲软拖累情绪。交易台情绪谨慎，波动率上升，客户在调整对冲头寸并观望进一步催化剂（如经济数据、地缘政治进展）。上下文未提供交易台情绪的具体量化评分，但整体氛围偏向紧张且活动水平较高。",
+      "aligned_answer": "基于上下文，近期市场动态和交易台情绪如下：\n\n**市场动态：**\n- **指数表现与焦点转移：** 截至2026年3月26日，NDX（纳斯达克100指数）当日上涨70个基点，本周上涨约1%，市场出现从地缘政治冲突主导转向关注微观故事线（如AI辩论、个股财报）的迹象。然而，市场仍显波动，分化加剧，尤其是半导体和硬件板块。\n- **成交量与动量：** 市场成交量低于年初至今平均水平。动量有回到年初至今高点的迹象，但“科技七巨头”（Mag 7）的持续疲软对整体市场情绪构成压制。\n- **板块与个股表现：** 个股表现分化，例如GOOG持续走弱，而MRVL等硬件股表现强势。软件板块部分个股出现疲软。\n- **宏观与事件：** 市场关注即将到来的财报、行业会议（如RSA安全软件大会）和经济数据（如初请失业金人数）。同时，对OpenClaw等AI用例的讨论影响着对PC/硬件行业的展望。\n\n**交易台情绪：**\n- **整体描述：** 情绪复杂。一方面，市场注意力从地缘风险转向基本面被视为积极迹象；另一方面，市场波动、成交量一般以及龙头科技股疲软仍构成压力。\n- **具体指标：** 更早的日期（2026年3月16日）显示，交易台的“恐慌指数”曾因周末事件升至高位（约8.5），客户在指数跌破关键移动平均线后缓慢调整仓位，衍生品市场出现对冲头寸的平仓。\n\n来源 + 时间锚点：\n- documents/研报/TMT 交易台260325/TMT 交易台260325.md | publish_date_iso: 2026-03-26\n- output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md | publish_date_iso: 2026-03-16\n- output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md | publish_date_iso: 2026-03-16\n\n引用锚点: documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26 ; output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md | 2026-03-16",
+      "answer": "基于上下文，近期市场动态和交易台情绪如下：\n\n**市场动态：**\n- **指数表现与焦点转移：** 截至2026年3月26日，NDX（纳斯达克100指数）当日上涨70个基点，本周上涨约1%，市场出现从地缘政治冲突主导转向关注微观故事线（如AI辩论、个股财报）的迹象。然而，市场仍显波动，分化加剧，尤其是半导体和硬件板块。\n- **成交量与动量：** 市场成交量低于年初至今平均水平。动量有回到年初至今高点的迹象，但“科技七巨头”（Mag 7）的持续疲软对整体市场情绪构成压制。\n- **板块与个股表现：** 个股表现分化，例如GOOG持续走弱，而MRVL等硬件股表现强势。软件板块部分个股出现疲软。\n- **宏观与事件：** 市场关注即将到来的财报、行业会议（如RSA安全软件大会）和经济数据（如初请失业金人数）。同时，对OpenClaw等AI用例的讨论影响着对PC/硬件行业的展望。\n\n**交易台情绪：**\n- **整体描述：** 情绪复杂。一方面，市场注意力从地缘风险转向基本面被视为积极迹象；另一方面，市场波动、成交量一般以及龙头科技股疲软仍构成压力。\n- **具体指标：** 更早的日期（2026年3月16日）显示，交易台的“恐慌指数”曾因周末事件升至高位（约8.5），客户在指数跌破关键移动平均线后缓慢调整仓位，衍生品市场出现对冲头寸的平仓。\n\n来源 + 时间锚点：\n- documents/研报/TMT 交易台260325/TMT 交易台260325.md | publish_date_iso: 2026-03-26\n- output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md | publish_date_iso: 2026-03-16\n- output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md | publish_date_iso: 2026-03-16\n\n引用锚点: documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26 ; output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md | 2026-03-16",
+      "semantic_intent_eval": "vague",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 5,
+      "context_dates": [
+        "2026-03-16",
+        "2026-03-26"
+      ],
+      "context_sources_topk": [
+        "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+        "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+        "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md"
+      ],
+      "faithfulness": 0.84375,
+      "context_recall": 0.2,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.2778464402516446,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    },
+    {
+      "id": 17,
+      "question": "外资交易台对2026年GDP增速和消费者前景的共识是什么？哪些领域存在分歧？",
+      "question_en": "What is the foreign trading desk consensus on 2026 GDP growth and consumer outlook? Where is there disagreement?",
+      "semantic_intent": "macro",
+      "doc_type": "trading_desk",
+      "source_doc": "外资交易台：市场宏观 - 2026年的重大课题",
+      "context": "Trading desk Q&A format with contributors from macro, consumer, housing, policy, bonds teams. Collaborative intelligence covering: GDP growth trajectory, US consumer outlook, housing market, policy changes, federal deficit, bond market, valuations, AI earnings acceleration, investor positioning. Focus on volatility metrics. Mix of fundamental macro views and tactical insights.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_macro_prompt",
+        "A-2_no_scope_penalty"
+      ],
+      "ground_truth": "外资交易台以Q&A形式集合宏观、消费、地产、政策、债券等多团队观点。讨论覆盖 GDP 增速路径、美国消费者前景、房地产市场、政策变化、联邦赤字、债市、估值、AI 盈利加速和投资者仓位。核心特点是多视角协作分析（'circled the wagons'），关注波动率指标和仓位数据。",
+      "ground_truth_en": "The foreign trading desk note compiled views across macro, consumer, real estate, policy, and rates teams in a Q&A format. The discussion covered the GDP path, the US consumer outlook, housing, policy changes, the federal deficit, the bond market, valuation, AI-driven earnings acceleration, and investor positioning. Its defining feature was a multi-angle collaborative analysis, described as 'circled the wagons', with attention to volatility indicators and positioning data.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 10,
+      "contexts": [
+        "1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:",
+        "1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:",
+        "1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：\n\nour forecast for US growth in 2026 is an optimistic  $2.8\\%$  (vs.  $2.1\\%$  consensus) due to four factors: a mechanical rebound from a government shutdown, a fading tariff drag, significant tax cuts from the OBBA, and easier financial conditions. all of these impulses are set to be strongest in the first half of the year. the government shutdown payback should boost Q1, households will receive an extra  $\\$ 100$ bn in tax refunds during the Feb- April filing period, and our FCI impulse calls for a 0.3pp boost to annualized GDP growth in H1. as a result, we expect strong GDP growth of  $3.3\\%$  in\n\nQ1 (qoq ar) and  $2.6\\%$  in Q2, before a moderation to  $2.1\\%$  in Q3 and Q4.\n\n我们对2026年美国经济增长的预测是乐观的  $2.8\\%$  （共识预期为  $2.1\\%$  ），这主要基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA带来的大规模减税以及宽松的金融环境。所有这些推动力预计都将在上半年最为强劲。政府停摆的补偿效应将提振第一季度经济，家庭将在2月至4月的报税期额外获得1000亿美元的退税，而我们的金融状况指数（FCI）模型预测上半年年化GDP增长率将提升0.3个百分点。因此，我们预计第一季度GDP将强劲增长  $3.3\\%$  （季度环比年化），第二季度增长  $2.6\\%$  随后在第三和第四季度放缓至  $2.1\\%$  。",
+        "1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：\n\nour forecast for US growth in 2026 is an optimistic  $2.8\\%$  (vs.  $2.1\\%$  consensus) due to four factors: a mechanical rebound from a government shutdown, a fading tariff drag, significant tax cuts from the OBBA, and easier financial conditions. all of these impulses are set to be strongest in the first half of the year. the government shutdown payback should boost Q1, households will receive an extra  $\\$ 100$ bn in tax refunds during the Feb- April filing period, and our FCI impulse calls for a 0.3pp boost to annualized GDP growth in H1. as a result, we expect strong GDP growth of  $3.3\\%$  in\n\nQ1 (qoq ar) and  $2.6\\%$  in Q2, before a moderation to  $2.1\\%$  in Q3 and Q4.\n\n我们对2026年美国经济增长的预测是乐观的  $2.8\\%$  （共识预期为  $2.1\\%$  ），这主要基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA带来的大规模减税以及宽松的金融环境。所有这些推动力预计都将在上半年最为强劲。政府停摆的补偿效应将提振第一季度经济，家庭将在2月至4月的报税期额外获得1000亿美元的退税，而我们的金融状况指数（FCI）模型预测上半年年化GDP增长率将提升0.3个百分点。因此，我们预计第一季度GDP将强劲增长  $3.3\\%$  （季度环比年化），第二季度增长  $2.6\\%$  随后在第三和第四季度放缓至  $2.1\\%$  。",
+        "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.\n\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。\n\nI have picked out the below charts where our macro views feel differentiated.\n\n我挑选了以下图表，其中体现了我们独树一帜的宏观观点。\n\nTop themes and trades to follow in next week's note.\n\n下周报告中的核心主题与交易策略。\n\nGood luck. 祝您好运。",
+        "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.\n\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。\n\nI have picked out the below charts where our macro views feel differentiated.\n\n我挑选了以下图表，其中体现了我们独树一帜的宏观观点。\n\nTop themes and trades to follow in next week's note.\n\n下周报告中的核心主题与交易策略。\n\nGood luck. 祝您好运。",
+        "我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T07:10:23.257740+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "macro",
+          "content_hash": "8143fc1936d1b5e05b6f57c861a18d6fdd235c1b5ec4ed11beded6b80a697844",
+          "section_path": "qa::1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:",
+          "quality_score": 0.797,
+          "scope_entities": [],
+          "total_siblings": 1,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T03:11:40.861483+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "macro",
+          "content_hash": "8143fc1936d1b5e05b6f57c861a18d6fdd235c1b5ec4ed11beded6b80a697844",
+          "section_path": "qa::1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:",
+          "quality_score": 0.797,
+          "scope_entities": [],
+          "total_siblings": 1,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "8143fc1936d1b5e05b6f57c861a18d6fdd235c1b5ec4ed11beded6b80a697844",
+          "retrieval_source": "fts5",
+          "fts5_eid": "GEO_US_GDP",
+          "fts5_rank": 2,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.017914630374265387,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017914630374265387,
+          "score_after_scope_quality": 0.017914630374265387,
+          "decay_factor": 0.3438064227266047,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T07:10:23.257740+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7bed3fa315669da7ed111e7f08cd719555de51b3ecdc3c6fd23844116c885442",
+          "section_path": "qa::1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：",
+          "quality_score": 0.797,
+          "scope_entities": [
+            "OBBA",
+            "FCI"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T03:11:40.861483+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7bed3fa315669da7ed111e7f08cd719555de51b3ecdc3c6fd23844116c885442",
+          "section_path": "qa::1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：",
+          "quality_score": 0.797,
+          "scope_entities": [
+            "OBBA",
+            "FCI"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "7bed3fa315669da7ed111e7f08cd719555de51b3ecdc3c6fd23844116c885442",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016592674805771365,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016260821309655938,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.016260821309655938,
+          "score_after_scope_quality": 0.016260821309655938,
+          "decay_factor": 0.3438064227266047,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "company": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "ameriprise financial",
+              "type": "Company",
+              "ticker": "AMP"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "deere & company",
+              "type": "Company",
+              "ticker": "DE"
+            },
+            {
+              "name": "factset",
+              "type": "Company",
+              "ticker": "FDS"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "target",
+              "type": "Company",
+              "ticker": "TGT"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "load_time": "2026-04-05T03:11:40.970915+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "dee1dcfeccfcd0f22205a10cbe48589a8067636fefc5ab4ae50b3a03d79f1dac",
+          "section_path": "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "OW",
+            "UW",
+            "RAI",
+            "I",
+            "VIX",
+            "GS"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017271407837445574,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01865312046444122,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01865312046444122,
+          "score_after_scope_quality": 0.01865312046444122,
+          "decay_factor": 0.3438064227266047,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "company": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "ameriprise financial",
+              "type": "Company",
+              "ticker": "AMP"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "deere & company",
+              "type": "Company",
+              "ticker": "DE"
+            },
+            {
+              "name": "factset",
+              "type": "Company",
+              "ticker": "FDS"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "target",
+              "type": "Company",
+              "ticker": "TGT"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "load_time": "2026-04-05T03:11:40.970915+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "dee1dcfeccfcd0f22205a10cbe48589a8067636fefc5ab4ae50b3a03d79f1dac",
+          "section_path": "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "OW",
+            "UW",
+            "RAI",
+            "I",
+            "VIX",
+            "GS"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "company": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "ameriprise financial",
+              "type": "Company",
+              "ticker": "AMP"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "deere & company",
+              "type": "Company",
+              "ticker": "DE"
+            },
+            {
+              "name": "factset",
+              "type": "Company",
+              "ticker": "FDS"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "target",
+              "type": "Company",
+              "ticker": "TGT"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "load_time": "2026-04-05T03:11:40.970915+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "ed1c59126956820a3c6143b89ab7c64d6d4b8918a709980283cc1876895a95bf",
+          "section_path": "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "RAI",
+            "I",
+            "VIX",
+            "GS"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "dee1dcfeccfcd0f22205a10cbe48589a8067636fefc5ab4ae50b3a03d79f1dac",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.01765550821667681,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01765550821667681,
+          "score_after_scope_quality": 0.01765550821667681,
+          "decay_factor": 0.3438064227266047,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": false
+        }
+      ],
+      "eval_context_text": "[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：\n\nour forecast for US growth in 2026 is an optimistic  $2.8\\%$  (vs.  $2.1\\%$  consensus) due to four factors: a mechanical rebound from a government shutdown, a fading tariff drag, significant tax cuts from the OBBA, and easier financial conditions. all of these impulses are set to be strongest in the first half of the year. the government shutdown payback should boost Q1, households will receive an extra  $\\$ 100$ bn in tax refunds during the Feb- April filing period, and our FCI impulse calls for a 0.3pp boost to annualized GDP growth in H1. as a result, we expect strong GDP growth of  $3.3\\%$  in\n\nQ1 (qoq ar) and  $2.6\\%$  in Q2, before a moderation to  $2.1\\%$  in Q3 and Q4.\n\n我们对2026年美国经济增长的预测是乐观的  $2.8\\%$  （共识预期为  $2.1\\%$  ），这主要基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA带来的大规模减税以及宽松的金融环境。所有这些推动力预计都将在上半年最为强劲。政府停摆的补偿效应将提振第一季度经济，家庭将在2月至4月的报税期额外获得1000亿美元的退税，而我们的金融状况指数（FCI）模型预测上半年年化GDP增长率将提升0.3个百分点。因此，我们预计第一季度GDP将强劲增长  $3.3\\%$  （季度环比年化），第二季度增长  $2.6\\%$  随后在第三和第四季度放缓至  $2.1\\%$  。\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：\n\nour forecast for US growth in 2026 is an optimistic  $2.8\\%$  (vs.  $2.1\\%$  consensus) due to four factors: a mechanical rebound from a government shutdown, a fading tariff drag, significant tax cuts from the OBBA, and easier financial conditions. all of these impulses are set to be strongest in the first half of the year. the government shutdown payback should boost Q1, households will receive an extra  $\\$ 100$ bn in tax refunds during the Feb- April filing period, and our FCI impulse calls for a 0.3pp boost to annualized GDP growth in H1. as a result, we expect strong GDP growth of  $3.3\\%$  in\n\nQ1 (qoq ar) and  $2.6\\%$  in Q2, before a moderation to  $2.1\\%$  in Q3 and Q4.\n\n我们对2026年美国经济增长的预测是乐观的  $2.8\\%$  （共识预期为  $2.1\\%$  ），这主要基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA带来的大规模减税以及宽松的金融环境。所有这些推动力预计都将在上半年最为强劲。政府停摆的补偿效应将提振第一季度经济，家庭将在2月至4月的报税期额外获得1000亿美元的退税，而我们的金融状况指数（FCI）模型预测上半年年化GDP增长率将提升0.3个百分点。因此，我们预计第一季度GDP将强劲增长  $3.3\\%$  （季度环比年化），第二季度增长  $2.6\\%$  随后在第三和第四季度放缓至  $2.1\\%$  。\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: weekly\ntemporal_untrusted: false\n# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.\n\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。\n\nI have picked out the below charts where our macro views feel differentiated.\n\n我挑选了以下图表，其中体现了我们独树一帜的宏观观点。\n\nTop themes and trades to follow in next week's note.\n\n下周报告中的核心主题与交易策略。\n\nGood luck. 祝您好运。\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: weekly\ntemporal_untrusted: false\n# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.\n\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。\n\nI have picked out the below charts where our macro views feel differentiated.\n\n我挑选了以下图表，其中体现了我们独树一帜的宏观观点。\n\nTop themes and trades to follow in next week's note.\n\n下周报告中的核心主题与交易策略。\n\nGood luck. 祝您好运。\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: weekly\ntemporal_untrusted: false\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。",
+      "legacy_answer": "根据提供的上下文，可以回答关于2026年GDP增长共识的问题，但无法回答关于消费者展望的具体共识和分歧点。\n\n**2026年GDP增长共识：**\n- 上下文明确指出，对于2026年美国GDP增长的共识预期是 **2.1%**。\n- 高盛（GS）自身的预测更为乐观，为 **2.8%**，并列举了四个支撑因素（政府停摆后的反弹、关税拖累减弱、OBBA减税、金融条件宽松）。\n\n**分歧点与消费者展望：**\n- 上下文**没有提供**“外国交易台”（foreign trading desk）作为一个整体对消费者展望的具体共识。\n- 上下文也**没有明确指出**在GDP增长或消费者展望上存在哪些具体分歧。虽然高盛自己的预测（2.8%）与共识（2.1%）存在差异，但这仅是高盛与“共识”的对比，并未描述交易台内部或其他机构之间的分歧细节。\n- 上下文末尾提到“市场总是有办法让共识谦卑”并质疑预期是否“过于拥挤”，这暗示了可能存在普遍的乐观情绪与潜在风险之间的紧张关系，但并未具体化到消费者展望或明确的分歧点上。\n\n**结论：**\n上下文足以回答2026年GDP增长的共识预期（2.1%），但不足以说明外国交易台对消费者展望的共识，也未详细阐述在哪些具体问题上存在分歧。",
+      "aligned_answer": "根据提供的上下文，无法确定外资交易台对2026年GDP增长和消费者展望的共识具体是什么，也无法识别其内部的分歧点。上下文仅包含高盛（Goldman Sachs）一家机构的观点，提及其对2026年美国GDP增长的预测（2.8%，高于2.1%的共识）及其宏观背景看法，但未提供其他交易台的对比观点或关于消费者展望的具体讨论。\n\n证据不足\n\n来源: 外资交易台：市场宏观-2026 年的重大课题 / 2026-03-16\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md | 2026-03-16 ; output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md | 2026-03-16",
+      "answer": "根据提供的上下文，无法确定外资交易台对2026年GDP增长和消费者展望的共识具体是什么，也无法识别其内部的分歧点。上下文仅包含高盛（Goldman Sachs）一家机构的观点，提及其对2026年美国GDP增长的预测（2.8%，高于2.1%的共识）及其宏观背景看法，但未提供其他交易台的对比观点或关于消费者展望的具体讨论。\n\n证据不足\n\n来源: 外资交易台：市场宏观-2026 年的重大课题 / 2026-03-16\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md | 2026-03-16 ; output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md | 2026-03-16",
+      "semantic_intent_eval": "macro",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 7,
+      "context_dates": [
+        "2026-03-16"
+      ],
+      "context_sources_topk": [
+        "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+        "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md"
+      ],
+      "faithfulness": 0.5625,
+      "context_recall": 0.3333333333333333,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    },
+    {
+      "id": 20,
+      "question": "GS Cyclicals/Defensives配对交易最近的连胜记录是什么？交易台对此的解读和市场成交量情况如何？",
+      "question_en": "What is the recent winning streak of the GS Cyclicals/Defensives pair trade, and how does the desk interpret this alongside market volumes?",
+      "semantic_intent": "event",
+      "doc_type": "trading_desk",
+      "source_doc": "TMT 交易台 260325",
+      "context": "GS Cyclicals/Defensives pair: 7-day winning streak (longest since early December). Market volumes: 17bn shares traded, -10% below YTD average. Dispersion elevated especially in Semis + Hardware. NDX +70 bps on the day, up ~1% on the week.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_event_prompt",
+        "A-2_no_scope_penalty"
+      ],
+      "ground_truth": "GS Cyclicals/Defensives 配对连涨7天，是12月初以来最长连胜。但交易台同时指出成交量仅17bn股，低于YTD均值10%，暗示上涨缺乏量能支撑。板块内部分化加剧尤其是半导体和硬件。NDX 当日+70bps、周度+~1%，整体方向仍偏多但参与度不高。",
+      "ground_truth_en": "The GS Cyclicals versus Defensives pair trade had risen for seven straight days, the longest winning streak since early December. But the desk also pointed out that volume was only 17bn shares, 10% below the year-to-date average, implying weak participation behind the move. Dispersion was rising within sectors, especially semis and hardware. The NDX was up 70 bps on the day and roughly 1% on the week, so the overall direction was still constructive but participation was not broad.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 11,
+      "contexts": [
+        "# Isabella Rosenberg\n\n+1212357-7628\n\nisabella.rosenberg@gs.com\n\nGoldman Sachs & Co. LLC\n\nChart of the Week  \n![](images/0517ffec1f35b543bf730828e4f020fc43f6433cf414baa70f2b891047d0d185.jpg)  \nSource: EPFR, Haver Analytics, Goldman Sachs Global Investment Research\n\n![](images/cadae5044dcc18eb164af0700f6bac67485f27b8e25a242a1ba22247a8b910e6.jpg)  \nSource: EPFB, Goldman Sachs Global Investment Research\n\nFixed Income & Equity Flows  \n\n<table><tr><td rowspan=\"3\"></td><td colspan=\"8\">Global Fund Flows</td></tr><tr><td colspan=\"5\">Millions USD</td><td colspan=\"2\">% AUM</td><td rowspan=\"2\">Z-score of 4wk sum</td></tr><tr><td>4wk sum</td><td>20-Aug</td><td>13-Aug</td><td>6-Aug</td><td>30-Jul</td><td>4wk avg</td><td>20-Aug</td></tr><tr><td>Total Equity</td><td>7,355</td><td>3,034</td><td>26,387</td><td>-41,688</td><td>19,622</td><td>0.01</td><td>0.01</td><td>-0.70</td></tr><tr><td>\\(Global\\ Benchmarks^1\\)</td><td>12,679</td><td>6,899</td><td>5,799</td><td>-7,211</td><td>7,192</td><td>0.05</td><td>0.11</td><td>0.67</td></tr><tr><td>Including US</td><td>-2,333</td><td>3,097</td><td>2,776</td><td>-11,975</td><td>3,769</td><td>-0.01</td><td>0.07</td><td>-0.87</td></tr><tr><td>Excluding US</td><td>15,012</td><td>3,802</td><td>3,023</td><td>4,764</td><td>3,423</td><td>0.21</td><td>0.20</td><td>2.45</td></tr><tr><td>\\(Developed\\ Markets^2\\)</td><td>-1,854</td><td>-5,261</td><td>22,655</td><td>-30,881</td><td>11,633</td><td>0.00</td><td>-0.03</td><td>-0.62</td></tr><tr><td>US</td><td>63</td><td>2,469</td><td>21,233</td><td>-27,729</td><td>9,029</td><td>0.00</td><td>-0.02</td><td>-0.63</td></tr><tr><td>Western Europe</td><td>-462</td><td>-2,327</td><td>725</td><td>-740</td><td>1,880</td><td>-0.01</td><td>-0.12</td><td>0.42</td></tr><tr><td>UK-dedicated</td><td>-2,373</td><td>-1,287</td><td>-423</td><td>-322</td><td>-341</td><td>-0.19</td><td>-0.42</td><td>-0.07</td></tr><tr><td>Other</td><td>1,911</td><td>-1,039</td><td>1,149</td><td>-418</td><td>2,221</td><td>0.03</td><td>-0.07</td><td>0.41</td></tr><tr><td>Japan</td><td>-6,719</td><td>-2,211</td><td>-748</td><td>-3,105</td><td>-656</td><td>-0.18</td><td>-0.23</td><td>-1.47</td></tr><tr><td>Other</td><td>5,264</td><td>1,746</td><td>1,445</td><td>693</td><td>1,380</td><td>0.37</td><td>0.49</td><td>2.92</td></tr><tr><td>\\(Emerging\\ Markets^3\\)</td><td>-3,473</td><td>1,395</td><td>-2,068</td><td>-3,597</td><td>796</td><td>-0.04</td><td>0.06</td><td>-0.78</td></tr><tr><td>Global EM Benchmarks</td><td>-450</td><td>158</td><td>-435</td><td>-1,166</td><td>993</td><td>-0.01</td><td>0.02</td><td>0.00</td></tr><tr><td>Mainland China</td><td>-1,821</td><td>1,163</td><td>-721</td><td>-1,179</td><td>-1,084</td><td>-0.07</td><td>0.17</td><td>-0.64</td></tr><tr><td>Taiwan</td><td>-991</td><td>537</td><td>-398</td><td>-213</td><td>-917</td><td>-0.20</td><td>0.46</td><td>-1.46</td></tr><tr><td>Korea</td><td>1,161</td><td>-18</td><td>382</td><td>-72</td><td>870</td><td>0.52</td><td>-0.03</td><td>0.94</td></tr><tr><td>India</td><td>",
+        "+1212357-7628\n\nisabella.rosenberg@gs.com\n\nGoldman Sachs & Co. LLC\n\nChart of the Week  \n![](images/0517ffec1f35b543bf730828e4f020fc43f6433cf414baa70f2b891047d0d185.jpg)  \nSource: EPFR, Haver Analytics, Goldman Sachs Global Investment Research\n\n![](images/cadae5044dcc18eb164af0700f6bac67485f27b8e25a242a1ba22247a8b910e6.jpg)  \nSource: EPFB, Goldman Sachs Global Investment Research\n\nFixed Income & Equity Flows",
+        "9. 如果以-10到+10的尺度衡量，当前交易机构对股票持仓的久期配置处于何种水平？盖尔·哈菲夫：\n\nclose to +8 by looking at the major investor groups. most recently, GS PB had overall book Net Leverage at 80.9% (92nd percentile 1-year, 77th percentile 5-year). additionally, within the institutional cohort, CFTC S&P Futures Asset Manager positioning stands at \\(325.62B which is just under the 98th percentile on a 1y lookback. retail tells a different story given, as of Thursday's close, GS estimates that the total notional of the tape traded by retail investors was \\)45.77B -- this is in the 88th percentile on a 5y lookback but only in the 58th percentile on a 1y lookback. lastly, systematic strategies show cleaner positioning after the mild correction preceding the Santa Rally. global CTA Positioning stands at \\)157.87B which is in the 87th percentile on a 5y lookback and in the 72nd percentile on a 1y lookback. the other two main systematic strategies diverge in this low vol regime -the risk parity cohort is positioned in the 70s percentiles on both a 1y and 5y lookback while vol control positioning now sits in the 90s percentiles looking at the same windows.\n\n从主要投资者群体来看，净杠杆率接近  $+8$  。最近，高盛私人银行的整体账户净杠杆率为  $80.9\\%$  （处于一年期第92百分位，五年期第77百分位）。此外，在机构投资者群体中，CFTC标普500期货资产管理者的持仓规模为3256.2亿美元，仅略低于一年回顾期内的第98百分位。零售投资者的情况则不同：截至周四收盘，高盛估计零售投资者交易的总名义价值为457.7亿美元——这在五年回顾期内处于第88百分位，但在一年回顾期内仅处于第58百分位。最后，系统性策略在圣诞行情前的小幅回调后展现出更清晰的持仓结构。全球CTA持仓规模为1578.7亿美元，处于五年回顾期内的第87百分位和一年回顾期内的第72百分位。另外两种主要系统性策略在当前低波动率环境中出现分化——风险平价策略在一年和五年回顾期内均处于  $70\\%$  左右的百分位区间，而波动率控制策略在相同观察窗口下的持仓百分位现已达到  $90\\%$  区间。",
+        "![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴",
+        "er industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴AI用例有助于行业组合向更高平均售价、具备AI能力的设备倾斜。”—见Katherine/Mike(GIR)在此的更多内容。\n\nCycs > Defs ...don't look now,but we are on a 7 day winning streak for the GS Cycs / Defs pair (longest since early December)- admittedly, much of this is driven by a full round-tripping of the 'defensives' move higher we saw in February (check out charts of sectors like Staples or HC).. but still something I am keeping an eye on ..\n\n景气股>防御股……别看现在，但我们在GS景气股/防御股对冲上已经连胜7天（为自十二月初以来最长）——不可否认，这在很大程度上是对二月我们见到的“防御股”上涨的一次完整回撤（看看日用品或医疗保健等板块的图表）。……但这仍是我关注的点……\n\n![](images/8cebef28e26128c9635b4c4525c960b5c89bbdf70b0d1a61e75aa9f9926c6b21.jpg)\n\n来源：Bloomberg，截至2026/3/25。过往表现并不代表未来结果。\n\nMemory | Semicap ... while not that much actual 'angst' out there, plenty of 'sanity checking' on the moves today in memory (MU / SNDK lower vs. OEMs higher) ... and, frankly, the 5 day slide in MU as Micron has (quietly?) underperformed the SOX by $\\sim 20$ pts in 5-days - ranks as the largest 5 days of\n\n存储|半导体设备……尽管目前并没有太多实际的“恐慌”，但对今天存储板块走势（MU/SNDK下跌而OEMs上涨）进行了大量“理性校验”。坦率地说，MU在过去5天的下滑——Micron在5天内相对于SOX的表现静悄悄地落后了约20个点——是自2011年以来相对于半导体/SOX最大的5天相对弱势。\n\n![](images/7e70c0cff7e4baf48bceacce9721163300662348a6c29f3360940885fc2b9cc2.jpg)"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "company": "每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            }
+          ],
+          "file_name": "每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "load_time": "2026-04-05T03:11:41.540035+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "035efc73db92b13d604a3111bb3ef42658b1cd023faece8f17bbc5f89a415cb5",
+          "section_path": "# Isabella Rosenberg",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "LLC",
+            "EPFR",
+            "EPFB",
+            "Z",
+            "UK",
+            "EM"
+          ],
+          "total_siblings": 5,
+          "observation_time": 3271104000,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2073-08-28",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "company": "每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            }
+          ],
+          "file_name": "每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "load_time": "2026-04-05T07:10:24.611460+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "2038c3a39524e7662baf405535abbb927b78cb92743a58a40eeef19dab60a76c",
+          "section_path": "# Isabella Rosenberg",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "LLC",
+            "EPFR",
+            "EPFB"
+          ],
+          "total_siblings": 5,
+          "observation_time": 3271104000,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2073-08-28",
+          "parent_content_hash": "035efc73db92b13d604a3111bb3ef42658b1cd023faece8f17bbc5f89a415cb5",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016592674805771365,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016260821309655938,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.016260821309655938,
+          "score_after_scope_quality": 0.016260821309655938,
+          "decay_factor": 1.0142320547350045e+304,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T03:11:40.861483+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "725c8d828aadae69413945cd26f48dd2b50cee5b3531362ed7e0bf1827fc6105",
+          "section_path": "qa::9. 如果以-10到+10的尺度衡量，当前交易机构对股票持仓的久期配置处于何种水平？盖尔·哈菲夫：",
+          "quality_score": 0.797,
+          "scope_entities": [
+            "GS",
+            "PB",
+            "CFTC",
+            "S",
+            "P",
+            "CTA"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01703830760434534,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01840137221269297,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01840137221269297,
+          "score_after_scope_quality": 0.01840137221269297,
+          "decay_factor": 0.34380025495837335,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "source": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class c)",
+              "type": "Company",
+              "ticker": "GOOG"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dell technologies",
+              "type": "Company",
+              "ticker": "DELL"
+            },
+            {
+              "name": "doordash",
+              "type": "Company",
+              "ticker": "DASH"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "hewlett packard enterprise",
+              "type": "Company",
+              "ticker": "HPE"
+            },
+            {
+              "name": "hp",
+              "type": "Company",
+              "ticker": "HPQ"
+            },
+            {
+              "name": "intuit",
+              "type": "Company",
+              "ticker": "INTU"
+            },
+            {
+              "name": "mettler toledo",
+              "type": "Company",
+              "ticker": "MTD"
+            },
+            {
+              "name": "micron technology",
+              "type": "Company",
+              "ticker": "MU"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "sandisk",
+              "type": "Company",
+              "ticker": "SNDK"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "marvell technology",
+              "type": "Company",
+              "ticker": "MRVL"
+            }
+          ],
+          "file_name": "TMT 交易台260325",
+          "file_path": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "load_time": "2026-03-30T23:54:39.290093+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7a808469962cefbde955cac566b977f382c031683d62fa8e2717a92771593176",
+          "section_path": "root",
+          "scope_entities": [
+            "AM",
+            "GS",
+            "TMT",
+            "NDX",
+            "AI",
+            "EPS",
+            "CHWY",
+            "BRZE",
+            "MTD",
+            "HW",
+            "YTD",
+            "MSFT",
+            "GOOG",
+            "AVGO",
+            "DASH",
+            "SPOT",
+            "MRVL",
+            "HPE",
+            "HPQ",
+            "DELL",
+            "SNDK",
+            "ML",
+            "MDD",
+            "INTU",
+            "NOW",
+            "WDAY",
+            "HPO",
+            "MU",
+            "MDB",
+            "PONY",
+            "ZG",
+            "WBTN",
+            "RSA",
+            "CRWD",
+            "GIR",
+            "PC",
+            "ASP"
+          ],
+          "total_siblings": 4,
+          "pipeline_version": "v2",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "source": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class c)",
+              "type": "Company",
+              "ticker": "GOOG"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dell technologies",
+              "type": "Company",
+              "ticker": "DELL"
+            },
+            {
+              "name": "doordash",
+              "type": "Company",
+              "ticker": "DASH"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "hewlett packard enterprise",
+              "type": "Company",
+              "ticker": "HPE"
+            },
+            {
+              "name": "hp",
+              "type": "Company",
+              "ticker": "HPQ"
+            },
+            {
+              "name": "intuit",
+              "type": "Company",
+              "ticker": "INTU"
+            },
+            {
+              "name": "mettler toledo",
+              "type": "Company",
+              "ticker": "MTD"
+            },
+            {
+              "name": "micron technology",
+              "type": "Company",
+              "ticker": "MU"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "sandisk",
+              "type": "Company",
+              "ticker": "SNDK"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "marvell technology",
+              "type": "Company",
+              "ticker": "MRVL"
+            }
+          ],
+          "file_name": "TMT 交易台260325",
+          "file_path": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "load_time": "2026-04-06T08:09:22.423703+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 2,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "ac660a2e41fbb8cdf4f060666376c9ee8a0740d1861bdbd0b3a5632f42e77ed8",
+          "section_path": "root",
+          "date_conflict": false,
+          "quality_score": 0.63,
+          "scope_entities": [
+            "ASP",
+            "AI",
+            "GIR",
+            "PC",
+            "GS",
+            "HC",
+            "I",
+            "MU",
+            "SNDK",
+            "SOX"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1774483200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-26",
+          "date_parse_source": "header",
+          "parent_content_hash": "7a808469962cefbde955cac566b977f382c031683d62fa8e2717a92771593176",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016812165587158548,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016475922275415375,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.016475922275415375,
+          "score_after_scope_quality": 0.009885553365249225,
+          "decay_factor": 0.5668307932219974,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        }
+      ],
+      "eval_context_text": "[来源: output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md]\npublish_date_iso: 2073-08-28\nobservation_time: 3271104000\ndoc_type: weekly\ntemporal_untrusted: false\n# Isabella Rosenberg\n\n+1212357-7628\n\nisabella.rosenberg@gs.com\n\nGoldman Sachs & Co. LLC\n\nChart of the Week  \n![](images/0517ffec1f35b543bf730828e4f020fc43f6433cf414baa70f2b891047d0d185.jpg)  \nSource: EPFR, Haver Analytics, Goldman Sachs Global Investment Research\n\n![](images/cadae5044dcc18eb164af0700f6bac67485f27b8e25a242a1ba22247a8b910e6.jpg)  \nSource: EPFB, Goldman Sachs Global Investment Research\n\nFixed Income & Equity Flows  \n\n<table><tr><td rowspan=\"3\"></td><td colspan=\"8\">Global Fund Flows</td></tr><tr><td colspan=\"5\">Millions USD</td><td colspan=\"2\">% AUM</td><td rowspan=\"2\">Z-score of 4wk sum</td></tr><tr><td>4wk sum</td><td>20-Aug</td><td>13-Aug</td><td>6-Aug</td><td>30-Jul</td><td>4wk avg</td><td>20-Aug</td></tr><tr><td>Total Equity</td><td>7,355</td><td>3,034</td><td>26,387</td><td>-41,688</td><td>19,622</td><td>0.01</td><td>0.01</td><td>-0.70</td></tr><tr><td>\\(Global\\ Benchmarks^1\\)</td><td>12,679</td><td>6,899</td><td>5,799</td><td>-7,211</td><td>7,192</td><td>0.05</td><td>0.11</td><td>0.67</td></tr><tr><td>Including US</td><td>-2,333</td><td>3,097</td><td>2,776</td><td>-11,975</td><td>3,769</td><td>-0.01</td><td>0.07</td><td>-0.87</td></tr><tr><td>Excluding US</td><td>15,012</td><td>3,802</td><td>3,023</td><td>4,764</td><td>3,423</td><td>0.21</td><td>0.20</td><td>2.45</td></tr><tr><td>\\(Developed\\ Markets^2\\)</td><td>-1,854</td><td>-5,261</td><td>22,655</td><td>-30,881</td><td>11,633</td><td>0.00</td><td>-0.03</td><td>-0.62</td></tr><tr><td>US</td><td>63</td><td>2,469</td><td>21,233</td><td>-27,729</td><td>9,029</td><td>0.00</td><td>-0.02</td><td>-0.63</td></tr><tr><td>Western Europe</td><td>-462</td><td>-2,327</td><td>725</td><td>-740</td><td>1,880</td><td>-0.01</td><td>-0.12</td><td>0.42</td></tr><tr><td>UK-dedicated</td><td>-2,373</td><td>-1,287</td><td>-423</td><td>-322</td><td>-341</td><td>-0.19</td><td>-0.42</td><td>-0.07</td></tr><tr><td>Other</td><td>1,911</td><td>-1,039</td><td>1,149</td><td>-418</td><td>2,221</td><td>0.03</td><td>-0.07</td><td>0.41</td></tr><tr><td>Japan</td><td>-6,719</td><td>-2,211</td><td>-748</td><td>-3,105</td><td>-656</td><td>-0.18</td><td>-0.23</td><td>-1.47</td></tr><tr><td>Other</td><td>5,264</td><td>1,746</td><td>1,445</td><td>693</td><td>1,380</td><td>0.37</td><td>0.49</td><td>2.92</td></tr><tr><td>\\(Emerging\\ Markets^3\\)</td><td>-3,473</td><td>1,395</td><td>-2,068</td><td>-3,597</td><td>796</td><td>-0.04</td><td>0.06</td><td>-0.78</td></tr><tr><td>Global EM Benchmarks</td><td>-450</td><td>158</td><td>-435</td><td>-1,166</td><td>993</td><td>-0.01</td><td>0.02</td><td>0.00</td></tr><tr><td>Mainland China</td><td>-1,821</td><td>1,163</td><td>-721</td><td>-1,179</td><td>-1,084</td><td>-0.07</td><td>0.17</td><td>-0.64</td></tr><tr><td>Taiwan</td><td>-991</td><td>537</td><td>-398</td><td>-213</td><td>-917</td><td>-0.20</td><td>0.46</td><td>-1.46</td></tr><tr><td>Korea</td><td>1,161</td><td>-18</td><td>382</td><td>-72</td><td>870</td><td>0.52</td><td>-0.03</td><td>0.94</td></tr><tr><td>India</td><td>\n\n[来源: output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md]\npublish_date_iso: 2073-08-28\nobservation_time: 3271104000\ndoc_type: weekly\ntemporal_untrusted: false\n+1212357-7628\n\nisabella.rosenberg@gs.com\n\nGoldman Sachs & Co. LLC\n\nChart of the Week  \n![](images/0517ffec1f35b543bf730828e4f020fc43f6433cf414baa70f2b891047d0d185.jpg)  \nSource: EPFR, Haver Analytics, Goldman Sachs Global Investment Research\n\n![](images/cadae5044dcc18eb164af0700f6bac67485f27b8e25a242a1ba22247a8b910e6.jpg)  \nSource: EPFB, Goldman Sachs Global Investment Research\n\nFixed Income & Equity Flows\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n9. 如果以-10到+10的尺度衡量，当前交易机构对股票持仓的久期配置处于何种水平？盖尔·哈菲夫：\n\nclose to +8 by looking at the major investor groups. most recently, GS PB had overall book Net Leverage at 80.9% (92nd percentile 1-year, 77th percentile 5-year). additionally, within the institutional cohort, CFTC S&P Futures Asset Manager positioning stands at \\(325.62B which is just under the 98th percentile on a 1y lookback. retail tells a different story given, as of Thursday's close, GS estimates that the total notional of the tape traded by retail investors was \\)45.77B -- this is in the 88th percentile on a 5y lookback but only in the 58th percentile on a 1y lookback. lastly, systematic strategies show cleaner positioning after the mild correction preceding the Santa Rally. global CTA Positioning stands at \\)157.87B which is in the 87th percentile on a 5y lookback and in the 72nd percentile on a 1y lookback. the other two main systematic strategies diverge in this low vol regime -the risk parity cohort is positioned in the 70s percentiles on both a 1y and 5y lookback while vol control positioning now sits in the 90s percentiles looking at the same windows.\n\n从主要投资者群体来看，净杠杆率接近  $+8$  。最近，高盛私人银行的整体账户净杠杆率为  $80.9\\%$  （处于一年期第92百分位，五年期第77百分位）。此外，在机构投资者群体中，CFTC标普500期货资产管理者的持仓规模为3256.2亿美元，仅略低于一年回顾期内的第98百分位。零售投资者的情况则不同：截至周四收盘，高盛估计零售投资者交易的总名义价值为457.7亿美元——这在五年回顾期内处于第88百分位，但在一年回顾期内仅处于第58百分位。最后，系统性策略在圣诞行情前的小幅回调后展现出更清晰的持仓结构。全球CTA持仓规模为1578.7亿美元，处于五年回顾期内的第87百分位和一年回顾期内的第72百分位。另外两种主要系统性策略在当前低波动率环境中出现分化——风险平价策略在一年和五年回顾期内均处于  $70\\%$  左右的百分位区间，而波动率控制策略在相同观察窗口下的持仓百分位现已达到  $90\\%$  区间。\n\n[来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\n![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴\n\n[来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md]\npublish_date_iso: 2026-03-26\nobservation_time: 1774483200\ndoc_type: trading_desk\ntemporal_untrusted: false\ner industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴AI用例有助于行业组合向更高平均售价、具备AI能力的设备倾斜。”—见Katherine/Mike(GIR)在此的更多内容。\n\nCycs > Defs ...don't look now,but we are on a 7 day winning streak for the GS Cycs / Defs pair (longest since early December)- admittedly, much of this is driven by a full round-tripping of the 'defensives' move higher we saw in February (check out charts of sectors like Staples or HC).. but still something I am keeping an eye on ..\n\n景气股>防御股……别看现在，但我们在GS景气股/防御股对冲上已经连胜7天（为自十二月初以来最长）——不可否认，这在很大程度上是对二月我们见到的“防御股”上涨的一次完整回撤（看看日用品或医疗保健等板块的图表）。……但这仍是我关注的点……\n\n![](images/8cebef28e26128c9635b4c4525c960b5c89bbdf70b0d1a61e75aa9f9926c6b21.jpg)\n\n来源：Bloomberg，截至2026/3/25。过往表现并不代表未来结果。\n\nMemory | Semicap ... while not that much actual 'angst' out there, plenty of 'sanity checking' on the moves today in memory (MU / SNDK lower vs. OEMs higher) ... and, frankly, the 5 day slide in MU as Micron has (quietly?) underperformed the SOX by $\\sim 20$ pts in 5-days - ranks as the largest 5 days of\n\n存储|半导体设备……尽管目前并没有太多实际的“恐慌”，但对今天存储板块走势（MU/SNDK下跌而OEMs上涨）进行了大量“理性校验”。坦率地说，MU在过去5天的下滑——Micron在5天内相对于SOX的表现静悄悄地落后了约20个点——是自2011年以来相对于半导体/SOX最大的5天相对弱势。\n\n![](images/7e70c0cff7e4baf48bceacce9721163300662348a6c29f3360940885fc2b9cc2.jpg)",
+      "legacy_answer": "根据上下文，高盛（GS）的景气股/防御股配对交易（Cyclicals/Defensives pair trade）近期取得了7天的连胜（\"we are on a 7 day winning streak\"），这是自去年12月初以来最长的一次连胜。\n\n关于交易台（desk）如何结合市场成交量（market volumes）来解读这一现象，上下文没有提供直接的解释。上下文提到了当天的市场成交量“只是‘还行’”（\"Market volumes were just 'ok' today\"），比年初至今的平均水平低约10%，但并未将这一成交量信息与景气股/防御股配对交易的连胜态势联系起来进行具体分析。\n\n因此，**上下文不足以回答“交易台如何结合市场成交量来解读这一连胜”这部分问题**。",
+      "aligned_answer": "证据不足。上下文中未提供关于“GS Cyclicals/Defensives pair trade”近期连胜的具体细节，也未包含交易台结合市场成交量对此的解读。\n\n来源: 2026-03-26 (publish_date_iso) / 1774483200 (observation_time)\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md | 2073-08-28 ; output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md | 2073-08-28",
+      "answer": "证据不足。上下文中未提供关于“GS Cyclicals/Defensives pair trade”近期连胜的具体细节，也未包含交易台结合市场成交量对此的解读。\n\n来源: 2026-03-26 (publish_date_iso) / 1774483200 (observation_time)\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md | 2073-08-28 ; output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md | 2073-08-28",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 5,
+      "context_dates": [
+        "2026-03-16",
+        "2026-03-26",
+        "2073-08-28"
+      ],
+      "context_sources_topk": [
+        "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+        "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+        "documents/研报/TMT 交易台260325/TMT 交易台260325.md"
+      ],
+      "faithfulness": 0.2857142857142857,
+      "context_recall": 1.0,
+      "context_precision": 0.249999999975,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": "wrong_cluster_retrieved"
+    }
+  ]
+}

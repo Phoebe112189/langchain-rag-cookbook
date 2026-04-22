@@ -1,0 +1,135 @@
+{
+    "company_focus": "Samsung Electronics",
+    "entities": [
+        {
+            "name": "Samsung Electronics",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "Micron",
+            "type": "Company"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "WDC",
+            "type": "Company"
+        },
+        {
+            "name": "Operating Profit",
+            "type": "Metric"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Commodity DRAM",
+            "type": "Metric"
+        },
+        {
+            "name": "NAND",
+            "type": "Metric"
+        },
+        {
+            "name": "HBM",
+            "type": "Metric"
+        },
+        {
+            "name": "Technology",
+            "type": "Sector"
+        },
+        {
+            "name": "Semiconductors",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Samsung Electronics",
+            "target": "Operating Profit",
+            "type": "Forecast_Revision",
+            "properties": {
+                "year": "2026-E",
+                "value": "KRW 133.4tn",
+                "logic": "反映强于预期的通用存储器价格上涨及汇率利好"
+            }
+        },
+        {
+            "source": "SK Hynix",
+            "target": "Operating Profit",
+            "type": "Forecast_Revision",
+            "properties": {
+                "year": "2026-E",
+                "value": "KRW 109tn",
+                "logic": "通用DRAM获利能力预计将超过HBM"
+            }
+        },
+        {
+            "source": "Samsung Electronics",
+            "target": "Target Price",
+            "type": "Valuation_Update",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "KRW 160,000",
+                "logic": "基于2x P/B目标倍数及上调后的盈利预测"
+            }
+        },
+        {
+            "source": "SK Hynix",
+            "target": "Target Price",
+            "type": "Valuation_Update",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "KRW 880,000",
+                "logic": "基于3x P/B目标倍数，反映较历史峰值更高的ROE预期"
+            }
+        },
+        {
+            "source": "Samsung Electronics",
+            "target": "Nvidia",
+            "type": "Supply_Chain_Relation",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "HBM4 Qualification",
+                "logic": "预计2026年1月完成1C纳米HBM4的供应认证"
+            }
+        },
+        {
+            "source": "Commodity DRAM",
+            "target": "Operating Profit",
+            "type": "Profit_Driver",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "30-60% Price Increase",
+                "logic": "服务器及消费电子端通用存储器供需缺口导致价格超预期上涨"
+            }
+        },
+        {
+            "source": "Samsung Electronics",
+            "target": "NAND",
+            "type": "Profitability_Improvement",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "28% OPM",
+                "logic": "企业级SSD需求强劲驱动价格环比上涨30-40%"
+            }
+        },
+        {
+            "source": "SK Hynix",
+            "target": "M15X",
+            "type": "Capacity_Expansion",
+            "properties": {
+                "year": "2026-E",
+                "value": "50k wafers/month",
+                "logic": "主要用于1B纳米HBM4生产，缓解产能瓶颈"
+            }
+        }
+    ]
+}

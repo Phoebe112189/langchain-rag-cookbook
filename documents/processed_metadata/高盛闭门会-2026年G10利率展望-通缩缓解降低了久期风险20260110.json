@@ -1,0 +1,233 @@
+{
+    "company_focus": "Goldman Sachs (Global Macro & Rates Strategy)",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Bank of England",
+            "type": "Company"
+        },
+        {
+            "name": "Bank of Japan",
+            "type": "Company"
+        },
+        {
+            "name": "Sveriges Riksbank",
+            "type": "Company"
+        },
+        {
+            "name": "Bank of Canada",
+            "type": "Company"
+        },
+        {
+            "name": "Reserve Bank of Australia",
+            "type": "Company"
+        },
+        {
+            "name": "US Department of the Treasury",
+            "type": "Company"
+        },
+        {
+            "name": "10-Year US Treasury Note",
+            "type": "Product"
+        },
+        {
+            "name": "10-Year Bund",
+            "type": "Product"
+        },
+        {
+            "name": "10-Year Gilt",
+            "type": "Product"
+        },
+        {
+            "name": "10-Year JGB",
+            "type": "Product"
+        },
+        {
+            "name": "T-bills",
+            "type": "Product"
+        },
+        {
+            "name": "AI Capital Expenditure",
+            "type": "Macro"
+        },
+        {
+            "name": "CPI",
+            "type": "Metric"
+        },
+        {
+            "name": "Policy Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Yield Curve",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Federal Reserve",
+            "target": "Policy Rate",
+            "type": "RATE_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "Two rate cuts",
+                "numeric_value": -2.0,
+                "unit": "count",
+                "logic": "预计美联储今年（2026年）将再降息两次，基准预测是通缩过程持续至2026年。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Bank of England",
+            "target": "Policy Rate",
+            "type": "RATE_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "Three rate cuts",
+                "numeric_value": -3.0,
+                "unit": "count",
+                "logic": "高盛预计英国央行今年可能会降息三次，而市场当前定价不到两次。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Bank of Japan",
+            "target": "Policy Rate",
+            "type": "RATE_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "Two rate hikes",
+                "numeric_value": 2.0,
+                "unit": "count",
+                "logic": "日本央行今年（2026年）预计将加息两次，并继续每六个月一次的渐进加息周期。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Reserve Bank of Australia",
+            "target": "Policy Rate",
+            "type": "RATE_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "Potential one hike",
+                "numeric_value": 1.0,
+                "unit": "count",
+                "logic": "澳大利亚央行可能将在年底前加息一次，以应对其市场情况，基准预测为维持不变。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "10-Year US Treasury Note",
+            "type": "YIELD_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "4.2%",
+                "numeric_value": 0.042,
+                "unit": "percentage",
+                "logic": "对于美国10年期基准利率，高盛预计将横盘整理至4.2%。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "10-Year Bund",
+            "type": "YIELD_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "3.25%",
+                "numeric_value": 0.0325,
+                "unit": "percentage",
+                "logic": "预计德国10年期国债年底收益率达到3.25%，受支出增加和经济增长改善推动。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "10-Year Gilt",
+            "type": "YIELD_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "4.0%",
+                "numeric_value": 0.04,
+                "unit": "percentage",
+                "logic": "在通胀放缓环境下，高盛认为英国国债年底收益率将达到4%。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "10-Year JGB",
+            "type": "YIELD_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "2.0%",
+                "numeric_value": 0.02,
+                "unit": "percentage",
+                "logic": "2026年底日本10年期国债收益率为2%的悲观观点仍未调整。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Department of the Treasury",
+            "target": "T-bills",
+            "type": "ISSUANCE_STRATEGY",
+            "properties": {
+                "year": "2026",
+                "value": "Focused on short-term",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "2026年美国财政部的发行策略主要集中在短期国债（T-bills）上。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "US Department of the Treasury",
+            "target": "Policy Rate",
+            "type": "SUPPLY_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "-US$500 billion",
+                "numeric_value": -500.0,
+                "unit": "USD bn",
+                "logic": "预计今年非美联储买家的净票息债券供给将比去年减少约5,000亿美元。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Capital Expenditure",
+            "target": "Yield Curve",
+            "type": "MARKET_INFLUENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Increase sensitivity",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AI资本支出可能提升长期收益率对主权债券增量供给的敏感度，使其略高于基本面水平。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

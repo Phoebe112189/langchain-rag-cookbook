@@ -1,0 +1,144 @@
+{
+  "status": "ok",
+  "doc_id": "a8d7a87e31ec",
+  "content_hash": "a8d7a87e31ece8b937f8fca390b42b284c273fe2f4ed6b5e0b31809c27e26c91",
+  "source_folder": "documents/研报/美光科技：DRAM 持续向好与 NAND 拐点推动下前景强劲",
+  "source_files": {
+    "md": "documents/研报/美光科技：DRAM 持续向好与 NAND 拐点推动下前景强劲/美光科技：DRAM 持续向好与 NAND 拐点推动下前景强劲.md",
+    "content_list": "documents/研报/美光科技：DRAM 持续向好与 NAND 拐点推动下前景强劲/美光科技：DRAM 持续向好与 NAND 拐点推动下前景强劲+内容列表.json",
+    "layout": "documents/研报/美光科技：DRAM 持续向好与 NAND 拐点推动下前景强劲/美光科技：DRAM 持续向好与 NAND 拐点推动下前景强劲+布局.json",
+    "model": "documents/研报/美光科技：DRAM 持续向好与 NAND 拐点推动下前景强劲/1e22eda2-a196-41ec-bd34-dc1019ba3786_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Micron Technology Inc. (MU): Strong outlook driven by continued DRAM momentum and NAND inflection",
+  "subtitle": "David Balaban",
+  "language": "en",
+  "publish_date_raw": "23 September 2025",
+  "publish_date_iso": "2025-09-23T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1758585600,
+  "ingest_time": 1771156199,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 141,
+      "list": 2,
+      "header": 25,
+      "footer": 8,
+      "table": 6,
+      "page_number": 7,
+      "image": 1
+    },
+    "table_count": 6,
+    "image_count": 1,
+    "text_count": 141,
+    "list_count": 2
+  },
+  "tickers": [
+    "ACN",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AMT",
+    "AVGO",
+    "CCI",
+    "CDNS",
+    "COR",
+    "CTSH",
+    "DLR",
+    "EPAM",
+    "EQIX",
+    "FDS",
+    "GS",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "MMM",
+    "MRVL",
+    "MU",
+    "NVDA",
+    "NXPI",
+    "REG",
+    "SBAC",
+    "WDC"
+  ],
+  "primary_ticker": "MU",
+  "causal_signals": [
+    "cost",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMAT",
+      "EPAM",
+      "LRCX"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

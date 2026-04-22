@@ -1,0 +1,113 @@
+# 删除报告：Dell_Technologies_World_2025第一天_开创未来.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/Dell_Technologies_World_2025第一天_开创未来.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Dell_Technologies_World_2025__85a05289.md
+
+## 统计
+- 原始行数: 433
+- 正则后行数: 421
+- 最终行数: 421
+- 正则删除行数(估算): 47
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 47
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9k9icslBBibmicjcYKhsl2puibLOQzUiayiakI0hpbdkpZYLiazXbZjZOPdIZiahPYGoj9OlCqI3jibQT3efA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Lori Beer  
+- 关于重点规划，我们有四项重点：  
+- Michael Dell  
+- Lori Beer  
+- Lori Beer  
+- \[视频播放\]  
+- Lori Beer  
+- 具体来说：  
+- Michael Dell  
+- Lori Beer  
+- 在谈生成式AI之前，我想说，我们在AI领域已有十余年经验，应用于欺诈检测、个性化营销和运营等机器学习模型。而生成式AI带来的转型令人瞩目，以下是我们的一些用例：  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Jensen Huang  
+- Michael Dell  
+- Jensen Huang  
+- Michael Dell  
+- Jensen Huang  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Norby（Adrian Milan配音）  
+- Adrian Milan  
+- Michael Dell  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9k9icslBBibmicjcYKhsl2puibLOQzUiayiakI0hpbdkpZYLiazXbZjZOPdIZiahPYGoj9OlCqI3jibQT3efA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Lori Beer  
+- 关于重点规划，我们有四项重点：  
+- Michael Dell  
+- Lori Beer  
+- Lori Beer  
+- \[视频播放\]  
+- Lori Beer  
+- 具体来说：  
+- Michael Dell  
+- Lori Beer  
+- 在谈生成式AI之前，我想说，我们在AI领域已有十余年经验，应用于欺诈检测、个性化营销和运营等机器学习模型。而生成式AI带来的转型令人瞩目，以下是我们的一些用例：  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Seemantinee Khot  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Jensen Huang  
+- Michael Dell  
+- Jensen Huang  
+- Michael Dell  
+- Jensen Huang  
+- Michael Dell  
+- Michael Dell  
+- Michael Dell  
+- Norby（Adrian Milan配音）  
+- Adrian Milan  
+- Michael Dell  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

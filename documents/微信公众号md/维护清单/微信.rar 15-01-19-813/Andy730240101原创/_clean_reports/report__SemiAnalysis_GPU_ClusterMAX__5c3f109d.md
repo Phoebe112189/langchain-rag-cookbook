@@ -1,0 +1,261 @@
+# 删除报告：SemiAnalysis_GPU云ClusterMAX评级系统.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/SemiAnalysis_GPU云ClusterMAX评级系统.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__SemiAnalysis_GPU_ClusterMAX__5c3f109d.md
+
+## 统计
+- 原始行数: 1395
+- 正则后行数: 1317
+- 最终行数: 1317
+- 正则删除行数(估算): 154
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 154
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picleD5BxtrRM4jglewzClJGbHoPKZH6IowjESs2U2ECNPfdvYOeJK9oVkcJ8szFbXvjk4E846MbmA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 核心观点  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGTwestarSmX3B9Yx3BkRJSmrwaFdbukXPtgJqvxYamRZw2DbrUQeUVA/640?wx_fmt=png&from=appmsg)
+- \- 引言  
+- \- 执行摘要  
+- \- GPU云ClusterMAX评级系统  
+- \- Jensen Huang，首席收入破坏者  
+- \- GPU云ClusterMAX评级系统指南  
+- \- 安全性  
+- \- 生命周期和技术专长  
+- \- Slurm和Kubernetes  
+- \- 存储  
+- \- NCCL/RCCL网络性能  
+- \- 可靠性和服务水平协议（SLA）  
+- \- 自动化主动和被动健康检查与监控  
+- \- 消费模型、性价比和可用性  
+- \- 技术合作伙伴关系  
+- \- 对AMD和Nvidia的建议  
+- \- ClusterMAX铂金级GPU服务商  
+-   - CoreWeave  
+- \- ClusterMAX黄金级GPU服务商  
+-   - Crusoe  
+-   - Nebius  
+-   - Oracle Cloud Infrastructure  
+-   - Azure  
+-   - Together AI  
+-   - LeptonAI  
+- \- ClusterMAX白银级GPU服务商  
+-   - AWS  
+-   - Lambda Labs  
+-   - Firmus/Sustainable Metal Cloud  
+-   - Scaleway  
+- \- ClusterMAX青铜级GPU服务商  
+-   - Google Cloud  
+-   - 其他青铜级服务商  
+- \- ClusterMAX表现不佳级GPU服务商  
+- \- 2024年AI Neocloud GPU租赁价格趋势  
+- \- 订阅内容  
+- \- H100租赁市场价格（按需和合同制）  
+- \- GPU租赁定价：未来走势如何？  
+- \- 超大规模云与Neocloud定价对比  
+- \- TCO  
+- \- 集群回报与情景分析  
+- \- 需求争议——推理与多模态会拯救GPU租赁市场吗？  
+- \- 将SemiAnalysis TCO框架应用于CoreWeave  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGkqLY8cllZlnJicQz4hrUcreByO60uJ15iaHJdgpctuhGHpnibmmqpe7ag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGcRhTPWpPxXXxk9icjYjicOZUwaRe0wqMGPTcNy2nHhk4VzPiaVs6sEGlg/640?wx_fmt=png&from=appmsg)
+- 1.  SemiAnalysis开发了全球首款GPU云评级系统，我们将其命名为ClusterMAX。我们从普通理性客户的角度对GPU进行评级。  
+- 2.  SemiAnalysis已独立测试了数十款GPU，ClusterMAX目前覆盖了按GPU容量计算的整个GPU市场的约90%。  
+- 3.  当前GPU云行业的整体标准较低。ClusterMAX旨在提供一套指南，帮助提升整个GPU云行业的水平。ClusterMAX指南评估了大多数GPU租赁用户关心的功能特性。  
+- 4.  ClusterMAX分为五个等级：铂金级、黄金级、白银级、青铜级和表现不佳级。  
+- 5.  我们将每隔3至6个月定期开展ClusterMAX评级和评估活动，以反映各类GPU的改进情况，并为客户提供最新的GPU信息。  
+- 6.  ClusterMAX铂金级代表正在提升行业标准的GPU云，目前仅有一家GPU云服务商——CoreWeave——达到这一级别。  
+- 7.  CoreWeave是目前唯一一家非超大规模云服务商，能够可靠运营超过1万个H100 GPU的大规模集群。  
+- 8.  部分ClusterMAX青铜级服务商已开始显著努力迎头赶上，例如Google Cloud。我们认为，到下次重新评估时，Google Cloud有望快速晋升至ClusterMAX黄金级甚至铂金级。  
+- 9.  企业主要从超大规模云服务商和CoreWeave租赁GPU。企业很少从新兴Neocloud租赁。  
+- 10.  超大规模云服务商的GPU租赁价格高于Neocloud巨头和新兴Neocloud，因为超大规模云主要服务于企业市场。  
+- 11.  在超大规模云中，Oracle提供的GPU租赁价格处于最低水平之一。  
+- 12.  在技术能力出色的GPU云中，Nebius提供最低的绝对价格以及最优的短期至中期租赁条款。Crusoe也提供合理的定价和合同条款，同时具备强大的技术能力。  
+- 13.  正如我们在2023年12月发布的《GPU云市场分析报告》文章中首次讨论的，技术进步意味着计算成本随时间下降，我们现在认为GPU租赁市场已转为买方市场。目前有上百家GPU云服务商在争夺基本相同的客户群。  
+- 14.  DeepSeek的推出暂时稳定了H200租赁价格，甚至带来短期上涨，但从中长期来看，价格仍在下降。  
+- 15.  首席收入破坏者Jensen Huang上周表示：“当Blackwell开始批量出货时，Hopper甚至可能无人问津。”从GPU运营商的角度来看，这应促使GPU租赁服务商确保签订能够抵御计算价格快速下降的合同——即尽可能签订长期合同。从客户的角度来看，他们可能更倾向于灵活的承诺，选择短期合同。  
+- 我们评估了GPU租赁用户关心的特性，包括：  
+- \- 安全性  
+- \- 生命周期和技术专长  
+- \- Slurm和Kubernetes  
+- \- 存储  
+- \- NCCL/RCCL网络性能  
+- \- 可靠性和服务水平协议（SLA）  
+- \- 自动化主动和被动健康检查与监控  
+- \- 消费模型、性价比和可用性  
+- \- 技术合作伙伴关系  
+- 我们将ClusterMAX评级系统分为五个等级：  
+- \- ClusterMAX铂金级  
+- \- ClusterMAX黄金级  
+- \- ClusterMAX白银级  
+- \- ClusterMAX青铜级  
+- \- 表现不佳级  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGicnuLSqdHia8CibdicGuP4Yj2Y8zfoKYtLNwm0Wu8G7P85QvsVsgGttHAg/640?wx_fmt=png&from=appmsg)
+- 1\. 全球AI加速器的安装基数：我们利用加速器行业模型确定迄今为止每款GPU SKU的安装基数，并根据供应链分析估算未来GPU出货量。  
+- 2\. AI集群的TCO：我们计算AI集群的TCO，包括AI服务器、网络、存储、安装和服务的资本成本，以及托管租赁、电力成本、远程操作和支持工程师及互联网连接等运营成本。  
+- 下表提供了一个简单的预测工作示例。在此，我们看到GB200 NVL72的推理单位成本（$/M tokens）比H100低75%，训练成本（$/hr per effective PFLOP）低56%。这意味着，如果GB200 NVL72设定了市场计算成本，那么H100的每小时定价必须比GB200 NVL72低65%，买家才会对两者租赁无差别。H100的租赁价格需设定为每GPU每小时0.98美元，才能与定价为每GPU每小时2.20美元的GB200 NVL72竞争。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGl4X42iaPsYfYvjYJZPIibvmgficvlzmficXhFsGiaor0UgpcTSrXxqfu67Q/640?wx_fmt=png&from=appmsg)
+- 为了制定ClusterMAX评级，我们与众多GPU租赁用户进行了交流，了解他们对GPU的需求和期望。根据这些讨论，我们在评估中考虑了以下属性：  
+- \- 安全性  
+- \- 生命周期和技术专长  
+- \- 可靠性/服务水平协议（SLA）  
+- \- Slurm和Kubernetes服务  
+- \- NCCL/RCCL网络性能  
+- \- 存储  
+- \- 主动/被动健康检查与监控  
+- \- 定价和消费模型  
+- \- 技术合作伙伴关系 
+- 除了PKeys外，在InfiniBand上，GPU运营商还必须设置其他密钥以确保适当的安全性，并防止InfiniBand网络被轻易劫持：  
+- \- 子网管理密钥（SM Key）必须设置，以防止未经授权的子网管理器/UFM被部署。  
+- \- 管理密钥（MKey）也必须设置，以保护网络结构免受未经授权的配置更改。  
+- \- 为防止网络的拥塞控制功能被劫持，必须设置拥塞控制密钥（CC Key），即使在非阻塞IB网络中也需如此。  
+- \- 对于启用了SHARP网络归约的InfiniBand网络，必须启用聚合管理密钥（AM Key），以防止InfiniBand的SHARP聚合管理器被劫持。  
+- 相关链接：  
+- \- https://www.wiz.io/blog/nvidia-ai-vulnerability-deep-dive-cve-2024-0132  
+- \- https://www.wiz.io/blog/wiz-research-critical-nvidia-ai-vulnerability  
+- \- https://nvidia.custhelp.com/app/answers/detail/a\_id/5614  
+- \- https://nvd.nist.gov/vuln/detail/CVE-2025-23359  
+- \- https://nvidia.custhelp.com/app/answers/detail/a\_id/5599  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGMx0W5lgHtiaibY027MvPJicJEpZiaXsGt2YcV4OUjqCAXKU2lXjWGESiaGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGTBJ9icKpC5M88EEeqxF5odwFMDe4piaJnl5n2vdbZibHTSSHUf2v7ic1ag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGiaqz8MfnXGG8mRllhlP61nSPlXNSGlWyMJVgCJJSYSJ65r9aL0JDVug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGt6gnGO8324NTNLqukOOZibnvdjkT66INJ7u6ia2B7NfVUMYf1gZcggibA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGnQ6PJ7bs0MBX1iaLc4AT8X8lnXPVEcALAicKWVGhbxtPJ1G3sRgQSGeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJG2cX5MhDIVal4WPoyd6HgpYF4iccqpKMgI3k9LwYicT5ibGkesL5RtjUGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGc7SiaA4c3EPGIgYGtibTS1qITSM8YUVbAQvO75btBwb9PpYJ2k7ibJ9yA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGmayH1yrCagqLLGWOvo4wrkfRa4RVgQIiaqMLe5r5j7jVHkpqxN4XtEg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGN8ibH3GzicC8t6nice6dZroPPoSSTsYP2Q7mWZY0LL1uZWMxHwMicr4IyA/640?wx_fmt=png&from=appmsg)
+- GPU计算价格以每小时每GPU的美元表示——基于H100 SXM搭配8x400G InfiniBand的典型按需价格为2.99美元/小时/GPU，租用一台8 GPU的服务器每小时成本为23.92美元，每天为574.08美元。
+- \- 按需（On-demand）：GPU计算购买者根据实际使用GPU实例/服务器的时间付费，计算价格可能会有调整。这种方式提供最大灵活性，常用于开发、突发推理或业余工作。然而，在三种主要选择中价格通常最高。目前最佳按需定价为每小时每GPU 2.99美元。
+- \- 抢占式（Spot）：也被称为预占式，与按需类似，按实际使用时间收费，但使用可能随时被中断，以让位于其他工作负载或用户。最适合不需要实时处理的任务，尽管平稳恢复作业仍是一项发展中的能力。抢占式实例最适合推理工作负载或可在1分钟通知后中断的批处理作业。没有人将抢占式实例用于训练，因为在多节点实例上随机中断极具破坏性。抢占式定价为Neocloud提供灵活性，以快速为更重要客户或更具利润的工作负载释放容量。抢占式价格可能低于按需——我们见过2.00美元甚至1.00至2.00美元范围内的报价。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGhkHfWicx63KKiaeZkSkDPCGkckaVPeFXGaXxdNv8WbKSpiamg3ShGGLCg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGL0RJxswiaylkWuMoxeX3lFQicgDDnxia67zu3oIGV8WlribeoDx6DwV1hw/640?wx_fmt=png&from=appmsg)
+- ...(其余 34 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picleD5BxtrRM4jglewzClJGbHoPKZH6IowjESs2U2ECNPfdvYOeJK9oVkcJ8szFbXvjk4E846MbmA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 核心观点  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGTwestarSmX3B9Yx3BkRJSmrwaFdbukXPtgJqvxYamRZw2DbrUQeUVA/640?wx_fmt=png&from=appmsg)
+- \- 引言  
+- \- 执行摘要  
+- \- GPU云ClusterMAX评级系统  
+- \- Jensen Huang，首席收入破坏者  
+- \- GPU云ClusterMAX评级系统指南  
+- \- 安全性  
+- \- 生命周期和技术专长  
+- \- Slurm和Kubernetes  
+- \- 存储  
+- \- NCCL/RCCL网络性能  
+- \- 可靠性和服务水平协议（SLA）  
+- \- 自动化主动和被动健康检查与监控  
+- \- 消费模型、性价比和可用性  
+- \- 技术合作伙伴关系  
+- \- 对AMD和Nvidia的建议  
+- \- ClusterMAX铂金级GPU服务商  
+-   - CoreWeave  
+- \- ClusterMAX黄金级GPU服务商  
+-   - Crusoe  
+-   - Nebius  
+-   - Oracle Cloud Infrastructure  
+-   - Azure  
+-   - Together AI  
+-   - LeptonAI  
+- \- ClusterMAX白银级GPU服务商  
+-   - AWS  
+-   - Lambda Labs  
+-   - Firmus/Sustainable Metal Cloud  
+-   - Scaleway  
+- \- ClusterMAX青铜级GPU服务商  
+-   - Google Cloud  
+-   - 其他青铜级服务商  
+- \- ClusterMAX表现不佳级GPU服务商  
+- \- 2024年AI Neocloud GPU租赁价格趋势  
+- \- 订阅内容  
+- \- H100租赁市场价格（按需和合同制）  
+- \- GPU租赁定价：未来走势如何？  
+- \- 超大规模云与Neocloud定价对比  
+- \- TCO  
+- \- 集群回报与情景分析  
+- \- 需求争议——推理与多模态会拯救GPU租赁市场吗？  
+- \- 将SemiAnalysis TCO框架应用于CoreWeave  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGkqLY8cllZlnJicQz4hrUcreByO60uJ15iaHJdgpctuhGHpnibmmqpe7ag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGcRhTPWpPxXXxk9icjYjicOZUwaRe0wqMGPTcNy2nHhk4VzPiaVs6sEGlg/640?wx_fmt=png&from=appmsg)
+- 1.  SemiAnalysis开发了全球首款GPU云评级系统，我们将其命名为ClusterMAX。我们从普通理性客户的角度对GPU进行评级。  
+- 2.  SemiAnalysis已独立测试了数十款GPU，ClusterMAX目前覆盖了按GPU容量计算的整个GPU市场的约90%。  
+- 3.  当前GPU云行业的整体标准较低。ClusterMAX旨在提供一套指南，帮助提升整个GPU云行业的水平。ClusterMAX指南评估了大多数GPU租赁用户关心的功能特性。  
+- 4.  ClusterMAX分为五个等级：铂金级、黄金级、白银级、青铜级和表现不佳级。  
+- 5.  我们将每隔3至6个月定期开展ClusterMAX评级和评估活动，以反映各类GPU的改进情况，并为客户提供最新的GPU信息。  
+- 6.  ClusterMAX铂金级代表正在提升行业标准的GPU云，目前仅有一家GPU云服务商——CoreWeave——达到这一级别。  
+- 7.  CoreWeave是目前唯一一家非超大规模云服务商，能够可靠运营超过1万个H100 GPU的大规模集群。  
+- 8.  部分ClusterMAX青铜级服务商已开始显著努力迎头赶上，例如Google Cloud。我们认为，到下次重新评估时，Google Cloud有望快速晋升至ClusterMAX黄金级甚至铂金级。  
+- 9.  企业主要从超大规模云服务商和CoreWeave租赁GPU。企业很少从新兴Neocloud租赁。  
+- 10.  超大规模云服务商的GPU租赁价格高于Neocloud巨头和新兴Neocloud，因为超大规模云主要服务于企业市场。  
+- 11.  在超大规模云中，Oracle提供的GPU租赁价格处于最低水平之一。  
+- 12.  在技术能力出色的GPU云中，Nebius提供最低的绝对价格以及最优的短期至中期租赁条款。Crusoe也提供合理的定价和合同条款，同时具备强大的技术能力。  
+- 13.  正如我们在2023年12月发布的《GPU云市场分析报告》文章中首次讨论的，技术进步意味着计算成本随时间下降，我们现在认为GPU租赁市场已转为买方市场。目前有上百家GPU云服务商在争夺基本相同的客户群。  
+- 14.  DeepSeek的推出暂时稳定了H200租赁价格，甚至带来短期上涨，但从中长期来看，价格仍在下降。  
+- 15.  首席收入破坏者Jensen Huang上周表示：“当Blackwell开始批量出货时，Hopper甚至可能无人问津。”从GPU运营商的角度来看，这应促使GPU租赁服务商确保签订能够抵御计算价格快速下降的合同——即尽可能签订长期合同。从客户的角度来看，他们可能更倾向于灵活的承诺，选择短期合同。  
+- 我们评估了GPU租赁用户关心的特性，包括：  
+- \- 安全性  
+- \- 生命周期和技术专长  
+- \- Slurm和Kubernetes  
+- \- 存储  
+- \- NCCL/RCCL网络性能  
+- \- 可靠性和服务水平协议（SLA）  
+- \- 自动化主动和被动健康检查与监控  
+- \- 消费模型、性价比和可用性  
+- \- 技术合作伙伴关系  
+- 我们将ClusterMAX评级系统分为五个等级：  
+- \- ClusterMAX铂金级  
+- \- ClusterMAX黄金级  
+- \- ClusterMAX白银级  
+- \- ClusterMAX青铜级  
+- \- 表现不佳级  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGicnuLSqdHia8CibdicGuP4Yj2Y8zfoKYtLNwm0Wu8G7P85QvsVsgGttHAg/640?wx_fmt=png&from=appmsg)
+- 1\. 全球AI加速器的安装基数：我们利用加速器行业模型确定迄今为止每款GPU SKU的安装基数，并根据供应链分析估算未来GPU出货量。  
+- 2\. AI集群的TCO：我们计算AI集群的TCO，包括AI服务器、网络、存储、安装和服务的资本成本，以及托管租赁、电力成本、远程操作和支持工程师及互联网连接等运营成本。  
+- 下表提供了一个简单的预测工作示例。在此，我们看到GB200 NVL72的推理单位成本（$/M tokens）比H100低75%，训练成本（$/hr per effective PFLOP）低56%。这意味着，如果GB200 NVL72设定了市场计算成本，那么H100的每小时定价必须比GB200 NVL72低65%，买家才会对两者租赁无差别。H100的租赁价格需设定为每GPU每小时0.98美元，才能与定价为每GPU每小时2.20美元的GB200 NVL72竞争。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGl4X42iaPsYfYvjYJZPIibvmgficvlzmficXhFsGiaor0UgpcTSrXxqfu67Q/640?wx_fmt=png&from=appmsg)
+- 为了制定ClusterMAX评级，我们与众多GPU租赁用户进行了交流，了解他们对GPU的需求和期望。根据这些讨论，我们在评估中考虑了以下属性：  
+- \- 安全性  
+- \- 生命周期和技术专长  
+- \- 可靠性/服务水平协议（SLA）  
+- \- Slurm和Kubernetes服务  
+- \- NCCL/RCCL网络性能  
+- \- 存储  
+- \- 主动/被动健康检查与监控  
+- \- 定价和消费模型  
+- \- 技术合作伙伴关系 
+- 除了PKeys外，在InfiniBand上，GPU运营商还必须设置其他密钥以确保适当的安全性，并防止InfiniBand网络被轻易劫持：  
+- \- 子网管理密钥（SM Key）必须设置，以防止未经授权的子网管理器/UFM被部署。  
+- \- 管理密钥（MKey）也必须设置，以保护网络结构免受未经授权的配置更改。  
+- \- 为防止网络的拥塞控制功能被劫持，必须设置拥塞控制密钥（CC Key），即使在非阻塞IB网络中也需如此。  
+- \- 对于启用了SHARP网络归约的InfiniBand网络，必须启用聚合管理密钥（AM Key），以防止InfiniBand的SHARP聚合管理器被劫持。  
+- 相关链接：  
+- \- https://www.wiz.io/blog/nvidia-ai-vulnerability-deep-dive-cve-2024-0132  
+- \- https://www.wiz.io/blog/wiz-research-critical-nvidia-ai-vulnerability  
+- \- https://nvidia.custhelp.com/app/answers/detail/a\_id/5614  
+- \- https://nvd.nist.gov/vuln/detail/CVE-2025-23359  
+- \- https://nvidia.custhelp.com/app/answers/detail/a\_id/5599  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGMx0W5lgHtiaibY027MvPJicJEpZiaXsGt2YcV4OUjqCAXKU2lXjWGESiaGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGTBJ9icKpC5M88EEeqxF5odwFMDe4piaJnl5n2vdbZibHTSSHUf2v7ic1ag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGiaqz8MfnXGG8mRllhlP61nSPlXNSGlWyMJVgCJJSYSJ65r9aL0JDVug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGt6gnGO8324NTNLqukOOZibnvdjkT66INJ7u6ia2B7NfVUMYf1gZcggibA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGnQ6PJ7bs0MBX1iaLc4AT8X8lnXPVEcALAicKWVGhbxtPJ1G3sRgQSGeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJG2cX5MhDIVal4WPoyd6HgpYF4iccqpKMgI3k9LwYicT5ibGkesL5RtjUGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGc7SiaA4c3EPGIgYGtibTS1qITSM8YUVbAQvO75btBwb9PpYJ2k7ibJ9yA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGmayH1yrCagqLLGWOvo4wrkfRa4RVgQIiaqMLe5r5j7jVHkpqxN4XtEg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGN8ibH3GzicC8t6nice6dZroPPoSSTsYP2Q7mWZY0LL1uZWMxHwMicr4IyA/640?wx_fmt=png&from=appmsg)
+- GPU计算价格以每小时每GPU的美元表示——基于H100 SXM搭配8x400G InfiniBand的典型按需价格为2.99美元/小时/GPU，租用一台8 GPU的服务器每小时成本为23.92美元，每天为574.08美元。
+- \- 按需（On-demand）：GPU计算购买者根据实际使用GPU实例/服务器的时间付费，计算价格可能会有调整。这种方式提供最大灵活性，常用于开发、突发推理或业余工作。然而，在三种主要选择中价格通常最高。目前最佳按需定价为每小时每GPU 2.99美元。
+- \- 抢占式（Spot）：也被称为预占式，与按需类似，按实际使用时间收费，但使用可能随时被中断，以让位于其他工作负载或用户。最适合不需要实时处理的任务，尽管平稳恢复作业仍是一项发展中的能力。抢占式实例最适合推理工作负载或可在1分钟通知后中断的批处理作业。没有人将抢占式实例用于训练，因为在多节点实例上随机中断极具破坏性。抢占式定价为Neocloud提供灵活性，以快速为更重要客户或更具利润的工作负载释放容量。抢占式价格可能低于按需——我们见过2.00美元甚至1.00至2.00美元范围内的报价。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGhkHfWicx63KKiaeZkSkDPCGkckaVPeFXGaXxdNv8WbKSpiamg3ShGGLCg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picleD5BxtrRM4jglewzClJGL0RJxswiaylkWuMoxeX3lFQicgDDnxia67zu3oIGV8WlribeoDx6DwV1hw/640?wx_fmt=png&from=appmsg)
+- ...(其余 34 行省略)

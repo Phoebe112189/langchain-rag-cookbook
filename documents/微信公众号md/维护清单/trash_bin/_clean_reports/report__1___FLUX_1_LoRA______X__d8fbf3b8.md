@@ -1,0 +1,261 @@
+# 删除报告：如何以_1_美元的价格训练_FLUX_1_LoRA______X_射线（或任何类型的图像）培训的分步指南.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/如何以_1_美元的价格训练_FLUX_1_LoRA______X_射线（或任何类型的图像）培训的分步指南.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__1___FLUX_1_LoRA______X__d8fbf3b8.md
+
+## 统计
+- 原始行数: 359
+- 正则后行数: 286
+- 最终行数: 286
+- 正则删除行数(估算): 122
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 122
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtu9TJUicXZGKIY0xriaVQjgowibufctUW85aYexrjk59aOmAjNTCmunYTg/0?wx_fmt=jpeg)
+- 如何以 1 美元的价格训练 FLUX.1 LoRA ---- X 射线（或任何类型的图像）培训的分步指南
+- 杰罗尼莫 杰罗尼莫 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtbb3hd824JxeU03rN9oZTPiaTXMj7kANfia2mpYtibsKyBWJZic0VnIM0dQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtTFLrLbAiapkJaT0UpArDxGUXXXHHm9CC7MFOd0NxAiaoicISLFf4I9vTA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKticDQm3T9rNLxSTg3lIJGLQov9RIGhp11iaicyia350JAX1efiaBuue9P6kQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtIWbswNJZ96VlngxL9Ieoa5afaU2uq6EkQ0Za10gZK1jCOoL2xdCZSQ/640?wx_fmt=png&from=appmsg)
+- 在社区云上选择 NVIDIA GeForce RTX 4090，每小时 0.44 美元，在速度和价格之间取得了良好的平衡。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtDcia6So0vUO0I74JfhOibPsIn4YohmTMmr4Tw9iasjoCUDYJZKQKVSxsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKt3WhkC3juIEzULmEhVmfofpOe0ibS2eKK5uGkiawWiaw0alqLSor4XeKhA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKt7HK4gQsT0z5gRibrk0PsKj6owYgr9d0r3nxNb0YeCJCIbca9heJxauQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtf33seKy7ksBiaiae7efDtlPBWEAQcS70uyjribQ578n0M0nfj2CVK96UA/640?wx_fmt=png&from=appmsg)
+- ! cd /workspace   
+- !git clone https://github.com/ostris/ai-toolkit.git   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtOm8ibON4XjoG4Of7uo2JD3XzPqo8xbpFvpceSwUdazswRorVichVDfvQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKt3iboY5ianVNEOEGSYlXDSWXClHPp5BjTVXpt4q8MQQDZo8UibYl0sWBaw/640?wx_fmt=png&from=appmsg)
+- 输入文件夹 = “/工作区/图像”  
+- 输出文件夹 = “/工作区/输出”  
+- 触发字 = “eksray”  
+-  LORA\_RANK = 16  
+- 批次大小 = 1  
+- 学习率 = 0.0001  
+- 步骤\_训练 = 3000  
+- 步骤\_保存 = 250  
+- 从集合导入OrderedDict   
+- job\_to\_run = OrderedDict(\[   
+-     ( 'job' , 'extension' ),   
+-     ( 'config' , OrderedDict(\[   
+-         \# 此名称将是文件夹和文件名名称  
+-         ( 'name' , 'my\_first\_flux\_lora\_v1' ),   
+-         ( 'process' , \[   
+-             OrderedDict(\[   
+-                 ( 'type' , 'sd\_trainer' ),   
+-                 ( 'training\_folder' , OUTPUT\_FOLDER),   
+-                 ( 'performance\_log\_every' , 100 ),   
+-                 ( 'device' , 'cuda:0' ),   
+-                 ( 'trigger\_word' , TRIGGER\_WORD),   
+-                 ( 'network' , OrderedDict(\[   
+-                     ( 'type' , 'lora' ),   
+-                     ( 'linear' , LORA\_RANK),   
+-                     ( 'linear\_alpha' , LORA\_RANK)   
+-                 \])),   
+-                 （'save'，OrderedDict（\[   
+-                     （'dtype'，'float16'），   #保存的精度  
+-                     （'save\_every'，STEPS\_SAVE），   #每隔这么多步保存一次  
+-                     （'max\_step\_saves\_to\_keep'，10）   #保留多少个间歇性保存  
+-                 \]）），  
+-                 （'datasets'，\[   
+-                     #数据集是图像的文件夹。标题需要是与图像同名的txt文件  
+-                     #例如image2.jpg和image2.txt。目前仅支持jpg，jpeg和png   
+-                     #图像将自动调整大小并放入指定的分辨率  
+-                     OrderedDict（\[   
+-                         （'folder\_path'，INPUT\_FOLDER），  
+-                         （'caption\_ext'，'txt'），  
+-                         （'caption\_dropout\_rate'，0.05），   #将在5％的时间内删除标题  
+-                         （‘shuffle\_tokens’，False ),   \# 随机排列标题顺序，以逗号分隔  
+-                         ('cache\_latents\_to\_disk' , True ),   \# 除非你知道自己在做什么，否则请将其保留为 true  
+-                          ( 'resolution' , \[ 512 , 768 , 1024 \])   \# flux 享有多种分辨率  
+-                     \])   
+-                 \]),   
+-                 ( 'train' , OrderedDict(\[   
+-                     ( 'batch\_size' , BATCHSIZE),   
+-                     ( 'steps' , STEPS\_TRAIN),   \# 训练的总步骤数 500 - 4000 是一个很好的范围  
+-                     ( 'gradient\_accumulation\_steps' , 1 ),   
+-                     ( 'train\_unet' , True ),   
+-                     ( 'train\_text\_encoder' , False ),   \# 可能不适用于 flux  
+-                      ( 'content\_or\_style' , 'balanced' ),   \# content、style、balanced  
+-                      ( 'gradient\_checkpointing' , True ),   \# 除非你有大量 vram，否则需要启用它  
+-                     ( 'noise\_scheduler' , 'flowmatch' ),   \# 仅用于训练  
+-                     ( 'optimizer' , 'adamw8bit' ),   
+-                     ( 'lr' , LEARNING\_RATE),   
+-                     \# ema 将使学习更加平滑，但可能会减慢学习速度。建议保留。  
+-                      ( 'ema\_config' , OrderedDict(\[   
+-                         ( 'use\_ema' , True ),   
+-                         ( 'ema\_decay' , 0.99 )   
+-                     \])),   
+-                     \# 如果 gpu 支持 flux，则可能需要此功能，其他 dtypes 可能无法正常工作  
+-                     ( 'dtype' , 'bf16' )   
+-                 \])),   
+-                 ( 'model' , OrderedDict(\[   
+-                     \# huggingface 模型名称或路径  
+-                     ( 'name\_or\_path' , 'black-forest-labs/FLUX.1-dev' ),   
+-                     ( 'is\_flux' , True ),  
+-                     ( 'quantize' , True ),   #运行8位混合精度  
+-                     #('low\_vram', True), # 如果 GPU 已连接到您的显示器，请取消注释。它将使用较少的 vram 进行量化，但速度较慢。  
+-                  \])),   
+-                 ( 'sample' , OrderedDict(\[   
+-                     ( 'sampler' , 'flowmatch' ),   \# 必须匹配 train.noise\_scheduler  
+-                      ( 'sample\_every' , STEPS\_SAMPLE),   \# 每隔这么多步进行采样  
+-                     ( 'width' , 1024 ),   
+-                     ( 'height' , 1024 ),   
+-                     ( 'prompts' , \[   
+-                         \# 您可以在此处将 \[trigger\] 添加到提示中，它将被替换为触发词  
+-                         '波音 747 的 xray \[trigger\]' ,   
+-                         '拿着咖啡杯的女人的 xray \[trigger\]' ,   
+-                         '狗的 xray \[trigger\]' ,   
+-                     \]),   
+-                     ( 'neg' , '' ),   \# 未在通量上使用  
+-                     ( 'seed' , 42 ),   
+-                     ( 'walk\_seed' , True ),   
+-                     ( 'guidance\_scale' , 4 ),   
+-                     ( 'sample\_steps' , 20 )   
+-                 \]))   
+-             \])   
+-         \])   
+-     \])),   
+-     \# 您可以在此处添加任何其他元信息。\[name\] 在顶部被替换为配置名称  
+-     ( 'meta' , OrderedDict(\[   
+-         ( 'name' , '\[name\]' ),   
+-         ( 'version' , '1.0' )   
+-     \]))   
+- 导入操作系统  
+- 导入系统  
+- sys.path.append （ ' /workspace/ai-toolkit'）  
+- 从 toolkit.job导入run\_job   
+- run\_job（job\_to\_run）  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtPpViczmgH7SJFm782vuuKNDplicED36aPYvnpuHlwiaw0a3HXZELnQByg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtDcUYZMrvwa1ROuWrianZ9qicDOwSEkbLicEw3DIV7RrZJBVo7cPiaRobvg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtr3Vnia8icTjgcQScjOWkFeyMo9MLmPocN1jQbXwEicNjN7oKmNr1vO0rg/640?wx_fmt=png&from=appmsg)
+- ...(其余 2 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtu9TJUicXZGKIY0xriaVQjgowibufctUW85aYexrjk59aOmAjNTCmunYTg/0?wx_fmt=jpeg)
+- 如何以 1 美元的价格训练 FLUX.1 LoRA ---- X 射线（或任何类型的图像）培训的分步指南
+- 杰罗尼莫 杰罗尼莫 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtbb3hd824JxeU03rN9oZTPiaTXMj7kANfia2mpYtibsKyBWJZic0VnIM0dQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtTFLrLbAiapkJaT0UpArDxGUXXXHHm9CC7MFOd0NxAiaoicISLFf4I9vTA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKticDQm3T9rNLxSTg3lIJGLQov9RIGhp11iaicyia350JAX1efiaBuue9P6kQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtIWbswNJZ96VlngxL9Ieoa5afaU2uq6EkQ0Za10gZK1jCOoL2xdCZSQ/640?wx_fmt=png&from=appmsg)
+- 在社区云上选择 NVIDIA GeForce RTX 4090，每小时 0.44 美元，在速度和价格之间取得了良好的平衡。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtDcia6So0vUO0I74JfhOibPsIn4YohmTMmr4Tw9iasjoCUDYJZKQKVSxsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKt3WhkC3juIEzULmEhVmfofpOe0ibS2eKK5uGkiawWiaw0alqLSor4XeKhA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKt7HK4gQsT0z5gRibrk0PsKj6owYgr9d0r3nxNb0YeCJCIbca9heJxauQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtf33seKy7ksBiaiae7efDtlPBWEAQcS70uyjribQ578n0M0nfj2CVK96UA/640?wx_fmt=png&from=appmsg)
+- ! cd /workspace   
+- !git clone https://github.com/ostris/ai-toolkit.git   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtOm8ibON4XjoG4Of7uo2JD3XzPqo8xbpFvpceSwUdazswRorVichVDfvQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKt3iboY5ianVNEOEGSYlXDSWXClHPp5BjTVXpt4q8MQQDZo8UibYl0sWBaw/640?wx_fmt=png&from=appmsg)
+- 输入文件夹 = “/工作区/图像”  
+- 输出文件夹 = “/工作区/输出”  
+- 触发字 = “eksray”  
+-  LORA\_RANK = 16  
+- 批次大小 = 1  
+- 学习率 = 0.0001  
+- 步骤\_训练 = 3000  
+- 步骤\_保存 = 250  
+- 从集合导入OrderedDict   
+- job\_to\_run = OrderedDict(\[   
+-     ( 'job' , 'extension' ),   
+-     ( 'config' , OrderedDict(\[   
+-         \# 此名称将是文件夹和文件名名称  
+-         ( 'name' , 'my\_first\_flux\_lora\_v1' ),   
+-         ( 'process' , \[   
+-             OrderedDict(\[   
+-                 ( 'type' , 'sd\_trainer' ),   
+-                 ( 'training\_folder' , OUTPUT\_FOLDER),   
+-                 ( 'performance\_log\_every' , 100 ),   
+-                 ( 'device' , 'cuda:0' ),   
+-                 ( 'trigger\_word' , TRIGGER\_WORD),   
+-                 ( 'network' , OrderedDict(\[   
+-                     ( 'type' , 'lora' ),   
+-                     ( 'linear' , LORA\_RANK),   
+-                     ( 'linear\_alpha' , LORA\_RANK)   
+-                 \])),   
+-                 （'save'，OrderedDict（\[   
+-                     （'dtype'，'float16'），   #保存的精度  
+-                     （'save\_every'，STEPS\_SAVE），   #每隔这么多步保存一次  
+-                     （'max\_step\_saves\_to\_keep'，10）   #保留多少个间歇性保存  
+-                 \]）），  
+-                 （'datasets'，\[   
+-                     #数据集是图像的文件夹。标题需要是与图像同名的txt文件  
+-                     #例如image2.jpg和image2.txt。目前仅支持jpg，jpeg和png   
+-                     #图像将自动调整大小并放入指定的分辨率  
+-                     OrderedDict（\[   
+-                         （'folder\_path'，INPUT\_FOLDER），  
+-                         （'caption\_ext'，'txt'），  
+-                         （'caption\_dropout\_rate'，0.05），   #将在5％的时间内删除标题  
+-                         （‘shuffle\_tokens’，False ),   \# 随机排列标题顺序，以逗号分隔  
+-                         ('cache\_latents\_to\_disk' , True ),   \# 除非你知道自己在做什么，否则请将其保留为 true  
+-                          ( 'resolution' , \[ 512 , 768 , 1024 \])   \# flux 享有多种分辨率  
+-                     \])   
+-                 \]),   
+-                 ( 'train' , OrderedDict(\[   
+-                     ( 'batch\_size' , BATCHSIZE),   
+-                     ( 'steps' , STEPS\_TRAIN),   \# 训练的总步骤数 500 - 4000 是一个很好的范围  
+-                     ( 'gradient\_accumulation\_steps' , 1 ),   
+-                     ( 'train\_unet' , True ),   
+-                     ( 'train\_text\_encoder' , False ),   \# 可能不适用于 flux  
+-                      ( 'content\_or\_style' , 'balanced' ),   \# content、style、balanced  
+-                      ( 'gradient\_checkpointing' , True ),   \# 除非你有大量 vram，否则需要启用它  
+-                     ( 'noise\_scheduler' , 'flowmatch' ),   \# 仅用于训练  
+-                     ( 'optimizer' , 'adamw8bit' ),   
+-                     ( 'lr' , LEARNING\_RATE),   
+-                     \# ema 将使学习更加平滑，但可能会减慢学习速度。建议保留。  
+-                      ( 'ema\_config' , OrderedDict(\[   
+-                         ( 'use\_ema' , True ),   
+-                         ( 'ema\_decay' , 0.99 )   
+-                     \])),   
+-                     \# 如果 gpu 支持 flux，则可能需要此功能，其他 dtypes 可能无法正常工作  
+-                     ( 'dtype' , 'bf16' )   
+-                 \])),   
+-                 ( 'model' , OrderedDict(\[   
+-                     \# huggingface 模型名称或路径  
+-                     ( 'name\_or\_path' , 'black-forest-labs/FLUX.1-dev' ),   
+-                     ( 'is\_flux' , True ),  
+-                     ( 'quantize' , True ),   #运行8位混合精度  
+-                     #('low\_vram', True), # 如果 GPU 已连接到您的显示器，请取消注释。它将使用较少的 vram 进行量化，但速度较慢。  
+-                  \])),   
+-                 ( 'sample' , OrderedDict(\[   
+-                     ( 'sampler' , 'flowmatch' ),   \# 必须匹配 train.noise\_scheduler  
+-                      ( 'sample\_every' , STEPS\_SAMPLE),   \# 每隔这么多步进行采样  
+-                     ( 'width' , 1024 ),   
+-                     ( 'height' , 1024 ),   
+-                     ( 'prompts' , \[   
+-                         \# 您可以在此处将 \[trigger\] 添加到提示中，它将被替换为触发词  
+-                         '波音 747 的 xray \[trigger\]' ,   
+-                         '拿着咖啡杯的女人的 xray \[trigger\]' ,   
+-                         '狗的 xray \[trigger\]' ,   
+-                     \]),   
+-                     ( 'neg' , '' ),   \# 未在通量上使用  
+-                     ( 'seed' , 42 ),   
+-                     ( 'walk\_seed' , True ),   
+-                     ( 'guidance\_scale' , 4 ),   
+-                     ( 'sample\_steps' , 20 )   
+-                 \]))   
+-             \])   
+-         \])   
+-     \])),   
+-     \# 您可以在此处添加任何其他元信息。\[name\] 在顶部被替换为配置名称  
+-     ( 'meta' , OrderedDict(\[   
+-         ( 'name' , '\[name\]' ),   
+-         ( 'version' , '1.0' )   
+-     \]))   
+- 导入操作系统  
+- 导入系统  
+- sys.path.append （ ' /workspace/ai-toolkit'）  
+- 从 toolkit.job导入run\_job   
+- run\_job（job\_to\_run）  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtPpViczmgH7SJFm782vuuKNDplicED36aPYvnpuHlwiaw0a3HXZELnQByg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtDcUYZMrvwa1ROuWrianZ9qicDOwSEkbLicEw3DIV7RrZJBVo7cPiaRobvg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLaPzdJb2iaib9FNsg4bVLAKtr3Vnia8icTjgcQScjOWkFeyMo9MLmPocN1jQbXwEicNjN7oKmNr1vO0rg/640?wx_fmt=png&from=appmsg)
+- ...(其余 2 行省略)

@@ -1,0 +1,141 @@
+{
+    "company_focus": "DELL, WDC, HP Inc.",
+    "entities": [
+        {
+            "name": "DELL",
+            "type": "Company"
+        },
+        {
+            "name": "WDC",
+            "type": "Company"
+        },
+        {
+            "name": "HP Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "Citi Research",
+            "type": "Company"
+        },
+        {
+            "name": "Asiya Merchant",
+            "type": "Person"
+        },
+        {
+            "name": "DRAM ASP",
+            "type": "Metric"
+        },
+        {
+            "name": "NAND ASP",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Server",
+            "type": "Metric"
+        },
+        {
+            "name": "PC Demand",
+            "type": "Metric"
+        },
+        {
+            "name": "Datacenter Infrastructure",
+            "type": "Sector"
+        },
+        {
+            "name": "Commodity Costs",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citi Research",
+            "target": "DRAM ASP",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "+88%",
+                "logic": "紧缺供应与高价值AI工作负载驱动价格大幅上涨"
+            }
+        },
+        {
+            "source": "Citi Research",
+            "target": "NAND ASP",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "+74%",
+                "logic": "存储厂商维持生产纪律及下游AI基础设施需求推动"
+            }
+        },
+        {
+            "source": "DELL",
+            "target": "Target Price",
+            "type": "Valuation",
+            "properties": {
+                "year": "2026-E",
+                "value": "$175",
+                "logic": "基于14.5倍市盈率，反映AI服务器组合的增长动能"
+            }
+        },
+        {
+            "source": "WDC",
+            "target": "Target Price",
+            "type": "Valuation",
+            "properties": {
+                "year": "2026-E",
+                "value": "$280",
+                "logic": "基于11倍2027财年EPS，与同类企业Kioxia估值对标"
+            }
+        },
+        {
+            "source": "HP Inc.",
+            "target": "Target Price",
+            "type": "Valuation",
+            "properties": {
+                "year": "2026-E",
+                "value": "$25",
+                "logic": "基于8倍2027财年EPS，受限于PC换机周期延迟及宏观压力"
+            }
+        },
+        {
+            "source": "AI Server",
+            "target": "DRAM BOM Cost Mix",
+            "type": "Impact_Analysis",
+            "properties": {
+                "year": "2026-E",
+                "value": "6%",
+                "logic": "假设DRAM成本上涨85%后对AI服务器物料清单的影响"
+            }
+        },
+        {
+            "source": "Core Server",
+            "target": "DRAM BOM Cost Mix",
+            "type": "Impact_Analysis",
+            "properties": {
+                "year": "2026-E",
+                "value": "56%",
+                "logic": "核心服务器对内存价格波动最为敏感"
+            }
+        },
+        {
+            "source": "Total Client PCs",
+            "target": "Units",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "267M",
+                "logic": "预测同比下滑2%，反映消费者支出谨慎及涨价影响"
+            }
+        },
+        {
+            "source": "Commodity Costs",
+            "target": "Hardware Demand",
+            "type": "Negative_Impact",
+            "properties": {
+                "year": "2026-E",
+                "value": "Muted",
+                "logic": "组件成本通胀导致PC和消费级设备需求受压"
+            }
+        }
+    ]
+}

@@ -1,0 +1,201 @@
+{
+    "company_focus": "US Electrical Equipment & Multi-Industry / UBS",
+    "entities": [
+        {
+            "name": "UBS",
+            "type": "Company"
+        },
+        {
+            "name": "Parker Hannifin (PH)",
+            "type": "Company"
+        },
+        {
+            "name": "Honeywell (HON)",
+            "type": "Company"
+        },
+        {
+            "name": "Emerson (EMR)",
+            "type": "Company"
+        },
+        {
+            "name": "3M (MMM)",
+            "type": "Company"
+        },
+        {
+            "name": "Dover (DOV)",
+            "type": "Company"
+        },
+        {
+            "name": "Vertiv (VRT)",
+            "type": "Company"
+        },
+        {
+            "name": "Eaton (ETN)",
+            "type": "Company"
+        },
+        {
+            "name": "Hubbell (HUBB)",
+            "type": "Company"
+        },
+        {
+            "name": "Schneider Electric",
+            "type": "Company"
+        },
+        {
+            "name": "AI Infrastructure",
+            "type": "Sector"
+        },
+        {
+            "name": "Industrial Equities",
+            "type": "Sector"
+        },
+        {
+            "name": "Non-AI Capex",
+            "type": "Sector"
+        },
+        {
+            "name": "Earnings Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "WACC",
+            "type": "Metric"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Macro"
+        },
+        {
+            "name": "XLI",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "UBS",
+            "target": "Industrial Equities",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2026",
+                "value": "Positive / Strong year",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "We expect 2026 to be another strong year for Industrial equities, repeating last year's outperformance.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Multi-Industry Sector",
+            "target": "Earnings Growth",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "12%",
+                "numeric_value": 0.12,
+                "unit": "percentage",
+                "logic": "We project Multi-Industry companies to grow earnings by 12%, on average, in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Infrastructure",
+            "target": "Spending",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "+33% growth",
+                "numeric_value": 0.33,
+                "unit": "percentage",
+                "logic": "We expect AI infrastructure spending to increase 60% over the next two years, with +33% growth in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Infrastructure",
+            "target": "Multi-Industry Sector",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Singular driver",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AI infrastructure spending has been the singular driver of higher orders and backlogs for many Multi-Industry companies.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Non-AI Capex",
+            "target": "Recovery",
+            "type": "MARKET_TREND",
+            "properties": {
+                "year": "2026-E",
+                "value": "Potential recovery",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "We see potential for recovery in non-AI capex, especially activity tied to industrial, manufacturing and MRO.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Parker Hannifin (PH)",
+            "target": "Non-AI Capex",
+            "type": "SECTOR_EXPOSURE",
+            "properties": {
+                "year": "2026",
+                "value": "Beneficiary",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Recovery in non-AI capex benefits companies like PH, HON, EMR, MMM, and DOV.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "XLI",
+            "target": "S&P 500",
+            "type": "COMPARATIVE_PERFORMANCE",
+            "properties": {
+                "year": "2025",
+                "value": "18% vs 16%",
+                "numeric_value": 0.02,
+                "unit": "percentage_spread",
+                "logic": "Last year's outperformance (XLI +18% vs. S&P +16%).",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "UBS",
+            "target": "Vertiv (VRT)",
+            "type": "EQUITY_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": 1.0,
+                "unit": "binary",
+                "logic": "Vertiv and Eaton remain top picks in the data center/AI infrastructure space.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "UBS",
+            "target": "Eaton (ETN)",
+            "type": "EQUITY_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": 1.0,
+                "unit": "binary",
+                "logic": "Eaton is identified as a beneficiary of both grid modernization and data center growth.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        }
+    ]
+}

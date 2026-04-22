@@ -1,0 +1,203 @@
+{
+    "company_focus": "China Macroeconomic & Equity Strategy / Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "Robin Xing",
+            "type": "Person"
+        },
+        {
+            "name": "Laura Wang",
+            "type": "Person"
+        },
+        {
+            "name": "Zheng Ning",
+            "type": "Person"
+        },
+        {
+            "name": "Jenny",
+            "type": "Person"
+        },
+        {
+            "name": "Get",
+            "type": "Person"
+        },
+        {
+            "name": "A-share Market",
+            "type": "Sector"
+        },
+        {
+            "name": "Hong Kong Equity Market",
+            "type": "Sector"
+        },
+        {
+            "name": "Hong Kong Real Estate",
+            "type": "Sector"
+        },
+        {
+            "name": "RMB",
+            "type": "Macro"
+        },
+        {
+            "name": "USD",
+            "type": "Macro"
+        },
+        {
+            "name": "CPI",
+            "type": "Metric"
+        },
+        {
+            "name": "PPI",
+            "type": "Metric"
+        },
+        {
+            "name": "Deflation",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "A-share Market",
+            "type": "MARKET_OBSERVATION",
+            "properties": {
+                "year": "2026",
+                "value": "Positive start (开门红)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "A股港股活跃度在回升，26年市场奠定积极色彩基调",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Hong Kong Equity Market",
+            "type": "MARKET_OBSERVATION",
+            "properties": {
+                "year": "2026",
+                "value": "Increased activity",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "港股活跃度回升，全球地缘政治格局呈现东稳西荡",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "RMB",
+            "target": "USD",
+            "type": "EXCHANGE_RATE_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Breakthrough and strengthening",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "人民币汇率突破走强",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Hong Kong Real Estate",
+            "target": "Market Metric",
+            "type": "MARKET_OBSERVATION",
+            "properties": {
+                "year": "2026",
+                "value": "Price and volume increase",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "香港楼市量价齐升，作为楼市领先指标表现积极",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "CPI",
+            "target": "Deflation",
+            "type": "MACRO_INDICATOR",
+            "properties": {
+                "year": "2026",
+                "value": "Rebounded",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "CPI、PPI等反应通缩的指标最近回弹了一些",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "PPI",
+            "target": "Deflation",
+            "type": "MACRO_INDICATOR",
+            "properties": {
+                "year": "2026",
+                "value": "Rebounded",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "PPI指标回弹，显示通缩压力边际缓解",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "China Government",
+            "target": "Deflation",
+            "type": "POLICY_FOCUS",
+            "properties": {
+                "year": "2026",
+                "value": "Breaking deflation",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "今年的核心命题是打破通缩，让民生消费更好恢复",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "USD",
+            "target": "Asian Currencies",
+            "type": "MACRO_INFLUENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Weakening potential",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "外汇对冲需求可能让美元走弱幅度超过利差变化范围",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "RMB",
+            "target": "Asian Currencies",
+            "type": "MACRO_INFLUENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Mild positive influence",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "人民币强势对亚洲货币影响温和，主要通过改善估值产生利好",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "RMB",
+            "target": "Malaysian Ringgit",
+            "type": "CORRELATION_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "High impact",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "除了马币和印尼盾，人民币对其他亚洲货币影响显著下降",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

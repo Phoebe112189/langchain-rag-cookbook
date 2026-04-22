@@ -1,0 +1,21 @@
+# 删除报告：中国股票策略：春节前 A 股市场情绪再度走弱-China Equity Strategy-A-Share Sentiment Dropped Again Ahead of CNY.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股_副本/中国股票策略：春节前 A 股市场情绪再度走弱-China Equity Strategy-A-Share Sentiment Dropped Again Ahead of CNY/中国股票策略：春节前 A 股市场情绪再度走弱-China Equity Strategy-A-Share Sentiment Dropped Again Ahead of CNY.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股_副本/中国股票策略：春节前 A 股市场情绪再度走弱-China Equity Strategy-A-Share Sentiment Dropped Again Ahead of CNY/_clean_reports/report__A_-China_Equity_Strategy-A-Share_Sentiment_Dropp__cf193755.md
+
+## 统计
+- 原始行数: 320
+- 正则后行数: 320
+- 最终行数: 320
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

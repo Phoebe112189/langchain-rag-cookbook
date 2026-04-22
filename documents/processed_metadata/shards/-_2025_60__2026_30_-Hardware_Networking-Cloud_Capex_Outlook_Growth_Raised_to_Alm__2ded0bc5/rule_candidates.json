@@ -1,0 +1,150 @@
+{
+  "status": "ok",
+  "doc_id": "67f29788a292",
+  "content_hash": "67f29788a2928819e54628d0b81a8526db5dedbc40371d5cbdd930647ec4e8ff",
+  "source_folder": "documents/研报/硬件与网络-云计算资本支出展望：2025 年增速上调至近 60_；2026 年增长预期目前追踪为 30_-Hardware & Networking-Cloud Capex Outlook Growth Raised to Almost +60_ in ‘25; ‘26 Growt",
+  "source_files": {
+    "md": "documents/研报/硬件与网络-云计算资本支出展望：2025 年增速上调至近 60_；2026 年增长预期目前追踪为 30_-Hardware & Networking-Cloud Capex Outlook Growth Raised to Almost +60_ in ‘25; ‘26 Growt/硬件与网络-云计算资本支出展望：2025 年增速上调至近 60_；2026 年增长预期目前追踪为 30_-Hardware & Networking-Cloud Capex Outlook Growth Raised to Almost +60_ in ‘25; ‘26 Growt.md",
+    "content_list": "documents/研报/硬件与网络-云计算资本支出展望：2025 年增速上调至近 60_；2026 年增长预期目前追踪为 30_-Hardware & Networking-Cloud Capex Outlook Growth Raised to Almost +60_ in ‘25; ‘26 Growt/硬件与网络-云计算资本支出展望：2025 年增速上调至近 60_；2026 年增长预期目前追踪为 30_-Hardware & Networking-Cloud Capex Outlook Growth Raised to Almost +60_ in ‘25; ‘26 Growt+内容列表.json",
+    "layout": "documents/研报/硬件与网络-云计算资本支出展望：2025 年增速上调至近 60_；2026 年增长预期目前追踪为 30_-Hardware & Networking-Cloud Capex Outlook Growth Raised to Almost +60_ in ‘25; ‘26 Growt/硬件与网络-云计算资本支出展望：2025 年增速上调至近 60_；2026 年增长预期目前追踪为 30_-Hardware & Networking-Cloud Capex Outlook Growth Raised to Almost +60_ in ‘25; ‘26 Growt+布局.json",
+    "model": "documents/研报/硬件与网络-云计算资本支出展望：2025 年增速上调至近 60_；2026 年增长预期目前追踪为 30_-Hardware & Networking-Cloud Capex Outlook Growth Raised to Almost +60_ in ‘25; ‘26 Growt/331b4e83-4889-4283-b1f6-f58d45cb530f_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "Hardware & Networking: IT Hardware/ Telecom & Networking Equipment",
+  "subtitle": "See page 7 for analyst certification and important disclosures.",
+  "language": "en",
+  "publish_date_raw": "16 October 2025",
+  "publish_date_iso": "2025-10-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1760572800,
+  "ingest_time": 1771156188,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 98,
+      "list": 2,
+      "header": 51,
+      "footer": 1,
+      "page_number": 11,
+      "image": 10,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 10,
+    "text_count": 98,
+    "list_count": 2
+  },
+  "tickers": [
+    "AMZN",
+    "ANET",
+    "META",
+    "MSFT"
+  ],
+  "primary_ticker": "META",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "ANET",
+      "APH",
+      "CDW",
+      "CSCO",
+      "DELL",
+      "FFIV",
+      "GLW",
+      "HPE",
+      "HPQ",
+      "JBL",
+      "KEYS",
+      "NTAP",
+      "QCOM",
+      "SMCI",
+      "TEL",
+      "TER"
+    ],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "MANUFACTURES": 1
+    },
+    "mapped_enum_counts": {
+      "MANUFACTURES": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "APH",
+        "target_eid_candidate": "HPQ",
+        "relation_type_candidate": "MANUFACTURES",
+        "mapped_enum_type": "MANUFACTURES",
+        "evidence": "Coverage Universe: Chatterjee, Samik : Amphenol (APH), Apple (AAPL), Arista (ANET), CDW (CDW), Calix (CALX), Celestica (CLS), Ciena (CIEN), Cisco (CSCO), Coherent Corp (COHR), CommScope (COMM), Corning (GLW), Dell Technologies (DELL), F5 Inc (FFIV), Fabrinet (",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_mfg_directional_pair",
+        "observation_time": 1760572800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

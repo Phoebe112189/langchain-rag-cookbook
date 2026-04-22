@@ -1,0 +1,118 @@
+{
+  "status": "ok",
+  "doc_id": "c3ae7cb4187e",
+  "content_hash": "c3ae7cb4187e11515d1e55cbc5f9f07959ef401ac73ac54460c6e120fa8e36cf",
+  "source_folder": "documents/研报/摩根士丹利：全球信贷策略_我们关注的要点",
+  "source_files": {
+    "md": "documents/研报/摩根士丹利：全球信贷策略_我们关注的要点/摩根士丹利：全球信贷策略_我们关注的要点.md",
+    "content_list": "documents/研报/摩根士丹利：全球信贷策略_我们关注的要点/摩根士丹利：全球信贷策略_我们关注的要点+内容列表.json",
+    "layout": "documents/研报/摩根士丹利：全球信贷策略_我们关注的要点/摩根士丹利：全球信贷策略_我们关注的要点+布局.json",
+    "model": "documents/研报/摩根士丹利：全球信贷策略_我们关注的要点/230908e6-cd41-487b-875c-29120da207d6_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "GLOBAL CREDIT STRATEGY: Global Credit: What We're Watching",
+  "subtitle": "MORGAN STANLEY RESEARCH Global",
+  "language": "en",
+  "publish_date_raw": "July 7, 2025 02:26 PM GMT",
+  "publish_date_iso": "2025-07-07T14:26:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1751898360,
+  "ingest_time": 1771156144,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 36,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 167,
+      "header": 172,
+      "page_footnote": 4,
+      "page_number": 35,
+      "table": 16,
+      "image": 77,
+      "footer": 7
+    },
+    "table_count": 16,
+    "image_count": 77,
+    "text_count": 167,
+    "list_count": 0
+  },
+  "tickers": [
+    "AMP",
+    "ICE",
+    "MS",
+    "MSCI",
+    "NDAQ"
+  ],
+  "primary_ticker": "MSCI",
+  "causal_signals": [
+    "yield",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ICE",
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

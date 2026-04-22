@@ -1,0 +1,135 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "ASML",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung",
+            "type": "Company"
+        },
+        {
+            "name": "Intel",
+            "type": "Company"
+        },
+        {
+            "name": "EUV Tools",
+            "type": "Product"
+        },
+        {
+            "name": "DRAM",
+            "type": "Sector"
+        },
+        {
+            "name": "Foundry",
+            "type": "Sector"
+        },
+        {
+            "name": "China Demand",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Sales",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "ASML",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight (Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "High conviction for 2027 growth driven by foundry and memory capex.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "ASML",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "€1,400",
+                "numeric_value": 1400.0,
+                "unit": "EUR",
+                "logic": "Price target raised from €1,000 based on a stronger-than-expected setup for 2027.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ASML",
+            "target": "Sales",
+            "type": "REVENUE_FORECAST",
+            "properties": {
+                "year": "FY27-E",
+                "value": "c.€46.8bn",
+                "numeric_value": 46800000000.0,
+                "unit": "EUR",
+                "logic": "Reflects growing capex in DRAM and leading-edge foundry.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ASML",
+            "target": "EPS",
+            "type": "EARNINGS_FORECAST",
+            "properties": {
+                "year": "FY27-E",
+                "value": "c.€45.7",
+                "numeric_value": 45.7,
+                "unit": "EUR",
+                "logic": "Suggests 57% earnings growth year-over-year.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "EUV Tools",
+            "target": "ASML",
+            "type": "SHIPMENT_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "80 units",
+                "numeric_value": 80.0,
+                "unit": "count",
+                "logic": "Scope for 80 EUV tools in 2027 assuming strong logic demand from TSMC, Samsung, and Intel.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "China Demand",
+            "target": "ASML",
+            "type": "MARKET_OPINION",
+            "properties": {
+                "year": "2026",
+                "value": "Better than feared",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Conviction that demand in China remains robust and will carry into next year.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        }
+    ]
+}

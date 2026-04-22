@@ -1,0 +1,121 @@
+# 删除报告：超异构计算技术趋势分析.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/超异构计算技术趋势分析.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__04c1adf4.md
+
+## 统计
+- 原始行数: 164
+- 正则后行数: 81
+- 最终行数: 81
+- 正则删除行数(估算): 51
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 51
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wskC9aa0lKDpEf50TrNJIOZaFicgYUbKy7Trkptz6PM7gzV0bDyIDxJA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wYT7tc6frticRbaHDUliaS6xbDPlMOLj9ic9Fibe6klbibEBG6ibNB5juJ0hQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 计算系统是由输入、计算和输出三部分组成，这个架构就是冯·诺依曼架构，非常的简单。现在行业内有很多号称打破冯·诺依曼架构的系统，但背后逻辑都是遵照冯·诺依曼架构的指导思想，严格来说不存在打破的说法。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wibGHiaBHq0KhqC7fnIyXAPoYKajvw8AwQlfUA9YRia9rtJ1PcPHvcUnlQ/640?wx_fmt=png&from=appmsg)
+- 另外，再简单介绍下软件和硬件。首先，指令是软件和硬件之间的媒介，那么指令的复杂度决定了这个软硬件的解耦程度。ISA（指令集架构）之下，CPU、GPU等各种处理器是硬件；ISA之上，各种程序、数据集、文件等是软件。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wkgs8z5RPuZfrNlu1NShgQKia1dp2fUWI3ic0ib0wiaVyGqGV9GTJA4XgMQ/640?wx_fmt=png&from=appmsg)
+- 我们认为有几个原因使得超异构成为可能。那么首先一点就是超大规模的计算集群，其次是复杂宏系统，是由分层分块的组件(系统)组成。单服务器的宏系统复杂度，以及超大规模的云和边缘计算，使得“二八定律”在系统中普遍存在：把相对确定的任务沉淀到基础设施层，相对弹性的沉淀到弹性加速部分，其他继续放在CPU（CPU兜底）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wlO2Lec9JHzxU6kxEm7GHfTywZfgVHhR3G1ZHWuqBKYoQOUiaSDgzlXw/640?wx_fmt=png&from=appmsg)
+- 就是说我任何一个应用，我既可以在CPU运行，又可以在GPU运行，又可以在专用的ASIC上运行，通过OneAPI就可以跨不同的处理器平台，就可以自适应的去在平台上也有不同的计算资源。再说说英特尔的IPU，英特尔IPU跟现在市面上比较火爆的DPU是一个概念。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wz9HST3uKmbILn5kZCuvBqP1sywc1byIcWEokGD3lFIIwRZOVPSKhZQ/640?wx_fmt=png&from=appmsg)
+- 为什么显而易见？这里面有英伟达自己的一个说法，我把这个进行了一个总结。首先，计算和网络不断融合：计算面临很多挑战，需要网络的协同；网络设备也是计算机，加入计算集群，成为计算的一部分。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wYJDdB8iag2S6sqn66P7y1wMHMc6BibHwibFjRMgRcRKpIPFNRWV1uwRtw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wSUn5kp3oedDv6nenhlMNiaGVR7ib0fTX7NfxEwtqP9BCJKuAAg1KKnAQ/640?wx_fmt=png&from=appmsg)
+- **相关阅读：**
+- **Arm架构服务器的开源应用**
+- **Arm架构服务器和存储**
+- **服务器硬件体系架构浅析**
+- **服务器市场现状研究**
+- **半导体系列专题报告**
+- **ARM系列处理器应用技术完全手册**
+- **CPU和GPU研究框架合集**
+- **Arm架构服务器的开源应用**
+- **Arm架构服务器和存储**
+- **服务器硬件体系架构浅析**
+- **服务器市场现状研究**
+- **下载链接：**
+- 2024年中国工业MCU产业分析报告
+- **2024年AI服务器和AI PC趋势解读**
+- 2024年人形机器人核心场景发展洞察研究报告
+- 2024年中国金融大模型产业发展洞察报告
+- 2024年中国政务行业大模型发展洞察
+- AI智能眼镜拆解及成本报告：RayBan-Stories与RayBan-Meta对比
+- 2024中国联通元景大模型AI终端合作白皮书
+- 华为三叠屏发布，折叠屏从1到N渗透
+- AI折叠屏行业深度报告：折叠屏插上AI翅膀，有望加速终端换机潮
+- **《半导体行业系列专题合集》**
+- 2、半导体行业系列专题：碳化硅—衬底产能持续扩充，加速国产化机会  
+- 3、半导体行业系列专题：直写光刻篇，行业技术升级加速应用渗透  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **申明：**感谢原创作者的辛勤付出。本号转载的文章均会在文中注明，若遇到版权问题请联系我们处理。
+- **推荐阅读**  
+- 更多**架构相关技术**总结请参考“**架构师全店铺技术资料打包**”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。  
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**339**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wskC9aa0lKDpEf50TrNJIOZaFicgYUbKy7Trkptz6PM7gzV0bDyIDxJA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wYT7tc6frticRbaHDUliaS6xbDPlMOLj9ic9Fibe6klbibEBG6ibNB5juJ0hQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 计算系统是由输入、计算和输出三部分组成，这个架构就是冯·诺依曼架构，非常的简单。现在行业内有很多号称打破冯·诺依曼架构的系统，但背后逻辑都是遵照冯·诺依曼架构的指导思想，严格来说不存在打破的说法。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wibGHiaBHq0KhqC7fnIyXAPoYKajvw8AwQlfUA9YRia9rtJ1PcPHvcUnlQ/640?wx_fmt=png&from=appmsg)
+- 另外，再简单介绍下软件和硬件。首先，指令是软件和硬件之间的媒介，那么指令的复杂度决定了这个软硬件的解耦程度。ISA（指令集架构）之下，CPU、GPU等各种处理器是硬件；ISA之上，各种程序、数据集、文件等是软件。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wkgs8z5RPuZfrNlu1NShgQKia1dp2fUWI3ic0ib0wiaVyGqGV9GTJA4XgMQ/640?wx_fmt=png&from=appmsg)
+- 我们认为有几个原因使得超异构成为可能。那么首先一点就是超大规模的计算集群，其次是复杂宏系统，是由分层分块的组件(系统)组成。单服务器的宏系统复杂度，以及超大规模的云和边缘计算，使得“二八定律”在系统中普遍存在：把相对确定的任务沉淀到基础设施层，相对弹性的沉淀到弹性加速部分，其他继续放在CPU（CPU兜底）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wlO2Lec9JHzxU6kxEm7GHfTywZfgVHhR3G1ZHWuqBKYoQOUiaSDgzlXw/640?wx_fmt=png&from=appmsg)
+- 就是说我任何一个应用，我既可以在CPU运行，又可以在GPU运行，又可以在专用的ASIC上运行，通过OneAPI就可以跨不同的处理器平台，就可以自适应的去在平台上也有不同的计算资源。再说说英特尔的IPU，英特尔IPU跟现在市面上比较火爆的DPU是一个概念。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wz9HST3uKmbILn5kZCuvBqP1sywc1byIcWEokGD3lFIIwRZOVPSKhZQ/640?wx_fmt=png&from=appmsg)
+- 为什么显而易见？这里面有英伟达自己的一个说法，我把这个进行了一个总结。首先，计算和网络不断融合：计算面临很多挑战，需要网络的协同；网络设备也是计算机，加入计算集群，成为计算的一部分。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wYJDdB8iag2S6sqn66P7y1wMHMc6BibHwibFjRMgRcRKpIPFNRWV1uwRtw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCgjSKCsVOSUx6h6D47qr1wSUn5kp3oedDv6nenhlMNiaGVR7ib0fTX7NfxEwtqP9BCJKuAAg1KKnAQ/640?wx_fmt=png&from=appmsg)
+- **相关阅读：**
+- **Arm架构服务器的开源应用**
+- **Arm架构服务器和存储**
+- **服务器硬件体系架构浅析**
+- **服务器市场现状研究**
+- **半导体系列专题报告**
+- **ARM系列处理器应用技术完全手册**
+- **CPU和GPU研究框架合集**
+- **Arm架构服务器的开源应用**
+- **Arm架构服务器和存储**
+- **服务器硬件体系架构浅析**
+- **服务器市场现状研究**
+- **下载链接：**
+- 2024年中国工业MCU产业分析报告
+- **2024年AI服务器和AI PC趋势解读**
+- 2024年人形机器人核心场景发展洞察研究报告
+- 2024年中国金融大模型产业发展洞察报告
+- 2024年中国政务行业大模型发展洞察
+- AI智能眼镜拆解及成本报告：RayBan-Stories与RayBan-Meta对比
+- 2024中国联通元景大模型AI终端合作白皮书
+- 华为三叠屏发布，折叠屏从1到N渗透
+- AI折叠屏行业深度报告：折叠屏插上AI翅膀，有望加速终端换机潮
+- **《半导体行业系列专题合集》**
+- 2、半导体行业系列专题：碳化硅—衬底产能持续扩充，加速国产化机会  
+- 3、半导体行业系列专题：直写光刻篇，行业技术升级加速应用渗透  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **申明：**感谢原创作者的辛勤付出。本号转载的文章均会在文中注明，若遇到版权问题请联系我们处理。
+- **推荐阅读**  
+- 更多**架构相关技术**总结请参考“**架构师全店铺技术资料打包**”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。  
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**339**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

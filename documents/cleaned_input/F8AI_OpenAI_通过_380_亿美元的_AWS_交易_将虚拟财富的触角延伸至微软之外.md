@@ -1,0 +1,49 @@
+---
+eid: b09e51a9f646
+is_stale: false
+matched_chains:
+- core:NVIDIA
+- core:B200
+- core:GB200
+- packaging:ASE
+priority: 8
+research_type: T2
+source_account: F8AI
+strategic_alert: false
+triage_date: '2026-02-01 19:48:19'
+---
+
+![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJrWa0PONdLdoTNSw9JnEDibFL9QQhWTqz74dt1Fcm6tq6SB4k6HXaRs7BoTX5mBxic9ia6dnvrzRXew/0?wx_fmt=jpeg)
+
+OpenAI 通过 380 亿美元的 AWS 交易，将虚拟财富的触角延伸至微软之外
+=========================================
+
+a8ent a8ent [F8AI](javascript:void\(0\);)
+
+在小说阅读器中沉浸阅读
+
+与OpenAI作为其盈利转型计划的一部分而做出的2500亿美元Azure承诺相比，亚马逊的交易仍然相形见绌。
+
+![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJrWa0PONdLdoTNSw9JnEDibN5JiaHsFiaPrAfbUwh3D2iaapf2RldIRdRia4fp4EHDibdD77AVur3lZe0w/640?wx_fmt=jpeg&from=appmsg)
+
+OpenAI与亚马逊网络服务（AWS）签署了一项为期七年、价值380亿美元的协议，除了微软Azure之外，又增加了一家超大规模云服务提供商，以满足其不断增长的AI计算需求。至于这笔资金的来源，目前尚未披露。
+
+OpenAI完成营利性重组还不到一周，微软失去了对这家人工智能公司计算资源的垄断权。奥特曼及其团队已经与AWS签署了一项价值380亿美元的协议，开始在另一个云平台上进行数据处理。在周二完成的重组之前，如果OpenAI将其云计算需求转移到其他平台，微软拥有优先购买权。但随着这家人工智能巨头正式转型为营利性公益公司，双方合作关系的这一部分也随之消失。 
+
+根据双方联合发布的新闻稿，OpenAI 将“立即”获得 AWS EC2 UltraServer 的使用权。未来七年，OpenAI 在 AWS 上的计算能力将逐步扩展，最终达到“数千万个 CPU”，该公司将利用这些 CPU “快速扩展智能体工作负载”。 
+
+AWS 首席执行官 Matt Garman 在谈到这项新的合作关系时表示：“优化计算的广泛性和即时可用性表明，AWS 具有独特的优势来支持 OpenAI 庞大的 AI 工作负载。” 
+
+除了可以使用现有的 AWS 资源外，OpenAI 还将在未来几年获得一些为其定制的基础设施部署，其中包括一些传统的 Nvidia GPU。根据新闻稿，AWS 正在构建“一种复杂的架构设计，旨在最大限度地提高 AI 效率和性能”，该设计使用 Nvidia Blackwell GB200 和 GB300 芯片集群。AWS 还补充说，这些 Nvidia GPU 将与 EC2 UltraServer 服务器部署在同一网络上。 
+
+就在OpenAI宣布盈利之后，AWS也发布了与OpenAI的Stargate项目竞争的云平台。Stargate项目旨在构建大规模的AI计算能力，OpenAI的合作伙伴包括Oracle、Nvidia和Softbank等。尽管Stargate的启动进展缓慢，但AWS的Project Rainier项目已经上线运行，AWS将其成功归功于其对自身技术栈的完全掌控，涵盖从芯片到数据中心设计的各个方面。与上周一样，AWS再次强调其“在云基础设施领域的领先地位”是OpenAI选择其作为最新云计算合作伙伴的原因之一。 
+
+不过，考虑到OpenAI已经向Oracle和Nvidia等公司投入了大量资金，很难说它还能从哪里筹集到区区380亿美元。别忘了，该公司仅在上个季度就亏损了大约120亿美元。
+
+虽然这项合作规模庞大，但据我们了解，它不会涉及 OpenAI 计算能力与 Project Rainier 的任何混合，亚马逊告诉_The Register，_ Project Rainier与其和 OpenAI 的交易完全独立。 
+
+而且，萨姆·奥特曼并没有完全离开微软：雷德蒙德可能不小心透露了 OpenAI 上个季度的预计亏损，但那是在微软已经获得了 OpenAI 新成立的公益公司 27% 的股份，以及这家人工智能初创公司承诺在 Azure 上投资 2500 亿美元以继续满足其大部分云计算需求之后。 
+
+相比之下，OpenAI 更像是正处于青春期，象征性地舒展筋骨，尝试独立发展，但仍然依赖于其父 Satya。
+
+theregister.com

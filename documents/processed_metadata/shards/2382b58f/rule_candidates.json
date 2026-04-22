@@ -1,0 +1,111 @@
+{
+  "status": "ok",
+  "doc_id": "d5bb402ba776",
+  "content_hash": "d5bb402ba77609c50f94661fbfa1c72cf01fadbdce3b71842e1419c29b8c277c",
+  "source_folder": "documents/研报/盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路",
+  "source_files": {
+    "md": "documents/研报/盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路/盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路.md",
+    "content_list": "documents/研报/盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路/盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路+内容列表.json",
+    "layout": "documents/研报/盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路/盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路+布局.json",
+    "model": "documents/研报/盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路/34f1b32a-85b0-4d91-84a1-fc0410341a66_model.json"
+  },
+  "source": "ZEROHEDGE",
+  "source_full_name": "ZeroHedge",
+  "source_account": "ZEROHEDGE",
+  "title": "高盛警告称，“过度持仓”和“极度看涨情绪”为“头条冲击”临界点铺平了道路: 1. 资金流动",
+  "subtitle": null,
+  "language": "zh",
+  "publish_date_raw": "JAN 22, 2026",
+  "publish_date_iso": "2026-01-22T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1769040000,
+  "ingest_time": 1771156185,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "image": 17,
+      "text": 42,
+      "header": 16,
+      "footer": 7,
+      "page_number": 7,
+      "table": 1,
+      "list": 2
+    },
+    "table_count": 1,
+    "image_count": 17,
+    "text_count": 42,
+    "list_count": 2
+  },
+  "tickers": [
+    "CMS",
+    "CTAS",
+    "GS"
+  ],
+  "primary_ticker": "CMS",
+  "causal_signals": [
+    "performance"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

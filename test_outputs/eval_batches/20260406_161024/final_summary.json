@@ -1,0 +1,206 @@
+{
+  "run_id": "20260406_161024",
+  "generated_at": "2026-04-06T16:35:47.390468",
+  "summary": {
+    "total_tests": 12,
+    "average_scores": {
+      "faithfulness": 0.687448489010989,
+      "context_recall": 0.4694444444444444,
+      "context_precision": 0.31757605817831663,
+      "context_entities_recall": 0.0,
+      "answer_relevancy": 0.14611837419347765,
+      "entity_match": 0.875
+    },
+    "timeout_count": 0,
+    "timeout_rate": 0.0,
+    "top_3_failed_cases": [
+      {
+        "question": "高盛对AI agent（如OpenClaw）在PC出货量中的影响怎么看？2026年PC市场预期是什么？",
+        "avg_score": 0.08571428571428572,
+        "scores": {
+          "faithfulness": 0.42857142857142855,
+          "context_recall": 0.0,
+          "context_precision": 0.0,
+          "context_entities_recall": null,
+          "answer_relevancy": 0.0,
+          "entity_match": 0.0
+        }
+      },
+      {
+        "question": "TMTB Wrap 里盘前涨幅最大的5只股票是什么？跌幅最大的呢？",
+        "avg_score": 0.21538461538461537,
+        "scores": {
+          "faithfulness": 0.07692307692307693,
+          "context_recall": 0.0,
+          "context_precision": 0.0,
+          "context_entities_recall": null,
+          "answer_relevancy": 0.0,
+          "entity_match": 1.0
+        }
+      },
+      {
+        "question": "CRWD盘前为什么大跌？交易台和TMTB Wrap分别提供了什么信息？",
+        "avg_score": 0.3153846153846154,
+        "scores": {
+          "faithfulness": 0.5769230769230769,
+          "context_recall": 0.0,
+          "context_precision": 0.0,
+          "context_entities_recall": null,
+          "answer_relevancy": 0.0,
+          "entity_match": 1.0
+        }
+      }
+    ],
+    "batch_timeout_rates": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+    }
+  },
+  "batch_summaries": [
+    {
+      "run_id": "20260406_161024",
+      "batch_id": 1,
+      "status": "completed",
+      "range_start": 0,
+      "range_end": 4,
+      "total_tests": 4,
+      "average_scores": {
+        "faithfulness": 0.7692307692307692,
+        "context_recall": 0.525,
+        "context_precision": 0.5072916666341233,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.12058669709247838,
+        "entity_match": 0.875
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [
+        {
+          "question": "TMTB Wrap 里盘前涨幅最大的5只股票是什么？跌幅最大的呢？",
+          "avg_score": 0.21538461538461537,
+          "scores": {
+            "faithfulness": 0.07692307692307693,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "TMT交易台3月25日对半导体板块的情绪如何？MU的相对表现有什么异常？",
+          "avg_score": 0.59999999998,
+          "scores": {
+            "faithfulness": 1.0,
+            "context_recall": 0.5,
+            "context_precision": 0.9999999999,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "20260406_161024",
+      "batch_id": 2,
+      "status": "completed",
+      "range_start": 4,
+      "range_end": 8,
+      "total_tests": 4,
+      "average_scores": {
+        "faithfulness": 0.7258928571428571,
+        "context_recall": 0.5,
+        "context_precision": 0.3829365079070767,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.2483068154250434,
+        "entity_match": 0.75
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [
+        {
+          "question": "高盛对AI agent（如OpenClaw）在PC出货量中的影响怎么看？2026年PC市场预期是什么？",
+          "avg_score": 0.08571428571428572,
+          "scores": {
+            "faithfulness": 0.42857142857142855,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 0.0
+          }
+        },
+        {
+          "question": "TMTB早盘综述中关于Anthropic有哪些重要新闻？包括估值、IPO计划和法律事件。",
+          "avg_score": 0.32,
+          "scores": {
+            "faithfulness": 0.6,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "20260406_161024",
+      "batch_id": 3,
+      "status": "completed",
+      "range_start": 8,
+      "range_end": 12,
+      "total_tests": 4,
+      "average_scores": {
+        "faithfulness": 0.5672218406593407,
+        "context_recall": 0.3833333333333333,
+        "context_precision": 0.06249999999375,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.06946161006291116,
+        "entity_match": 1.0
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [
+        {
+          "question": "CRWD盘前为什么大跌？交易台和TMTB Wrap分别提供了什么信息？",
+          "avg_score": 0.3153846153846154,
+          "scores": {
+            "faithfulness": 0.5769230769230769,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "外资交易台对2026年GDP增速和消费者前景的共识是什么？哪些领域存在分歧？",
+          "avg_score": 0.37916666666666665,
+          "scores": {
+            "faithfulness": 0.5625,
+            "context_recall": 0.3333333333333333,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+          "avg_score": 0.4643192880503289,
+          "scores": {
+            "faithfulness": 0.84375,
+            "context_recall": 0.2,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.2778464402516446,
+            "entity_match": 1.0
+          }
+        }
+      ]
+    }
+  ]
+}

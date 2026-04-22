@@ -1,0 +1,137 @@
+# 删除报告：电力革命往事_当大模型成为新电力_价值该如何分配_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/电力革命往事_当大模型成为新电力_价值该如何分配_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/_clean_reports/report__doc__32071fa5.md
+
+## 统计
+- 原始行数: 498
+- 正则后行数: 477
+- 最终行数: 477
+- 正则删除行数(估算): 59
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 59
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpTtrOQQJHGV8A048nAF2zS1ae0JiaTQ6tIIeQ3cyI86TIfMoV64IFgs1mVMUxKomZ91htwar39jO5w/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **1\. 农业（Agriculture）**  
+- **出现时间与背景：** 约公元前1万年前后（新石器革命时期）。  
+- **2\. 家畜驯化（Domestication of Animals）**  
+- **出现时间与背景：** 与农业革命大致同步。  
+- **3\. 制陶技术（Pottery）**  
+- **出现时间与背景：** 公元前7000年前后在中东地区出现。  
+- **4\. 冶金术（Metallurgy）**  
+- **出现时间与背景：** 铜、青铜时代（约公元前4000年）至铁器时代（约公元前1200年）。  
+- **5\. 车轮（The Wheel）**  
+- **出现时间与背景：** 约公元前3500年左右在美索不达米亚出现。  
+- **6\. 文字（Writing）**  
+- **出现时间与背景：** 公元前3200年左右于苏美尔文明产生最早的楔形文字。  
+- **7\. 帆船与远洋航行（Sailing Ships and Ocean Navigation）**  
+- **出现时间与背景：** 简单航行工具早在史前已有，真正远洋贸易与航海技术在公元前后不断成熟，中世纪与大航海时代臻于完善。  
+- **8\. 水力机械（Waterwheel）**  
+- **出现时间与背景：** 公元前后古希腊与罗马时期已出现水车，后在中世纪欧洲广泛应用。  
+- **9\. 火药（Gunpowder）**  
+- **出现时间与背景：** 中国唐宋时期发明并应用，后经丝绸之路传至中东与欧洲。  
+- **10\. 印刷术（Printing）**  
+- **出现时间与背景：** 中国于唐宋时期已有雕版印刷，毕昇于北宋发明活字印刷；15世纪欧洲古腾堡金属活字印刷术的成熟大幅降低书籍成本。  
+- **11\. 机械钟表（Mechanical Clock）**  
+- **出现时间与背景：** 13-14世纪在欧洲兴起。  
+- **12\. 光学镜片（Optical Lenses）**  
+- **出现时间与背景：** 中世纪后期在欧洲出现眼镜镜片，17世纪发展出望远镜与显微镜。  
+- **13\. 蒸汽机（Steam Engine）**  
+- **出现时间与背景：** 18世纪中叶英国工业革命标志性发明（瓦特改良蒸汽机）。  
+- **14\. 铁路（Railways）**  
+- **出现时间与背景：** 19世纪初英国发展出商业化铁路与蒸汽机车。  
+- **15\. 工厂制与大规模生产（The Factory System and Mass Production）**  
+- **出现时间与背景：** 18-19世纪工业革命孕育出集中化的工厂制度，20世纪福特流水线生产达到极致。  
+- **16\. 电力（Electricity）**  
+- **出现时间与背景：** 19世纪末电力发电、输电与电机应用成熟。  
+- **17\. 内燃机（Internal Combustion Engine）**  
+- **出现时间与背景：** 19世纪末成熟，20世纪初汽车、飞机兴起。  
+- **18\. 石化工业（Petrochemicals）**  
+- **出现时间与背景：** 20世纪初—中期，石油炼制与化工合成大规模发展。  
+- **19\. 半导体（Semiconductors）**  
+- **出现时间与背景：** 20世纪中叶晶体管与集成电路的发明与应用。  
+- **20\. 计算机（Computer）**  
+- **出现时间与背景：** 20世纪中叶电子计算机诞生，逐步小型化、普及化。  
+- **21\. 互联网（Internet）**  
+- **出现时间与背景：** 20世纪末由军用ARPANET演变，90年代向公众普及。  
+- **22\. 生物技术（Biotechnology）**  
+- **出现时间与背景：** 20世纪后期基因工程、DNA重组技术蓬勃发展。  
+- **23\. 人工智能（部分学者将AI视为新兴GPT）**  
+- **出现时间与背景：** 21世纪深度学习与大数据驱动AI应用崛起。  
+- 电力革命简史：从“实验室”到“工业化生产”  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTtrOQQJHGV8A048nAF2zS1hDV2pOZHXBOPBGg7g5HDTibhHGvGXqBftjGao12heItN8HiahcAe5J0A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTtrOQQJHGV8A048nAF2zS10Fx66qy6iaYxfXye75TSCdV8xpb2RjPj0TCGxTUhU1kH12cH0icpricbw/640?wx_fmt=png&from=appmsg)
+- **爱迪生时代的电力供应是奢侈品：1882 年，爱迪生在纽约曼哈顿建立了世界上第一个商业化电厂（珍珠街电站，Pearl Street Station），最初采用直流供电，覆盖范围很小，早期电力系统规模小，技术不成熟，配电网不完善，效率低下；发电机设备、燃料运输、人力维护等成本都十分高昂；当时的电价非常高昂，且主要用来给富人或商户做照明。即便按当时货币计价，也远高于普通人承担能力；如果折算到今天的美元价值（考虑通货膨胀），有学者估算****每千瓦时电费可相当于今天 3~5 美元甚至更高**。**在 19 世纪末到 20 世纪初的几十年里，电力基本是“奢侈品”**；它的高价导致只有少数家庭、商户和公共建筑能用得起。大规模电网建立与成本急剧下降，交流电普及和规模化发电。特斯拉和西屋（Westinghouse）推动了交流电系统的发展，大容量远距离输电成为可能；大规模水力发电、后来的大型燃煤电厂兴起，让发电单位成本随规模效应而不断走低。逐渐形成统一电压、频率标准，以及集中或统一的电力监管/调度，提升了供电效率；在很多工业国家，政府或公用事业公司建设发电厂、电网基础设施，初期投入巨大，但也显著推低了边际成本，**使得每度电（kWh）价格不断下降**。核能、天然气发电、可再生能源（风、光伏）陆续加入电网结构；发电技术（锅炉、燃机、联合循环等）效率提升、燃料运输与调度更成熟，都把平均电价向下推。
+- 如果跟 19 世纪末相比（早期商业电力相当于今天数美元/kWh），“电”作为一种商品的实际价格（经通胀调整后）**起码下跌了一个数量级以上，大体可说有99% 的降幅**；再考虑到 20 世纪后期至今的全球经济发展和人均收入增长，对于普通人而言，电力可负担性更是显著提升。
+- **![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTtrOQQJHGV8A048nAF2zS1XrIJD9biaI7uXbYWbpHs0CQNqB6RoF6zL9icRTNKhIs1iaU02Xm34J7dw/640?wx_fmt=png&from=appmsg)**
+- > 
+- 22.  **[Salesforce：劳动力无限化与AI Agent模型](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484746&idx=1&sn=c09c33b1eb36cf2c43f66bbdb842103f&scene=21#wechat_redirect)**  
+- 23.  **[聊聊AI应用落地最快的方案](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484716&idx=1&sn=d0c8279e6b1300935018202ff3ff94b3&scene=21#wechat_redirect)**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTZdP2GVic08zibehic0rVsXKh2pXIkkTvh505rbut3gfowgsXqYkAiaxN9huibAbxO1icZV9zoyYEkQDEg/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpTtrOQQJHGV8A048nAF2zS1ae0JiaTQ6tIIeQ3cyI86TIfMoV64IFgs1mVMUxKomZ91htwar39jO5w/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **1\. 农业（Agriculture）**  
+- **出现时间与背景：** 约公元前1万年前后（新石器革命时期）。  
+- **2\. 家畜驯化（Domestication of Animals）**  
+- **出现时间与背景：** 与农业革命大致同步。  
+- **3\. 制陶技术（Pottery）**  
+- **出现时间与背景：** 公元前7000年前后在中东地区出现。  
+- **4\. 冶金术（Metallurgy）**  
+- **出现时间与背景：** 铜、青铜时代（约公元前4000年）至铁器时代（约公元前1200年）。  
+- **5\. 车轮（The Wheel）**  
+- **出现时间与背景：** 约公元前3500年左右在美索不达米亚出现。  
+- **6\. 文字（Writing）**  
+- **出现时间与背景：** 公元前3200年左右于苏美尔文明产生最早的楔形文字。  
+- **7\. 帆船与远洋航行（Sailing Ships and Ocean Navigation）**  
+- **出现时间与背景：** 简单航行工具早在史前已有，真正远洋贸易与航海技术在公元前后不断成熟，中世纪与大航海时代臻于完善。  
+- **8\. 水力机械（Waterwheel）**  
+- **出现时间与背景：** 公元前后古希腊与罗马时期已出现水车，后在中世纪欧洲广泛应用。  
+- **9\. 火药（Gunpowder）**  
+- **出现时间与背景：** 中国唐宋时期发明并应用，后经丝绸之路传至中东与欧洲。  
+- **10\. 印刷术（Printing）**  
+- **出现时间与背景：** 中国于唐宋时期已有雕版印刷，毕昇于北宋发明活字印刷；15世纪欧洲古腾堡金属活字印刷术的成熟大幅降低书籍成本。  
+- **11\. 机械钟表（Mechanical Clock）**  
+- **出现时间与背景：** 13-14世纪在欧洲兴起。  
+- **12\. 光学镜片（Optical Lenses）**  
+- **出现时间与背景：** 中世纪后期在欧洲出现眼镜镜片，17世纪发展出望远镜与显微镜。  
+- **13\. 蒸汽机（Steam Engine）**  
+- **出现时间与背景：** 18世纪中叶英国工业革命标志性发明（瓦特改良蒸汽机）。  
+- **14\. 铁路（Railways）**  
+- **出现时间与背景：** 19世纪初英国发展出商业化铁路与蒸汽机车。  
+- **15\. 工厂制与大规模生产（The Factory System and Mass Production）**  
+- **出现时间与背景：** 18-19世纪工业革命孕育出集中化的工厂制度，20世纪福特流水线生产达到极致。  
+- **16\. 电力（Electricity）**  
+- **出现时间与背景：** 19世纪末电力发电、输电与电机应用成熟。  
+- **17\. 内燃机（Internal Combustion Engine）**  
+- **出现时间与背景：** 19世纪末成熟，20世纪初汽车、飞机兴起。  
+- **18\. 石化工业（Petrochemicals）**  
+- **出现时间与背景：** 20世纪初—中期，石油炼制与化工合成大规模发展。  
+- **19\. 半导体（Semiconductors）**  
+- **出现时间与背景：** 20世纪中叶晶体管与集成电路的发明与应用。  
+- **20\. 计算机（Computer）**  
+- **出现时间与背景：** 20世纪中叶电子计算机诞生，逐步小型化、普及化。  
+- **21\. 互联网（Internet）**  
+- **出现时间与背景：** 20世纪末由军用ARPANET演变，90年代向公众普及。  
+- **22\. 生物技术（Biotechnology）**  
+- **出现时间与背景：** 20世纪后期基因工程、DNA重组技术蓬勃发展。  
+- **23\. 人工智能（部分学者将AI视为新兴GPT）**  
+- **出现时间与背景：** 21世纪深度学习与大数据驱动AI应用崛起。  
+- 电力革命简史：从“实验室”到“工业化生产”  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTtrOQQJHGV8A048nAF2zS1hDV2pOZHXBOPBGg7g5HDTibhHGvGXqBftjGao12heItN8HiahcAe5J0A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTtrOQQJHGV8A048nAF2zS10Fx66qy6iaYxfXye75TSCdV8xpb2RjPj0TCGxTUhU1kH12cH0icpricbw/640?wx_fmt=png&from=appmsg)
+- **爱迪生时代的电力供应是奢侈品：1882 年，爱迪生在纽约曼哈顿建立了世界上第一个商业化电厂（珍珠街电站，Pearl Street Station），最初采用直流供电，覆盖范围很小，早期电力系统规模小，技术不成熟，配电网不完善，效率低下；发电机设备、燃料运输、人力维护等成本都十分高昂；当时的电价非常高昂，且主要用来给富人或商户做照明。即便按当时货币计价，也远高于普通人承担能力；如果折算到今天的美元价值（考虑通货膨胀），有学者估算****每千瓦时电费可相当于今天 3~5 美元甚至更高**。**在 19 世纪末到 20 世纪初的几十年里，电力基本是“奢侈品”**；它的高价导致只有少数家庭、商户和公共建筑能用得起。大规模电网建立与成本急剧下降，交流电普及和规模化发电。特斯拉和西屋（Westinghouse）推动了交流电系统的发展，大容量远距离输电成为可能；大规模水力发电、后来的大型燃煤电厂兴起，让发电单位成本随规模效应而不断走低。逐渐形成统一电压、频率标准，以及集中或统一的电力监管/调度，提升了供电效率；在很多工业国家，政府或公用事业公司建设发电厂、电网基础设施，初期投入巨大，但也显著推低了边际成本，**使得每度电（kWh）价格不断下降**。核能、天然气发电、可再生能源（风、光伏）陆续加入电网结构；发电技术（锅炉、燃机、联合循环等）效率提升、燃料运输与调度更成熟，都把平均电价向下推。
+- 如果跟 19 世纪末相比（早期商业电力相当于今天数美元/kWh），“电”作为一种商品的实际价格（经通胀调整后）**起码下跌了一个数量级以上，大体可说有99% 的降幅**；再考虑到 20 世纪后期至今的全球经济发展和人均收入增长，对于普通人而言，电力可负担性更是显著提升。
+- **![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTtrOQQJHGV8A048nAF2zS1XrIJD9biaI7uXbYWbpHs0CQNqB6RoF6zL9icRTNKhIs1iaU02Xm34J7dw/640?wx_fmt=png&from=appmsg)**
+- > 
+- 22.  **[Salesforce：劳动力无限化与AI Agent模型](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484746&idx=1&sn=c09c33b1eb36cf2c43f66bbdb842103f&scene=21#wechat_redirect)**  
+- 23.  **[聊聊AI应用落地最快的方案](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484716&idx=1&sn=d0c8279e6b1300935018202ff3ff94b3&scene=21#wechat_redirect)**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpTZdP2GVic08zibehic0rVsXKh2pXIkkTvh505rbut3gfowgsXqYkAiaxN9huibAbxO1icZV9zoyYEkQDEg/640?wx_fmt=png&from=appmsg)

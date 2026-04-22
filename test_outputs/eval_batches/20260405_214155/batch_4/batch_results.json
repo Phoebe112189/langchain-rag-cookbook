@@ -1,0 +1,2363 @@
+{
+  "run_id": "20260405_214155",
+  "batch_id": 4,
+  "generated_at": "2026-04-06T01:00:05.526740",
+  "runtime_config": {
+    "collection_name": "research-kb",
+    "scnet_model": "MiniMax-M2.5",
+    "scnet_primary_attempts": 1,
+    "scnet_request_timeout_sec": 20.0,
+    "ragas_timeout_sec": 240,
+    "ragas_max_workers": 1,
+    "ragas_max_retries": 2,
+    "ragas_retry_base_delay_sec": 2.0
+  },
+  "detailed_results": [
+    {
+      "id": 16,
+      "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+      "question_en": "What's been happening in the market lately? How's trading desk sentiment?",
+      "semantic_intent": "vague",
+      "doc_type": "mixed",
+      "source_doc": "multiple sources",
+      "context": "NDX +70 bps (March 25), then futures down 55 bps (March 27). Market volumes -10% below YTD average. Dispersion elevated in Semis + Hardware. BofA Bull & Bear dropped from 8.4 to 7.4. Cash outflows $35bn, US equities outflow $23.6bn. 67% of S&P 500 stocks down >10% since late October. Trump Iran deadline pushed. Oil up sharply. Security software sector under broad pressure.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_fallback_hard_template",
+        "A-2_no_scope_penalty"
+      ],
+      "ground_truth": "近期市场主要动态：NDX 先涨70bps（3/25）后期货跌55bps（3/27），成交量低于均值10%。BofA 牛熊指标从8.4降至7.4，资金大规模流出美股（$23.6bn）和黄金（$6.3bn），转入短久期债券。标普500中67%个股跌超10%。地缘方面，特朗普伊朗截止日期延期，油价飙升。安全软件板块承压。整体情绪转向谨慎防守。",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 15,
+      "contexts": [],
+      "context_metadata": [],
+      "eval_context_text": "",
+      "legacy_answer": "\n\n抱歉，提供的上下文中没有包含任何关于市场状况或交易员情绪的信息。\n\n如果您能提供相关的市场报告、新闻摘要或交易台备注，我将很乐意基于这些材料回答您的问题。",
+      "aligned_answer": "证据不足，暂不输出总结性结论。缺失字段：来源、时间锚点、关键数值。",
+      "answer": "证据不足，暂不输出总结性结论。缺失字段：来源、时间锚点、关键数值。",
+      "semantic_intent_eval": "vague",
+      "evidence_gate_triggered": true,
+      "serialized_context_has_source": false,
+      "serialized_context_has_time": false,
+      "serialized_context_has_number": false,
+      "contexts_n": 0,
+      "context_dates": [],
+      "context_sources_topk": [],
+      "faithfulness": 0.0,
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": "missing_time_in_serialized_context"
+    },
+    {
+      "id": 17,
+      "question": "外资交易台对2026年GDP增速和消费者前景的共识是什么？哪些领域存在分歧？",
+      "question_en": "What is the foreign trading desk consensus on 2026 GDP growth and consumer outlook? Where is there disagreement?",
+      "semantic_intent": "macro",
+      "doc_type": "trading_desk",
+      "source_doc": "外资交易台：市场宏观 - 2026年的重大课题",
+      "context": "Trading desk Q&A format with contributors from macro, consumer, housing, policy, bonds teams. Collaborative intelligence covering: GDP growth trajectory, US consumer outlook, housing market, policy changes, federal deficit, bond market, valuations, AI earnings acceleration, investor positioning. Focus on volatility metrics. Mix of fundamental macro views and tactical insights.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_macro_prompt",
+        "A-2_no_scope_penalty"
+      ],
+      "ground_truth": "外资交易台以Q&A形式集合宏观、消费、地产、政策、债券等多团队观点。讨论覆盖 GDP 增速路径、美国消费者前景、房地产市场、政策变化、联邦赤字、债市、估值、AI 盈利加速和投资者仓位。核心特点是多视角协作分析（'circled the wagons'），关注波动率指标和仓位数据。",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 16,
+      "contexts": [
+        "1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:",
+        "1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:",
+        "1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：\n\nour forecast for US growth in 2026 is an optimistic  $2.8\\%$  (vs.  $2.1\\%$  consensus) due to four factors: a mechanical rebound from a government shutdown, a fading tariff drag, significant tax cuts from the OBBA, and easier financial conditions. all of these impulses are set to be strongest in the first half of the year. the government shutdown payback should boost Q1, households will receive an extra  $\\$ 100$ bn in tax refunds during the Feb- April filing period, and our FCI impulse calls for a 0.3pp boost to annualized GDP growth in H1. as a result, we expect strong GDP growth of  $3.3\\%$  in\n\nQ1 (qoq ar) and  $2.6\\%$  in Q2, before a moderation to  $2.1\\%$  in Q3 and Q4.\n\n我们对2026年美国经济增长的预测是乐观的  $2.8\\%$  （共识预期为  $2.1\\%$  ），这主要基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA带来的大规模减税以及宽松的金融环境。所有这些推动力预计都将在上半年最为强劲。政府停摆的补偿效应将提振第一季度经济，家庭将在2月至4月的报税期额外获得1000亿美元的退税，而我们的金融状况指数（FCI）模型预测上半年年化GDP增长率将提升0.3个百分点。因此，我们预计第一季度GDP将强劲增长  $3.3\\%$  （季度环比年化），第二季度增长  $2.6\\%$  随后在第三和第四季度放缓至  $2.1\\%$  。",
+        "1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：\n\nour forecast for US growth in 2026 is an optimistic  $2.8\\%$  (vs.  $2.1\\%$  consensus) due to four factors: a mechanical rebound from a government shutdown, a fading tariff drag, significant tax cuts from the OBBA, and easier financial conditions. all of these impulses are set to be strongest in the first half of the year. the government shutdown payback should boost Q1, households will receive an extra  $\\$ 100$ bn in tax refunds during the Feb- April filing period, and our FCI impulse calls for a 0.3pp boost to annualized GDP growth in H1. as a result, we expect strong GDP growth of  $3.3\\%$  in\n\nQ1 (qoq ar) and  $2.6\\%$  in Q2, before a moderation to  $2.1\\%$  in Q3 and Q4.\n\n我们对2026年美国经济增长的预测是乐观的  $2.8\\%$  （共识预期为  $2.1\\%$  ），这主要基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA带来的大规模减税以及宽松的金融环境。所有这些推动力预计都将在上半年最为强劲。政府停摆的补偿效应将提振第一季度经济，家庭将在2月至4月的报税期额外获得1000亿美元的退税，而我们的金融状况指数（FCI）模型预测上半年年化GDP增长率将提升0.3个百分点。因此，我们预计第一季度GDP将强劲增长  $3.3\\%$  （季度环比年化），第二季度增长  $2.6\\%$  随后在第三和第四季度放缓至  $2.1\\%$  。",
+        "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.\n\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。\n\nI have picked out the below charts where our macro views feel differentiated.\n\n我挑选了以下图表，其中体现了我们独树一帜的宏观观点。\n\nTop themes and trades to follow in next week's note.\n\n下周报告中的核心主题与交易策略。\n\nGood luck. 祝您好运。",
+        "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.\n\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。\n\nI have picked out the below charts where our macro views feel differentiated.\n\n我挑选了以下图表，其中体现了我们独树一帜的宏观观点。\n\nTop themes and trades to follow in next week's note.\n\n下周报告中的核心主题与交易策略。\n\nGood luck. 祝您好运。",
+        "我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T07:10:23.257740+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "macro",
+          "content_hash": "8143fc1936d1b5e05b6f57c861a18d6fdd235c1b5ec4ed11beded6b80a697844",
+          "section_path": "qa::1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:",
+          "quality_score": 0.797,
+          "scope_entities": [],
+          "total_siblings": 1,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T03:11:40.861483+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "macro",
+          "content_hash": "8143fc1936d1b5e05b6f57c861a18d6fdd235c1b5ec4ed11beded6b80a697844",
+          "section_path": "qa::1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:",
+          "quality_score": 0.797,
+          "scope_entities": [],
+          "total_siblings": 1,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "8143fc1936d1b5e05b6f57c861a18d6fdd235c1b5ec4ed11beded6b80a697844",
+          "retrieval_source": "fts5",
+          "fts5_eid": "GEO_US_GDP",
+          "fts5_rank": 2,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.017914630374265387,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017914630374265387,
+          "score_after_scope_quality": 0.017914630374265387,
+          "decay_factor": 0.3555293158433381,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T07:10:23.257740+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7bed3fa315669da7ed111e7f08cd719555de51b3ecdc3c6fd23844116c885442",
+          "section_path": "qa::1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：",
+          "quality_score": 0.797,
+          "scope_entities": [
+            "OBBA",
+            "FCI"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T03:11:40.861483+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7bed3fa315669da7ed111e7f08cd719555de51b3ecdc3c6fd23844116c885442",
+          "section_path": "qa::1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：",
+          "quality_score": 0.797,
+          "scope_entities": [
+            "OBBA",
+            "FCI"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "7bed3fa315669da7ed111e7f08cd719555de51b3ecdc3c6fd23844116c885442",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016812165587158548,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016475922275415375,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.016475922275415375,
+          "score_after_scope_quality": 0.016475922275415375,
+          "decay_factor": 0.3555293158433381,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "company": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "ameriprise financial",
+              "type": "Company",
+              "ticker": "AMP"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "deere & company",
+              "type": "Company",
+              "ticker": "DE"
+            },
+            {
+              "name": "factset",
+              "type": "Company",
+              "ticker": "FDS"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "target",
+              "type": "Company",
+              "ticker": "TGT"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "load_time": "2026-04-05T03:11:40.970915+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "dee1dcfeccfcd0f22205a10cbe48589a8067636fefc5ab4ae50b3a03d79f1dac",
+          "section_path": "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "OW",
+            "UW",
+            "RAI",
+            "I",
+            "VIX",
+            "GS"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017271407837445574,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01865312046444122,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01865312046444122,
+          "score_after_scope_quality": 0.01865312046444122,
+          "decay_factor": 0.3555293158433381,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "company": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "ameriprise financial",
+              "type": "Company",
+              "ticker": "AMP"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "deere & company",
+              "type": "Company",
+              "ticker": "DE"
+            },
+            {
+              "name": "factset",
+              "type": "Company",
+              "ticker": "FDS"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "target",
+              "type": "Company",
+              "ticker": "TGT"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "load_time": "2026-04-05T03:11:40.970915+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "dee1dcfeccfcd0f22205a10cbe48589a8067636fefc5ab4ae50b3a03d79f1dac",
+          "section_path": "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "OW",
+            "UW",
+            "RAI",
+            "I",
+            "VIX",
+            "GS"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "company": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "ameriprise financial",
+              "type": "Company",
+              "ticker": "AMP"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "deere & company",
+              "type": "Company",
+              "ticker": "DE"
+            },
+            {
+              "name": "factset",
+              "type": "Company",
+              "ticker": "FDS"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "target",
+              "type": "Company",
+              "ticker": "TGT"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md",
+          "load_time": "2026-04-05T03:11:40.970915+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "ed1c59126956820a3c6143b89ab7c64d6d4b8918a709980283cc1876895a95bf",
+          "section_path": "# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "RAI",
+            "I",
+            "VIX",
+            "GS"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "dee1dcfeccfcd0f22205a10cbe48589a8067636fefc5ab4ae50b3a03d79f1dac",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.01765550821667681,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01765550821667681,
+          "score_after_scope_quality": 0.01765550821667681,
+          "decay_factor": 0.3555293158433381,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": false
+        }
+      ],
+      "eval_context_text": "[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n1. what's our expectation for the glidepath of US GDP growth? Joseph Briggs:\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：\n\nour forecast for US growth in 2026 is an optimistic  $2.8\\%$  (vs.  $2.1\\%$  consensus) due to four factors: a mechanical rebound from a government shutdown, a fading tariff drag, significant tax cuts from the OBBA, and easier financial conditions. all of these impulses are set to be strongest in the first half of the year. the government shutdown payback should boost Q1, households will receive an extra  $\\$ 100$ bn in tax refunds during the Feb- April filing period, and our FCI impulse calls for a 0.3pp boost to annualized GDP growth in H1. as a result, we expect strong GDP growth of  $3.3\\%$  in\n\nQ1 (qoq ar) and  $2.6\\%$  in Q2, before a moderation to  $2.1\\%$  in Q3 and Q4.\n\n我们对2026年美国经济增长的预测是乐观的  $2.8\\%$  （共识预期为  $2.1\\%$  ），这主要基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA带来的大规模减税以及宽松的金融环境。所有这些推动力预计都将在上半年最为强劲。政府停摆的补偿效应将提振第一季度经济，家庭将在2月至4月的报税期额外获得1000亿美元的退税，而我们的金融状况指数（FCI）模型预测上半年年化GDP增长率将提升0.3个百分点。因此，我们预计第一季度GDP将强劲增长  $3.3\\%$  （季度环比年化），第二季度增长  $2.6\\%$  随后在第三和第四季度放缓至  $2.1\\%$  。\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n1. 我们对美国 GDP 增长轨迹的预期如何？约瑟夫·布里格斯：\n\nour forecast for US growth in 2026 is an optimistic  $2.8\\%$  (vs.  $2.1\\%$  consensus) due to four factors: a mechanical rebound from a government shutdown, a fading tariff drag, significant tax cuts from the OBBA, and easier financial conditions. all of these impulses are set to be strongest in the first half of the year. the government shutdown payback should boost Q1, households will receive an extra  $\\$ 100$ bn in tax refunds during the Feb- April filing period, and our FCI impulse calls for a 0.3pp boost to annualized GDP growth in H1. as a result, we expect strong GDP growth of  $3.3\\%$  in\n\nQ1 (qoq ar) and  $2.6\\%$  in Q2, before a moderation to  $2.1\\%$  in Q3 and Q4.\n\n我们对2026年美国经济增长的预测是乐观的  $2.8\\%$  （共识预期为  $2.1\\%$  ），这主要基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA带来的大规模减税以及宽松的金融环境。所有这些推动力预计都将在上半年最为强劲。政府停摆的补偿效应将提振第一季度经济，家庭将在2月至4月的报税期额外获得1000亿美元的退税，而我们的金融状况指数（FCI）模型预测上半年年化GDP增长率将提升0.3个百分点。因此，我们预计第一季度GDP将强劲增长  $3.3\\%$  （季度环比年化），第二季度增长  $2.6\\%$  随后在第三和第四季度放缓至  $2.1\\%$  。\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: weekly\ntemporal_untrusted: false\n# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.\n\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。\n\nI have picked out the below charts where our macro views feel differentiated.\n\n我挑选了以下图表，其中体现了我们独树一帜的宏观观点。\n\nTop themes and trades to follow in next week's note.\n\n下周报告中的核心主题与交易策略。\n\nGood luck. 祝您好运。\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: weekly\ntemporal_untrusted: false\n# We are pro-risk for the year and are OW Equities vs UW Credit in our global x-asset views.\n\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。\n\nI have picked out the below charts where our macro views feel differentiated.\n\n我挑选了以下图表，其中体现了我们独树一帜的宏观观点。\n\nTop themes and trades to follow in next week's note.\n\n下周报告中的核心主题与交易策略。\n\nGood luck. 祝您好运。\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: weekly\ntemporal_untrusted: false\n我们今年看好风险资产，在全球跨资产观点中偏向股票超配而非债券低配。\n\nView is the 'Goldilocks' backdrop remains intact in 2026 albeit with different growth drivers. 2025's growth optimism was boosted by Al capex + dovish Fed expectations. This year, we expect growth to take over from rates relief and more broadening of pro-cyclical impulses, helped by fiscal easing in the US, Germany and Japan.\n\n我们的观点是，“金发女孩”式的背景在2026年仍将保持完好，尽管增长驱动力会有所不同。2025年的增长乐观情绪主要得益于人工智能资本支出和美联储的鸽派预期。今年，我们预计增长将接力利率宽松，并伴随更多顺周期因素的扩散，这得益于美国、德国和日本的财政宽松政策的助力。\n\nRAI principal components  \n![](images/bde0320e80d6ebf7f0c47e224e51a62d5a6b710272759a13d1f9002b44ce2745.jpg)  \nSource: Goldman Sachs Global Investment Research\n\nWith global growth/inflation mix improving further:\n\n随着全球增长与通胀的组合进一步改善：\n\n![](images/a8cd8e50fc6ccef7c0b27df01655a8b43b1829fa182608208dcfbdbee6d5c511.jpg)  \nSource: Haver Analytics, Goldman Sachs Global Investment Research\n\nAll said, markets always have a way of humbling consensus. I do wonder if expectations are now too crowded, and how the macro conditions feel almost too comfortable. There is little margin for error. Portfolio diversification remains a key call for us and I would keep tactical\n\nhedges close in your back pocket. Buying protection at 14-handle VIX looks cheap.\n\n总而言之，市场总是有办法让共识谦卑。我不禁在想，现在的预期是否过于拥挤，宏观环境是否显得太过安逸。犯错的空间已经很小。投资组合的多样化仍然是我们的一项重要策略，我会建议你们随时准备一些战术性对冲。在VIX指数14点附近买入保护看起来是划算的。\n\nThis is the landing page for the full stack of GS 2026 outlooks - click.\n\n这是高盛（GS）2026年展望系列的完整着陆页——点击查看。",
+      "legacy_answer": "\n\n## 答案：\n\n根据提供的上下文，关于2026年GDP增长：\n\n**共识预期（Foreign Trading Desk Consensus）：**\n- 2026年GDP增长共识预期为 **2.1%**\n\n**高盛（Goldman Sachs）的预测：**\n- 高盛预测为 **2.8%**，比共识高出0.7个百分点\n\n**分歧所在：**\n- 主要分歧在于增长预期幅度，高盛比共识更为乐观\n- 高盛的乐观预测基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA减税效应以及宽松的金融条件\n- 高盛预计上半年增长强劲（Q1为3.3%，Q2为2.6%），下半年放缓至2.1%\n\n**关于消费者前景：**\n- 上下文信息不足以详细说明消费者前景的共识或分歧\n- 上下文仅提到家庭将在2026年2-4月报税期额外获得1000亿美元的退税，这可能对消费者支出产生积极影响\n\n**注意：** 上下文未提供关于消费者前景的详细共识观点或分歧的具体信息。",
+      "aligned_answer": "\n\n根据提供的上下文，关于2026年GDP增长和消费者前景的共识与分歧如下：\n\n**共识（Consensus）：**\n- 2026年美国GDP增长共识预期为**2.1%**\n- 整体宏观背景仍保持\"金发女孩\"状态，全球增长与通胀组合进一步改善\n- 消费者将获得财政支持：家庭在2026年2-4月报税期将额外获得约1000亿美元的退税\n\n**分歧（Disagreement）：**\n- 约瑟夫·布里格斯（Joseph Briggs）持乐观态度，预测2026年GDP增长为**2.8%**，显著高于2.1%的共识\n- 其乐观预期基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA大规模减税、宽松金融环境\n- 文档还暗示市场可能对共识预期\"过于拥挤\"，存在对宏观环境\"太过安逸\"的担忧\n\n**消费者前景：**\n- 预计上半年受退税和宽松金融条件提振，消费者支出将得到支持\n- 但文档也提示犯错空间很小，建议保持投资组合多样化和战术对冲\n\n**来源：**\n- Goldman Sachs Global Investment Research - \"外资交易台：市场宏观-2026年的重大课题\" (publish_date_iso: 2026-03-16)\n- Goldman Sachs Global Investment Research - \"外资交易台：市场宏观周末思绪\" (publish_date_iso: 2026-03-16)\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md | 2026-03-16 ; output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md | 2026-03-16",
+      "answer": "\n\n根据提供的上下文，关于2026年GDP增长和消费者前景的共识与分歧如下：\n\n**共识（Consensus）：**\n- 2026年美国GDP增长共识预期为**2.1%**\n- 整体宏观背景仍保持\"金发女孩\"状态，全球增长与通胀组合进一步改善\n- 消费者将获得财政支持：家庭在2026年2-4月报税期将额外获得约1000亿美元的退税\n\n**分歧（Disagreement）：**\n- 约瑟夫·布里格斯（Joseph Briggs）持乐观态度，预测2026年GDP增长为**2.8%**，显著高于2.1%的共识\n- 其乐观预期基于四个因素：政府停摆后的机械性反弹、关税拖累减弱、OBBA大规模减税、宽松金融环境\n- 文档还暗示市场可能对共识预期\"过于拥挤\"，存在对宏观环境\"太过安逸\"的担忧\n\n**消费者前景：**\n- 预计上半年受退税和宽松金融条件提振，消费者支出将得到支持\n- 但文档也提示犯错空间很小，建议保持投资组合多样化和战术对冲\n\n**来源：**\n- Goldman Sachs Global Investment Research - \"外资交易台：市场宏观-2026年的重大课题\" (publish_date_iso: 2026-03-16)\n- Goldman Sachs Global Investment Research - \"外资交易台：市场宏观周末思绪\" (publish_date_iso: 2026-03-16)\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md | 2026-03-16 ; output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md | 2026-03-16",
+      "semantic_intent_eval": "macro",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 7,
+      "context_dates": [
+        "2026-03-16"
+      ],
+      "context_sources_topk": [
+        "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+        "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观周末思绪。 --- Weekend Thoughts_.md"
+      ],
+      "faithfulness": 0.7333333333333333,
+      "context_recall": 0.3333333333333333,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.466860808119567,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    },
+    {
+      "id": 18,
+      "question": "台积电的CoWoS产能扩张对AI GPU收入有什么指示意义？非台积电的产能来自谁？",
+      "question_en": "What is the signaling value of TSMC's CoWoS expansion for AI GPU revenue, and who provides non-TSMC capacity?",
+      "semantic_intent": "single_stock",
+      "doc_type": "research",
+      "source_doc": "TSMC research",
+      "context": "TSMC's CoWoS capacity expansion has emerged as a key leading indicator for global AI GPU and AI ASIC revenue, planning to expand another 80% y/y to around 120kwpm by end-2026. CoWoS expected to account for around 15% of TSMC's total revenue in 2026. Non-TSMC CoWoS capacity mainly from ASE/SPIL and Amkor; expected to double to 50kwpm in 2026 and reach around 80kwpm in 2027.",
+      "ticker": "TSMC",
+      "tests_phase_a": [
+        "A-1_single_stock_prompt",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "台积电 CoWoS 产能扩张被视为全球 AI GPU 和 ASIC 收入的关键前瞻指标。计划2026年底将 CoWoS 产能再扩80%至约12万片/月，2027年进一步扩至16-17万片/月。CoWoS 预计2026年占台积电总收入约15%。非台积电产能主要来自日月光/矽品和Amkor，预计2026年翻倍至5万片/月，2027年约8万片/月。",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 17,
+      "contexts": [
+        "TSMC's CoWoS capacity expansion and allocation has emerged as a key leading indicator for global AI GPU and AI ASIC revenue, with the company planning to expand CoWoS capacity another $80\\%$ y/y, to around 120kwpm by end-2026, reinforcing its pivotal role in driving semiconductor industry capacity and revenue growth. We expect TSMC's CoWoS capacity to expand further to 160-170kwpm by 2027. We now expect CoWoS to account for around $15\\%$ of TSMC's total revenue in 2026e, serving as another strong source of growing momentum for Foundry 2.0 TAM.\n\nNon-TSMC CoWoS capacity is mainly from ASE/SPIL and Amkor; we expect it to double to 50kwpm in 2026 and reach around 80kwpm in 2027.\n\nExhibit 13: CoWoS supply capacity breakdown   \n![](images/c88bca7b6916a7c2b5e53596a2ebaef3c20c37436e589644e84f0dc7b8cd9634.jpg)  \nSource: Morgan Stanley Research estimates",
+        "# Foundry 2.0 - Both TSMC and non-TSMC CoWoS capacity are growing rapidly\n\nDuring its 2Q24 earnings call, TSMC introduced the Foundry 2.0 concept – expanding its business definition beyond traditional front-end wafer manufacturing to encompass the entire semiconductor production process, including both front-end and back-end operations. According to TSMC's CEO, C.C. Wei, the company introduced Foundry 2.0 because \"system performance is very important these days, they're not only a single chip.. He emphasized that advanced packaging revenue was approaching close to $10\\%$ of TSMC's 2025 total revenue and is significant and important for customers.",
+        "# TSMC's Capex Triggers the Whole Foundry Capacity Buildup and Revenue Growth\n\n# What's new?\n\nInvestors have been asking about TSMC's leading-edge capacity construction after it announced very large-scale 2026 capex to narrow the AI supply/demand gap.\n\nTSMC fab roadmap through 2029; 2027e capex could reach US\\(65bn: Our supply chain checks suggest that TSMC is pulling in the whole process of building capacity in both Taiwan and Arizona, including laying the foundations, preparing clean rooms, moving in tools, and ramping up production. The upfront preparation work including the clean room is shortened from 18 months to 15 months, and the tool move-in is going from eight months to six months. The production ramp for a new node from trial run to full utilization is also shortened from 16 months to 12 months.",
+        "Advanced packaging expansion for strong AI semi demand: We raise our estimate of TSMC's CoWoS capacity to 165kwpm by end-2027, up from 120kwpm by end-2026e. The AP fabs in Arizona (AP9/10) are under construction, as are AZ fabs P3/P4. TSMC's CoWoS partners (ASE and Amkor) and equipment suppliers (AllRing, GuDeng) should benefit from the faster expansion. We lift our price target for ASE (OW) to NT$368, assuming advanced packaging/testing revenue reaches US$5.5bn in 2027, or 15-20% of total revenue.\n\nRemain cautious on mature node foundries: Our checks suggest that pricing for UMC (UW) remains largely unchanged except for certain niche customers.\n\nMORGAN STANLEY TAIWAN LIMITED+\n\n# Charlie Chan\n\nEquity Analyst\n\nCharlie.Chan@morganstanley.com +886 2 2730-1725\n\n# Daniel Yen, CFA\n\nEquity Analyst\n\nDaniel.Yen@morganstanley.com +886 2 2730-2863\n\nMORGAN STANLEY ASIA LIMITED+\n\n# Daisy Dai, CFA\n\nEquity Analyst\n\nDaisy.Dai@morganstanley.com +852 2848-7310\n\n# MORGAN STANLEY TAIWAN LIMITED+",
+        "<table><tr><td rowspan=\"2\">Node</td><td rowspan=\"2\">Location</td><td rowspan=\"2\">Fab</td><td colspan=\"5\">Capacity</td></tr><tr><td>2025</td><td>2026</td><td>2027</td><td>2028</td><td>2029</td></tr><tr><td rowspan=\"3\">N3</td><td>Tainan</td><td>F18 - P4/P5/P6/P8</td><td>110k</td><td>140k</td><td></td><td></td><td></td></tr><tr><td>Arizona</td><td>F21 - P2</td><td></td><td>20k</td><td></td><td></td><td></td></tr><tr><td>Japan</td><td>F23 - P2</td><td></td><td></td><td></td><td>20k</td><td></td></tr><tr><td>Total</td><td></td><td></td><td>110k</td><td>160k</td><td>160k</td><td>180k</td><td></td></tr><tr><td rowspan=\"3\">N2</td><td>HsinChu</td><td>F20 - P1/P2</td><td>20k</td><td>40k</td><td></td><td></td><td></td></tr><tr><td>Tainan</td><td>F18 - P9/P10/P11</td><td></td><td></td><td>40k</td><td>60k</td><td></td></tr><tr><td>KaoHsiung</td><td>F22 - P1/P2/P3</td><td>25k</td><td>55k</td><td></td><td></td><td></td></tr><tr><td>A16</td><td>KaoHsiung</td><td>F22 -",
+        "Exhibit 4: TSMC's capex intensity should drop significantly from robust revenue growth   \n![](images/76f99d262891eed41bd615f18c6f22e812760dd72eccc727293bd6c61cdf0530.jpg)  \nSource: Company Data, Morgan Stanley Research estimates\n\nWhy does TSMC need to pull in the capacity build? During TSMC's earnings call, C.C. Wei, TSMC's CEO, reiterated that AI demand is extremely strong and that it's still trying very hard to narrow the demand/supply gap. He also believes that this AI mega-cycle is still just in the early phase, suggesting that demand for and node migration of AI computing chips (CPU, GPU, ASIC) and peripheral chips (I/O, switches, PMIC, etc.) will continue in following years.",
+        "Exhibit 11: TSMC - 3nm customer demand breakdown   \n![](images/943826b11ad11ef9915617613ba13645d437674becebb502f57835fb98ee81a0.jpg)  \nSource: Morgan Stanley Research estimates\n\nExhibit 12: TSMC - 4/5nm customer demand breakdown   \n![](images/3fb68b253f9c84a3eb56e92ce9af210dd6860917b4a6ed21e9eb23f750cf33d8.jpg)  \nSource: Morgan Stanley Research estimates\n\n# Foundry 2.0 - Both TSMC and non-TSMC CoWoS capacity are growing rapidly",
+        "Exhibit 14: Global CoWoS capacity demand by key customer   \n![](images/20ac37701ae8830e2bc3149a53d74c916cc6e5bfedd97fc648e2635f90a00d4c.jpg)  \nSource: Morgan Stanley Research estimates\n\nExhibit 15: TSMC - 2026e revenue breakdown by nodes and CoWoS   \n![](images/9d13bb44393a4979d9744e20fa8cbaec9ef19b6b00ff3d16dece55b406d9e73c.jpg)  \nSource: Morgan Stanley research estimates; Note: CoWoS revenue including part of testing related business\n\nExhibit 16: TSMC - 2026e revenue breakdown by customer   \n![](images/cc025b5064e6ffb5faafad04168024a04872835e3d963fc455f6a3eaae18bb01.jpg)  \nSource: Morgan Stanley research estimates",
+        "Besides CoWoS, we also see SolC expansion being a key focus area for TSMC in coming years. By the end of 2026e, we expect TSMC to build its SolC capacity to 14kwpm. Looking ahead into 2027e, we expect the capacity expansion to reach 28kwpm, with AMD's GPU and some high-end CPU, Apple's data center/Mac Pro chips, and TSMC's COUPE platform for CPO being the main users of SolC. We also see other potential customers looking to adopt SolC, including NVIDIA's next-generation GPU Feynman, Meta's ASIC (MTIA v5?) Apollo, AWS' next-generation accelerator Trainium 5, although it appears that these are still in the design and trial stage and not yet finalized.\n\nThe main production site for SolC shall be Taiwan's AP7. Although the installation of SolC-related equipment is likely to happen in Arizona by 2H27, production will mostly likely start in 2028. Thus, we have not baked in any estimates into our current capacity model.",
+        "As a result, we saw 5/4nm capacity already running at $\\geq 120\\%$ utilization rate in 2025, driven by strong Blackwell demand. TSMC needs to borrow some capacity from 7nm for some back-end metal layers in order to have higher throughput. We expect this overutilization to spill over to 3nm and 2nm demand in the following years, given the node migration from those AI chips. For example, Nvidia's major demand has migrated from 4nm to 3nm when Rubin comes up; Google's TPU will be migrated from 3nm to 2nm by end-2027 or early 2028. We expect to see over or close to $100\\%$ utilization rate for 3nm in 2026 and 2nm in 2027 or 2028. Accordingly, TSMC's leading-edge wafer prices will increase year over year in our view.\n\nExhibit 5: TSMC - leading-edge process utilization rate   \n![](images/2c905c8cf67731ce27565ea6d2363af15f75b442cec6692eb9f720f556fd4a22.jpg)  \nSource: Morgan Stanley Research estimates"
+      ],
+      "context_metadata": [
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.01828023507578101,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01828023507578101,
+          "score_after_scope_quality": 0.01828023507578101,
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.018015824710894704,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.018015824710894704,
+          "score_after_scope_quality": 0.018015824710894704,
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "retrieval_source": "fts5",
+          "fts5_eid": "CONCEPT_CAPACITY",
+          "fts5_rank": 1,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.018015824710894704,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.018015824710894704,
+          "score_after_scope_quality": 0.018015824710894704,
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01775980832584606,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.01775980832584606,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01775980832584606,
+          "score_after_scope_quality": 0.01775980832584606,
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "retrieval_source": "fts5",
+          "fts5_eid": "CONCEPT_CAPACITY",
+          "fts5_rank": 1,
+          "rrf_sources": [
+            "fts5"
+          ],
+          "rrf_score": 0.01775980832584606,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.01775980832584606,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01775980832584606,
+          "score_after_scope_quality": 0.01775980832584606,
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017511792452830188,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.017511792452830188,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017511792452830188,
+          "score_after_scope_quality": 0.017511792452830188,
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017271407837445574,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.017271407837445574,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017271407837445574,
+          "score_after_scope_quality": 0.017271407837445574,
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01703830760434534,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.01703830760434534,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01703830760434534,
+          "score_after_scope_quality": 0.01703830760434534,
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016812165587158548,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.016812165587158548,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.016812165587158548,
+          "score_after_scope_quality": 0.016812165587158548,
+          "entity_aligned": true
+        },
+        {
+          "source": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "file_name": "半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md",
+          "source_label": "研报",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016592674805771365,
+          "chunk_type_factor": 1.0,
+          "rrf_score_adjusted": 0.016592674805771365,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.016592674805771365,
+          "score_after_scope_quality": 0.016592674805771365,
+          "entity_aligned": true
+        }
+      ],
+      "eval_context_text": "[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\nTSMC's CoWoS capacity expansion and allocation has emerged as a key leading indicator for global AI GPU and AI ASIC revenue, with the company planning to expand CoWoS capacity another $80\\%$ y/y, to around 120kwpm by end-2026, reinforcing its pivotal role in driving semiconductor industry capacity and revenue growth. We expect TSMC's CoWoS capacity to expand further to 160-170kwpm by 2027. We now expect CoWoS to account for around $15\\%$ of TSMC's total revenue in 2026e, serving as another strong source of growing momentum for Foundry 2.0 TAM.\n\nNon-TSMC CoWoS capacity is mainly from ASE/SPIL and Amkor; we expect it to double to 50kwpm in 2026 and reach around 80kwpm in 2027.\n\nExhibit 13: CoWoS supply capacity breakdown   \n![](images/c88bca7b6916a7c2b5e53596a2ebaef3c20c37436e589644e84f0dc7b8cd9634.jpg)  \nSource: Morgan Stanley Research estimates\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\n# Foundry 2.0 - Both TSMC and non-TSMC CoWoS capacity are growing rapidly\n\nDuring its 2Q24 earnings call, TSMC introduced the Foundry 2.0 concept – expanding its business definition beyond traditional front-end wafer manufacturing to encompass the entire semiconductor production process, including both front-end and back-end operations. According to TSMC's CEO, C.C. Wei, the company introduced Foundry 2.0 because \"system performance is very important these days, they're not only a single chip.. He emphasized that advanced packaging revenue was approaching close to $10\\%$ of TSMC's 2025 total revenue and is significant and important for customers.\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\n# TSMC's Capex Triggers the Whole Foundry Capacity Buildup and Revenue Growth\n\n# What's new?\n\nInvestors have been asking about TSMC's leading-edge capacity construction after it announced very large-scale 2026 capex to narrow the AI supply/demand gap.\n\nTSMC fab roadmap through 2029; 2027e capex could reach US\\(65bn: Our supply chain checks suggest that TSMC is pulling in the whole process of building capacity in both Taiwan and Arizona, including laying the foundations, preparing clean rooms, moving in tools, and ramping up production. The upfront preparation work including the clean room is shortened from 18 months to 15 months, and the tool move-in is going from eight months to six months. The production ramp for a new node from trial run to full utilization is also shortened from 16 months to 12 months.\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\nAdvanced packaging expansion for strong AI semi demand: We raise our estimate of TSMC's CoWoS capacity to 165kwpm by end-2027, up from 120kwpm by end-2026e. The AP fabs in Arizona (AP9/10) are under construction, as are AZ fabs P3/P4. TSMC's CoWoS partners (ASE and Amkor) and equipment suppliers (AllRing, GuDeng) should benefit from the faster expansion. We lift our price target for ASE (OW) to NT$368, assuming advanced packaging/testing revenue reaches US$5.5bn in 2027, or 15-20% of total revenue.\n\nRemain cautious on mature node foundries: Our checks suggest that pricing for UMC (UW) remains largely unchanged except for certain niche customers.\n\nMORGAN STANLEY TAIWAN LIMITED+\n\n# Charlie Chan\n\nEquity Analyst\n\nCharlie.Chan@morganstanley.com +886 2 2730-1725\n\n# Daniel Yen, CFA\n\nEquity Analyst\n\nDaniel.Yen@morganstanley.com +886 2 2730-2863\n\nMORGAN STANLEY ASIA LIMITED+\n\n# Daisy Dai, CFA\n\nEquity Analyst\n\nDaisy.Dai@morganstanley.com +852 2848-7310\n\n# MORGAN STANLEY TAIWAN LIMITED+\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\n<table><tr><td rowspan=\"2\">Node</td><td rowspan=\"2\">Location</td><td rowspan=\"2\">Fab</td><td colspan=\"5\">Capacity</td></tr><tr><td>2025</td><td>2026</td><td>2027</td><td>2028</td><td>2029</td></tr><tr><td rowspan=\"3\">N3</td><td>Tainan</td><td>F18 - P4/P5/P6/P8</td><td>110k</td><td>140k</td><td></td><td></td><td></td></tr><tr><td>Arizona</td><td>F21 - P2</td><td></td><td>20k</td><td></td><td></td><td></td></tr><tr><td>Japan</td><td>F23 - P2</td><td></td><td></td><td></td><td>20k</td><td></td></tr><tr><td>Total</td><td></td><td></td><td>110k</td><td>160k</td><td>160k</td><td>180k</td><td></td></tr><tr><td rowspan=\"3\">N2</td><td>HsinChu</td><td>F20 - P1/P2</td><td>20k</td><td>40k</td><td></td><td></td><td></td></tr><tr><td>Tainan</td><td>F18 - P9/P10/P11</td><td></td><td></td><td>40k</td><td>60k</td><td></td></tr><tr><td>KaoHsiung</td><td>F22 - P1/P2/P3</td><td>25k</td><td>55k</td><td></td><td></td><td></td></tr><tr><td>A16</td><td>KaoHsiung</td><td>F22 -\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\nExhibit 4: TSMC's capex intensity should drop significantly from robust revenue growth   \n![](images/76f99d262891eed41bd615f18c6f22e812760dd72eccc727293bd6c61cdf0530.jpg)  \nSource: Company Data, Morgan Stanley Research estimates\n\nWhy does TSMC need to pull in the capacity build? During TSMC's earnings call, C.C. Wei, TSMC's CEO, reiterated that AI demand is extremely strong and that it's still trying very hard to narrow the demand/supply gap. He also believes that this AI mega-cycle is still just in the early phase, suggesting that demand for and node migration of AI computing chips (CPU, GPU, ASIC) and peripheral chips (I/O, switches, PMIC, etc.) will continue in following years.\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\nExhibit 11: TSMC - 3nm customer demand breakdown   \n![](images/943826b11ad11ef9915617613ba13645d437674becebb502f57835fb98ee81a0.jpg)  \nSource: Morgan Stanley Research estimates\n\nExhibit 12: TSMC - 4/5nm customer demand breakdown   \n![](images/3fb68b253f9c84a3eb56e92ce9af210dd6860917b4a6ed21e9eb23f750cf33d8.jpg)  \nSource: Morgan Stanley Research estimates\n\n# Foundry 2.0 - Both TSMC and non-TSMC CoWoS capacity are growing rapidly\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\nExhibit 14: Global CoWoS capacity demand by key customer   \n![](images/20ac37701ae8830e2bc3149a53d74c916cc6e5bfedd97fc648e2635f90a00d4c.jpg)  \nSource: Morgan Stanley Research estimates\n\nExhibit 15: TSMC - 2026e revenue breakdown by nodes and CoWoS   \n![](images/9d13bb44393a4979d9744e20fa8cbaec9ef19b6b00ff3d16dece55b406d9e73c.jpg)  \nSource: Morgan Stanley research estimates; Note: CoWoS revenue including part of testing related business\n\nExhibit 16: TSMC - 2026e revenue breakdown by customer   \n![](images/cc025b5064e6ffb5faafad04168024a04872835e3d963fc455f6a3eaae18bb01.jpg)  \nSource: Morgan Stanley research estimates\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\nBesides CoWoS, we also see SolC expansion being a key focus area for TSMC in coming years. By the end of 2026e, we expect TSMC to build its SolC capacity to 14kwpm. Looking ahead into 2027e, we expect the capacity expansion to reach 28kwpm, with AMD's GPU and some high-end CPU, Apple's data center/Mac Pro chips, and TSMC's COUPE platform for CPO being the main users of SolC. We also see other potential customers looking to adopt SolC, including NVIDIA's next-generation GPU Feynman, Meta's ASIC (MTIA v5?) Apollo, AWS' next-generation accelerator Trainium 5, although it appears that these are still in the design and trial stage and not yet finalized.\n\nThe main production site for SolC shall be Taiwan's AP7. Although the installation of SolC-related equipment is likely to happen in Arizona by 2H27, production will mostly likely start in 2028. Thus, we have not baked in any estimates into our current capacity model.\n\n[来源: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md]\npublish_date_iso: \nobservation_time: \ndoc_type: \ntemporal_untrusted: false\nAs a result, we saw 5/4nm capacity already running at $\\geq 120\\%$ utilization rate in 2025, driven by strong Blackwell demand. TSMC needs to borrow some capacity from 7nm for some back-end metal layers in order to have higher throughput. We expect this overutilization to spill over to 3nm and 2nm demand in the following years, given the node migration from those AI chips. For example, Nvidia's major demand has migrated from 4nm to 3nm when Rubin comes up; Google's TPU will be migrated from 3nm to 2nm by end-2027 or early 2028. We expect to see over or close to $100\\%$ utilization rate for 3nm in 2026 and 2nm in 2027 or 2028. Accordingly, TSMC's leading-edge wafer prices will increase year over year in our view.\n\nExhibit 5: TSMC - leading-edge process utilization rate   \n![](images/2c905c8cf67731ce27565ea6d2363af15f75b442cec6692eb9f720f556fd4a22.jpg)  \nSource: Morgan Stanley Research estimates",
+      "legacy_answer": "\n\n## 回答\n\n### 1. TSMC CoWoS扩张对AI GPU收入的信号价值\n\n根据上下文，**TSMC的CoWoS产能扩张已成为全球AI GPU和AI ASIC收入的关键领先指标（key leading indicator）**。\n\n具体而言：\n- TSMC计划将CoWoS产能较2025年再扩张80%，到2026年底达到约12万片/月（120kwpm）\n- 预计到2027年将进一步扩张至160-170kwpm\n- 预计到2026年，CoWoS将占TSMC总收入的约15%\n\n这一定位表明，CoWoS产能的扩张节奏直接反映了全球AI GPU市场的需求强弱，是预测行业增长的重要先行指标。\n\n---\n\n### 2. 非TSMC CoWoS产能的提供者\n\n**非TSMC的CoWoS产能主要由以下两家公司提供：**\n- **ASE/SPIL**（日月光半导体旗下）\n- **Amkor**（安靠科技）\n\n根据预测：\n- 2026年非TSMC CoWoS产能将翻倍至约5万片/月（50kwpm）\n- 2027年将进一步增长至约8万片/月（80kwpm）\n\n这两家封测厂商是TSMC在先进封装领域的重要合作伙伴，共同推动全球CoWoS产能的快速增长。",
+      "aligned_answer": "基于上下文：\n\n1. 台积电（TSMC）的CoWoS产能扩张和分配已成为全球AI GPU和AI ASIC收入的关键领先指标。公司计划到2026年底将CoWoS产能再扩大80%，达到约120kwpm，并预计到2027年进一步扩大至160-170kwpm。这强化了其在推动半导体行业产能和收入增长中的关键作用。预计到2026年，CoWoS将占台积电总收入的约15%，成为Foundry 2.0总可寻址市场（TAM）增长的重要动力来源。\n\n2. 非台积电的CoWoS产能主要来自ASE/SPIL和Amkor；预计其产能将在2026年翻倍至50kwpm，并在2027年达到约80kwpm。\n\n来源：摩根士丹利研究报告（Morgan Stanley Research estimates），时间锚点：未提供具体日期（publish_date_iso/observation_time缺失）。\n\n引用锚点: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md | observation_time ; /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md | observation_time",
+      "answer": "基于上下文：\n\n1. 台积电（TSMC）的CoWoS产能扩张和分配已成为全球AI GPU和AI ASIC收入的关键领先指标。公司计划到2026年底将CoWoS产能再扩大80%，达到约120kwpm，并预计到2027年进一步扩大至160-170kwpm。这强化了其在推动半导体行业产能和收入增长中的关键作用。预计到2026年，CoWoS将占台积电总收入的约15%，成为Foundry 2.0总可寻址市场（TAM）增长的重要动力来源。\n\n2. 非台积电的CoWoS产能主要来自ASE/SPIL和Amkor；预计其产能将在2026年翻倍至50kwpm，并在2027年达到约80kwpm。\n\n来源：摩根士丹利研究报告（Morgan Stanley Research estimates），时间锚点：未提供具体日期（publish_date_iso/observation_time缺失）。\n\n引用锚点: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md | observation_time ; /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md | observation_time",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 10,
+      "context_dates": [],
+      "context_sources_topk": [
+        "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC's 2027e and 2028e Capex/半导体 - 晶圆厂产能规划：上调台积电 2027e 与 2028e 资本开支-Greater China Semiconductors-The Foundry Floorplan Raise TSMC&#39;s 2027e and 2028e Capex.md"
+      ],
+      "faithfulness": 1.0,
+      "context_recall": 1.0,
+      "context_precision": null,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.3646124468540389,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    },
+    {
+      "id": 19,
+      "question": "对比1月和3月的Flow Show数据，BofA私人客户的资产配置发生了哪些变化？这反映了什么风险偏好转变？",
+      "question_en": "Comparing January and March Flow Show data, how did BofA Private Client allocations shift, and what risk appetite change does this reflect?",
+      "semantic_intent": "compare",
+      "doc_type": "flow_show",
+      "source_doc": "The Flow Show 260108 + 260327",
+      "context": "January: $4.3tn AUM, 64.2% stocks, 17.6% bonds, 11% cash, Mag 7 at 17% of AUM, international 4%. Bull & Bear at 9.0. March: $4.2tn AUM (down $100bn), 63.4% stocks, 18.4% bonds, 10.9% cash. Bull & Bear dropped to 7.4. Global fund manager cash at record low 3.3% in January vs elevated outflows by March.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_compare_prompt"
+      ],
+      "ground_truth": "1月：AUM $4.3万亿，股票64.2%，债券17.6%，现金11%，Mag 7 占17%。3月：AUM 降至 $4.2万亿（缩水 $1000亿），股票降至63.4%（2025年5月以来最低），债券升至18.4%（2025年6月以来最高），现金10.9%。变化反映风险偏好从极度乐观转向防守：减配权益、加配固收、AUM本身因市值缩水而下降。牛熊指标从9.0降至7.4 印证了这一转变。",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 18,
+      "contexts": [
+        "# BofA private client flows & allocations\n\nChart 10: Private clients bought dividend, muni, and REITs ETFs\n\nBofA private clients 4-week ETF flows as % of AUM\n\n![](images/04980285107f6bd47aed5170562c08d6e8c02acd9f768c37f2e51696ca94e045.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 12: GWIM debt allocation at  $18\\%$\n\nBofA private client debt holdings as % of AUM\n\nChart 14: GWIM equity ETFs  $20\\%$ , debt ETFs  $17\\%$  of AUM\n\nBofA private client ETF holdings as % of AUM\n\nChart 11: GWIM equity allocation at  $64\\%$\n\nBofA private client equity holdings as % of AUM\n\n![](images/6d192f264301a0df34404f354f6993c4ed628f88c90eff96568a2c72257024ae.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 13: GWIM cash allocation at  $11\\%$\n\nBofA private client cash holdings as % of AUM\n\n![](images/3a4639e8456d54b42cb9ad6a9e55d98eccfbe601057e53c9a4a3e55b7e0a2e22.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 15:  $44bn to T-notes vs$ 33bn to T-bills since 2020\n\nBofA private client cumulative inflow to Treasuries since 2020 (\\$ bn)\n\n![](images/dfe51bd2ca18755a7a5f195f7fdcf43e9cc0d7885e207652c0a7026ab3fdbc45.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH",
+        "# Flows to Know:\n\n- Cash: $148.5bn inflow,  $3^{rd}$  biggest ever (Chart 6 -  $1^{st}$  week of year always big MMF inflow);  \nUS stocks: $19.0bn outflow,  $2^{\\text{nd}}$  outflow past 3 weeks;  \n- EM debt: $6.0bn outflow, biggest since May'22 (follows biggest inflow ever 2 weeks ago – Chart 8);  \nMunicipals: $2.4bn inflow, biggest past 4 months;  \n- Tech: $0.9bn outflow, extends outflow streak to 3rd week for 1st time since Feb'25 (Chart 7);  \n- Materials: $5.0bn inflow, biggest in 13 weeks;  \nLatAm stocks: $0.2bn inflow, biggest since Dec'20.\n\nBofA Private Clients: $4.3tn AUM...64.2% stocks, 17.6% bonds, 11% cash; under-the-hood Magnificent 7 stocks = 17% of AUM, international stocks = 4%, US Treasuries = 4%, gold = 0.6%; in ETFs past 4 weeks, private clients buying high dividend, munis, & REITS, and selling bank loan, IG, & tech; note using BofA GWIM equity holdings data we calculate US household equity wealth rose roughly $9tn in '25 (follows $9tn gain in '24, $8tn gain in '23, $10tn loss in '22).\n\nBofA Bull & Bear Indicator: stays at very bullish 9.0 as outflows from tech stocks & EM debt offset by very strong global equity breadth (98% of country indices above 200dma), super-low BofA Global FMS cash positions (record low 3.3%), hedge funds adding to S&P 500 longs via futures; new revamped B&B Indicator 8.5 on Dec  $17^{\\text{th}}$ , 8.8 on Dec  $24^{\\text{th}}$ , 9.0 on Dec  $31^{\\text{st}}$ ; note the \"old\" BofA Bull & Bear Indicator dropped from 7.4 to 7.2 (Chart 5).",
+        "- Cash: $148.5bn inflow,  $3^{rd}$  biggest ever (Chart 6 -  $1^{st}$  week of year always big MMF inflow);  \nUS stocks: $19.0bn outflow,  $2^{\\text{nd}}$  outflow past 3 weeks;  \n- EM debt: $6.0bn outflow, biggest since May'22 (follows biggest inflow ever 2 weeks ago – Chart 8);  \nMunicipals: $2.4bn inflow, biggest past 4 months;  \n- Tech: $0.9bn outflow, extends outflow streak to 3rd week for 1st time since Feb'25 (Chart 7);  \n- Materials: $5.0bn inflow, biggest in 13 weeks;  \nLatAm stocks: $0.2bn inflow, biggest since Dec'20.\n\nBofA Private Clients: $4.3tn AUM...64.2% stocks, 17.6% bonds, 11% cash; under-the-hood Magnificent 7 stocks = 17% of AUM, international stocks = 4%, US Treasuries = 4%, gold = 0.6%; in ETFs past 4 weeks, private clients buying high dividend, munis, & REITS, and selling bank loan, IG, & tech; note using BofA GWIM equity holdings data we calculate US household equity wealth rose roughly $9tn in '25 (follows $9tn gain in '24, $8tn gain in '23, $10tn loss in '22).\n\nBofA Bull & Bear Indicator: stays at very bullish 9.0 as outflows from tech stocks & EM debt offset by very strong global equity breadth (98% of country indices above 200dma), super-low BofA Global FMS cash positions (record low 3.3%), hedge funds adding to S&P 500 longs via futures; new revamped B&B Indicator 8.5 on Dec  $17^{\\text{th}}$ , 8.8 on Dec  $24^{\\text{th}}$ , 9.0 on Dec  $31^{\\text{st}}$ ; note the \"old\" BofA Bull & Bear Indicator dropped from 7.4 to 7.2 (Chart 5).",
+        "# BofA private client flows & allocations<sup>1</sup>\n\nChart 18: Private clients bought Japan, staples, and materials ETFs   \nBofA private clients 4-week ETF flows as % of AUM   \n![](images/45747a848a0d2ab0de733c4c3ad4544715dfef89bdd0ca7165a233aaa768e743.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 19: GWIM equity allocation at $63\\%$   \nBofA private client equity holdings as % of AUM   \n![](images/f93806fff73fcd244ca614f87fce09cc6fe616e3a81473b71e575e22cc85600a.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 20: GWIM debt allocation at $18\\%$   \nBofA private client debt holdings as % of AUM   \n![](images/105cb28acce7129c1b8c8bf8808fb725164e353cc8088b16ca4b70e0adddec65.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 21: GWIM cash allocation at $11\\%$   \nBofA private client cash holdings as % of AUM   \n![](images/cbc0088374d368180b639894eff9f1f3f6fab26d22a897755f777c180ed82445.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 22: GWIM equity ETFs $21\\%$ , debt ETFs $18\\%$ of AUM   \nBofA private client ETF holdings as $\\%$ of AUM   \n![](images/f26e62ca0a98447e6ac8d21af7256b31e8864255d0d7fab378655c0e1344cec1.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 23: $45bn to T-notes vs$ 31bn to T-bills since 2020   \nBofA private client cumulative inflow to Treasuries since 2020 (\\$bn)   \n![](images/286005998b812436a0a56c08852fb30ee30cd242466ba93736d252234d45d4e3.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gen digital",
+              "type": "Company",
+              "ticker": "GEN"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "美银：The Flow Show-Long Boom, short Bubble",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+          "load_time": "2026-04-05T09:59:11.918536+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "5d8f1b0bcb6a2c4032fcc82a5cb3b12729d84a1a9e42078e65c6f1cda3aa16bc",
+          "section_path": "# BofA private client flows & allocations",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "ETF",
+            "GWIM",
+            "T"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1767830400,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-01-08",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01945709068776628,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01945709068776628,
+          "score_after_scope_quality": 0.01945709068776628,
+          "decay_factor": 0.012471986188477835,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true,
+          "compare_window_label": "2026-01"
+        },
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gen digital",
+              "type": "Company",
+              "ticker": "GEN"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "美银：The Flow Show-Long Boom, short Bubble",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "load_time": "2026-04-05T09:31:31.470642+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "47993ebcd133aa7c1ebbc7d67b0d4453f67a3418b742ec27499c585444327e41",
+          "section_path": "# Flows to Know:",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "MMF",
+            "EM",
+            "REITS",
+            "IG",
+            "GWIM",
+            "FMS",
+            "S",
+            "P",
+            "B"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1767830400,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-01-08",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01703830760434534,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01840137221269297,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01840137221269297,
+          "score_after_scope_quality": 0.01840137221269297,
+          "decay_factor": 0.012471986188477835,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true,
+          "compare_window_label": "2026-01"
+        },
+        {
+          "doc_id": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "source": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gen digital",
+              "type": "Company",
+              "ticker": "GEN"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "美银：The Flow Show-Long Boom, short Bubble",
+          "file_path": "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+          "load_time": "2026-04-05T09:31:31.470642+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "b959e0b780b0e0fa3a8d191fac12599e78ed0377b966c34e6a5b19378e529b7e",
+          "section_path": "# Flows to Know:",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "MMF",
+            "EM",
+            "REITS",
+            "IG",
+            "GWIM",
+            "FMS",
+            "S",
+            "P",
+            "B"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1767830400,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-01-08",
+          "date_parse_source": "header",
+          "parent_content_hash": "47993ebcd133aa7c1ebbc7d67b0d4453f67a3418b742ec27499c585444327e41",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017511792452830188,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.017161556603773585,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017161556603773585,
+          "score_after_scope_quality": 0.017161556603773585,
+          "decay_factor": 0.012471986188477835,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true,
+          "compare_window_label": "2026-01"
+        },
+        {
+          "doc_id": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "source": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "美银：The Flow Show-The Lame Buck",
+          "file_path": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "load_time": "2026-04-05T09:57:55.307052+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "42543ec7c1f2c989f8d8cac510421a1778ae5bf4786cbb48a25c5d74fa820ddb",
+          "section_path": "# BofA private client flows & allocations<sup>1</sup>",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "ETF",
+            "GWIM",
+            "T"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01945709068776628,
+          "temporal_fallback_stage": "strict_window",
+          "temporal_untrusted": false,
+          "temporal_fallback_reason": "strict_window",
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01945709068776628,
+          "score_after_scope_quality": 0.01945709068776628,
+          "decay_factor": 0.6161434538323056,
+          "entity_density": 0.0,
+          "entity_aligned": true,
+          "compare_window_label": "2026-03"
+        }
+      ],
+      "eval_context_text": "[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md]\npublish_date_iso: 2026-01-08\nobservation_time: 1767830400\ndoc_type: flow_show\ntemporal_untrusted: false\n# BofA private client flows & allocations\n\nChart 10: Private clients bought dividend, muni, and REITs ETFs\n\nBofA private clients 4-week ETF flows as % of AUM\n\n![](images/04980285107f6bd47aed5170562c08d6e8c02acd9f768c37f2e51696ca94e045.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 12: GWIM debt allocation at  $18\\%$\n\nBofA private client debt holdings as % of AUM\n\nChart 14: GWIM equity ETFs  $20\\%$ , debt ETFs  $17\\%$  of AUM\n\nBofA private client ETF holdings as % of AUM\n\nChart 11: GWIM equity allocation at  $64\\%$\n\nBofA private client equity holdings as % of AUM\n\n![](images/6d192f264301a0df34404f354f6993c4ed628f88c90eff96568a2c72257024ae.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 13: GWIM cash allocation at  $11\\%$\n\nBofA private client cash holdings as % of AUM\n\n![](images/3a4639e8456d54b42cb9ad6a9e55d98eccfbe601057e53c9a4a3e55b7e0a2e22.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\nChart 15:  $44bn to T-notes vs$ 33bn to T-bills since 2020\n\nBofA private client cumulative inflow to Treasuries since 2020 (\\$ bn)\n\n![](images/dfe51bd2ca18755a7a5f195f7fdcf43e9cc0d7885e207652c0a7026ab3fdbc45.jpg)  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH  \nSource: BofA Global investment Strategy  \nBofA GLOBAL RESEARCH\n\n[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md]\npublish_date_iso: 2026-01-08\nobservation_time: 1767830400\ndoc_type: flow_show\ntemporal_untrusted: false\n# Flows to Know:\n\n- Cash: $148.5bn inflow,  $3^{rd}$  biggest ever (Chart 6 -  $1^{st}$  week of year always big MMF inflow);  \nUS stocks: $19.0bn outflow,  $2^{\\text{nd}}$  outflow past 3 weeks;  \n- EM debt: $6.0bn outflow, biggest since May'22 (follows biggest inflow ever 2 weeks ago – Chart 8);  \nMunicipals: $2.4bn inflow, biggest past 4 months;  \n- Tech: $0.9bn outflow, extends outflow streak to 3rd week for 1st time since Feb'25 (Chart 7);  \n- Materials: $5.0bn inflow, biggest in 13 weeks;  \nLatAm stocks: $0.2bn inflow, biggest since Dec'20.\n\nBofA Private Clients: $4.3tn AUM...64.2% stocks, 17.6% bonds, 11% cash; under-the-hood Magnificent 7 stocks = 17% of AUM, international stocks = 4%, US Treasuries = 4%, gold = 0.6%; in ETFs past 4 weeks, private clients buying high dividend, munis, & REITS, and selling bank loan, IG, & tech; note using BofA GWIM equity holdings data we calculate US household equity wealth rose roughly $9tn in '25 (follows $9tn gain in '24, $8tn gain in '23, $10tn loss in '22).\n\nBofA Bull & Bear Indicator: stays at very bullish 9.0 as outflows from tech stocks & EM debt offset by very strong global equity breadth (98% of country indices above 200dma), super-low BofA Global FMS cash positions (record low 3.3%), hedge funds adding to S&P 500 longs via futures; new revamped B&B Indicator 8.5 on Dec  $17^{\\text{th}}$ , 8.8 on Dec  $24^{\\text{th}}$ , 9.0 on Dec  $31^{\\text{st}}$ ; note the \"old\" BofA Bull & Bear Indicator dropped from 7.4 to 7.2 (Chart 5).\n\n[来源: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md]\npublish_date_iso: 2026-01-08\nobservation_time: 1767830400\ndoc_type: flow_show\ntemporal_untrusted: false\n- Cash: $148.5bn inflow,  $3^{rd}$  biggest ever (Chart 6 -  $1^{st}$  week of year always big MMF inflow);  \nUS stocks: $19.0bn outflow,  $2^{\\text{nd}}$  outflow past 3 weeks;  \n- EM debt: $6.0bn outflow, biggest since May'22 (follows biggest inflow ever 2 weeks ago – Chart 8);  \nMunicipals: $2.4bn inflow, biggest past 4 months;  \n- Tech: $0.9bn outflow, extends outflow streak to 3rd week for 1st time since Feb'25 (Chart 7);  \n- Materials: $5.0bn inflow, biggest in 13 weeks;  \nLatAm stocks: $0.2bn inflow, biggest since Dec'20.\n\nBofA Private Clients: $4.3tn AUM...64.2% stocks, 17.6% bonds, 11% cash; under-the-hood Magnificent 7 stocks = 17% of AUM, international stocks = 4%, US Treasuries = 4%, gold = 0.6%; in ETFs past 4 weeks, private clients buying high dividend, munis, & REITS, and selling bank loan, IG, & tech; note using BofA GWIM equity holdings data we calculate US household equity wealth rose roughly $9tn in '25 (follows $9tn gain in '24, $8tn gain in '23, $10tn loss in '22).\n\nBofA Bull & Bear Indicator: stays at very bullish 9.0 as outflows from tech stocks & EM debt offset by very strong global equity breadth (98% of country indices above 200dma), super-low BofA Global FMS cash positions (record low 3.3%), hedge funds adding to S&P 500 longs via futures; new revamped B&B Indicator 8.5 on Dec  $17^{\\text{th}}$ , 8.8 on Dec  $24^{\\text{th}}$ , 9.0 on Dec  $31^{\\text{st}}$ ; note the \"old\" BofA Bull & Bear Indicator dropped from 7.4 to 7.2 (Chart 5).\n\n[来源: documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\n# BofA private client flows & allocations<sup>1</sup>\n\nChart 18: Private clients bought Japan, staples, and materials ETFs   \nBofA private clients 4-week ETF flows as % of AUM   \n![](images/45747a848a0d2ab0de733c4c3ad4544715dfef89bdd0ca7165a233aaa768e743.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 19: GWIM equity allocation at $63\\%$   \nBofA private client equity holdings as % of AUM   \n![](images/f93806fff73fcd244ca614f87fce09cc6fe616e3a81473b71e575e22cc85600a.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 20: GWIM debt allocation at $18\\%$   \nBofA private client debt holdings as % of AUM   \n![](images/105cb28acce7129c1b8c8bf8808fb725164e353cc8088b16ca4b70e0adddec65.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 21: GWIM cash allocation at $11\\%$   \nBofA private client cash holdings as % of AUM   \n![](images/cbc0088374d368180b639894eff9f1f3f6fab26d22a897755f777c180ed82445.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 22: GWIM equity ETFs $21\\%$ , debt ETFs $18\\%$ of AUM   \nBofA private client ETF holdings as $\\%$ of AUM   \n![](images/f26e62ca0a98447e6ac8d21af7256b31e8864255d0d7fab378655c0e1344cec1.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH\n\nChart 23: $45bn to T-notes vs$ 31bn to T-bills since 2020   \nBofA private client cumulative inflow to Treasuries since 2020 (\\$bn)   \n![](images/286005998b812436a0a56c08852fb30ee30cd242466ba93736d252234d45d4e3.jpg)  \nSource: BofA Global investment Strategy   \nBofA GLOBAL RESEARCH",
+      "legacy_answer": "\n\n## BofA私人客户配置变化分析\n\n### 1月 vs 3月 配置对比\n\n| 资产类别 | 1月 | 3月 | 变化 |\n|---------|-----|-----|------|\n| **股票** | 64% | 63% | **-1%** |\n| **债券** | 18% | 18% | 持平 |\n| **现金** | 11% | 11% | 持平 |\n| **股票ETF** | 20% | 21% | **+1%** |\n| **债券ETF** | 17% | 18% | **+1%** |\n\n---\n\n### 风险偏好变化解读\n\n**配置变化反映的是：略微转向谨慎/防御**\n\n1. **股票敞口微降**：整体股票配置从64%降至63%，表明客户略微减少风险资产暴露\n\n2. **ETF策略转变**：\n   - 1月：买入高股息、市政债、REITs（防御性+收益型）\n   - 3月：买入日本、必需消费品、材料ETF（多元化+周期性）\n\n3. **债券ETF占比上升**：从17%增至18%，显示资金从主动股票策略流向债券ETF\n\n---\n\n### 结论\n\n尽管变化幅度较小（仅1%），但趋势明确：**BofA私人客户在3月相比1月表现出轻微的风险偏好下降**，更倾向于通过债券ETF和多元化配置来平衡风险，而非单纯追逐股票收益。这可能反映对市场估值偏高或波动性加大的担忧。",
+      "aligned_answer": "根据上下文，可以比较2026年1月和3月报告中BofA私人客户（GWIM）的资产配置变化：\n\n**资产配置变化：**\n- **股票配置：** 从1月的64.2%（或64%）小幅下降至3月的63%。\n- **债券配置：** 从1月的17.6%（或18%）保持稳定在3月的18%。\n- **现金配置：** 在1月和3月均稳定在11%。\n- **ETF资金流向（4周滚动）：**\n    - **1月：** 买入高股息、市政债券和REITs ETF；卖出银行贷款、投资级债券和科技类ETF。\n    - **3月：** 买入日本、必需消费品和材料类ETF。\n\n**反映的风险偏好变化：**\n配置变化显示，从1月到3月，私人客户的整体风险偏好略有下降，主要体现在股票配置的轻微降低。同时，ETF资金流向从1月侧重防御性收益（高股息、市政债、REITs）转向3月对特定板块（日本、材料）和防御性板块（必需消费品）的侧重，这可能表明客户在维持整体配置稳定的同时，进行板块轮动，寻求增长机会（如日本、材料）并增加防御性（必需消费品），反映出一种谨慎乐观或选择性冒险的心态。\n\n来源 + 时间锚点：\n- 2026-01-08 (publish_date_iso: 2026-01-08 / observation_time: 1767830400)\n- 2026-03-27 (publish_date_iso: 2026-03-27 / observation_time: 1774569600)\n\n引用锚点: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08 ; /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08",
+      "answer": "根据上下文，可以比较2026年1月和3月报告中BofA私人客户（GWIM）的资产配置变化：\n\n**资产配置变化：**\n- **股票配置：** 从1月的64.2%（或64%）小幅下降至3月的63%。\n- **债券配置：** 从1月的17.6%（或18%）保持稳定在3月的18%。\n- **现金配置：** 在1月和3月均稳定在11%。\n- **ETF资金流向（4周滚动）：**\n    - **1月：** 买入高股息、市政债券和REITs ETF；卖出银行贷款、投资级债券和科技类ETF。\n    - **3月：** 买入日本、必需消费品和材料类ETF。\n\n**反映的风险偏好变化：**\n配置变化显示，从1月到3月，私人客户的整体风险偏好略有下降，主要体现在股票配置的轻微降低。同时，ETF资金流向从1月侧重防御性收益（高股息、市政债、REITs）转向3月对特定板块（日本、材料）和防御性板块（必需消费品）的侧重，这可能表明客户在维持整体配置稳定的同时，进行板块轮动，寻求增长机会（如日本、材料）并增加防御性（必需消费品），反映出一种谨慎乐观或选择性冒险的心态。\n\n来源 + 时间锚点：\n- 2026-01-08 (publish_date_iso: 2026-01-08 / observation_time: 1767830400)\n- 2026-03-27 (publish_date_iso: 2026-03-27 / observation_time: 1774569600)\n\n引用锚点: /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08 ; /var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md | 2026-01-08",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 4,
+      "context_dates": [
+        "2026-01-08",
+        "2026-03-27"
+      ],
+      "context_sources_topk": [
+        "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_095850_hh2h8jfa/美银：The Flow Show-Long Boom, short Bubble.md",
+        "/var/folders/7h/ltgnsl4s2ds2thp_zyt2ths40000gn/T/p0_flowshow_20260405_093116__8l_5a2o/美银：The Flow Show-Long Boom, short Bubble.md",
+        "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md"
+      ],
+      "faithfulness": 0.8205128205128205,
+      "context_recall": 0.14285714285714285,
+      "context_precision": 0.3333333333,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.49578333118603607,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    },
+    {
+      "id": 20,
+      "question": "GS Cyclicals/Defensives配对交易最近的连胜记录是什么？交易台对此的解读和市场成交量情况如何？",
+      "question_en": "What is the recent winning streak of the GS Cyclicals/Defensives pair trade, and how does the desk interpret this alongside market volumes?",
+      "semantic_intent": "event",
+      "doc_type": "trading_desk",
+      "source_doc": "TMT 交易台 260325",
+      "context": "GS Cyclicals/Defensives pair: 7-day winning streak (longest since early December). Market volumes: 17bn shares traded, -10% below YTD average. Dispersion elevated especially in Semis + Hardware. NDX +70 bps on the day, up ~1% on the week.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_event_prompt",
+        "A-2_no_scope_penalty"
+      ],
+      "ground_truth": "GS Cyclicals/Defensives 配对连涨7天，是12月初以来最长连胜。但交易台同时指出成交量仅17bn股，低于YTD均值10%，暗示上涨缺乏量能支撑。板块内部分化加剧尤其是半导体和硬件。NDX 当日+70bps、周度+~1%，整体方向仍偏多但参与度不高。",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 19,
+      "contexts": [
+        "# Isabella Rosenberg\n\n+1212357-7628\n\nisabella.rosenberg@gs.com\n\nGoldman Sachs & Co. LLC\n\nChart of the Week  \n![](images/0517ffec1f35b543bf730828e4f020fc43f6433cf414baa70f2b891047d0d185.jpg)  \nSource: EPFR, Haver Analytics, Goldman Sachs Global Investment Research\n\n![](images/cadae5044dcc18eb164af0700f6bac67485f27b8e25a242a1ba22247a8b910e6.jpg)  \nSource: EPFB, Goldman Sachs Global Investment Research\n\nFixed Income & Equity Flows  \n\n<table><tr><td rowspan=\"3\"></td><td colspan=\"8\">Global Fund Flows</td></tr><tr><td colspan=\"5\">Millions USD</td><td colspan=\"2\">% AUM</td><td rowspan=\"2\">Z-score of 4wk sum</td></tr><tr><td>4wk sum</td><td>20-Aug</td><td>13-Aug</td><td>6-Aug</td><td>30-Jul</td><td>4wk avg</td><td>20-Aug</td></tr><tr><td>Total Equity</td><td>7,355</td><td>3,034</td><td>26,387</td><td>-41,688</td><td>19,622</td><td>0.01</td><td>0.01</td><td>-0.70</td></tr><tr><td>\\(Global\\ Benchmarks^1\\)</td><td>12,679</td><td>6,899</td><td>5,799</td><td>-7,211</td><td>7,192</td><td>0.05</td><td>0.11</td><td>0.67</td></tr><tr><td>Including US</td><td>-2,333</td><td>3,097</td><td>2,776</td><td>-11,975</td><td>3,769</td><td>-0.01</td><td>0.07</td><td>-0.87</td></tr><tr><td>Excluding US</td><td>15,012</td><td>3,802</td><td>3,023</td><td>4,764</td><td>3,423</td><td>0.21</td><td>0.20</td><td>2.45</td></tr><tr><td>\\(Developed\\ Markets^2\\)</td><td>-1,854</td><td>-5,261</td><td>22,655</td><td>-30,881</td><td>11,633</td><td>0.00</td><td>-0.03</td><td>-0.62</td></tr><tr><td>US</td><td>63</td><td>2,469</td><td>21,233</td><td>-27,729</td><td>9,029</td><td>0.00</td><td>-0.02</td><td>-0.63</td></tr><tr><td>Western Europe</td><td>-462</td><td>-2,327</td><td>725</td><td>-740</td><td>1,880</td><td>-0.01</td><td>-0.12</td><td>0.42</td></tr><tr><td>UK-dedicated</td><td>-2,373</td><td>-1,287</td><td>-423</td><td>-322</td><td>-341</td><td>-0.19</td><td>-0.42</td><td>-0.07</td></tr><tr><td>Other</td><td>1,911</td><td>-1,039</td><td>1,149</td><td>-418</td><td>2,221</td><td>0.03</td><td>-0.07</td><td>0.41</td></tr><tr><td>Japan</td><td>-6,719</td><td>-2,211</td><td>-748</td><td>-3,105</td><td>-656</td><td>-0.18</td><td>-0.23</td><td>-1.47</td></tr><tr><td>Other</td><td>5,264</td><td>1,746</td><td>1,445</td><td>693</td><td>1,380</td><td>0.37</td><td>0.49</td><td>2.92</td></tr><tr><td>\\(Emerging\\ Markets^3\\)</td><td>-3,473</td><td>1,395</td><td>-2,068</td><td>-3,597</td><td>796</td><td>-0.04</td><td>0.06</td><td>-0.78</td></tr><tr><td>Global EM Benchmarks</td><td>-450</td><td>158</td><td>-435</td><td>-1,166</td><td>993</td><td>-0.01</td><td>0.02</td><td>0.00</td></tr><tr><td>Mainland China</td><td>-1,821</td><td>1,163</td><td>-721</td><td>-1,179</td><td>-1,084</td><td>-0.07</td><td>0.17</td><td>-0.64</td></tr><tr><td>Taiwan</td><td>-991</td><td>537</td><td>-398</td><td>-213</td><td>-917</td><td>-0.20</td><td>0.46</td><td>-1.46</td></tr><tr><td>Korea</td><td>1,161</td><td>-18</td><td>382</td><td>-72</td><td>870</td><td>0.52</td><td>-0.03</td><td>0.94</td></tr><tr><td>India</td><td>",
+        "+1212357-7628\n\nisabella.rosenberg@gs.com\n\nGoldman Sachs & Co. LLC\n\nChart of the Week  \n![](images/0517ffec1f35b543bf730828e4f020fc43f6433cf414baa70f2b891047d0d185.jpg)  \nSource: EPFR, Haver Analytics, Goldman Sachs Global Investment Research\n\n![](images/cadae5044dcc18eb164af0700f6bac67485f27b8e25a242a1ba22247a8b910e6.jpg)  \nSource: EPFB, Goldman Sachs Global Investment Research\n\nFixed Income & Equity Flows",
+        "9. 如果以-10到+10的尺度衡量，当前交易机构对股票持仓的久期配置处于何种水平？盖尔·哈菲夫：\n\nclose to +8 by looking at the major investor groups. most recently, GS PB had overall book Net Leverage at 80.9% (92nd percentile 1-year, 77th percentile 5-year). additionally, within the institutional cohort, CFTC S&P Futures Asset Manager positioning stands at \\(325.62B which is just under the 98th percentile on a 1y lookback. retail tells a different story given, as of Thursday's close, GS estimates that the total notional of the tape traded by retail investors was \\)45.77B -- this is in the 88th percentile on a 5y lookback but only in the 58th percentile on a 1y lookback. lastly, systematic strategies show cleaner positioning after the mild correction preceding the Santa Rally. global CTA Positioning stands at \\)157.87B which is in the 87th percentile on a 5y lookback and in the 72nd percentile on a 1y lookback. the other two main systematic strategies diverge in this low vol regime -the risk parity cohort is positioned in the 70s percentiles on both a 1y and 5y lookback while vol control positioning now sits in the 90s percentiles looking at the same windows.\n\n从主要投资者群体来看，净杠杆率接近  $+8$  。最近，高盛私人银行的整体账户净杠杆率为  $80.9\\%$  （处于一年期第92百分位，五年期第77百分位）。此外，在机构投资者群体中，CFTC标普500期货资产管理者的持仓规模为3256.2亿美元，仅略低于一年回顾期内的第98百分位。零售投资者的情况则不同：截至周四收盘，高盛估计零售投资者交易的总名义价值为457.7亿美元——这在五年回顾期内处于第88百分位，但在一年回顾期内仅处于第58百分位。最后，系统性策略在圣诞行情前的小幅回调后展现出更清晰的持仓结构。全球CTA持仓规模为1578.7亿美元，处于五年回顾期内的第87百分位和一年回顾期内的第72百分位。另外两种主要系统性策略在当前低波动率环境中出现分化——风险平价策略在一年和五年回顾期内均处于  $70\\%$  左右的百分位区间，而波动率控制策略在相同观察窗口下的持仓百分位现已达到  $90\\%$  区间。",
+        "GSaralystforecasts\n\n![](images/5a224780175741a04ad7e98ff67e9d7708f94c1c7eab58e74ef60ee101d1a6f4.jpg)\n\nfragility. Historically geop ately, what ties all of this tately, ties all this t itical s ther is the gther is g ocks tend to fade an uities refocus on growth and market  market   \n归根结底，贯穿这⼀切的是宏观韧性与市场脆弱性之间的差距。历史上，地缘政治冲击往往会逐 渐消退，股票很快重新聚焦于增⻓和收益。但当前情形因仓位与集中度⽽复杂化。  \n  \nve felt farave far unstableunstable 投资者仍然维持⾼杠杆，市场领导层依旧⾼度拥挤，且指数的盈利引擎越来越依赖⼀⼩部分与 AI   \n相关的公司。这种组合有助于解释为何指数回撤相对受限，⽽内部结构却显得更不稳固。  \nPut diYerently – this shock may ultimately fade like others before it. But until positioPut – this shock may fade like others before But until crowds or leadership re-accelerates, the co ation of cro ed factor exposure, elevated leverage, and extreme earnings concentration likely keeps the tape choppier than the index leverage, and extreme earnings concentration likely the tape choppier than index   \n换⾔之——此次冲击最终可能像以往⼀样逐渐消退。但在仓位未去拥挤或领导板块未重新加速之 前，拥挤的因⼦敞⼝、⾼企的杠杆以及极端的盈利集中度相结合，可能会使市场⾛势⽐单看指数  \n  \nperformance is not indicative of future results. All references to “we/us/our” refer to the views and observations of the desk unless otherwise speciWed.   \n图表来源：Goldman Sachs FICC and Equities Goldman FICC and Equities、Bloomberg Bloomberg、GS Research Research 截⾄2026/03/07 2026/03/07。过往表现并不代表未来结果。所有对“我们/我们的/我们团队”的提及，除⾮另有",
+        "# Biggest Cross-Asset Moves\n\nExhibit 37: Scatter of VIX and CSI  \n![](images/c06d71fc70e2e0e47a2adf816a7696847e53e9cb34c0c8ce0543df557e846669.jpg)  \nSource: Morgan Stanley Research, Note: History from Oct 2006.\n\nThe Composite Sigma Indicator (CSI) seeks to quantify extreme market moves over time (see Cross-Asset Dispatches: A Duck of a Market, November 5, 2021).\n\nWe focus on daily moves, trying to capture real \"breakage.\" For each asset, we calculate its daily move as a standard deviation relative to the prior five years. We construct a weighted average of these standard deviations across the 20 largest daily movers – a weighting that helps to capture more extreme and idiosyncratic moves.\n\nExhibit 38: Largest cross-asset moves over the last week (adjusted for vol)  \n\n<table><tr><td colspan=\"2\"></td><td>Weekly Move (bp)</td><td>Weekly Move %ile</td><td>Weekly Move as Stdev</td><td>Vol1m as Stdev</td></tr><tr><td>Curve</td><td>JPY10s30s</td><td>-6</td><td>94.7</td><td>1.5</td><td>0.1</td></tr><tr><td>Curve</td><td>JGB10s30s</td><td>-10</td><td>94.6</td><td>1.7</td><td>0.7</td></tr><tr><td>Rates</td><td>Japan 2yr</td><td>5</td><td>92.0</td><td>1.3</td><td>0.1</td></tr><tr><td>Eq RV</td><td>US Beta</td><td>774</td><td>90.7</td><td>1.4</td><td>-0.5</td></tr><tr><td>Rates</td><td>Japan 5yr</td><td>6</td><td>90.3</td><td>1.1</td><td>0.1</td></tr><tr><td>#N/A</td><td>New Zealand 2yr</td><td>-19</td><td>84.8</td><td>0.9</td><td>0.2</td></tr><tr><td>Equity</td><td>US Materials vs Mkt</td><td>-226</td><td>82.5</td><td>0.9</td><td>0.1</td></tr><tr><td>Equity</td><td>US Staples vs Mkt</td><td>-257</td><td>81.3</td><td>0.7</td><td>0.3</td></tr><tr><td>Curve</td><td>NZD 2s10s</td><td>11</td><td>79.3</td><td>0.7</td><td>-0.9</td></tr><tr><td>Rates</td><td>New Zealand 5yr</td><td>-14</td><td>74.5</td><td>0.4</td><td>-0.2</td></tr><tr><td>Rates</td><td>NOK 2yr</td><td>12</td><td>74.2</td><td>0.3</td><td>0.5</td></tr></table>\n\nSource: Morgan Stanley Research; Note: Weekly move as stdev and vol1m as stdev are measured relative to the moves of the last five years.\n\nExhibit 39: CSI since 2005  \n![](images/fd85222ffbb74c8483675df3c4f5fa09a259b05e4fff4276e60a936ef4f93d13.jpg)  \nSource: Bloomberg, Morgan Stanley\n\nExhibit 40: CSI in the last five years  \n![](images/7654153b0652c04318b4d07bbbec65b26206cec327ba90310833d00d53d9a4be.jpg)  \nSource: Bloomberg, Morgan Stanley Research",
+        ": Weekly move as stdev and vol1m as stdev are measured relative to the moves of the last five years.\n\nExhibit 39: CSI since 2005  \n![](images/fd85222ffbb74c8483675df3c4f5fa09a259b05e4fff4276e60a936ef4f93d13.jpg)  \nSource: Bloomberg, Morgan Stanley\n\nExhibit 40: CSI in the last five years  \n![](images/7654153b0652c04318b4d07bbbec65b26206cec327ba90310833d00d53d9a4be.jpg)  \nSource: Bloomberg, Morgan Stanley Research",
+        "![](images/38df5354912354b107dc9221ffd55e3529e8ddba8065e75e4191cc69662cfc17.jpg)\n\nOur US Vol Panic Index closed the week at 9.72 on Friday, while the S&P’s max drawdown was Our Vol Panic Index closed the week 9.72 Friday, while the max drawdown was still only -3.4% – a pretty notable gap between the level of internal stress being priced and the still only -3.4% – pretty gap between level of internal stress being priced and the damage actually showing up at the index level. Said diYerently, the panic signal is behaving damage actually showing at index level. Said diYerently, the panic is behaving   \nmore like a market under much heavier pressure than the heamore like a market under much pressure than the hea ne tape would suggest. ne tape would suggest. 我们的美国波动恐慌指数在周五收于 9.72，⽽标普的最⼤回撤仍仅为-3.4%——这是内部压⼒被 定价的程度与指数层⾯实际出现的损害之间相当显著的差距。换⾔之，恐慌信号的表现更像是市场承受的压⼒远⼤于头条⾏情所显示的样⼦。   \n琢承受的压力远天于实系行情所显示的样子。 That keeps the message the same as it’s been in prior episodes: beneath a relatively calm index That keeps the message the as been prior episodes: beneath relatively calm backdrop, the market is still trading with elevated fragility, poor tolerance for bad news, and a backdrop, market still with elevated poor tolerance for bad news, and a   \nmuch fatter left tail than SPX alone much left tail SPX ies. Until that gap closes, I think it argues for ies. Until that gap closes, think it argues for respecting downside convexity even if the index itself hasn’t fully cracked yet. respecting downside even the index hasn’t fully cracked yet. 这与此前⼏期的观点⼀致：在相对平静的指数背景下，市场仍然表现出较⾼的脆弱性，对坏消息\n\n![](images/467cfa0d601a115443a34d700ab1d33e50e98e255e83de3a6e7a9b6fd617b15c.jpg)\n\nbought for the Lrst time in Lve weeks (+1.2 SD). bought for the Lrst time in Lve weeks (+1.2 SD).仓位与资⾦流向数据强化了投资者正在增加对冲但并未显著撤离的观点。美股连续第三周呈净卖出（相对于过去⼀年为 -0.2 标准差），主要由宏观产品的卖出推动，⽽个股则在五周内⾸次呈  \n现净买⼊（+1.2 标准差）。 That dynThat dyn as mas m ost evident in ETFs, where US-listed ETF shorts jost evident ETFs, where ETF shorts j % on the week on the week the largthe Day n Day   \nyears – pointing to a meaningful pickup in hedging activity across Corporate Bond, Energy, years – pointing to meaningful pickup in hedging activity across Corporate Bond, Energy,Small Cap Equity, and Large Cap Equity ETFs. Small Cap Equity, and Cap Equity 这⼀动态在 ETF 中表现得最为明显，美股上市 ETF 的空头本周激增 +8.3%— 为解放⽇那周以   \n—来的最⼤增幅，也是过去五年中的第⼆⼤增幅——显示企业债、能源、⼩盘股和⼤盘股 ETF 的对 冲活动显著增加。till in the 94ttill in the  \npercentile vs. the past year / 99th percentile vs. Lve years) while net leverage fell just -1.0 pt to percentile vs. past year 99th vs. Lve years) while net leverage fell just -1.0 to79.2%, which suggests investors are adding protection around the edges rather than materially79.2%, which suggests are adding around the rather materially   \nde-risking core exposure. de-risking exposure.与此同时，总杠杆率仅⼩幅回落⾄ 307.4%（-0.7 个百分点，仍位于过去⼀年第 94 百分位／过 去五年第 99 百分位），⽽净杠杆率仅下降了 1.0 个百分点⾄ 79.2%，这表明投资者是在边缘上 增加保护，⽽不是在实质性地降低核⼼敞⼝⻛险。 五\n\n![](images/8f9406a54d368fb1e033715f8d9dcecde3ee1273806aefb89"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "company": "每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            }
+          ],
+          "file_name": "每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "load_time": "2026-04-05T03:11:41.540035+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "035efc73db92b13d604a3111bb3ef42658b1cd023faece8f17bbc5f89a415cb5",
+          "section_path": "# Isabella Rosenberg",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "LLC",
+            "EPFR",
+            "EPFB",
+            "Z",
+            "UK",
+            "EM"
+          ],
+          "total_siblings": 5,
+          "observation_time": 3271104000,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2073-08-28",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "company": "每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            }
+          ],
+          "file_name": "每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+          "load_time": "2026-04-05T07:10:24.611460+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "2038c3a39524e7662baf405535abbb927b78cb92743a58a40eeef19dab60a76c",
+          "section_path": "# Isabella Rosenberg",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "LLC",
+            "EPFR",
+            "EPFB"
+          ],
+          "total_siblings": 5,
+          "observation_time": 3271104000,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2073-08-28",
+          "parent_content_hash": "035efc73db92b13d604a3111bb3ef42658b1cd023faece8f17bbc5f89a415cb5",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017271407837445574,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016925979680696663,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.016925979680696663,
+          "score_after_scope_quality": 0.016925979680696663,
+          "decay_factor": 1.0142320547350045e+304,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "company": "外资交易台：市场宏观-2026 年的重大课题。 --- markets ",
+          "quarter": " THE BIG QUESTIONS OF 2026",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "altria",
+              "type": "Company",
+              "ticker": "MO"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "franklin resources",
+              "type": "Company",
+              "ticker": "BEN"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+          "load_time": "2026-04-05T03:11:40.861483+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "725c8d828aadae69413945cd26f48dd2b50cee5b3531362ed7e0bf1827fc6105",
+          "section_path": "qa::9. 如果以-10到+10的尺度衡量，当前交易机构对股票持仓的久期配置处于何种水平？盖尔·哈菲夫：",
+          "quality_score": 0.797,
+          "scope_entities": [
+            "GS",
+            "PB",
+            "CFTC",
+            "S",
+            "P",
+            "CTA"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017511792452830188,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.018912735849056606,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.018912735849056606,
+          "score_after_scope_quality": 0.018912735849056606,
+          "decay_factor": 0.35546245463826703,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/本周交易台.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/本周交易台.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "deere & company",
+              "type": "Company",
+              "ticker": "DE"
+            },
+            {
+              "name": "dominion energy",
+              "type": "Company",
+              "ticker": "D"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "globe life",
+              "type": "Company",
+              "ticker": "GL"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "jacobs solutions",
+              "type": "Company",
+              "ticker": "J"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "mas",
+              "type": "Company",
+              "ticker": "MAS"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            }
+          ],
+          "file_name": "本周交易台",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/本周交易台.md",
+          "load_time": "2026-04-05T07:10:24.255534+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 11,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "117c24e72ee5f7f63dd27966a7029a3e8f3a37a7833b50202dd429c613127430",
+          "section_path": "root",
+          "quality_score": 0.63,
+          "scope_entities": [
+            "AI",
+            "FICC",
+            "GS"
+          ],
+          "total_siblings": 12,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "0825e1145f98535b854589b86a72027952eb88863101e4f5f8d2971bfb748837",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016812165587158548,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016475922275415375,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.016475922275415375,
+          "score_after_scope_quality": 0.009885553365249225,
+          "decay_factor": 0.35546245463826703,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov.md",
+          "company": "每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "ameriprise financial",
+              "type": "Company",
+              "ticker": "AMP"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "jacobs solutions",
+              "type": "Company",
+              "ticker": "J"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "morgan stanley",
+              "type": "Company",
+              "ticker": "MS"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov.md",
+          "load_time": "2026-04-05T03:11:41.426170+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "66d70f775f51df1e4fc080e1e3871846b67bb4347bc19318b3d3646bc735fe7c",
+          "section_path": "# Biggest Cross-Asset Moves",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "VIX",
+            "CSI",
+            "A",
+            "RV",
+            "N",
+            "NZD",
+            "NOK"
+          ],
+          "total_siblings": 3,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov.md",
+          "company": "每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight",
+          "doc_type": "weekly",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "ameriprise financial",
+              "type": "Company",
+              "ticker": "AMP"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "jacobs solutions",
+              "type": "Company",
+              "ticker": "J"
+            },
+            {
+              "name": "key",
+              "type": "Company",
+              "ticker": "KEY"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "morgan stanley",
+              "type": "Company",
+              "ticker": "MS"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov.md",
+          "load_time": "2026-04-05T07:10:24.425008+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 2,
+          "chunk_scope": "single_ticker",
+          "content_hash": "00afd298e27594b8a56456a5a5c9095f81c50efa612f5aa1a80a2aa3cbfbaa7f",
+          "section_path": "# Biggest Cross-Asset Moves",
+          "quality_score": 0.88,
+          "scope_entities": [
+            "CSI"
+          ],
+          "total_siblings": 3,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "66d70f775f51df1e4fc080e1e3871846b67bb4347bc19318b3d3646bc735fe7c",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016592674805771365,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016260821309655938,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.016260821309655938,
+          "score_after_scope_quality": 0.016260821309655938,
+          "decay_factor": 0.35546245463826703,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/本周交易台.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/本周交易台.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "deere & company",
+              "type": "Company",
+              "ticker": "DE"
+            },
+            {
+              "name": "dominion energy",
+              "type": "Company",
+              "ticker": "D"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "globe life",
+              "type": "Company",
+              "ticker": "GL"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "jacobs solutions",
+              "type": "Company",
+              "ticker": "J"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "mas",
+              "type": "Company",
+              "ticker": "MAS"
+            },
+            {
+              "name": "msci",
+              "type": "Company",
+              "ticker": "MSCI"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            }
+          ],
+          "file_name": "本周交易台",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/本周交易台.md",
+          "load_time": "2026-04-05T03:11:41.314235+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "0825e1145f98535b854589b86a72027952eb88863101e4f5f8d2971bfb748837",
+          "section_path": "root",
+          "quality_score": 0.63,
+          "scope_entities": [
+            "S",
+            "P",
+            "SPX",
+            "I",
+            "SD",
+            "ETF"
+          ],
+          "total_siblings": 12,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": false
+        }
+      ],
+      "eval_context_text": "[来源: output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md]\npublish_date_iso: 2073-08-28\nobservation_time: 3271104000\ndoc_type: weekly\ntemporal_untrusted: false\n# Isabella Rosenberg\n\n+1212357-7628\n\nisabella.rosenberg@gs.com\n\nGoldman Sachs & Co. LLC\n\nChart of the Week  \n![](images/0517ffec1f35b543bf730828e4f020fc43f6433cf414baa70f2b891047d0d185.jpg)  \nSource: EPFR, Haver Analytics, Goldman Sachs Global Investment Research\n\n![](images/cadae5044dcc18eb164af0700f6bac67485f27b8e25a242a1ba22247a8b910e6.jpg)  \nSource: EPFB, Goldman Sachs Global Investment Research\n\nFixed Income & Equity Flows  \n\n<table><tr><td rowspan=\"3\"></td><td colspan=\"8\">Global Fund Flows</td></tr><tr><td colspan=\"5\">Millions USD</td><td colspan=\"2\">% AUM</td><td rowspan=\"2\">Z-score of 4wk sum</td></tr><tr><td>4wk sum</td><td>20-Aug</td><td>13-Aug</td><td>6-Aug</td><td>30-Jul</td><td>4wk avg</td><td>20-Aug</td></tr><tr><td>Total Equity</td><td>7,355</td><td>3,034</td><td>26,387</td><td>-41,688</td><td>19,622</td><td>0.01</td><td>0.01</td><td>-0.70</td></tr><tr><td>\\(Global\\ Benchmarks^1\\)</td><td>12,679</td><td>6,899</td><td>5,799</td><td>-7,211</td><td>7,192</td><td>0.05</td><td>0.11</td><td>0.67</td></tr><tr><td>Including US</td><td>-2,333</td><td>3,097</td><td>2,776</td><td>-11,975</td><td>3,769</td><td>-0.01</td><td>0.07</td><td>-0.87</td></tr><tr><td>Excluding US</td><td>15,012</td><td>3,802</td><td>3,023</td><td>4,764</td><td>3,423</td><td>0.21</td><td>0.20</td><td>2.45</td></tr><tr><td>\\(Developed\\ Markets^2\\)</td><td>-1,854</td><td>-5,261</td><td>22,655</td><td>-30,881</td><td>11,633</td><td>0.00</td><td>-0.03</td><td>-0.62</td></tr><tr><td>US</td><td>63</td><td>2,469</td><td>21,233</td><td>-27,729</td><td>9,029</td><td>0.00</td><td>-0.02</td><td>-0.63</td></tr><tr><td>Western Europe</td><td>-462</td><td>-2,327</td><td>725</td><td>-740</td><td>1,880</td><td>-0.01</td><td>-0.12</td><td>0.42</td></tr><tr><td>UK-dedicated</td><td>-2,373</td><td>-1,287</td><td>-423</td><td>-322</td><td>-341</td><td>-0.19</td><td>-0.42</td><td>-0.07</td></tr><tr><td>Other</td><td>1,911</td><td>-1,039</td><td>1,149</td><td>-418</td><td>2,221</td><td>0.03</td><td>-0.07</td><td>0.41</td></tr><tr><td>Japan</td><td>-6,719</td><td>-2,211</td><td>-748</td><td>-3,105</td><td>-656</td><td>-0.18</td><td>-0.23</td><td>-1.47</td></tr><tr><td>Other</td><td>5,264</td><td>1,746</td><td>1,445</td><td>693</td><td>1,380</td><td>0.37</td><td>0.49</td><td>2.92</td></tr><tr><td>\\(Emerging\\ Markets^3\\)</td><td>-3,473</td><td>1,395</td><td>-2,068</td><td>-3,597</td><td>796</td><td>-0.04</td><td>0.06</td><td>-0.78</td></tr><tr><td>Global EM Benchmarks</td><td>-450</td><td>158</td><td>-435</td><td>-1,166</td><td>993</td><td>-0.01</td><td>0.02</td><td>0.00</td></tr><tr><td>Mainland China</td><td>-1,821</td><td>1,163</td><td>-721</td><td>-1,179</td><td>-1,084</td><td>-0.07</td><td>0.17</td><td>-0.64</td></tr><tr><td>Taiwan</td><td>-991</td><td>537</td><td>-398</td><td>-213</td><td>-917</td><td>-0.20</td><td>0.46</td><td>-1.46</td></tr><tr><td>Korea</td><td>1,161</td><td>-18</td><td>382</td><td>-72</td><td>870</td><td>0.52</td><td>-0.03</td><td>0.94</td></tr><tr><td>India</td><td>\n\n[来源: output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md]\npublish_date_iso: 2073-08-28\nobservation_time: 3271104000\ndoc_type: weekly\ntemporal_untrusted: false\n+1212357-7628\n\nisabella.rosenberg@gs.com\n\nGoldman Sachs & Co. LLC\n\nChart of the Week  \n![](images/0517ffec1f35b543bf730828e4f020fc43f6433cf414baa70f2b891047d0d185.jpg)  \nSource: EPFR, Haver Analytics, Goldman Sachs Global Investment Research\n\n![](images/cadae5044dcc18eb164af0700f6bac67485f27b8e25a242a1ba22247a8b910e6.jpg)  \nSource: EPFB, Goldman Sachs Global Investment Research\n\nFixed Income & Equity Flows\n\n[来源: output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n9. 如果以-10到+10的尺度衡量，当前交易机构对股票持仓的久期配置处于何种水平？盖尔·哈菲夫：\n\nclose to +8 by looking at the major investor groups. most recently, GS PB had overall book Net Leverage at 80.9% (92nd percentile 1-year, 77th percentile 5-year). additionally, within the institutional cohort, CFTC S&P Futures Asset Manager positioning stands at \\(325.62B which is just under the 98th percentile on a 1y lookback. retail tells a different story given, as of Thursday's close, GS estimates that the total notional of the tape traded by retail investors was \\)45.77B -- this is in the 88th percentile on a 5y lookback but only in the 58th percentile on a 1y lookback. lastly, systematic strategies show cleaner positioning after the mild correction preceding the Santa Rally. global CTA Positioning stands at \\)157.87B which is in the 87th percentile on a 5y lookback and in the 72nd percentile on a 1y lookback. the other two main systematic strategies diverge in this low vol regime -the risk parity cohort is positioned in the 70s percentiles on both a 1y and 5y lookback while vol control positioning now sits in the 90s percentiles looking at the same windows.\n\n从主要投资者群体来看，净杠杆率接近  $+8$  。最近，高盛私人银行的整体账户净杠杆率为  $80.9\\%$  （处于一年期第92百分位，五年期第77百分位）。此外，在机构投资者群体中，CFTC标普500期货资产管理者的持仓规模为3256.2亿美元，仅略低于一年回顾期内的第98百分位。零售投资者的情况则不同：截至周四收盘，高盛估计零售投资者交易的总名义价值为457.7亿美元——这在五年回顾期内处于第88百分位，但在一年回顾期内仅处于第58百分位。最后，系统性策略在圣诞行情前的小幅回调后展现出更清晰的持仓结构。全球CTA持仓规模为1578.7亿美元，处于五年回顾期内的第87百分位和一年回顾期内的第72百分位。另外两种主要系统性策略在当前低波动率环境中出现分化——风险平价策略在一年和五年回顾期内均处于  $70\\%$  左右的百分位区间，而波动率控制策略在相同观察窗口下的持仓百分位现已达到  $90\\%$  区间。\n\n[来源: output/testset_tradingdesk_weekly_20260316/本周交易台.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\nGSaralystforecasts\n\n![](images/5a224780175741a04ad7e98ff67e9d7708f94c1c7eab58e74ef60ee101d1a6f4.jpg)\n\nfragility. Historically geop ately, what ties all of this tately, ties all this t itical s ther is the gther is g ocks tend to fade an uities refocus on growth and market  market   \n归根结底，贯穿这⼀切的是宏观韧性与市场脆弱性之间的差距。历史上，地缘政治冲击往往会逐 渐消退，股票很快重新聚焦于增⻓和收益。但当前情形因仓位与集中度⽽复杂化。  \n  \nve felt farave far unstableunstable 投资者仍然维持⾼杠杆，市场领导层依旧⾼度拥挤，且指数的盈利引擎越来越依赖⼀⼩部分与 AI   \n相关的公司。这种组合有助于解释为何指数回撤相对受限，⽽内部结构却显得更不稳固。  \nPut diYerently – this shock may ultimately fade like others before it. But until positioPut – this shock may fade like others before But until crowds or leadership re-accelerates, the co ation of cro ed factor exposure, elevated leverage, and extreme earnings concentration likely keeps the tape choppier than the index leverage, and extreme earnings concentration likely the tape choppier than index   \n换⾔之——此次冲击最终可能像以往⼀样逐渐消退。但在仓位未去拥挤或领导板块未重新加速之 前，拥挤的因⼦敞⼝、⾼企的杠杆以及极端的盈利集中度相结合，可能会使市场⾛势⽐单看指数  \n  \nperformance is not indicative of future results. All references to “we/us/our” refer to the views and observations of the desk unless otherwise speciWed.   \n图表来源：Goldman Sachs FICC and Equities Goldman FICC and Equities、Bloomberg Bloomberg、GS Research Research 截⾄2026/03/07 2026/03/07。过往表现并不代表未来结果。所有对“我们/我们的/我们团队”的提及，除⾮另有\n\n[来源: output/testset_tradingdesk_weekly_20260316/每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: weekly\ntemporal_untrusted: false\n# Biggest Cross-Asset Moves\n\nExhibit 37: Scatter of VIX and CSI  \n![](images/c06d71fc70e2e0e47a2adf816a7696847e53e9cb34c0c8ce0543df557e846669.jpg)  \nSource: Morgan Stanley Research, Note: History from Oct 2006.\n\nThe Composite Sigma Indicator (CSI) seeks to quantify extreme market moves over time (see Cross-Asset Dispatches: A Duck of a Market, November 5, 2021).\n\nWe focus on daily moves, trying to capture real \"breakage.\" For each asset, we calculate its daily move as a standard deviation relative to the prior five years. We construct a weighted average of these standard deviations across the 20 largest daily movers – a weighting that helps to capture more extreme and idiosyncratic moves.\n\nExhibit 38: Largest cross-asset moves over the last week (adjusted for vol)  \n\n<table><tr><td colspan=\"2\"></td><td>Weekly Move (bp)</td><td>Weekly Move %ile</td><td>Weekly Move as Stdev</td><td>Vol1m as Stdev</td></tr><tr><td>Curve</td><td>JPY10s30s</td><td>-6</td><td>94.7</td><td>1.5</td><td>0.1</td></tr><tr><td>Curve</td><td>JGB10s30s</td><td>-10</td><td>94.6</td><td>1.7</td><td>0.7</td></tr><tr><td>Rates</td><td>Japan 2yr</td><td>5</td><td>92.0</td><td>1.3</td><td>0.1</td></tr><tr><td>Eq RV</td><td>US Beta</td><td>774</td><td>90.7</td><td>1.4</td><td>-0.5</td></tr><tr><td>Rates</td><td>Japan 5yr</td><td>6</td><td>90.3</td><td>1.1</td><td>0.1</td></tr><tr><td>#N/A</td><td>New Zealand 2yr</td><td>-19</td><td>84.8</td><td>0.9</td><td>0.2</td></tr><tr><td>Equity</td><td>US Materials vs Mkt</td><td>-226</td><td>82.5</td><td>0.9</td><td>0.1</td></tr><tr><td>Equity</td><td>US Staples vs Mkt</td><td>-257</td><td>81.3</td><td>0.7</td><td>0.3</td></tr><tr><td>Curve</td><td>NZD 2s10s</td><td>11</td><td>79.3</td><td>0.7</td><td>-0.9</td></tr><tr><td>Rates</td><td>New Zealand 5yr</td><td>-14</td><td>74.5</td><td>0.4</td><td>-0.2</td></tr><tr><td>Rates</td><td>NOK 2yr</td><td>12</td><td>74.2</td><td>0.3</td><td>0.5</td></tr></table>\n\nSource: Morgan Stanley Research; Note: Weekly move as stdev and vol1m as stdev are measured relative to the moves of the last five years.\n\nExhibit 39: CSI since 2005  \n![](images/fd85222ffbb74c8483675df3c4f5fa09a259b05e4fff4276e60a936ef4f93d13.jpg)  \nSource: Bloomberg, Morgan Stanley\n\nExhibit 40: CSI in the last five years  \n![](images/7654153b0652c04318b4d07bbbec65b26206cec327ba90310833d00d53d9a4be.jpg)  \nSource: Bloomberg, Morgan Stanley Research\n\n[来源: output/testset_tradingdesk_weekly_20260316/每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: weekly\ntemporal_untrusted: false\n: Weekly move as stdev and vol1m as stdev are measured relative to the moves of the last five years.\n\nExhibit 39: CSI since 2005  \n![](images/fd85222ffbb74c8483675df3c4f5fa09a259b05e4fff4276e60a936ef4f93d13.jpg)  \nSource: Bloomberg, Morgan Stanley\n\nExhibit 40: CSI in the last five years  \n![](images/7654153b0652c04318b4d07bbbec65b26206cec327ba90310833d00d53d9a4be.jpg)  \nSource: Bloomberg, Morgan Stanley Research\n\n[来源: output/testset_tradingdesk_weekly_20260316/本周交易台.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n![](images/38df5354912354b107dc9221ffd55e3529e8ddba8065e75e4191cc69662cfc17.jpg)\n\nOur US Vol Panic Index closed the week at 9.72 on Friday, while the S&P’s max drawdown was Our Vol Panic Index closed the week 9.72 Friday, while the max drawdown was still only -3.4% – a pretty notable gap between the level of internal stress being priced and the still only -3.4% – pretty gap between level of internal stress being priced and the damage actually showing up at the index level. Said diYerently, the panic signal is behaving damage actually showing at index level. Said diYerently, the panic is behaving   \nmore like a market under much heavier pressure than the heamore like a market under much pressure than the hea ne tape would suggest. ne tape would suggest. 我们的美国波动恐慌指数在周五收于 9.72，⽽标普的最⼤回撤仍仅为-3.4%——这是内部压⼒被 定价的程度与指数层⾯实际出现的损害之间相当显著的差距。换⾔之，恐慌信号的表现更像是市场承受的压⼒远⼤于头条⾏情所显示的样⼦。   \n琢承受的压力远天于实系行情所显示的样子。 That keeps the message the same as it’s been in prior episodes: beneath a relatively calm index That keeps the message the as been prior episodes: beneath relatively calm backdrop, the market is still trading with elevated fragility, poor tolerance for bad news, and a backdrop, market still with elevated poor tolerance for bad news, and a   \nmuch fatter left tail than SPX alone much left tail SPX ies. Until that gap closes, I think it argues for ies. Until that gap closes, think it argues for respecting downside convexity even if the index itself hasn’t fully cracked yet. respecting downside even the index hasn’t fully cracked yet. 这与此前⼏期的观点⼀致：在相对平静的指数背景下，市场仍然表现出较⾼的脆弱性，对坏消息\n\n![](images/467cfa0d601a115443a34d700ab1d33e50e98e255e83de3a6e7a9b6fd617b15c.jpg)\n\nbought for the Lrst time in Lve weeks (+1.2 SD). bought for the Lrst time in Lve weeks (+1.2 SD).仓位与资⾦流向数据强化了投资者正在增加对冲但并未显著撤离的观点。美股连续第三周呈净卖出（相对于过去⼀年为 -0.2 标准差），主要由宏观产品的卖出推动，⽽个股则在五周内⾸次呈  \n现净买⼊（+1.2 标准差）。 That dynThat dyn as mas m ost evident in ETFs, where US-listed ETF shorts jost evident ETFs, where ETF shorts j % on the week on the week the largthe Day n Day   \nyears – pointing to a meaningful pickup in hedging activity across Corporate Bond, Energy, years – pointing to meaningful pickup in hedging activity across Corporate Bond, Energy,Small Cap Equity, and Large Cap Equity ETFs. Small Cap Equity, and Cap Equity 这⼀动态在 ETF 中表现得最为明显，美股上市 ETF 的空头本周激增 +8.3%— 为解放⽇那周以   \n—来的最⼤增幅，也是过去五年中的第⼆⼤增幅——显示企业债、能源、⼩盘股和⼤盘股 ETF 的对 冲活动显著增加。till in the 94ttill in the  \npercentile vs. the past year / 99th percentile vs. Lve years) while net leverage fell just -1.0 pt to percentile vs. past year 99th vs. Lve years) while net leverage fell just -1.0 to79.2%, which suggests investors are adding protection around the edges rather than materially79.2%, which suggests are adding around the rather materially   \nde-risking core exposure. de-risking exposure.与此同时，总杠杆率仅⼩幅回落⾄ 307.4%（-0.7 个百分点，仍位于过去⼀年第 94 百分位／过 去五年第 99 百分位），⽽净杠杆率仅下降了 1.0 个百分点⾄ 79.2%，这表明投资者是在边缘上 增加保护，⽽不是在实质性地降低核⼼敞⼝⻛险。 五\n\n![](images/8f9406a54d368fb1e033715f8d9dcecde3ee1273806aefb89",
+      "legacy_answer": "\n\nBased on the provided context, I cannot find information about the \"GS Cyclicals/Defensives pair trade\" or its winning streak.\n\nThe context provided contains:\n\n1. **Fund flow data** - Global equity and fixed income flows across different regions and markets\n2. **Positioning data** - Information about institutional, retail, and systematic strategy positioning (leverage levels, percentiles)\n3. **Market stress indicators** - VIX, CSI (Composite Sigma Indicator), Vol Panic Index\n4. **Hedging activity** - ETF short interest data showing increased hedging\n\nHowever, there is no mention of:\n\n- A Cyclicals/Defensives pair trade\n- Any \"winning streak\" related to such a trade\n- The desk's interpretation of this trade alongside market volumes\n\nThe context appears to be from a Goldman Sachs research note focused on overall market positioning, fund flows, and volatility indicators, but does not address the specific question about the GS Cyclicals/Defensives pair trade.",
+      "aligned_answer": "\n\n证据不足\n\n提供的上下文文件中未包含关于GS Cyclicals/Defensives配对交易（\"GS周期性/防御性配对交易\"）或该交易连胜记录（winning streak）的任何信息。上下文主要涉及：\n- 每周资金流向数据\n- 投资者持仓和杠杆率分析\n- 市场波动率和情绪指标\n- 跨资产监测数据\n\n因此无法回答该问题。\n\n来源：N/A - 证据不足\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md | 2073-08-28 ; output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md | 2073-08-28",
+      "answer": "\n\n证据不足\n\n提供的上下文文件中未包含关于GS Cyclicals/Defensives配对交易（\"GS周期性/防御性配对交易\"）或该交易连胜记录（winning streak）的任何信息。上下文主要涉及：\n- 每周资金流向数据\n- 投资者持仓和杠杆率分析\n- 市场波动率和情绪指标\n- 跨资产监测数据\n\n因此无法回答该问题。\n\n来源：N/A - 证据不足\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md | 2073-08-28 ; output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md | 2073-08-28",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 7,
+      "context_dates": [
+        "2026-03-16",
+        "2073-08-28"
+      ],
+      "context_sources_topk": [
+        "output/testset_tradingdesk_weekly_20260316/每周资金流向：流向中国内地的外资速度加快-Weekly Fund Flows_ Faster Foreign Flows to Mainland China.md",
+        "output/testset_tradingdesk_weekly_20260316/外资交易台：市场宏观-2026 年的重大课题。 --- markets _ macro __ the big questions of 2026_.md",
+        "output/testset_tradingdesk_weekly_20260316/本周交易台.md",
+        "output/testset_tradingdesk_weekly_20260316/每周关键跨资产监测指标、数据、动态及追踪市场情绪、资金流向与持仓的模型-Cross-Asset Spotlight_ Signals, Flows & Key Data_ A weekly summary of key cross-asset monitors, data, mov.md"
+      ],
+      "faithfulness": 0.5714285714285714,
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": ""
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+# 删除报告：Andy730数据存储行业周报_20250901.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/Andy730数据存储行业周报_20250901.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Andy730__20250901__0f1fb7da.md
+
+## 统计
+- 原始行数: 674
+- 正则后行数: 648
+- 最终行数: 648
+- 正则删除行数(估算): 65
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 65
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FFDA5HuKP3ibtoqGszGTbZJicZNgwIKHgMg2C2xDCk3yMaGE7raP9dDWQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FmOBPrWIeiaolUJwibw1XFlnLjes7eRyjVCMMTB1PIhIYO9zmxBEA7S1w/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0F66skAibx5uVBTy1aicoJL7NweYrv0cIMB9icp1qLicciag7FMvf4ojeZY8A/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0F8TFHInW7pcVxvS6CRSzR7V4cibT0pBqhbGB4joibEzSlcVrCmZVGctlA/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FCGxJNfqOKaQfJnLehbCXtIKcXvv0epicDE3pGiaa5LDIicVKCrDVSChxg/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0Ffw7STibSFb7sdfVGbFjibo6CNFsGOzJdgdZLzddUSVKLj7PB2GPbkshQ/640?wx_fmt=png&from=appmsg)
+-      ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FpNutkOIJOBUkXcDkwPGkXUVIVr2v0vXZUs46EfowB0DfO9xymwaGjQ/640?wx_fmt=png&from=appmsg)
+-      ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FicwARCRh31qBEKia0JZzGnDVmwb4mt0ddUV2E2lVov8YF4W9g1mm93MA/640?wx_fmt=png&from=appmsg)
+-      ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0F3XRCk27VKdib9nsdef5yEuYbWEiaIafIx1QDHR27tC4tt6YQRBV4QtjA/640?wx_fmt=png&from=appmsg)
+-      ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0Fm8sM85pcLJb8WPuNOpOVticInbSt8uIicOic2mVIIibJgfCu7Sy7XyiawUg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FMObC4EBplrbo8oVETAyDtqY4sKgr0nt2Oe7JpvtUJiaDTFtYZ5ASFsw/640?wx_fmt=png&from=appmsg)
+- URL: https://www.ainvest.com/news/micron-strategic-position-ai-driven-hbm-demand-semiconductor-supply-chain-powerhouse-2508/ 
+- URL: https://blocksandfiles.com/2025/08/25/sk-hynix-plants-flag-in-ultra-high-cap-ssd-area/ 
+- URL: https://news.skhynix.com/sk-hynix-begins-mass-production-of-321-layer-qlc-nand-flash/ 
+- URL: https://news.skhynix.com/sk-hynix-starts-supplying-mobile-dram-with-highly-efficient-heat-dissipation/ 
+- URL: https://www.ddn.com/blog/powering-google-clouds-magic-quadrant-success-with-ddn-exascaler/ 
+- URL: https://blocksandfiles.com/2025/08/26/dell-powerscale-project-lightning-parallelization/ 
+- URL: https://investors.delltechnologies.com/news-releases/news-release-details/dell-technologies-delivers-second-quarter-fiscal-2026-financial 
+- URLs: https://www.cnbc.com/2025/08/28/dell-earnings-report-q2-2026.html, https://www.reuters.com/business/dell-lifts-annual-forecasts-ai-server-sales-boom-2025-08-28/ 
+- URL: https://blocksandfiles.com/2025/08/29/dells-ai-accelerated-revenues-explode-upwards/ 
+- URL: https://www.nextplatform.com/2025/08/29/with-ai-boom-dells-datacenter-biz-is-finally-bigger-than-its-pc-biz/ 
+- URL: https://siliconangle.com/2019/08/05/end-big-data-era-hpe-acquire-maprs-assets/ 
+- URL: https://www.hpe.com/us/en/newsroom/press-release/2025/08/hpe-accelerates-self-driving-network-operations-with-new-mist-agentic-ai-native-innovations.html 
+- URL: https://community.hpe.com/t5/networking/east-west-data-center-network-traffic-is-becoming-the-new-north/ba-p/7254929 
+- URL: https://www.netapp.com/newsroom/press-releases/news-rel-20250827-results-962960/ 
+- URL: https://blocksandfiles.com/2025/08/28/netapps-poor-growth-and-better-outlook/ 
+- URL: https://www.spglobal.com/market-intelligence/en/news-insights/articles/2025/8/pure-storage-sharpens-subscription-push-as-ai-demand-fuels-growth-92206749 
+- URL: https://investor.purestorage.com/news-and-events/press-releases/press-release-details/2025/Pure-Storage-Announces-Second-Quarter-Fiscal-2026-Financial-Results/default.aspx 
+- URL: https://blocksandfiles.com/2025/08/29/pure-knocking-it-out-of-the-park/ 
+- URL: https://www.storagenewsletter.com/2025/08/27/vast-data-introduces-syncengine-to-turn-disconnected-enterprise-data-into-actionable-intelligence/ 
+- URL: https://www.youtube.com/watch?v=Xr7Xp8329CI 
+- URL: https://www.globenewswire.com/news-release/2025/08/28/3140813/0/en/BUZZ-High-Performance-Computing-Selects-VAST-Data-to-Power-Sovereign-AI-and-Unlock-a-Future-of-Agentic-Computing.html 
+- AWS新闻博客涵盖多项更新，涉及数据存储专业领域： 
+- Amazon Aurora十周年：AWS副总裁Swami Sivasubramanian庆祝Amazon Aurora十周年，强调其从MySQL兼容数据库到综合平台的演变，包括Aurora DSQL、无服务器功能、I/O优化定价和零ETL集成。8月21日的庆祝活动标志着计算与存储分离十年的里程碑。 
+- Amazon S3：AWS推出S3 Batch Operations批量数据验证功能，支持无需下载或恢复即可通过多种校验算法验证数十亿对象，生成详细完整性报告以满足合规需求。 
+- Amazon EC2 R8实例：发布基于定制Intel Xeon 6处理器的EC2 R8i和R8i-flex内存优化实例，性能提升20%，内存吞吐量提升2.5倍，适用于数据库和大数据等内存密集型工作负载。 
+- URL: https://datacentremagazine.com/news/inside-metas-cloud-deal-with-google-for-ai-infrastructure 
+- URL: https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud 
+- URL: https://news.broadcom.com/releases/vmware-explore-2025-canonical-vcf 
+- URL: https://www.crn.com/news/cloud/2025/vmware-explore-2025-10-biggest-product-launches-and-innovations 
+- URL: https://www.hpcwire.com/off-the-wire/broadcom-expands-vmware-cloud-foundation-with-nvidia-blackwell-gpus-and-networking/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-broadcom-makes-vmware-cloud-foundation-an-ai-native-platform-and-accelerates-developer-productivity/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-broadcom-accelerates-ai-innovation-in-the-modern-private-cloud-with-nvidia/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-broadcom-and-canonical-expand-partnership-to-optimize-vmware-cloud-foundation-for-modern-container-and-ai-workloads/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-broadcom-selected-as-strategic-vendor-for-virtualization-software-solutions-for-walmart/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-vmware-cloud-foundation-elevates-cyber-resilience-compliance-and-security-for-the-modern-private-cloud/ 
+- URL: https://www.commvault.com/news/commvault-unveils-new-hyperscale-solutions 
+- URL: https://www.commvault.com/blogs/commvault-hyperscale-ransomware-resilience-to-ai-ready-data-protection 
+- URL: https://www.druva.com/blog/introducing-amazon-s3-support 
+- URL: https://www.storagenewsletter.com/2025/08/25/rubrik-unveils-agent-rewind-for-when-ai-agents-go-awry/ 
+- URL: https://www.storagenewsletter.com/2025/08/27/tecton-is-joining-databricks-to-power-real-time-data-for-personalized-ai-agents/ 
+- URL: https://docs.databricks.com/aws/en/release-notes/product/2025/august 
+- URL: https://www.snowflake.com/en/engineering-blog/faster-gpt-oss-reasoning-arctic-inference/ 
+- URL: https://www.snowflake.com/en/news/press-releases/snowflake-reports-financial-results-for-the-second-quarter-of-fiscal-2026/ 
+- URL: https://www.ainvest.com/news/astera-labs-sees-strong-q2-results-scorpio-adoption-accelerates-ai-cloud-expansion-2508/ 
+- URL: https://www.servethehome.com/marvell-shows-dense-sram-custom-hbm-and-cxl-with-arm-compute-at-hot-chips-2025/ 
+- URL: https://www.marvell.com/company/newsroom/marvell-unveils-64gbps-bidirectional-die-to-die-interface-ip-2nm-xpu.html 
+- URL: https://investor.marvell.com/2025-08-28-Marvell-Technology,-Inc-Reports-Second-Quarter-of-Fiscal-Year-2026-Financial-Results 
+- URL: https://nvidianews.nvidia.com/news/industry-leaders-transform-enterprise-data-centers-for-the-ai-era-with-nvidia-rtx-pro-servers 
+- URL: https://www.storagereview.com/news/the-network-is-the-accelerator-inside-the-technologies-powering-ai-factories 
+- URL: https://www.storagenewsletter.com/2025/08/25/nvidia-introduces-spectrum-xgs-ethernet-to-connect-distributed-data-centers-into-giga-scale-ai-super-factories/ 
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&randomid=07r52mg5&tp=webp#imgIndex=5)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FFDA5HuKP3ibtoqGszGTbZJicZNgwIKHgMg2C2xDCk3yMaGE7raP9dDWQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FmOBPrWIeiaolUJwibw1XFlnLjes7eRyjVCMMTB1PIhIYO9zmxBEA7S1w/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0F66skAibx5uVBTy1aicoJL7NweYrv0cIMB9icp1qLicciag7FMvf4ojeZY8A/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0F8TFHInW7pcVxvS6CRSzR7V4cibT0pBqhbGB4joibEzSlcVrCmZVGctlA/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FCGxJNfqOKaQfJnLehbCXtIKcXvv0epicDE3pGiaa5LDIicVKCrDVSChxg/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0Ffw7STibSFb7sdfVGbFjibo6CNFsGOzJdgdZLzddUSVKLj7PB2GPbkshQ/640?wx_fmt=png&from=appmsg)
+-      ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FpNutkOIJOBUkXcDkwPGkXUVIVr2v0vXZUs46EfowB0DfO9xymwaGjQ/640?wx_fmt=png&from=appmsg)
+-      ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FicwARCRh31qBEKia0JZzGnDVmwb4mt0ddUV2E2lVov8YF4W9g1mm93MA/640?wx_fmt=png&from=appmsg)
+-      ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0F3XRCk27VKdib9nsdef5yEuYbWEiaIafIx1QDHR27tC4tt6YQRBV4QtjA/640?wx_fmt=png&from=appmsg)
+-      ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0Fm8sM85pcLJb8WPuNOpOVticInbSt8uIicOic2mVIIibJgfCu7Sy7XyiawUg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9z1xzMX6KIbSePBl4c8C0FMObC4EBplrbo8oVETAyDtqY4sKgr0nt2Oe7JpvtUJiaDTFtYZ5ASFsw/640?wx_fmt=png&from=appmsg)
+- URL: https://www.ainvest.com/news/micron-strategic-position-ai-driven-hbm-demand-semiconductor-supply-chain-powerhouse-2508/ 
+- URL: https://blocksandfiles.com/2025/08/25/sk-hynix-plants-flag-in-ultra-high-cap-ssd-area/ 
+- URL: https://news.skhynix.com/sk-hynix-begins-mass-production-of-321-layer-qlc-nand-flash/ 
+- URL: https://news.skhynix.com/sk-hynix-starts-supplying-mobile-dram-with-highly-efficient-heat-dissipation/ 
+- URL: https://www.ddn.com/blog/powering-google-clouds-magic-quadrant-success-with-ddn-exascaler/ 
+- URL: https://blocksandfiles.com/2025/08/26/dell-powerscale-project-lightning-parallelization/ 
+- URL: https://investors.delltechnologies.com/news-releases/news-release-details/dell-technologies-delivers-second-quarter-fiscal-2026-financial 
+- URLs: https://www.cnbc.com/2025/08/28/dell-earnings-report-q2-2026.html, https://www.reuters.com/business/dell-lifts-annual-forecasts-ai-server-sales-boom-2025-08-28/ 
+- URL: https://blocksandfiles.com/2025/08/29/dells-ai-accelerated-revenues-explode-upwards/ 
+- URL: https://www.nextplatform.com/2025/08/29/with-ai-boom-dells-datacenter-biz-is-finally-bigger-than-its-pc-biz/ 
+- URL: https://siliconangle.com/2019/08/05/end-big-data-era-hpe-acquire-maprs-assets/ 
+- URL: https://www.hpe.com/us/en/newsroom/press-release/2025/08/hpe-accelerates-self-driving-network-operations-with-new-mist-agentic-ai-native-innovations.html 
+- URL: https://community.hpe.com/t5/networking/east-west-data-center-network-traffic-is-becoming-the-new-north/ba-p/7254929 
+- URL: https://www.netapp.com/newsroom/press-releases/news-rel-20250827-results-962960/ 
+- URL: https://blocksandfiles.com/2025/08/28/netapps-poor-growth-and-better-outlook/ 
+- URL: https://www.spglobal.com/market-intelligence/en/news-insights/articles/2025/8/pure-storage-sharpens-subscription-push-as-ai-demand-fuels-growth-92206749 
+- URL: https://investor.purestorage.com/news-and-events/press-releases/press-release-details/2025/Pure-Storage-Announces-Second-Quarter-Fiscal-2026-Financial-Results/default.aspx 
+- URL: https://blocksandfiles.com/2025/08/29/pure-knocking-it-out-of-the-park/ 
+- URL: https://www.storagenewsletter.com/2025/08/27/vast-data-introduces-syncengine-to-turn-disconnected-enterprise-data-into-actionable-intelligence/ 
+- URL: https://www.youtube.com/watch?v=Xr7Xp8329CI 
+- URL: https://www.globenewswire.com/news-release/2025/08/28/3140813/0/en/BUZZ-High-Performance-Computing-Selects-VAST-Data-to-Power-Sovereign-AI-and-Unlock-a-Future-of-Agentic-Computing.html 
+- AWS新闻博客涵盖多项更新，涉及数据存储专业领域： 
+- Amazon Aurora十周年：AWS副总裁Swami Sivasubramanian庆祝Amazon Aurora十周年，强调其从MySQL兼容数据库到综合平台的演变，包括Aurora DSQL、无服务器功能、I/O优化定价和零ETL集成。8月21日的庆祝活动标志着计算与存储分离十年的里程碑。 
+- Amazon S3：AWS推出S3 Batch Operations批量数据验证功能，支持无需下载或恢复即可通过多种校验算法验证数十亿对象，生成详细完整性报告以满足合规需求。 
+- Amazon EC2 R8实例：发布基于定制Intel Xeon 6处理器的EC2 R8i和R8i-flex内存优化实例，性能提升20%，内存吞吐量提升2.5倍，适用于数据库和大数据等内存密集型工作负载。 
+- URL: https://datacentremagazine.com/news/inside-metas-cloud-deal-with-google-for-ai-infrastructure 
+- URL: https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud 
+- URL: https://news.broadcom.com/releases/vmware-explore-2025-canonical-vcf 
+- URL: https://www.crn.com/news/cloud/2025/vmware-explore-2025-10-biggest-product-launches-and-innovations 
+- URL: https://www.hpcwire.com/off-the-wire/broadcom-expands-vmware-cloud-foundation-with-nvidia-blackwell-gpus-and-networking/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-broadcom-makes-vmware-cloud-foundation-an-ai-native-platform-and-accelerates-developer-productivity/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-broadcom-accelerates-ai-innovation-in-the-modern-private-cloud-with-nvidia/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-broadcom-and-canonical-expand-partnership-to-optimize-vmware-cloud-foundation-for-modern-container-and-ai-workloads/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-broadcom-selected-as-strategic-vendor-for-virtualization-software-solutions-for-walmart/ 
+- URL: https://www.storagenewsletter.com/2025/08/28/explore-2025-vmware-cloud-foundation-elevates-cyber-resilience-compliance-and-security-for-the-modern-private-cloud/ 
+- URL: https://www.commvault.com/news/commvault-unveils-new-hyperscale-solutions 
+- URL: https://www.commvault.com/blogs/commvault-hyperscale-ransomware-resilience-to-ai-ready-data-protection 
+- URL: https://www.druva.com/blog/introducing-amazon-s3-support 
+- URL: https://www.storagenewsletter.com/2025/08/25/rubrik-unveils-agent-rewind-for-when-ai-agents-go-awry/ 
+- URL: https://www.storagenewsletter.com/2025/08/27/tecton-is-joining-databricks-to-power-real-time-data-for-personalized-ai-agents/ 
+- URL: https://docs.databricks.com/aws/en/release-notes/product/2025/august 
+- URL: https://www.snowflake.com/en/engineering-blog/faster-gpt-oss-reasoning-arctic-inference/ 
+- URL: https://www.snowflake.com/en/news/press-releases/snowflake-reports-financial-results-for-the-second-quarter-of-fiscal-2026/ 
+- URL: https://www.ainvest.com/news/astera-labs-sees-strong-q2-results-scorpio-adoption-accelerates-ai-cloud-expansion-2508/ 
+- URL: https://www.servethehome.com/marvell-shows-dense-sram-custom-hbm-and-cxl-with-arm-compute-at-hot-chips-2025/ 
+- URL: https://www.marvell.com/company/newsroom/marvell-unveils-64gbps-bidirectional-die-to-die-interface-ip-2nm-xpu.html 
+- URL: https://investor.marvell.com/2025-08-28-Marvell-Technology,-Inc-Reports-Second-Quarter-of-Fiscal-Year-2026-Financial-Results 
+- URL: https://nvidianews.nvidia.com/news/industry-leaders-transform-enterprise-data-centers-for-the-ai-era-with-nvidia-rtx-pro-servers 
+- URL: https://www.storagereview.com/news/the-network-is-the-accelerator-inside-the-technologies-powering-ai-factories 
+- URL: https://www.storagenewsletter.com/2025/08/25/nvidia-introduces-spectrum-xgs-ethernet-to-connect-distributed-data-centers-into-giga-scale-ai-super-factories/ 
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&randomid=07r52mg5&tp=webp#imgIndex=5)
+- [阅读原文](javascript:;)

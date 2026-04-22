@@ -17,8 +17,12 @@ from psycopg2.extras import RealDictCursor
 # LangChain 组件
 from langchain_community.document_loaders import UnstructuredMarkdownLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_nvidia_ai_endpoints import NVIDIAEmbeddings
 from langchain_community.vectorstores import PGVector
+
+# 在 sys.path 中加入项目根目录以便导入 rag 模块
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from rag.embedding_engine import get_embeddings
 
 # Neo4j
 try:
@@ -32,6 +36,10 @@ except ImportError:
 import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from record_manager import RecordManager
+
+# Phase 4.5: HyperEdge Extractor
+from scripts.hyperedge_extractor import extract_and_store_hyperedges
+from config.master_entities2 import get_eid_by_text
 
 # 配置日志
 logging.basicConfig(
@@ -153,7 +161,82 @@ def is_file_completed(data):
     relations = data.get("relations", [])
     return len(entities) > 0 or len(relations) > 0
 
-def sync_to_neo4j_with_identity(entities, relations, driver, record_manager, source_file=""):
+
+def canonicalize_eid(name_or_eid: str) -> str:
+    """尽量映射到稳定 canonical EID（优先 master_entities2）。"""
+    raw = str(name_or_eid or "").strip()
+    if not raw:
+        return ""
+    mapped = get_eid_by_text(raw)
+    if mapped:
+        return mapped
+    token = raw.upper()
+    token = token.split("_ALT", 1)[0]
+    if token.endswith("_US") and len(token) > 3:
+        token = token[:-3]
+    return token
+
+
+def build_metadata_eid_payload(entities):
+    """标准化 PGVector cmetadata 的 eid/entities/entity_eids 字段。"""
+    eids = []
+    for ent in entities or []:
+        if not isinstance(ent, dict):
+            continue
+        name = ent.get("name", "")
+        eid = canonicalize_eid(name)
+        if eid and eid not in eids:
+            eids.append(eid)
+    if not eids:
+        return {"eid": "", "primary_eid": "", "entities": "", "entity_eids": []}
+    primary = "NVDA" if "NVDA" in eids else eids[0]
+    return {
+        "eid": primary,
+        "primary_eid": primary,
+        "entities": ",".join(eids),
+        "entity_eids": eids,
+    }
+
+
+def extract_relation_evidence(rel: dict, md_text: str) -> str:
+    """
+    尝试从 Markdown 中抽取 source/target 共现句作为关系证据。
+    抽不到时回退到 logic/value，再回退模板句，保证 evidence 非空。
+    """
+    raw_props = rel.get("properties", {}) or {}
+    raw = (
+        rel.get("evidence")
+        or raw_props.get("evidence")
+        or raw_props.get("evidence_text")
+        or ""
+    )
+    if str(raw).strip():
+        return str(raw).strip()[:500]
+
+    source = str(rel.get("source", "")).strip()
+    target = str(rel.get("target", "")).strip()
+    if md_text and source and target:
+        chunks = [x.strip() for x in re.split(r"[\n。！？!?]", md_text) if x.strip()]
+        source_l = source.lower()
+        target_l = target.lower()
+        for sent in chunks:
+            s_l = sent.lower()
+            if source_l in s_l and target_l in s_l:
+                return sent[:500]
+
+    logic = str(raw_props.get("logic", "")).strip()
+    value = str(raw_props.get("value", "")).strip()
+    if logic and value:
+        return f"{logic} {value}"[:500]
+    if logic:
+        return logic[:500]
+
+    rel_type = str(rel.get("type", "RELATED_TO")).upper().replace(" ", "_")
+    return f"{source} {rel_type} {target}".strip()[:500]
+
+def sync_to_neo4j_with_identity(
+    entities, relations, driver, record_manager, source_file="", md_text=""
+):
     """
     Phase 2: EID 驱动的 Neo4j 同步（Identity Closure）
 
@@ -267,13 +350,28 @@ def sync_to_neo4j_with_identity(entities, relations, driver, record_manager, sou
                 continue
 
             rel_type = rel.get('type', 'RELATED_TO').upper().replace(' ', '_')
+            rel_type = re.sub(r'[^A-Z0-9_]+', '_', rel_type)
+            rel_type = re.sub(r'_+', '_', rel_type).strip('_') or 'RELATED_TO'
 
-            # 展平处理：从嵌套的 properties 中提取字段
+            # 展平处理：从嵌套的 properties 中提取字段，确保 evidence/confidence 为顶层属性
             raw_props = rel.get('properties', {})
+            # 优先从关系顶层取 evidence/confidence，再从 properties 嵌套取
+            evidence = extract_relation_evidence(rel, md_text)
+            confidence = (
+                rel.get('confidence')
+                or rel.get('confidence_rule')
+                or raw_props.get('confidence')
+                or raw_props.get('confidence_rule')
+                or 0.0
+            )
             rel_props = {
+                "evidence": str(evidence or '')[:500],
+                "confidence": float(confidence) if confidence else 0.0,
                 "year": str(raw_props.get("year", "")),
                 "value": str(raw_props.get("value", "")),
-                "logic": str(raw_props.get("logic", ""))
+                "logic": str(raw_props.get("logic", "")),
+                "source_file": str(source_file or ""),
+                "raw_rel_type": str(rel.get("type", "RELATED_TO")),
             }
 
             try:
@@ -304,31 +402,60 @@ def check_md_in_database(md_filename, cur):
 def ingest_markdown_file(md_path, embeddings, vector_store):
     """
     向量化并入库单个 MD 文件
-    使用语义分隔符优先切分
+    V2: 使用 ChunkingEngine (header-aware + parent/child + summary)
+    V1: 使用语义分隔符优先切分 (RecursiveCharacterTextSplitter)
     """
     logging.info(f"🔄 开始向量化: {os.path.basename(md_path)}")
-    
+
+    _chunking_v2 = os.getenv("CHUNKING_PIPELINE_V2", "").lower() in ("1", "true", "yes")
+
+    # 写入批大小（避免一次性把全部 chunks 留在内存）
+    write_batch_size = int(os.getenv("CHUNK_WRITE_BATCH_SIZE", "64"))
+
     # 加载 MD
     loader = UnstructuredMarkdownLoader(md_path)
     docs = loader.load()
-    
+
     # 添加元数据
     for doc in docs:
         doc.metadata['source'] = md_path
         doc.metadata['load_time'] = datetime.now().isoformat()
-    
-    # 使用语义分隔符进行智能分片
-    splitter = RecursiveCharacterTextSplitter(
-        chunk_size=1000,
-        chunk_overlap=200,
-        separators=["\n\n", "\n", "。", ".", " ", ""]  # 优先按段落/句号切分
-    )
-    chunks = splitter.split_documents(docs)
-    
-    # 插入向量库
-    vector_store.add_documents(chunks)
-    logging.info(f"   ✅ 已入库 {len(chunks)} 个切片")
-    return len(chunks)
+
+    total_chunks = 0
+    buffer = []
+
+    def _flush():
+        nonlocal buffer, total_chunks
+        if not buffer:
+            return
+        vector_store.add_documents(buffer)
+        total_chunks += len(buffer)
+        buffer = []
+
+    if _chunking_v2:
+        # V2: ChunkingEngine（生成器逐个产出，不物化全量 chunk 列表）
+        from rag.chunking_engine import ChunkingEngine
+        engine = ChunkingEngine()
+        for cr in engine.process_documents(docs):
+            buffer.append(cr.to_langchain_document())
+            if len(buffer) >= write_batch_size:
+                _flush()
+    else:
+        # V1: RecursiveCharacterTextSplitter（按文档处理+分批写入）
+        splitter = RecursiveCharacterTextSplitter(
+            chunk_size=1000,
+            chunk_overlap=200,
+            separators=["\n\n", "\n", "。", ".", " ", ""]
+        )
+        for doc in docs:
+            for chunk in splitter.split_documents([doc]):
+                buffer.append(chunk)
+                if len(buffer) >= write_batch_size:
+                    _flush()
+
+    _flush()
+    logging.info(f"   ✅ 已入库 {total_chunks} 个切片")
+    return total_chunks
 
 # ============================================
 # 主工作流
@@ -367,6 +494,10 @@ def process_json_file(json_path, md_files_list, cur, conn, neo4j_driver, embeddi
         return "missing_md"
     
     md_filename = os.path.basename(md_path)
+    try:
+        md_text = Path(md_path).read_text(encoding="utf-8")
+    except Exception:
+        md_text = ""
     
     # 4. MD 入库前置检查
     if not check_md_in_database(md_filename, cur):
@@ -394,7 +525,9 @@ def process_json_file(json_path, md_files_list, cur, conn, neo4j_driver, embeddi
             'relations': data.get('relations', []),
             'source_path': source_path  # 关联校验
         }
-        
+        update_payload.update(build_metadata_eid_payload(data.get('entities', [])))
+        update_payload['source_file'] = filename
+
         cur.execute("""
             UPDATE langchain_pg_embedding 
             SET cmetadata = cmetadata || %s::jsonb 
@@ -414,13 +547,38 @@ def process_json_file(json_path, md_files_list, cur, conn, neo4j_driver, embeddi
                     relations=data.get('relations', []),
                     driver=neo4j_driver,
                     record_manager=record_manager,
-                    source_file=filename
+                    source_file=filename,
+                    md_text=md_text
                 )
             except Exception as neo_error:
                 logging.error(f"❌ Neo4j 同步失败: {neo_error}")
                 logging.error(f"   回滚事务，文件保留原位")
                 conn.rollback()
                 return "neo4j_failed"
+
+        # B2. Phase 4.5: 超边提取与存储（针对核心链主）
+        if neo4j_driver:
+            try:
+                # 读取 MD 原文
+                md_content = md_text or ""
+
+                # 提取并存储超边
+                hyperedge_count = extract_and_store_hyperedges(
+                    text=md_content,
+                    entities=data.get('entities', []),
+                    source_file=filename,
+                    neo4j_driver=neo4j_driver,
+                    llm=None  # 使用默认 DeepSeek LLM
+                )
+
+                if hyperedge_count > 0:
+                    logging.info(f"   ✅ 超边提取成功: {hyperedge_count} 个事实")
+                else:
+                    logging.info(f"   ℹ️  未提取到超边（可能文档中无核心链主）")
+
+            except Exception as hyperedge_error:
+                # 超边提取失败不阻断主流程，仅记录警告
+                logging.warning(f"   ⚠️  超边提取失败（不影响主流程）: {hyperedge_error}")
         
         # C. 提交数据库事务
         conn.commit()
@@ -454,11 +612,7 @@ def run_harvester():
 
     # 初始化向量化组件
     try:
-        embeddings = NVIDIAEmbeddings(
-            model="nvidia/nv-embedqa-e5-v5",
-            api_key=NVIDIA_API_KEY,
-            truncate="END"
-        )
+        embeddings = get_embeddings()
 
         vector_store = PGVector(
             collection_name=COLLECTION_NAME,

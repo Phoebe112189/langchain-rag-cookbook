@@ -1,0 +1,195 @@
+{
+    "company_focus": "Citi Research (Precious Metals & Commodities)",
+    "entities": [
+        {
+            "name": "Citi Research",
+            "type": "Company"
+        },
+        {
+            "name": "Fed",
+            "type": "Company"
+        },
+        {
+            "name": "DOJ",
+            "type": "Company"
+        },
+        {
+            "name": "EU",
+            "type": "Company"
+        },
+        {
+            "name": "Gold",
+            "type": "Product"
+        },
+        {
+            "name": "Silver",
+            "type": "Product"
+        },
+        {
+            "name": "Platinum",
+            "type": "Product"
+        },
+        {
+            "name": "Palladium",
+            "type": "Product"
+        },
+        {
+            "name": "Copper",
+            "type": "Product"
+        },
+        {
+            "name": "Aluminium",
+            "type": "Product"
+        },
+        {
+            "name": "Critical Minerals Section 232",
+            "type": "Policy"
+        },
+        {
+            "name": "ICE vehicle ban",
+            "type": "Policy"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citi Research",
+            "target": "Gold",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "$5,000/oz (0-3m target)",
+                "numeric_value": 5000.0,
+                "unit": "USD/oz",
+                "logic": "Citi upgraded its very near-term gold price forecast to $5,000/oz amid geopolitical risks and Fed uncertainty.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi Research",
+            "target": "Silver",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "$100/oz (0-3m target)",
+                "numeric_value": 100.0,
+                "unit": "USD/oz",
+                "logic": "Citi upgraded its very near-term silver price forecast to $100/oz, expecting it to continue outperforming gold.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi Research",
+            "target": "Platinum",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "$2,500/oz (0-3m target)",
+                "numeric_value": 2500.0,
+                "unit": "USD/oz",
+                "logic": "Platinum target upgraded to $2,500/oz, benefiting from EU policy shifts and physical market tightness.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi Research",
+            "target": "Palladium",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "$2,000/oz (0-3m target)",
+                "numeric_value": 2000.0,
+                "unit": "USD/oz",
+                "logic": "Palladium target upgraded to $2,000/oz.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Silver",
+            "target": "Market Condition",
+            "type": "PHYSICAL_SHORTAGE",
+            "properties": {
+                "year": "2026",
+                "value": "Severe tightness",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Ongoing physical market shortages in silver are indicated by historically high lease rates.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "DOJ",
+            "target": "Fed",
+            "type": "REGULATORY_ACTION",
+            "properties": {
+                "year": "2026-01",
+                "value": "Subpoena issued",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Renewed uncertainty on Fed independence following a DOJ subpoena of the Fed on Jan 12.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Silver",
+            "target": "Performance",
+            "type": "HISTORICAL_RETURN",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "+36% (1 month)",
+                "numeric_value": 0.36,
+                "unit": "percentage",
+                "logic": "Silver has risen 36% over the past month, outperforming gold and other industrial metals.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Copper",
+            "target": "Performance",
+            "type": "HISTORICAL_RETURN",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "+15% (1 month)",
+                "numeric_value": 0.15,
+                "unit": "percentage",
+                "logic": "Copper has risen 15% over the past month.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Critical Minerals Section 232",
+            "target": "Metal Prices",
+            "type": "POLICY_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "Extreme spikes potential",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "High S232 tariffs could exacerbate physical shortages and lead to extreme price spikes in US and Loco London markets.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "EU",
+            "target": "ICE vehicle ban",
+            "type": "POLICY_CHANGE",
+            "properties": {
+                "year": "2025-12",
+                "value": "Dialing back",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "EU dialing back on ICE vehicle ban benefited PGMs (Platinum/Palladium).",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

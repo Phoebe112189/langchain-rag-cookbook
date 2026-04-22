@@ -1,0 +1,115 @@
+{
+  "status": "ok",
+  "doc_id": "0acd656b061e",
+  "content_hash": "0acd656b061e1a5fd8630d45b8ebe82e1e5c5a02bfd923472c99fb31970838d0",
+  "source_folder": "documents/研报/麦肯锡 - 2025 年技术趋势展望-mckinsey-technology-trends-outlook-2025",
+  "source_files": {
+    "md": "documents/研报/麦肯锡 - 2025 年技术趋势展望-mckinsey-technology-trends-outlook-2025/麦肯锡 - 2025 年技术趋势展望-mckinsey-technology-trends-outlook-2025.md",
+    "content_list": "documents/研报/麦肯锡 - 2025 年技术趋势展望-mckinsey-technology-trends-outlook-2025/麦肯锡 - 2025 年技术趋势展望-mckinsey-technology-trends-outlook-2025+内容列表.json",
+    "layout": "documents/研报/麦肯锡 - 2025 年技术趋势展望-mckinsey-technology-trends-outlook-2025/麦肯锡 - 2025 年技术趋势展望-mckinsey-technology-trends-outlook-2025+布局.json",
+    "model": "documents/研报/麦肯锡 - 2025 年技术趋势展望-mckinsey-technology-trends-outlook-2025/10542213-aa60-463a-92a0-a7855c819b28_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Technology Trends\n-手调研纪要和海外投行研报数据加vshuimu2026\n-Outlook 2025更多一手调研纪要和海外投行研报数",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771156277,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 108,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 1047,
+      "header": 108,
+      "image": 219,
+      "list": 99,
+      "footer": 107,
+      "page_number": 104,
+      "page_footnote": 178
+    },
+    "table_count": 0,
+    "image_count": 219,
+    "text_count": 1047,
+    "list_count": 99
+  },
+  "tickers": [
+    "AVGO"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source",
+    "missing_observation_time"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

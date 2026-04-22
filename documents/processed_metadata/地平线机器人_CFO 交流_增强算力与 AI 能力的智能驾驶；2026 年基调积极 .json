@@ -1,0 +1,195 @@
+{
+    "company_focus": "Horizon Robotics",
+    "entities": [
+        {
+            "name": "Horizon Robotics",
+            "type": "Company"
+        },
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Qualcomm",
+            "type": "Company"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "Geely",
+            "type": "Company"
+        },
+        {
+            "name": "BYD",
+            "type": "Company"
+        },
+        {
+            "name": "Journey 7",
+            "type": "Product"
+        },
+        {
+            "name": "BPU platform",
+            "type": "Product"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "EV/EBITDA",
+            "type": "Metric"
+        },
+        {
+            "name": "TOPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue Growth",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Horizon Robotics",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "HK$15.30",
+                "numeric_value": 15.3,
+                "unit": "HKD",
+                "logic": "We derive our 12-month target price of HK$15.30 based on an EV/EBITDA multiple of 28.0x (using our estimate of Horizon Robotics' 2029E EBITDA)",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Horizon Robotics",
+            "target": "Journey 7",
+            "type": "PRODUCT_DEVELOPMENT",
+            "properties": {
+                "year": "2027-1H",
+                "value": "Tape out in 1H27",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The Journey 7 is now under design, and aiming to complete tape out in 1H27.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Journey 7",
+            "target": "TOPS",
+            "type": "PRODUCT_METRIC",
+            "properties": {
+                "year": "2027",
+                "value": "1,500 to 2,000 TOPS",
+                "numeric_value": 1750.0,
+                "unit": "TOPS",
+                "logic": "The Journey 7 computing power could be up to 1,500 to 2,000 TOPS",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Horizon Robotics",
+            "target": "BPU platform",
+            "type": "PRODUCT_DEVELOPMENT",
+            "properties": {
+                "year": "2026",
+                "value": "In development",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Horizon Robotics is developing a BPU (brain process units) platform",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Horizon Robotics",
+            "target": "Revenue Growth",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "Outpace shipment growth",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Management continues to expect revenues growth to outpace shipment growth, driven by product mix upgrades",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Horizon Robotics",
+            "target": "Geely",
+            "type": "SUPPLY_CHAIN_CUSTOMER",
+            "properties": {
+                "year": "2026-E",
+                "value": "Strong growth",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Geely would be one of the customers with strong growth in 2026E",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Horizon Robotics",
+            "target": "BYD",
+            "type": "SUPPLY_CHAIN_CUSTOMER",
+            "properties": {
+                "year": "2026",
+                "value": "Major revenue contributor",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "BYD continues to be one of its major revenues contributors",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Horizon Robotics",
+            "target": "Qualcomm",
+            "type": "COMPETITIVE_LANDSCAPE",
+            "properties": {
+                "year": "2026-2Q",
+                "value": "As a peer",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Horizon Robotics is also developing chipsets integrating smart cockpits and smart driving, as a peer to Qualcomm, and aiming to launch in 2Q26.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Horizon Robotics",
+            "target": "NVIDIA",
+            "type": "COMPETITIVE_LANDSCAPE",
+            "properties": {
+                "year": "2026",
+                "value": "Second source",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "For the global leader, NVIDIA, management continues see it as a market explorer... and Horizon Robotics could be the second source once the volumes ramp up.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Horizon Robotics",
+            "target": "EV/EBITDA",
+            "type": "VALUATION_METRIC",
+            "properties": {
+                "year": "2029-E",
+                "value": "28.0x",
+                "numeric_value": 28.0,
+                "unit": "x",
+                "logic": "EV/EBITDA multiple of 28.0x (using our estimate of Horizon Robotics' 2029E EBITDA)",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

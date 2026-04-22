@@ -1,0 +1,21 @@
+# 删除报告：中国工业：全球化布局 -2026 年 1-2 月中国出口结构拆解-China Industrials_ Going global_ breakdown of China‘s exports (Jan-Feb 2026).md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股_副本/中国工业：全球化布局 -2026 年 1-2 月中国出口结构拆解-China Industrials_ Going global_ breakdown of China‘s exports (Jan-Feb 2026)/中国工业：全球化布局 -2026 年 1-2 月中国出口结构拆解-China Industrials_ Going global_ breakdown of China‘s exports (Jan-Feb 2026).md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股_副本/中国工业：全球化布局 -2026 年 1-2 月中国出口结构拆解-China Industrials_ Going global_ breakdown of China‘s exports (Jan-Feb 2026)/_clean_reports/report__2026_1-2_-China_Industrials__Going_global__break__6f505fe7.md
+
+## 统计
+- 原始行数: 586
+- 正则后行数: 586
+- 最终行数: 586
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

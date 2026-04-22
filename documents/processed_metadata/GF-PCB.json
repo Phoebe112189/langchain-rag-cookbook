@@ -1,0 +1,79 @@
+{
+    "company_focus": "GF Securities",
+    "entities": [
+        {
+            "name": "NVDA",
+            "type": "Company"
+        },
+        {
+            "name": "AWS",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "Google",
+            "type": "Company"
+        },
+        {
+            "name": "EMC",
+            "type": "Company"
+        },
+        {
+            "name": "Co-tech",
+            "type": "Company"
+        },
+        {
+            "name": "AI PCB",
+            "type": "Metric"
+        },
+        {
+            "name": "Information Technology",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "AI PCB",
+            "target": "TAM",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "RMB 89.8bn",
+                "logic": "AI PCB市场规模预测，2027年将达到1844亿人民币"
+            }
+        },
+        {
+            "source": "EMC",
+            "target": "AWS",
+            "type": "Supply_Volume",
+            "properties": {
+                "year": "2026-Q1/E",
+                "value": "1.1M sheets/month",
+                "logic": "随着AWS供应链为T3量产做准备，EMC出货量将从2026年1月起增加"
+            }
+        },
+        {
+            "source": "HVLP4 Copper Material",
+            "target": "Market Status",
+            "type": "Shortfall",
+            "properties": {
+                "year": "2026-E",
+                "value": "500-600 tons",
+                "logic": "需求预计达1500-1600吨，存在供应缺口，可能引发价格上涨"
+            }
+        },
+        {
+            "source": "NVDA",
+            "target": "Kyber Platform",
+            "type": "Product_Update",
+            "properties": {
+                "year": "2026-Q1/E",
+                "value": "Backplane adoption",
+                "logic": "Kyber平台将采用Q-glass M9方案的背板"
+            }
+        }
+    ]
+}

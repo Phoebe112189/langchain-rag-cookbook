@@ -1,0 +1,187 @@
+{
+  "status": "ok",
+  "doc_id": "d24bb37518a3",
+  "content_hash": "d24bb37518a383c721e45b47ffc8847f38af7e7d75daba254a172a3c2d682579",
+  "source_folder": "documents/研报/网络安全 2026 展望：平台还有上涨空间吗？-Cybersecurity-2026 Outlook Any More Room on the Platform",
+  "source_files": {
+    "md": "documents/研报/网络安全 2026 展望：平台还有上涨空间吗？-Cybersecurity-2026 Outlook Any More Room on the Platform/网络安全 2026 展望：平台还有上涨空间吗？-Cybersecurity-2026 Outlook Any More Room on the Platform.md",
+    "content_list": "documents/研报/网络安全 2026 展望：平台还有上涨空间吗？-Cybersecurity-2026 Outlook Any More Room on the Platform/网络安全 2026 展望：平台还有上涨空间吗？-Cybersecurity-2026 Outlook Any More Room on the Platform+内容列表.json",
+    "layout": "documents/研报/网络安全 2026 展望：平台还有上涨空间吗？-Cybersecurity-2026 Outlook Any More Room on the Platform/网络安全 2026 展望：平台还有上涨空间吗？-Cybersecurity-2026 Outlook Any More Room on the Platform+布局.json",
+    "model": "documents/研报/网络安全 2026 展望：平台还有上涨空间吗？-Cybersecurity-2026 Outlook Any More Room on the Platform/e526c3f1-dafe-4285-9bec-c210cb52b944_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Cybersecurity | North America: 2026 Outlook: Any More Room on the Platform?",
+  "subtitle": "Key Takeaways",
+  "language": "en",
+  "publish_date_raw": "December 18, 2025 05:02 AM GMT",
+  "publish_date_iso": "2025-12-18T05:02:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1766034120,
+  "ingest_time": 1771156195,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 70,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 1036,
+      "list": 68,
+      "table": 39,
+      "header": 212,
+      "page_number": 69,
+      "image": 143,
+      "footer": 36
+    },
+    "table_count": 39,
+    "image_count": 143,
+    "text_count": 1036,
+    "list_count": 68
+  },
+  "tickers": [
+    "ADBE",
+    "ADSK",
+    "AKAM",
+    "AMP",
+    "AVGO",
+    "CRM",
+    "CRWD",
+    "CSCO",
+    "DDOG",
+    "DELL",
+    "FDS",
+    "FTNT",
+    "GDDY",
+    "IBM",
+    "INTU",
+    "KKR",
+    "MA",
+    "META",
+    "MS",
+    "MSFT",
+    "ORCL",
+    "PANW",
+    "PLTR",
+    "SHOP",
+    "WDAY",
+    "ZS"
+  ],
+  "primary_ticker": "PANW",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "CRWD",
+      "CSCO",
+      "FTNT",
+      "MSFT",
+      "PANW"
+    ],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "MANUFACTURES": 1,
+      "FORECAST_METRIC": 2
+    },
+    "mapped_enum_counts": {
+      "MANUFACTURES": 1,
+      "FORECAST_METRIC": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "CRWD",
+        "target_eid_candidate": "PANW",
+        "relation_type_candidate": "MANUFACTURES",
+        "mapped_enum_type": "MANUFACTURES",
+        "evidence": "From a security and SIEM convergence perspective, key players include Palo Alto Networks, CrowdStrike, Microsoft, ZScaler, and Cisco, all of which have strategically positioned themselves through acquisitions, partnerships, and innovative product development t",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_mfg_directional_pair",
+        "observation_time": 1766034120,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "PANW",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "we expect them to continue to outperform, but believe other opportunities remain. Cybersecurity names were largely flat on the year, with platforms (PANW, CRWD, ZS, CYBR) being up, on average,  $\\sim 30\\%$  and the rest of the space being down  $\\sim 12\\%$ . T",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1766034120,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "FTNT",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Fortinet (FTNT, UW, $70 PT) – Staying on the Sidelines. We continue to maintain a more cautious stance on Fortinet coming into the year after downgrading to Underweight in September on the premise that FY26/27 Street estimates would come under pressure as fire",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1766034120,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

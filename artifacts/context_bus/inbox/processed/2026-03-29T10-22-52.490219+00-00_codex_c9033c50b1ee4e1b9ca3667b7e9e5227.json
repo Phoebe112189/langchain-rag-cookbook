@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "legacy-session-transcript:transcript_019c9422_structured",
+  "thread_id": null,
+  "task_id": "legacy_migration",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T10:22:52.490219+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "transcript",
+    "codex",
+    "turn_99"
+  ],
+  "excerpt": "assistant: 已按你这轮要求完成落地（含代码改造 + Valid40 回测）。\n\n**已实现内容**\n1. 外部降噪 Hook（解耦）\n- 在事实抽取预处理阶段接入外部 Hook（默认指向 `scripts/build_doc_tree.py`）。\n- 新增可复用降噪函数 `denoise_research_text`，可清理 Email / RIC / 分析师署名 / 披露声明等合规噪音。\n- 代码：\n  - [build_doc_tree.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/scripts/build_doc_tree.py)\n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n2. 双向反馈循环（Self-Correction Loop）\n- sentinel 拦截到噪音样式后会生成 `noise_pattern_suggestions`。\n- 自动写入 `noise_patterns.jsonl`，并在下次运行作为 `extra_noise_patterns` 回灌 Hook。\n- 文件：\n  - [noise_patterns.jsonl](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/processed_metadata/feedback/noise_patterns.jsonl)\n\n3. Macro/Str",
+  "summary": "assistant: 已按你这轮要求完成落地（含代码改造 + Valid40 回测）。\n\n**已实现内容**\n1. 外部降噪 Hook（解耦）\n- 在事实抽取预处理阶段接入外部 Hook（默认指向 `scripts/build_doc_tree.py`）。\n- 新增可复用降噪函数 `denoise_research_text`，可清理 Email / RIC / 分析师署名 / 披露声明等合规噪音。\n- 代码：\n  - [build_doc_tree.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/scripts/build_doc_tree.py)\n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n2. 双向反馈循环（Self-Correction Loop）\n- sentinel 拦截到噪音样式后会生成 `noise_pattern_suggestions`。\n- 自动写入 `noise_patterns.jsonl`，并在下次运行作为 `extra_noise_patterns` 回灌 Hook。\n- 文件：\n  - [noise_patterns.jsonl](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/processed_metadata/feedback/noise_patterns.jsonl)\n\n3. Macro/Str",
+  "payload": {
+    "user_text_excerpt": "",
+    "assistant_text_excerpt": "已按你这轮要求完成落地（含代码改造 + Valid40 回测）。\n\n**已实现内容**\n1. 外部降噪 Hook（解耦）\n- 在事实抽取预处理阶段接入外部 Hook（默认指向 `scripts/build_doc_tree.py`）。\n- 新增可复用降噪函数 `denoise_research_text`，可清理 Email / RIC / 分析师署名 / 披露声明等合规噪音。\n- 代码：\n  - [build_doc_tree.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/scripts/build_doc_tree.py)\n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n2. 双向反馈循环（Self-Correction Loop）\n- sentinel 拦截到噪音样式后会生成 `noise_pattern_suggestions`。\n- 自动写入 `noise_patterns.jsonl`，并在下次运行作为 `extra_noise_patterns` 回灌 Hook。\n- 文件：\n  - [noise_patterns.jsonl](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/processed_metadata/feedback/noise_patterns.jsonl)\n\n3. Macro/Strategy 门控由硬拦截转软化\n- `logic_sentinel.py` 已改：\n  - `EVIDENCE_ONLY_FACT` 在 Macro/Strategy/Conference 下由 `block` 转 `warn`（命题信号更偏向 warn）。\n  - 因果实体校验加入 `context_subject_available` 支持。\n- 文件：\n  - [logic_sentinel.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/logic_sentinel.py)\n\n4. 上下文滑窗（1-2句回溯）与截断修复\n- sentinel 前新增向后 1-2 句回溯；若能解析到主体，打 `context_resolved=True`。\n- entity 缺失类阻断降级为 `observations_v2`（软通道保留）。\n\n5. 观测值回流（LLM Subject Restoration）\n- 新增 observation 回流任务：对 `reflow_candidate` 观测值让 LLM 还原主体并回流 facts。\n- 当前 Valid40 抽样中回流候选有触发，但恢复数为 0（见下）。\n\n---\n\n**回测结果（Valid40）**\n- 输出：\n  - [factv3_hook_valid40.json](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/output/factv3_hook_valid40.json)\n  - [factv3_hook_valid40_eval.json](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/output/factv3_hook_valid40_eval.json)\n  - [run_factv3_hook_valid40_20260227_metadata.json](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/processed_metadata/manifests/run_factv3_hook_valid40_20260227_metadata.json)\n  - [factv3_hook_valid40_macro_entity_metrics.json](/Users/phoebewong/Documents/langchainRAG/langchain-rag-co"
+  },
+  "need_raw": false,
+  "importance": 40
+}

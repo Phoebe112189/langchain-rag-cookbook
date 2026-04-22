@@ -1,0 +1,21 @@
+# 删除报告：顶尖软件工程专业学生因人工智能找不到工作_____现在的人工智能编程能力比那些从顶尖院校毕业的普通初级开发人员还要强_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/顶尖软件工程专业学生因人工智能找不到工作_____现在的人工智能编程能力比那些从顶尖院校毕业的普通初级开发人员还要强_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/_clean_reports/report__doc__15f8a6c1.md
+
+## 统计
+- 原始行数: 27
+- 正则后行数: 27
+- 最终行数: 27
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

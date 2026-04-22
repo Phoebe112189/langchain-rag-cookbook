@@ -1,0 +1,109 @@
+# 删除报告：高通的_Centriq_2400_和_Falkor_架构.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/高通的_Centriq_2400_和_Falkor_架构.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__Centriq_2400___Falkor__3c3d1a5c.md
+
+## 统计
+- 原始行数: 373
+- 正则后行数: 253
+- 最终行数: 253
+- 正则删除行数(估算): 45
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 45
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djkic7icFvhZrgBBV43nrrNqJHicPu3HdRYmOrAml3H535icMptUPLUM9dPw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djp6Wz9cYRePKQnofJz3rpiamLclP5wWdYbG1oZR9qKmXz4zo1Oz08Vbw/640?wx_fmt=jpeg&from=appmsg)摘自 2017 年高通的一次演讲
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj7wibGZM5rO51F7IU7QW7v3kNziboiaTyIHFn3gtWnYuINVGcmKWIA8AWQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djWzlAXiceOhxRW8eaY5B0uxNYSBrx0zEMFH1eNmlricpU2kSltR1sBHLQ/640?wx_fmt=png&from=appmsg)
+- Centriq 2400系列芯片在398平方毫米的芯片  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djBjBGnbP6JAG7hsBVAMI0XZpPDWB6ffKoMibZ51Y6GVHqINPl674yATw/640?wx_fmt=jpeg&from=appmsg)高通幻灯片展示了 Centriq 服务器 SKU
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djytKYF2JMs1BOyDnpskKS0kHpD9RKqmD88BQAiaR1RNfW41lh0icOFoibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj479LLo1RVCl90UdBamQCia0QleVyy7IKBPSHgEHRgeUQOeOngxjlKicw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djGJXwvOqOX6aSh9xZruwRAJKTZ240d5mY4s0xzgXs11K7icj67v3GnMA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djEsmQ8OThmkLuWt8N27hBpd0ibn5dOWZxEYwOrv76LchOTlsYE2rgvDA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djWNS4sN4ibcLpC3E9Vfxp2TxRK8FmPyT3ZIIsoGPu3vibINRXcvZdwbvA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djG2pFJAq4P5NInDBjUUZbAGPJAGexHl9Flyia9UbxibFs6vgibLJY51U7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djPsNCunPaNuMmRArczmqV8yYpiciabslBjbMZfjbFeECJhhvvnxCeZICA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djfW0tclRsOAn7HERYCZxibjq52DeuuicU37TrjWJD883TILSwugeEb3IA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djcNuFoSQlN6RiaNgma6HoCpqOIZVh38hdcLQib0Xup8IeICE9hLMapq7A/640?wx_fmt=png&from=appmsg)高通 Hot Chips 演示文稿幻灯片
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djb3lkuIk4d6Yib5fcnrBHq4sEdHXzL6bDeomgoda9LueeOI3obYb0icVw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djl6tlmwBcIoMdvuPXxTWLP8BkcicQMs9HGpy5GqPXRY9cDQbrjf6picicQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djhNhEicmr6YeEGdIrBXbwX1gzM9cmbiaxCcCVxHzBUOCaHuNkAbhOIghg/640?wx_fmt=jpeg&from=appmsg)
+- > 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djqnevaskEZZxbHzHKHyicQhVNzGV6xKModplh3pthy2CP7w5a9vWeqrw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djNSbKgt28SS23AtpnYWD0fu6MohhfB94TQxPicv8bfpoawJsEsGHX1Iw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djAoF7OrGf8kCvEdjDepT6NzFu8ze1RTgXW6qbbbFyXtQ5ODcmS3weZA/640?wx_fmt=jpeg&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djdkjVLxFsxmBSCXibicSEBbYhfaUwbARxnW0ubOvumkGsk7o3UCeVXvkg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djNiaicnNGOf8vKmrWoMCHzFTiatbJF7uF5GgicJtX29ghGNIketU8eeNVwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djsB7YGjhLpEjYVzVRge2UdYTuVCQmSBOGNhT8ib9vG98ed69gD1lzTrg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djDib3hyP9ZgoweQ0JSjhrr1LibUAUicmtMc2WQ0EefiagTBzQZxAKAApP5Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj2fiaobsYX5t9smcLbDW6DCgsWZfN9nLS9HxKLcVcq3rG4EKTf0ZJqEg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj3t22hvnToSEUu6RJ4f4hCjImA5aaf3pH1IeGSia0tF5kRCh3ibBQKe7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djtZMCdM6OgggibNETx2EgFdoykwvrrpATib0CgbLeaYrrWXf6s3TEL7Tg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djCY7wmCKIb0nTU6PvNT3FBGQyESwicqhJWgFJicuFRVSrVu2WXNeDXwxQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj4u0ZtIuUsr77QvleIArnIAnyBH92DdiaRDQophzw3ojaLZHH8yYhP7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djzPq3Xz7bdGTbg6yYGfmP8l7GECKiayumSWdvrY1vV3yFpwBB4FTLRlA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djx0NDcfIicpQ0e4SbUO6J9TUUtK3dpXz109EeGdyoGIzcgoiaF0wUthkg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djK1mgFWwpWYhEl6EicicrFjVRP1FZAwzja6I6nFDkJM3GzV1d1GnU8W9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djlcia8Ejc3TqKasHrsrGwPaoPIibJsUqscj1b2Dp2PG7cLa0icHsLibS4JA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djT2fiagFQwEYrmesLsOG7EoR31p13JP3T9cyPY0oO39ZIxic8bJE3Knqw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djX8rZ11a8UoDvxeSnL2DKsuzqu7Jl0HvF0RbESVNMJ1KmCcndL5SZwQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djWPFNibLIpFAj9CKFtAI6o0gUWhBA1nlTmF6tFdld2dTDVmefO8ib7hCw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djnazkevLDGhD7xhhK3YazqwvNAO6TFqHbSezSWcVnPNSDS7MicQW5dicw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj8EoBPabiccbiaxy6LFml1j4yxy3FNDEicLaZrIf7iak49VxPqNhR36rMIQ/640?wx_fmt=jpeg&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djkic7icFvhZrgBBV43nrrNqJHicPu3HdRYmOrAml3H535icMptUPLUM9dPw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djp6Wz9cYRePKQnofJz3rpiamLclP5wWdYbG1oZR9qKmXz4zo1Oz08Vbw/640?wx_fmt=jpeg&from=appmsg)摘自 2017 年高通的一次演讲
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj7wibGZM5rO51F7IU7QW7v3kNziboiaTyIHFn3gtWnYuINVGcmKWIA8AWQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djWzlAXiceOhxRW8eaY5B0uxNYSBrx0zEMFH1eNmlricpU2kSltR1sBHLQ/640?wx_fmt=png&from=appmsg)
+- Centriq 2400系列芯片在398平方毫米的芯片  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djBjBGnbP6JAG7hsBVAMI0XZpPDWB6ffKoMibZ51Y6GVHqINPl674yATw/640?wx_fmt=jpeg&from=appmsg)高通幻灯片展示了 Centriq 服务器 SKU
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djytKYF2JMs1BOyDnpskKS0kHpD9RKqmD88BQAiaR1RNfW41lh0icOFoibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj479LLo1RVCl90UdBamQCia0QleVyy7IKBPSHgEHRgeUQOeOngxjlKicw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djGJXwvOqOX6aSh9xZruwRAJKTZ240d5mY4s0xzgXs11K7icj67v3GnMA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djEsmQ8OThmkLuWt8N27hBpd0ibn5dOWZxEYwOrv76LchOTlsYE2rgvDA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djWNS4sN4ibcLpC3E9Vfxp2TxRK8FmPyT3ZIIsoGPu3vibINRXcvZdwbvA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djG2pFJAq4P5NInDBjUUZbAGPJAGexHl9Flyia9UbxibFs6vgibLJY51U7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djPsNCunPaNuMmRArczmqV8yYpiciabslBjbMZfjbFeECJhhvvnxCeZICA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djfW0tclRsOAn7HERYCZxibjq52DeuuicU37TrjWJD883TILSwugeEb3IA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djcNuFoSQlN6RiaNgma6HoCpqOIZVh38hdcLQib0Xup8IeICE9hLMapq7A/640?wx_fmt=png&from=appmsg)高通 Hot Chips 演示文稿幻灯片
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djb3lkuIk4d6Yib5fcnrBHq4sEdHXzL6bDeomgoda9LueeOI3obYb0icVw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djl6tlmwBcIoMdvuPXxTWLP8BkcicQMs9HGpy5GqPXRY9cDQbrjf6picicQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djhNhEicmr6YeEGdIrBXbwX1gzM9cmbiaxCcCVxHzBUOCaHuNkAbhOIghg/640?wx_fmt=jpeg&from=appmsg)
+- > 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djqnevaskEZZxbHzHKHyicQhVNzGV6xKModplh3pthy2CP7w5a9vWeqrw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djNSbKgt28SS23AtpnYWD0fu6MohhfB94TQxPicv8bfpoawJsEsGHX1Iw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djAoF7OrGf8kCvEdjDepT6NzFu8ze1RTgXW6qbbbFyXtQ5ODcmS3weZA/640?wx_fmt=jpeg&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djdkjVLxFsxmBSCXibicSEBbYhfaUwbARxnW0ubOvumkGsk7o3UCeVXvkg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djNiaicnNGOf8vKmrWoMCHzFTiatbJF7uF5GgicJtX29ghGNIketU8eeNVwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djsB7YGjhLpEjYVzVRge2UdYTuVCQmSBOGNhT8ib9vG98ed69gD1lzTrg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djDib3hyP9ZgoweQ0JSjhrr1LibUAUicmtMc2WQ0EefiagTBzQZxAKAApP5Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj2fiaobsYX5t9smcLbDW6DCgsWZfN9nLS9HxKLcVcq3rG4EKTf0ZJqEg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj3t22hvnToSEUu6RJ4f4hCjImA5aaf3pH1IeGSia0tF5kRCh3ibBQKe7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djtZMCdM6OgggibNETx2EgFdoykwvrrpATib0CgbLeaYrrWXf6s3TEL7Tg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djCY7wmCKIb0nTU6PvNT3FBGQyESwicqhJWgFJicuFRVSrVu2WXNeDXwxQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj4u0ZtIuUsr77QvleIArnIAnyBH92DdiaRDQophzw3ojaLZHH8yYhP7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djzPq3Xz7bdGTbg6yYGfmP8l7GECKiayumSWdvrY1vV3yFpwBB4FTLRlA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djx0NDcfIicpQ0e4SbUO6J9TUUtK3dpXz109EeGdyoGIzcgoiaF0wUthkg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djK1mgFWwpWYhEl6EicicrFjVRP1FZAwzja6I6nFDkJM3GzV1d1GnU8W9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djlcia8Ejc3TqKasHrsrGwPaoPIibJsUqscj1b2Dp2PG7cLa0icHsLibS4JA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djT2fiagFQwEYrmesLsOG7EoR31p13JP3T9cyPY0oO39ZIxic8bJE3Knqw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djX8rZ11a8UoDvxeSnL2DKsuzqu7Jl0HvF0RbESVNMJ1KmCcndL5SZwQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djWPFNibLIpFAj9CKFtAI6o0gUWhBA1nlTmF6tFdld2dTDVmefO8ib7hCw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0djnazkevLDGhD7xhhK3YazqwvNAO6TFqHbSezSWcVnPNSDS7MicQW5dicw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLXIQ3dgZlib2u28BlAcc0dj8EoBPabiccbiaxy6LFml1j4yxy3FNDEicLaZrIf7iak49VxPqNhR36rMIQ/640?wx_fmt=jpeg&from=appmsg)

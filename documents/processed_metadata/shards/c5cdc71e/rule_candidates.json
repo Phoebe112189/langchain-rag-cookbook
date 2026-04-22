@@ -1,0 +1,168 @@
+{
+  "status": "ok",
+  "doc_id": "fabf37477cd3",
+  "content_hash": "fabf37477cd39a1c346349b0cade9063f417b2a7b4c014c9987c02f1925b0009",
+  "source_folder": "documents/研报/存储和设备",
+  "source_files": {
+    "md": "documents/研报/存储和设备/存储和设备.md",
+    "content_list": "documents/研报/存储和设备/存储和设备+内容列表.json",
+    "layout": "documents/研报/存储和设备/存储和设备+布局.json",
+    "model": "documents/研报/存储和设备/468ef2bb-7798-4b0a-8c43-6c5a73b41d3a_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "Global I/O: Memory Semis & Semiscap",
+  "subtitle": "4F² DRAM adoption pulled in: Implications",
+  "language": "en",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771156120,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 19,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 185,
+      "header": 6,
+      "footer": 26,
+      "list": 6,
+      "image": 7,
+      "page_number": 12,
+      "table": 5
+    },
+    "table_count": 5,
+    "image_count": 7,
+    "text_count": 185,
+    "list_count": 6
+  },
+  "tickers": [
+    "AMAT",
+    "ASML",
+    "LIN",
+    "LRCX",
+    "TEL"
+  ],
+  "primary_ticker": "LIN",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_observation_time"
+  ],
+  "quality_score": 0.75,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "TEL"
+    ],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "RATING_ACTION": 2,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 2,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "AMAT",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Company Disclosures | Applied Materials Inc16,28,8,20 AMAT.O Buy (CBE) US$304.87 13 Jan 2026",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "LRCX",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Company Disclosures | LAM Research Corp16,28,8 LRCX.O Buy US$214.38 13 Jan 2026",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMAT",
+        "target_eid_candidate": "TEL",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "grain boundaries that might occur with non-epi deposition which could result in charge leakages. Given that epitaxy is currently used in limited process steps (i.e. drain) for  $6\\mathrm{F}^2$ , we believe this would make SEG potentially one of the most import",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

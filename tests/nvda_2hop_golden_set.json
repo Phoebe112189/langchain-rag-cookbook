@@ -1,0 +1,38 @@
+[
+  {
+    "id": "Q1",
+    "query": "英伟达和台积电在AI芯片供应链上的关键关系是什么？",
+    "expected_rel_types": ["SUPPLY_CHAIN", "MANUFACTURES", "SUPPLIES"],
+    "expected_targets": ["TSMC", "SAMSUNG", "SK_HYNIX"]
+  },
+  {
+    "id": "Q2",
+    "query": "NVDA与HBM相关公司之间的两跳关联有哪些？",
+    "expected_rel_types": ["SUPPLY_CHAIN", "DEMAND_DRIVER", "REVENUE_DRIVER"],
+    "expected_targets": ["SK_HYNIX", "MU", "SAMSUNG"]
+  },
+  {
+    "id": "Q3",
+    "query": "英伟达评级和目标价变化在图谱里能否通过两跳关联看到？",
+    "expected_rel_types": ["STOCK_RATING", "TARGET_PRICE_FORECAST", "RATING_ACTION"],
+    "expected_targets": ["NVDA"]
+  },
+  {
+    "id": "Q4",
+    "query": "NVDA与数据中心需求驱动的两跳关系链路是什么？",
+    "expected_rel_types": ["DEMAND_DRIVER", "REVENUE_DRIVER", "SUPPLY_CHAIN"],
+    "expected_targets": []
+  },
+  {
+    "id": "Q5",
+    "query": "英伟达与竞争对手在性能或成本维度上的两跳对比关系有哪些？",
+    "expected_rel_types": ["COMPETES_WITH", "COST_BENEFIT"],
+    "expected_targets": ["AMD", "GOOGL", "TSLA"]
+  },
+  {
+    "id": "Q6",
+    "query": "NVDA与云厂商（微软、亚马逊、谷歌）的两跳生态关系如何？",
+    "expected_rel_types": ["SUPPLY_CHAIN", "DEMAND_DRIVER", "USES_TECHNOLOGY"],
+    "expected_targets": ["MSFT", "AMZN", "GOOGL"]
+  }
+]

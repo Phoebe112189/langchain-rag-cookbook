@@ -1,0 +1,120 @@
+{
+  "status": "ok",
+  "doc_id": "922348eeea7f",
+  "content_hash": "922348eeea7fdc0512c12f0b1458dae2c77d4ae8758031ee916f9e58ae6b9b31",
+  "source_folder": "documents/研报/能源未来 - 把握史上最大规模 LNG 供应浪潮-Energy Tomorrow_ Catching The Largest Ever LNG Supply Wave",
+  "source_files": {
+    "md": "documents/研报/能源未来 - 把握史上最大规模 LNG 供应浪潮-Energy Tomorrow_ Catching The Largest Ever LNG Supply Wave/能源未来 - 把握史上最大规模 LNG 供应浪潮-Energy Tomorrow_ Catching The Largest Ever LNG Supply Wave.md",
+    "content_list": "documents/研报/能源未来 - 把握史上最大规模 LNG 供应浪潮-Energy Tomorrow_ Catching The Largest Ever LNG Supply Wave/能源未来 - 把握史上最大规模 LNG 供应浪潮-Energy Tomorrow_ Catching The Largest Ever LNG Supply Wave+内容列表.json",
+    "layout": "documents/研报/能源未来 - 把握史上最大规模 LNG 供应浪潮-Energy Tomorrow_ Catching The Largest Ever LNG Supply Wave/能源未来 - 把握史上最大规模 LNG 供应浪潮-Energy Tomorrow_ Catching The Largest Ever LNG Supply Wave+布局.json",
+    "model": "documents/研报/能源未来 - 把握史上最大规模 LNG 供应浪潮-Energy Tomorrow_ Catching The Largest Ever LNG Supply Wave/51b8e76a-5f19-4f55-ac50-90dca2245160_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "ENERGY TOMORROW: Catching The Largest Ever LNG Supply Wave",
+  "subtitle": "Samantha Dart",
+  "language": "en",
+  "publish_date_raw": "18 November 2025",
+  "publish_date_iso": "2025-11-18T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763424000,
+  "ingest_time": 1771156255,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 81,
+      "list": 4,
+      "header": 40,
+      "footer": 13,
+      "image": 10,
+      "page_number": 12,
+      "page_footnote": 4,
+      "table": 2
+    },
+    "table_count": 2,
+    "image_count": 10,
+    "text_count": 81,
+    "list_count": 4
+  },
+  "tickers": [
+    "GS",
+    "ICE",
+    "SPGI"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ICE"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

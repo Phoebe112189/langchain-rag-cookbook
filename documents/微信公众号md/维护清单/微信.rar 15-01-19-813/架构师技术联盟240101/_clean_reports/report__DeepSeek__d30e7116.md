@@ -1,0 +1,105 @@
+# 删除报告：一文掌握DeepSeek技术产业链.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/一文掌握DeepSeek技术产业链.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__DeepSeek__d30e7116.md
+
+## 统计
+- 原始行数: 263
+- 正则后行数: 153
+- 最终行数: 153
+- 正则删除行数(估算): 43
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 43
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCB0dvsKTK5rMBzAHGx2y7v6urkuNfbPbcFGiaeAtLsmAcicrZyV03DrANiajJzh4jzWvcRffJTIdZqA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCB0dvsKTK5rMBzAHGx2y7vqWRX5kPtqOj0UchKufxdoS8prXSBLztvfiaK8llFDPGcycHM0c4w8dg/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- ### 
+- 更多DeepSeek报告，请参考智能计算芯知识星球“《225+份DeepSeek技术报告合集》”，“清华大学：DeepSeek技术报告（八部）曲合集”，“科智咨询：Deepseek对中国算力产业的影响”，严选精华技术报告，提供打包下载，内容持续更新...
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBLUagGWSlCAty5px3bVNwKGGzGXvCrib58DDbRJ252BZYdicGsFhFFudg/640?wx_fmt=png&from=appmsg&random=0.1521128433198784&random=0.18447251752293736&random=0.3184077688333724&random=0.4147899624339888&random=0.9493379540523814&random=0.17417369358831225&random=0.2666621254924997)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtB7XyibBjEWfs4S2clOtOP2e55WXjfQbEq1SLSBgSxM8XYmw04iam2eQBw/640?wx_fmt=png&from=appmsg&random=0.9918722121086181&random=0.8550608361096903&random=0.8858334312589742&random=0.8326628148138606&random=0.293783572782953&random=0.4062425318563483&random=0.40890287319799357)
+- 据公司介绍，DeepSeek-R1在数学、代码生成以及自然语言推理等任务上的表现已经与OpenAlo1正式版不相上下。然而，这并非其最大的亮点。真正值得关注的是，DeepSeek-R1是一款开源模型，其代码完全公开，这为开发者提供了极大的便利和灵活性。此外，其成本优势也极为突出——**使用成本仅为OpenAlo1的3%左右**，因此被业界称为“价格屠夫”。更令人惊叹的是，DeepSeek-R1的训练成本极低，仅耗时两个月、投入557.6万美元便完成了训练。相比之下，ChatGPT-4的训练成本高达约1亿美元，而更先进的OpenAlo1正式版更是不言而喻。如此高的性价比，使得DeepSeek-R1在AI领域脱颖而出，堪称“AI界的拼多多”。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBlePbxVePgyUJMjMTJQlQWgN3zDbMRSlZqWFyZIBZL3PopnSMUfBNzw/640?wx_fmt=png&from=appmsg&random=0.555355849071621&random=0.40044433780563016&random=0.3642448105268661&random=0.718199138001115&random=0.8063411071755942&random=0.5654908249507784&random=0.6578066966179721)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtB28emdkv0bpZqerfOu6QjiamgK4gyBhdBdAqHPnCcic4L5CxV938tpYpQ/640?wx_fmt=png&from=appmsg&random=0.9042816854773983&random=0.06771334130318962&random=0.9855391102442637&random=0.37156024478490823&random=0.7510288083469059&random=0.5793885455517971&random=0.262522758914312)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBFzhP2k6xMAfBQaZ1t1XNCS2ICAiaPqWDReRs8taEJXMSJicxD6NNWq3w/640?wx_fmt=png&from=appmsg&random=0.763698776640438&random=0.1784875813887874&random=0.7908691666186274&random=0.052219736206593925&random=0.742186868477348&random=0.15466918193609547&random=0.35725006240588275)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBEDDibjytZJUWNWVhmPic367tm3pQv5ia7jkBfx0GhhvxnUov62BNh2BpA/640?wx_fmt=png&from=appmsg&random=0.3012769715254313&random=0.3494391914286108&random=0.5515780127861947&random=0.7251273299935921&random=0.4052319647779481&random=0.4732815971984434&random=0.4959498806896876)
+-   _**04-1   AI芯片**_ 
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBVIUZvuCNhXGzSVLhS5QNkfa6VBjr3H0PIbMRXsYcEkyVRpFPhdv8nA/640?wx_fmt=png&from=appmsg&random=0.08730037183097705&random=0.678544980213031&random=0.9246505107577678&random=0.415100678212013&random=0.5594947736133005&random=0.7674318080659903&random=0.7473735338169465)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBoBn2CDtIxUYlXFlGwMjZl7ib2YfsBLI0nvN8OyPm71ggzF3noNQExsw/640?wx_fmt=png&from=appmsg&random=0.5189891902945893&random=0.6641807997484472&random=0.6356162741837845&random=0.5577788786886886&random=0.427114310589658&random=0.3581981542157844&random=0.8516445288556562)
+-   _**04-2  AI服务器**_  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBXDCXKasiadoQGnCW92wQkf13rg00YEiboUmaXFShA24tmiaAlA34kicEgg/640?wx_fmt=png&from=appmsg&random=0.31359133252934446&random=0.9739384646070093&random=0.3617438164533542&random=0.7805179522236267&random=0.4235130017759272&random=0.3285127635418845&random=0.9852662800929342)
+-   _**04-3  智算中心**_  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBGF0adGTcCxJVETzAGDVqeaCyUgPjqA4OOrsdS1TPl5mR4TuqhibOq7w/640?wx_fmt=png&from=appmsg&random=0.10011122246844173&random=0.9853933672735844&random=0.301646196786022&random=0.0428699571116109&random=0.7421779319472244&random=0.7205615899820894&random=0.5582384657312605)
+-   _**04-4  AI云计算**_  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBXx123ta3TGoUf66UjPDXGkGHStgvLeIzSD0vPXcP0wUR0GAfKLyccg/640?wx_fmt=png&from=appmsg&random=0.5429337933218747&random=0.41828744765799386&random=0.09598148297237374&random=0.5995499288364738&random=0.26516766215793286&random=0.0183497559577801&random=0.2825728927352127)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBQJ6ibZiceQ1Qu0iadNlcMet41b6sSoXlhwwcPAyfSIBsBEZMc2OzPiaQ1A/640?wx_fmt=png&from=appmsg&random=0.280362109000295&random=0.4979218133409651&random=0.6666510100532743&random=0.7340071389375111&random=0.4158442711520991&random=0.5590160134595032&random=0.9414416811127069)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBLAXQb35d65dzJ5mBfv6YnBJqARAoyicRZFyicHbGNwtuJHKX3hBedldA/640?wx_fmt=png&from=appmsg&random=0.5746752462109022&random=0.5523886201161905&random=0.3770442990321319&random=0.454379598977249&random=0.2935973865676551&random=0.5307912883736801&random=0.9743874371739027)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBeuoDt2WlzKMuOaQfyGRe6hN7bphKulJVQicxicwVn9fw0XCvdtQGRbPw/640?wx_fmt=png&from=appmsg&random=0.4432947214873768&random=0.3135729592044252&random=0.7577009256138982&random=0.8635113326503123&random=0.6828586531668484&random=0.08771111003878285&random=0.18256439585758688)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续微店原创资料所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCB0dvsKTK5rMBzAHGx2y7v6urkuNfbPbcFGiaeAtLsmAcicrZyV03DrANiajJzh4jzWvcRffJTIdZqA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCB0dvsKTK5rMBzAHGx2y7vqWRX5kPtqOj0UchKufxdoS8prXSBLztvfiaK8llFDPGcycHM0c4w8dg/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- ### 
+- 更多DeepSeek报告，请参考智能计算芯知识星球“《225+份DeepSeek技术报告合集》”，“清华大学：DeepSeek技术报告（八部）曲合集”，“科智咨询：Deepseek对中国算力产业的影响”，严选精华技术报告，提供打包下载，内容持续更新...
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBLUagGWSlCAty5px3bVNwKGGzGXvCrib58DDbRJ252BZYdicGsFhFFudg/640?wx_fmt=png&from=appmsg&random=0.1521128433198784&random=0.18447251752293736&random=0.3184077688333724&random=0.4147899624339888&random=0.9493379540523814&random=0.17417369358831225&random=0.2666621254924997)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtB7XyibBjEWfs4S2clOtOP2e55WXjfQbEq1SLSBgSxM8XYmw04iam2eQBw/640?wx_fmt=png&from=appmsg&random=0.9918722121086181&random=0.8550608361096903&random=0.8858334312589742&random=0.8326628148138606&random=0.293783572782953&random=0.4062425318563483&random=0.40890287319799357)
+- 据公司介绍，DeepSeek-R1在数学、代码生成以及自然语言推理等任务上的表现已经与OpenAlo1正式版不相上下。然而，这并非其最大的亮点。真正值得关注的是，DeepSeek-R1是一款开源模型，其代码完全公开，这为开发者提供了极大的便利和灵活性。此外，其成本优势也极为突出——**使用成本仅为OpenAlo1的3%左右**，因此被业界称为“价格屠夫”。更令人惊叹的是，DeepSeek-R1的训练成本极低，仅耗时两个月、投入557.6万美元便完成了训练。相比之下，ChatGPT-4的训练成本高达约1亿美元，而更先进的OpenAlo1正式版更是不言而喻。如此高的性价比，使得DeepSeek-R1在AI领域脱颖而出，堪称“AI界的拼多多”。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBlePbxVePgyUJMjMTJQlQWgN3zDbMRSlZqWFyZIBZL3PopnSMUfBNzw/640?wx_fmt=png&from=appmsg&random=0.555355849071621&random=0.40044433780563016&random=0.3642448105268661&random=0.718199138001115&random=0.8063411071755942&random=0.5654908249507784&random=0.6578066966179721)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtB28emdkv0bpZqerfOu6QjiamgK4gyBhdBdAqHPnCcic4L5CxV938tpYpQ/640?wx_fmt=png&from=appmsg&random=0.9042816854773983&random=0.06771334130318962&random=0.9855391102442637&random=0.37156024478490823&random=0.7510288083469059&random=0.5793885455517971&random=0.262522758914312)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBFzhP2k6xMAfBQaZ1t1XNCS2ICAiaPqWDReRs8taEJXMSJicxD6NNWq3w/640?wx_fmt=png&from=appmsg&random=0.763698776640438&random=0.1784875813887874&random=0.7908691666186274&random=0.052219736206593925&random=0.742186868477348&random=0.15466918193609547&random=0.35725006240588275)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBEDDibjytZJUWNWVhmPic367tm3pQv5ia7jkBfx0GhhvxnUov62BNh2BpA/640?wx_fmt=png&from=appmsg&random=0.3012769715254313&random=0.3494391914286108&random=0.5515780127861947&random=0.7251273299935921&random=0.4052319647779481&random=0.4732815971984434&random=0.4959498806896876)
+-   _**04-1   AI芯片**_ 
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBVIUZvuCNhXGzSVLhS5QNkfa6VBjr3H0PIbMRXsYcEkyVRpFPhdv8nA/640?wx_fmt=png&from=appmsg&random=0.08730037183097705&random=0.678544980213031&random=0.9246505107577678&random=0.415100678212013&random=0.5594947736133005&random=0.7674318080659903&random=0.7473735338169465)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBoBn2CDtIxUYlXFlGwMjZl7ib2YfsBLI0nvN8OyPm71ggzF3noNQExsw/640?wx_fmt=png&from=appmsg&random=0.5189891902945893&random=0.6641807997484472&random=0.6356162741837845&random=0.5577788786886886&random=0.427114310589658&random=0.3581981542157844&random=0.8516445288556562)
+-   _**04-2  AI服务器**_  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBXDCXKasiadoQGnCW92wQkf13rg00YEiboUmaXFShA24tmiaAlA34kicEgg/640?wx_fmt=png&from=appmsg&random=0.31359133252934446&random=0.9739384646070093&random=0.3617438164533542&random=0.7805179522236267&random=0.4235130017759272&random=0.3285127635418845&random=0.9852662800929342)
+-   _**04-3  智算中心**_  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBGF0adGTcCxJVETzAGDVqeaCyUgPjqA4OOrsdS1TPl5mR4TuqhibOq7w/640?wx_fmt=png&from=appmsg&random=0.10011122246844173&random=0.9853933672735844&random=0.301646196786022&random=0.0428699571116109&random=0.7421779319472244&random=0.7205615899820894&random=0.5582384657312605)
+-   _**04-4  AI云计算**_  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBXx123ta3TGoUf66UjPDXGkGHStgvLeIzSD0vPXcP0wUR0GAfKLyccg/640?wx_fmt=png&from=appmsg&random=0.5429337933218747&random=0.41828744765799386&random=0.09598148297237374&random=0.5995499288364738&random=0.26516766215793286&random=0.0183497559577801&random=0.2825728927352127)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBQJ6ibZiceQ1Qu0iadNlcMet41b6sSoXlhwwcPAyfSIBsBEZMc2OzPiaQ1A/640?wx_fmt=png&from=appmsg&random=0.280362109000295&random=0.4979218133409651&random=0.6666510100532743&random=0.7340071389375111&random=0.4158442711520991&random=0.5590160134595032&random=0.9414416811127069)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBLAXQb35d65dzJ5mBfv6YnBJqARAoyicRZFyicHbGNwtuJHKX3hBedldA/640?wx_fmt=png&from=appmsg&random=0.5746752462109022&random=0.5523886201161905&random=0.3770442990321319&random=0.454379598977249&random=0.2935973865676551&random=0.5307912883736801&random=0.9743874371739027)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/X8Iptfibjic2qnFgWPwJTUMeIcGx4ONCtBeuoDt2WlzKMuOaQfyGRe6hN7bphKulJVQicxicwVn9fw0XCvdtQGRbPw/640?wx_fmt=png&from=appmsg&random=0.4432947214873768&random=0.3135729592044252&random=0.7577009256138982&random=0.8635113326503123&random=0.6828586531668484&random=0.08771111003878285&random=0.18256439585758688)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续微店原创资料所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

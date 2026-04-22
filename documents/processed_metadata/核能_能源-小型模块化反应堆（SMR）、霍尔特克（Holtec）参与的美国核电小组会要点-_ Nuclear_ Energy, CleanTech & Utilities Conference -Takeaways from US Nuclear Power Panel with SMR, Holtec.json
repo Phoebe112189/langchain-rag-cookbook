@@ -1,0 +1,167 @@
+{
+    "company_focus": "US Nuclear Power Panel / Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Holtec",
+            "type": "Company"
+        },
+        {
+            "name": "SMR, LLC",
+            "type": "Company"
+        },
+        {
+            "name": "Palisades Nuclear Plant",
+            "type": "Product"
+        },
+        {
+            "name": "SMR-300",
+            "type": "Product"
+        },
+        {
+            "name": "SMR-160",
+            "type": "Product"
+        },
+        {
+            "name": "Nuclear Regulatory Commission (NRC)",
+            "type": "Company"
+        },
+        {
+            "name": "Department of Energy (DOE)",
+            "type": "Company"
+        },
+        {
+            "name": "Small Modular Reactors (SMRs)",
+            "type": "Sector"
+        },
+        {
+            "name": "Data Centers",
+            "type": "Sector"
+        },
+        {
+            "name": "Capital Expenditure",
+            "type": "Metric"
+        },
+        {
+            "name": "Timeline",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Holtec",
+            "target": "Palisades Nuclear Plant",
+            "type": "RESTART_PROJECT",
+            "properties": {
+                "year": "2025-10",
+                "value": "Expected restart",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Holtec 预计 Palisades 核电站将于 2025 年 10 月左右重新启动。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Holtec",
+            "target": "SMR-300",
+            "type": "PRODUCT_DEVELOPMENT",
+            "properties": {
+                "year": "2030",
+                "value": "First unit in service",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Holtec 计划在 2030 年左右让第一台 SMR-300 投入运行。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Palisades Nuclear Plant",
+            "target": "SMR-300",
+            "type": "SITE_EXPANSION",
+            "properties": {
+                "year": "2030-E",
+                "value": "Adding two units",
+                "numeric_value": 2.0,
+                "unit": "count",
+                "logic": "Holtec 计划在 Palisades 场址增加两台 SMR-300 反应堆。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Data Centers",
+            "target": "Small Modular Reactors (SMRs)",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Reliable baseload power",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "数据中心对可靠基荷电源的需求是推动 SMR 部署的关键驱动力。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Department of Energy (DOE)",
+            "target": "Holtec",
+            "type": "FINANCIAL_SUPPORT",
+            "properties": {
+                "year": "2025",
+                "value": "Loan guarantee",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "DOE 为 Palisades 重启项目提供了关键的贷款担保支持。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Nuclear Regulatory Commission (NRC)",
+            "target": "Small Modular Reactors (SMRs)",
+            "type": "REGULATORY_BOTTLENECK",
+            "properties": {
+                "year": "2026",
+                "value": "Licensing timeline",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "NRC 的审批流程和时间表仍然是 SMR 商业化部署面临的主要挑战。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Holtec",
+            "target": "Capital Expenditure",
+            "type": "FINANCIAL_METRIC",
+            "properties": {
+                "year": "2025-2030",
+                "value": "Billions of dollars",
+                "numeric_value": null,
+                "unit": "USD",
+                "logic": "重启 Palisades 和开发 SMR 技术需要数十亿美元的资本投入。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "SMR, LLC",
+            "target": "SMR-160",
+            "type": "PRODUCT_LINE",
+            "properties": {
+                "year": "2026",
+                "value": "Design focus",
+                "numeric_value": 160.0,
+                "unit": "MW",
+                "logic": "SMR, LLC 是 Holtec 的子公司，专注于 SMR-160 的设计与推广。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

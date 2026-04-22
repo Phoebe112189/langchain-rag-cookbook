@@ -1,0 +1,261 @@
+# 删除报告：LLM_量化实用指南_GPTQ_AWQ_BitsandBytes_和_Unsloth.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/LLM_量化实用指南_GPTQ_AWQ_BitsandBytes_和_Unsloth.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__LLM___GPTQ_AWQ_BitsandBytes___Unsloth__511261ba.md
+
+## 统计
+- 原始行数: 700
+- 正则后行数: 608
+- 最终行数: 608
+- 正则删除行数(估算): 222
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 222
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qDWSvbiaTHzmUQcOk8Qib4v0EXNqft2fonIuG5Hsibic8WV7QUKA4f41ckA/0?wx_fmt=jpeg)
+- [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qOQrVcKb1U8wJlA7oMhyOdE39Qf4VOCVV6jTWtTfMYTHOyzZa7Qj2Jg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qSs7M2xFvLKPfC9SIOI683GrnozFN733qu592TEYfg7dzDafniajRRWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qMNyBrhhuK2UvpUkfOh6ojp0u5H3sWsD32bnBWdqcYMjvE9rtVhIicdQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qfjt2TXbp16BtvOKFdY7vPA7hic00P2O1zeTl7X9D7jD1dhTcpaDAgVw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qvVN86iclsfRyYRSet1Yibsrpiad6UEbK4B0fuz0nZBApia5YXgia8YpBW2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5q0icCCWnPGTniap95P9VibFHL1OiaFZfYw23kiaiapsDKgWyQ8lNpvBKsicyQg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qfdvNBgP8iclx0awNa6bqt6u3Zk4xFWukbc2ia2p8Ot3nZ8dE6UlkINyA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qFTy9GMKNBDc6JtZhRAaaibHlSC5Nxlgv7WMR6VMRIFTmvpmqo3m3BFg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qohlnFg5xw3iby0aibjfgFDW0YPziaiamS8wk7aW9UlcepDcBD2HlpaoFDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qKGbkgZicznpY4lYsiaPnV5wHJicDJXiaIuicWPISRWfppiakKicvxib8g1qwDw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5q84etibbQyCzmLymrMBOBUtxqPS9xnR9FADc9y2Hqpp7llQmzzgXlVDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qSX6WhqMTLwFWw0ZEaHpIe0DYvPK4ibibk8fxnC56rpe7IvAtTg7RNlug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qyB8SnXmDibBMzEssGCNTydXxRgGbF5PYmMVcW68jBWtp47wHj2TEt7A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qxagz5m6PKCs4giaU8Eh411XwIaZwQUJZy7ZaWL5iakpf4w0Kgu5Pxd6w/640?wx_fmt=png&from=appmsg)
+- 到目前为止，我们已经看到了流行的量化技术和库。总而言之，我们可以在以下情况下使用这些量化技术。  
+- \- 您想在零样本设置中使用 LLM → GPTQ 或 AWQ  
+- pip installauto\-gptq autoawq trl bitsandbytes>=0.39.0  
+- pip install accelerate transformers optimum  
+- from transformers import AutoModelForCausalLM  
+- model\_name\_or\_path\="TheBloke/Mistral-7B-Instruct-v0.1-GPTQ"  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qjBNuqk6pMaluUb2ibJ45hV6tibvzWialOdspDom5zJhiaKTib1b27WOucJw/640?wx_fmt=png&from=appmsg)
+- messages = \[  
+-    {"role":"user","content":"What is your favourite condiment?"},  
+-    {"role":"assistant","content":"Well, I'm quite partial to a good squeeze of fresh lemon juice. It adds just the right amount of zesty flavour to whatever I'm cooking up in the kitchen!"},  
+-    {"role":"user","content":"Do you have mayonnaise recipes?"}  
+- \]  
+- encodeds = tokenizer.apply\_chat\_template(messages, return\_tensors="pt")  
+- model\_inputs = encodeds.to(device)  
+- model.to(device)  
+- generated\_ids = model.generate(model\_inputs, max\_new\_tokens=1000, do\_sample=False)  
+- decoded = tokenizer.batch\_decode(generated\_ids)  
+- \# 示范答案：  
+- \# 哦，当然了！这里有一个简单快捷的经典蛋黄酱食谱，我相信你一定会喜欢：  
+- #  
+- \# 配料：  
+- \# - 2 个大蛋黄  
+- \# - 1 汤匙第戎芥末  
+- \# - 1/4 茶匙盐  
+- \# - 2 汤匙白葡萄酒醋或柠檬汁  
+- \# - 1 杯植物油或菜籽油  
+- \# - 1/4 杯橄榄油  
+- #  
+- \# 说明：  
+- \# 1. 在搅拌机或食品加工机中，混合蛋黄、芥末和盐。  
+- \# 2. 在机器运转时，慢慢倒入白葡萄酒醋或柠檬汁，直到混合物变稠。  
+- \# 3. 缓慢而稳定地加入植物油，然后加入橄榄油，直到混合物呈光滑、奶油状。  
+- \# 4. 品尝蛋黄酱，根据需要调整盐和酸的含量。  
+- from transformers import GPTQConfig, AutoModelForCausalLM, AutoTokenizer  
+- \# setting  
+- model\_id ="meta-llama/Llama-3.2-3B"  
+- tokenizer = AutoTokenizer.from\_pretrained(model\_id)  
+- gptq\_config = GPTQConfig(bits=4, dataset="wikitext2", tokenizer=tokenizer)  
+- \# run quantization  
+- quantized\_model = AutoModelForCausalLM.from\_pretrained(model\_id, device\_map="auto", quantization\_config=gptq\_config)  
+- \# save quantized model  
+- quantized\_model.save\_pretrained(result\_dir)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qDI0NserXrtDpwNXiaxydledHOdjRvExYvialRca8QUJibzjYBf8gibbCDw/640?wx_fmt=png&from=appmsg)
+- model\_name\_or\_path\="TheBloke/Mistral-7B-Instruct-v0.1-AWQ"  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qOqZvXR3I751OpeJOSUDtj4K0icKzOYfUaltic6Gdf9ofyekicOTbBwYDg/640?wx_fmt=png&from=appmsg)
+- prompt ="Tell me about blackhole."  
+- prompt\_template=f'''{prompt}'''  
+- tokens = tokenizer(prompt\_template, return\_tensors="pt").input\_ids.cuda()  
+- generated\_ids = model.generate(  
+-                                tokens,  
+-                                do\_sample=True,  
+-                                temperature=0.7,  
+-                                top\_p=0.95,  
+-                                top\_k=40,  
+-                                max\_new\_tokens=512  
+-                              )  
+- decoded = tokenizer.decode(generated\_ids\[0\])  
+- \# 模范答案：  
+- \# 黑洞是时空中引力极强的区域，任何物质，甚至光都无法逃脱。  
+- \# 黑洞是由大质量恒星坍缩形成的，其特点是事件视界，  
+- \# 任何物质穿过该边界都无法返回。  
+- \# 黑洞大小不一，最小的只有太阳质量的几倍，  
+- \# 最大的是太阳质量的数十亿倍。它们是不可见的，  
+- \# 但可以根据它们对附近物体（如恒星和星系）的引力作用推断出它们的存在。  
+- model\_path ="meta-llama/Llama-3.2-3B"  
+- quant\_config = {"zero\_point": True,"q\_group\_size": 128,"w\_bit": 4,"version":"GEMM"}  
+- \# Load model  
+- model = AutoAWQForCausalLM.from\_pretrained(model\_path)  
+- tokenizer = AutoTokenizer.from\_pretrained(model\_path, trust\_remote\_code=True)  
+- \# Quantize  
+- \# modify the config file so that it is compatible with transformers integration  
+- quantization\_config = AwqConfig(  
+-    bits=quant\_config\["w\_bit"\],  
+-    group\_size=quant\_config\["q\_group\_size"\],  
+-    zero\_point=quant\_config\["zero\_point"\],  
+-    version=quant\_config\["version"\].lower(),  
+- ).to\_dict()  
+- \# the pretrained transformers model is stored in the model attribute + we need to pass a dict  
+- model.model.config.quantization\_config = quantization\_config  
+- \# save model weights  
+- model.save\_quantized(result\_dir)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5q76mjbWAygh9mgXENJpj0CBzNQWm5TT6ibicebVskbGadWQKhbnfQzzrQ/640?wx_fmt=png&from=appmsg)
+- \# configure BitsandBytes configuration for 4-bit quantization  
+- bnb\_config\=BitsAndBytesConfig(  
+-   load\_in\_4bit\=True,  
+-   bnb\_4bit\_quant\_type\="nf4",  
+-   bnb\_4bit\_use\_double\_quant\=True,  
+-   bnb\_4bit\_compute\_dtype\=torch.bfloat16  
+- )  
+- model\_id\="meta-llama/Llama-3.2-3B"  
+- model\_nf4\=AutoModelForCausalLM.from\_pretrained(model\_id, quantization\_config\=bnb\_config, device\_map\={"":0})  
+- config\= LoraConfig(  
+-    r=16,  
+-    lora\_alpha=32,  
+-    target\_modules=\["q\_proj","k\_proj","v\_proj","o\_proj",  
+-                    "gate\_proj","up\_proj","down\_proj"\],  
+-    lora\_dropout=0.05,  
+-    bias="none",  
+-    task\_type="CAUSAL\_LM"  
+- )  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qm1Sv35qFtrn1GCfv5Z6devicowWtO0MFQtHoSj0bCicJbuca7Rsdiby6Q/640?wx_fmt=png&from=appmsg)
+- dataset\= load\_dataset("qwedsacf/grade-school-math-instructions", split='train')  
+- \# 样本数据  
+- ...(其余 102 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qDWSvbiaTHzmUQcOk8Qib4v0EXNqft2fonIuG5Hsibic8WV7QUKA4f41ckA/0?wx_fmt=jpeg)
+- [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qOQrVcKb1U8wJlA7oMhyOdE39Qf4VOCVV6jTWtTfMYTHOyzZa7Qj2Jg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qSs7M2xFvLKPfC9SIOI683GrnozFN733qu592TEYfg7dzDafniajRRWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qMNyBrhhuK2UvpUkfOh6ojp0u5H3sWsD32bnBWdqcYMjvE9rtVhIicdQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qfjt2TXbp16BtvOKFdY7vPA7hic00P2O1zeTl7X9D7jD1dhTcpaDAgVw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qvVN86iclsfRyYRSet1Yibsrpiad6UEbK4B0fuz0nZBApia5YXgia8YpBW2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5q0icCCWnPGTniap95P9VibFHL1OiaFZfYw23kiaiapsDKgWyQ8lNpvBKsicyQg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qfdvNBgP8iclx0awNa6bqt6u3Zk4xFWukbc2ia2p8Ot3nZ8dE6UlkINyA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qFTy9GMKNBDc6JtZhRAaaibHlSC5Nxlgv7WMR6VMRIFTmvpmqo3m3BFg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qohlnFg5xw3iby0aibjfgFDW0YPziaiamS8wk7aW9UlcepDcBD2HlpaoFDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qKGbkgZicznpY4lYsiaPnV5wHJicDJXiaIuicWPISRWfppiakKicvxib8g1qwDw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5q84etibbQyCzmLymrMBOBUtxqPS9xnR9FADc9y2Hqpp7llQmzzgXlVDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qSX6WhqMTLwFWw0ZEaHpIe0DYvPK4ibibk8fxnC56rpe7IvAtTg7RNlug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qyB8SnXmDibBMzEssGCNTydXxRgGbF5PYmMVcW68jBWtp47wHj2TEt7A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qxagz5m6PKCs4giaU8Eh411XwIaZwQUJZy7ZaWL5iakpf4w0Kgu5Pxd6w/640?wx_fmt=png&from=appmsg)
+- 到目前为止，我们已经看到了流行的量化技术和库。总而言之，我们可以在以下情况下使用这些量化技术。  
+- \- 您想在零样本设置中使用 LLM → GPTQ 或 AWQ  
+- pip installauto\-gptq autoawq trl bitsandbytes>=0.39.0  
+- pip install accelerate transformers optimum  
+- from transformers import AutoModelForCausalLM  
+- model\_name\_or\_path\="TheBloke/Mistral-7B-Instruct-v0.1-GPTQ"  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qjBNuqk6pMaluUb2ibJ45hV6tibvzWialOdspDom5zJhiaKTib1b27WOucJw/640?wx_fmt=png&from=appmsg)
+- messages = \[  
+-    {"role":"user","content":"What is your favourite condiment?"},  
+-    {"role":"assistant","content":"Well, I'm quite partial to a good squeeze of fresh lemon juice. It adds just the right amount of zesty flavour to whatever I'm cooking up in the kitchen!"},  
+-    {"role":"user","content":"Do you have mayonnaise recipes?"}  
+- \]  
+- encodeds = tokenizer.apply\_chat\_template(messages, return\_tensors="pt")  
+- model\_inputs = encodeds.to(device)  
+- model.to(device)  
+- generated\_ids = model.generate(model\_inputs, max\_new\_tokens=1000, do\_sample=False)  
+- decoded = tokenizer.batch\_decode(generated\_ids)  
+- \# 示范答案：  
+- \# 哦，当然了！这里有一个简单快捷的经典蛋黄酱食谱，我相信你一定会喜欢：  
+- #  
+- \# 配料：  
+- \# - 2 个大蛋黄  
+- \# - 1 汤匙第戎芥末  
+- \# - 1/4 茶匙盐  
+- \# - 2 汤匙白葡萄酒醋或柠檬汁  
+- \# - 1 杯植物油或菜籽油  
+- \# - 1/4 杯橄榄油  
+- #  
+- \# 说明：  
+- \# 1. 在搅拌机或食品加工机中，混合蛋黄、芥末和盐。  
+- \# 2. 在机器运转时，慢慢倒入白葡萄酒醋或柠檬汁，直到混合物变稠。  
+- \# 3. 缓慢而稳定地加入植物油，然后加入橄榄油，直到混合物呈光滑、奶油状。  
+- \# 4. 品尝蛋黄酱，根据需要调整盐和酸的含量。  
+- from transformers import GPTQConfig, AutoModelForCausalLM, AutoTokenizer  
+- \# setting  
+- model\_id ="meta-llama/Llama-3.2-3B"  
+- tokenizer = AutoTokenizer.from\_pretrained(model\_id)  
+- gptq\_config = GPTQConfig(bits=4, dataset="wikitext2", tokenizer=tokenizer)  
+- \# run quantization  
+- quantized\_model = AutoModelForCausalLM.from\_pretrained(model\_id, device\_map="auto", quantization\_config=gptq\_config)  
+- \# save quantized model  
+- quantized\_model.save\_pretrained(result\_dir)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qDI0NserXrtDpwNXiaxydledHOdjRvExYvialRca8QUJibzjYBf8gibbCDw/640?wx_fmt=png&from=appmsg)
+- model\_name\_or\_path\="TheBloke/Mistral-7B-Instruct-v0.1-AWQ"  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qOqZvXR3I751OpeJOSUDtj4K0icKzOYfUaltic6Gdf9ofyekicOTbBwYDg/640?wx_fmt=png&from=appmsg)
+- prompt ="Tell me about blackhole."  
+- prompt\_template=f'''{prompt}'''  
+- tokens = tokenizer(prompt\_template, return\_tensors="pt").input\_ids.cuda()  
+- generated\_ids = model.generate(  
+-                                tokens,  
+-                                do\_sample=True,  
+-                                temperature=0.7,  
+-                                top\_p=0.95,  
+-                                top\_k=40,  
+-                                max\_new\_tokens=512  
+-                              )  
+- decoded = tokenizer.decode(generated\_ids\[0\])  
+- \# 模范答案：  
+- \# 黑洞是时空中引力极强的区域，任何物质，甚至光都无法逃脱。  
+- \# 黑洞是由大质量恒星坍缩形成的，其特点是事件视界，  
+- \# 任何物质穿过该边界都无法返回。  
+- \# 黑洞大小不一，最小的只有太阳质量的几倍，  
+- \# 最大的是太阳质量的数十亿倍。它们是不可见的，  
+- \# 但可以根据它们对附近物体（如恒星和星系）的引力作用推断出它们的存在。  
+- model\_path ="meta-llama/Llama-3.2-3B"  
+- quant\_config = {"zero\_point": True,"q\_group\_size": 128,"w\_bit": 4,"version":"GEMM"}  
+- \# Load model  
+- model = AutoAWQForCausalLM.from\_pretrained(model\_path)  
+- tokenizer = AutoTokenizer.from\_pretrained(model\_path, trust\_remote\_code=True)  
+- \# Quantize  
+- \# modify the config file so that it is compatible with transformers integration  
+- quantization\_config = AwqConfig(  
+-    bits=quant\_config\["w\_bit"\],  
+-    group\_size=quant\_config\["q\_group\_size"\],  
+-    zero\_point=quant\_config\["zero\_point"\],  
+-    version=quant\_config\["version"\].lower(),  
+- ).to\_dict()  
+- \# the pretrained transformers model is stored in the model attribute + we need to pass a dict  
+- model.model.config.quantization\_config = quantization\_config  
+- \# save model weights  
+- model.save\_quantized(result\_dir)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5q76mjbWAygh9mgXENJpj0CBzNQWm5TT6ibicebVskbGadWQKhbnfQzzrQ/640?wx_fmt=png&from=appmsg)
+- \# configure BitsandBytes configuration for 4-bit quantization  
+- bnb\_config\=BitsAndBytesConfig(  
+-   load\_in\_4bit\=True,  
+-   bnb\_4bit\_quant\_type\="nf4",  
+-   bnb\_4bit\_use\_double\_quant\=True,  
+-   bnb\_4bit\_compute\_dtype\=torch.bfloat16  
+- )  
+- model\_id\="meta-llama/Llama-3.2-3B"  
+- model\_nf4\=AutoModelForCausalLM.from\_pretrained(model\_id, quantization\_config\=bnb\_config, device\_map\={"":0})  
+- config\= LoraConfig(  
+-    r=16,  
+-    lora\_alpha=32,  
+-    target\_modules=\["q\_proj","k\_proj","v\_proj","o\_proj",  
+-                    "gate\_proj","up\_proj","down\_proj"\],  
+-    lora\_dropout=0.05,  
+-    bias="none",  
+-    task\_type="CAUSAL\_LM"  
+- )  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKFBkicOMvb9kib3jbt4qCw5qm1Sv35qFtrn1GCfv5Z6devicowWtO0MFQtHoSj0bCicJbuca7Rsdiby6Q/640?wx_fmt=png&from=appmsg)
+- dataset\= load\_dataset("qwedsacf/grade-school-math-instructions", split='train')  
+- \# 样本数据  
+- ...(其余 102 行省略)

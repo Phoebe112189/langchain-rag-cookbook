@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "legacy-session-transcript:transcript_019c9422_structured",
+  "thread_id": null,
+  "task_id": "legacy_migration",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T10:22:52.483432+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "transcript",
+    "codex",
+    "turn_87"
+  ],
+  "excerpt": "user: 压缩一次目前的上下文\nassistant: 当前进展压缩版：\n\n- 已完成 v3 方案落库与实现：  \n  - 新增 `logic_sentinel.py`、`industry_primitives.py`、`graph_context.py`、`evaluate_v3.py`。  \n  - 主脚本 `extract_report_metadata.py` 已接入 sentinel、行业原语加分、图谱软证据、few-shot 多样性。  \n  - v3 打分已用 clipped geometric mean：`epsilon_t = 0.3 * RollingBaseline_t` 后 `clip` 再加权几何平均。\n\n- 已跑通并产出：  \n  - `factv3_valid40.json`（40/40 OK）  \n  - `factv3_valid40_eval.json/.md`  \n  - `factv3_valid40_baseline_epsilon_stats.json/.md`  \n  - `factv3_vs_v2like_valid40_compare.json/.md`（同40样本可比对照）\n\n- 关键结果（同40样本 v3 vs v2-like）：  \n  - `avg_fact_confidence: 0.6235 -> 0.6951`（+0.0716）  \n  - `avg_observation_count: 4.28 -> 17.7`  \n  - `v3 sentinel_block = 413`（v2-like=0）  \n  - `avg_v3_score: 0.4956 -> 0.5248`  \n  - `macro_equity_conf_delta: 0.0394 -> 0.0196`\n\n- 误杀审计已完成：  \n  - `output/factv3_false_block_a",
+  "summary": "user: 压缩一次目前的上下文\nassistant: 当前进展压缩版：\n\n- 已完成 v3 方案落库与实现：  \n  - 新增 `logic_sentinel.py`、`industry_primitives.py`、`graph_context.py`、`evaluate_v3.py`。  \n  - 主脚本 `extract_report_metadata.py` 已接入 sentinel、行业原语加分、图谱软证据、few-shot 多样性。  \n  - v3 打分已用 clipped geometric mean：`epsilon_t = 0.3 * RollingBaseline_t` 后 `clip` 再加权几何平均。\n\n- 已跑通并产出：  \n  - `factv3_valid40.json`（40/40 OK）  \n  - `factv3_valid40_eval.json/.md`  \n  - `factv3_valid40_baseline_epsilon_stats.json/.md`  \n  - `factv3_vs_v2like_valid40_compare.json/.md`（同40样本可比对照）\n\n- 关键结果（同40样本 v3 vs v2-like）：  \n  - `avg_fact_confidence: 0.6235 -> 0.6951`（+0.0716）  \n  - `avg_observation_count: 4.28 -> 17.7`  \n  - `v3 sentinel_block = 413`（v2-like=0）  \n  - `avg_v3_score: 0.4956 -> 0.5248`  \n  - `macro_equity_conf_delta: 0.0394 -> 0.0196`\n\n- 误杀审计已完成：  \n  - `output/factv3_false_block_a",
+  "payload": {
+    "user_text_excerpt": "压缩一次目前的上下文",
+    "assistant_text_excerpt": "当前进展压缩版：\n\n- 已完成 v3 方案落库与实现：  \n  - 新增 `logic_sentinel.py`、`industry_primitives.py`、`graph_context.py`、`evaluate_v3.py`。  \n  - 主脚本 `extract_report_metadata.py` 已接入 sentinel、行业原语加分、图谱软证据、few-shot 多样性。  \n  - v3 打分已用 clipped geometric mean：`epsilon_t = 0.3 * RollingBaseline_t` 后 `clip` 再加权几何平均。\n\n- 已跑通并产出：  \n  - `factv3_valid40.json`（40/40 OK）  \n  - `factv3_valid40_eval.json/.md`  \n  - `factv3_valid40_baseline_epsilon_stats.json/.md`  \n  - `factv3_vs_v2like_valid40_compare.json/.md`（同40样本可比对照）\n\n- 关键结果（同40样本 v3 vs v2-like）：  \n  - `avg_fact_confidence: 0.6235 -> 0.6951`（+0.0716）  \n  - `avg_observation_count: 4.28 -> 17.7`  \n  - `v3 sentinel_block = 413`（v2-like=0）  \n  - `avg_v3_score: 0.4956 -> 0.5248`  \n  - `macro_equity_conf_delta: 0.0394 -> 0.0196`\n\n- 误杀审计已完成：  \n  - `output/factv3_false_block_audit.json/.md`  \n  - 抽样 80 条 sentinel block：  \n    - 粗代理误杀率 0.70（对照 v2-like 是否保留）  \n    - 去噪后代理误杀率 0.35（剔除邮箱/RIC/页眉短文本）\n\n- LLM路由已统一改为 DeepSeek-only（清理 OpenAI 回退）：\n  - 改动于 `extract_report_metadata.py`、`scripts/enrich_metadata.py`、`scripts/generate_topic_clusters.py`、`record_manager.py`、`test_hybrid_retrieval.py`。"
+  },
+  "need_raw": false,
+  "importance": 40
+}

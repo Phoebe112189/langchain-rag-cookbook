@@ -1,0 +1,261 @@
+# 删除报告：对话Google_CEO_AI模型_搜索及机器人技术的发展策略.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/对话Google_CEO_AI模型_搜索及机器人技术的发展策略.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Google_CEO_AI__701a67d8.md
+
+## 统计
+- 原始行数: 786
+- 正则后行数: 752
+- 最终行数: 752
+- 正则删除行数(估算): 190
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 190
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63CeaibsLfD8RDmwTFT0pBqVvMiciaP7urBJeJlBSStNv4x17pbc23Kg7Dg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63xyhqymodWQicJTbMuhUEwX9ISIalbQQhFAljJ6K6iboqRRLng3GkvOXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63HXaD5yKXuTg42yYCepXoeCiaU279ogBR0ribgfoPvcuwcF3H0RuttLUw/640?wx_fmt=png&from=appmsg)
+- *   给年轻人的建议:  
+- *   追随内心: Pichai建议，在做职业选择时，除了理性的思考，更要倾听内心的声音，去做自己真正热爱的事情，因为这样才能激发出最好的自己。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63hfrrgs1V5XJDxhric7fyD5icgLJKtQr3iahJ76pKakerl5RNgtJbaQklQ/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63AhhZhOtIYQNCN4SFLbnDJnonDYkYPJETg8qiaGdgPBDuGOoL78RHbmg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63W2Yl4q0emYn6Vic78OW1TrZIGBcMqkIR82HmAvfUoH0PUvAIZdwnY9w/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63HR0aJPj7rcKD1T1hTCVx4QMQgibwFA6y9EwFnKia0e4om3gFvkAfoqmw/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63Q8WZy9oTI3QPDvutkvL4rfMughyaOEyX2juZCaMHBsQUg3Utc50kiaw/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63tqKZSFEo69Oy6EpF4gen5AC0vH84JayWkxGsWZcZzbdrO2NROdUUoQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg631IWndgwfpXgDiaCDZtRg9wrxQTpibFsXRnjVibjPLuzQwRpDj81DASOVw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63I2AfYhys6vNLjTvpZDicdAz2gW6fhdqAjH3hsobHAzKxk697gt6wKCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63ZNWsCicCPL0biaiajmUR4I1w8qIiahrxBaCqppcYuCVn7VPKIk7urFHYSQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63Pxk1ygde8o3shYJSTlTRAVhKuj8Q92BZMyjY8ibIezbn1cPMPNZNicMQ/640?wx_fmt=png&from=appmsg)
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- 我在印度南部的Chennai长大。那是一座美丽而充满活力的城市，人来人往，充满能量，生活简单。我有许多美好的回忆，比如在街头玩板球。邻居家的孩子们会聚在一起，我们光着脚玩到天黑，路上有车经过就停下来，等车开走再继续玩，画面大概就是这样。  
+- 在接触计算机之前，时间似乎很充裕，现在回想起来是这样。现在你得刻意去寻找那种安静的独处时光。那时候，我通过报纸和书籍获取世界的信息。  
+- 我的祖父对我影响很大，他在邮局工作，语言能力很强。他的英语和笔迹堪称完美，直到今天，我都没见过比他更漂亮的字。他表达清晰，善于沟通，带我进入了书籍的世界。他喜欢政治，我们可以聊任何话题。  
+- 家里一直有很多书，各种类型，从Ayn Rand的小说到哲学书籍，再到通俗的犯罪小说。书籍是我生活的重要部分，所以我不意外自己最终加入了Google，因为Google的使命——让信息触手可及——与我内心的渴望深深共鸣。我对知识充满渴求。  
+- Lex Fridman  
+- Sundar Pichai  
+- 是的，有五年的等待期，我们才装了一台旋转式电话。但它彻底改变了我们的生活。邻居会到我们家借电话联系亲人。我得花两小时去医院拿化验结果，到了那儿他们可能说：“抱歉，还没准备好，明天再来。”回去又得两小时。后来有了电话，这变成五分钟的事。作为一个孩子，我意识到科技的力量能改变生活。  
+- 我们家没有自来水。当时正值大旱，政府用卡车送水，每户大概分八桶水。我和哥哥，有时候是我妈妈，会排队去领水，搬回家。多年后，我们终于有了自来水和热水器，可以洗热水澡。对我来说，一切都是这样一点点改善的。我深刻感受到科技如何显著改变生活，带来机会。这种感觉贯穿了我的成长。  
+- Lex Fridman  
+- Sundar Pichai  
+- 我想试试你知不知道。因为在那之前，我们只有一台电视，只有一个频道。到了高三，我们终于买了一台Panasonic的VCR，估计是从某个店铺偷偷买来的。那之后，我们可以录制世界杯足球赛，或者看一些盗版的录像带电影。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- 运气在人生中很重要，但你也需要做出明智的选择，思考自己想做什么，你的头脑会给你一些指引。但在行动时，我认为倾听内心的声音，判断自己是否真正享受这件事非常重要。如果你热爱你做的事，一切会变得更容易，你会展现最好的自己。这说起来容易，做起来难，找到热爱的事情不容易。但我认为，倾听内心比完全依赖理性更能帮你找到想做的事，这是我给出的最好建议之一。  
+- Lex Fridman  
+- Sundar Pichai  
+- 我也会生气，也会感到沮丧，工作中有和大家一样的各种情绪。但我逐渐发现，激励人的最好方式是找到有使命感、追求卓越、愿意共同奋斗的人。你通过激励他们，就能实现很多目标，通常效果很好。  
+- Lex Fridman  
+- Sundar Pichai  
+- 大多数时候不是。人们会对你的情绪做出反应，但你真正想要的是他们做正确的事。我是足球（不是美式橄榄球）迷，足球里常说“人员管理”。优秀的教练懂得如何激励团队。在工作中也有类似之处，如何让共事的人发挥最佳水平？  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- 少即是多。  
+- Sundar Pichai  
+- 这个问题有点政治化，但我会诚实回答。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- 这是个好问题。多年以前，大概是2017或2018年，我说过AI是人类将开发的最深远的技术，比火或电更深刻。我依然这么认为。  
+- 你提到这个问题时，我在想是否存在“近期偏见”（Recency Bias）。就像在体育中，人们容易认为当前看到的运动员是最好的。我确实认为，从第一性原理出发，AI的影响会超过之前的任何技术。我没经历过那些时代，比如两年前我做手术时，想到过去没有麻醉药（Anesthesia）的日子，那一刻我觉得麻醉药可能是人类最伟大的发明。  
+- Lex Fridman  
+- Sundar Pichai  
+- 就像AlphaGo的第37步那样。当AI能进行新颖的、自我导向的研究时，情况会完全不同。当然，长期来看，我们希望人类始终参与其中（Humans in the Loop）。这些都是复杂的问题。但我认为，技术的本质，比如看到AlphaGo从零开始，在一天内变得更强，这种震撼是真实的。  
+- Lex Fridman  
+- Sundar Pichai  
+- 很多我们今天还无法完全预知，但现在已经能看到一些端倪。比如，编码（Coding）的进步让人能轻松将头脑中的想法转化为现实存在的东西。这是AI技术包的一部分。它将赋予几乎全人类表达自己的能力。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- 不完全是这样。但我认为，在一个AI主导内容的世界里，人们依然会重视人类的独特本质。就像在国际象棋中，我们不会去看Stockfish或AlphaGo对弈，因为那很无聊，但Magnus Carlsen和Gukesh的比赛会让人着迷。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Darren是位有远见的导演，我们很早就与他合作开发Veo，因为他能看到未来，激励创作者用这些工具表达自己。艺术自由表达是社会最重要的价值之一，艺术家总是推动思想边界的人。  
+- Lex Fridman  
+- Sundar Pichai  
+- 随着模型能力的提升，它们在处理复杂问题时表现更好。以前，模型能力不足，容易出错，所以我们更谨慎。但Gemini 2.5 Pro的智能和复杂性已能很好地推理这些问题。用户希望直接接触原始模型（Raw Model），我们也希望尽量提供这种访问。  
+- Lex Fridman  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg639LKicz6jDVNqdquFQ2oZ4PqTzUzREBErKxG4b7kj5865iawbuNecS8WA/640?wx_fmt=jpeg&from=appmsg)
+- Sundar Pichai  
+- 确实如此。我多年前对Search也有类似感受。过去12个月，Gemini的Token生成量从9.7万亿增长到480万亿，增长了50倍。  
+- Lex Fridman  
+- Sundar Pichai  
+- 这是我们微型厨房（Micro Kitchen）里的热门话题，我会和Demis、Jeff、Sergey等人讨论。从目前看，前景仍有很大空间。我们在预训练、后训练、测试时计算（Test-Time Compute）、工具使用（Tool Use）等方面都持续优化，使模型更像通用世界模型（General World Models）。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Lex Fridman  
+- Sundar Pichai  
+- 有个术语得提一下，可能是Karpathy先说的，AJI（Artificial Jagged Intelligence，锯齿状人工智能）。现在的AI进步很快，但偶尔会犯简单错误，比如数“strawberry”中的“r”。我们正处于AJI阶段，进步显著但不完美。  
+- 到2030年，AI会取得巨大进步，带来正面和负面的外部效应（Externalities）。我们可能会争论AGI的定义，但进步会非常显著。  
+- 2010年，Google DeepMind提出20年实现AGI的目标，很有趣。2012年，Google Brain展示神经网络识别猫的图片，那时我们认为需要几十年。我认为2030年可能还差一点，但定义不重要，因为进步会令人震撼。  
+- Lex Fridman  
+- Sundar Pichai  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63kZ4BYhrGXN1uhZRfRm8zdv3r3OiaD7fpqk9VU9QAOWticxT5KqnBNGsQ/640?wx_fmt=jpeg&from=appmsg)
+- Lex Fridman  
+- Sundar Pichai  
+- 我对AI既兴奋又谨慎，必须认真对待风险。P(Doom)也是微型厨房的讨论话题。领导大组织时，如果能统一目标，就能实现很多事。如果P(Doom)真的很高，人类会联合起来应对。我对人类解决问题的能力有信心，因此对P(Doom)持乐观态度。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63DrdLupNRHVbPKgPibgnZZHw8giaETTwnmgkafy8gV0ict9OvesCX4uBAQ/640?wx_fmt=png&from=appmsg)
+- Sundar Pichai  
+- Beam很难通过图片或描述理解，必须亲身体验。如果美国总统和中国总统能用Beam实时交流，结合实时翻译（Live Translation），可能会促进更多进展。  
+- Lex Fridman  
+- Sundar Pichai  
+- 我早年就决定让Google以AI优先（AI-First）的方式运作，致力于负责任地开发AGI，并推出对用户有用的产品。去年外界质疑时，我了解内部的进展，知道我们在构建什么。  
+- 我擅长过滤噪音（Noise），关注信号（Signal）。就像潜水，表面波涛汹涌，水下却平静。领导Google就像执教巴塞罗那或皇马，输一场比赛就会被批评。但我关注信号，倾听外部的合理建议，同时内部推动关键决策，比如整合Brain和DeepMind团队，10年前投资TPU（张量处理单元，Tensor Processing Unit）。  
+- Lex Fridman  
+- Sundar Pichai  
+- 我们很幸运拥有两支世界级团队，但整合就像把斯坦福和MIT合并，难度很大。Brain更偏向多元化、底层驱动的项目，产出了重要突破；DeepMind有明确的AGI愿景。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- ...(其余 70 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63CeaibsLfD8RDmwTFT0pBqVvMiciaP7urBJeJlBSStNv4x17pbc23Kg7Dg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63xyhqymodWQicJTbMuhUEwX9ISIalbQQhFAljJ6K6iboqRRLng3GkvOXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63HXaD5yKXuTg42yYCepXoeCiaU279ogBR0ribgfoPvcuwcF3H0RuttLUw/640?wx_fmt=png&from=appmsg)
+- *   给年轻人的建议:  
+- *   追随内心: Pichai建议，在做职业选择时，除了理性的思考，更要倾听内心的声音，去做自己真正热爱的事情，因为这样才能激发出最好的自己。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63hfrrgs1V5XJDxhric7fyD5icgLJKtQr3iahJ76pKakerl5RNgtJbaQklQ/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63AhhZhOtIYQNCN4SFLbnDJnonDYkYPJETg8qiaGdgPBDuGOoL78RHbmg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63W2Yl4q0emYn6Vic78OW1TrZIGBcMqkIR82HmAvfUoH0PUvAIZdwnY9w/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63HR0aJPj7rcKD1T1hTCVx4QMQgibwFA6y9EwFnKia0e4om3gFvkAfoqmw/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63Q8WZy9oTI3QPDvutkvL4rfMughyaOEyX2juZCaMHBsQUg3Utc50kiaw/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63tqKZSFEo69Oy6EpF4gen5AC0vH84JayWkxGsWZcZzbdrO2NROdUUoQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg631IWndgwfpXgDiaCDZtRg9wrxQTpibFsXRnjVibjPLuzQwRpDj81DASOVw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63I2AfYhys6vNLjTvpZDicdAz2gW6fhdqAjH3hsobHAzKxk697gt6wKCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63ZNWsCicCPL0biaiajmUR4I1w8qIiahrxBaCqppcYuCVn7VPKIk7urFHYSQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63Pxk1ygde8o3shYJSTlTRAVhKuj8Q92BZMyjY8ibIezbn1cPMPNZNicMQ/640?wx_fmt=png&from=appmsg)
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- 我在印度南部的Chennai长大。那是一座美丽而充满活力的城市，人来人往，充满能量，生活简单。我有许多美好的回忆，比如在街头玩板球。邻居家的孩子们会聚在一起，我们光着脚玩到天黑，路上有车经过就停下来，等车开走再继续玩，画面大概就是这样。  
+- 在接触计算机之前，时间似乎很充裕，现在回想起来是这样。现在你得刻意去寻找那种安静的独处时光。那时候，我通过报纸和书籍获取世界的信息。  
+- 我的祖父对我影响很大，他在邮局工作，语言能力很强。他的英语和笔迹堪称完美，直到今天，我都没见过比他更漂亮的字。他表达清晰，善于沟通，带我进入了书籍的世界。他喜欢政治，我们可以聊任何话题。  
+- 家里一直有很多书，各种类型，从Ayn Rand的小说到哲学书籍，再到通俗的犯罪小说。书籍是我生活的重要部分，所以我不意外自己最终加入了Google，因为Google的使命——让信息触手可及——与我内心的渴望深深共鸣。我对知识充满渴求。  
+- Lex Fridman  
+- Sundar Pichai  
+- 是的，有五年的等待期，我们才装了一台旋转式电话。但它彻底改变了我们的生活。邻居会到我们家借电话联系亲人。我得花两小时去医院拿化验结果，到了那儿他们可能说：“抱歉，还没准备好，明天再来。”回去又得两小时。后来有了电话，这变成五分钟的事。作为一个孩子，我意识到科技的力量能改变生活。  
+- 我们家没有自来水。当时正值大旱，政府用卡车送水，每户大概分八桶水。我和哥哥，有时候是我妈妈，会排队去领水，搬回家。多年后，我们终于有了自来水和热水器，可以洗热水澡。对我来说，一切都是这样一点点改善的。我深刻感受到科技如何显著改变生活，带来机会。这种感觉贯穿了我的成长。  
+- Lex Fridman  
+- Sundar Pichai  
+- 我想试试你知不知道。因为在那之前，我们只有一台电视，只有一个频道。到了高三，我们终于买了一台Panasonic的VCR，估计是从某个店铺偷偷买来的。那之后，我们可以录制世界杯足球赛，或者看一些盗版的录像带电影。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- 运气在人生中很重要，但你也需要做出明智的选择，思考自己想做什么，你的头脑会给你一些指引。但在行动时，我认为倾听内心的声音，判断自己是否真正享受这件事非常重要。如果你热爱你做的事，一切会变得更容易，你会展现最好的自己。这说起来容易，做起来难，找到热爱的事情不容易。但我认为，倾听内心比完全依赖理性更能帮你找到想做的事，这是我给出的最好建议之一。  
+- Lex Fridman  
+- Sundar Pichai  
+- 我也会生气，也会感到沮丧，工作中有和大家一样的各种情绪。但我逐渐发现，激励人的最好方式是找到有使命感、追求卓越、愿意共同奋斗的人。你通过激励他们，就能实现很多目标，通常效果很好。  
+- Lex Fridman  
+- Sundar Pichai  
+- 大多数时候不是。人们会对你的情绪做出反应，但你真正想要的是他们做正确的事。我是足球（不是美式橄榄球）迷，足球里常说“人员管理”。优秀的教练懂得如何激励团队。在工作中也有类似之处，如何让共事的人发挥最佳水平？  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- 少即是多。  
+- Sundar Pichai  
+- 这个问题有点政治化，但我会诚实回答。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- 这是个好问题。多年以前，大概是2017或2018年，我说过AI是人类将开发的最深远的技术，比火或电更深刻。我依然这么认为。  
+- 你提到这个问题时，我在想是否存在“近期偏见”（Recency Bias）。就像在体育中，人们容易认为当前看到的运动员是最好的。我确实认为，从第一性原理出发，AI的影响会超过之前的任何技术。我没经历过那些时代，比如两年前我做手术时，想到过去没有麻醉药（Anesthesia）的日子，那一刻我觉得麻醉药可能是人类最伟大的发明。  
+- Lex Fridman  
+- Sundar Pichai  
+- 就像AlphaGo的第37步那样。当AI能进行新颖的、自我导向的研究时，情况会完全不同。当然，长期来看，我们希望人类始终参与其中（Humans in the Loop）。这些都是复杂的问题。但我认为，技术的本质，比如看到AlphaGo从零开始，在一天内变得更强，这种震撼是真实的。  
+- Lex Fridman  
+- Sundar Pichai  
+- 很多我们今天还无法完全预知，但现在已经能看到一些端倪。比如，编码（Coding）的进步让人能轻松将头脑中的想法转化为现实存在的东西。这是AI技术包的一部分。它将赋予几乎全人类表达自己的能力。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- 不完全是这样。但我认为，在一个AI主导内容的世界里，人们依然会重视人类的独特本质。就像在国际象棋中，我们不会去看Stockfish或AlphaGo对弈，因为那很无聊，但Magnus Carlsen和Gukesh的比赛会让人着迷。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Darren是位有远见的导演，我们很早就与他合作开发Veo，因为他能看到未来，激励创作者用这些工具表达自己。艺术自由表达是社会最重要的价值之一，艺术家总是推动思想边界的人。  
+- Lex Fridman  
+- Sundar Pichai  
+- 随着模型能力的提升，它们在处理复杂问题时表现更好。以前，模型能力不足，容易出错，所以我们更谨慎。但Gemini 2.5 Pro的智能和复杂性已能很好地推理这些问题。用户希望直接接触原始模型（Raw Model），我们也希望尽量提供这种访问。  
+- Lex Fridman  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg639LKicz6jDVNqdquFQ2oZ4PqTzUzREBErKxG4b7kj5865iawbuNecS8WA/640?wx_fmt=jpeg&from=appmsg)
+- Sundar Pichai  
+- 确实如此。我多年前对Search也有类似感受。过去12个月，Gemini的Token生成量从9.7万亿增长到480万亿，增长了50倍。  
+- Lex Fridman  
+- Sundar Pichai  
+- 这是我们微型厨房（Micro Kitchen）里的热门话题，我会和Demis、Jeff、Sergey等人讨论。从目前看，前景仍有很大空间。我们在预训练、后训练、测试时计算（Test-Time Compute）、工具使用（Tool Use）等方面都持续优化，使模型更像通用世界模型（General World Models）。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Lex Fridman  
+- Sundar Pichai  
+- 有个术语得提一下，可能是Karpathy先说的，AJI（Artificial Jagged Intelligence，锯齿状人工智能）。现在的AI进步很快，但偶尔会犯简单错误，比如数“strawberry”中的“r”。我们正处于AJI阶段，进步显著但不完美。  
+- 到2030年，AI会取得巨大进步，带来正面和负面的外部效应（Externalities）。我们可能会争论AGI的定义，但进步会非常显著。  
+- 2010年，Google DeepMind提出20年实现AGI的目标，很有趣。2012年，Google Brain展示神经网络识别猫的图片，那时我们认为需要几十年。我认为2030年可能还差一点，但定义不重要，因为进步会令人震撼。  
+- Lex Fridman  
+- Sundar Pichai  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63kZ4BYhrGXN1uhZRfRm8zdv3r3OiaD7fpqk9VU9QAOWticxT5KqnBNGsQ/640?wx_fmt=jpeg&from=appmsg)
+- Lex Fridman  
+- Sundar Pichai  
+- 我对AI既兴奋又谨慎，必须认真对待风险。P(Doom)也是微型厨房的讨论话题。领导大组织时，如果能统一目标，就能实现很多事。如果P(Doom)真的很高，人类会联合起来应对。我对人类解决问题的能力有信心，因此对P(Doom)持乐观态度。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8XAHTiaWm9TGBnFATkhlg63DrdLupNRHVbPKgPibgnZZHw8giaETTwnmgkafy8gV0ict9OvesCX4uBAQ/640?wx_fmt=png&from=appmsg)
+- Sundar Pichai  
+- Beam很难通过图片或描述理解，必须亲身体验。如果美国总统和中国总统能用Beam实时交流，结合实时翻译（Live Translation），可能会促进更多进展。  
+- Lex Fridman  
+- Sundar Pichai  
+- 我早年就决定让Google以AI优先（AI-First）的方式运作，致力于负责任地开发AGI，并推出对用户有用的产品。去年外界质疑时，我了解内部的进展，知道我们在构建什么。  
+- 我擅长过滤噪音（Noise），关注信号（Signal）。就像潜水，表面波涛汹涌，水下却平静。领导Google就像执教巴塞罗那或皇马，输一场比赛就会被批评。但我关注信号，倾听外部的合理建议，同时内部推动关键决策，比如整合Brain和DeepMind团队，10年前投资TPU（张量处理单元，Tensor Processing Unit）。  
+- Lex Fridman  
+- Sundar Pichai  
+- 我们很幸运拥有两支世界级团队，但整合就像把斯坦福和MIT合并，难度很大。Brain更偏向多元化、底层驱动的项目，产出了重要突破；DeepMind有明确的AGI愿景。  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- Lex Fridman  
+- Sundar Pichai  
+- ...(其余 70 行省略)

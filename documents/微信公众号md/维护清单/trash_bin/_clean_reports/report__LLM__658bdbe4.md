@@ -1,0 +1,121 @@
+# 删除报告：LLM_推理模型的现状.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/LLM_推理模型的现状.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__LLM__658bdbe4.md
+
+## 统计
+- 原始行数: 452
+- 正则后行数: 417
+- 最终行数: 417
+- 正则删除行数(估算): 51
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 51
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90ATWbMtJAgvq7Mk6LVQ09ofxDDHXs8IdlcjFuCBuKXgpibWI6TWHWmNw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 在过去几周中，研究人员分享了大量改进推理的新策略，包括扩展推理时间计算、强化学习、监督微调和提炼。许多方法将这些技术结合起来以获得更大的效果。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90hicwe7XBVGEsCwEGelJ5BHpVJBbA6sadWF6xOibEDmIFAxkoF9ZAkBIg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90uibMFib5v81X9q4vLxBh6FNJbyyU0YY5PQeGg1v1syJZ3ElCJRib0uRhA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90Suy1gItxIRl7Gyia90nepD2YZRdLAvKugmYLWxVMYZvjZrHv6PaAPVw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90ezqic0sscTqMk12pgLonrr3UNBVRh0DgAaugcsJdmicjyHuZcicdo1kvw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90fo6UoibccwWM34iaeNYxMULu1q6gicFMpMrfzO1rWODM0L5UN6gRySzMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90jmaJAwP2ibHov5HAzdmPYBs0d03CbicRyTkLNYJbhQKY45LMFp2UfHRA/640?wx_fmt=jpeg&from=appmsg)
+- 此类别包括在推理时提高模型推理能力而无需训练或修改底层模型权重的方法。其核心思想是以增加计算资源换取提高性能，这有助于通过思路链推理和各种采样程序等技术使固定模型变得更强大。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90JvWZ2vZKpOpC4Hh4Cx2z5ialHWXicicZUKTibYbu9aLb7ru5w9moU1HdNw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90EFO7dYEz2eoTVkFX27zIZsbDKSwzBM7Xib8CcweeeCiavcZ6icuO3PXDA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90XdZmWKLFlKO4gYHm6eo2f0Rr53jdfVtkaiafNjzM0IZRhYSWhTDlSMQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90EjwH40EicGFOs6RJcxL2iaweJ6oyr9hdWEWibcH3KCnPePQbBjic46Iibbw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90YLxWblzRhiaib945ygCFciaHvYh9kPoaXOsesEKZKECFTC6P5MI5PfsOA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90hoMdt5fdLfFB7BdaH5pctNOuYlPxDVsgYak23pNWnDSmBHVtwfllWQ/640?wx_fmt=jpeg&from=appmsg)
+- 为了解决这个“思考不足”的问题，他们引入了一种称为思维转换惩罚（TIP）的方法，该方法修改了思维转换标记的逻辑，以阻止过早的推理路径转换。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90PSTsd3TtdD99PvD7fo4Bgvy9PuPcI7GOXJNb0XBakMH1Yicy6qO9eFQ/640?wx_fmt=jpeg&from=appmsg)
+- 在许多情况下，增加推理时间计算可以提高推理 LLM 的对抗鲁棒性，从而降低成功攻击的概率。与对抗训练不同，这种方法不需要任何特殊训练，也不需要事先了解特定的攻击类型。 
+- 然而，也存在一些重要的例外。例如，在涉及策略模糊性或漏洞利用的设置中，改进的效果有限。此外，推理改进带来的鲁棒性提升可能会被“Think Less”和“Nerd Sniping”等新攻击策略所削弱。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90hyFdk9y32BLS6rIvbv4ric32RKsMejVFhqLlzCPP7S4ztFNAGpqCxRA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90ibY7IXz9mUib4YukIp5kjJNWicUOzX0I4cNTS2TXUvoJ5icj9JdRKeHpuQ/640?wx_fmt=jpeg&from=appmsg)
+- 本文提出了一种自回溯机制，允许 LLM 通过学习在训练和推理期间何时何地回溯来改进其推理能力。虽然训练涉及使用 <backtrack> 标记教模型识别和纠正次优推理路径，但关键贡献是基于推理时间树的搜索，它使用这种学习到的回溯能力来探索替代解决方案。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90u4TjLOI4aYHqKck4g1wqeLHsqCvPehqhSVvO41ecEOOxJCI4Rc4OfQ/640?wx_fmt=jpeg&from=appmsg)
+- 我在这里添加了这篇论文，因为它主要关注提出的回溯推理时间缩放方法，该方法通过动态调整搜索深度和广度而不是从根本上改变训练范式来改进推理（尽管需要使用 <backtrack> 标记进行训练）。 
+- 研究人员并没有通过生成更多 token 来改进推理，而是提出了一个模型，通过在潜在空间中迭代循环深度块来扩展推理时间计算。该块的功能类似于 RNN 中的隐藏状态，它允许模型改进其推理，而无需更长的 token 输出。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90I1pA5vhLyCDibo9ejhfcay6MtBCRdUQC6oMsujRK8gVvfh9sjSyy8EA/640?wx_fmt=jpeg&from=appmsg)
+- 许多推理时间扩展技术依赖于采样，这需要过程奖励模型 (PRM) 来选择最佳解决方案。本文系统地分析了推理时间计算扩展如何与 PRM 和问题难度相互作用。 
+- 研究人员开发了一种计算优化扩展策略，该策略可适应 PRM、策略模型和任务复杂性的选择。他们的结果表明，通过正确的推理时间扩展方法，1B 参数模型可以胜过缺乏推理时间扩展的 405B Llama 3 模型。 
+- 同样，他们展示了具有推理时间缩放的 7B 模型如何超越 DeepSeek-R1，同时保持更高的推理效率。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90ia9kcGwDO4ubibHBQdHH4QJic4yNPc9dU2Pzu4aSVJMScaNGRvZDia1rnQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90XS8bS5I0DNjCBjXibsTNxv4Wvy3tEsI1f2IA8XVa5Q2nT9JHYbdiab6A/640?wx_fmt=jpeg&from=appmsg)
+- 作者对多种技术进行了评估，例如思路链、思路树和推理规划，涵盖了算术、逻辑、常识、算法推理和规划等十一项任务。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90peL4JJOiah15fv2qcbrtgYickgcGZOCtgVQFWeaJyWzkrnhiawPa98FRg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90g7hB5Cicjen5nbyG17tsnC7H8jheqWPrl5Bw3eJ1g1IZcm1iaBPKOicZA/640?wx_fmt=jpeg&from=appmsg)
+- S\* 是一种专为代码生成设计的测试时计算扩展方法，可改善并行扩展（生成多个解决方案）和顺序扩展（迭代调试）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90fVRqSLLGCXiczhLZMbPfXyRbZ4ib2tG9DAQcIcBBhlXNhBiangQfHLgZA/640?wx_fmt=jpeg&from=appmsg)
+- 研究人员观察到，虽然推理 LLM 通常会生成详细的逐步解释，但人类通常依赖仅捕捉基本信息的简洁草稿。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE905Wx7uBJDpibiaZSncOZtO5LHdj3Im24C8aT3aZJzd5djMZrt55TVZxcQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJGsmVjadNFPCoAotWsTE90MVB6yJgkyQrg2RicbjQvY74aoWWWg0XCpicSfG10K0IxQODJM6M4h8xg/640?wx_fmt=png&from=appmsg)
+- 推理时间计算扩展已成为今年最热门的研究课题之一，它可以在不需要修改模型权重的情况下提高大型语言模型的推理能力。 
+- 我上面总结的许多技术包括从简单的基于标记的干预（如“等待”标记）到复杂的基于搜索和优化的策略（如测试时间偏好优化和关联思维链）。 
+- 从总体层面来看，一个反复出现的主题是，与标准方法相比，增加推理计算能力甚至可以让相对较小的模型实现显着的改进（在推理基准上）。 
+- 这表明推理策略可以帮助缩小较小、更具成本效益的模型与较大模型之间的性能差距。 
+- 举例来说，使用重度推理时间缩放的 o1 模型实际上仍然比可能不使用推理时间缩放的更大的 GPT-4.5 模型稍微便宜一些。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90gTYGE3rQJ59C6Ctp45vLN8G95FaicK8FQpHiaIgnA6Bn3MS5emmicBNDw/640?wx_fmt=jpeg&from=appmsg)
+- 展望未来，我认为今年我们将看到更多围绕“通过推理时间计算扩展进行推理”研究的两个主要分支的论文： 
+- 行业方面一个有趣的趋势就是我所说的“按需思考”。在 DeepSeek R1 发布之后，感觉各家公司都在争相为其产品添加推理功能。 
+- 一个有趣的发展是，大多数 LLM 提供商开始为用户添加启用或禁用思考的选项。一个有趣的发展是，大多数 LLM 提供商现在允许用户启用或禁用这些“思考”功能。该机制并未公开分享，但它可能是具有回拨推理时间计算扩展的相同模型。 
+- 总体而言，无论是通过推理时间还是训练时间计算扩展来增加推理能力的趋势都是 2025 年 LLM 向前迈出的重要一步。 
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90ATWbMtJAgvq7Mk6LVQ09ofxDDHXs8IdlcjFuCBuKXgpibWI6TWHWmNw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 在过去几周中，研究人员分享了大量改进推理的新策略，包括扩展推理时间计算、强化学习、监督微调和提炼。许多方法将这些技术结合起来以获得更大的效果。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90hicwe7XBVGEsCwEGelJ5BHpVJBbA6sadWF6xOibEDmIFAxkoF9ZAkBIg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90uibMFib5v81X9q4vLxBh6FNJbyyU0YY5PQeGg1v1syJZ3ElCJRib0uRhA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90Suy1gItxIRl7Gyia90nepD2YZRdLAvKugmYLWxVMYZvjZrHv6PaAPVw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90ezqic0sscTqMk12pgLonrr3UNBVRh0DgAaugcsJdmicjyHuZcicdo1kvw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90fo6UoibccwWM34iaeNYxMULu1q6gicFMpMrfzO1rWODM0L5UN6gRySzMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90jmaJAwP2ibHov5HAzdmPYBs0d03CbicRyTkLNYJbhQKY45LMFp2UfHRA/640?wx_fmt=jpeg&from=appmsg)
+- 此类别包括在推理时提高模型推理能力而无需训练或修改底层模型权重的方法。其核心思想是以增加计算资源换取提高性能，这有助于通过思路链推理和各种采样程序等技术使固定模型变得更强大。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90JvWZ2vZKpOpC4Hh4Cx2z5ialHWXicicZUKTibYbu9aLb7ru5w9moU1HdNw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90EFO7dYEz2eoTVkFX27zIZsbDKSwzBM7Xib8CcweeeCiavcZ6icuO3PXDA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90XdZmWKLFlKO4gYHm6eo2f0Rr53jdfVtkaiafNjzM0IZRhYSWhTDlSMQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90EjwH40EicGFOs6RJcxL2iaweJ6oyr9hdWEWibcH3KCnPePQbBjic46Iibbw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90YLxWblzRhiaib945ygCFciaHvYh9kPoaXOsesEKZKECFTC6P5MI5PfsOA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90hoMdt5fdLfFB7BdaH5pctNOuYlPxDVsgYak23pNWnDSmBHVtwfllWQ/640?wx_fmt=jpeg&from=appmsg)
+- 为了解决这个“思考不足”的问题，他们引入了一种称为思维转换惩罚（TIP）的方法，该方法修改了思维转换标记的逻辑，以阻止过早的推理路径转换。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90PSTsd3TtdD99PvD7fo4Bgvy9PuPcI7GOXJNb0XBakMH1Yicy6qO9eFQ/640?wx_fmt=jpeg&from=appmsg)
+- 在许多情况下，增加推理时间计算可以提高推理 LLM 的对抗鲁棒性，从而降低成功攻击的概率。与对抗训练不同，这种方法不需要任何特殊训练，也不需要事先了解特定的攻击类型。 
+- 然而，也存在一些重要的例外。例如，在涉及策略模糊性或漏洞利用的设置中，改进的效果有限。此外，推理改进带来的鲁棒性提升可能会被“Think Less”和“Nerd Sniping”等新攻击策略所削弱。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90hyFdk9y32BLS6rIvbv4ric32RKsMejVFhqLlzCPP7S4ztFNAGpqCxRA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90ibY7IXz9mUib4YukIp5kjJNWicUOzX0I4cNTS2TXUvoJ5icj9JdRKeHpuQ/640?wx_fmt=jpeg&from=appmsg)
+- 本文提出了一种自回溯机制，允许 LLM 通过学习在训练和推理期间何时何地回溯来改进其推理能力。虽然训练涉及使用 <backtrack> 标记教模型识别和纠正次优推理路径，但关键贡献是基于推理时间树的搜索，它使用这种学习到的回溯能力来探索替代解决方案。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90u4TjLOI4aYHqKck4g1wqeLHsqCvPehqhSVvO41ecEOOxJCI4Rc4OfQ/640?wx_fmt=jpeg&from=appmsg)
+- 我在这里添加了这篇论文，因为它主要关注提出的回溯推理时间缩放方法，该方法通过动态调整搜索深度和广度而不是从根本上改变训练范式来改进推理（尽管需要使用 <backtrack> 标记进行训练）。 
+- 研究人员并没有通过生成更多 token 来改进推理，而是提出了一个模型，通过在潜在空间中迭代循环深度块来扩展推理时间计算。该块的功能类似于 RNN 中的隐藏状态，它允许模型改进其推理，而无需更长的 token 输出。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90I1pA5vhLyCDibo9ejhfcay6MtBCRdUQC6oMsujRK8gVvfh9sjSyy8EA/640?wx_fmt=jpeg&from=appmsg)
+- 许多推理时间扩展技术依赖于采样，这需要过程奖励模型 (PRM) 来选择最佳解决方案。本文系统地分析了推理时间计算扩展如何与 PRM 和问题难度相互作用。 
+- 研究人员开发了一种计算优化扩展策略，该策略可适应 PRM、策略模型和任务复杂性的选择。他们的结果表明，通过正确的推理时间扩展方法，1B 参数模型可以胜过缺乏推理时间扩展的 405B Llama 3 模型。 
+- 同样，他们展示了具有推理时间缩放的 7B 模型如何超越 DeepSeek-R1，同时保持更高的推理效率。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90ia9kcGwDO4ubibHBQdHH4QJic4yNPc9dU2Pzu4aSVJMScaNGRvZDia1rnQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90XS8bS5I0DNjCBjXibsTNxv4Wvy3tEsI1f2IA8XVa5Q2nT9JHYbdiab6A/640?wx_fmt=jpeg&from=appmsg)
+- 作者对多种技术进行了评估，例如思路链、思路树和推理规划，涵盖了算术、逻辑、常识、算法推理和规划等十一项任务。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90peL4JJOiah15fv2qcbrtgYickgcGZOCtgVQFWeaJyWzkrnhiawPa98FRg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90g7hB5Cicjen5nbyG17tsnC7H8jheqWPrl5Bw3eJ1g1IZcm1iaBPKOicZA/640?wx_fmt=jpeg&from=appmsg)
+- S\* 是一种专为代码生成设计的测试时计算扩展方法，可改善并行扩展（生成多个解决方案）和顺序扩展（迭代调试）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90fVRqSLLGCXiczhLZMbPfXyRbZ4ib2tG9DAQcIcBBhlXNhBiangQfHLgZA/640?wx_fmt=jpeg&from=appmsg)
+- 研究人员观察到，虽然推理 LLM 通常会生成详细的逐步解释，但人类通常依赖仅捕捉基本信息的简洁草稿。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE905Wx7uBJDpibiaZSncOZtO5LHdj3Im24C8aT3aZJzd5djMZrt55TVZxcQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJGsmVjadNFPCoAotWsTE90MVB6yJgkyQrg2RicbjQvY74aoWWWg0XCpicSfG10K0IxQODJM6M4h8xg/640?wx_fmt=png&from=appmsg)
+- 推理时间计算扩展已成为今年最热门的研究课题之一，它可以在不需要修改模型权重的情况下提高大型语言模型的推理能力。 
+- 我上面总结的许多技术包括从简单的基于标记的干预（如“等待”标记）到复杂的基于搜索和优化的策略（如测试时间偏好优化和关联思维链）。 
+- 从总体层面来看，一个反复出现的主题是，与标准方法相比，增加推理计算能力甚至可以让相对较小的模型实现显着的改进（在推理基准上）。 
+- 这表明推理策略可以帮助缩小较小、更具成本效益的模型与较大模型之间的性能差距。 
+- 举例来说，使用重度推理时间缩放的 o1 模型实际上仍然比可能不使用推理时间缩放的更大的 GPT-4.5 模型稍微便宜一些。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJGsmVjadNFPCoAotWsTE90gTYGE3rQJ59C6Ctp45vLN8G95FaicK8FQpHiaIgnA6Bn3MS5emmicBNDw/640?wx_fmt=jpeg&from=appmsg)
+- 展望未来，我认为今年我们将看到更多围绕“通过推理时间计算扩展进行推理”研究的两个主要分支的论文： 
+- 行业方面一个有趣的趋势就是我所说的“按需思考”。在 DeepSeek R1 发布之后，感觉各家公司都在争相为其产品添加推理功能。 
+- 一个有趣的发展是，大多数 LLM 提供商开始为用户添加启用或禁用思考的选项。一个有趣的发展是，大多数 LLM 提供商现在允许用户启用或禁用这些“思考”功能。该机制并未公开分享，但它可能是具有回拨推理时间计算扩展的相同模型。 
+- 总体而言，无论是通过推理时间还是训练时间计算扩展来增加推理能力的趋势都是 2025 年 LLM 向前迈出的重要一步。 

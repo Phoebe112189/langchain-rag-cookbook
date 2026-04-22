@@ -1,0 +1,68 @@
+[
+  {
+    "id": 2,
+    "question": "TMTB Wrap 里盘前涨幅最大的5只股票是什么？跌幅最大的呢？",
+    "question_en": "What are the top 5 pre-market winners and losers in the TMTB Wrap?",
+    "semantic_intent": "doc_parse",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "TMT Pre-market Movers/Shakers: Winners: U +13.3%, NTES +1.9%, TER +1.4%, AMC +1.2%, LITE +1.0%. Losers: CRWD -6.5%, PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_fallback_hard_template"
+    ],
+    "ground_truth": "盘前涨幅前5：U +13.3%、NTES +1.9%、TER +1.4%、AMC +1.2%、LITE +1.0%。跌幅前5：CRWD -6.5%、PANW -5.0%、ZS -4.1%、OKTA -4.0%、NET -3.6%。",
+    "ground_truth_en": "Top five pre-market gainers were U +13.3%, NTES +1.9%, TER +1.4%, AMC +1.2%, and LITE +1.0%. Top five pre-market losers were CRWD -6.5%, PANW -5.0%, ZS -4.1%, OKTA -4.0%, and NET -3.6%.",
+    "ground_truth_mode": "answer_file"
+  },
+  {
+    "id": 13,
+    "question": "3月底和1月初的Flow Show对比，各大资产类别的YTD表现发生了什么逆转？原油和美股的排名变化最突出吗？",
+    "question_en": "Comparing Flow Show YTD performance between late March and early January, which asset classes saw the biggest rank reversals? Were oil and US equities the most dramatic?",
+    "semantic_intent": "compare",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show - Long Boom short Bubble 260108 + The Lame Buck 260327",
+    "context": "January 8 YTD: Bitcoin +4.1%, Gold +2.9%, US stocks +1.5%, Oil -1.7%. March 27 YTD: Oil +63.4%, Commodities +44.7%, Gold +1.0%, US stocks -5.4%, Bitcoin -21.6%. Biggest reversal: Oil from worst (-1.7%) to best (+63.4%); US stocks from positive (+1.5%) to deep negative (-5.4%); Bitcoin from best (+4.1%) to worst (-21.6%).",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_compare_prompt"
+    ],
+    "ground_truth": "最大逆转：原油从1月初 YTD 最差（-1.7%）跃升至3月底 YTD 最佳（+63.4%）；美股从正收益（+1.5%）转为深度负收益（-5.4%）；比特币从1月最佳（+4.1%）降至3月最差（-21.6%）。黄金两期都为正但从 +2.9% 降至 +1.0%。大宗商品 YTD +44.7% 成为仅次于原油的强势品种。",
+    "ground_truth_en": "The biggest reversal was oil, which moved from the worst year-to-date performer in early January at -1.7% to the best by late March at +63.4%. US equities went from a positive +1.5% to a deep -5.4%. Bitcoin fell from the best performer in January at +4.1% to the worst in March at -21.6%. Gold stayed positive in both periods but slowed from +2.9% to +1.0%. Commodities overall were up 44.7% year to date, making them the second-strongest group after oil.",
+    "ground_truth_mode": "answer_file"
+  },
+  {
+    "id": 15,
+    "question": "CRWD盘前为什么大跌？交易台和TMTB Wrap分别提供了什么信息？",
+    "question_en": "Why did CRWD drop heavily pre-market? What context did the trading desk and TMTB Wrap each provide?",
+    "semantic_intent": "compound",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 260327 + TMT 交易台 260325",
+    "context": "TMTB Morning Wrap: CRWD -6.5% pre-market (largest loser among TMT). TMT Trading Desk (March 25): RSA Security Software Conference upcoming with CRWD keynote. Software pockets weak: MDB, INTU, NOW, WDAY. Security sector broadly under pressure alongside PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+    "ticker": "CRWD",
+    "tests_phase_a": [
+      "A-1_fallback_hard_template",
+      "A-2_scope_boost"
+    ],
+    "ground_truth": "CRWD 盘前跌 -6.5%，是 TMT 板块最大跌幅。背景是安全软件板块整体承压（PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%）。交易台前两天提到 RSA 安全软件大会即将举行且 CRWD 有主题演讲，但软件板块多个子领域（MDB, INTU, NOW, WDAY）普遍疲软。",
+    "ground_truth_en": "CRWD was down 6.5% pre-market, the largest decline in TMT. The backdrop was broad pressure across security software, with PANW down 5.0%, ZS down 4.1%, OKTA down 4.0%, and NET down 3.6%. The desk had noted two days earlier that the RSA security conference was approaching and that CRWD had a keynote, but multiple software subsectors, including MDB, INTU, NOW, and WDAY, were broadly weak.",
+    "ground_truth_mode": "answer_file"
+  },
+  {
+    "id": 16,
+    "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+    "question_en": "What's been happening in the market lately? How's trading desk sentiment?",
+    "semantic_intent": "vague",
+    "doc_type": "mixed",
+    "source_doc": "multiple sources",
+    "context": "NDX +70 bps (March 25), then futures down 55 bps (March 27). Market volumes -10% below YTD average. Dispersion elevated in Semis + Hardware. BofA Bull & Bear dropped from 8.4 to 7.4. Cash outflows $35bn, US equities outflow $23.6bn. 67% of S&P 500 stocks down >10% since late October. Trump Iran deadline pushed. Oil up sharply. Security software sector under broad pressure.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_fallback_hard_template",
+      "A-2_no_scope_penalty"
+    ],
+    "ground_truth": "近期市场主要动态：NDX 先涨70bps（3/25）后期货跌55bps（3/27），成交量低于均值10%。BofA 牛熊指标从8.4降至7.4，资金大规模流出美股（$23.6bn）和黄金（$6.3bn），转入短久期债券。标普500中67%个股跌超10%。地缘方面，特朗普伊朗截止日期延期，油价飙升。安全软件板块承压。整体情绪转向谨慎防守。",
+    "ground_truth_en": "Recent market developments included the NDX rising 70 bps on March 25 and futures then falling 55 bps on March 27, with volume running 10% below average. The BofA Bull & Bear indicator fell from 8.4 to 7.4, while large outflows hit US equities at $23.6bn and gold at $6.3bn, with inflows going into short-duration bonds. Sixty-seven percent of S&P 500 stocks were down more than 10%. Geopolitically, Trump's Iran deadline was extended and oil surged. Security software remained under pressure, and overall sentiment turned more cautious and defensive.",
+    "ground_truth_mode": "answer_file"
+  }
+]

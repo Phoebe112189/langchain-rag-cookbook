@@ -1,0 +1,1649 @@
+{
+  "status": "ok",
+  "doc_id": "90e9a3bfd7de",
+  "content_hash": "90e9a3bfd7dedc7036b59f5e8dc1b52bd553ef3964595e6de096784bc05a7220",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bernstein-上调闪迪 580",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bernstein-上调闪迪 580/Bernstein-上调闪迪 580.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bernstein-上调闪迪 580/Bernstein-上调闪迪 580+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bernstein-上调闪迪 580/Bernstein-上调闪迪 580+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bernstein-上调闪迪 580/8b4b0fd9-84ff-4b28-b49f-5d8984d0f71e_model.json"
+  },
+  "source": "BERNSTEIN",
+  "source_full_name": "Bernstein",
+  "source_account": "BERNSTEIN",
+  "title": "U.S. IT Hardware: US IT Hardware 2026 Outlook: Winners and losers in the AI driven data explosion - Top picks SNDK (TP",
+  "subtitle": "\\$ 580",
+  "analyst_names": [],
+  "analyst_emails": [
+    "mark.newman@berneinsg.com",
+    "april.li@berneinstsg.com",
+    "phoebe.sun@bernsteinsg.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "13 Jan 2026",
+  "publish_date_iso": "2026-01-13T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1768262400,
+  "ingest_time": 1772363621,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 33,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 207,
+      "image": 26,
+      "header": 68,
+      "footer": 67,
+      "table": 14,
+      "page_number": 32,
+      "page_footnote": 2,
+      "list": 14
+    },
+    "table_count": 14,
+    "image_count": 26,
+    "text_count": 207,
+    "list_count": 14
+  },
+  "tickers": [
+    "AAPL",
+    "AMP",
+    "AVGO",
+    "DELL",
+    "FIX",
+    "HPE",
+    "HPQ",
+    "IBM",
+    "MAR",
+    "NVDA",
+    "PAYC",
+    "POOL",
+    "SMCI",
+    "STX",
+    "WDC"
+  ],
+  "primary_ticker": "STX",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "capacity",
+    "shortage",
+    "performance",
+    "latency",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_ae29b8b2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "STX",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "# US IT Hardware 2026 Outlook: Winners and losers in the AI driven data explosion - Top picks SNDK (TP  $\\$ 580$ ) and STX (TP  $\\$ 370$ )",
+      "evidence_span": {
+        "start": 20,
+        "end": 159
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "sndk",
+        "stx"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "losers in the AI driven data explosion",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_2b064ae5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The Intelligence Revolution driving the data explosion, which still has room to run with no signs of slowing in 2026. We still see the long-term value creation opportunity from AI as immense and with models still improving, we see no reason for model developers to slow down. As long as models keep improving the long-te",
+      "evidence_span": {
+        "start": 253,
+        "end": 573
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1185,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "The Intelligence Revolution driving the data explosion, which still has room to run with no signs of slowing in 2026. We still see the long-term value creation opportunity from AI as immense",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_ac91fe89",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "STX",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "rm value creation (or productivity benefits) will continue to grow and the need for training to continue.",
+      "evidence_span": {
+        "start": 573,
+        "end": 679
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "the need for training to continue.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_007_df0b14ca",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NVDA",
+      "object": "pe",
+      "value": "5x",
+      "numeric_value": 5.0,
+      "unit": "x",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "l drive this data explosion thus creating insatiable (and price insensitive) demand for storage and memory driving unprecedented price hikes. Nvidia's recent announcement of Vera Ruben's KV Cache needs adds further fuel to the fire for NAND demand. Our analysis shows that this can potentially 5x NAND TB per GPU.",
+      "evidence_span": {
+        "start": 1000,
+        "end": 1314
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_8c3f1447",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "STX",
+      "object": "pe",
+      "value": "$19",
+      "numeric_value": 19.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "OEMs the losers in this memory/storage price environment. We recently analyzed the impact of rising memory prices on OEMs and concluded that HPQ and SMCI have the most potential downside of  $19\\%$  to EPS, with Dell and HPE impact at  $6\\%$  and  $4\\%$  respectively. Apple should be the mostly immune in the short term",
+      "evidence_span": {
+        "start": 1315,
+        "end": 1635
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "apple",
+        "dell",
+        "hpe",
+        "hpq",
+        "smci"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "OEMs the losers in this memory/storage price environment. We recently analyzed the impact of rising memory prices on OEMs",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_da4a08d8",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "STX",
+      "object": "supply_chain",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "given their long term agreements with memory suppliers but will likely need to raise prices of future models which could impact unit growth later this year.",
+      "evidence_span": {
+        "start": 1635,
+        "end": 1793
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "will likely need to raise prices of future models which could impact unit growth later this year.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7394,
+        "calibrated": 0.7299,
+        "final": 0.7299
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_9bb887c8",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AAPL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Apple's year to shine in AI?",
+      "evidence_span": {
+        "start": 1794,
+        "end": 1822
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "apple"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Apple's year to shine in AI",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.205
+        }
+      },
+      "industry_context": {
+        "ticker": "AAPL",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_e0eb7000",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "STX",
+      "object": "rating_recommendation",
+      "value": "26.4",
+      "numeric_value": 26.4,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Following Apple recent confirmation that they are working with Google on AI models, there is growing anticipation of the upcoming iOS26.4 (expected by April 2026) with significant upgrades to Apple Intelligence and Siri. While we see Apple as a good defensive play, that significantly outperforms when AI bubble concern",
+      "evidence_span": {
+        "start": 1822,
+        "end": 2142
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "apple"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "Siri. While we see Apple as a good defensive play, that significantly outperforms when AI bubble concern",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8038,
+        "calibrated": 0.7917,
+        "final": 0.7917
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_81f0630d",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AAPL",
+      "object": "forecast",
+      "value": "$30",
+      "numeric_value": 30.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "s come to the fore, we also see significant upside to Apple if they get AI right. We estimate  $30\\%$  upside to AAPL FY28 EPS estimates from AI services revenue ( $17.4\\%$  upside) and accelerated replacement cycle to 3 years ( $12.4\\%$  upside) driven by AI.",
+      "evidence_span": {
+        "start": 2142,
+        "end": 2403
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "aapl",
+        "apple"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "accelerated replacement cycle to 3 years ( $12.4\\%$  upside) driven by AI.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8683,
+        "final": 0.8683
+      },
+      "industry_context": {
+        "ticker": "AAPL",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_bbee0939",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "IBM",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "widespread quantum supremacy. We think 2026 will bring increasing excitement about Quantum, which will drive volatility for the pure plays and potential upside for IBM (Market-perform).",
+      "evidence_span": {
+        "start": 2724,
+        "end": 2910
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ibm"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "IBM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_26cfc3f7",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "IBM",
+      "object": "forecast",
+      "value": "$23",
+      "numeric_value": 23.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "We estimate potentially  $23\\%$  upside for IBM from Quantum though much of this may already be in the stock.",
+      "evidence_span": {
+        "start": 2911,
+        "end": 3021
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ibm"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "IBM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_e35d2edf",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "STX",
+      "object": "rating_recommendation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Top picks for 2026: SNDK and STX (both Outperform). For SanDisk we raise estimates on the back of unprecedented NAND shortages and price increases and increase TP to $580 based on 11x our FY27 EPS of $52.66 (129% above consensus). We think SNDK continues to have the most upside in the short-term. STX is a less volatile",
+      "evidence_span": {
+        "start": 3022,
+        "end": 3342
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "sndk",
+        "sandisk",
+        "stx"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "STX (both Outperform). For SanDisk we raise estimates on the back of unprecedented NAND shortages",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8038,
+        "calibrated": 0.7917,
+        "final": 0.7917
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_cc02a8c4",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TECH",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "beneficiary of the data explosion also benefitting from its strong tech leadership in HAMR.",
+      "evidence_span": {
+        "start": 3342,
+        "end": 3435
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "TECH",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_d9af7ed5",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "STX",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BERNSTEIN TICKER TABLE",
+      "evidence_span": {
+        "start": 3436,
+        "end": 3461
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_017f6010",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "STX",
+      "object": "valuation",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"2\" colspan=\"2\"></td><td colspan=\"3\">13 Jan 2026</td><td>TTM</td><td colspan=\"4\">Adjusted EPS</td><td colspan=\"3\">Adjusted P/E (x)</td></tr><tr><td colspan=\"2\">Closing</td><td>Price</td><td>Rel.</td><td rowspan=\"2\">Cur</td><td rowspan=\"2\">2025A</td><td rowspan=\"2\">2026E</td><td rowspan=\"2\">2027E<",
+      "evidence_span": {
+        "start": 3462,
+        "end": 3782
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_3499b610",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "STX",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td rowspan=\"2\">2025A</td><td rowspan=\"2\">2026E</td><td rowspan=\"2\">2027E</td></tr><tr><td>Ticker</td><td>Rating</td><td>Cur</td><td>Price</td><td>Target</td><td>Perf.</td></tr><tr><td>AAPL (Apple)</td><td>O</td><td>USD</td><td>261.05</td><td>325.00</td><td>(7.4)%</td><td>USD</td><td>6.07</td><td>7.46</td><td>8.64<",
+      "evidence_span": {
+        "start": 3782,
+        "end": 4102
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "aapl",
+        "apple",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_235ae8f8",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "STX",
+      "object": "pe",
+      "value": "43.0",
+      "numeric_value": 43.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td>43.0</td><td>35.0</td><td>30.2</td></tr><tr><td>DELL (Dell)</td><td>O</td><td>USD</td><td>119.66</td><td>180.00</td><td>(9.6)%</td><td>USD</td><td>8.10</td><td>9.97</td><td>11.45</td><td>14.8</td><td>12.0</td><td>10.5</td></tr><tr><td>HPE (HPE)</td><td>M</td><td>USD</td><td>22.29</td><td>24.00</td><td>(20.4)%</",
+      "evidence_span": {
+        "start": 4102,
+        "end": 4422
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "dell",
+        "hpe"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_03b9989d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "STX",
+      "object": "observed_metric",
+      "value": "1.96",
+      "numeric_value": 1.96,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "td><td>USD</td><td>1.96</td><td>2.30</td><td>2.82</td><td>11.4</td><td>9.7</td><td>7.9</td></tr><tr><td>HPQ (HPQ)</td><td>M</td><td>USD</td><td>21.08</td><td>30.00</td><td>(54.8)%</td><td>USD</td><td>3.12</td><td>3.09</td><td>3.39</td><td>6.8</td><td>6.8</td><td>6.2</td></tr><tr><td>IBM (IBM)</td><td>M</td><td>USD</td>",
+      "evidence_span": {
+        "start": 4422,
+        "end": 4742
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "hpq",
+        "ibm"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_29af5f18",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "STX",
+      "object": "observed_metric",
+      "value": "303.16",
+      "numeric_value": 303.16,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<td>303.16</td><td>280.00</td><td>19.9%</td><td>USD</td><td>10.32</td><td>11.50</td><td>12.48</td><td>29.4</td><td>26.4</td><td>24.3</td></tr><tr><td>SNDK (SanDisk)</td><td>O</td><td>USD</td><td>389.81</td><td>580.00</td><td>NA</td><td>USD</td><td>2.32</td><td>21.16</td><td>52.66</td><td>168.4</td><td>18.4</td><td>7.4<",
+      "evidence_span": {
+        "start": 4742,
+        "end": 5062
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "sndk",
+        "sandisk"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_a7c03602",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "STX",
+      "object": "observed_metric",
+      "value": "300.00",
+      "numeric_value": 300.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td></tr><tr><td>OLD</td><td></td><td></td><td></td><td>300.00</td><td></td><td></td><td></td><td>14.10</td><td>28.15</td><td></td><td></td><td></td></tr><tr><td>STX (Seagate)</td><td>O</td><td>USD</td><td>318.44</td><td>370.00</td><td>229.7%</td><td>USD</td><td>8.10</td><td>11.94</td><td>15.08</td><td>39.3</td><td>26.",
+      "evidence_span": {
+        "start": 5062,
+        "end": 5382
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-13T00:00:00+00:00",
+        "observation_time": 1768262400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "stx"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "STX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/f35108f476d04f9380a31966a28adb172571a114effff606a015678f7155777c.jpg)",
+      "evidence_span": {
+        "start": 169,
+        "end": 249
+      }
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Memory and HDD key beneficiaries of the data explosion. The data explosion necessary to enable and run AI models fuels an acceleration in memory and storage demand, creating an unprecedented memory & storage super cycle. Intense training/inference workloads, richer content creation, and longer retention requirements al",
+      "evidence_span": {
+        "start": 680,
+        "end": 1000
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "run AI models fuels an acceleration in memory",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Quantum Computing has finally moved beyond the scientific proof of concept phase and has the ability to upend today's computing paradigms, cryptography, finance, material science and drug discovery. Future challenges remain, but already some niche use cases are showing Quantum advantage, however, we are still far from",
+      "evidence_span": {
+        "start": 2404,
+        "end": 2724
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "drug discovery. Future challenges remain,",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 4,
+      "VALUATION_FACT": 7,
+      "EVIDENCE_ONLY_FACT": 4,
+      "SUPPLY_CHAIN_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 2,
+      "FORECAST_FACT": 2
+    },
+    "avg_fact_confidence": 0.7437,
+    "high_confidence_count": 1,
+    "medium_confidence_count": 16,
+    "low_confidence_count": 3,
+    "observation_count": 3,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 4,
+    "fact_candidate_count": 270,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 45,
+      "pattern_counts": {
+        "phone": 27,
+        "analyst_identity": 9,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 25,
+        "email": 25
+      }
+    },
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 4,
+    "shadow_scored_observation_count": 2,
+    "shadow_high_alignment_observation_count": 1,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 10,
+      "NODE_TRANSITION": 1
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "U.S. IT Hardware: US IT Hardware 2026 Outlook: Winners and losers in the AI driven data explosion - Top picks SNDK (TP",
+    "subtitle": "\\$ 580",
+    "source": "BERNSTEIN",
+    "source_full_name": "Bernstein",
+    "publish_date_iso": "2026-01-13T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1768262400,
+    "analyst_names": [],
+    "analyst_emails": [
+      "mark.newman@berneinsg.com",
+      "april.li@berneinstsg.com",
+      "phoebe.sun@bernsteinsg.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "llm_fact_review": {
+    "status": "error",
+    "reason": "scnet:http_error:429:{\"error\":{\"message\":\"Request Rate Reaches Maximum Limit\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"429\"},\"request_id\":\"cc0e94e2551667d6\"} | deepseek:http_error:402:{\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}}",
+    "sampled": true
+  }
+}

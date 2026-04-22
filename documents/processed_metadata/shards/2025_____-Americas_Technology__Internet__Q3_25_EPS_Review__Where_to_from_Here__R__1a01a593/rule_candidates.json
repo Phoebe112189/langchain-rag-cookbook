@@ -1,0 +1,223 @@
+{
+  "status": "ok",
+  "doc_id": "32de8b1cee51",
+  "content_hash": "32de8b1cee51288f5ceef56ec0fea47a17bb022c35c9079fef3e675ae5c1e0bc",
+  "source_folder": "documents/研报/美洲科技_互联网行业_2025 年第三季度每股收益回顾_未来走向何方_要点与争议回顾；聚焦后续标的-Americas Technology_ Internet_ Q3'25 EPS Review_ Where to from Here_ Recapping Ta",
+  "source_files": {
+    "md": "documents/研报/美洲科技_互联网行业_2025 年第三季度每股收益回顾_未来走向何方_要点与争议回顾；聚焦后续标的-Americas Technology_ Internet_ Q3'25 EPS Review_ Where to from Here_ Recapping Ta/美洲科技_互联网行业_2025 年第三季度每股收益回顾_未来走向何方_要点与争议回顾；聚焦后续标的-Americas Technology_ Internet_ Q3'25 EPS Review_ Where to from Here_ Recapping Ta.md",
+    "content_list": "documents/研报/美洲科技_互联网行业_2025 年第三季度每股收益回顾_未来走向何方_要点与争议回顾；聚焦后续标的-Americas Technology_ Internet_ Q3'25 EPS Review_ Where to from Here_ Recapping Ta/美洲科技_互联网行业_2025 年第三季度每股收益回顾_未来走向何方_要点与争议回顾；聚焦后续标的-Americas Technology_ Internet_ Q3'25 EPS Review_ Where to from Here_ Recapping Ta+内容列表.json",
+    "layout": "documents/研报/美洲科技_互联网行业_2025 年第三季度每股收益回顾_未来走向何方_要点与争议回顾；聚焦后续标的-Americas Technology_ Internet_ Q3'25 EPS Review_ Where to from Here_ Recapping Ta/美洲科技_互联网行业_2025 年第三季度每股收益回顾_未来走向何方_要点与争议回顾；聚焦后续标的-Americas Technology_ Internet_ Q3'25 EPS Review_ Where to from Here_ Recapping Ta+布局.json",
+    "model": "documents/研报/美洲科技_互联网行业_2025 年第三季度每股收益回顾_未来走向何方_要点与争议回顾；聚焦后续标的-Americas Technology_ Internet_ Q3'25 EPS Review_ Where to from Here_ Recapping Ta/e2d0d2b6-44fa-43c5-bacf-896753027b34_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Q3'25 EPS Review: Where to from Here? Recapping Takeaways & Debates; Focus Stocks Going Forward",
+  "subtitle": "Eric Sheridan",
+  "language": "en",
+  "publish_date_raw": "20 November 2025",
+  "publish_date_iso": "2025-11-20T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763596800,
+  "ingest_time": 1771156243,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 50,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 234,
+      "header": 152,
+      "footer": 50,
+      "list": 19,
+      "page_number": 49,
+      "image": 108,
+      "table": 11
+    },
+    "table_count": 11,
+    "image_count": 108,
+    "text_count": 234,
+    "list_count": 19
+  },
+  "tickers": [
+    "ABNB",
+    "AMP",
+    "AMZN",
+    "APP",
+    "BKNG",
+    "DASH",
+    "EA",
+    "EBAY",
+    "EXPE",
+    "FDS",
+    "GOOGL",
+    "GS",
+    "META",
+    "MMM",
+    "MTCH",
+    "NFLX",
+    "TTWO",
+    "UBER"
+  ],
+  "primary_ticker": "APP",
+  "causal_signals": [
+    "benefit",
+    "roi",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMZN",
+      "APP",
+      "DASH",
+      "EBAY",
+      "GOOGL",
+      "META",
+      "NFLX",
+      "UBER"
+    ],
+    "candidate_count": 6,
+    "relation_type_counts": {
+      "USES_TECHNOLOGY": 3,
+      "COMPETES_WITH": 1,
+      "FORECAST_METRIC": 2
+    },
+    "mapped_enum_counts": {
+      "USES_TECHNOLOGY": 3,
+      "COMPETES_WITH": 1,
+      "FORECAST_METRIC": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 6,
+        "accepted_candidate_count": 6,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "META",
+        "target_eid_candidate": "GOOGL",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "In digital advertising, results demonstrated continued growth in Q3, with overall ad spend/demand trends showing stabilization (and outperformed some investor concerns) with significant advancements in AI-powered solutions. Overall user growth/engagement trend",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1763596800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "GOOGL",
+        "target_eid_candidate": "META",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Capital intensity and investment levels toward longer-term AI opportunities remain a key theme across the space, specifically for GOOGL and META. Both companies signaled a continued elevated CapEx cycle over the next several years (with GOOGL raising FY25 guid",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1763596800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMZN",
+        "target_eid_candidate": "EBAY",
+        "relation_type_candidate": "COMPETES_WITH",
+        "mapped_enum_type": "COMPETES_WITH",
+        "evidence": "Advertising strength also broadened as AMZN's ad business outperformed, EBAY's 1P ads remained a tailwind, ETSY's on-side ads supported take-rate gains and CHWY's sponsored ads ramp aided margins. Forward commentary points to continued divergence in trajectory",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_compare_pair",
+        "observation_time": 1763596800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "UBER",
+        "target_eid_candidate": "DASH",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Delivery platforms (UBER, DASH, CART) continue to demonstrate the expanding utility of local commerce, seeing growth in order volumes, increasing user engagement, and strengthening platform economics. Advertising revenue streams also gained traction as platfor",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1763596800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMZN",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "In cloud computing, Google Cloud results exceeded expectations (+34% YoY revenue growth and +82% YoY revenue backlog growth) with AWS revenue growth also coming in above expectations (+20.2% YoY). Both AWS (AMZN) & Google Cloud (GOOGL) continue to cite capacit",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1763596800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NFLX",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "NFLX delivered an in-line Q3'25 report, with revenue and engagement trends broadly in line and adjusted operating margins ahead of company forecasts (excluding the Brazilian tax charge). Management reiterated its long-term growth initiatives, including scaling",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1763596800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

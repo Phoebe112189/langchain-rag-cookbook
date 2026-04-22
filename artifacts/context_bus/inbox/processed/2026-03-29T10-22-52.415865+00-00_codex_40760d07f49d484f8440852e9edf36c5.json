@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "legacy-session-transcript:transcript_019c9422_structured",
+  "thread_id": null,
+  "task_id": "legacy_migration",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T10:22:52.415865+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "transcript",
+    "codex",
+    "turn_11"
+  ],
+  "excerpt": "assistant: **基于 thread 的现状基线**\n1. 当前是两套并行体系：`状态画像层` 与 `事实关系层`，未统一入库。\n2. `documents/processed_metadata` 总 `1107` 个 JSON，含 `entities/relations` 的仅 `125` 个。\n3. 事实层关系类型高度碎片化：约 `436` 种 `relation.type`，命名风格不统一。\n4. 事实层 `confidence` 基本缺失：统计到 `relations` 中 `1101` 条关系都没有 `confidence` 字段。\n5. 状态层有质量机制但与事实层脱节（`quality_score/quality_action` 没成为事实级门禁）。\n\n**目标架构（归一化）**\n1. 建立单一 `Fact Layer v2`：文档状态、事实、证据、冲突与版本四层统一。\n2. 所有事实强制携带：`canonical_fact_type`、`subject/object`、`value/unit/currency`、`period`、`evidence_span`、`confidence`、`source_provenance`。\n3. 保留原始 `relation.type` 作为 `raw_type`，新增标准化字段 `canonical_fact_type`（兼容迁移）。\n\n**事实层补完类型（重点补缺）**\n1. `ForecastFact`：预测类（营收/EPS/价格目标/宏观指标）。\n2. `ObservedMetricFact`：已发生指标（财报实际值、份额、增速）。\n3. `RatingRecommendationFact`：评级/调仓/目标价调整。\n4. `ValuationFact`：估值方法与关键假设（PE、SOTP、倍数）。\n5. `EventCatal",
+  "summary": "assistant: **基于 thread 的现状基线**\n1. 当前是两套并行体系：`状态画像层` 与 `事实关系层`，未统一入库。\n2. `documents/processed_metadata` 总 `1107` 个 JSON，含 `entities/relations` 的仅 `125` 个。\n3. 事实层关系类型高度碎片化：约 `436` 种 `relation.type`，命名风格不统一。\n4. 事实层 `confidence` 基本缺失：统计到 `relations` 中 `1101` 条关系都没有 `confidence` 字段。\n5. 状态层有质量机制但与事实层脱节（`quality_score/quality_action` 没成为事实级门禁）。\n\n**目标架构（归一化）**\n1. 建立单一 `Fact Layer v2`：文档状态、事实、证据、冲突与版本四层统一。\n2. 所有事实强制携带：`canonical_fact_type`、`subject/object`、`value/unit/currency`、`period`、`evidence_span`、`confidence`、`source_provenance`。\n3. 保留原始 `relation.type` 作为 `raw_type`，新增标准化字段 `canonical_fact_type`（兼容迁移）。\n\n**事实层补完类型（重点补缺）**\n1. `ForecastFact`：预测类（营收/EPS/价格目标/宏观指标）。\n2. `ObservedMetricFact`：已发生指标（财报实际值、份额、增速）。\n3. `RatingRecommendationFact`：评级/调仓/目标价调整。\n4. `ValuationFact`：估值方法与关键假设（PE、SOTP、倍数）。\n5. `EventCatal",
+  "payload": {
+    "user_text_excerpt": "",
+    "assistant_text_excerpt": "**基于 thread 的现状基线**\n1. 当前是两套并行体系：`状态画像层` 与 `事实关系层`，未统一入库。\n2. `documents/processed_metadata` 总 `1107` 个 JSON，含 `entities/relations` 的仅 `125` 个。\n3. 事实层关系类型高度碎片化：约 `436` 种 `relation.type`，命名风格不统一。\n4. 事实层 `confidence` 基本缺失：统计到 `relations` 中 `1101` 条关系都没有 `confidence` 字段。\n5. 状态层有质量机制但与事实层脱节（`quality_score/quality_action` 没成为事实级门禁）。\n\n**目标架构（归一化）**\n1. 建立单一 `Fact Layer v2`：文档状态、事实、证据、冲突与版本四层统一。\n2. 所有事实强制携带：`canonical_fact_type`、`subject/object`、`value/unit/currency`、`period`、`evidence_span`、`confidence`、`source_provenance`。\n3. 保留原始 `relation.type` 作为 `raw_type`，新增标准化字段 `canonical_fact_type`（兼容迁移）。\n\n**事实层补完类型（重点补缺）**\n1. `ForecastFact`：预测类（营收/EPS/价格目标/宏观指标）。\n2. `ObservedMetricFact`：已发生指标（财报实际值、份额、增速）。\n3. `RatingRecommendationFact`：评级/调仓/目标价调整。\n4. `ValuationFact`：估值方法与关键假设（PE、SOTP、倍数）。\n5. `EventCatalystFact`：事件与催化剂（发布、政策、会议、并购）。\n6. `CausalClaimFact`：因果断言（驱动、抑制、风险链路）。\n7. `ComparativeFact`：比较关系（优劣、替代、成本效益）。\n8. `SupplyChainFact`：供给链关系（供应、产能、约束）。\n9. `MacroPolicyFact`：宏观/政策路径与传导。\n10. `RiskScenarioFact`：情景、概率、上下行区间。\n11. `PositioningFlowFact`：资金流、仓位、拥挤度。\n12. `EvidenceOnlyFact`：仅有证据、无法结构化成数值时的保底类型（防漏提）。\n\n**Agent 流程设计（不写代码）**\n1. `DocProfiler`：提取状态层（source/time/doc_type/quality）。\n2. `FactExtractor`：规则+LLM 生成候选事实（允许多候选）。\n3. `Normalizer`：`raw_type -> canonical_fact_type`，统一单位/币种/期间。\n4. `EntityResolver`：别名归一、ticker 对齐、实体 disambiguation。\n5. `EvidenceGrounder`：强制绑定页码/段落/span 与原句。\n6. `ConflictResolver`：同一事实聚合、冲突标记、版本化。\n7. `ConfidenceScorer`：输出多分量置信度与最终分数。\n8. `Publisher`：按阈值进入 `pass/review/block`，并写入 PGVector/图谱。\n\n**置信度算法（重点实现方案）**\n1. 采用“两段式”：先算可解释特征分，再做概率校准。\n2. 分量分数定义：\n`S_extract` 抽取可靠度（模型一致性/多次采样一致性）。\n`S_schema` 结构合法性（字段完整、类型合法、单位可解析）。\n`S_entity` 实体对齐质量（别名命中、歧义惩罚）。\n`S_ground` 证据对齐质量（文本重叠+语义相似+页内可定位）。\n`S_numeric` 数值合理性（范围、单位、同比环比逻辑）。\n`S_temporal` 时间合理性（observation_time、期别一致）。\n`S_crossdoc` 跨文档一致性（同事实多源支持/冲突）。\n`S_source` 来源先验（券商/机构历史准确率）。\n3. 初始融合（V0）：\n`z = b + Σ(w_i * S_i) - penalties`\n`confidence_raw = sigmoid(z)`\n4. 概率校准（V1）：\n用人工标注真值集训练 `isotonic` 或 `Platt scaling`，得到 `confidence_calibrated`。"
+  },
+  "need_raw": false,
+  "importance": 40
+}

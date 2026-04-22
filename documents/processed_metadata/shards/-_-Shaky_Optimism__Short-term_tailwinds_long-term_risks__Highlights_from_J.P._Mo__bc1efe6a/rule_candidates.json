@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "doc_id": "0b33bc248fe1",
+  "content_hash": "0b33bc248fe12fb063dd95e4850e9794dc61b19caabd89d70425a39bd27d049d",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/a0822592-438e-47c7-84e4-681d60c38b2b_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "Shaky Optimism: Short-term tailwinds, long-term risks",
+  "subtitle": "Top 10 Takeaways: Shaky optimism as time remains the ultimate judge",
+  "language": "en",
+  "publish_date_raw": "24 November 2025",
+  "publish_date_iso": "2025-11-24T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763942400,
+  "ingest_time": 1771152007,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 30,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 203,
+      "list": 7,
+      "header": 113,
+      "footer": 1,
+      "page_number": 29,
+      "image": 21,
+      "table": 7
+    },
+    "table_count": 7,
+    "image_count": 21,
+    "text_count": 203,
+    "list_count": 7
+  },
+  "tickers": [
+    "AVGO",
+    "V"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

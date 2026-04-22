@@ -1,0 +1,21 @@
+# 删除报告：中国锂行业-牛市后存下行风险，将赣锋锂业评级下调至卖出-China Metals & Mining_ Chinese lithium sector - downside risks after the bull run. Downgrade Ganfeng-H to Sell.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股_副本/中国锂行业-牛市后存下行风险，将赣锋锂业评级下调至卖出-China Metals & Mining_ Chinese lithium sector - downside risks after the bull run. Downgrade Ganfeng-H to Sell/中国锂行业-牛市后存下行风险，将赣锋锂业评级下调至卖出-China Metals & Mining_ Chinese lithium sector - downside risks after the bull run. Downgrade Ganfeng-H to Sell.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股_副本/中国锂行业-牛市后存下行风险，将赣锋锂业评级下调至卖出-China Metals & Mining_ Chinese lithium sector - downside risks after the bull run. Downgrade Ganfeng-H to Sell/_clean_reports/report__China_Metals_Mining__Chinese_lithium_sector_-_do__69f8aa44.md
+
+## 统计
+- 原始行数: 331
+- 正则后行数: 331
+- 最终行数: 331
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

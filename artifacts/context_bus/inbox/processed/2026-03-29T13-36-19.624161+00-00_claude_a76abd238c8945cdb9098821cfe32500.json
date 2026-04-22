@@ -1,0 +1,24 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "3569baf4-e39d-4c59-9edb-f66bcd401cf4",
+  "thread_id": null,
+  "task_id": null,
+  "run_id": null,
+  "source_app": "claude",
+  "ts": "2026-03-29T13:36:19.624161+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "claude",
+    "auto-import",
+    "pure-juggling-tarjan"
+  ],
+  "excerpt": "user: 告诉我交付文件的完整位置，以及涉及哪些文件的改动\nassistant: ## 交付成果总结\n\n### 📦 交付文件位置\n\n```\n/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/\n├── artifacts/\n│   ├── annotation_pipeline/\n│   │   ├── annotations_ready.jsonl          ✅ 改造后产出 (259 rows, 168 unique queries)\n│   │   ├── qa_report.json                   ✅ 含新增 intent/primary 分布统计\n│   │   ├── splits/\n│   │   │   ├── train.jsonl / valid.jsonl / test.jsonl\n│   │   │   ├── intent_train.txt / intent_valid.txt / intent_test.txt\n│   │   │   └── router_train.jsonl / router_valid.jsonl / router_test.jsonl\n│   │   └── ...\n│   ├── rerank_dataset/                      ✅ rerank 训练数据集\n│   │   ├── rerank_train.jsonl              (414 rows, 346 unique augmented queries)\n│   │   ├── rerank_valid.jsonl\n│   │   └── rerank_test.jsonl\n│   └── reranker_model/\n│       └── quality_report.json         ",
+  "summary": "user: 告诉我交付文件的完整位置，以及涉及哪些文件的改动\nassistant: ## 交付成果总结\n\n### 📦 交付文件位置\n\n```\n/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/\n├── artifacts/\n│   ├── annotation_pipeline/\n│   │   ├── annotations_ready.jsonl          ✅ 改造后产出 (259 rows, 168 unique queries)\n│   │   ├── qa_report.json                   ✅ 含新增 intent/primary 分布统计\n│   │   ├── splits/\n│   │   │   ├── train.jsonl / valid.jsonl / test.jsonl\n│   │   │   ├── intent_train.txt / intent_valid.txt / intent_test.txt\n│   │   │   └── router_train.jsonl / router_valid.jsonl / router_test.jsonl\n│   │   └── ...\n│   ├── rerank_dataset/                      ✅ rerank 训练数据集\n│   │   ├── rerank_train.jsonl              (414 rows, 346 unique augmented queries)\n│   │   ├── rerank_valid.jsonl\n│   │   └── rerank_test.jsonl\n│   └── reranker_model/\n│       └── quality_report.json         ",
+  "payload": {
+    "user_text_excerpt": "告诉我交付文件的完整位置，以及涉及哪些文件的改动",
+    "assistant_text_excerpt": "## 交付成果总结\n\n### 📦 交付文件位置\n\n```\n/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/\n├── artifacts/\n│   ├── annotation_pipeline/\n│   │   ├── annotations_ready.jsonl          ✅ 改造后产出 (259 rows, 168 unique queries)\n│   │   ├── qa_report.json                   ✅ 含新增 intent/primary 分布统计\n│   │   ├── splits/\n│   │   │   ├── train.jsonl / valid.jsonl / test.jsonl\n│   │   │   ├── intent_train.txt / intent_valid.txt / intent_test.txt\n│   │   │   └── router_train.jsonl / router_valid.jsonl / router_test.jsonl\n│   │   └── ...\n│   ├── rerank_dataset/                      ✅ rerank 训练数据集\n│   │   ├── rerank_train.jsonl              (414 rows, 346 unique augmented queries)\n│   │   ├── rerank_valid.jsonl\n│   │   └── rerank_test.jsonl\n│   └── reranker_model/\n│       └── quality_report.json              ✅ 质量闸门 PASS\n└── scripts/\n    ├── complete_annotation_pipeline.py      🔴 [改造] 核心管线脚本\n    └── build_rerank_dataset.py              🔴 [改造] rerank 数据集构建\n```\n\n---\n\n### 🔴 改动文件清单\n\n#### 1. **`scripts/complete_annotation_pipeline.py`** — 完全重写\n\n**改动内容：**\n- ✅ 新增 `_QUERY_TEMPLATES` (16 个多样化模板，含 `{topic}` 占位符)\n- ✅ 新增 `_TITLE_TOPIC_MAP` (15 个标题模式识别规则)\n- ✅ 新增 `_extract_topic(row)` 函数 (从文档标题提取主题)\n- ✅ 新增 `_select_templates()` 函数 (确定性模板选择)\n- ✅ 替换 `_heuristic_fill_row()` → `_heuristic_fill_multi()` (每条 seed 生成 3-4 条 query)\n- ✅ 替换 `_llm_fill_row()` → `_llm_fill_multi()` (LLM 多输出 + 多样性约束)\n- ✅ 修改 main 循环：`filled.extend(expanded)` (支持多条展开)\n- ✅ 增强 `_qa_flags()` (intent-aware entity 检查，仅 single_stock 需要)\n- ✅ 新增 query-level 去重逻辑 (passage + query pair 作为去重键)\n- ✅ 新增 QA 指标：`unique_query_ratio`, `intent_distribution`, `primary_distribution`\n\n**关键参数调整：**\n- `n_new = max(3, min(4, len(keywords) + 1))` → 每条 seed 最少 3 条 query\n\n---\n\n#### 2. **`scripts/build_rerank_dataset.py`** — 修复 augmentation 逻辑\n\n**改动内容 (lines 110-129)：**\n- ✅ 修改从 `q = _augment_query(q, p)` → `q_pos = _augment_query(q_base, p)` (显式区分正负)\n- ✅ **关键修复**：负样本现在独立 augment `q_neg = _augment_query(q_base, neg)`\n  - 原来：正负共享同一个 augmented query → unique_r"
+  },
+  "need_raw": false,
+  "importance": 40
+}

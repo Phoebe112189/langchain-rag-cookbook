@@ -1,0 +1,123 @@
+# 删除报告：性能对比_GeForce_RTX_3090__4090__A10__A40__A100__A800__L20__L40.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/性能对比_GeForce_RTX_3090__4090__A10__A40__A100__A800__L20__L40.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__GeForce_RTX_3090__4090__A10__A40__A100__A800__L2__6dde71e3.md
+
+## 统计
+- 原始行数: 397
+- 正则后行数: 278
+- 最终行数: 278
+- 正则删除行数(估算): 52
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 52
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD9cV1xO0VaoNE3IpribBBakz94rhiaibnXOKy5HO1XEl5C8Yuasl3ld4mtVcRf2rXlYOTJebFf8vnXA/0?wx_fmt=jpeg)
+- 张北北 张北北 [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRzulTVHO0Q1b7Qiam4L1SVBXjWYy5y53JxKG3CuDWIZ7ADBykILjichxMz9iaXWwDzDcjmAk4B5jwCw/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&tp=wxpic)
+- 提醒：更新下载，已领请忽略！《服务器基础知识全解终极版（第二版)》（含PPT和PDF）近日完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“**架构师技术全店资料打包汇总(全)”的读者，请在微店留言获免费取更新。**
+- 服务器基础知识全解终极版（第二版)（共227页），内容图文并茂，由浅入深，介绍全面，是世面罕见的服务器学习资料，内包括服务器基础知识、CPU、内存、GPU、硬盘、智能网卡等9个章节。本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- 参考文献：
+- https://juejin.cn/post/7428197475964272690
+- 来源：张北北， 指北笔记
+- **相关阅读：**
+- *   [DeepSeek行业应用实践报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756366&idx=1&sn=23b4908faa4eef786318d98908dd9f9c&scene=21#wechat_redirect)  
+- *   [清华大学：DeepSeek与AI幻觉](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756365&idx=1&sn=06c8cb2343ec89c8ac287f0667dfe737&scene=21#wechat_redirect)  
+- *   [DeepSeek入门宝典：技术解析篇](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756201&idx=1&sn=e4618695a271f8dbeb85c947eed1d6e4&scene=21#wechat_redirect)  
+- *   [清华大学：DeepSeek技术五部曲（合集）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756200&idx=1&sn=2672878484045e92ada7c4e75eedc78d&scene=21#wechat_redirect)  
+- *   [DeepSeek一体机大潮来袭！](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756123&idx=1&sn=4beb3c2391fa11fa966924561577e802&scene=21#wechat_redirect)  
+- *   [一文读懂DeepSeek：大模型行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756120&idx=1&sn=da2df524d300f77c99f088eaa8f1219e&scene=21#wechat_redirect)  
+- *   [DeepSeek超级引擎，引爆通信产业](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756096&idx=1&sn=93645cf214e6bf2dfb5774a0e5ffa98b&scene=21#wechat_redirect)  
+- *   [DeepSeek模型蒸馏与本地部署](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756099&idx=1&sn=bead31dddf65efe6acee5b55151c0012&scene=21#wechat_redirect)  
+- *   [DeepSeek人工智能：大模型概念、技术与应用实践（2025）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756093&idx=1&sn=1fe99a04a908034de9d1d3c0c79bfa7d&scene=21#wechat_redirect)  
+- *   [智灵动力：DeepSeek模型本地部署指南](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755965&idx=1&sn=4f3aec5223db19ea9fda8a8369b5ad98&scene=21#wechat_redirect)  
+- *   [清华大学：普通人如何抓住DeepSeek红利](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755771&idx=1&sn=82daf7e9ebf2d171a6d67008f8a7290e&scene=21#wechat_redirect)  
+- *   [全面解析DeepSeek的蒸馏技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755878&idx=1&sn=dba405c22a644c64a7a49853b645d3a7&scene=21#wechat_redirect)  
+- *   [DeepSeek研究框架（2025）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755713&idx=1&sn=da4e6edbc41eb16d539e0117c3bd3f82&scene=21#wechat_redirect)  
+- *   [DeepSeek技术创新分析、启发及原理验证](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755713&idx=2&sn=f9b03bf1e9a596c56855585171f69b80&scene=21#wechat_redirect)  
+- *   [揭秘DeepSeek：蒸馏技术存在天花板，依赖合成数据训练有风险](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755658&idx=1&sn=decd69521e46ee1302b3d16481d78cad&scene=21#wechat_redirect)  
+- *   [揭秘DeepSeek内幕：清华教授剖析AI模型技术原理](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755374&idx=1&sn=5d2361b75ad8586168454862e821bea7&scene=21#wechat_redirect)  
+- *   [DeepSeek爆火详细报告（附下载）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755309&idx=1&sn=38d167a9791701ed57841ca862a946b0&scene=21#wechat_redirect)  
+- *   [清华大学：DeepSeek从入门到精通（2025）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755235&idx=1&sn=a9ccf6d242f9eb45e65678e0b557cbdf&scene=21#wechat_redirect)  
+- *   [DeepSeeK：开启AI算法变革元年（2025）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755195&idx=1&sn=27fb16b79d0b999ecab69267e7ae5fb0&scene=21#wechat_redirect)
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD9cV1xO0VaoNE3IpribBBakz94rhiaibnXOKy5HO1XEl5C8Yuasl3ld4mtVcRf2rXlYOTJebFf8vnXA/0?wx_fmt=jpeg)
+- 张北北 张北北 [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRzulTVHO0Q1b7Qiam4L1SVBXjWYy5y53JxKG3CuDWIZ7ADBykILjichxMz9iaXWwDzDcjmAk4B5jwCw/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&tp=wxpic)
+- 提醒：更新下载，已领请忽略！《服务器基础知识全解终极版（第二版)》（含PPT和PDF）近日完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“**架构师技术全店资料打包汇总(全)”的读者，请在微店留言获免费取更新。**
+- 服务器基础知识全解终极版（第二版)（共227页），内容图文并茂，由浅入深，介绍全面，是世面罕见的服务器学习资料，内包括服务器基础知识、CPU、内存、GPU、硬盘、智能网卡等9个章节。本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- 参考文献：
+- https://juejin.cn/post/7428197475964272690
+- 来源：张北北， 指北笔记
+- **相关阅读：**
+- *   [DeepSeek行业应用实践报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756366&idx=1&sn=23b4908faa4eef786318d98908dd9f9c&scene=21#wechat_redirect)  
+- *   [清华大学：DeepSeek与AI幻觉](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756365&idx=1&sn=06c8cb2343ec89c8ac287f0667dfe737&scene=21#wechat_redirect)  
+- *   [DeepSeek入门宝典：技术解析篇](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756201&idx=1&sn=e4618695a271f8dbeb85c947eed1d6e4&scene=21#wechat_redirect)  
+- *   [清华大学：DeepSeek技术五部曲（合集）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756200&idx=1&sn=2672878484045e92ada7c4e75eedc78d&scene=21#wechat_redirect)  
+- *   [DeepSeek一体机大潮来袭！](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756123&idx=1&sn=4beb3c2391fa11fa966924561577e802&scene=21#wechat_redirect)  
+- *   [一文读懂DeepSeek：大模型行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756120&idx=1&sn=da2df524d300f77c99f088eaa8f1219e&scene=21#wechat_redirect)  
+- *   [DeepSeek超级引擎，引爆通信产业](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756096&idx=1&sn=93645cf214e6bf2dfb5774a0e5ffa98b&scene=21#wechat_redirect)  
+- *   [DeepSeek模型蒸馏与本地部署](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756099&idx=1&sn=bead31dddf65efe6acee5b55151c0012&scene=21#wechat_redirect)  
+- *   [DeepSeek人工智能：大模型概念、技术与应用实践（2025）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650756093&idx=1&sn=1fe99a04a908034de9d1d3c0c79bfa7d&scene=21#wechat_redirect)  
+- *   [智灵动力：DeepSeek模型本地部署指南](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755965&idx=1&sn=4f3aec5223db19ea9fda8a8369b5ad98&scene=21#wechat_redirect)  
+- *   [清华大学：普通人如何抓住DeepSeek红利](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755771&idx=1&sn=82daf7e9ebf2d171a6d67008f8a7290e&scene=21#wechat_redirect)  
+- *   [全面解析DeepSeek的蒸馏技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755878&idx=1&sn=dba405c22a644c64a7a49853b645d3a7&scene=21#wechat_redirect)  
+- *   [DeepSeek研究框架（2025）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755713&idx=1&sn=da4e6edbc41eb16d539e0117c3bd3f82&scene=21#wechat_redirect)  
+- *   [DeepSeek技术创新分析、启发及原理验证](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755713&idx=2&sn=f9b03bf1e9a596c56855585171f69b80&scene=21#wechat_redirect)  
+- *   [揭秘DeepSeek：蒸馏技术存在天花板，依赖合成数据训练有风险](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755658&idx=1&sn=decd69521e46ee1302b3d16481d78cad&scene=21#wechat_redirect)  
+- *   [揭秘DeepSeek内幕：清华教授剖析AI模型技术原理](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755374&idx=1&sn=5d2361b75ad8586168454862e821bea7&scene=21#wechat_redirect)  
+- *   [DeepSeek爆火详细报告（附下载）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755309&idx=1&sn=38d167a9791701ed57841ca862a946b0&scene=21#wechat_redirect)  
+- *   [清华大学：DeepSeek从入门到精通（2025）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755235&idx=1&sn=a9ccf6d242f9eb45e65678e0b557cbdf&scene=21#wechat_redirect)  
+- *   [DeepSeeK：开启AI算法变革元年（2025）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650755195&idx=1&sn=27fb16b79d0b999ecab69267e7ae5fb0&scene=21#wechat_redirect)
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

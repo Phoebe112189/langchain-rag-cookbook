@@ -1,0 +1,108 @@
+{
+  "status": "ok",
+  "doc_id": "df71a28478f5",
+  "content_hash": "df71a28478f5fc92ed5675c1fcbef0d50b972bec7b106a9e2e2b35c8e39a654f",
+  "source_folder": "documents/研报/彭博：全球经济形势分析：美联储抑制降息预期",
+  "source_files": {
+    "md": "documents/研报/彭博：全球经济形势分析：美联储抑制降息预期/彭博：全球经济形势分析：美联储抑制降息预期.md",
+    "content_list": "documents/研报/彭博：全球经济形势分析：美联储抑制降息预期/彭博：全球经济形势分析：美联储抑制降息预期+内容列表.json",
+    "layout": "documents/研报/彭博：全球经济形势分析：美联储抑制降息预期/彭博：全球经济形势分析：美联储抑制降息预期+布局.json",
+    "model": "documents/研报/彭博：全球经济形势分析：美联储抑制降息预期/5179e48f-97b1-45b0-a1a5-a7a50427ca9c_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "经济学: 全球经济形势分析：美联储抑制降息预期",
+  "subtitle": "\\text{影}",
+  "language": "en",
+  "publish_date_raw": "2025年11月1日",
+  "publish_date_iso": "2025-11-01T00:00:00+08:00",
+  "publish_timezone": "CST",
+  "observation_time": 1761926400,
+  "ingest_time": 1771156138,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 10,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 73,
+      "image": 23,
+      "list": 2,
+      "header": 3
+    },
+    "table_count": 0,
+    "image_count": 23,
+    "text_count": 73,
+    "list_count": 2
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "成本",
+    "短缺"
+  ],
+  "quality_flags": [
+    "missing_source",
+    "missing_tickers"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

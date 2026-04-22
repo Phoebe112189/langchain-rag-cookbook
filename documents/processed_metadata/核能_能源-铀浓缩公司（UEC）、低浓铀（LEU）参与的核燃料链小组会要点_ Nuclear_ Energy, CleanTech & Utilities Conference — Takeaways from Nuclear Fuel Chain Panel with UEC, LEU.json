@@ -1,0 +1,201 @@
+{
+    "company_focus": "Uranium Energy Corp (UEC) & Centrus Energy Corp (LEU)",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Uranium Energy Corp (UEC)",
+            "type": "Company"
+        },
+        {
+            "name": "Centrus Energy Corp (LEU)",
+            "type": "Company"
+        },
+        {
+            "name": "Department of Energy (DOE)",
+            "type": "Company"
+        },
+        {
+            "name": "Amir Adnani",
+            "type": "Person"
+        },
+        {
+            "name": "Amir Vexler",
+            "type": "Person"
+        },
+        {
+            "name": "Uranium Refining and Conversion LLC",
+            "type": "Company"
+        },
+        {
+            "name": "Converdyn",
+            "type": "Company"
+        },
+        {
+            "name": "Urenco",
+            "type": "Company"
+        },
+        {
+            "name": "Orano",
+            "type": "Company"
+        },
+        {
+            "name": "Uranium",
+            "type": "Product"
+        },
+        {
+            "name": "Enrichment",
+            "type": "Sector"
+        },
+        {
+            "name": "Conversion",
+            "type": "Sector"
+        },
+        {
+            "name": "SMR",
+            "type": "Product"
+        },
+        {
+            "name": "Inventory",
+            "type": "Metric"
+        },
+        {
+            "name": "Production Capacity",
+            "type": "Metric"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "UEC",
+            "target": "Uranium",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2025",
+                "value": "Structural supply deficit",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "UEC views the uranium market as being in a structural supply deficit with 200mn lbs demand vs. ~160-165mn lbs production.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "UEC",
+            "target": "Inventory",
+            "type": "METRIC_RECORD",
+            "properties": {
+                "year": "2026",
+                "value": "2mn lbs",
+                "numeric_value": 2.0,
+                "unit": "million lbs",
+                "logic": "UEC has approximately 2mn lbs of existing uranium inventory.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "UEC",
+            "target": "Uranium Refining and Conversion LLC",
+            "type": "STRATEGIC_ACTION",
+            "properties": {
+                "year": "2026",
+                "value": "Established subsidiary",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "UEC established a subsidiary to stand up domestic conversion capabilities.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "UEC",
+            "target": "Target Price",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$16",
+                "numeric_value": 16.0,
+                "unit": "USD",
+                "logic": "Goldman Sachs 12-month price target for UEC is $16 based on 35X EV/EBITDA on F2028 estimates.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "DOE",
+            "target": "Centrus Energy Corp (LEU)",
+            "type": "GOVERNMENT_FUNDING",
+            "properties": {
+                "year": "2026-01",
+                "value": "$900mn grant",
+                "numeric_value": 900.0,
+                "unit": "USD million",
+                "logic": "Centrus was awarded $900mn from the DOE to support its domestic enrichment capacity build out.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Centrus Energy Corp (LEU)",
+            "target": "Enrichment",
+            "type": "CAPACITY_FORECAST",
+            "properties": {
+                "year": "2029-E",
+                "value": "Stand up enrichment capacity",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Management is currently expecting to stand up enrichment capacity closer to 2029.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Centrus Energy Corp (LEU)",
+            "target": "Centrifuge Manufacturing",
+            "type": "OPERATIONAL_METRIC",
+            "properties": {
+                "year": "2026",
+                "value": "Launched commercial operations",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Centrus officially launched its commercial centrifuge manufacturing operations.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "DOE",
+            "target": "Domestic Enrichment",
+            "type": "GOVERNMENT_FUNDING",
+            "properties": {
+                "year": "2026",
+                "value": "$2.7bn",
+                "numeric_value": 2.7,
+                "unit": "USD billion",
+                "logic": "The DOE announced $2.7bn in funding to support domestic enrichment capacity.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Uranium",
+            "target": "Section 232 Investigation",
+            "type": "POLICY_EVENT",
+            "properties": {
+                "year": "2026-01",
+                "value": "Final recommendation expected",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Final recommendation of ongoing Section 232 investigation for uranium is expected by the end of January.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

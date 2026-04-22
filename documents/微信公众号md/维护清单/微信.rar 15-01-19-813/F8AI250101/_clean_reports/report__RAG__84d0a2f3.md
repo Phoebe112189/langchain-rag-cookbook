@@ -1,0 +1,169 @@
+# 删除报告：RAG_评估_一种视觉方法.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/RAG_评估_一种视觉方法.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__RAG__84d0a2f3.md
+
+## 统计
+- 原始行数: 374
+- 正则后行数: 313
+- 最终行数: 313
+- 正则删除行数(估算): 75
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 75
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJywS4uHnkgD5fL8hVodXhq2TnlkKDF05FMTVx61S2wQucyibhr3haRVicg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyHJciaWDe4u5zXKKbiajITI4HO94E77xwcicMfibs19ILACvvWBmDibic3YJg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyqV2EhoYl5jqf1vUS5NrCZia1eoPSXC8SEZoicZaibSITTDOGwVtKKmIWQ/640?wx_fmt=jpeg&from=appmsg)
+- © Thoughtworks, Inc. All Rights Reserved.5  
+- Contributors  
+- The Technology Advisory Board (TAB) is a group of 20 senior technologists at Thoughtworks.    
+- The TAB meets twice a year face-to-face and biweekly virtually. Its primary role is to be an    
+- advisory group for Thoughtworks CTO Rachel Laycock.  
+- The TAB acts as a broad body that can look at topics that affect technology and technologists    
+- at Thoughtworks. This edition of the Thoughtworks Technology Radar is based on a virtual meeting    
+- of the TAB in September 2024.   
+- Rebecca Parsons (CTO Emerita)  
+- Camilla Falconi Crispim  
+- James Lewis  
+- Ken Mugrage  
+- Scott Shaw  
+- Rachel Laycock (CTO)  
+- Martin Fowler (Chief Scientist)  
+- Erik Dörnenburg  
+- Selvakumar Natesan  
+- Shangqi Liu  
+- Sofia Tania  
+- Vanya Seth  
+- Will Amaral  
+- Bharani Subramaniam  
+- Mike Mason  
+- Maya Ormaza  
+- Birgitta Böckeler  
+- Neal Ford  
+- Thomas Squeo  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyMLJlx2O5y5uEyaSs2JRibTHz1SmQRvgcu4Nq80iciaFUFzwXWrqia3o0Ew/640?wx_fmt=png&from=appmsg)
+- def query\_answer(query, context, model="gpt-3.5-turbo"):  
+-     messages = \[  
+-         {  
+-             "role": "system",  
+-             "content": "Use the provided context to generate an answer that strictly adheres to the given information without adding any extraneous details. "  
+-             "Make sure that your response is fully supported by the provided context. Do not make assumptions or add information not explicitly contained within. "  
+-             f"# Context: {context}"  
+-             "# Output Format: "  
+-             "Respond in a concise paragraph, clearly answering the question or addressing the prompt using only the context provided. Do not include any information that is not present in the context."  
+-         },  
+-         {"role": "user", "content": query}  
+-     \]  
+-     response = openai\_client.chat.completions.create(  
+-         model=model,  
+-         messages=messages,  
+-         temperature=0  
+-     )  
+-     content = response.choices\[0\].message.content  
+- **查询**：贡献者是谁？  
+- **回答**：本版 Thoughtworks 技术雷达的贡献者  
+- 包括 Rebecca Parsons、Camilla Falconi Crispim、James Lewis、Ken Mugrage、  
+- Scott Shaw、Rachel Laycock、Martin Fowler、Erik Dörnenburg、Selvakumar  
+- Natesan、Shangqi Liu、Sofia Tania、Vanya Seth、Will Amaral、Bharani  
+- Subramaniam、Mike Mason、Maya Ormaza、Birgitta Böckeler、Neal Ford、  
+- > **问题**：应采用哪些工具？  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyrSd2rByEDLbDqxXTwJ4govXIRh10MAibBIu1BRjYdIBR4s9EAUFZGQQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyWXvqMkvuuibLHzOTeNcgsP2hP6zn3Gib7MBmqcmh6XWH5bqm0YdiceySw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyS3QSuAB38vtqnGcyBGibBzf8TYH1vibCVpaQrSibVZz21MkPVlWqk5oiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyMeeZWiaDLqeRBak9ktDVo4elOiaKNcJic1OIp6EqWsjR2Yo4kSHz1KPXQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJy9c7P4NFBb3yafNu3Nj6Z6p7n88Dlzp1R8rMDKX4ZBsT1MaQyPzKhMw/640?wx_fmt=png&from=appmsg)
+- > **扩展查询**：要采用哪些工具？可以考虑采用的一个工具是**Kubernetes。Kubernetes**是一个开源容器编排系统，可帮助自动部署、扩展和管理容器化应用程序。它提供了一个平台，可以轻松高效地管理容器化工作负载，从而更容易以一致的方式部署和扩展应用程序。Kubernetes 因其能够提高开发人员的工作效率和简化云原生环境中的操作而广受欢迎。希望采用  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJymMH15gyGkUxnysMicsaUNI8q54U3NiaUyOprlXIn9p5g3uHeAFiaPnhoQ/640?wx_fmt=jpeg&from=appmsg)
+- > **查询**：应采用哪些工具？  
+- > **回答**：建议采用**SOPS**、**Testcontainers**和**CAP**工具。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyvGBgZ4aGYXofQfN1xnPOo2NzP5OPhL2VfWvwspzGYLDWmIlf4kJEVw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyJKfR97LaSwUQ66Ksn5875yPpFahS598CiapgERGnGTjsfeTMxucyDgQ/640?wx_fmt=png&from=appmsg)
+- > “你是一位乐于助人的专家技术研究助理。请为给定的问题提供一个示例答案，该答案可能在技术雷达报告等文档中找到。针对**所提供问题，建议最多五个其他相关问题，以帮助他们找到所需的信息**。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyjicqjcibbK3gBM5ya5bTM0XZibzia5GtdfJItDQ23qCWAH9ibnXVWs2pBpw/640?wx_fmt=png&from=appmsg)
+- > **问题**：要采用哪些工具？  
+- > **回答**：要采用的工具是**Bruno**、**K9s**、**SOPS**、**可视化回归测试  
+- > 工具**、**Wiz**和**LinearB**。这些工具因其有效性而得到认可  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyuIwTcU0vTiaJEeziaDPgqct5zGy1OCqLrjLvMkTboCo9scjbzqEmq3fA/640?wx_fmt=jpeg&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJywS4uHnkgD5fL8hVodXhq2TnlkKDF05FMTVx61S2wQucyibhr3haRVicg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyHJciaWDe4u5zXKKbiajITI4HO94E77xwcicMfibs19ILACvvWBmDibic3YJg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyqV2EhoYl5jqf1vUS5NrCZia1eoPSXC8SEZoicZaibSITTDOGwVtKKmIWQ/640?wx_fmt=jpeg&from=appmsg)
+- © Thoughtworks, Inc. All Rights Reserved.5  
+- Contributors  
+- The Technology Advisory Board (TAB) is a group of 20 senior technologists at Thoughtworks.    
+- The TAB meets twice a year face-to-face and biweekly virtually. Its primary role is to be an    
+- advisory group for Thoughtworks CTO Rachel Laycock.  
+- The TAB acts as a broad body that can look at topics that affect technology and technologists    
+- at Thoughtworks. This edition of the Thoughtworks Technology Radar is based on a virtual meeting    
+- of the TAB in September 2024.   
+- Rebecca Parsons (CTO Emerita)  
+- Camilla Falconi Crispim  
+- James Lewis  
+- Ken Mugrage  
+- Scott Shaw  
+- Rachel Laycock (CTO)  
+- Martin Fowler (Chief Scientist)  
+- Erik Dörnenburg  
+- Selvakumar Natesan  
+- Shangqi Liu  
+- Sofia Tania  
+- Vanya Seth  
+- Will Amaral  
+- Bharani Subramaniam  
+- Mike Mason  
+- Maya Ormaza  
+- Birgitta Böckeler  
+- Neal Ford  
+- Thomas Squeo  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyMLJlx2O5y5uEyaSs2JRibTHz1SmQRvgcu4Nq80iciaFUFzwXWrqia3o0Ew/640?wx_fmt=png&from=appmsg)
+- def query\_answer(query, context, model="gpt-3.5-turbo"):  
+-     messages = \[  
+-         {  
+-             "role": "system",  
+-             "content": "Use the provided context to generate an answer that strictly adheres to the given information without adding any extraneous details. "  
+-             "Make sure that your response is fully supported by the provided context. Do not make assumptions or add information not explicitly contained within. "  
+-             f"# Context: {context}"  
+-             "# Output Format: "  
+-             "Respond in a concise paragraph, clearly answering the question or addressing the prompt using only the context provided. Do not include any information that is not present in the context."  
+-         },  
+-         {"role": "user", "content": query}  
+-     \]  
+-     response = openai\_client.chat.completions.create(  
+-         model=model,  
+-         messages=messages,  
+-         temperature=0  
+-     )  
+-     content = response.choices\[0\].message.content  
+- **查询**：贡献者是谁？  
+- **回答**：本版 Thoughtworks 技术雷达的贡献者  
+- 包括 Rebecca Parsons、Camilla Falconi Crispim、James Lewis、Ken Mugrage、  
+- Scott Shaw、Rachel Laycock、Martin Fowler、Erik Dörnenburg、Selvakumar  
+- Natesan、Shangqi Liu、Sofia Tania、Vanya Seth、Will Amaral、Bharani  
+- Subramaniam、Mike Mason、Maya Ormaza、Birgitta Böckeler、Neal Ford、  
+- > **问题**：应采用哪些工具？  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyrSd2rByEDLbDqxXTwJ4govXIRh10MAibBIu1BRjYdIBR4s9EAUFZGQQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyWXvqMkvuuibLHzOTeNcgsP2hP6zn3Gib7MBmqcmh6XWH5bqm0YdiceySw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyS3QSuAB38vtqnGcyBGibBzf8TYH1vibCVpaQrSibVZz21MkPVlWqk5oiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyMeeZWiaDLqeRBak9ktDVo4elOiaKNcJic1OIp6EqWsjR2Yo4kSHz1KPXQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJy9c7P4NFBb3yafNu3Nj6Z6p7n88Dlzp1R8rMDKX4ZBsT1MaQyPzKhMw/640?wx_fmt=png&from=appmsg)
+- > **扩展查询**：要采用哪些工具？可以考虑采用的一个工具是**Kubernetes。Kubernetes**是一个开源容器编排系统，可帮助自动部署、扩展和管理容器化应用程序。它提供了一个平台，可以轻松高效地管理容器化工作负载，从而更容易以一致的方式部署和扩展应用程序。Kubernetes 因其能够提高开发人员的工作效率和简化云原生环境中的操作而广受欢迎。希望采用  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJymMH15gyGkUxnysMicsaUNI8q54U3NiaUyOprlXIn9p5g3uHeAFiaPnhoQ/640?wx_fmt=jpeg&from=appmsg)
+- > **查询**：应采用哪些工具？  
+- > **回答**：建议采用**SOPS**、**Testcontainers**和**CAP**工具。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyvGBgZ4aGYXofQfN1xnPOo2NzP5OPhL2VfWvwspzGYLDWmIlf4kJEVw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyJKfR97LaSwUQ66Ksn5875yPpFahS598CiapgERGnGTjsfeTMxucyDgQ/640?wx_fmt=png&from=appmsg)
+- > “你是一位乐于助人的专家技术研究助理。请为给定的问题提供一个示例答案，该答案可能在技术雷达报告等文档中找到。针对**所提供问题，建议最多五个其他相关问题，以帮助他们找到所需的信息**。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyjicqjcibbK3gBM5ya5bTM0XZibzia5GtdfJItDQ23qCWAH9ibnXVWs2pBpw/640?wx_fmt=png&from=appmsg)
+- > **问题**：要采用哪些工具？  
+- > **回答**：要采用的工具是**Bruno**、**K9s**、**SOPS**、**可视化回归测试  
+- > 工具**、**Wiz**和**LinearB**。这些工具因其有效性而得到认可  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyuIwTcU0vTiaJEeziaDPgqct5zGy1OCqLrjLvMkTboCo9scjbzqEmq3fA/640?wx_fmt=jpeg&from=appmsg)

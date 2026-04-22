@@ -1,0 +1,165 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Alternative Asset Managers",
+            "type": "Sector"
+        },
+        {
+            "name": "Traditional Asset Managers",
+            "type": "Sector"
+        },
+        {
+            "name": "KKR",
+            "type": "Company"
+        },
+        {
+            "name": "CG (Carlyle Group)",
+            "type": "Company"
+        },
+        {
+            "name": "BX (Blackstone)",
+            "type": "Company"
+        },
+        {
+            "name": "TPG",
+            "type": "Company"
+        },
+        {
+            "name": "BK (BNY Mellon)",
+            "type": "Company"
+        },
+        {
+            "name": "STT (State Street)",
+            "type": "Company"
+        },
+        {
+            "name": "RJF (Raymond James)",
+            "type": "Company"
+        },
+        {
+            "name": "SCHW (Charles Schwab)",
+            "type": "Company"
+        },
+        {
+            "name": "Fed Funds Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "M&A",
+            "type": "Sector"
+        },
+        {
+            "name": "IPO",
+            "type": "Sector"
+        },
+        {
+            "name": "Alexander Blostein",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Capital Markets",
+            "type": "INDUSTRY_VIEW",
+            "properties": {
+                "year": "2026",
+                "value": "Broadly Constructive",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Positive on coverage into 2026, with Alternative and Traditional managers presenting the most compelling upside.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Fed Funds Rate",
+            "target": "Goldman Sachs",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "3%",
+                "numeric_value": 0.03,
+                "unit": "percentage",
+                "logic": "The Fed funds rate is expected to decline to 3% by the end of 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "M&A",
+            "target": "Capital Markets",
+            "type": "RECOVERY_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Gain steam",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Expect Capital Markets recovery to gain steam across M&A and Equity Capital Markets as they remain below cyclical averages.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Alternative Asset Managers",
+            "target": "Management Fee Growth",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-2027E",
+                "value": "16% CAGR",
+                "numeric_value": 0.16,
+                "unit": "percentage",
+                "logic": "Organic management fee growth expected to accelerate from 11% (2023-25) to 16% in 2026-27E.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "KKR",
+            "type": "STOCK_ANALYSIS",
+            "properties": {
+                "year": "2026",
+                "value": "Under-priced acceleration",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "KKR's valuation appears to under-price potential acceleration in earnings recovery.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "BK (BNY Mellon)",
+            "type": "STOCK_ANALYSIS",
+            "properties": {
+                "year": "2026-2027",
+                "value": "+7%-10% NII Upside",
+                "numeric_value": 0.085,
+                "unit": "percentage",
+                "logic": "BK seen with most NII upside relative to consensus in 2026/2027.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Wealth/Retail channel",
+            "target": "Alternative Asset Managers",
+            "type": "GROWTH_PILLAR",
+            "properties": {
+                "year": "2026",
+                "value": "30% fee CAGR",
+                "numeric_value": 0.3,
+                "unit": "percentage",
+                "logic": "Wealth/Retail remains a critical growth component with ~30% fee CAGR on average.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        }
+    ]
+}

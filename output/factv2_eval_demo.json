@@ -1,0 +1,3374 @@
+{
+  "config": {
+    "root": "documents/研报",
+    "fixed_file": "/tmp/fixed_testset_paths_top3.txt",
+    "random_count": 1,
+    "seed": 42
+  },
+  "summary": {
+    "fixed": {
+      "total": 3,
+      "ok": 3,
+      "error": 0,
+      "avg_quality_score": 0.9,
+      "required_completeness": 0.9524,
+      "date_parse_rate": 1.0,
+      "source_detection_rate": 0.6667,
+      "page_consistency_rate": 1.0,
+      "page_consistency_known": 1,
+      "ticker_coverage_rate": 1.0,
+      "fact_layer_coverage_rate": 1.0,
+      "avg_fact_count": 20.0,
+      "avg_fact_confidence": 0.6333,
+      "depth_distribution": {
+        "DYNAMIC": 3
+      },
+      "doc_type_distribution": {
+        "Earnings Preview": 1,
+        "Macro Research": 2
+      },
+      "quality_action_distribution": {
+        "pass": 3
+      },
+      "cohort": "fixed",
+      "sample_size": 3
+    },
+    "random": {
+      "total": 1,
+      "ok": 1,
+      "error": 0,
+      "avg_quality_score": 0.95,
+      "required_completeness": 1.0,
+      "date_parse_rate": 1.0,
+      "source_detection_rate": 1.0,
+      "page_consistency_rate": null,
+      "page_consistency_known": 0,
+      "ticker_coverage_rate": 1.0,
+      "fact_layer_coverage_rate": 1.0,
+      "avg_fact_count": 20.0,
+      "avg_fact_confidence": 0.5712,
+      "depth_distribution": {
+        "DYNAMIC": 1
+      },
+      "doc_type_distribution": {
+        "Equity Research": 1
+      },
+      "quality_action_distribution": {
+        "pass": 1
+      },
+      "cohort": "random",
+      "sample_size": 1
+    }
+  },
+  "details": {
+    "fixed": [
+      {
+        "status": "ok",
+        "doc_id": "6e753c72cf84",
+        "content_hash": "6e753c72cf84d189091cb1ffe603fa69dd874fe88e41ef0cb2735475e29b1f4e",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks",
+        "source_files": {
+          "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks.md",
+          "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks+内容列表.json",
+          "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks+布局.json",
+          "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/32a364c9-72c0-4a86-b7bc-d0318d557219_model.json"
+        },
+        "source": "CITI",
+        "source_full_name": "Citi",
+        "source_account": "CITI",
+        "title": "US Semiconductors: CITI'S TAKE",
+        "subtitle": "Atif Malik AC",
+        "language": "en",
+        "publish_date_raw": "20 Jan 2026 05:00:00 ET",
+        "publish_date_iso": "2026-01-20T05:00:00-05:00",
+        "publish_timezone": "ET",
+        "observation_time": 1768903200,
+        "ingest_time": 1772016693,
+        "doc_type": "Earnings Preview",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 26,
+        "page_count_header": 26,
+        "page_count_consistent": true,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 119,
+            "header": 103,
+            "footer": 2,
+            "list": 8,
+            "table": 18,
+            "page_number": 25,
+            "image": 14
+          },
+          "table_count": 18,
+          "image_count": 14,
+          "text_count": 119,
+          "list_count": 8
+        },
+        "tickers": [
+          "AAPL",
+          "ADI",
+          "AMD",
+          "AMP",
+          "AMZN",
+          "APH",
+          "AVGO",
+          "C",
+          "ETR",
+          "FDS",
+          "INTC",
+          "MCHP",
+          "META",
+          "MPWR",
+          "MRVL",
+          "MSFT",
+          "MU",
+          "NVDA",
+          "NXPI",
+          "ORCL",
+          "QCOM",
+          "SWKS",
+          "TSLA",
+          "TXN"
+        ],
+        "primary_ticker": "C",
+        "causal_signals": [
+          "cost",
+          "roi",
+          "yield",
+          "shortage",
+          "performance",
+          "vs"
+        ],
+        "fact_layer_version": "fact_layer_v2",
+        "facts_v2": [
+          {
+            "fact_id": "fact_001_ca2d4e52",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "C",
+            "object": "observed_metric",
+            "value": "20",
+            "numeric_value": 20.0,
+            "unit": null,
+            "currency": null,
+            "period": "2026",
+            "is_forecast": false,
+            "evidence_text": "20 Jan 2026 05:00:00 ET | 26 pages",
+            "evidence_span": {
+              "start": 0,
+              "end": 35
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_002_53e123a8",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "C",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# US Semiconductors",
+            "evidence_span": {
+              "start": 36,
+              "end": 56
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.4378,
+              "calibrated": 0.4403,
+              "final": 0.4403
+            }
+          },
+          {
+            "fact_id": "fact_003_1dd68b6f",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "C",
+            "object": "observed_metric",
+            "value": "4",
+            "numeric_value": 4.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "4Q25 Earnings Preview – AVGO, NVDA, ADI, & NXPI Top Picks",
+            "evidence_span": {
+              "start": 57,
+              "end": 115
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_004_115761ed",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "C",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# CITI'S TAKE",
+            "evidence_span": {
+              "start": 116,
+              "end": 130
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.6,
+                "entity": 0.9,
+                "grounding": 0.55,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.3165,
+              "calibrated": 0.3238,
+              "final": 0.3238
+            }
+          },
+          {
+            "fact_id": "fact_005_27208a8f",
+            "canonical_fact_type": "FORECAST_FACT",
+            "raw_type": "FORECAST_FACT",
+            "subject": "C",
+            "object": "forecast",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": true,
+            "evidence_text": "We expect a good semis earnings season and expect Street estimates to go up across most of the coverage universe. We like data center semis the most on AI and general-purpose server demand, followed by analog semis given low inventory and depressed margins. We are cautious on PC/smartphone exposed semis on higher BOM c",
+            "evidence_span": {
+              "start": 131,
+              "end": 451
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.75,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.6566,
+              "calibrated": 0.6503,
+              "final": 0.6503
+            }
+          },
+          {
+            "fact_id": "fact_006_2c0f0a6c",
+            "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+            "raw_type": "RATING_RECOMMENDATION_FACT",
+            "subject": "C",
+            "object": "rating_recommendation",
+            "value": "18 m",
+            "numeric_value": 18.0,
+            "unit": "m",
+            "currency": null,
+            "period": "2026",
+            "is_forecast": false,
+            "evidence_text": "osts impacting unit growth negatively. Our top buy-rated picks are AVGO, NVDA, ADI, and NXPI. We are cautious on Neutral rated QCOM as Apple may use its own modems in all three IP18 models in 2026 or earlier than Street expectations.",
+            "evidence_span": {
+              "start": 451,
+              "end": 685
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.75,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.8112,
+              "calibrated": 0.7988,
+              "final": 0.7988
+            }
+          },
+          {
+            "fact_id": "fact_007_f7686de1",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "C",
+            "object": "pe",
+            "value": "202",
+            "numeric_value": 202.0,
+            "unit": null,
+            "currency": null,
+            "period": "2027",
+            "is_forecast": false,
+            "evidence_text": "AVGO/NVDA Offer Attractive Entry Points — AI semis stocks have pulled back recently on 2027 visibility and financing concerns at Open AI/Oracle providing a good entry point for investors. Fundamentally, compute and networking demand for next gen reasoning models is accelerating and will likely drive upside for both AVG",
+            "evidence_span": {
+              "start": 686,
+              "end": 1006
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_008_5eb46227",
+            "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+            "raw_type": "RATING_RECOMMENDATION_FACT",
+            "subject": "C",
+            "object": "rating_recommendation",
+            "value": "202",
+            "numeric_value": 202.0,
+            "unit": null,
+            "currency": null,
+            "period": "2026",
+            "is_forecast": false,
+            "evidence_text": "O and NVDA which we see as core AI holdings. Nvidia at CES talked about upside to data center demand and TSMC bumped up its 2026 sales capex growth last week.",
+            "evidence_span": {
+              "start": 1006,
+              "end": 1165
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7691,
+              "calibrated": 0.7583,
+              "final": 0.7583
+            }
+          },
+          {
+            "fact_id": "fact_009_02d4e238",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "C",
+            "object": "observed_metric",
+            "value": "50",
+            "numeric_value": 50.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "Like ADI/NXPI in Analog Upturn — We believe the long-awaited analog upturn is getting closer as over half of our analog companies will post and guide for above- seasonal revenue growth. That said, with global PMI manufacturing still hovering around 50 we are less certain about the duration of the upturn. We like ADI an",
+            "evidence_span": {
+              "start": 1166,
+              "end": 1486
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_010_394e4dbc",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "C",
+            "object": "valuation",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "d NXPI the most on attractive valuation relative to peers.",
+            "evidence_span": {
+              "start": 1486,
+              "end": 1545
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.75,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.6566,
+              "calibrated": 0.6503,
+              "final": 0.6503
+            }
+          },
+          {
+            "fact_id": "fact_011_32c2fa54",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "C",
+            "object": "observed_metric",
+            "value": "$-7",
+            "numeric_value": -7.0,
+            "unit": null,
+            "currency": "$",
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "Weak PC Unit Demand — Citi cut PC units to  $-7\\%$  Y/Y on rising memory costs which poses a headwind for both Intel and AMD, however, we believe legacy server strength should outweigh the low-end consumer headwinds.",
+            "evidence_span": {
+              "start": 1546,
+              "end": 1763
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_012_9fd8156e",
+            "canonical_fact_type": "FORECAST_FACT",
+            "raw_type": "FORECAST_FACT",
+            "subject": "C",
+            "object": "guidance",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": true,
+            "evidence_text": "Expect NXPI to trade higher and QCOM to trade lower — We expect NXPI to trade higher on above-seasonal guidance and QCOM to trade lower on weakening Android handset shipments and higher Apple modem impact to earnings this year.",
+            "evidence_span": {
+              "start": 1764,
+              "end": 1992
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.75,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.6566,
+              "calibrated": 0.6503,
+              "final": 0.6503
+            }
+          },
+          {
+            "fact_id": "fact_013_4938aa05",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "C",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# Atif Malik AC",
+            "evidence_span": {
+              "start": 1993,
+              "end": 2009
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.4378,
+              "calibrated": 0.4403,
+              "final": 0.4403
+            }
+          },
+          {
+            "fact_id": "fact_014_de845af7",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "C",
+            "object": "observed_metric",
+            "value": "1",
+            "numeric_value": 1.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "+1-415-951-1892",
+            "evidence_span": {
+              "start": 2010,
+              "end": 2026
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7474,
+              "calibrated": 0.7375,
+              "final": 0.7375
+            }
+          },
+          {
+            "fact_id": "fact_015_8b5d32dd",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "C",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "atif.malik@citi.com",
+            "evidence_span": {
+              "start": 2027,
+              "end": 2047
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.4378,
+              "calibrated": 0.4403,
+              "final": 0.4403
+            }
+          },
+          {
+            "fact_id": "fact_016_a8148a83",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "C",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "Kelsey Chia, CFA",
+            "evidence_span": {
+              "start": 2048,
+              "end": 2065
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.4378,
+              "calibrated": 0.4403,
+              "final": 0.4403
+            }
+          },
+          {
+            "fact_id": "fact_017_636c77e2",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "C",
+            "object": "observed_metric",
+            "value": "1",
+            "numeric_value": 1.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "+1-415-951-1791",
+            "evidence_span": {
+              "start": 2066,
+              "end": 2082
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7474,
+              "calibrated": 0.7375,
+              "final": 0.7375
+            }
+          },
+          {
+            "fact_id": "fact_018_74108112",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "C",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "kelsey.chia@citi.com",
+            "evidence_span": {
+              "start": 2083,
+              "end": 2104
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.4378,
+              "calibrated": 0.4403,
+              "final": 0.4403
+            }
+          },
+          {
+            "fact_id": "fact_019_96c26704",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "C",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "James Bowlin",
+            "evidence_span": {
+              "start": 2105,
+              "end": 2118
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.6,
+                "entity": 0.9,
+                "grounding": 0.55,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.3165,
+              "calibrated": 0.3238,
+              "final": 0.3238
+            }
+          },
+          {
+            "fact_id": "fact_020_24d44076",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "C",
+            "object": "observed_metric",
+            "value": "1",
+            "numeric_value": 1.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "+1-415-951-1790",
+            "evidence_span": {
+              "start": 2119,
+              "end": 2135
+            },
+            "source_provenance": {
+              "source": "CITI",
+              "publish_date_iso": "2026-01-20T05:00:00-05:00",
+              "observation_time": 1768903200
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7474,
+              "calibrated": 0.7375,
+              "final": 0.7375
+            }
+          }
+        ],
+        "fact_stats": {
+          "fact_count": 20,
+          "fact_type_distribution": {
+            "OBSERVED_METRIC_FACT": 7,
+            "EVIDENCE_ONLY_FACT": 7,
+            "FORECAST_FACT": 2,
+            "RATING_RECOMMENDATION_FACT": 2,
+            "VALUATION_FACT": 2
+          },
+          "avg_fact_confidence": 0.623,
+          "high_confidence_count": 0,
+          "medium_confidence_count": 13,
+          "low_confidence_count": 7
+        },
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "d04e014cf2b3",
+        "content_hash": "d04e014cf2b359125330f31e79f9226e78bc9af3ffe68d5d6c121c37133e1511",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble",
+        "source_files": {
+          "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble.md",
+          "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble+内容列表.json",
+          "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble+布局.json",
+          "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble/fe8fb059-d8bd-43ef-bc4d-d89629106c85_model.json"
+        },
+        "source": null,
+        "source_full_name": null,
+        "source_account": null,
+        "title": "Al Versus the 1990s—The Path from Macro Boom to Macro Bubble",
+        "subtitle": null,
+        "language": "en",
+        "publish_date_raw": "9 November 2025",
+        "publish_date_iso": "2025-11-09T00:00:00+00:00",
+        "publish_timezone": "UTC",
+        "observation_time": 1762646400,
+        "ingest_time": 1772016693,
+        "doc_type": "Macro Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 19,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 118,
+            "list": 4,
+            "header": 58,
+            "footer": 19,
+            "page_number": 18,
+            "image": 33
+          },
+          "table_count": 0,
+          "image_count": 33,
+          "text_count": 118,
+          "list_count": 4
+        },
+        "tickers": [
+          "AVGO",
+          "GS",
+          "NDAQ"
+        ],
+        "primary_ticker": "GS",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "yield",
+          "capacity",
+          "performance",
+          "better"
+        ],
+        "fact_layer_version": "fact_layer_v2",
+        "facts_v2": [
+          {
+            "fact_id": "fact_001_5c7fd6ba",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "GS",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "GLOBAL MARKETS ANALYST",
+            "evidence_span": {
+              "start": 0,
+              "end": 23
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.3799,
+              "calibrated": 0.3847,
+              "final": 0.3847
+            }
+          },
+          {
+            "fact_id": "fact_002_140b0997",
+            "canonical_fact_type": "COMPARATIVE_FACT",
+            "raw_type": "COMPARATIVE_FACT",
+            "subject": "GS",
+            "object": "comparative",
+            "value": "199",
+            "numeric_value": 199.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# Al Versus the 1990s—The Path from Macro Boom to Macro Bubble",
+            "evidence_span": {
+              "start": 24,
+              "end": 87
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.7237,
+              "calibrated": 0.7148,
+              "final": 0.7148
+            }
+          },
+          {
+            "fact_id": "fact_003_12cfe067",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "GS",
+            "object": "valuation",
+            "value": "199",
+            "numeric_value": 199.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "The continued appreciation of AI-related equities is again prompting questions about whether the US equity market is in a \"bubble\", as it was in the late 1990s. Our equity strategists have argued that, although valuations are high, we are not yet clearly in bubble territory.",
+            "evidence_span": {
+              "start": 88,
+              "end": 366
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.7471,
+              "calibrated": 0.7372,
+              "final": 0.7372
+            }
+          },
+          {
+            "fact_id": "fact_004_af71cb77",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "GS",
+            "object": "pe",
+            "value": "199",
+            "numeric_value": 199.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "\"Macro bubbles\"—asset price distortions with large economy-wide consequences—have generally involved not just overvalued asset prices but also dramatic impacts on spending and capital flows that have been both clues that a bubble is under way and forces that serve to undermine it. The 1990s was a classic example. Along",
+            "evidence_span": {
+              "start": 366,
+              "end": 686
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.7471,
+              "calibrated": 0.7372,
+              "final": 0.7372
+            }
+          },
+          {
+            "fact_id": "fact_005_29b19a69",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "GS",
+            "object": "pe",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "side soaring equity prices, investment spending boomed, leverage rose, capital poured in, and profitability and balance sheet strength declined, while credit spreads and equity volatility moved higher.",
+            "evidence_span": {
+              "start": 686,
+              "end": 890
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.5382,
+              "calibrated": 0.5366,
+              "final": 0.5366
+            }
+          },
+          {
+            "fact_id": "fact_006_3ea8ed8b",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "GS",
+            "object": "metric",
+            "value": "199",
+            "numeric_value": 199.0,
+            "unit": null,
+            "currency": null,
+            "period": "2000",
+            "is_forecast": false,
+            "evidence_text": "The macro and market imbalances that we saw then, particularly from 1998 onward, are not generally visible yet. On many metrics, the current AI-related boom has more in common with the tech boom in 1997/1998 than in 1999 or 2000. Although this does not guarantee that returns on capital will be sufficient to justify cur",
+            "evidence_span": {
+              "start": 890,
+              "end": 1210
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.7471,
+              "calibrated": 0.7372,
+              "final": 0.7372
+            }
+          },
+          {
+            "fact_id": "fact_007_3a69932f",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "GS",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "rent asset prices, it suggests that, barring exogenous shocks or constraints, there may still be plenty of room for the AI investment boom to run.",
+            "evidence_span": {
+              "start": 1210,
+              "end": 1359
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.4373,
+              "calibrated": 0.4398,
+              "final": 0.4398
+            }
+          },
+          {
+            "fact_id": "fact_008_6e2135d3",
+            "canonical_fact_type": "RISK_SCENARIO_FACT",
+            "raw_type": "RISK_SCENARIO_FACT",
+            "subject": "GS",
+            "object": "risk",
+            "value": "199",
+            "numeric_value": 199.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "We see a growing risk that the imbalances that built up in the 1990s will become more visible as the Al investment boom extends. There have been echoes of the inflection point in the 1990s boom lately: a greater reliance on debt finance;",
+            "evidence_span": {
+              "start": 1359,
+              "end": 1596
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.7237,
+              "calibrated": 0.7148,
+              "final": 0.7148
+            }
+          },
+          {
+            "fact_id": "fact_009_3bf4a255",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "GS",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "an erosion of the corporate sector financial surplus;",
+            "evidence_span": {
+              "start": 1596,
+              "end": 1650
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.4373,
+              "calibrated": 0.4398,
+              "final": 0.4398
+            }
+          },
+          {
+            "fact_id": "fact_010_75546559",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "GS",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "more complicated vendor financing arrangements;",
+            "evidence_span": {
+              "start": 1650,
+              "end": 1698
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.4373,
+              "calibrated": 0.4398,
+              "final": 0.4398
+            }
+          },
+          {
+            "fact_id": "fact_011_1c233233",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "GS",
+            "object": "pe",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "and a Fed that is cutting rates into a non-recessionary period.",
+            "evidence_span": {
+              "start": 1698,
+              "end": 1765
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.5382,
+              "calibrated": 0.5366,
+              "final": 0.5366
+            }
+          },
+          {
+            "fact_id": "fact_012_1b7a5156",
+            "canonical_fact_type": "RISK_SCENARIO_FACT",
+            "raw_type": "RISK_SCENARIO_FACT",
+            "subject": "GS",
+            "object": "risk",
+            "value": "199",
+            "numeric_value": 199.0,
+            "unit": null,
+            "currency": null,
+            "period": "2000",
+            "is_forecast": false,
+            "evidence_text": "Finding ways to protect or identify those risks should help investors benefit from potential ongoing upside from the AI theme without making portfolios excessively vulnerable. Using options to capture further upside is a more viable strategy than in 1998-2000. And positioning for wider credit spreads or higher longer-d",
+            "evidence_span": {
+              "start": 1765,
+              "end": 2085
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.75,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.7717,
+              "calibrated": 0.7608,
+              "final": 0.7608
+            }
+          },
+          {
+            "fact_id": "fact_013_8d6dfafd",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "GS",
+            "object": "pe",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "ated equity volatility over the next year or two may make sense even if the AI boom remains firmly on track. We may also see more competition for capital between the private and public sectors, though if the AI boom stumbles, rates could ultimately end up much lower.",
+            "evidence_span": {
+              "start": 2085,
+              "end": 2353
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.5382,
+              "calibrated": 0.5366,
+              "final": 0.5366
+            }
+          },
+          {
+            "fact_id": "fact_014_446d9c92",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "GS",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "Dominic Wilson",
+            "evidence_span": {
+              "start": 2354,
+              "end": 2369
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.6,
+                "entity": 0.9,
+                "grounding": 0.55,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.267,
+              "calibrated": 0.2763,
+              "final": 0.2763
+            }
+          },
+          {
+            "fact_id": "fact_015_2068ff42",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "GS",
+            "object": "observed_metric",
+            "value": "1",
+            "numeric_value": 1.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "$+ 1\\left( {{21},{29},{90}, - {5924}}\\right)$",
+            "evidence_span": {
+              "start": 2370,
+              "end": 2416
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.7471,
+              "calibrated": 0.7372,
+              "final": 0.7372
+            }
+          },
+          {
+            "fact_id": "fact_016_9ede0af1",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "GS",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "dorbinic.wilson@gs.com",
+            "evidence_span": {
+              "start": 2417,
+              "end": 2440
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.3799,
+              "calibrated": 0.3847,
+              "final": 0.3847
+            }
+          },
+          {
+            "fact_id": "fact_017_e37d5526",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "GS",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "Goldman Sachs & Co. LLC",
+            "evidence_span": {
+              "start": 2441,
+              "end": 2465
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.3799,
+              "calibrated": 0.3847,
+              "final": 0.3847
+            }
+          },
+          {
+            "fact_id": "fact_018_c2a63a28",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "GS",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "Vickie Chang",
+            "evidence_span": {
+              "start": 2466,
+              "end": 2479
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.6,
+                "entity": 0.9,
+                "grounding": 0.55,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.267,
+              "calibrated": 0.2763,
+              "final": 0.2763
+            }
+          },
+          {
+            "fact_id": "fact_019_d5ed1c0e",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "GS",
+            "object": "observed_metric",
+            "value": "1",
+            "numeric_value": 1.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "+1(212)902-6915",
+            "evidence_span": {
+              "start": 2480,
+              "end": 2496
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.6995,
+              "calibrated": 0.6915,
+              "final": 0.6915
+            }
+          },
+          {
+            "fact_id": "fact_020_db8fb41b",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "GS",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "vickie.chang@gs.com",
+            "evidence_span": {
+              "start": 2497,
+              "end": 2517
+            },
+            "source_provenance": {
+              "source": null,
+              "publish_date_iso": "2025-11-09T00:00:00+00:00",
+              "observation_time": 1762646400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.45
+              },
+              "raw": 0.3799,
+              "calibrated": 0.3847,
+              "final": 0.3847
+            }
+          }
+        ],
+        "fact_stats": {
+          "fact_count": 20,
+          "fact_type_distribution": {
+            "EVIDENCE_ONLY_FACT": 9,
+            "COMPARATIVE_FACT": 1,
+            "VALUATION_FACT": 5,
+            "OBSERVED_METRIC_FACT": 3,
+            "RISK_SCENARIO_FACT": 2
+          },
+          "avg_fact_confidence": 0.5426,
+          "high_confidence_count": 0,
+          "medium_confidence_count": 8,
+          "low_confidence_count": 12
+        },
+        "quality_flags": [
+          "missing_source"
+        ],
+        "quality_score": 0.8,
+        "quality_action": "pass"
+      },
+      {
+        "status": "ok",
+        "doc_id": "0b33bc248fe1",
+        "content_hash": "0b33bc248fe12fb063dd95e4850e9794dc61b19caabd89d70425a39bd27d049d",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference",
+        "source_files": {
+          "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference.md",
+          "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P+内容列表.json",
+          "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P+布局.json",
+          "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference/a0822592-438e-47c7-84e4-681d60c38b2b_model.json"
+        },
+        "source": "JPM",
+        "source_full_name": "J.P. Morgan",
+        "source_account": "JPM",
+        "title": "Shaky Optimism: Short-term tailwinds, long-term risks",
+        "subtitle": "Top 10 Takeaways: Shaky optimism as time remains the ultimate judge",
+        "language": "en",
+        "publish_date_raw": "24 November 2025",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "publish_timezone": "UTC",
+        "observation_time": 1763942400,
+        "ingest_time": 1772016694,
+        "doc_type": "Macro Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 30,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 203,
+            "list": 7,
+            "header": 113,
+            "footer": 1,
+            "page_number": 29,
+            "image": 21,
+            "table": 7
+          },
+          "table_count": 7,
+          "image_count": 21,
+          "text_count": 203,
+          "list_count": 7
+        },
+        "tickers": [
+          "AVGO",
+          "V"
+        ],
+        "primary_ticker": "AVGO",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "tco",
+          "yield",
+          "capacity",
+          "performance",
+          "vs"
+        ],
+        "fact_layer_version": "fact_layer_v2",
+        "facts_v2": [
+          {
+            "fact_id": "fact_001_9517158d",
+            "canonical_fact_type": "RISK_SCENARIO_FACT",
+            "raw_type": "RISK_SCENARIO_FACT",
+            "subject": "AVGO",
+            "object": "risk",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# Shaky Optimism: Short-term tailwinds, long-term risks",
+            "evidence_span": {
+              "start": 0,
+              "end": 56
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.6991,
+              "calibrated": 0.6911,
+              "final": 0.6911
+            }
+          },
+          {
+            "fact_id": "fact_002_705ca944",
+            "canonical_fact_type": "EVENT_CATALYST_FACT",
+            "raw_type": "EVENT_CATALYST_FACT",
+            "subject": "AVGO",
+            "object": "event_catalyst",
+            "value": "202",
+            "numeric_value": 202.0,
+            "unit": null,
+            "currency": null,
+            "period": "2025",
+            "is_forecast": false,
+            "evidence_text": "Highlights from J.P. Morgan's 2025 Global Macro Conference",
+            "evidence_span": {
+              "start": 57,
+              "end": 116
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7691,
+              "calibrated": 0.7583,
+              "final": 0.7583
+            }
+          },
+          {
+            "fact_id": "fact_003_ad9d4d07",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "AVGO",
+            "object": "pe",
+            "value": "202",
+            "numeric_value": 202.0,
+            "unit": null,
+            "currency": null,
+            "period": "2026",
+            "is_forecast": false,
+            "evidence_text": "Investors remain constructive on the outlook for the US economy and markets, and see higher capex, AI validation and deregulation as tailwinds that should support market performance going into 2026. However, the fiscal deficit remains elevated, and there are growing concerns about the backlash to the overuse of executi",
+            "evidence_span": {
+              "start": 117,
+              "end": 437
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_004_4004287b",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "AVGO",
+            "object": "pe",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "ve power and whether Trump will be perceived as a lame duck as the midterm elections approach. J.P. Morgan's macro risk takers and research analysts note that there is a strong case for investors to seek a diversified portfolio rather than trying to pick end-game winners.",
+            "evidence_span": {
+              "start": 437,
+              "end": 710
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.597,
+              "calibrated": 0.5931,
+              "final": 0.5931
+            }
+          },
+          {
+            "fact_id": "fact_005_d6bd821a",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "AVGO",
+            "object": "pe",
+            "value": "202",
+            "numeric_value": 202.0,
+            "unit": null,
+            "currency": null,
+            "period": "2025",
+            "is_forecast": false,
+            "evidence_text": "The summary below represents key highlights from speakers featured at the 2025 Global Macro Conference held in New York on November 19, which was conducted under Chatham House rule. Therefore, the commentary below does not necessarily coincide with the opinions of J.P. Morgan research analysts.",
+            "evidence_span": {
+              "start": 711,
+              "end": 1007
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_006_4f0770e5",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "AVGO",
+            "object": "observed_metric",
+            "value": "10",
+            "numeric_value": 10.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# Top 10 Takeaways: Shaky optimism as time remains the ultimate judge",
+            "evidence_span": {
+              "start": 1008,
+              "end": 1078
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_007_47f8a776",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "AVGO",
+            "object": "pe",
+            "value": "1",
+            "numeric_value": 1.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "1. US officials assert that the One Big Beautiful Bill (OBBBA) will supercharge a supply-side disinflationary boom.",
+            "evidence_span": {
+              "start": 1079,
+              "end": 1197
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_008_f7d5c526",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "AVGO",
+            "object": "pe",
+            "value": "2",
+            "numeric_value": 2.0,
+            "unit": null,
+            "currency": null,
+            "period": "2026",
+            "is_forecast": false,
+            "evidence_text": "2. Independent speakers emphasized mounting dissent to Trump's influence and pointed to the possibility that he could enter lame duck status in 2026.",
+            "evidence_span": {
+              "start": 1197,
+              "end": 1349
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_009_c33c3006",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "AVGO",
+            "object": "pe",
+            "value": "3",
+            "numeric_value": 3.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "3. Supreme Court ruling on use of emergency powers to impose tariffs remains a closer call than current market expectations, putting tariff revenue at risk.",
+            "evidence_span": {
+              "start": 1349,
+              "end": 1508
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_010_8d8cffff",
+            "canonical_fact_type": "RISK_SCENARIO_FACT",
+            "raw_type": "RISK_SCENARIO_FACT",
+            "subject": "AVGO",
+            "object": "risk",
+            "value": "4",
+            "numeric_value": 4.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "4. US-China's G2 rivalry is the new Cold War, and chokepoints are the new weapon, with Taiwan tail risk underpriced.",
+            "evidence_span": {
+              "start": 1508,
+              "end": 1627
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7691,
+              "calibrated": 0.7583,
+              "final": 0.7583
+            }
+          },
+          {
+            "fact_id": "fact_011_61f79005",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "AVGO",
+            "object": "pe",
+            "value": "5",
+            "numeric_value": 5.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "5. \"Open plurilateralism\" to redefine global trade relations as \"coalitions of the willing\" form around shared standards.",
+            "evidence_span": {
+              "start": 1627,
+              "end": 1751
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_012_ad316c7b",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "AVGO",
+            "object": "observed_metric",
+            "value": "6",
+            "numeric_value": 6.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "6. AI boom is still viewed as tailwind, but picking individual winners is uncertain.",
+            "evidence_span": {
+              "start": 1751,
+              "end": 1838
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_013_a188fe99",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "AVGO",
+            "object": "pe",
+            "value": "7",
+            "numeric_value": 7.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "7. Europe is facing a slow decline, while Japan's bond yields, Nikkei and JPY are set to rise.",
+            "evidence_span": {
+              "start": 1838,
+              "end": 1935
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_014_e2426051",
+            "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+            "raw_type": "RATING_RECOMMENDATION_FACT",
+            "subject": "AVGO",
+            "object": "rating_recommendation",
+            "value": "8",
+            "numeric_value": 8.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "8. Traditional markets should outperform crypto and private markets, but USD expected to go lower.",
+            "evidence_span": {
+              "start": 1935,
+              "end": 2036
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7691,
+              "calibrated": 0.7583,
+              "final": 0.7583
+            }
+          },
+          {
+            "fact_id": "fact_015_402b8e9c",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "AVGO",
+            "object": "observed_metric",
+            "value": "9",
+            "numeric_value": 9.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "9. Gold prices likely to maintain their ascent, while oil prices should continue to decline.",
+            "evidence_span": {
+              "start": 2036,
+              "end": 2131
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_016_6bd47b5f",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "AVGO",
+            "object": "observed_metric",
+            "value": "10",
+            "numeric_value": 10.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "10. Long-term interest rates are heading higher with global repricing ahead.",
+            "evidence_span": {
+              "start": 2131,
+              "end": 2208
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_017_9fffe98b",
+            "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+            "raw_type": "RATING_RECOMMENDATION_FACT",
+            "subject": "AVGO",
+            "object": "rating_recommendation",
+            "value": "1",
+            "numeric_value": 1.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "The global economy appears resilient in the short term, supported by AI-driven business investment, while households should benefit from modest OBBBA tax changes during 1H26. Yet risks abound, including the possibility of a durable shock to the supply side from the cyclical weakening of the labor market as well as the",
+            "evidence_span": {
+              "start": 2209,
+              "end": 2529
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7691,
+              "calibrated": 0.7583,
+              "final": 0.7583
+            }
+          },
+          {
+            "fact_id": "fact_018_5777b6a0",
+            "canonical_fact_type": "MACRO_POLICY_FACT",
+            "raw_type": "MACRO_POLICY_FACT",
+            "subject": "AVGO",
+            "object": "inflation",
+            "value": "202",
+            "numeric_value": 202.0,
+            "unit": null,
+            "currency": null,
+            "period": "2026",
+            "is_forecast": false,
+            "evidence_text": "ongoing need to address cost of living, affordability concerns and inflation. Politics will also become more complicated in 2026 as midterm elections approach and the administration faces legal challenges and internal party rifts. We reiterate our view that long-term secular trends continue to point to higher interest",
+            "evidence_span": {
+              "start": 2529,
+              "end": 2849
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_019_9f759e1d",
+            "canonical_fact_type": "MACRO_POLICY_FACT",
+            "raw_type": "MACRO_POLICY_FACT",
+            "subject": "AVGO",
+            "object": "inflation",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "rates, upward pressure on prices/inflation, a weaker dollar, lower growth and higher macro volatility.",
+            "evidence_span": {
+              "start": 2849,
+              "end": 2952
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.597,
+              "calibrated": 0.5931,
+              "final": 0.5931
+            }
+          },
+          {
+            "fact_id": "fact_020_33d23221",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "AVGO",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# Chair of Global Research",
+            "evidence_span": {
+              "start": 2953,
+              "end": 2980
+            },
+            "source_provenance": {
+              "source": "JPM",
+              "publish_date_iso": "2025-11-24T00:00:00+00:00",
+              "observation_time": 1763942400
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.4378,
+              "calibrated": 0.4403,
+              "final": 0.4403
+            }
+          }
+        ],
+        "fact_stats": {
+          "fact_count": 20,
+          "fact_type_distribution": {
+            "RISK_SCENARIO_FACT": 2,
+            "EVENT_CATALYST_FACT": 1,
+            "VALUATION_FACT": 8,
+            "OBSERVED_METRIC_FACT": 4,
+            "RATING_RECOMMENDATION_FACT": 2,
+            "MACRO_POLICY_FACT": 2,
+            "EVIDENCE_ONLY_FACT": 1
+          },
+          "avg_fact_confidence": 0.7344,
+          "high_confidence_count": 0,
+          "medium_confidence_count": 17,
+          "low_confidence_count": 3
+        },
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      }
+    ],
+    "random": [
+      {
+        "status": "ok",
+        "doc_id": "c9e100ce45b4",
+        "content_hash": "c9e100ce45b4da8ac57dd37eb7f970f21dcfb67ca921d0a9dcb084f65365b93c",
+        "source_folder": "documents/研报/互联网行业-APP 和 U关于 AI 颠覆的观点-Internet-What APP and U Had to Say About AI Disruption.pdf-5da743bc-a723-413f-a0a4-6f0db088725d",
+        "source_files": {
+          "md": "documents/研报/互联网行业-APP 和 U关于 AI 颠覆的观点-Internet-What APP and U Had to Say About AI Disruption.pdf-5da743bc-a723-413f-a0a4-6f0db088725d/互联网行业-APP 和 U关于 AI 颠覆的观点-Internet-What APP and U Had to Say About AI Disruption.md",
+          "content_list": "documents/研报/互联网行业-APP 和 U关于 AI 颠覆的观点-Internet-What APP and U Had to Say About AI Disruption.pdf-5da743bc-a723-413f-a0a4-6f0db088725d/互联网行业-APP 和 U关于 AI 颠覆的观点-Internet-What APP and U Had to Say About AI Disruption+内容列表.json",
+          "layout": "documents/研报/互联网行业-APP 和 U关于 AI 颠覆的观点-Internet-What APP and U Had to Say About AI Disruption.pdf-5da743bc-a723-413f-a0a4-6f0db088725d/互联网行业-APP 和 U关于 AI 颠覆的观点-Internet-What APP and U Had to Say About AI Disruption+布局.json",
+          "model": "documents/研报/互联网行业-APP 和 U关于 AI 颠覆的观点-Internet-What APP and U Had to Say About AI Disruption.pdf-5da743bc-a723-413f-a0a4-6f0db088725d/ea359820-d396-416f-aa5f-e34c5d145c1f_model.json"
+        },
+        "source": "MS",
+        "source_full_name": "Morgan Stanley",
+        "source_account": "MS",
+        "title": "What APP and U Had to Say About AI Disruption",
+        "subtitle": "Key Takeaways",
+        "language": "en",
+        "publish_date_raw": "February 17, 2026 12:06 AM GMT",
+        "publish_date_iso": "2026-02-17T00:06:00+00:00",
+        "publish_timezone": "GMT",
+        "observation_time": 1771286760,
+        "ingest_time": 1772016694,
+        "doc_type": "Equity Research",
+        "knowledge_depth": "DYNAMIC",
+        "page_count_layout": 16,
+        "page_count_header": null,
+        "page_count_consistent": null,
+        "content_stats": {
+          "block_type_counts": {
+            "text": 247,
+            "list": 14,
+            "header": 51,
+            "table": 7,
+            "page_number": 15,
+            "footer": 8,
+            "image": 14
+          },
+          "table_count": 7,
+          "image_count": 14,
+          "text_count": 247,
+          "list_count": 14
+        },
+        "tickers": [
+          "ABNB",
+          "AMZN",
+          "APP",
+          "AVGO",
+          "BKNG",
+          "DASH",
+          "EA",
+          "EBAY",
+          "EXPE",
+          "GOOGL",
+          "META",
+          "MS",
+          "MTCH",
+          "TTD",
+          "TTWO",
+          "UBER"
+        ],
+        "primary_ticker": "APP",
+        "causal_signals": [
+          "cost",
+          "benefit",
+          "performance",
+          "better",
+          "vs"
+        ],
+        "fact_layer_version": "fact_layer_v2",
+        "facts_v2": [
+          {
+            "fact_id": "fact_001_1fe8e0c5",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# What APP and U Had to Say About AI Disruption",
+            "evidence_span": {
+              "start": 0,
+              "end": 48
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.497,
+              "calibrated": 0.4971,
+              "final": 0.4971
+            }
+          },
+          {
+            "fact_id": "fact_002_e4725caf",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "We lay out key takeaways from APP and U's commentary at earnings, as the companies addressed the AI disruption bear case head on. We came away incrementally confident in their ability to lean into emerging opportunities and adopt these new tools going forward.",
+            "evidence_span": {
+              "start": 49,
+              "end": 310
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.497,
+              "calibrated": 0.4971,
+              "final": 0.4971
+            }
+          },
+          {
+            "fact_id": "fact_003_7369de04",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# Key Takeaways",
+            "evidence_span": {
+              "start": 311,
+              "end": 327
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.4378,
+              "calibrated": 0.4403,
+              "final": 0.4403
+            }
+          },
+          {
+            "fact_id": "fact_004_832d7718",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "APP and U argued AI presents more opportunity than disruption, countering recent AI disruption fears",
+            "evidence_span": {
+              "start": 328,
+              "end": 432
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.497,
+              "calibrated": 0.4971,
+              "final": 0.4971
+            }
+          },
+          {
+            "fact_id": "fact_005_1d6a426a",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "We came away more confident in their ability to navigate any changes in industry dynamics, while leaning into emerging opportunities",
+            "evidence_span": {
+              "start": 432,
+              "end": 568
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.497,
+              "calibrated": 0.4971,
+              "final": 0.4971
+            }
+          },
+          {
+            "fact_id": "fact_006_2a42bd94",
+            "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+            "raw_type": "SUPPLY_CHAIN_FACT",
+            "subject": "APP",
+            "object": "supply",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "We lay out why, if AI increases the supply of games/ad creative, discovery and marketing should also become more valuable, benefiting ad leaders like APP",
+            "evidence_span": {
+              "start": 568,
+              "end": 725
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.6991,
+              "calibrated": 0.6911,
+              "final": 0.6911
+            }
+          },
+          {
+            "fact_id": "fact_007_b11aab49",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "We also address why we believe game engine leaders like U look well positioned to adopt and benefit from emerging AI tools like world models",
+            "evidence_span": {
+              "start": 725,
+              "end": 866
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.497,
+              "calibrated": 0.4971,
+              "final": 0.4971
+            }
+          },
+          {
+            "fact_id": "fact_008_f1aca5a3",
+            "canonical_fact_type": "RISK_SCENARIO_FACT",
+            "raw_type": "RISK_SCENARIO_FACT",
+            "subject": "APP",
+            "object": "risk",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "APP and U Pushed Back on the Recent AI Disruption Narrative, Highlighting Opportunities Rather than Risks... Over the past several weeks, we have seen a sharp derating in video game (and video game adjacent) stocks. We believe the main driver of this weakness has been the fear of potential disruption from world models",
+            "evidence_span": {
+              "start": 867,
+              "end": 1187
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.6991,
+              "calibrated": 0.6911,
+              "final": 0.6911
+            }
+          },
+          {
+            "fact_id": "fact_009_7ae0fbb4",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "and other new AI tools, which we discussed in World Models Are Here...So What Do They Mean for U, RBLX, TTWO and APP?",
+            "evidence_span": {
+              "start": 1187,
+              "end": 1304
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.497,
+              "calibrated": 0.4971,
+              "final": 0.4971
+            }
+          },
+          {
+            "fact_id": "fact_010_afb604ee",
+            "canonical_fact_type": "RISK_SCENARIO_FACT",
+            "raw_type": "RISK_SCENARIO_FACT",
+            "subject": "APP",
+            "object": "risk",
+            "value": "4",
+            "numeric_value": 4.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": ". Similar to our takeaways from RBLX/TTWO (see here), we were encouraged by APP and U's commentary at 4Q results last week, as the companies outlined how genAI could create greater opportunities and more manageable risks than recent price action suggests.",
+            "evidence_span": {
+              "start": 1304,
+              "end": 1560
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.75,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7691,
+              "calibrated": 0.7583,
+              "final": 0.7583
+            }
+          },
+          {
+            "fact_id": "fact_011_5bbf39f6",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "APP",
+            "object": "actual",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "...And We See Mobile Ad Networks Benefiting and Game Engines Adapting: In our view, AI has different implications across ad networks and game engines. We believe ad networks are not only insulated from AI disruption (i.e. they are already using cutting-edge AI to target ads) but ad leaders like APP could actually benef",
+            "evidence_span": {
+              "start": 1561,
+              "end": 1881
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.597,
+              "calibrated": 0.5931,
+              "final": 0.5931
+            }
+          },
+          {
+            "fact_id": "fact_012_34125c03",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "APP",
+            "object": "pe",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "it if AI increases competition in the game ecosystem, driving greater reliance on user acquisition and performance marketing. For game engines, we continue to believe a hybrid approach to game creations is more likely than broad AI displacement. Game development platforms like U have already begun integrating new AI to",
+            "evidence_span": {
+              "start": 1881,
+              "end": 2201
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.597,
+              "calibrated": 0.5931,
+              "final": 0.5931
+            }
+          },
+          {
+            "fact_id": "fact_013_f630ed00",
+            "canonical_fact_type": "POSITIONING_FLOW_FACT",
+            "raw_type": "POSITIONING_FLOW_FACT",
+            "subject": "APP",
+            "object": "flow",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "ols into existing workflows, including the ability to build entire games using natural language prompts. With that in mind, we came away from APP and U's results incrementally confident that AI could be an accelerator, not a disrupter.",
+            "evidence_span": {
+              "start": 2201,
+              "end": 2437
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.597,
+              "calibrated": 0.5931,
+              "final": 0.5931
+            }
+          },
+          {
+            "fact_id": "fact_014_53450592",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "APP",
+            "object": "observed_metric",
+            "value": "2",
+            "numeric_value": 2.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# 2 Key Themes on GenAI from APP and U Earnings",
+            "evidence_span": {
+              "start": 2438,
+              "end": 2486
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_015_a40e8c56",
+            "canonical_fact_type": "OBSERVED_METRIC_FACT",
+            "raw_type": "OBSERVED_METRIC_FACT",
+            "subject": "APP",
+            "object": "observed_metric",
+            "value": "1",
+            "numeric_value": 1.0,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "1) If AI Makes Content More Abundant, Discovery Matters Even More: If AI",
+            "evidence_span": {
+              "start": 2487,
+              "end": 2560
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 1.0,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.9,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.7897,
+              "calibrated": 0.7781,
+              "final": 0.7781
+            }
+          },
+          {
+            "fact_id": "fact_016_ff1bba12",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "# Kavya A Narayanan",
+            "evidence_span": {
+              "start": 2561,
+              "end": 2581
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.75,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.4378,
+              "calibrated": 0.4403,
+              "final": 0.4403
+            }
+          },
+          {
+            "fact_id": "fact_017_cf7e3f04",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+            "evidence_span": {
+              "start": 2582,
+              "end": 2902
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.497,
+              "calibrated": 0.4971,
+              "final": 0.4971
+            }
+          },
+          {
+            "fact_id": "fact_018_91962e53",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "making their investment decision.",
+            "evidence_span": {
+              "start": 2902,
+              "end": 2936
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.497,
+              "calibrated": 0.4971,
+              "final": 0.4971
+            }
+          },
+          {
+            "fact_id": "fact_019_c30b42c7",
+            "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+            "raw_type": "EVIDENCE_ONLY_FACT",
+            "subject": "APP",
+            "object": null,
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+            "evidence_span": {
+              "start": 2937,
+              "end": 3064
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.45,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.6,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.497,
+              "calibrated": 0.4971,
+              "final": 0.4971
+            }
+          },
+          {
+            "fact_id": "fact_020_83652d6a",
+            "canonical_fact_type": "VALUATION_FACT",
+            "raw_type": "VALUATION_FACT",
+            "subject": "APP",
+            "object": "pe",
+            "value": null,
+            "numeric_value": null,
+            "unit": null,
+            "currency": null,
+            "period": null,
+            "is_forecast": false,
+            "evidence_text": "accelerates the pace of game development and lowers the cost of producing ad creative, the result will be more games, ads, and opportunities to experiment. In a more competitive video game ecosystem, we would not only expect APP and U's ad networks to gain scale, we would also expect them to innovate and improve ROAS a",
+            "evidence_span": {
+              "start": 3065,
+              "end": 3385
+            },
+            "source_provenance": {
+              "source": "MS",
+              "publish_date_iso": "2026-02-17T00:06:00+00:00",
+              "observation_time": 1771286760
+            },
+            "confidence": {
+              "breakdown": {
+                "extraction": 0.6,
+                "schema": 0.8,
+                "entity": 0.9,
+                "grounding": 0.92,
+                "numeric": 0.35,
+                "temporal": 0.85,
+                "source": 0.85
+              },
+              "raw": 0.597,
+              "calibrated": 0.5931,
+              "final": 0.5931
+            }
+          }
+        ],
+        "fact_stats": {
+          "fact_count": 20,
+          "fact_type_distribution": {
+            "EVIDENCE_ONLY_FACT": 11,
+            "SUPPLY_CHAIN_FACT": 1,
+            "RISK_SCENARIO_FACT": 2,
+            "OBSERVED_METRIC_FACT": 3,
+            "VALUATION_FACT": 2,
+            "POSITIONING_FLOW_FACT": 1
+          },
+          "avg_fact_confidence": 0.5712,
+          "high_confidence_count": 0,
+          "medium_confidence_count": 5,
+          "low_confidence_count": 15
+        },
+        "quality_flags": [],
+        "quality_score": 0.95,
+        "quality_action": "pass"
+      }
+    ]
+  }
+}

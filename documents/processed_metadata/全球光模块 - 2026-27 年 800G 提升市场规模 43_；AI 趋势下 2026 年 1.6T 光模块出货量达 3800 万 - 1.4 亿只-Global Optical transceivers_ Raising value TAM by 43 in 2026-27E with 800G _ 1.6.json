@@ -1,0 +1,263 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Innolight",
+            "type": "Company"
+        },
+        {
+            "name": "Eoptolink",
+            "type": "Company"
+        },
+        {
+            "name": "TFC Optical",
+            "type": "Company"
+        },
+        {
+            "name": "Landmark",
+            "type": "Company"
+        },
+        {
+            "name": "VPEC",
+            "type": "Company"
+        },
+        {
+            "name": "Ruijie",
+            "type": "Company"
+        },
+        {
+            "name": "Global Optical Transceiver TAM",
+            "type": "Metric"
+        },
+        {
+            "name": "800G Optical Transceiver",
+            "type": "Product"
+        },
+        {
+            "name": "1.6T Optical Transceiver",
+            "type": "Product"
+        },
+        {
+            "name": "AI Servers",
+            "type": "Sector"
+        },
+        {
+            "name": "ASIC Penetration Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "EML",
+            "type": "Product"
+        },
+        {
+            "name": "CW lasers",
+            "type": "Product"
+        },
+        {
+            "name": "SiPh Penetration Rate",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Global Optical Transceiver TAM",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "US$ 43,188 mn",
+                "numeric_value": 43188.0,
+                "unit": "USD_million",
+                "logic": "Raising value TAM by 43% in 2026E following updates in global server outlook.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Global Optical Transceiver TAM",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "US$ 53,579 mn",
+                "numeric_value": 53579.0,
+                "unit": "USD_million",
+                "logic": "Raising value TAM by 46% in 2027E.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "800G Optical Transceiver",
+            "type": "SHIPMENT_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "38 million units",
+                "numeric_value": 38000000.0,
+                "unit": "count",
+                "logic": "800G units raised to 38m (vs. 36m previously) on AI trend.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "1.6T Optical Transceiver",
+            "type": "SHIPMENT_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "14 million units",
+                "numeric_value": 14000000.0,
+                "unit": "count",
+                "logic": "1.6T units raised to 14m (vs. 5m previously) reflecting continuous AI infrastructure cycle.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "800G Optical Transceiver",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-2028E",
+                "value": "34% CAGR",
+                "numeric_value": 0.34,
+                "unit": "percentage",
+                "logic": "Expect 800G and above optical transceiver shipment to grow at a 34% CAGR.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ASIC Penetration Rate",
+            "target": "Global Optical Transceiver TAM",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2027-E",
+                "value": "50%",
+                "numeric_value": 0.5,
+                "unit": "percentage",
+                "logic": "ASIC penetration rate raised to 50% in 2027E (vs. 45% previously), positive to demand.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Innolight",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Buy rated as an optical transceiver maker in the AI trend.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Eoptolink",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Buy rated as an optical transceiver maker.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "TFC Optical",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Buy rated as an optical engines maker.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Landmark",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Buy rated as a CW lasers or Epiwafer supplier.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "VPEC",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Buy rated as a CW lasers or Epiwafer supplier.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Ruijie",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Buy rated as a data center switch provider.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "EML",
+            "target": "Global Optical Transceiver TAM",
+            "type": "SUPPLY_CONSTRAINT",
+            "properties": {
+                "year": "2026",
+                "value": "Upstream constraint",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "EML and CW lasers supply remain key factors impacting delivery.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "800G Optical Transceiver",
+            "target": "SiPh Penetration Rate",
+            "type": "PERFORMANCE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Positive",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "800G and above shipment driving SiPh (Silicon Photonics) penetration.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        }
+    ]
+}

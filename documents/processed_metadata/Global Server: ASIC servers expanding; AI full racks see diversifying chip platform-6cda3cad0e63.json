@@ -1,0 +1,163 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "AI Server",
+            "type": "Sector"
+        },
+        {
+            "name": "ASIC AI Server",
+            "type": "Sector"
+        },
+        {
+            "name": "Full Rack Server",
+            "type": "Product"
+        },
+        {
+            "name": "Wiwynn",
+            "type": "Company"
+        },
+        {
+            "name": "Wistron",
+            "type": "Company"
+        },
+        {
+            "name": "Hon Hai",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "AMD Helios",
+            "type": "Product"
+        },
+        {
+            "name": "GPU",
+            "type": "Sector"
+        },
+        {
+            "name": "Cloud Capex",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Full Rack Server",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "55k units",
+                "numeric_value": 55000.0,
+                "unit": "racks",
+                "logic": "Expect total rack-level servers to reach 55k in 2026, driven by diversifying chip platforms like AMD Helios.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "ASIC AI Server",
+            "type": "MARKET_SHARE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "40% of AI chips",
+                "numeric_value": 0.4,
+                "unit": "percentage",
+                "logic": "Accelerating ASIC adoption leads to a 40% share of AI chips in 2026, rising to 50% by 2027.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Server",
+            "target": "AI Server",
+            "type": "SHIPMENT_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "1,987k units",
+                "numeric_value": 1987.0,
+                "unit": "k_units",
+                "logic": "Total AI server shipment (8-GPU equivalent) estimated at 1,987k units for 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ASIC AI Server",
+            "target": "AI Server",
+            "type": "SHIPMENT_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "1,302k units",
+                "numeric_value": 1302.0,
+                "unit": "k_units",
+                "logic": "ASIC-based server shipments expected to catch up with GPU units by 2027.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Wiwynn",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Beneficiary of the continuous AI infrastructure cycle and high-power AI server demand.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "TSMC",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy (on CL)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Critical foundry partner for both GPU and ASIC AI chip production.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AMD Helios",
+            "target": "Full Rack Server",
+            "type": "PRODUCT_IMPACT",
+            "properties": {
+                "year": "2026",
+                "value": "Platform diversification",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AMD's Helios rack drives the expansion of full-rack server estimates to include non-Nvidia platforms.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Cloud Capex",
+            "target": "AI Server",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2025-2027",
+                "value": "Volume increase",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Increased US and China cloud capex supports higher volume estimates for high-power AI servers.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        }
+    ]
+}

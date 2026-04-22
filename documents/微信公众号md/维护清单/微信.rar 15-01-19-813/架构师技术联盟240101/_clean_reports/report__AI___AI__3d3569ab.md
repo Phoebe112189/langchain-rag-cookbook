@@ -1,0 +1,115 @@
+# 删除报告：AI芯片基础_详谈AI异构专用处理器.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/AI芯片基础_详谈AI异构专用处理器.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__AI___AI__3d3569ab.md
+
+## 统计
+- 原始行数: 158
+- 正则后行数: 60
+- 最终行数: 60
+- 正则删除行数(估算): 48
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 48
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAH1TNYkIQC8lhxFZxIXaKFFzicA8bLNngyrrK4vX9QwqytL3cSgS846Dzx1lMcTWdSA3d5fTJ3SAA/0?wx_fmt=jpeg)
+- 浩仔 浩仔 [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAH1TNYkIQC8lhxFZxIXaKF5jnQFvc8YZaOyeTDm2LU5ADpgxicNEMaDHjZH5TZmibjKTjH56BicMFjQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- 本文所有资料都已上传至“智能计算芯知识”。如“270+份DeepSeek技术报告合集”，“《100+份AI芯片技术修炼合集》”，“《10+份Manus技术报告合集》”，加入星球获取严选精华技术报告，提供打包下载，内容持续更新...
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanczMbZO2w1QV4XEAkaicicUJoLWRtb3yUC616rVGcFmZawwEf7ZQBrEeg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanDdUsguxkPLGvBoOF5G8N5S0Gu6zpclHBibPM6qucicaHY3oWibRAUQXzg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan8Kwr417VtCjfIxsStEggV34O0Ty4Eg0jGTk0hfOSm9YOYF9orqZJBw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanwyWiaR0sOAYe1y3PNmOoicOQYE9lobFglqfpFcFDQh0NrxdZYMib6XeAw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKandx0bibk4lfZ9BYRpUrQ0PsIqLjyqNlFATmdODPAFBiarRExU9iaTFRiaIA/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanqdFwErauGUl1X6SKeSPSbVMx4w7CPIHuibYJYKBicR1Q9bHfrt601ztg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanhaNzBFfQben1ZcwTIJSlJw0HtIyoeKkibBxoPL6YhibPGmrIQSKsWOzg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanJqbhtPibA3ibzH1E0aBkzuWaf3kiaial6DAn8EmpLUiaB7brOdxJDwT7HBw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan1rnicJ4G0TbFw82OicEPZV7rsw6l37GWp3dbjAOhSz0RtxUU5GVceyNA/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanP4oLawt6dePoPPRGCBtFyCwqhn2CUfqco0Vrb18m8lWib1xcBrlzmWw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanhIWJCpavp2zia47yBPiaLSg1yWC474H65icpKCBCKDhaOsbPbnG7hs4fg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan3H3K3ZBCLgKkkvOuYODYnEpY5ephDrTlHUEABKRsNiamkyzcu64DMJQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKansXHAYsaUMyGEdxlV4sAQmKljuJXwfgPsDE2txQ15kfYoXDuMeuib8UA/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKandib6cFlEegWceWpj15aO7xhJqFcwEXa5usTibkUN1Zzglnd9c1hClHBA/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanBJIZZqxZyej518V4yYJSGAt87SNPickrsmLx4KrwCtpgx27WJ0eD8Pg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan93fjydCyicI2fLa2ZUHl8hsMqhGWBCgibTxXGN6yeFdWPias9W83MqqKQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanAx6Z4htMBxuwyH2Ov0FcVqgCzlIUYyJicXmFBlMUQVicwZvfQ0h7b6TQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanEzInWNfB05pt9S9TBstkewo79kicuqvw8bdWuFibGXlBXj9pUoGKWcDw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanQ7Xezyu4zp6oOcIZxB97PuYibaNQC3gySDvvNhASNzjeuQPYJ9VGM7A/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanLVLySl2dic6iajTKmBLzqn7j9SjuFbFgQFDibUXWAy77LdKcU6kiccLBYQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanP5xRwEb3FWJibib1xKzWWiaPYgZeqzCyDiawM6wBjeuXRVicS3pGQWicLDxQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanR5JQvIHsVpY34TfoLicGdlDiah6snLxtOUIFW6ibsT9IGd2TGk6DYibUbg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanPuyiacqwQQYh6xm8Tibo5PjHv5SibZvakWjDzwBIbhRgiabyUek0KkyHsw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan8gkabLicCLDfWV1jmyicviabaUDd5wYjZIyhvwHDc6ibgWD3rQHb8bz9oA/640?wx_fmt=jpeg)
+- 未完待续，请参考完整版报告“《100+份AI芯片技术修炼合集》”，获取更多内容......
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续微店原创资料所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAH1TNYkIQC8lhxFZxIXaKFFzicA8bLNngyrrK4vX9QwqytL3cSgS846Dzx1lMcTWdSA3d5fTJ3SAA/0?wx_fmt=jpeg)
+- 浩仔 浩仔 [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAH1TNYkIQC8lhxFZxIXaKF5jnQFvc8YZaOyeTDm2LU5ADpgxicNEMaDHjZH5TZmibjKTjH56BicMFjQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- 本文所有资料都已上传至“智能计算芯知识”。如“270+份DeepSeek技术报告合集”，“《100+份AI芯片技术修炼合集》”，“《10+份Manus技术报告合集》”，加入星球获取严选精华技术报告，提供打包下载，内容持续更新...
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanczMbZO2w1QV4XEAkaicicUJoLWRtb3yUC616rVGcFmZawwEf7ZQBrEeg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanDdUsguxkPLGvBoOF5G8N5S0Gu6zpclHBibPM6qucicaHY3oWibRAUQXzg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan8Kwr417VtCjfIxsStEggV34O0Ty4Eg0jGTk0hfOSm9YOYF9orqZJBw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanwyWiaR0sOAYe1y3PNmOoicOQYE9lobFglqfpFcFDQh0NrxdZYMib6XeAw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKandx0bibk4lfZ9BYRpUrQ0PsIqLjyqNlFATmdODPAFBiarRExU9iaTFRiaIA/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanqdFwErauGUl1X6SKeSPSbVMx4w7CPIHuibYJYKBicR1Q9bHfrt601ztg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanhaNzBFfQben1ZcwTIJSlJw0HtIyoeKkibBxoPL6YhibPGmrIQSKsWOzg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanJqbhtPibA3ibzH1E0aBkzuWaf3kiaial6DAn8EmpLUiaB7brOdxJDwT7HBw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan1rnicJ4G0TbFw82OicEPZV7rsw6l37GWp3dbjAOhSz0RtxUU5GVceyNA/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanP4oLawt6dePoPPRGCBtFyCwqhn2CUfqco0Vrb18m8lWib1xcBrlzmWw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanhIWJCpavp2zia47yBPiaLSg1yWC474H65icpKCBCKDhaOsbPbnG7hs4fg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan3H3K3ZBCLgKkkvOuYODYnEpY5ephDrTlHUEABKRsNiamkyzcu64DMJQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKansXHAYsaUMyGEdxlV4sAQmKljuJXwfgPsDE2txQ15kfYoXDuMeuib8UA/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKandib6cFlEegWceWpj15aO7xhJqFcwEXa5usTibkUN1Zzglnd9c1hClHBA/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanBJIZZqxZyej518V4yYJSGAt87SNPickrsmLx4KrwCtpgx27WJ0eD8Pg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan93fjydCyicI2fLa2ZUHl8hsMqhGWBCgibTxXGN6yeFdWPias9W83MqqKQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanAx6Z4htMBxuwyH2Ov0FcVqgCzlIUYyJicXmFBlMUQVicwZvfQ0h7b6TQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanEzInWNfB05pt9S9TBstkewo79kicuqvw8bdWuFibGXlBXj9pUoGKWcDw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanQ7Xezyu4zp6oOcIZxB97PuYibaNQC3gySDvvNhASNzjeuQPYJ9VGM7A/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanLVLySl2dic6iajTKmBLzqn7j9SjuFbFgQFDibUXWAy77LdKcU6kiccLBYQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanP5xRwEb3FWJibib1xKzWWiaPYgZeqzCyDiawM6wBjeuXRVicS3pGQWicLDxQ/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanR5JQvIHsVpY34TfoLicGdlDiah6snLxtOUIFW6ibsT9IGd2TGk6DYibUbg/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKanPuyiacqwQQYh6xm8Tibo5PjHv5SibZvakWjDzwBIbhRgiabyUek0KkyHsw/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQUDYib8PbhlOSMAsPJ2KKan8gkabLicCLDfWV1jmyicviabaUDd5wYjZIyhvwHDc6ibgWD3rQHb8bz9oA/640?wx_fmt=jpeg)
+- 未完待续，请参考完整版报告“《100+份AI芯片技术修炼合集》”，获取更多内容......
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续微店原创资料所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)
+- [阅读原文](javascript:;)

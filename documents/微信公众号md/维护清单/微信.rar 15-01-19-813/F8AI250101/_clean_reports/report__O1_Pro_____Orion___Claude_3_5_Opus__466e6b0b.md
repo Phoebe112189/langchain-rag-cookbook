@@ -1,0 +1,109 @@
+# 删除报告：缩放定律___O1_Pro_架构_推理训练基础设施_Orion_和_Claude_3_5_Opus_失败_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/缩放定律___O1_Pro_架构_推理训练基础设施_Orion_和_Claude_3_5_Opus_失败_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__O1_Pro_____Orion___Claude_3_5_Opus__466e6b0b.md
+
+## 统计
+- 原始行数: 342
+- 正则后行数: 288
+- 最终行数: 288
+- 正则删除行数(估算): 45
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 45
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCd6LqjbbfZU3UtnibLib0KuTyDc51nahAQ508K8jiawmMhM3JEn6TaVEIWQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdybERBRWuicgABp1sR8zAKlvqlOysftXoaUPVS7uYqVia3qxd7ECGUWNA/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdqAEWS0MdgPHMPCricS2H9bWkgscfwV4obqCo5qMUvKolD3xKtHyfv3Q/640?wx_fmt=png&from=appmsg)尽管存在这种焦虑，大型人工智能实验室和超大规模企业加速数据中心建设和资本支出的做法不言而喻。从亚马逊投入大量资金加速其Trainium2 定制芯片并为 Anthropic 准备 40 万颗芯片（预计总 IT 和数据中心投资为 65 亿美元），到Meta 计划于 2026 年在路易斯安那州建设 2GW 数据中心，再到 OpenAI 和谷歌为克服单站点功率限制而制定的积极多数据中心训练计划——关键决策者似乎坚定地相信扩展定律仍然存在且运行良好。为什么？
+- 现实情况是，除了简单地关注预训练之外，还有更多的维度可以进行扩展，而预训练一直是大多数兼职预测者的唯一关注点。OpenAI 的 o1 版本已经证明了推理模型的实用性和潜力，为扩展开辟了一个尚未探索的新维度。然而，这并不是唯一一种随着计算规模扩大而显著提高模型性能的技术。其他通过增加计算量来改进模型的领域包括合成数据生成、近端策略优化 (PPO)、功能验证器和其他用于推理的训练基础设施。扩展的沙地仍在变化和发展，随之而来的是整个人工智能开发过程的持续加速。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdibPZr7sELLJngy8BnDImibjWh4j0OG5lGmR4SYmlLh2B7ibD9W98jO5Zw/640?wx_fmt=png&from=appmsg)
+- 来源：1970 年至 2015 年 CPU 晶体管密度、时钟速度、功率和性能 – Charles Leggett
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdhOcVc5EiaygJp1BXUVGkEVwazG482weG7WFEE3baAJRhXvMRA3yScVg/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdn70mX3ssGGpicMQEPxIXVGtvf9huhtB8hFPqyjBrcqPicXLI4jsNDiaqg/640?wx_fmt=png&from=appmsg)
+- 来源：RE-Bench：评估语言模型代理与人类专家的前沿人工智能研发能力
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdrpO3dnpQdUO3NpQibXPAHN2eWtNS6vXYWJ8JjuM1GSkSd6k2z9UfFMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdbtGK0huIwgrPAUicEjx74vT7MYxafGf30cpZWdRMjc8TnJFXH8W1yRA/640?wx_fmt=png&from=appmsg)
+- 来源：Meta
+- 另一个趋势是使用另一个 LLM 作为评判者。Meta 使用另一个早期版本的 Llama 3 作为拒绝采样器，充当非严格可执行代码（即伪代码）的评判者，并根据代码的正确性和风格对输出进行“通过”或“失败”的评级。在某些情况下，拒绝采样是通过同时运行的多种模型对模型进行评级来完成的。虽然在网上这比人工数据便宜，但很难实现这样的自动评判合唱。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdwyQxvzHTuJh2EDHnLvK7BEgdgD3zvGan7CKWJicJxA3Dkl0BiaAHXCNg/640?wx_fmt=png&from=appmsg)
+- 来源：Huggingface
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdU88bPicW2vcCmKCn9iakb4xM1H35VKUIRZMmrls5lpock3RdL9iaQehGg/640?wx_fmt=png&from=appmsg)
+- 来源：Huggingface
+- 对于 PPO 来说，策略指的是前面提到的使用策略模型来指示代理或模型的行为，近端指的是算法仅逐渐更新策略的方法，优化指的是通过从奖励模型提供反馈来改进策略模型，从而优化预期累积奖励的过程，从而迭代改进策略。 
+- 强化学习与人类反馈 (RLHF) 一直是协调 LLM 并使其变得有用的主要技术，也是 ChatGPT 爆炸式增长的主要因素。它通常利用基于策略的学习，即使用基于人类反馈进行学习的奖励模型来更新驱动模型行为的策略。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCd6L29PQwY7ZOGQliaHVzy7WibCqZVfMl6Epb6QepYHHNTEWDqOMyTWyicQ/640?wx_fmt=png&from=appmsg)
+- 来源：Meta
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCd985GFoXQbxmUAXUqlIECCOVUrznIhYvmKE20lxgUmxRauCYhQwNOMA/640?wx_fmt=png&from=appmsg)
+- 来源：Meta
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCd8TJ3Wg26ibwvic028bsyGtGmMfu2UelyhYSpeWFTDuUz5K8NuNHIK4Kw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdpWSGPDdlvswh17n1ib0Kan3U441I4WPgSicaKPmXVWXNh3w65XzC9XKw/640?wx_fmt=png&from=appmsg)
+- 来源：人择宪法人工智能：来自人工智能反馈的无害性
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdX03aibm4WqSIicJeZ1fgfkHgulNQtt48QTNCuPX5cia5gAELq2WqDaPow/640?wx_fmt=png&from=appmsg)
+- 来源：让我们一步步验证
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdLR1dj3F9S6JmKU4GFFqF7RKntnvibmoyYDsWpYBmvm0QFjibdvKCqibPA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdlPrIiciaBaZibXZ8vjhaEbKrW7tl5ZiaiaUPzcosOCzlrRGVzXZrsOI4jQQ/640?wx_fmt=png&from=appmsg)
+- 来源：让我们一步步验证
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdcAyVCnBgdDXeALUJjKd3WyrVqeHMTee0FIobkrHicOZVo4iaPtzzVY9w/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdajWpE2UQc7sLHZaHPDCwoBQh0TJ8Azu1DoJQLjFVpum1B6lJwKbu9Q/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- 正如我们从评估和下面的图表中看到的那样，GPT-4o 只需一次尝试就能击败其他模型。扩展测试时间计算的最简单方法是简单地增加同时运行的样本数量，从而有效地引导无限猴子定理。论文《大型语言猴子》表明，简单地重复采样可以扩展推理时间计算并产生更好的结果。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdJIQoU5uhX6qYl73bfJaI6RhneUDYeQ1a5PhF7GVCHicBzeT2cHyo5rA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdtPibbYZFQvUhL0pUuzD45Rf2BroVeWoWhl7xZBaiaH5lgIy9RNIJSPGQ/640?wx_fmt=jpeg&from=appmsg)
+- “这是最好的时代，这是最迷茫的时代”  
+- 来源：辛普森一家
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdsfSC4HXnFADaNC7XYFxdCGVekxo7eaMqTCVyrj9TF8QyFOKgic6uXlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdUayvRtek8F9YpbCsicWkiadyMrdqRIyqCphIFzLVC8EPXpM50SWs8g8g/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCd6LqjbbfZU3UtnibLib0KuTyDc51nahAQ508K8jiawmMhM3JEn6TaVEIWQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdybERBRWuicgABp1sR8zAKlvqlOysftXoaUPVS7uYqVia3qxd7ECGUWNA/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdqAEWS0MdgPHMPCricS2H9bWkgscfwV4obqCo5qMUvKolD3xKtHyfv3Q/640?wx_fmt=png&from=appmsg)尽管存在这种焦虑，大型人工智能实验室和超大规模企业加速数据中心建设和资本支出的做法不言而喻。从亚马逊投入大量资金加速其Trainium2 定制芯片并为 Anthropic 准备 40 万颗芯片（预计总 IT 和数据中心投资为 65 亿美元），到Meta 计划于 2026 年在路易斯安那州建设 2GW 数据中心，再到 OpenAI 和谷歌为克服单站点功率限制而制定的积极多数据中心训练计划——关键决策者似乎坚定地相信扩展定律仍然存在且运行良好。为什么？
+- 现实情况是，除了简单地关注预训练之外，还有更多的维度可以进行扩展，而预训练一直是大多数兼职预测者的唯一关注点。OpenAI 的 o1 版本已经证明了推理模型的实用性和潜力，为扩展开辟了一个尚未探索的新维度。然而，这并不是唯一一种随着计算规模扩大而显著提高模型性能的技术。其他通过增加计算量来改进模型的领域包括合成数据生成、近端策略优化 (PPO)、功能验证器和其他用于推理的训练基础设施。扩展的沙地仍在变化和发展，随之而来的是整个人工智能开发过程的持续加速。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdibPZr7sELLJngy8BnDImibjWh4j0OG5lGmR4SYmlLh2B7ibD9W98jO5Zw/640?wx_fmt=png&from=appmsg)
+- 来源：1970 年至 2015 年 CPU 晶体管密度、时钟速度、功率和性能 – Charles Leggett
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdhOcVc5EiaygJp1BXUVGkEVwazG482weG7WFEE3baAJRhXvMRA3yScVg/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdn70mX3ssGGpicMQEPxIXVGtvf9huhtB8hFPqyjBrcqPicXLI4jsNDiaqg/640?wx_fmt=png&from=appmsg)
+- 来源：RE-Bench：评估语言模型代理与人类专家的前沿人工智能研发能力
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdrpO3dnpQdUO3NpQibXPAHN2eWtNS6vXYWJ8JjuM1GSkSd6k2z9UfFMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdbtGK0huIwgrPAUicEjx74vT7MYxafGf30cpZWdRMjc8TnJFXH8W1yRA/640?wx_fmt=png&from=appmsg)
+- 来源：Meta
+- 另一个趋势是使用另一个 LLM 作为评判者。Meta 使用另一个早期版本的 Llama 3 作为拒绝采样器，充当非严格可执行代码（即伪代码）的评判者，并根据代码的正确性和风格对输出进行“通过”或“失败”的评级。在某些情况下，拒绝采样是通过同时运行的多种模型对模型进行评级来完成的。虽然在网上这比人工数据便宜，但很难实现这样的自动评判合唱。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdwyQxvzHTuJh2EDHnLvK7BEgdgD3zvGan7CKWJicJxA3Dkl0BiaAHXCNg/640?wx_fmt=png&from=appmsg)
+- 来源：Huggingface
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdU88bPicW2vcCmKCn9iakb4xM1H35VKUIRZMmrls5lpock3RdL9iaQehGg/640?wx_fmt=png&from=appmsg)
+- 来源：Huggingface
+- 对于 PPO 来说，策略指的是前面提到的使用策略模型来指示代理或模型的行为，近端指的是算法仅逐渐更新策略的方法，优化指的是通过从奖励模型提供反馈来改进策略模型，从而优化预期累积奖励的过程，从而迭代改进策略。 
+- 强化学习与人类反馈 (RLHF) 一直是协调 LLM 并使其变得有用的主要技术，也是 ChatGPT 爆炸式增长的主要因素。它通常利用基于策略的学习，即使用基于人类反馈进行学习的奖励模型来更新驱动模型行为的策略。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCd6L29PQwY7ZOGQliaHVzy7WibCqZVfMl6Epb6QepYHHNTEWDqOMyTWyicQ/640?wx_fmt=png&from=appmsg)
+- 来源：Meta
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCd985GFoXQbxmUAXUqlIECCOVUrznIhYvmKE20lxgUmxRauCYhQwNOMA/640?wx_fmt=png&from=appmsg)
+- 来源：Meta
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCd8TJ3Wg26ibwvic028bsyGtGmMfu2UelyhYSpeWFTDuUz5K8NuNHIK4Kw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdpWSGPDdlvswh17n1ib0Kan3U441I4WPgSicaKPmXVWXNh3w65XzC9XKw/640?wx_fmt=png&from=appmsg)
+- 来源：人择宪法人工智能：来自人工智能反馈的无害性
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdX03aibm4WqSIicJeZ1fgfkHgulNQtt48QTNCuPX5cia5gAELq2WqDaPow/640?wx_fmt=png&from=appmsg)
+- 来源：让我们一步步验证
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdLR1dj3F9S6JmKU4GFFqF7RKntnvibmoyYDsWpYBmvm0QFjibdvKCqibPA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdlPrIiciaBaZibXZ8vjhaEbKrW7tl5ZiaiaUPzcosOCzlrRGVzXZrsOI4jQQ/640?wx_fmt=png&from=appmsg)
+- 来源：让我们一步步验证
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdcAyVCnBgdDXeALUJjKd3WyrVqeHMTee0FIobkrHicOZVo4iaPtzzVY9w/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdajWpE2UQc7sLHZaHPDCwoBQh0TJ8Azu1DoJQLjFVpum1B6lJwKbu9Q/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- 正如我们从评估和下面的图表中看到的那样，GPT-4o 只需一次尝试就能击败其他模型。扩展测试时间计算的最简单方法是简单地增加同时运行的样本数量，从而有效地引导无限猴子定理。论文《大型语言猴子》表明，简单地重复采样可以扩展推理时间计算并产生更好的结果。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdJIQoU5uhX6qYl73bfJaI6RhneUDYeQ1a5PhF7GVCHicBzeT2cHyo5rA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdtPibbYZFQvUhL0pUuzD45Rf2BroVeWoWhl7xZBaiaH5lgIy9RNIJSPGQ/640?wx_fmt=jpeg&from=appmsg)
+- “这是最好的时代，这是最迷茫的时代”  
+- 来源：辛普森一家
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdsfSC4HXnFADaNC7XYFxdCGVekxo7eaMqTCVyrj9TF8QyFOKgic6uXlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJfbaRkyEKiceh2PKCPsXibCdUayvRtek8F9YpbCsicWkiadyMrdqRIyqCphIFzLVC8EPXpM50SWs8g8g/640?wx_fmt=png&from=appmsg)

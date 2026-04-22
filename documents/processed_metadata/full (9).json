@@ -1,0 +1,107 @@
+{
+    "company_focus": "J.P. Morgan",
+    "entities": [
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "NVDA",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "Oracle",
+            "type": "Company"
+        },
+        {
+            "name": "OpenAI",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Alphabet",
+            "type": "Company"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "Information Technology",
+            "type": "Sector"
+        },
+        {
+            "name": "Michael Cembalest",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "AI Related Companies (42 stocks)",
+            "target": "S&P 500 Earnings",
+            "type": "Contribution",
+            "properties": {
+                "year": "2022-2025",
+                "value": "65%-75%",
+                "logic": "自ChatGPT发布以来，AI相关公司贡献了标普500指数大部分收益、利润和资本支出"
+            }
+        },
+        {
+            "source": "Hyperscalers (4 Companies)",
+            "target": "Capex and R&D",
+            "type": "Investment",
+            "properties": {
+                "year": "2022-2025",
+                "value": "$1.3 trillion",
+                "logic": "四家超级计算公司在生成式AI领域的累计支出"
+            }
+        },
+        {
+            "source": "Meta",
+            "target": "Capex and R&D share of Revenue",
+            "type": "Metric",
+            "properties": {
+                "year": "2025",
+                "value": "70%",
+                "logic": "Meta为在AI军备竞赛中保持竞争力，激进增加了支出占比"
+            }
+        },
+        {
+            "source": "Oracle",
+            "target": "Stock Price",
+            "type": "Market_Performance",
+            "properties": {
+                "year": "2025",
+                "value": "-35%",
+                "logic": "受债务融资压力和信贷利差上升影响"
+            }
+        },
+        {
+            "source": "OpenAI",
+            "target": "Revenue",
+            "type": "Forecast",
+            "properties": {
+                "year": "2027-E",
+                "value": "$90 bn",
+                "logic": "OpenAI内部预测数据，较2025年中的预测上调了50%"
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "US Self-sufficiency",
+            "type": "Forecast",
+            "properties": {
+                "year": "2028-2030E",
+                "value": "30%-35%",
+                "logic": "即使亚利桑那工厂投产，美国在先进制程（<5nm）生产上仍高度依赖台湾"
+            }
+        }
+    ]
+}

@@ -1,0 +1,167 @@
+{
+    "company_focus": "Bernstein",
+    "entities": [
+        {
+            "name": "Bernstein",
+            "type": "Company"
+        },
+        {
+            "name": "ASML",
+            "type": "Company"
+        },
+        {
+            "name": "Besi",
+            "type": "Company"
+        },
+        {
+            "name": "Infineon (IFX)",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Micron",
+            "type": "Company"
+        },
+        {
+            "name": "DRAM Super Cycle",
+            "type": "Macro"
+        },
+        {
+            "name": "1c Node",
+            "type": "Product"
+        },
+        {
+            "name": "HBM4",
+            "type": "Product"
+        },
+        {
+            "name": "AI Server Power",
+            "type": "Sector"
+        },
+        {
+            "name": "Hybrid Bonding",
+            "type": "Product"
+        },
+        {
+            "name": "Fluxless TCB",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Bernstein",
+            "target": "ASML",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Outperform (Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Upgraded to Top Pick; beneficiary of the DRAM super cycle and higher litho intensity in 1c node.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bernstein",
+            "target": "ASML",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "€1,300",
+                "numeric_value": 1300.0,
+                "unit": "EUR",
+                "logic": "Target price implies 32% upside as ASML trades at trough premium levels.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ASML",
+            "target": "1c Node",
+            "type": "TECHNOLOGY_LEADERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "28% Litho Intensity",
+                "numeric_value": 0.28,
+                "unit": "percentage",
+                "logic": "Litho intensity for 1c node is significantly higher than previous nodes (20-24%).",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bernstein",
+            "target": "Besi",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Outperform (Trimmed PT)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Maintained Outperform but flagged near-term downward revisions due to slower tech adoption.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Besi",
+            "target": "Fluxless TCB",
+            "type": "ADOPTION_DELAY",
+            "properties": {
+                "year": "2026",
+                "value": "8% Revenue Cut",
+                "numeric_value": -0.08,
+                "unit": "percentage",
+                "logic": "HBM4 can now be manufactured with existing flux-based TCB, slowing the move to Besi's fluxless tools.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Infineon (IFX)",
+            "target": "AI Server Power",
+            "type": "GROWTH_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "€1.5Bn Revenue",
+                "numeric_value": 1500000000.0,
+                "unit": "EUR",
+                "logic": "AI power revenue expected to double in FY26, contributing 10% of total revenue.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Bernstein",
+            "target": "Infineon (IFX)",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "€51",
+                "numeric_value": 51.0,
+                "unit": "EUR",
+                "logic": "Target P/E of 22x driven by AI power growth and margin expansion.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "ASML",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "3nm expansion",
+                "numeric_value": 190000.0,
+                "unit": "kwpm",
+                "logic": "TSMC expanding 3nm capacity to 180-200kwpm, which has the highest litho intensity.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        }
+    ]
+}

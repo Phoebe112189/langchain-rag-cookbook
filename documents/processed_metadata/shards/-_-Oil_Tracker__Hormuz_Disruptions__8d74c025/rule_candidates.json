@@ -1,0 +1,1661 @@
+{
+  "status": "ok",
+  "doc_id": "f33940ded0dd",
+  "doc_id_v2": "8dc98a8d99183c98cbc2",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "f33940ded0dd60b2c507b0a7c06f4c996086a1e3e3d0c0e96ac6ccf03d953287",
+  "source_path_canonical": "documents/研报/原油追踪 -霍尔木兹海峡供应中断影响分析-oil tracker_ hormuz disruptions/原油追踪 -霍尔木兹海峡供应中断影响分析-oil tracker_ hormuz disruptions.md",
+  "source_folder": "documents/研报/原油追踪 -霍尔木兹海峡供应中断影响分析-Oil Tracker_ Hormuz Disruptions",
+  "source_files": {
+    "md": "documents/研报/原油追踪 -霍尔木兹海峡供应中断影响分析-Oil Tracker_ Hormuz Disruptions/原油追踪 -霍尔木兹海峡供应中断影响分析-Oil Tracker_ Hormuz Disruptions.md",
+    "content_list": "documents/研报/原油追踪 -霍尔木兹海峡供应中断影响分析-Oil Tracker_ Hormuz Disruptions/原油追踪 -霍尔木兹海峡供应中断影响分析-Oil Tracker_ Hormuz Disruptions+内容列表.json",
+    "layout": "documents/研报/原油追踪 -霍尔木兹海峡供应中断影响分析-Oil Tracker_ Hormuz Disruptions/原油追踪 -霍尔木兹海峡供应中断影响分析-Oil Tracker_ Hormuz Disruptions+布局.json",
+    "model": "documents/研报/原油追踪 -霍尔木兹海峡供应中断影响分析-Oil Tracker_ Hormuz Disruptions/e06f65f9-b7cd-4c39-b931-62d9ca7bdc12_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Oil Tracker: Hormuz Disruptions",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [
+    "yulia.grigsby@gs.com",
+    "alexandra.paulus@gs.com",
+    "filippo.cuscito@gs.com",
+    "daan.struyven@gs.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "10 March 2026",
+  "publish_date_iso": "2026-03-10T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1773100800,
+  "ingest_time": 1774437291,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 17,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 74,
+      "list": 6,
+      "header": 52,
+      "footer": 17,
+      "page_number": 16,
+      "image": 26,
+      "table": 4
+    },
+    "table_count": 4,
+    "image_count": 26,
+    "text_count": 74,
+    "list_count": 6
+  },
+  "tickers": [
+    "CME",
+    "GS",
+    "ICE",
+    "MAR",
+    "SPGI"
+  ],
+  "primary_ticker": "MAR",
+  "causal_signals": [
+    "cost",
+    "capacity",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_392fe629",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MAR",
+      "object": "forecast",
+      "value": "19.4m",
+      "numeric_value": 19.4,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Low trend for Hormuz flows. Estimated oil flows through the Strait of Hormuz (SoH) based on reported vessel counts are down 19.4mb/d to 0.6mb/d (4-day moving average).",
+      "evidence_span": {
+        "start": 35,
+        "end": 203
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_7dc90b79",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "15.4m",
+      "numeric_value": 15.4,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "■ Risk of low Persian Gulf exports for longer. The net hit to Persian Gulf exports is slightly less extreme at 15.4mb/d (4-day moving average) because estimated redirection via the ports in Yanbu (Red Sea, Saudi Arabia) and Fujairah (Gulf of Oman, UAE) has recently picked up to 4.0mb/d (4-day moving average). As Persia",
+      "evidence_span": {
+        "start": 573,
+        "end": 893
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_5aef29e4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "6.3m",
+      "numeric_value": 6.3,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "□ Crude. Estimates of Middle East crude production shut-ins average 6.3mb/d across Kpler, Argus, and Bloomberg. We assume crude production to fully ramp up within 4 weeks after reopening.",
+      "evidence_span": {
+        "start": 1114,
+        "end": 1305
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_194def6b",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "$1.7",
+      "numeric_value": 1.7,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Refined products. We estimate refinery outages in the Middle East (both precautionary and due to physical damages) at about $1.7\\mathrm{mb / d}$ . We assume non-damaged units to ramp-up refinery runs within 3 weeks after reopening.",
+      "evidence_span": {
+        "start": 1305,
+        "end": 1539
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_36c03000",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "$27",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The doubling in Asian jet fuel prices since February $27^{\\text{th}}$ , and the large premium of physical crude prices over futures prices signal significant spot refined product/physical tightness.",
+      "evidence_span": {
+        "start": 1607,
+        "end": 1809
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_2f358ab8",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MAR",
+      "object": "rating_recommendation",
+      "value": "20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The Brent-Murban differential has fallen to -\\\\(20/bbl, as buyers try to secure Murban crude loaded outside of the Strait of Hormuz.",
+      "evidence_span": {
+        "start": 1809,
+        "end": 1942
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_6b22ba7b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "$120",
+      "numeric_value": 120.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Brent prices have moderated from nearly $120 to just under$ 90 as the",
+      "evidence_span": {
+        "start": 2027,
+        "end": 2097
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_b89e5bfd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "+1(646)446-3905",
+      "evidence_span": {
+        "start": 2123,
+        "end": 2142
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5474,
+        "calibrated": 0.5455,
+        "final": 0.5455
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_0b7937b6",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "+1(212)902-7111",
+      "evidence_span": {
+        "start": 2209,
+        "end": 2228
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5474,
+        "calibrated": 0.5455,
+        "final": 0.5455
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_7064a727",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "44",
+      "numeric_value": 44.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "+44(20)7051-9073",
+      "evidence_span": {
+        "start": 2297,
+        "end": 2314
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5474,
+        "calibrated": 0.5455,
+        "final": 0.5455
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_00d2e097",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "+1(212)357-4172",
+      "evidence_span": {
+        "start": 2383,
+        "end": 2399
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5474,
+        "calibrated": 0.5455,
+        "final": 0.5455
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_f17d6b2f",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": "MAR",
+      "object": "event_catalyst",
+      "value": "$30",
+      "numeric_value": 30.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Polymarket-implied probability the conflict ends in March has risen near $30\\%$ (although the Polymarket's base case remains that the conflict ends between April 1 and May 15 $(38\\%)$ ) and following various headlines about strategic reserves releases being discussed.",
+      "evidence_span": {
+        "start": 2447,
+        "end": 2716
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_4fb6867b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Option markets imply a still modest $5 \\%$ probability of Brent 6- month ahead futures expiring above $100.",
+      "evidence_span": {
+        "start": 2894,
+        "end": 3005
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_1707eebc",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "182m",
+      "numeric_value": 182.0,
+      "unit": "m",
+      "currency": null,
+      "period": "2022",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The IEA's oil release proposal may reportedly exceed the 182mb of oil that IEA member countries released in 2022. Even 182mb would offset 12 days of our estimated 15.4mb/d Persian Gulf exports disruption and would be worth -\\\\(7/bbl in our pricing framework (assuming \\(50\\%\\) of it stays in OECD commercial storage).",
+      "evidence_span": {
+        "start": 3005,
+        "end": 3323
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_c0d23e00",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "更多一手调研纪要和海外投行研报数据加V：shuimu2026更多一手调研纪要和海外投行研报数据加V：shuimu2026",
+      "evidence_span": {
+        "start": 3324,
+        "end": 3385
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_ad4553e8",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MAR",
+      "object": "forecast",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: We Estimate Based on Reported Vessel Counts that Average Daily Flows Through the Strait of Hormuz Are Down $97\\%$ From Their Normal Levels (4-Day Moving Average)",
+      "evidence_span": {
+        "start": 3413,
+        "end": 3589
+      },
+      "section_path": "1) Persian Gulf Exports",
+      "section_heading": "1) Persian Gulf Exports",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_039_467393ee",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Vessel count as percent of normal is based on an average of S&P and Bloomberg data on the daily number of oil tankers crossing the Strait of Hormuz, relative to the Jan 1 – Feb 14 average for S&P and the Feb 26–27 average for Bloomberg. Flows are estimated by applying this proportion to assumed normal flows of 20mb/d.",
+      "evidence_span": {
+        "start": 3672,
+        "end": 3992
+      },
+      "section_path": "1) Persian Gulf Exports",
+      "section_heading": "1) Persian Gulf Exports",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_bbe1e4f2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2022",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 2: The Estimated Total Hit to Oil Flows From the Persian Gulf Stands at 15mb/d (15 Times Larger than the Peak April 2022 Hit to Russia Oil Production)",
+      "evidence_span": {
+        "start": 4085,
+        "end": 4247
+      },
+      "section_path": "1) Persian Gulf Exports",
+      "section_heading": "1) Persian Gulf Exports",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_043_8b0d2d98",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "MAR",
+      "object": "flow",
+      "value": "20m",
+      "numeric_value": 20.0,
+      "unit": "m",
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Normal flows are assumed to be 20mb/d for Strait of Hormuz and 2025 average for Yanbu + Fujairah.",
+      "evidence_span": {
+        "start": 4330,
+        "end": 4428
+      },
+      "section_path": "1) Persian Gulf Exports",
+      "section_heading": "1) Persian Gulf Exports",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_045_b6e12e71",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "MAR",
+      "object": "flow",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Hit is calculated relative to normal flows.",
+      "evidence_span": {
+        "start": 4512,
+        "end": 4556
+      },
+      "section_path": "1) Persian Gulf Exports",
+      "section_heading": "1) Persian Gulf Exports",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-10T00:00:00+00:00",
+        "observation_time": 1773100800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5307,
+        "calibrated": 0.5295,
+        "final": 0.5295
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "However, we reiterate that the latest unsmoothed daily data are highly uncertain and subject to revision given reports of vessels crossing the SoH without AIS signals.",
+      "evidence_span": {
+        "start": 204,
+        "end": 375
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "We now only average through-the-prior-day data on oil tanker crossings from S&P Commodities at Sea and verified Bloomberg vessel count, as GPS jamming may have contributed to Kpler data revisions.",
+      "evidence_span": {
+        "start": 375,
+        "end": 572
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RISK_SCENARIO_FACT",
+      "evidence_text": "n Gulf exports remain low and oil tankers remain at risk (with one tanker reportedly attacked today near Abu Dhabi), we still see upside risks to our price forecast should the conflict linger.",
+      "evidence_span": {
+        "start": 893,
+        "end": 1086
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Rising hit to production:",
+      "evidence_span": {
+        "start": 1087,
+        "end": 1113
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Product and physical crude markets price spot physical tightness:",
+      "evidence_span": {
+        "start": 1540,
+        "end": 1606
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Futures and prediction markets price a shorter expected length of the disruptions:",
+      "evidence_span": {
+        "start": 1943,
+        "end": 2026
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Yulia Zhestkova Grigsby",
+      "evidence_span": {
+        "start": 2098,
+        "end": 2122
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "yulia.grigsby@gs.com",
+      "evidence_span": {
+        "start": 2142,
+        "end": 2166
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 2166,
+        "end": 2190
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Alexandra Paulus",
+      "evidence_span": {
+        "start": 2191,
+        "end": 2208
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "alexandra.paulus@gs.com",
+      "evidence_span": {
+        "start": 2228,
+        "end": 2255
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 2255,
+        "end": 2279
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Filippo Cuscito",
+      "evidence_span": {
+        "start": 2280,
+        "end": 2296
+      },
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "filippo.cuscito@gs.com",
+      "evidence_span": {
+        "start": 2315,
+        "end": 2338
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs International",
+      "evidence_span": {
+        "start": 2339,
+        "end": 2367
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Daan Struyven",
+      "evidence_span": {
+        "start": 2368,
+        "end": 2382
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "daan.struyven@gs.com",
+      "evidence_span": {
+        "start": 2400,
+        "end": 2421
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 2422,
+        "end": 2446
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "□ Yesterday, President Trump stated to CBS that the \"war is very complete, pretty much\", and he said at a different event that the war will be over \"soon\" but not this week.",
+      "evidence_span": {
+        "start": 2717,
+        "end": 2894
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Oil Tracker: Hormuz Disruptions",
+      "section_heading": "Oil Tracker: Hormuz Disruptions",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/a467710394c3dfdaa6c685e02092478142d854c7ceb487a874de1703fc210e4e.jpg)",
+      "evidence_span": {
+        "start": 3590,
+        "end": 3672
+      },
+      "section_path": "1) Persian Gulf Exports",
+      "section_heading": "1) Persian Gulf Exports",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_042",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/45932f68cf9427a985f25272a3c0292d6918754636fb20fda0934f158ba2536f.jpg)",
+      "evidence_span": {
+        "start": 4248,
+        "end": 4330
+      },
+      "section_path": "1) Persian Gulf Exports",
+      "section_heading": "1) Persian Gulf Exports",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_044",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/589c7311872739669cb41d1ef38725503e567a7e990e2fb5fe7e0349247749e5.jpg)",
+      "evidence_span": {
+        "start": 4430,
+        "end": 4512
+      },
+      "section_path": "1) Persian Gulf Exports",
+      "section_heading": "1) Persian Gulf Exports",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 2,
+      "VALUATION_FACT": 6,
+      "OBSERVED_METRIC_FACT": 8,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "EVENT_CATALYST_FACT": 1,
+      "POSITIONING_FLOW_FACT": 2
+    },
+    "avg_fact_confidence": 0.6984,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 15,
+    "low_confidence_count": 5,
+    "observation_count": 22,
+    "sentinel_block_count": 16,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 356,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 7,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": false,
+      "removed_count": 0,
+      "pattern_counts": {}
+    },
+    "noise_pattern_suggestions": [
+      {
+        "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b",
+        "tag": "email",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "yulia.grigsby@gs.com"
+      },
+      {
+        "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b",
+        "tag": "email",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "alexandra.paulus@gs.com"
+      },
+      {
+        "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b",
+        "tag": "email",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "filippo.cuscito@gs.com"
+      },
+      {
+        "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b",
+        "tag": "email",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "daan.struyven@gs.com"
+      }
+    ]
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Oil Tracker: Hormuz Disruptions",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-10T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1773100800,
+    "analyst_names": [],
+    "analyst_emails": [
+      "yulia.grigsby@gs.com",
+      "alexandra.paulus@gs.com",
+      "filippo.cuscito@gs.com",
+      "daan.struyven@gs.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "CME",
+      "ICE"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

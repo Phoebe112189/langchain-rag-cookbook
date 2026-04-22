@@ -1,0 +1,21 @@
+# 删除报告：AI_Opex_or_Capex_从英伟达到CSP.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/贝叶斯之美240101/AI_Opex_or_Capex_从英伟达到CSP.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/贝叶斯之美240101/_clean_reports/report__AI_Opex_or_Capex__CSP__6bc78667.md
+
+## 统计
+- 原始行数: 568
+- 正则后行数: 568
+- 最终行数: 568
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

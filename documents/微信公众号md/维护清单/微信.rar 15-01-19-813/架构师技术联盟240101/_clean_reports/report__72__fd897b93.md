@@ -1,0 +1,211 @@
+# 删除报告：图解_72个机器学习基础知识点.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/图解_72个机器学习基础知识点.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__72__fd897b93.md
+
+## 统计
+- 原始行数: 666
+- 正则后行数: 332
+- 最终行数: 332
+- 正则删除行数(估算): 96
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 96
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCZQCMgm2OMsVZM4kosibUMHSACtTqv0BP9AEUUSLy7YbTny8hyodMDpObMvVsgqSmzUXGjRePU48g/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCZQCMgm2OMsVZM4kosibUMHoFyoRsics2VLenVVFkbvo8jY48kNJZiaJkc82yInZPgJu2b5icOM3Wldw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **下载链接：**
+- 《2024 OCP全球峰会合集（Chiplets篇）》
+- 《2024 OCP全球峰会合集（Server篇）》
+- 《2024 OCP全球峰会合集（Security篇）》
+- 《2024 OCP全球峰会合集（Composable Memory Systems篇）》
+- 《2024 OCP全球峰会合集（HPC/NIC/OAI篇）》
+- 《2024 OCP全球峰会合集（MHS篇）》
+- 智能化软件开发落地实践指南报告（2024年）
+- **《2024全球人工智能开发与应用大会》**
+- 《2024 ODCC大会技术研究合集》
+- **《2024全球人工智能开发与应用大会（下）》**
+- **《2024全球人工智能开发与应用大会（上）》**
+- ****架构师技术全店资料打包汇总(全)****
+- **服务器基础知识全解(终极版)**
+- **存储系统基础知识全解** 
+- **1\. 机器学习概述**
+- ==============
+- **1）什么是机器学习**
+- -------------
+- 大概在上世纪50年代，人工智能开始兴起，但是受限于数据和硬件设备等限制，当时发展缓慢。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATo9ZZBuP2C9n3MiaT34iaoPov3QS4FEdMLcuJibquwDRoyUpsXmy98rH0A/640?wx_fmt=other&random=0.4793569815487384&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 让我们看看国外知名学者对机器学习的定义：
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATAUBDcP23PSibGz8rEtgZdL8vKvNd3Fo5NbDDUFjdgy6ic6AtRyM295Zw/640?wx_fmt=other&random=0.8944924086988635&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATE4GaHCl8yBnUp4nFTRK5TQd9h0QL0XcmQSwUUenkdHF6wiaQNLia7IfA/640?wx_fmt=other&random=0.48147736724059387&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATwoLorBuCtqCPXb5h9pyt38icSLouIhS8eZ1eHwS0NAibgqWms08Lsn5Q/640?wx_fmt=other&random=0.23243840236357793&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **2）机器学习三要素**
+- -------------
+- 机器学习三要素包括**数据、模型、算法。**这三要素之间的关系，可以用下面这幅图来表示：
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATeYOQbw0K3gksbfvkEW7JH8ficNVhWAADrx3mcXrOibp0iaJ01scyKlKgA/640?wx_fmt=other&random=0.7672616861099177&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ### **（1）数据**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATPicsqwkC0RicPkESWA6zzk0DmDkIckOGJ5xhmzatLRjeHfzkJyZMqwlQ/640?wx_fmt=other&random=0.8397441101611904&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ### 
+- ### **（2）模型&算法**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATgBsicLNpQ4hU9SyDtTtvXNfQCRsExyA83pX3pwukViae5URgqWZfplhw/640?wx_fmt=other&random=0.4056650946360547&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **3）机器学习发展历程**
+- --------------
+- ---
+- **4）机器学习核心技术**
+- --------------
+- **分类：**应用以分类数据进行模型训练，根据模型对新样本进行精准分类与预测。
+- **聚类：**从海量数据中识别数据的相似性与差异性，并按照最大共同点聚合为多个类别。
+- **异常检测：**对数据点的分布规律进行分析，识别与正常数据及差异较大的离群点。
+- **回归：**根据对已知属性值数据的训练，为模型寻找最佳拟合参数，基于模型预测新样本的输出值。
+- **5）机器学习基本流程**
+- --------------
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATtBy14XbsewX0exenPoHAv9hZqVhwtbca13iaRqX0uTsazgq8XGIJxmQ/640?wx_fmt=other&random=0.6658588775120506&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **模型学习：**模型选择、交叉验证、结果评估、超参选择。
+- **模型评估：**了解模型对于数据集测试的得分。
+- **新样本预测：**预测测试集。
+- ---
+- **6）机器学习应用场景**
+- --------------
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATMr4jdnTPGQuz5TbHkuYvID3Mf7Hl3CSd8trbsALOibzkUXbk0CjJsQQ/640?wx_fmt=other&random=0.03359803799974981&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **智能医疗：**智能假肢、外骨骼、医疗保健机器人、手术机器人、智能健康管理等。
+- **机器人的控制领域：**工业机器人、机械臂、多足机器人、扫地机器人、无人机等。
+- ===
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATQ0Pszzwael6xGyddVB6O5zNyNJTZicOlZAmO34ia4rYavNHhhnSibnJfQ/640?wx_fmt=other&random=0.08150693317595614&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATicPvxEu5mTzOJdKq9BxuQp6G7RPUibNeb4XsPwibHJ3ME4hdvJwaV23sg/640?wx_fmt=other&random=0.430068426934171&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATFxmMmeFtr1Hpxlsrf0UbDzQ5NA3R17Al4UT6jb2nbqZjDKSic0VeeIg/640?wx_fmt=other&random=0.5699173114907206&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATrWyicE9IQsI2kcEQRAfQ5MzHnhNDoMyUW4JFztLEDrzFp9vJgUbezZA/640?wx_fmt=other&random=0.6824666640180956&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATAvdNicvtbgdl475j21iatbSVNibE3ibHh5uTPFCj8sWpj85TxpqCxV6wWQ/640?wx_fmt=other&random=0.20989025147624485&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATglO5UspBp8kC77W4jkm7TCKuINF2HAZf5RQ0icsic1IGKibleK69zZbIg/640?wx_fmt=other&random=0.15141853587997112&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATLKSukuvxe9djRG0fbbKnBFO92zuQJPPzA9prXfMI416TZ5TtfjE8Bw/640?wx_fmt=other&random=0.5157013644876254&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATyMcBHibDwz51vpQFyqCSk62KicT6EEHWYoic5g55SicgiaHC8zEhyBKbQUw/640?wx_fmt=other&random=0.057339629354389965&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATWiaWHetWMP7g9wflbxnnPIS1XDRUIxS1TeRANz4khsRy17AxJRSkoUA/640?wx_fmt=other&random=0.042784869837249495&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATvxtKKWLrqla6Rwk0AHl4nmkxLrhxH5UjiadfCRxybN91IM8EPZhgYaA/640?wx_fmt=other&random=0.5059189227719789&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATibS8sdzAmEUNa8Vib0B4VzvJgFVSib5LiaPURC3CCynx7kBYT3SjnzIkEQ/640?wx_fmt=other&random=0.9580293289349797&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVAT2RyYdaT1IT5icAnE3249xjicutickDvp8DXYyWPef6fmgA4gf1Fm4uUvQ/640?wx_fmt=other&random=0.3600436639561051&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **7）偏差与方差的平衡**![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATu2ccfVXL04pnG73eztK1cUzBia7Z9Kia0hgHBHW4fr4MmVCnQUqhNnPQ/640?wx_fmt=other&random=0.22137124173087241&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATXnG29PpUfbasOfGaGrSj8rIL8YMsvIdfH1qHUn4a4UZdU0qVxMpJag/640?wx_fmt=other&random=0.5564823052658803&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATjhPBkicDKAT9dt6SwF6CTIp53D13UdcibzCUyRw5qlwzKSrlS28u3VKg/640?wx_fmt=other&random=0.16527564663838135&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATMq0N3WCe6oR9ZzH7oWUbVWrx5AU3QWjibIW5llicjMb8TtpH2roamniag/640?wx_fmt=other&random=0.5644793755999769&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATsoDL6kKSLOcX8cfdezbQHDcz8k5lAkXxc4p1aAuyU98q5F6zgedmkQ/640?wx_fmt=other&random=0.33504389926937805&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVAT6Ax65ibSG32AsumbWajaYaROuWkFpVUuRfjcNAbfpac8qibeEGX5ib8Jw/640?wx_fmt=other&random=0.11879203989078269&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATBZwGjg5M2iakHKkjbuYYicsZkwbMjelIsic5l482Pljkyg4xneLLV8lIg/640?wx_fmt=other&random=0.4284247336933329&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATGMrV2KgYLM4f5BP5mo4E2ohqlwJEXIkS5A91FtGnKX5SkwRttOnJBg/640?wx_fmt=other&random=0.3250392828811517&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATwFMyQbc5aX3F8P4BwerlHOyApWHsfM6FoCwLdgbVRFubYBxho44qUA/640?wx_fmt=other&random=0.5011939699012953&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 来源：
+- **下载链接：**
+- **谷歌TPU：为更专业的AI计算而生**
+- **《2024智算中心算力技术白皮书合集》**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**339**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCZQCMgm2OMsVZM4kosibUMHSACtTqv0BP9AEUUSLy7YbTny8hyodMDpObMvVsgqSmzUXGjRePU48g/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCZQCMgm2OMsVZM4kosibUMHoFyoRsics2VLenVVFkbvo8jY48kNJZiaJkc82yInZPgJu2b5icOM3Wldw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **下载链接：**
+- 《2024 OCP全球峰会合集（Chiplets篇）》
+- 《2024 OCP全球峰会合集（Server篇）》
+- 《2024 OCP全球峰会合集（Security篇）》
+- 《2024 OCP全球峰会合集（Composable Memory Systems篇）》
+- 《2024 OCP全球峰会合集（HPC/NIC/OAI篇）》
+- 《2024 OCP全球峰会合集（MHS篇）》
+- 智能化软件开发落地实践指南报告（2024年）
+- **《2024全球人工智能开发与应用大会》**
+- 《2024 ODCC大会技术研究合集》
+- **《2024全球人工智能开发与应用大会（下）》**
+- **《2024全球人工智能开发与应用大会（上）》**
+- ****架构师技术全店资料打包汇总(全)****
+- **服务器基础知识全解(终极版)**
+- **存储系统基础知识全解** 
+- **1\. 机器学习概述**
+- ==============
+- **1）什么是机器学习**
+- -------------
+- 大概在上世纪50年代，人工智能开始兴起，但是受限于数据和硬件设备等限制，当时发展缓慢。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATo9ZZBuP2C9n3MiaT34iaoPov3QS4FEdMLcuJibquwDRoyUpsXmy98rH0A/640?wx_fmt=other&random=0.4793569815487384&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 让我们看看国外知名学者对机器学习的定义：
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATAUBDcP23PSibGz8rEtgZdL8vKvNd3Fo5NbDDUFjdgy6ic6AtRyM295Zw/640?wx_fmt=other&random=0.8944924086988635&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATE4GaHCl8yBnUp4nFTRK5TQd9h0QL0XcmQSwUUenkdHF6wiaQNLia7IfA/640?wx_fmt=other&random=0.48147736724059387&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATwoLorBuCtqCPXb5h9pyt38icSLouIhS8eZ1eHwS0NAibgqWms08Lsn5Q/640?wx_fmt=other&random=0.23243840236357793&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **2）机器学习三要素**
+- -------------
+- 机器学习三要素包括**数据、模型、算法。**这三要素之间的关系，可以用下面这幅图来表示：
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATeYOQbw0K3gksbfvkEW7JH8ficNVhWAADrx3mcXrOibp0iaJ01scyKlKgA/640?wx_fmt=other&random=0.7672616861099177&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ### **（1）数据**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATPicsqwkC0RicPkESWA6zzk0DmDkIckOGJ5xhmzatLRjeHfzkJyZMqwlQ/640?wx_fmt=other&random=0.8397441101611904&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ### 
+- ### **（2）模型&算法**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATgBsicLNpQ4hU9SyDtTtvXNfQCRsExyA83pX3pwukViae5URgqWZfplhw/640?wx_fmt=other&random=0.4056650946360547&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **3）机器学习发展历程**
+- --------------
+- ---
+- **4）机器学习核心技术**
+- --------------
+- **分类：**应用以分类数据进行模型训练，根据模型对新样本进行精准分类与预测。
+- **聚类：**从海量数据中识别数据的相似性与差异性，并按照最大共同点聚合为多个类别。
+- **异常检测：**对数据点的分布规律进行分析，识别与正常数据及差异较大的离群点。
+- **回归：**根据对已知属性值数据的训练，为模型寻找最佳拟合参数，基于模型预测新样本的输出值。
+- **5）机器学习基本流程**
+- --------------
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATtBy14XbsewX0exenPoHAv9hZqVhwtbca13iaRqX0uTsazgq8XGIJxmQ/640?wx_fmt=other&random=0.6658588775120506&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **模型学习：**模型选择、交叉验证、结果评估、超参选择。
+- **模型评估：**了解模型对于数据集测试的得分。
+- **新样本预测：**预测测试集。
+- ---
+- **6）机器学习应用场景**
+- --------------
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATMr4jdnTPGQuz5TbHkuYvID3Mf7Hl3CSd8trbsALOibzkUXbk0CjJsQQ/640?wx_fmt=other&random=0.03359803799974981&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **智能医疗：**智能假肢、外骨骼、医疗保健机器人、手术机器人、智能健康管理等。
+- **机器人的控制领域：**工业机器人、机械臂、多足机器人、扫地机器人、无人机等。
+- ===
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATQ0Pszzwael6xGyddVB6O5zNyNJTZicOlZAmO34ia4rYavNHhhnSibnJfQ/640?wx_fmt=other&random=0.08150693317595614&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATicPvxEu5mTzOJdKq9BxuQp6G7RPUibNeb4XsPwibHJ3ME4hdvJwaV23sg/640?wx_fmt=other&random=0.430068426934171&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATFxmMmeFtr1Hpxlsrf0UbDzQ5NA3R17Al4UT6jb2nbqZjDKSic0VeeIg/640?wx_fmt=other&random=0.5699173114907206&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATrWyicE9IQsI2kcEQRAfQ5MzHnhNDoMyUW4JFztLEDrzFp9vJgUbezZA/640?wx_fmt=other&random=0.6824666640180956&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATAvdNicvtbgdl475j21iatbSVNibE3ibHh5uTPFCj8sWpj85TxpqCxV6wWQ/640?wx_fmt=other&random=0.20989025147624485&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATglO5UspBp8kC77W4jkm7TCKuINF2HAZf5RQ0icsic1IGKibleK69zZbIg/640?wx_fmt=other&random=0.15141853587997112&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATLKSukuvxe9djRG0fbbKnBFO92zuQJPPzA9prXfMI416TZ5TtfjE8Bw/640?wx_fmt=other&random=0.5157013644876254&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATyMcBHibDwz51vpQFyqCSk62KicT6EEHWYoic5g55SicgiaHC8zEhyBKbQUw/640?wx_fmt=other&random=0.057339629354389965&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATWiaWHetWMP7g9wflbxnnPIS1XDRUIxS1TeRANz4khsRy17AxJRSkoUA/640?wx_fmt=other&random=0.042784869837249495&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATvxtKKWLrqla6Rwk0AHl4nmkxLrhxH5UjiadfCRxybN91IM8EPZhgYaA/640?wx_fmt=other&random=0.5059189227719789&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATibS8sdzAmEUNa8Vib0B4VzvJgFVSib5LiaPURC3CCynx7kBYT3SjnzIkEQ/640?wx_fmt=other&random=0.9580293289349797&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVAT2RyYdaT1IT5icAnE3249xjicutickDvp8DXYyWPef6fmgA4gf1Fm4uUvQ/640?wx_fmt=other&random=0.3600436639561051&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **7）偏差与方差的平衡**![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATu2ccfVXL04pnG73eztK1cUzBia7Z9Kia0hgHBHW4fr4MmVCnQUqhNnPQ/640?wx_fmt=other&random=0.22137124173087241&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATXnG29PpUfbasOfGaGrSj8rIL8YMsvIdfH1qHUn4a4UZdU0qVxMpJag/640?wx_fmt=other&random=0.5564823052658803&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATjhPBkicDKAT9dt6SwF6CTIp53D13UdcibzCUyRw5qlwzKSrlS28u3VKg/640?wx_fmt=other&random=0.16527564663838135&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATMq0N3WCe6oR9ZzH7oWUbVWrx5AU3QWjibIW5llicjMb8TtpH2roamniag/640?wx_fmt=other&random=0.5644793755999769&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATsoDL6kKSLOcX8cfdezbQHDcz8k5lAkXxc4p1aAuyU98q5F6zgedmkQ/640?wx_fmt=other&random=0.33504389926937805&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVAT6Ax65ibSG32AsumbWajaYaROuWkFpVUuRfjcNAbfpac8qibeEGX5ib8Jw/640?wx_fmt=other&random=0.11879203989078269&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATBZwGjg5M2iakHKkjbuYYicsZkwbMjelIsic5l482Pljkyg4xneLLV8lIg/640?wx_fmt=other&random=0.4284247336933329&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATGMrV2KgYLM4f5BP5mo4E2ohqlwJEXIkS5A91FtGnKX5SkwRttOnJBg/640?wx_fmt=other&random=0.3250392828811517&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/dqVy90DEgE3r3Mzg3JAkXn2hZT2vGVATwFMyQbc5aX3F8P4BwerlHOyApWHsfM6FoCwLdgbVRFubYBxho44qUA/640?wx_fmt=other&random=0.5011939699012953&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 来源：
+- **下载链接：**
+- **谷歌TPU：为更专业的AI计算而生**
+- **《2024智算中心算力技术白皮书合集》**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**339**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

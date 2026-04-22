@@ -1,0 +1,143 @@
+{
+  "status": "ok",
+  "doc_id": "77bf1157c4de",
+  "content_hash": "77bf1157c4dede5ce3ce2293607cd6d46409c86abd436d22aaaf885512432570",
+  "source_folder": "documents/研报/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything",
+  "source_files": {
+    "md": "documents/研报/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything.md",
+    "content_list": "documents/研报/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything+内容列表.json",
+    "layout": "documents/研报/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything+布局.json",
+    "model": "documents/研报/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything/7c7c41f9-6355-4482-8adf-310f627d531c_model.json"
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "Artificial Intelligence: CITI'S TAKE",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771155857,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 77,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 427,
+      "header": 308,
+      "image": 35,
+      "page_number": 76,
+      "table": 40,
+      "page_footnote": 1,
+      "list": 6,
+      "footer": 2
+    },
+    "table_count": 40,
+    "image_count": 35,
+    "text_count": 427,
+    "list_count": 6
+  },
+  "tickers": [
+    "AMD",
+    "AMP",
+    "AMZN",
+    "APP",
+    "AVGO",
+    "C",
+    "DASH",
+    "INTU",
+    "KIM",
+    "LH",
+    "MAR",
+    "META",
+    "MSFT",
+    "NVDA",
+    "ORCL",
+    "PAYC",
+    "POOL",
+    "PYPL",
+    "SHOP",
+    "UBER",
+    "WMT"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "capacity",
+    "shortage",
+    "performance",
+    "latency",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_observation_time"
+  ],
+  "quality_score": 0.75,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMD"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

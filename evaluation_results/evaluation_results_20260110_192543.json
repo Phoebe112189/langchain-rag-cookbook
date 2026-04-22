@@ -1,0 +1,241 @@
+{
+  "timestamp": "20260110_192543",
+  "summary": {
+    "total_tests": 15,
+    "average_scores": {
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 0.8
+    },
+    "top_3_failed_cases": [
+      {
+        "question": "美光（MU）在2025年11月季度和2026年2月季度的销售增长指引是多少？这反映了行业怎样的趋势？",
+        "avg_score": 0.375,
+        "scores": {
+          "faithfulness": 0.5,
+          "context_recall": 0.5,
+          "answer_relevancy": 0.5,
+          "entity_match": 0.0
+        }
+      },
+      {
+        "question": "摩根大通对2026年美国互联网行业中的“MEGA CAP”公司亚马逊（AMZN）和 Alphabet（GOOGL）的评级及目标价分别是多少？",
+        "avg_score": 0.375,
+        "scores": {
+          "faithfulness": 0.5,
+          "context_recall": 0.5,
+          "answer_relevancy": 0.5,
+          "entity_match": 0.0
+        }
+      },
+      {
+        "question": "在资本市场的2026年展望中，报告指出哪些类型的资产管理公司（股票代码涉及CG, BX, TPG, KKR等）对资本市场相关收入的盈利敞口最大？这个比例范围是多少？",
+        "avg_score": 0.375,
+        "scores": {
+          "faithfulness": 0.5,
+          "context_recall": 0.5,
+          "answer_relevancy": 0.5,
+          "entity_match": 0.0
+        }
+      }
+    ]
+  },
+  "detailed_results": [
+    {
+      "question": "根据摩根士丹利的报告，2026年全球内存行业（特别是DRAM）预计将出现超级周期的五个关键原因是什么？请列出并简要说明。",
+      "ground_truth": "报告提出了五个原因：1) AI内存容量增加（由Rubin Ultra和新ASIC驱动）；2) HBM/eSSD相关的资本支出增加，而传统内存产能收缩；3) 洁净室空间有限，限制了晶圆产能扩张；4) 新内存（如1c DRAM）良率低或制造周期长；5) 第四季度和第一季度DRAM合约价格强劲上涨（分别环比增长30%+和15%+），供应紧张。",
+      "context": "文件: MinerU_markdown_202601061728961.md\n# Five reasons to expect DRAM super-cycle in 2026-27\nWe present five reasons why DRAM cycle can be better than ever in 2026-27: (1) AI memory content increase (led by Rubin Ultra and new ASICs); (2) HBM/eSSD-centric capex increase vs conventional memory capacity contraction; (3) limited clean room space to expand wafer capacity; (4) low yield or long manufacturing cycle time for new memory (1c DR...\n# Year-end data points: solid ASP, rush order, tight supply\nThree key takeaways from our year-end channel check for global memory: (1) stronger DRAM contract price, (2) rising rush orders, and (3) tighter DRAM/NAND supply. We also learned that most Tier-1 OEMs have agreed on $30\\% + / 15\\% +$ QoQ conventional DRAM price increase for 4Q25/1Q26.",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "美光（MU）在2025年11月季度和2026年2月季度的销售增长指引是多少？这反映了行业怎样的趋势？",
+      "ground_truth": "美光对2025年11月季度的销售增长指引为环比增长21%，对2026年2月季度的销售增长指引为环比增长37%。这反映了DRAM市场在2025年末至2026年初的强劲增长趋势，与报告中提到的DRAM合约价格大幅上涨（4Q25环比增30%+，1Q26环比增15%+）、紧急订单增加以及供应紧张的状况一致，预示着行业进入上行周期。",
+      "context": "文件: MinerU_markdown_202601061728961.md\n# Year-end data points: solid ASP, rush order, tight supply\n...This is consistent with Micron's bullish guidance (Feb-26 quarter sales up $37\\%$ QoQ even after $+21\\%$ in Nov-25 quarter).\nWe also learned that most Tier-1 OEMs have agreed on $30\\% + / 15\\% +$ QoQ conventional DRAM price increase for 4Q25/1Q26.",
+      "ticker": "MU",
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID AND jsonb_path_match(langchain_pg_embedding.cmetadata, CAST(%(param_1)s AS JSONPATH), CAST(%(param_2)s::JSONB AS JSONB)) ORDER BY distance ASC \n LIMIT %(param_3)s::INTEGER]\n[parameters: {'embedding_1': '[-0.0015611648559570312,-0.04669189453125,0.013763427734375,-0.01342010498046875,0.0222625732421875,0.0294952392578125,0.006519317626953125,-0.048614 ... (19071 characters truncated) ... 13134765625,0.019317626953125,-0.007694244384765625,-0.019439697265625,0.00141143798828125,-0.0304107666015625,0.0240325927734375,-0.058624267578125]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': '$.ticker == $value', 'param_2': Jsonb({'value': 'MU'}), 'param_3': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 0.0
+    },
+    {
+      "question": "摩根大通对2026年美国互联网行业中的“MEGA CAP”公司亚马逊（AMZN）和 Alphabet（GOOGL）的评级及目标价分别是多少？",
+      "ground_truth": "根据摩根大通的报告，对亚马逊（AMZN）的评级为“增持”（Overweight），目标价为305美元。对Alphabet（GOOGL）的评级为“增持”（Overweight），目标价为385美元。",
+      "context": "文件: 2026 年美国互联网行业展望.md\n# MEGA CAP\n![](images/1879cb2a9a669ad48c1478873eea79a81b1c8afc947378d3720b753b59d159f7.jpg)\nAmazon\nC\n\\$305\n![](images/60531e44d70509032b72b002132f9062d2481248cf95075f5b2aac37495caa46.jpg)\nAlphabet\nC\n$385\n（注：报告中图片代码‘C’通常代表‘Overweight’或‘增持’评级）",
+      "ticker": "MEGA",
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID AND jsonb_path_match(langchain_pg_embedding.cmetadata, CAST(%(param_1)s AS JSONPATH), CAST(%(param_2)s::JSONB AS JSONB)) ORDER BY distance ASC \n LIMIT %(param_3)s::INTEGER]\n[parameters: {'embedding_1': '[-0.0273895263671875,-0.0182647705078125,0.0528564453125,-0.024566650390625,0.004230499267578125,0.033172607421875,-0.00795745849609375,-0.0654296875 ... (18944 characters truncated) ... 4204254150390625,0.0251007080078125,0.01910400390625,0.02093505859375,0.01538848876953125,-0.005062103271484375,0.045867919921875,-0.039093017578125]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': '$.ticker == $value', 'param_2': Jsonb({'value': 'MEGA'}), 'param_3': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 0.0
+    },
+    {
+      "question": "高盛对2026年美国GDP增长的预测是多少？与市场共识相比如何？主要驱动因素是什么？",
+      "ground_truth": "高盛预测2026年美国GDP增长为2.6%，高于市场共识的2.0%。主要驱动因素包括：关税影响减弱、减税带来的财政刺激，以及有利的金融条件。",
+      "context": "文件: full.md\n# 高盛周末宏观电话会议 20260102\n# 摘要\n- The forecast projects a US GDP growth of $2.6\\%$ in 2026, surpassing the consensus of $2.0\\%$, driven by reduced tariff impact and fiscal stimulus from tax cuts, alongside supportive financial conditions.",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[0.02459716796875,-0.009429931640625,0.0484619140625,-0.00795745849609375,0.03594970703125,-0.00940704345703125,-0.01337432861328125,-0.0374145507812 ... (18979 characters truncated) ... .04302978515625,0.025665283203125,-0.034576416015625,0.0055694580078125,-0.007564544677734375,-0.024322509765625,0.01131439208984375,-0.072509765625]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "在资本市场的2026年展望中，报告指出哪些类型的资产管理公司（股票代码涉及CG, BX, TPG, KKR等）对资本市场相关收入的盈利敞口最大？这个比例范围是多少？",
+      "ground_truth": "报告指出，在另类资产管理公司和传统资产管理公司中，CG、BX、TPG和KKR对资本市场敏感型收入的盈利敞口最大。这些公司总收入的30%到40%与资本市场活动（如并购、股权资本市场）相关。",
+      "context": "文件: MinerU_markdown_202601061729603.md\nAMERICAS CAPITAL MARKETS\n# 2026 Capital Markets Outlook...\n...Based on 2025 and 2026 earnings expectations, CG, BX, TPG and KKR have the most earnings exposure to Capital Markets-sensitive revenues $-30\\% -40\\%$ of total.",
+      "ticker": "BX",
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID AND jsonb_path_match(langchain_pg_embedding.cmetadata, CAST(%(param_1)s AS JSONPATH), CAST(%(param_2)s::JSONB AS JSONB)) ORDER BY distance ASC \n LIMIT %(param_3)s::INTEGER]\n[parameters: {'embedding_1': '[0.023193359375,-0.02191162109375,0.07421875,0.00017523765563964844,0.051910400390625,0.022918701171875,-0.012481689453125,-0.035797119140625,0.03475 ... (19022 characters truncated) ... 6259765625,0.0186004638671875,-0.00180816650390625,0.040130615234375,0.00046825408935546875,-0.019439697265625,0.0287933349609375,-0.043609619140625]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': '$.ticker == $value', 'param_2': Jsonb({'value': 'BX'}), 'param_3': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 0.0
+    },
+    {
+      "question": "报告对海力士、三星和南亚科技的态度如何？并给出了什么操作建议？",
+      "ground_truth": "报告对海力士、三星和南亚科技持更加乐观的态度，并将它们的目标价（Price Objectives）上调至新高。",
+      "context": "文件: MinerU_markdown_202601061728961.md\n# Global Memory Tech\n# More optimistic on Hynix, Samsung and Nanya Tech; lift POs to new highs\nPrice Objective Change",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[-0.01186370849609375,-0.03009033203125,0.0022983551025390625,-0.0119171142578125,0.061370849609375,0.0252532958984375,-0.002811431884765625,-0.02731 ... (19046 characters truncated) ... 34275054931640625,0.06866455078125,-0.050445556640625,-0.040069580078125,0.0284271240234375,-0.01306915283203125,0.010284423828125,-0.04705810546875]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "摩根士丹利在2026年展望中，对AI相关和非AI相关的半导体板块偏好如何？对逻辑和内存芯片的看法是什么？",
+      "ground_truth": "摩根士丹利在2026年展望中，更偏好AI相关的半导体板块，而非AI相关板块。同时，报告认为无论是逻辑芯片还是内存芯片，都具有吸引力。",
+      "context": "文件: full (12).md\n# 2026 Outlook: Prefer AI to Non-AI; Both Logic and Memory Are Attractive\nGREATER CHINA TECHNOLOGY SEMICONDUCTORS\n# Asia Pacific\nIndustry View\nAttractive",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[0.015777587890625,-0.041107177734375,0.018707275390625,-0.03460693359375,0.043121337890625,0.006015777587890625,-0.0079498291015625,-0.0393676757812 ... (18981 characters truncated) ... .0211334228515625,0.04730224609375,-0.01284027099609375,0.00447845458984375,0.0323486328125,-0.0165557861328125,0.0221405029296875,-0.07550048828125]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "高盛预测2026年欧元区的经济增长率是多少？略高于共识的原因是什么？",
+      "ground_truth": "高盛预测2026年欧元区经济增长率为1.3%，略高于市场共识的1.2%。主要支撑因素是德国的财政扩张以及南欧（特别是西班牙）持续的经济强劲表现。",
+      "context": "文件: full.md\n# 高盛周末宏观电话会议 20260102\n# 摘要\n- The Euro area is expected to grow at $1.3\\%$ in 2026, slightly above the consensus of $1.2\\%$, supported by German fiscal expansion and continued strength in Southern Europe, particularly Spain.",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[0.00273895263671875,-0.04864501953125,0.045928955078125,-0.0227813720703125,0.038818359375,0.0082244873046875,0.0101776123046875,-0.063720703125,0.0 ... (18928 characters truncated) ... -0.04595947265625,0.0312042236328125,-0.02203369140625,0.0068206787109375,0.0108489990234375,-0.037017822265625,0.0214691162109375,-0.07061767578125]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "根据年末渠道检查，全球内存市场的三个关键要点是什么？",
+      "ground_truth": "三个关键要点是：1) DRAM合约价格走强；2) 紧急订单增加；3) DRAM/NAND供应更加紧张。",
+      "context": "文件: MinerU_markdown_202601061728961.md\n# Year-end data points: solid ASP, rush order, tight supply\nThree key takeaways from our year-end channel check for global memory: (1) stronger DRAM contract price, (2) rising rush orders, and (3) tighter DRAM/NAND supply.",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[0.010986328125,-0.0665283203125,0.0228424072265625,-0.0016317367553710938,0.05615234375,0.006153106689453125,0.0086822509765625,-0.022125244140625,0 ... (19029 characters truncated) ... 75439453125,0.059051513671875,-0.044769287109375,-0.0098724365234375,0.01543426513671875,-0.0311737060546875,0.004062652587890625,-0.055389404296875]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "高盛对2026年大多数发达经济体的核心通胀率有何预测？预计到2026年底将达到什么水平？主要推动因素是什么？",
+      "ground_truth": "高盛预测，尽管增长前景乐观，但到2026年底，大多数发达经济体的核心通胀率将接近2%。这主要得益于特殊因素的减弱以及生产率的提高。",
+      "context": "文件: full.md\n# 高盛周末宏观电话会议 20260102\n# 摘要\n- Despite optimistic growth forecasts, core inflation in most advanced economies is anticipated to approach $2\\%$ by the end of 2026, benefiting from waning special factors and increased productivity.",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[0.01236724853515625,-0.0347900390625,0.0150146484375,-0.0200042724609375,0.056549072265625,-0.02783203125,-0.0015268325805664062,-0.06439208984375,0 ... (19083 characters truncated) ... 6956787109375,0.0335693359375,-0.01020050048828125,0.0027027130126953125,0.0108489990234375,-0.0242156982421875,0.0184783935546875,-0.08892822265625]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "在2026年资本市场展望中，报告预计哪些领域的活动复苏将获得动力？2025年全球已宣布的并购交易量同比增长了多少？",
+      "ground_truth": "报告预计并购（M&A）和股权资本市场（ECM）的活动复苏将获得动力。2025年，全球已宣布的并购交易量同比增长了超过40%。",
+      "context": "文件: MinerU_markdown_202601061729603.md\nAMERICAS CAPITAL MARKETS\n# 2026 Capital Markets Outlook...\n■ Theme 1: Areas of underappreciated Capital Markets Upside. We expect Capital Markets recovery to gain steam across M&A and Equity Capital Markets. Although global announced M&A volumes increased $>40\\%$ YoY in 2025 and IPO activity meaningfully re-accelerated...",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[0.023193359375,-0.024383544921875,0.0287322998046875,-0.00899505615234375,0.045867919921875,-0.0011930465698242188,0.011810302734375,-0.072631835937 ... (19090 characters truncated) ... ,-0.02239990234375,0.0218658447265625,0.00853729248046875,0.0166168212890625,0.03826904296875,-0.033905029296875,0.02984619140625,-0.043548583984375]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "报告提到，大多数一线OEM厂商已同意在2025年第四季度和2026年第一季度对常规DRAM价格进行怎样的季度环比调整？",
+      "ground_truth": "大多数一线OEM厂商已同意在2025年第四季度将常规DRAM价格环比提高30%以上，在2026年第一季度环比提高15%以上。",
+      "context": "文件: MinerU_markdown_202601061728961.md\n# Year-end data points: solid ASP, rush order, tight supply\n...We also learned that most Tier-1 OEMs have agreed on $30\\% + / 15\\% +$ QoQ conventional DRAM price increase for 4Q25/1Q26.",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[-0.0037441253662109375,-0.025787353515625,0.036956787109375,-0.03472900390625,0.050384521484375,0.0036773681640625,-0.00861358642578125,-0.032409667 ... (18957 characters truncated) ... 0.0216064453125,0.00995635986328125,0.0160675048828125,0.03302001953125,0.033477783203125,-0.02008056640625,-0.0042266845703125,-0.01331329345703125]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "高盛对中国2025年的经济增长预测是多少？超出共识的原因是什么？",
+      "ground_truth": "高盛预测中国2025年经济增长率为4.8%，超出市场共识的4.5%。主要原因是强劲的工业部门抵消了房地产和国内服务业的疲软。",
+      "context": "文件: full.md\n# 高盛周末宏观电话会议 20260102\n# 摘要\n- China's growth rate for 2025 is forecasted at $4.8\\%$, exceeding the consensus of $4.5\\%$, primarily due to a strong industrial sector offsetting weaknesses in property and domestic services.",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[0.00908660888671875,-0.046417236328125,0.0704345703125,-0.007007598876953125,0.0711669921875,0.0005464553833007812,-0.00841522216796875,-0.072326660 ... (19083 characters truncated) ... -0.051361083984375,0.0186614990234375,0.0119171142578125,0.0016088485717773438,0.028564453125,-0.023040771484375,0.0284271240234375,-0.0455322265625]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "报告对2026年资本市场覆盖板块的整体看法是什么？认为哪类管理者提供了最引人注目的上行空间？",
+      "ground_truth": "报告对2026年资本市场覆盖板块持广泛积极（broadly constructive/positive）的看法。其中，另类资产管理公司和传统资产管理公司提供了最引人注目的上行空间。",
+      "context": "文件: MinerU_markdown_202601061729603.md\nAMERICAS CAPITAL MARKETS\n# 2026 Capital Markets Outlook: Five Key Themes leave us broadly constructive on the group\n...We are broadly positive on our Capital Markets coverage into 2026, with Alternative and Traditional managers presenting the most compelling upside, followed by Brokers and Trust Banks.",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[0.026123046875,-0.04669189453125,0.0290374755859375,-0.0290679931640625,0.03753662109375,0.000896453857421875,0.01519775390625,-0.053741455078125,0. ... (19159 characters truncated) ... 75,-0.037139892578125,0.04022216796875,-0.029632568359375,0.01318359375,0.0040130615234375,-0.019622802734375,0.00879669189453125,-0.050445556640625]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    {
+      "question": "推动2026-2027年DRAM超级周期的第一个原因是“AI内存容量增加”，这主要由什么产品或技术引领？",
+      "ground_truth": "AI内存容量的增加主要由英伟达（NVDA）的Rubin Ultra平台和新的专用集成电路（ASICs）所引领。",
+      "context": "文件: MinerU_markdown_202601061728961.md\n# Five reasons to expect DRAM super-cycle in 2026-27\nWe present five reasons why DRAM cycle can be better than ever in 2026-27: (1) AI memory content increase (led by Rubin Ultra and new ASICs)...",
+      "ticker": null,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: (psycopg.errors.UndefinedColumn) column langchain_pg_embedding.id does not exist\nLINE 1: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_i...\n               ^\n[SQL: SELECT langchain_pg_embedding.id AS langchain_pg_embedding_id, langchain_pg_embedding.collection_id AS langchain_pg_embedding_collection_id, langchain_pg_embedding.embedding AS langchain_pg_embedding_embedding, langchain_pg_embedding.document AS langchain_pg_embedding_document, langchain_pg_embedding.cmetadata AS langchain_pg_embedding_cmetadata, langchain_pg_embedding.embedding <=> %(embedding_1)s AS distance \nFROM langchain_pg_embedding JOIN langchain_pg_collection ON langchain_pg_embedding.collection_id = langchain_pg_collection.uuid \nWHERE langchain_pg_embedding.collection_id = %(collection_id_1)s::UUID ORDER BY distance ASC \n LIMIT %(param_1)s::INTEGER]\n[parameters: {'embedding_1': '[-0.01137542724609375,-0.018951416015625,0.021026611328125,-0.041961669921875,0.031341552734375,-0.007358551025390625,-0.01103973388671875,-0.0274963 ... (19109 characters truncated) ... 4140625,0.028472900390625,0.01302337646484375,-0.003894805908203125,0.0280609130859375,-0.0025081634521484375,0.007465362548828125,-0.04425048828125]', 'collection_id_1': UUID('77c9bd9f-f15a-4cc9-9da0-882d3ba14e76'), 'param_1': 10}]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    }
+  ]
+}

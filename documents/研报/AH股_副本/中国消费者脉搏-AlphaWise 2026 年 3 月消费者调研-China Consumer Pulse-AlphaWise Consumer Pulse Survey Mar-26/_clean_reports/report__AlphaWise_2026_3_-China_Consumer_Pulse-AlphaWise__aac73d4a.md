@@ -1,0 +1,21 @@
+# 删除报告：中国消费者脉搏-AlphaWise 2026 年 3 月消费者调研-China Consumer Pulse-AlphaWise Consumer Pulse Survey Mar-26.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股_副本/中国消费者脉搏-AlphaWise 2026 年 3 月消费者调研-China Consumer Pulse-AlphaWise Consumer Pulse Survey Mar-26/中国消费者脉搏-AlphaWise 2026 年 3 月消费者调研-China Consumer Pulse-AlphaWise Consumer Pulse Survey Mar-26.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股_副本/中国消费者脉搏-AlphaWise 2026 年 3 月消费者调研-China Consumer Pulse-AlphaWise Consumer Pulse Survey Mar-26/_clean_reports/report__AlphaWise_2026_3_-China_Consumer_Pulse-AlphaWise__aac73d4a.md
+
+## 统计
+- 原始行数: 555
+- 正则后行数: 555
+- 最终行数: 555
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

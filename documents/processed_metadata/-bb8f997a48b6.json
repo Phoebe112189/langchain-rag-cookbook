@@ -1,0 +1,109 @@
+{
+    "company_focus": "UBS",
+    "entities": [
+        {
+            "name": "UBS",
+            "type": "Company"
+        },
+        {
+            "name": "Core CPI",
+            "type": "Metric"
+        },
+        {
+            "name": "Headline CPI",
+            "type": "Metric"
+        },
+        {
+            "name": "Core PCE Inflation",
+            "type": "Metric"
+        },
+        {
+            "name": "Government Shutdown",
+            "type": "Macro"
+        },
+        {
+            "name": "Tariffs",
+            "type": "Macro"
+        },
+        {
+            "name": "Alan Detmeister",
+            "type": "Person"
+        },
+        {
+            "name": "Jonathan Pingle",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "UBS",
+            "target": "Core PCE Inflation",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "3.0%",
+                "numeric_value": 0.03,
+                "unit": "percentage",
+                "logic": "Forecast raised from 2.9% to 3.0% as the November 2025 CPI bias reverses in coming months.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "UBS",
+            "target": "Core PCE Inflation",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2025-E",
+                "value": "2.8%",
+                "numeric_value": 0.028,
+                "unit": "percentage",
+                "logic": "Revised down from 3.0% due to downward bias in November CPI and weakness in vehicle prices.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Government Shutdown",
+            "target": "Core CPI",
+            "type": "DATA_BIAS",
+            "properties": {
+                "year": "2025-11",
+                "value": "0.37% downward bias",
+                "numeric_value": -0.0037,
+                "unit": "percentage",
+                "logic": "Shutdown-related sampling issues created a significant downward bias in published November 2025 figures.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Core CPI",
+            "target": "Core CPI",
+            "type": "REVERSAL_FORECAST",
+            "properties": {
+                "year": "2025-12",
+                "value": "0.44% monthly increase",
+                "numeric_value": 0.0044,
+                "unit": "percentage",
+                "logic": "Expected reversal of November bias to drive stronger monthly increases in December and January.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Tariffs",
+            "target": "Core PCE Inflation",
+            "type": "PRICE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Gradual pass-through",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Projections assume current tariffs remain and gradually pass through to consumer prices.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        }
+    ]
+}

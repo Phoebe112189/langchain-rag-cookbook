@@ -1,0 +1,161 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "US GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "US Consumer Spending",
+            "type": "Metric"
+        },
+        {
+            "name": "US Housing Market",
+            "type": "Sector"
+        },
+        {
+            "name": "Trump Administration",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "US 10y Yield",
+            "type": "Metric"
+        },
+        {
+            "name": "Gold",
+            "type": "Metric"
+        },
+        {
+            "name": "Brent Crude",
+            "type": "Metric"
+        },
+        {
+            "name": "OBBA",
+            "type": "Macro"
+        },
+        {
+            "name": "Joseph Briggs",
+            "type": "Person"
+        },
+        {
+            "name": "David Mericle",
+            "type": "Person"
+        },
+        {
+            "name": "Christian Mueller-Glissmann",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "US GDP Growth",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "2.8%",
+                "numeric_value": 0.028,
+                "unit": "percentage",
+                "logic": "Optimistic forecast vs 2.1% consensus, driven by government shutdown rebound and OBBA tax cuts.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "US Consumer Spending",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "2.2%",
+                "numeric_value": 0.022,
+                "unit": "percentage",
+                "logic": "Forecasted on a Q4/Q4 basis, exceeding consensus due to job growth rebound.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Interest_Rate",
+            "type": "POLICY_FORECAST",
+            "properties": {
+                "year": "2026-01",
+                "value": "25bp cut",
+                "numeric_value": -0.0025,
+                "unit": "basis_points",
+                "logic": "Expected cut in January 2026, followed by a hold for the rest of the year.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "7,600",
+                "numeric_value": 7600.0,
+                "unit": "index_points",
+                "logic": "Year-end target for 2026; anticipates a broadening bull market.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Gold",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "$4,900/oz",
+                "numeric_value": 4900.0,
+                "unit": "USD/oz",
+                "logic": "Bullish view for 2026, targeting $4,900/oz by year-end.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Brent Crude",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "$56/bbl (Avg)",
+                "numeric_value": 56.0,
+                "unit": "USD/bbl",
+                "logic": "Bearish 2026 view based on a massive supply wave.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "OBBA",
+            "target": "US GDP Growth",
+            "type": "FISCAL_DRIVER",
+            "properties": {
+                "year": "2026-H1",
+                "value": "$100bn tax refunds",
+                "numeric_value": 100000000000.0,
+                "unit": "USD",
+                "logic": "Extra tax refunds expected during Feb-April to boost GDP.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        }
+    ]
+}

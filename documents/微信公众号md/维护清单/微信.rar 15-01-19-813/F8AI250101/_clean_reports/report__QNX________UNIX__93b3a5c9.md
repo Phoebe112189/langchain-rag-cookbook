@@ -1,0 +1,147 @@
+# 删除报告：QNX_操作系统____量子软件和微内核_UNIX.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/QNX_操作系统____量子软件和微内核_UNIX.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__QNX________UNIX__93b3a5c9.md
+
+## 统计
+- 原始行数: 442
+- 正则后行数: 194
+- 最终行数: 194
+- 正则删除行数(估算): 64
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 64
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmWLKI25d0Nf5uzPBvxDeEliaWeOxKMEp8rdfLDWakDo7CXhH5zdQIViaw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![[]](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmdfbnUYkp83icvNmchhbu3mywAmXJ3409fnG2Bs24dSPh9Wk9cfnEc0Q/640?wx_fmt=jpeg&from=appmsg "[]")
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmyffPjNtbkBdL7qwsPs5q8GP546lL0cgibyqM8dQgfnlVWZyCtkUFa0w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmz5NjKkhzzbM4YicbpMMs4fibfia8jKmIxY0wmqR8dVEeqTznvJFgqesUg/640?wx_fmt=jpeg&from=appmsg)QUNIX产品宣传册图片
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmXz1WNCm8WIZxoloPzzXgsjhsicBKgnGjUk64S8U4MbObiarn6ayC2j5w/640?wx_fmt=png&from=appmsg)QNX 0.4，图片来自 andreww591.blogspot.com
+- ![QNX 0.4](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmufuJa3Skt2DBldZUialZUXbNJpUZnxZic5Pcl8oQpg3mGIovxuU3CiaHw/640?wx_fmt=png&from=appmsg "QNX 0.4")QUNIX 0.4，图片来自winworldpc.com
+- 1982 年，随着 QUNIX 0.4.33 的发布，QUNIX 成为 IBM PC 上首款支持硬盘的操作系统，尤其值得一提的是，它支持 5MB 的 Davong 硬盘。考虑到 1982 年一张 10MB 的硬盘售价约为 3000 美元，该公司最初的目标价格略低也就不足为奇了。然而，当时 QUNIX 还不支持从硬盘启动。所有软盘内容都可以复制到硬盘上，但用户仍然需要从软盘启动。
+- ![QNX 1.2 - 启动](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmPsG93XdARjicF4gCT5ysw2KF0EVwwTdaRGDrRsEnlibiaKViaMVQev4u4g/640?wx_fmt=png&from=appmsg "QNX 1.2 - 启动")QNX 1.2 启动画面，图片来自 winworldpc.com
+- ![QNX 1.2 - 编译](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmcqyr0RF3J42xvko6P0qlxcIxVmA9SmRGZj4GAa8NaJ8spcg0Vyr1ow/640?wx_fmt=png&from=appmsg "QNX 1.2 - 编译")QNX 1.2 CLI，图片来自 winworldpc.com
+- ![QNX 1.2 - 塔式](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmQj4beYeChG0EoCAiaQf2mCUoLKKnwMWjMd9iczVs10x5P45vrK2IY1xA/640?wx_fmt=png&from=appmsg "QNX 1.2 - 塔式")QNX 1.2，汉诺塔，图片来自 winworldpc.com
+- 即使在开发的早期阶段，该系统也开始获得认可，这成为了一个小问题。QUNIX 这个名字与 AT&T 的 UNIX 名称过于相似。在 AT&T 的“停止并终止”声明之后，该系统于 1982 年底更名为 QNX。QNX 的第一个官方版本于次年发布。更名时，内核由大约 10,000 行 C 语言代码组成，用于处理任务调度、消息传递和任务优先级。其余所有功能都通过微内核的消息传递机制实现，以便彼此通信（甚至驱动程序、文件系统和网络）。消息队列的一个重要特性是网络透明，因此一台物理机器上的任务可以像本地机器一样轻松地与同一网络上另一台物理机器上的任务通信。这个天生就具有多任务和多用户的系统允许 4 到 16 个用户同时执行 250 个任务。如果 8087 可用，该系统将充分利用它，并且至少需要 96K 的内存。加载 C 编译器需要额外的 32K。这家小公司在 8088 上取得的成就令人印象深刻，即使在当时，RAM 要求相当高。1983 年 3 月，QNX 发布了 1.0 版，在 IBM PC 上运行，根据贝尔实验室的 Rao Mikkilineni 的测试，其速度达到了DEC VAX 11/780的 29% 到 47% ，具体取决于手头的任务。遗憾的是，我一直找不到他最初的测试记录，显然是在出版物_Personna中_。如果您有相关信息，我很想了解一些细节。虽然 RV1 仅限于 C 和 x86 汇编语言，但该公司正在努力开发BASIC 、FORTRAN 和 Pascal 编译器，这些编译器将利用通用代码生成器，允许混合使用多种语言而不会失去优化。随着 Apple Lisa、施乐系统和 VisiCorp 的 Visi-On 引入 GUI，Quantum 也制定了窗口化计划。据 Quantum 总裁 Syd Geraghty 于 1983 年 3 月 21 日在 InfoWorld 上报道，大多数客户都是大型企业的高端系统开发人员。1.0 版在 1983 年的售价为 650 美元（2025 年约为 2100 美元），其中包括 C 编译器、全屏编辑器、读取 MS-DOS 磁盘的功能以及全面的网络支持。我找不到太多关于 1.1 到 1.14 版本的信息，但我找到了一些关于 1984 年 11 月 15 日发布的 1.20 版本的信息。这个版本引入了当前目录中文件名的模式匹配，扩展了 Shell 编程，`login`现在是一个独立的任务，具有快速用户切换和登录堆栈功能`TCAP`（类似 terminfo），`ed`重写并支持全屏可视模式（类似 Vi），并增加了对 IBM AT（实模式）的支持。QNX 的价格也降至 450 美元。
+- ![图标](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmFVnVBtMLbV5ibVEPcCsUPIAEJcAn9yopWITzpDB33UicVOTiapibPqNkwQ/640?wx_fmt=jpeg&from=appmsg "图标")Burroughs ICON，图片来自 jasoneckert.github.io
+- ![赛后内容——Unisys 偶像：一位加拿大 Xennial 人的回忆……](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmk9JkfpkF75JvFPQQJ38byvKFBF8ricttBoXI2rgYyEeIWkgQziaFz3nQ/640?wx_fmt=jpeg&from=appmsg "赛后内容——Unisys 偶像：一位加拿大 Xennial 人的回忆……")患有 Unisys ICON 2 的儿童
+- ![Burroughs ICON 电脑 – VintageComputer.ca](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmZDXemS8Yq1FvnibWdTYiaArz1aXkib14dhEMXOmwtIbb4ibu1hVSGUmkLw/640?wx_fmt=jpeg&from=appmsg "Burroughs ICON 电脑 – VintageComputer.ca")Burrougs ICON 内部，图片来自 vintagecomputer.ca
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmgJ1OtmIUVrvV8zLHtM69vXWZuflTibVCVteSh24DPeia4bISJXF9IcpA/640?wx_fmt=jpeg&from=appmsg)Byte 的 QNX 广告，1986 年 4 月
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHme9fDLAEyJTUP0VJB6URJyde8PTlTAzfe7H2rpAW8ceSHECpJeQjia9w/640?wx_fmt=jpeg&from=appmsg)QNX 广告，Byte，1987 年 1 月
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmIxGR6A3zXqycKB6jHwKY9svE0FPfrrt2NJPoIDDFGdN0qq62htqeKg/640?wx_fmt=jpeg&from=appmsg)QNX 广告，Byte，1987 年 8 月
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmbGWyMkDx0AKlYH5ibVJFSUicnY1yB0GUh4ZN53dNma5BYPJhDeXkHtoQ/640?wx_fmt=jpeg&from=appmsg)QNX 广告，《Byte》，1987 年 11 月
+- 我通常不会展示这么多广告，但这里有一个相当有趣的发展。OS /2于 1987 年 4 月 2 日发布，Quantum 将该操作系统视为真正的威胁。现在，与 UNIX 的比较又加入了与 OS/2 的比较，QNX 希望确保人们了解 QNX 的优越性。这则广告还向我们展示了 QNX 对 OS/2 运行 DOS 软件的能力的响应，通过使用 QDOS II（调用为`QDOS`）模拟器将该功能添加到 QNX，或者通过将 DOS 应用程序作为任务运行`RUNDOS`。QNX 也已移植到 IBM PS/2。这是 QNX 版本 2。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmQZQaYZnfHPdOenYibKnM9GWU7t9X7SfyvP8h6QCQEe4t2q9xRwPK1GA/640?wx_fmt=jpeg&from=appmsg)QNX 磁盘和手册来自 VirtuallyFun.com（通过 archive.org）
+- ![qnx-windows2](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmxb5HlQIdUoAE9BHztmbkgpmlIeOhz9nibib7gZphgh8IPJ0oibQeIDFibw/640?wx_fmt=png&from=appmsg "qnx-windows2")QNX 2.2 上的 QNX Windows 2.3，图片来自 VirtuallyFun.com
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmJoiaU0TeJecDTyzTdmps85zB1cwhF65Xcvdu6e1J6S1dwZ8UDzBf9NA/640?wx_fmt=jpeg&from=appmsg)上图为道奇和贝尔剪彩仪式；中图为扩建工程；第三阶段为最后阶段，第二栋建筑竣工
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmgMtGiatL1rgia6zyLQc32kYUP7lBDIzrc8MQ0EnfGc1tBGEUvv1xgNnQ/640?wx_fmt=jpeg&from=appmsg)这些建筑太大了，无法在 Google 地图上用一张照片拍下……甚至两张照片也拍不下。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmZshib7Eqn41xETQEznDJ7937QyicX5w0EIMfCR44pMKxWkicuSAOD2kHw/640?wx_fmt=png&from=appmsg)QNX 4 演示软盘
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmrld2p5OLmvBiaQiamuf7YcOq8p2OREvia0ah8kwnxPFiaurejlI7jzOdTA/640?wx_fmt=png&from=appmsg)QNX 4 演示软盘、菜单和许可证
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmDmRVpXZibic6319icAc4D3SSApNm7IM4fuquF5yqsW6Jtr8DqRhxm6WjA/640?wx_fmt=png&from=appmsg)带有应用程序的 QNX 演示软盘
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmV8hJLAHic3qXXVCNTeg61qRS5PbbukfK9WicBKg8d1TjBxicnblHJzMTw/640?wx_fmt=png&from=appmsg)QNX 演示软盘，显示文件浏览器
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm3In2OU8IIJGlGfjsiaicfnWlYGYPtgouK8HgciagicWPtUFpXssUf8gqGg/640?wx_fmt=jpeg&from=appmsg)
+- _**安大略省卡纳塔，1994 年 9 月 —** QNX 软件系统有限公司，QNX 实时操作系统的开发商，宣布推出一款专为手持设备和嵌入式应用打造的独特窗口系统。  
+- 据公司通讯和产品管理部门的 Rob Oakley 称：“Photon 窗口系统是同类产品中的首创——它是基于图形微内核构建的图形用户界面 (GUI)。QNX  
+- 软件系统公司将 Photon 窗口系统设计为一个图形微内核和一个协作进程组，该设计基于该公司的 QNX 操作系统（一个微内核网络分布式系统）。Photon  
+- 的协作进程能够将系统扩展为功能齐全的窗口系统，或缩小到适合资源受限的环境，例如手持个人电脑 (HPC) 和紧凑型嵌入式系统。Photon  
+- 提供了一个丰富的窗口部件库，其操作方式与 X Window 系统窗口部件集非常相似，并采用了 X 风格的 API。此外，还提供类似 Motif 的窗口管理器和代码生成的可视化应用程序构建器。  
+- Oakley 表示：“Photon 极其轻巧快速。它仅占用 256K 内存，却提供了强大的 GUI 功能。”  
+- 与 QNX 操作系统本身一样，Photon 也具备网络透明性——运行 Photon 和 QNX 的 HPC 配备无线 LAN 接口，即可成为 LAN 的透明扩展，能够使用 LAN 的所有资源，就像它们直接集成到 HPC 中一样。这为 HPC 用户带来的强大功能难以言喻——想象一下，掌中拥有 100 台奔腾处理器的强大性能！  
+- 研发副总裁 Dan Dodge 表示：“Photon 应用程序高度网络化。从应用程序的角度来看，LAN 上所有节点的所有资源看起来就像一台逻辑机器。环境非常透明，用户可以将应用程序从一个物理屏幕拖到另一个物理屏幕。”  
+- 例如，工厂控制环境中的用户可以走到计算机前，将应用程序从控制屏幕拖到 HPC 上，然后带着它走到工厂车间，与实时应用程序进行交互。  
+- 尽管 Photon 的目标客户是紧凑型环境，但其动态范围非常广泛。“Photon 的 API 和丰富的小部件库可以支持高性能 GUI 应用程序，这些应用程序拥有足够的功能来进入 X 领域，同时仅消耗极少的资源，”Dodge 说道。QNX  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmomz7dw7gIW0VIf3JjKsUzwteeVZdGJQOCjwqPcUmhL0rgJUTquicwKw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmp3wNS1QDjFAl2NosEqbEcC1N50cmyH9Im4wOmWoWySQSEicmFEdEgfw/640?wx_fmt=jpeg&from=appmsg)
+- 值得注意的是，1994年，Quantum更名为QNX软件系统有限公司。凭借新名称和新版本的操作系统，该公司赢得了一些重要的应用。从FasFax的POS系统（该系统允许从不同地理位置实时获取销售数据），到佐治亚州立大学的视频会议系统，再到工厂、发电厂、医院、机顶盒、电话系统、火车、喷气式飞机、航天飞机、互联网服务提供商（ISP），甚至交通信号灯。当时，单个许可证的价格降至285美元左右，到1995年，QNX已成为x86系统领先的实时操作系统。该公司的大部分收入来自大型企业。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmEMsdrOLv5cbYMw2NPx4tkGUSITR0R5NoHricCo88fCwb6HIUG9ATL8A/640?wx_fmt=jpeg&from=appmsg)
+- _此外，Linux 社区是一股令人印象深刻的力量，我们应该与之保持一致。我们与 Linux 社区拥有许多共同的价值观和目标。使用 Linux 作为我们的操作系统内核，使我们能够构建一个独特且革命性的操作环境，同时充分利用 Linux 的巨大发展势头。即将发布的技术简介将进一步阐述我们的架构以及整合所有选定技术的计划。我相信，您读完之后，就能理解下一代 Amiga 的革命性本质。我向您保证，Amiga 和 Amiga 社区将成为下一场计算机  
+- ![截图：os qnx621 01](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmAic9iarTmszmG0ibZnRZj9WwAS93hKqmO2r8zflEBDOLiaajTlCxmM0tDg/640?wx_fmt=png&from=appmsg "截图：os qnx621 01")QNX 6.2.1
+- ![截图：os qnx621 02](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmXMVIlVffO2f8F6kueOP1T72ueJ0iaEKIOFE7yXDbYGKxMia3mTL8ctfw/640?wx_fmt=png&from=appmsg "截图：os qnx621 02")QNX 6.2.1 软件安装程序
+- ![截图：os qnx621 03](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm4E5Z3al9TzTL4YVtiawicvt8q370tFviaIvYxEZAQIc3FvLxKTiaw1uUAg/640?wx_fmt=png&from=appmsg "截图：os qnx621 03")QNX 6.2.1 文件管理器
+- ![截图：os qnx621 05](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmf7nB4aJxkziaRKCoYfL25z9eWGkhiaVP7APCjvibeW7vO6fOPfNyZq0rQ/640?wx_fmt=png&from=appmsg "截图：os qnx621 05")QNX 6.2.1 Voyager 网络浏览器
+- ![截图：os qnx630 22](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm8Tdqwo4HMPSxia6E3JbRRINFH2kQOb57yc74CQ8QjG9I8gnsmchibrIg/640?wx_fmt=jpeg&from=appmsg "截图：os qnx630 22")6.3版本登录
+- ![截图：os qnx630 23](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm17uDdadGrc5QZiasXEsesibKscTictRc7zZrqzFp0qtk7GKuuStZ4xZkg/640?wx_fmt=jpeg&from=appmsg "截图：os qnx630 23")Mozilla 6.3 版
+- ![截图：os qnx630 24](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmTsDNxWDUarOoJdhYtibz5moibsuPJtUs70TusL0LpFVApz3jP2eIYv9A/640?wx_fmt=jpeg&from=appmsg "截图：os qnx630 24")带有文件管理器和终端仿真器的 6.3 版
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmz4OGh6M0NVGO2CVZmtYOiabt3vPdvhp3pLsM2vANbNuYZ4z7T2U3aCA/640?wx_fmt=jpeg&from=appmsg)2009 年左右的 QNX CAR
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmJYQpf137a6zCdz2HgIeayQP9MVSgJKibkRmwOKhAM6G7CoRUiaicce6pw/640?wx_fmt=jpeg&from=appmsg)与 2009 年不同的 QNX CAR 界面
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm2T0B9e2bkwgsYfnHlib96JBMnHgHKkT5lxzZPpSicBetzRDoP3icqpib9g/640?wx_fmt=jpeg&from=appmsg)QNX CAR 概念硬件，图片来自 Paul Leroux
+- ![自托管 QNX Neutrino RTOS](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmTvMxTPE0nsqArLoobaNyDXgTuxLP9N6MRAViavibtsflSNuMzuehBtibg/640?wx_fmt=png&from=appmsg "自托管 QNX Neutrino RTOS")QNX Neutrino 6.5
+- ![img-00000025.jpg](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmeATb5Us1jC6xhr2ViaBFbCWKySA5p53Ia4aibd41oKU55kf1iccPVgJbA/640?wx_fmt=jpeg&from=appmsg "img-00000025.jpg")BlackBerry PlayBook 主屏幕
+- ![img-00000022.jpg](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmSIK7uq2XoeB0xb0VOtIjQsR1cn17MI3ZbzibWGBpwUBayBiaMuAGmmSw/640?wx_fmt=jpeg&from=appmsg "img-00000022.jpg")BlackBerry PlayBook 应用程序切换器
+- 6.5 版本发布后不久，就被分叉用于创建 BlackBerry Tablet OS 和 BBX。首款搭载 RIM QNX 衍生操作系统的设备是 PlayBook，它搭载 OMAP 4430 SoC（1.5 GHz 双核 A9 处理器）、PowerVR SGX540 GPU、1GB RAM、16GB eMMC 闪存、1024 x 600 分辨率的 7 英寸 LCD 显示屏、蓝牙、802.11n、USB2、micro HDMI 接口、500 万像素后置摄像头和 300 万像素前置摄像头。PlayBook 尺寸为 5.1 英寸 x 7.6 英寸，厚度约为 2/5 英寸，重量略低于一磅。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmu9LPviaH7H0443Fx23W5EEOBIaGsF97Rd7kkmoxvQvy8KCWsbWfGB9g/640?wx_fmt=jpeg&from=appmsg)BlackBerry Playbook，图片来自pcper
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmQf17R83cTNPh07ldBX2ZNpPXpT9cZYC5icQN2pfPTov9G5v8gEb1SRQ/640?wx_fmt=jpeg&from=appmsg)BlackBerry Z10，图片来自 CNET，作者：Josh Miller
+- BlackBerry Z10 于 2013 年 1 月 31 日发布，搭载 BBX 系统（由于商标纠纷，官方名称为 BlackBerry 10，在 BBX 发布会上，RIM 宣布将公司名称更改为 BlackBerry Limited）。Z10 LTE 版搭载高通骁龙 S4 Plus SoC（双核 1.5GHz Krait CPU、Adreno 225 GPU），非 LTE 版搭载 TI OMAP 4470。外壳为塑料材质，内框为不锈钢，右侧的开/关机、语音控制和音量按钮均为金属材质。虽然它没有 iPhone 那样高端大气上档次，但拿在手里感觉不错。Z10 的尺寸为 5.1 英寸 x 2.6 英寸，厚度略大于 1/3 英寸（略大于 iPhone 5）。这款设备外观时尚，售价 599 美元，在当时来说价格不菲。然而，它的屏幕却非常出色。它配备了一块 4.2 英寸 LCD 屏幕，分辨率为 1280 x 768，ppi 为 355（iPhone 5 为 326ppi）。该设备配备一个 200 万像素前置摄像头和一个 800 万像素后置摄像头，支持 HDR、全景拍摄和 30fps 的 1080p 视频录制。Wi-Fi 为双频 802.11n，并支持蓝牙、GPS 和 NFC。当然，连接功能远不止于此。这款设备还配备了物理端口：micro USB2、micro HDMI 和 3.5mm 音频接口。
+- 2013年9月20日，黑莓有限公司宣布裁员4500人，亏损10亿加元。23日，该公司宣布被费尔法克斯金融控股公司以每股9美元的价格收购。这笔交易于11月取消。程守宗出任首席执行官，并启动了一项扭转乾坤的计划，专注于QNX原有的医疗、金融、法律和关键任务系统市场。这一战略重心使得该公司于2014年12月11日将福特汽车公司纳入其QNX客户（福特此前曾使用微软汽车）。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmPa0TfhrXqd7EicIibO95bFicKgvibRMHHlh2EtwEBiahqdYjmlSusVza72Q/640?wx_fmt=jpeg&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmWLKI25d0Nf5uzPBvxDeEliaWeOxKMEp8rdfLDWakDo7CXhH5zdQIViaw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![[]](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmdfbnUYkp83icvNmchhbu3mywAmXJ3409fnG2Bs24dSPh9Wk9cfnEc0Q/640?wx_fmt=jpeg&from=appmsg "[]")
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmyffPjNtbkBdL7qwsPs5q8GP546lL0cgibyqM8dQgfnlVWZyCtkUFa0w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmz5NjKkhzzbM4YicbpMMs4fibfia8jKmIxY0wmqR8dVEeqTznvJFgqesUg/640?wx_fmt=jpeg&from=appmsg)QUNIX产品宣传册图片
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmXz1WNCm8WIZxoloPzzXgsjhsicBKgnGjUk64S8U4MbObiarn6ayC2j5w/640?wx_fmt=png&from=appmsg)QNX 0.4，图片来自 andreww591.blogspot.com
+- ![QNX 0.4](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmufuJa3Skt2DBldZUialZUXbNJpUZnxZic5Pcl8oQpg3mGIovxuU3CiaHw/640?wx_fmt=png&from=appmsg "QNX 0.4")QUNIX 0.4，图片来自winworldpc.com
+- 1982 年，随着 QUNIX 0.4.33 的发布，QUNIX 成为 IBM PC 上首款支持硬盘的操作系统，尤其值得一提的是，它支持 5MB 的 Davong 硬盘。考虑到 1982 年一张 10MB 的硬盘售价约为 3000 美元，该公司最初的目标价格略低也就不足为奇了。然而，当时 QUNIX 还不支持从硬盘启动。所有软盘内容都可以复制到硬盘上，但用户仍然需要从软盘启动。
+- ![QNX 1.2 - 启动](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmPsG93XdARjicF4gCT5ysw2KF0EVwwTdaRGDrRsEnlibiaKViaMVQev4u4g/640?wx_fmt=png&from=appmsg "QNX 1.2 - 启动")QNX 1.2 启动画面，图片来自 winworldpc.com
+- ![QNX 1.2 - 编译](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmcqyr0RF3J42xvko6P0qlxcIxVmA9SmRGZj4GAa8NaJ8spcg0Vyr1ow/640?wx_fmt=png&from=appmsg "QNX 1.2 - 编译")QNX 1.2 CLI，图片来自 winworldpc.com
+- ![QNX 1.2 - 塔式](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmQj4beYeChG0EoCAiaQf2mCUoLKKnwMWjMd9iczVs10x5P45vrK2IY1xA/640?wx_fmt=png&from=appmsg "QNX 1.2 - 塔式")QNX 1.2，汉诺塔，图片来自 winworldpc.com
+- 即使在开发的早期阶段，该系统也开始获得认可，这成为了一个小问题。QUNIX 这个名字与 AT&T 的 UNIX 名称过于相似。在 AT&T 的“停止并终止”声明之后，该系统于 1982 年底更名为 QNX。QNX 的第一个官方版本于次年发布。更名时，内核由大约 10,000 行 C 语言代码组成，用于处理任务调度、消息传递和任务优先级。其余所有功能都通过微内核的消息传递机制实现，以便彼此通信（甚至驱动程序、文件系统和网络）。消息队列的一个重要特性是网络透明，因此一台物理机器上的任务可以像本地机器一样轻松地与同一网络上另一台物理机器上的任务通信。这个天生就具有多任务和多用户的系统允许 4 到 16 个用户同时执行 250 个任务。如果 8087 可用，该系统将充分利用它，并且至少需要 96K 的内存。加载 C 编译器需要额外的 32K。这家小公司在 8088 上取得的成就令人印象深刻，即使在当时，RAM 要求相当高。1983 年 3 月，QNX 发布了 1.0 版，在 IBM PC 上运行，根据贝尔实验室的 Rao Mikkilineni 的测试，其速度达到了DEC VAX 11/780的 29% 到 47% ，具体取决于手头的任务。遗憾的是，我一直找不到他最初的测试记录，显然是在出版物_Personna中_。如果您有相关信息，我很想了解一些细节。虽然 RV1 仅限于 C 和 x86 汇编语言，但该公司正在努力开发BASIC 、FORTRAN 和 Pascal 编译器，这些编译器将利用通用代码生成器，允许混合使用多种语言而不会失去优化。随着 Apple Lisa、施乐系统和 VisiCorp 的 Visi-On 引入 GUI，Quantum 也制定了窗口化计划。据 Quantum 总裁 Syd Geraghty 于 1983 年 3 月 21 日在 InfoWorld 上报道，大多数客户都是大型企业的高端系统开发人员。1.0 版在 1983 年的售价为 650 美元（2025 年约为 2100 美元），其中包括 C 编译器、全屏编辑器、读取 MS-DOS 磁盘的功能以及全面的网络支持。我找不到太多关于 1.1 到 1.14 版本的信息，但我找到了一些关于 1984 年 11 月 15 日发布的 1.20 版本的信息。这个版本引入了当前目录中文件名的模式匹配，扩展了 Shell 编程，`login`现在是一个独立的任务，具有快速用户切换和登录堆栈功能`TCAP`（类似 terminfo），`ed`重写并支持全屏可视模式（类似 Vi），并增加了对 IBM AT（实模式）的支持。QNX 的价格也降至 450 美元。
+- ![图标](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmFVnVBtMLbV5ibVEPcCsUPIAEJcAn9yopWITzpDB33UicVOTiapibPqNkwQ/640?wx_fmt=jpeg&from=appmsg "图标")Burroughs ICON，图片来自 jasoneckert.github.io
+- ![赛后内容——Unisys 偶像：一位加拿大 Xennial 人的回忆……](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmk9JkfpkF75JvFPQQJ38byvKFBF8ricttBoXI2rgYyEeIWkgQziaFz3nQ/640?wx_fmt=jpeg&from=appmsg "赛后内容——Unisys 偶像：一位加拿大 Xennial 人的回忆……")患有 Unisys ICON 2 的儿童
+- ![Burroughs ICON 电脑 – VintageComputer.ca](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmZDXemS8Yq1FvnibWdTYiaArz1aXkib14dhEMXOmwtIbb4ibu1hVSGUmkLw/640?wx_fmt=jpeg&from=appmsg "Burroughs ICON 电脑 – VintageComputer.ca")Burrougs ICON 内部，图片来自 vintagecomputer.ca
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmgJ1OtmIUVrvV8zLHtM69vXWZuflTibVCVteSh24DPeia4bISJXF9IcpA/640?wx_fmt=jpeg&from=appmsg)Byte 的 QNX 广告，1986 年 4 月
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHme9fDLAEyJTUP0VJB6URJyde8PTlTAzfe7H2rpAW8ceSHECpJeQjia9w/640?wx_fmt=jpeg&from=appmsg)QNX 广告，Byte，1987 年 1 月
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmIxGR6A3zXqycKB6jHwKY9svE0FPfrrt2NJPoIDDFGdN0qq62htqeKg/640?wx_fmt=jpeg&from=appmsg)QNX 广告，Byte，1987 年 8 月
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmbGWyMkDx0AKlYH5ibVJFSUicnY1yB0GUh4ZN53dNma5BYPJhDeXkHtoQ/640?wx_fmt=jpeg&from=appmsg)QNX 广告，《Byte》，1987 年 11 月
+- 我通常不会展示这么多广告，但这里有一个相当有趣的发展。OS /2于 1987 年 4 月 2 日发布，Quantum 将该操作系统视为真正的威胁。现在，与 UNIX 的比较又加入了与 OS/2 的比较，QNX 希望确保人们了解 QNX 的优越性。这则广告还向我们展示了 QNX 对 OS/2 运行 DOS 软件的能力的响应，通过使用 QDOS II（调用为`QDOS`）模拟器将该功能添加到 QNX，或者通过将 DOS 应用程序作为任务运行`RUNDOS`。QNX 也已移植到 IBM PS/2。这是 QNX 版本 2。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmQZQaYZnfHPdOenYibKnM9GWU7t9X7SfyvP8h6QCQEe4t2q9xRwPK1GA/640?wx_fmt=jpeg&from=appmsg)QNX 磁盘和手册来自 VirtuallyFun.com（通过 archive.org）
+- ![qnx-windows2](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmxb5HlQIdUoAE9BHztmbkgpmlIeOhz9nibib7gZphgh8IPJ0oibQeIDFibw/640?wx_fmt=png&from=appmsg "qnx-windows2")QNX 2.2 上的 QNX Windows 2.3，图片来自 VirtuallyFun.com
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmJoiaU0TeJecDTyzTdmps85zB1cwhF65Xcvdu6e1J6S1dwZ8UDzBf9NA/640?wx_fmt=jpeg&from=appmsg)上图为道奇和贝尔剪彩仪式；中图为扩建工程；第三阶段为最后阶段，第二栋建筑竣工
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmgMtGiatL1rgia6zyLQc32kYUP7lBDIzrc8MQ0EnfGc1tBGEUvv1xgNnQ/640?wx_fmt=jpeg&from=appmsg)这些建筑太大了，无法在 Google 地图上用一张照片拍下……甚至两张照片也拍不下。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmZshib7Eqn41xETQEznDJ7937QyicX5w0EIMfCR44pMKxWkicuSAOD2kHw/640?wx_fmt=png&from=appmsg)QNX 4 演示软盘
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmrld2p5OLmvBiaQiamuf7YcOq8p2OREvia0ah8kwnxPFiaurejlI7jzOdTA/640?wx_fmt=png&from=appmsg)QNX 4 演示软盘、菜单和许可证
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmDmRVpXZibic6319icAc4D3SSApNm7IM4fuquF5yqsW6Jtr8DqRhxm6WjA/640?wx_fmt=png&from=appmsg)带有应用程序的 QNX 演示软盘
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmV8hJLAHic3qXXVCNTeg61qRS5PbbukfK9WicBKg8d1TjBxicnblHJzMTw/640?wx_fmt=png&from=appmsg)QNX 演示软盘，显示文件浏览器
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm3In2OU8IIJGlGfjsiaicfnWlYGYPtgouK8HgciagicWPtUFpXssUf8gqGg/640?wx_fmt=jpeg&from=appmsg)
+- _**安大略省卡纳塔，1994 年 9 月 —** QNX 软件系统有限公司，QNX 实时操作系统的开发商，宣布推出一款专为手持设备和嵌入式应用打造的独特窗口系统。  
+- 据公司通讯和产品管理部门的 Rob Oakley 称：“Photon 窗口系统是同类产品中的首创——它是基于图形微内核构建的图形用户界面 (GUI)。QNX  
+- 软件系统公司将 Photon 窗口系统设计为一个图形微内核和一个协作进程组，该设计基于该公司的 QNX 操作系统（一个微内核网络分布式系统）。Photon  
+- 的协作进程能够将系统扩展为功能齐全的窗口系统，或缩小到适合资源受限的环境，例如手持个人电脑 (HPC) 和紧凑型嵌入式系统。Photon  
+- 提供了一个丰富的窗口部件库，其操作方式与 X Window 系统窗口部件集非常相似，并采用了 X 风格的 API。此外，还提供类似 Motif 的窗口管理器和代码生成的可视化应用程序构建器。  
+- Oakley 表示：“Photon 极其轻巧快速。它仅占用 256K 内存，却提供了强大的 GUI 功能。”  
+- 与 QNX 操作系统本身一样，Photon 也具备网络透明性——运行 Photon 和 QNX 的 HPC 配备无线 LAN 接口，即可成为 LAN 的透明扩展，能够使用 LAN 的所有资源，就像它们直接集成到 HPC 中一样。这为 HPC 用户带来的强大功能难以言喻——想象一下，掌中拥有 100 台奔腾处理器的强大性能！  
+- 研发副总裁 Dan Dodge 表示：“Photon 应用程序高度网络化。从应用程序的角度来看，LAN 上所有节点的所有资源看起来就像一台逻辑机器。环境非常透明，用户可以将应用程序从一个物理屏幕拖到另一个物理屏幕。”  
+- 例如，工厂控制环境中的用户可以走到计算机前，将应用程序从控制屏幕拖到 HPC 上，然后带着它走到工厂车间，与实时应用程序进行交互。  
+- 尽管 Photon 的目标客户是紧凑型环境，但其动态范围非常广泛。“Photon 的 API 和丰富的小部件库可以支持高性能 GUI 应用程序，这些应用程序拥有足够的功能来进入 X 领域，同时仅消耗极少的资源，”Dodge 说道。QNX  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmomz7dw7gIW0VIf3JjKsUzwteeVZdGJQOCjwqPcUmhL0rgJUTquicwKw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmp3wNS1QDjFAl2NosEqbEcC1N50cmyH9Im4wOmWoWySQSEicmFEdEgfw/640?wx_fmt=jpeg&from=appmsg)
+- 值得注意的是，1994年，Quantum更名为QNX软件系统有限公司。凭借新名称和新版本的操作系统，该公司赢得了一些重要的应用。从FasFax的POS系统（该系统允许从不同地理位置实时获取销售数据），到佐治亚州立大学的视频会议系统，再到工厂、发电厂、医院、机顶盒、电话系统、火车、喷气式飞机、航天飞机、互联网服务提供商（ISP），甚至交通信号灯。当时，单个许可证的价格降至285美元左右，到1995年，QNX已成为x86系统领先的实时操作系统。该公司的大部分收入来自大型企业。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmEMsdrOLv5cbYMw2NPx4tkGUSITR0R5NoHricCo88fCwb6HIUG9ATL8A/640?wx_fmt=jpeg&from=appmsg)
+- _此外，Linux 社区是一股令人印象深刻的力量，我们应该与之保持一致。我们与 Linux 社区拥有许多共同的价值观和目标。使用 Linux 作为我们的操作系统内核，使我们能够构建一个独特且革命性的操作环境，同时充分利用 Linux 的巨大发展势头。即将发布的技术简介将进一步阐述我们的架构以及整合所有选定技术的计划。我相信，您读完之后，就能理解下一代 Amiga 的革命性本质。我向您保证，Amiga 和 Amiga 社区将成为下一场计算机  
+- ![截图：os qnx621 01](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmAic9iarTmszmG0ibZnRZj9WwAS93hKqmO2r8zflEBDOLiaajTlCxmM0tDg/640?wx_fmt=png&from=appmsg "截图：os qnx621 01")QNX 6.2.1
+- ![截图：os qnx621 02](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmXMVIlVffO2f8F6kueOP1T72ueJ0iaEKIOFE7yXDbYGKxMia3mTL8ctfw/640?wx_fmt=png&from=appmsg "截图：os qnx621 02")QNX 6.2.1 软件安装程序
+- ![截图：os qnx621 03](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm4E5Z3al9TzTL4YVtiawicvt8q370tFviaIvYxEZAQIc3FvLxKTiaw1uUAg/640?wx_fmt=png&from=appmsg "截图：os qnx621 03")QNX 6.2.1 文件管理器
+- ![截图：os qnx621 05](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmf7nB4aJxkziaRKCoYfL25z9eWGkhiaVP7APCjvibeW7vO6fOPfNyZq0rQ/640?wx_fmt=png&from=appmsg "截图：os qnx621 05")QNX 6.2.1 Voyager 网络浏览器
+- ![截图：os qnx630 22](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm8Tdqwo4HMPSxia6E3JbRRINFH2kQOb57yc74CQ8QjG9I8gnsmchibrIg/640?wx_fmt=jpeg&from=appmsg "截图：os qnx630 22")6.3版本登录
+- ![截图：os qnx630 23](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm17uDdadGrc5QZiasXEsesibKscTictRc7zZrqzFp0qtk7GKuuStZ4xZkg/640?wx_fmt=jpeg&from=appmsg "截图：os qnx630 23")Mozilla 6.3 版
+- ![截图：os qnx630 24](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmTsDNxWDUarOoJdhYtibz5moibsuPJtUs70TusL0LpFVApz3jP2eIYv9A/640?wx_fmt=jpeg&from=appmsg "截图：os qnx630 24")带有文件管理器和终端仿真器的 6.3 版
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmz4OGh6M0NVGO2CVZmtYOiabt3vPdvhp3pLsM2vANbNuYZ4z7T2U3aCA/640?wx_fmt=jpeg&from=appmsg)2009 年左右的 QNX CAR
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmJYQpf137a6zCdz2HgIeayQP9MVSgJKibkRmwOKhAM6G7CoRUiaicce6pw/640?wx_fmt=jpeg&from=appmsg)与 2009 年不同的 QNX CAR 界面
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHm2T0B9e2bkwgsYfnHlib96JBMnHgHKkT5lxzZPpSicBetzRDoP3icqpib9g/640?wx_fmt=jpeg&from=appmsg)QNX CAR 概念硬件，图片来自 Paul Leroux
+- ![自托管 QNX Neutrino RTOS](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmTvMxTPE0nsqArLoobaNyDXgTuxLP9N6MRAViavibtsflSNuMzuehBtibg/640?wx_fmt=png&from=appmsg "自托管 QNX Neutrino RTOS")QNX Neutrino 6.5
+- ![img-00000025.jpg](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmeATb5Us1jC6xhr2ViaBFbCWKySA5p53Ia4aibd41oKU55kf1iccPVgJbA/640?wx_fmt=jpeg&from=appmsg "img-00000025.jpg")BlackBerry PlayBook 主屏幕
+- ![img-00000022.jpg](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmSIK7uq2XoeB0xb0VOtIjQsR1cn17MI3ZbzibWGBpwUBayBiaMuAGmmSw/640?wx_fmt=jpeg&from=appmsg "img-00000022.jpg")BlackBerry PlayBook 应用程序切换器
+- 6.5 版本发布后不久，就被分叉用于创建 BlackBerry Tablet OS 和 BBX。首款搭载 RIM QNX 衍生操作系统的设备是 PlayBook，它搭载 OMAP 4430 SoC（1.5 GHz 双核 A9 处理器）、PowerVR SGX540 GPU、1GB RAM、16GB eMMC 闪存、1024 x 600 分辨率的 7 英寸 LCD 显示屏、蓝牙、802.11n、USB2、micro HDMI 接口、500 万像素后置摄像头和 300 万像素前置摄像头。PlayBook 尺寸为 5.1 英寸 x 7.6 英寸，厚度约为 2/5 英寸，重量略低于一磅。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmu9LPviaH7H0443Fx23W5EEOBIaGsF97Rd7kkmoxvQvy8KCWsbWfGB9g/640?wx_fmt=jpeg&from=appmsg)BlackBerry Playbook，图片来自pcper
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmQf17R83cTNPh07ldBX2ZNpPXpT9cZYC5icQN2pfPTov9G5v8gEb1SRQ/640?wx_fmt=jpeg&from=appmsg)BlackBerry Z10，图片来自 CNET，作者：Josh Miller
+- BlackBerry Z10 于 2013 年 1 月 31 日发布，搭载 BBX 系统（由于商标纠纷，官方名称为 BlackBerry 10，在 BBX 发布会上，RIM 宣布将公司名称更改为 BlackBerry Limited）。Z10 LTE 版搭载高通骁龙 S4 Plus SoC（双核 1.5GHz Krait CPU、Adreno 225 GPU），非 LTE 版搭载 TI OMAP 4470。外壳为塑料材质，内框为不锈钢，右侧的开/关机、语音控制和音量按钮均为金属材质。虽然它没有 iPhone 那样高端大气上档次，但拿在手里感觉不错。Z10 的尺寸为 5.1 英寸 x 2.6 英寸，厚度略大于 1/3 英寸（略大于 iPhone 5）。这款设备外观时尚，售价 599 美元，在当时来说价格不菲。然而，它的屏幕却非常出色。它配备了一块 4.2 英寸 LCD 屏幕，分辨率为 1280 x 768，ppi 为 355（iPhone 5 为 326ppi）。该设备配备一个 200 万像素前置摄像头和一个 800 万像素后置摄像头，支持 HDR、全景拍摄和 30fps 的 1080p 视频录制。Wi-Fi 为双频 802.11n，并支持蓝牙、GPS 和 NFC。当然，连接功能远不止于此。这款设备还配备了物理端口：micro USB2、micro HDMI 和 3.5mm 音频接口。
+- 2013年9月20日，黑莓有限公司宣布裁员4500人，亏损10亿加元。23日，该公司宣布被费尔法克斯金融控股公司以每股9美元的价格收购。这笔交易于11月取消。程守宗出任首席执行官，并启动了一项扭转乾坤的计划，专注于QNX原有的医疗、金融、法律和关键任务系统市场。这一战略重心使得该公司于2014年12月11日将福特汽车公司纳入其QNX客户（福特此前曾使用微软汽车）。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLYzbxerXAxsibDhUqYDgWHmPa0TfhrXqd7EicIibO95bFicKgvibRMHHlh2EtwEBiahqdYjmlSusVza72Q/640?wx_fmt=jpeg&from=appmsg)

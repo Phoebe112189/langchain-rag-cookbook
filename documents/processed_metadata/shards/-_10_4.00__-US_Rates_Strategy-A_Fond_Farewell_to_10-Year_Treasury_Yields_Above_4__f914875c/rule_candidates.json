@@ -1,0 +1,115 @@
+{
+  "status": "ok",
+  "doc_id": "afa482f39d5a",
+  "content_hash": "afa482f39d5ab5fec4303ab380ade1fea0d89d58bf632b3b8709964644d95320",
+  "source_folder": "documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_",
+  "source_files": {
+    "md": "documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_.md",
+    "content_list": "documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4+内容列表.json",
+    "layout": "documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4+布局.json",
+    "model": "documents/研报/美国利率策略 - 与 10 年期美债收益率高于 4.00_ 的告别-US Rates Strategy-A Fond Farewell to 10-Year Treasury Yields Above 4.00_/c1d6d096-98f1-46f2-9172-c82f94363856_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "US Rates Strategy | North America: A Fond Farewell to 10-Year Treasury Yields Above",
+  "subtitle": "4.00 \\%",
+  "language": "en",
+  "publish_date_raw": "April 2, 2025",
+  "publish_date_iso": "2025-04-02T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1743552000,
+  "ingest_time": 1771156217,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 118,
+      "list": 3,
+      "header": 36,
+      "image": 8,
+      "page_number": 10,
+      "footer": 5,
+      "table": 4
+    },
+    "table_count": 4,
+    "image_count": 8,
+    "text_count": 118,
+    "list_count": 3
+  },
+  "tickers": [
+    "AMP",
+    "MS"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

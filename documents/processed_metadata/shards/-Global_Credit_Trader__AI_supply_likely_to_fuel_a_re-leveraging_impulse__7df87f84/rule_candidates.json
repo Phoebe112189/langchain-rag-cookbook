@@ -1,0 +1,157 @@
+{
+  "status": "ok",
+  "doc_id": "478722ef214e",
+  "content_hash": "478722ef214e2c95d20471e63bc72a32a38645ce52924db57566ed3f3ae9ec60",
+  "source_folder": "documents/研报/全球信用交易：人工智能供应或引发再杠杆化冲动-Global Credit Trader_ AI supply likely to fuel a re-leveraging impulse",
+  "source_files": {
+    "md": "documents/研报/全球信用交易：人工智能供应或引发再杠杆化冲动-Global Credit Trader_ AI supply likely to fuel a re-leveraging impulse/全球信用交易：人工智能供应或引发再杠杆化冲动-Global Credit Trader_ AI supply likely to fuel a re-leveraging impulse.md",
+    "content_list": "documents/研报/全球信用交易：人工智能供应或引发再杠杆化冲动-Global Credit Trader_ AI supply likely to fuel a re-leveraging impulse/全球信用交易：人工智能供应或引发再杠杆化冲动-Global Credit Trader_ AI supply likely to fuel a re-leveraging impulse+内容列表.json",
+    "layout": "documents/研报/全球信用交易：人工智能供应或引发再杠杆化冲动-Global Credit Trader_ AI supply likely to fuel a re-leveraging impulse/全球信用交易：人工智能供应或引发再杠杆化冲动-Global Credit Trader_ AI supply likely to fuel a re-leveraging impulse+布局.json",
+    "model": "documents/研报/全球信用交易：人工智能供应或引发再杠杆化冲动-Global Credit Trader_ AI supply likely to fuel a re-leveraging impulse/fea20cec-12ed-4f10-aa33-2abe7db8310a_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "AI supply likely to fuel a re-leveraging impulse",
+  "subtitle": "Credit vs. equities: Valuation constraints bind for USD spreads",
+  "language": "en",
+  "publish_date_raw": "30 October 2025",
+  "publish_date_iso": "2025-10-30T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1761782400,
+  "ingest_time": 1771155948,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 40,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 132,
+      "list": 4,
+      "header": 121,
+      "footer": 40,
+      "image": 100,
+      "page_number": 39,
+      "table": 19
+    },
+    "table_count": 19,
+    "image_count": 100,
+    "text_count": 132,
+    "list_count": 4
+  },
+  "tickers": [
+    "AAPL",
+    "ACN",
+    "AMP",
+    "APH",
+    "APO",
+    "BA",
+    "BLK",
+    "BMY",
+    "BRK.B",
+    "COIN",
+    "COR",
+    "DOW",
+    "DUK",
+    "F",
+    "FANG",
+    "FISV",
+    "GD",
+    "GM",
+    "GOOGL",
+    "GS",
+    "HCA",
+    "HPE",
+    "ICE",
+    "INTC",
+    "JPM",
+    "KDP",
+    "LYB",
+    "MCO",
+    "META",
+    "MSFT",
+    "MTD",
+    "MU",
+    "NVDA",
+    "ORCL",
+    "OXY",
+    "PFE",
+    "PRU",
+    "SYY",
+    "VZ",
+    "WFC"
+  ],
+  "primary_ticker": "F",
+  "causal_signals": [
+    "benefit",
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MTD"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

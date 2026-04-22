@@ -1,0 +1,192 @@
+{
+  "status": "ok",
+  "doc_id": "b0845a8baa15",
+  "content_hash": "b0845a8baa158eaa869763e2d54a7858f8317b751599fb9694c2242e7cbf6414",
+  "source_folder": "documents/研报/美洲科技_硬件-网络设备 2025 年第二季度市场份额及展望更新-Americas Technology_ Hardware_ 650 Group campus networking equipment 2Q25 market share & outlook update",
+  "source_files": {
+    "md": "documents/研报/美洲科技_硬件-网络设备 2025 年第二季度市场份额及展望更新-Americas Technology_ Hardware_ 650 Group campus networking equipment 2Q25 market share & outlook update/美洲科技_硬件-网络设备 2025 年第二季度市场份额及展望更新-Americas Technology_ Hardware_ 650 Group campus networking equipment 2Q25 market share & outlook update.md",
+    "content_list": "documents/研报/美洲科技_硬件-网络设备 2025 年第二季度市场份额及展望更新-Americas Technology_ Hardware_ 650 Group campus networking equipment 2Q25 market share & outlook update/美洲科技_硬件-网络设备 2025 年第二季度市场份额及展望更新-Americas Technology_ Hardware_ 650 Group campus networking equipment 2Q25 market share & outlook update+内容列表.json",
+    "layout": "documents/研报/美洲科技_硬件-网络设备 2025 年第二季度市场份额及展望更新-Americas Technology_ Hardware_ 650 Group campus networking equipment 2Q25 market share & outlook update/美洲科技_硬件-网络设备 2025 年第二季度市场份额及展望更新-Americas Technology_ Hardware_ 650 Group campus networking equipment 2Q25 market share & outlook update+布局.json",
+    "model": "documents/研报/美洲科技_硬件-网络设备 2025 年第二季度市场份额及展望更新-Americas Technology_ Hardware_ 650 Group campus networking equipment 2Q25 market share & outlook update/9fe80f2d-fdb9-4e2d-846f-ce378f3f0758_model.json"
+  },
+  "source": "GS",
+  "source_full_name": "Goldman Sachs",
+  "source_account": "GS",
+  "title": "Americas Technology: Hardware: 650 Group campus networking equipment 2Q25 market share & outlook update",
+  "subtitle": "KEY NUMBERS:",
+  "language": "en",
+  "publish_date_raw": "5 September 2025",
+  "publish_date_iso": "2025-09-05T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1757030400,
+  "ingest_time": 1771156244,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 110,
+      "header": 38,
+      "footer": 13,
+      "image": 9,
+      "page_number": 11,
+      "table": 4
+    },
+    "table_count": 4,
+    "image_count": 9,
+    "text_count": 110,
+    "list_count": 0
+  },
+  "tickers": [
+    "AMP",
+    "ANET",
+    "CSCO",
+    "FFIV",
+    "GS",
+    "HPE"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "performance",
+    "latency",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ANET",
+      "CSCO",
+      "FFIV",
+      "HPE"
+    ],
+    "candidate_count": 5,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 4,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 4,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 5,
+        "accepted_candidate_count": 5,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "CSCO",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are Neutral rated on CSCO with a 12-month target price of $71 (unchanged) based on 16X (unchanged) our NTM+1Y (Q5-Q8) EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1757030400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ANET",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are Buy rated on ANET with a 12-month target price of \\(155 (unchanged) reflecting 40X (unchanged) our NTM+1Y EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1757030400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "HPE",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are rated Neutral on HPE with a 12-month price target of \\(25 (unchanged), reflecting 10X (unchanged) NTM+1 EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1757030400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "HPQ",
+        "target_eid_candidate": "HPE",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "spun-off from HP Inc (HPQ, formerly Hewlett-Packard Company) on November 1, 2015 with HPE retaining enterprise-focused products and services such as servers, storage, and networking equipment (including financing). As of 2024, HPE held  $7\\%$  market share of ",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1757030400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CSCO",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "2. Campus switching growth accelerates to  $+9\\%$  yoy (v.  $+5\\%$  yoy in C1Q25), though should decelerate in upcoming quarters. C1Q25 trends demonstrate continued strength amidst the campus networking refresh cycle as enterprises replace aging equipment and ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1757030400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

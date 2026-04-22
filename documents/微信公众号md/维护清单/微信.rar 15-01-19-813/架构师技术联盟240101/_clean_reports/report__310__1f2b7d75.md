@@ -1,0 +1,125 @@
+# 删除报告：一文读懂华为昇腾310芯片.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/一文读懂华为昇腾310芯片.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__310__1f2b7d75.md
+
+## 统计
+- 原始行数: 126
+- 正则后行数: 29
+- 最终行数: 29
+- 正则删除行数(估算): 53
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 53
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA51Sq5dlezIMP4Z4epYSO4fxibwmVF1b2a4mibnuATdn5EZhibyP2NNO3scM2SVMPSQPKd1WTiawUkuw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGnZ2cDdIDz0MSSU6cibHN76Z7zq6x20hGCLyGBUdqscFv9fib5Ugp2GWQ/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- Q1 ：海外龙头复盘：如何看待英伟达的发展 历程？ 
+- 本文所有资料都已上传至“智能计算芯知识”星球。如“《240+份DeepSeek技术报告合集》”，“《100+份AI芯片技术修炼合集》”，“800+份重磅ChatGPT专业报告”，“《10+份Manus技术报告合集》”，加入星球获取严选精华技术报告，提供打包下载，内容持续更新...
+- Q2 ：华为昇腾的发展情况是怎样的？ 
+- Q3 ：以昇腾 310 芯片为例， 昇腾芯片 有优势有哪些？ 
+- 昇腾AI处理器作为高度集成的系统级芯片（SoC），专为多模态数据处理优化设计，其创新性达芬奇架构（Da Vinci Architecture）通过三维立方体计算单元实现指令级并行优化。以昇腾310为例，该芯片集成双AI Core计算集群，每个Core内置32个AI计算单元（CUBE Core），支持FP16/INT8混合精度计算，峰值算力达16TOPS@FP16，功耗仅8W，完美适配边缘侧设备的能效要求。 
+- Q4 ：华为昇腾近期有哪些最新看点？  
+- 昇腾在 2024 年继续升级产品和生态体系，包括发布 CANN 8.0 和 MindSpore2.4 版本，同时推动全国多个算力中心的适配工作。 2025 年 2 月 1 日，硅基流动与华为云携手宣布联合首发，并正式上线基于华为云昇腾云服务的 DeepSeek R1/V3 推理 服务。 
+- Q5 ：华为昇腾有哪些相关的受益标的 ？ 
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGf4Fh85zRL0GbqUhdVD97okavdzW1L1gm0wtBOZAVY8mSoyh5uQ0gzw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGQa5yFq40LTyCzFNzdvNhqtwQf1ejg3I12fiaYk4KUE9Cvu4JDtDpGBQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGm0TAdJgsnk1oDaTb8x4rntL76d3Iia3gdib4ouhp8TGMQhnwfXtEIOpg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGkNIw5RRABWvc1tfH5icoDssiamluPjbms8uTluAhGh7d4yMiaNjhHH3Wg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGqHCHstiaglSANL6tibBPPgQjhNAa9DnH4AB5Yq0ZXWcu0aEtibLz4HQEQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGcRicb6akxzJROa6s75mX3bPvbzhwe5DCFwyZ1fC0dNhKPvoqamaGsYQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGfECrt5USpwLnXMpiaDBgvoXz4iaIDxrVH29Q4HCYbRGibOibGW7Co7GsMQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGdzR2UwMT6pz2yj61N8IJV07b0Nbnj67yWGb2U2rzdJ08cSiaiaavJWicg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGdmEJVCmiaSdWzg7Lsice1APFc1tNyzmT0AJvFltictT7vt0hMj2BfqSmg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGXxp9ZncVvvLSZjgR9ITibY001be1iaPcPGx1OOs4u8cRY4mpt5iabR05Q/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGAhK6ibm3cAOWuPyfRzibsB2EKsG0zKicicUb4CiblZwglZpEM25jUQicxyQw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGdib80VoxOC3TUjbh0uicgSf894EkXsuRrNd0icPqcAz34FDn8w5r7F4DA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGlmXYZjQrGP2KhdmY7KOP8ibPNaLZClHPhE7MUs7qbmJTBTUSgnszgwA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGDjS5lNkKDUSYbbXMKtOpSyqMwWLTQB66BKepxNcCoYKazVKp9qW2Uw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGVBox3gN0ziaw57M9mn7GJlRhWanYkKaxl2nW5b9SWMrbJI9fauIx97g/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGcjNiaTE6GyjcdmLKLwW5HLtPN1c9oCoJYY4ysx1bSHE9t468OsNuW8w/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGq4hnvqnib1nJRnjPIGEQ0xjQM2WVVvecb5t2ZJqZiczLB3X8earTN4wA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGj4kgSWtzicqScGxXb8q9Cg3FKicZ2YL2am4IdEibYW82TCQ5AOJSfGTtQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGx6hMccBymFb0Hv7XyHn72bn4eTjE4TzWXUsaKrVMTw3VrNZqU6GNFQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gG9SMSia8vibHcCq5fnIfrhLFjvpuYCDJeUaXhibaAzNlhFCCordvNlbt8w/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGd2C8JdOic0ECbXvDebibicxLxc9f3hqGhJgXk1wP1jzhaMyLrqiaCEgl6Q/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGDVHStZA4SetAnVBRpeYPxnJErzMAHnIS0PPjVbXHks2VPicSN5k4NPw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 未完待续，请参考完整版报告“《科技龙头巡礼专题：华为技术合集》”，“华中科大：从Deepseek到Manus，Al如何重塑企业价值”，“把握DeepSeek时刻：华为昇腾AI解决方案”，“企业DeepSeek落地路径、架构及方案建议”，“2025年DeepSeek背景、模型技术及其对AI行业的影响分析报告”，获取更多内容......
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA51Sq5dlezIMP4Z4epYSO4fxibwmVF1b2a4mibnuATdn5EZhibyP2NNO3scM2SVMPSQPKd1WTiawUkuw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGnZ2cDdIDz0MSSU6cibHN76Z7zq6x20hGCLyGBUdqscFv9fib5Ugp2GWQ/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- Q1 ：海外龙头复盘：如何看待英伟达的发展 历程？ 
+- 本文所有资料都已上传至“智能计算芯知识”星球。如“《240+份DeepSeek技术报告合集》”，“《100+份AI芯片技术修炼合集》”，“800+份重磅ChatGPT专业报告”，“《10+份Manus技术报告合集》”，加入星球获取严选精华技术报告，提供打包下载，内容持续更新...
+- Q2 ：华为昇腾的发展情况是怎样的？ 
+- Q3 ：以昇腾 310 芯片为例， 昇腾芯片 有优势有哪些？ 
+- 昇腾AI处理器作为高度集成的系统级芯片（SoC），专为多模态数据处理优化设计，其创新性达芬奇架构（Da Vinci Architecture）通过三维立方体计算单元实现指令级并行优化。以昇腾310为例，该芯片集成双AI Core计算集群，每个Core内置32个AI计算单元（CUBE Core），支持FP16/INT8混合精度计算，峰值算力达16TOPS@FP16，功耗仅8W，完美适配边缘侧设备的能效要求。 
+- Q4 ：华为昇腾近期有哪些最新看点？  
+- 昇腾在 2024 年继续升级产品和生态体系，包括发布 CANN 8.0 和 MindSpore2.4 版本，同时推动全国多个算力中心的适配工作。 2025 年 2 月 1 日，硅基流动与华为云携手宣布联合首发，并正式上线基于华为云昇腾云服务的 DeepSeek R1/V3 推理 服务。 
+- Q5 ：华为昇腾有哪些相关的受益标的 ？ 
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGf4Fh85zRL0GbqUhdVD97okavdzW1L1gm0wtBOZAVY8mSoyh5uQ0gzw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGQa5yFq40LTyCzFNzdvNhqtwQf1ejg3I12fiaYk4KUE9Cvu4JDtDpGBQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGm0TAdJgsnk1oDaTb8x4rntL76d3Iia3gdib4ouhp8TGMQhnwfXtEIOpg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGkNIw5RRABWvc1tfH5icoDssiamluPjbms8uTluAhGh7d4yMiaNjhHH3Wg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGqHCHstiaglSANL6tibBPPgQjhNAa9DnH4AB5Yq0ZXWcu0aEtibLz4HQEQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGcRicb6akxzJROa6s75mX3bPvbzhwe5DCFwyZ1fC0dNhKPvoqamaGsYQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGfECrt5USpwLnXMpiaDBgvoXz4iaIDxrVH29Q4HCYbRGibOibGW7Co7GsMQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGdzR2UwMT6pz2yj61N8IJV07b0Nbnj67yWGb2U2rzdJ08cSiaiaavJWicg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGdmEJVCmiaSdWzg7Lsice1APFc1tNyzmT0AJvFltictT7vt0hMj2BfqSmg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGXxp9ZncVvvLSZjgR9ITibY001be1iaPcPGx1OOs4u8cRY4mpt5iabR05Q/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGAhK6ibm3cAOWuPyfRzibsB2EKsG0zKicicUb4CiblZwglZpEM25jUQicxyQw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGdib80VoxOC3TUjbh0uicgSf894EkXsuRrNd0icPqcAz34FDn8w5r7F4DA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGlmXYZjQrGP2KhdmY7KOP8ibPNaLZClHPhE7MUs7qbmJTBTUSgnszgwA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGDjS5lNkKDUSYbbXMKtOpSyqMwWLTQB66BKepxNcCoYKazVKp9qW2Uw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGVBox3gN0ziaw57M9mn7GJlRhWanYkKaxl2nW5b9SWMrbJI9fauIx97g/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGcjNiaTE6GyjcdmLKLwW5HLtPN1c9oCoJYY4ysx1bSHE9t468OsNuW8w/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGq4hnvqnib1nJRnjPIGEQ0xjQM2WVVvecb5t2ZJqZiczLB3X8earTN4wA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGj4kgSWtzicqScGxXb8q9Cg3FKicZ2YL2am4IdEibYW82TCQ5AOJSfGTtQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGx6hMccBymFb0Hv7XyHn72bn4eTjE4TzWXUsaKrVMTw3VrNZqU6GNFQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gG9SMSia8vibHcCq5fnIfrhLFjvpuYCDJeUaXhibaAzNlhFCCordvNlbt8w/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGd2C8JdOic0ECbXvDebibicxLxc9f3hqGhJgXk1wP1jzhaMyLrqiaCEgl6Q/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoRMLJ3YAalbDxVSiblNdU5gGDVHStZA4SetAnVBRpeYPxnJErzMAHnIS0PPjVbXHks2VPicSN5k4NPw/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 未完待续，请参考完整版报告“《科技龙头巡礼专题：华为技术合集》”，“华中科大：从Deepseek到Manus，Al如何重塑企业价值”，“把握DeepSeek时刻：华为昇腾AI解决方案”，“企业DeepSeek落地路径、架构及方案建议”，“2025年DeepSeek背景、模型技术及其对AI行业的影响分析报告”，获取更多内容......
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

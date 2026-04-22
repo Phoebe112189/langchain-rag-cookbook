@@ -1,0 +1,133 @@
+# 删除报告：VB_Transform_2025峰会（1_2）_从模型到规模化代理式生态系统.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/VB_Transform_2025峰会（1_2）_从模型到规模化代理式生态系统.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__VB_Transform_2025_1_2__5251d965.md
+
+## 统计
+- 原始行数: 1314
+- 正则后行数: 1287
+- 最终行数: 1287
+- 正则删除行数(估算): 57
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 57
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p80wPLhyveg1st380iadeSH5kwBdrZsZLibfnCPOG0OMZBNJjAG3YlE2QdHxsOzMsOCI03WH78Yoiajg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5zhfXnz2ZSjM5X2R789OEmcrNDQ6mHhZprKWJMQIADPaxo7diaYGNEyQ/640?wx_fmt=png&from=appmsg)
+- 参与者：Matt Marshall，VentureBeat首席执行官          摘要：Matt Marshall的开场致辞欢迎与会者参加VB Transform 2025，强调AI的快速变革性增长，以OpenAI的收入和用户数量为例，媲美移动革命。他讨论了行业对AGI的炒作与对风险的谨慎，定位VentureBeat为企业决策者提供无偏、严谨报道的信息源，助力导航AI采用、安全和治理。          内容：  
+- 参与者：Michael Stewart，M12管理合伙人（主持人）            
+- Jonathan Ross，Groq首席执行官兼创始人            
+- Sean Lie，Cerebras首席技术官兼联合创始人            
+- Dylan Patel，SemiAnalysis创始人          摘要：本场小组讨论探讨了“AI工厂（AI Factory）”的概念及其对AI推理经济的影响，包括商品化、价格歧视、价值创造，以及在快速发展的AI基础设施市场中容量和供应链的关键作用。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：James Thomasson，VentureBeat高级技术撰稿人（主持人）            
+- Satya Ramaswamy，Emergence AI首席执行官            
+- Carol Chang，Andela首席执行官          摘要：本场小组讨论探讨了代理式AI系统（Agentic AI）如何超越数据分析，进入自主行动，解决企业“数据洪流”问题，通过自动化数据工程和科学任务实现突破。讨论还涉及开发者劳动力面临的巨大变革，强调重新培训和管理变革，而非岗位替代。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官            
+- Katie Zagelman，ActiveFence营销高级副总裁          摘要：本场演讲揭示了VentureBeat 2025年AI调查的独家洞察，基于超2000名企业专业人士的反馈，聚焦多步骤工具使用代理（Multi-Step Tool-Using Agents）的采用、满意度、投资回报测量挑战，以及AI安全和治理的关键问题。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Sam，Red Dragon AI（主持人）            
+- Ashan，New Relic          摘要：本场对话聚焦于New Relic在AI代理时代中可观测性的演变，强调实时遥测显示生产环境中AI使用量增加、测量AI效果的挑战，以及New Relic通过与Microsoft和GitHub的深度集成，监控微代理（Micro-Agents）并支持自动化工作流程的转变。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Michael Stewart，M12管理合伙人（主持人）            
+- Roger Cummings，PEAK:AIO首席执行官            
+- Greg Matson，Solidigm产品与营销负责人          摘要：本场讨论聚焦于存储技术创新如何支持企业AI应用场景，特别是在医疗领域。讨论强调大容量（High Capacity）、节能和高性能的存储解决方案如何应对瓶颈，AI工作负载的存储需求分化，以及数据引力（Data Gravity）和安全性在企业部署中的重要性。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Susan Linger，Microsoft（主持人）            
+- Aveas，Bank of America            
+- Braden，BCG          摘要：本场讨论聚焦于从理解“生成式AI（GenAI）是什么”到“如何实施”的转变，强调数据质量的关键作用。讨论涵盖AI对数据治理的独特挑战、利用历史未使用数据的价值、将业务目标与创新对齐，以及云部署和人才的演变趋势。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官（主持人）            
+- Andrew Ng，DeepLearning.AI          摘要：Andrew Ng定义代理式AI系统（Agentic AI Systems）为具有“自主程度”的系统，强调其通过迭代、多步骤任务对企业工作流程的变革性影响。他讨论了代理式设计结合推理模型（Reasoning Models）和MCP等工具如何通过自动化复杂流程和加速原型设计带来显著投资回报，同时讨论人才获取和可观测性的持续挑战。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt，BCG          摘要：本场演讲探讨了代理式AI的变革性影响，定义代理为具有记忆、规划、工具和评估能力的系统。演讲概述了AI如何通过置于人类与记录系统之间重塑业务运营。演讲者强调企业需战略性聚焦于部署、改造和创新AI，同时通过结构化培训和工作重新设计应对能力无知、习惯惯性和身份威胁等人类采用挑战。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Susan Linger，Microsoft（主持人）            
+- Desiree Gossby，Walmart          摘要：Desiree Gossby讨论了沃尔玛如何将代理式AI视为类似互联网的深刻转折点，渗透其运营的各个方面，从客户体验到内部流程和开发者工具。讨论强调了如Sparky购物助手和高级库存管理等具体应用场景，突出沃尔玛以人为本的方法，通过消除摩擦和自动化手动任务建立信任和交付价值。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Kay，GenSpark首席技术官          摘要：GenSpark的Kay介绍了其“超级代理（Super Agent）”平台，展示其在研究、内容创建和数据分析中的自主能力。核心理念是“更少控制，更多工具”，倡导具有灵活规划和广泛工具的代理，而非刚性工作流程系统，支持快速增长并应对复杂用户请求。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：James Thomasson，VentureBeat高级技术撰稿人（主持人）            
+- Steve Bowman，雪佛龙全球人工智能总经理          摘要：Steve Bowman详细阐述了全球能源巨头雪佛龙如何通过模块化代理式架构（Modular Agent Architecture）将AI融入其价值链的每个部分。讨论涵盖AI如何改变数据交互、雪佛龙对可证明投资回报的关注而非长期试点、云数据基础的关键作用，以及在高度监管行业中对负责任AI的严格方法。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Carl，VentureBeat（主持人）            
+- Olivier，OpenAI          摘要：OpenAI的Olivier讨论了AI应用场景从简单问答到行动导向代理的演变，强调OpenAI的里程碑，如100万月活跃开发者及Responses API和Agents SDK的推出。他详细介绍了单代理与多代理系统的架构、跟踪和评估框架对信任的重要性，并识别了企业常见的高价值代理式自动化。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官（主持人）            
+- Amjad Masad，Replit首席执行官          摘要：Amjad Masad展示Replit作为一个从创意到部署软件应用的平台，其AI代理能够自主设计、配置、编码和部署全栈应用，无需编写一行代码。他强调Replit的内置安全、治理和全栈能力，定位其为显著降低企业工具成本并民主化软件创建的工具。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Deepak Agarwal，LinkedIn首席AI官            
+- Tejas，LinkedIn          摘要：LinkedIn的Deepak Agarwal和Tejas详细阐述了AI，特别是多代理LLM系统（Multi-Agent LLM Systems），如何变革工作未来并推动LinkedIn的经济机会愿景。他们深入探讨了LinkedIn招聘助手，解释其以人为本的协作方法、多代理技术栈（主管和子代理）以及LinkedIn如何平台化代理开发以实现一致性、规模和跨产品的负责任AI。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官（主持人）            
+- Michael，Stanford University          摘要：斯坦福大学的Michael讨论了ChatEHR，一个嵌入电子健康记录（EHR）的生产LLM，使临床医生可直接与患者数据对话，显著减少行政任务和临床医生倦怠。他强调了在医疗保健中部署AI的挑战，因严格的隐私和准确性要求，突出多学科团队、开放实验和将AI直接嵌入现有工作流程以实现实时洞察和自动化的重要性。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官（主持人）            
+- Varun Mohan，Windsurf创始人兼首席执行官          摘要：Windsurf的Varun Mohan讨论了从自动驾驶到AI驱动编码IDE的转型，源于对通用模型将变革深度学习的信念。他强调“每个人都将是构建者”，概述了扩展AI驱动开发所需的工具、培训和治理转变。Mohan突出Windsurf通过浏览器集成代理和个性化能力实现差异化，同时讨论快速演变的行业中扩展人员和测量投资回报的挑战。          内容：  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p80wPLhyveg1st380iadeSH5kwBdrZsZLibfnCPOG0OMZBNJjAG3YlE2QdHxsOzMsOCI03WH78Yoiajg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5zhfXnz2ZSjM5X2R789OEmcrNDQ6mHhZprKWJMQIADPaxo7diaYGNEyQ/640?wx_fmt=png&from=appmsg)
+- 参与者：Matt Marshall，VentureBeat首席执行官          摘要：Matt Marshall的开场致辞欢迎与会者参加VB Transform 2025，强调AI的快速变革性增长，以OpenAI的收入和用户数量为例，媲美移动革命。他讨论了行业对AGI的炒作与对风险的谨慎，定位VentureBeat为企业决策者提供无偏、严谨报道的信息源，助力导航AI采用、安全和治理。          内容：  
+- 参与者：Michael Stewart，M12管理合伙人（主持人）            
+- Jonathan Ross，Groq首席执行官兼创始人            
+- Sean Lie，Cerebras首席技术官兼联合创始人            
+- Dylan Patel，SemiAnalysis创始人          摘要：本场小组讨论探讨了“AI工厂（AI Factory）”的概念及其对AI推理经济的影响，包括商品化、价格歧视、价值创造，以及在快速发展的AI基础设施市场中容量和供应链的关键作用。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：James Thomasson，VentureBeat高级技术撰稿人（主持人）            
+- Satya Ramaswamy，Emergence AI首席执行官            
+- Carol Chang，Andela首席执行官          摘要：本场小组讨论探讨了代理式AI系统（Agentic AI）如何超越数据分析，进入自主行动，解决企业“数据洪流”问题，通过自动化数据工程和科学任务实现突破。讨论还涉及开发者劳动力面临的巨大变革，强调重新培训和管理变革，而非岗位替代。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官            
+- Katie Zagelman，ActiveFence营销高级副总裁          摘要：本场演讲揭示了VentureBeat 2025年AI调查的独家洞察，基于超2000名企业专业人士的反馈，聚焦多步骤工具使用代理（Multi-Step Tool-Using Agents）的采用、满意度、投资回报测量挑战，以及AI安全和治理的关键问题。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Sam，Red Dragon AI（主持人）            
+- Ashan，New Relic          摘要：本场对话聚焦于New Relic在AI代理时代中可观测性的演变，强调实时遥测显示生产环境中AI使用量增加、测量AI效果的挑战，以及New Relic通过与Microsoft和GitHub的深度集成，监控微代理（Micro-Agents）并支持自动化工作流程的转变。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Michael Stewart，M12管理合伙人（主持人）            
+- Roger Cummings，PEAK:AIO首席执行官            
+- Greg Matson，Solidigm产品与营销负责人          摘要：本场讨论聚焦于存储技术创新如何支持企业AI应用场景，特别是在医疗领域。讨论强调大容量（High Capacity）、节能和高性能的存储解决方案如何应对瓶颈，AI工作负载的存储需求分化，以及数据引力（Data Gravity）和安全性在企业部署中的重要性。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Susan Linger，Microsoft（主持人）            
+- Aveas，Bank of America            
+- Braden，BCG          摘要：本场讨论聚焦于从理解“生成式AI（GenAI）是什么”到“如何实施”的转变，强调数据质量的关键作用。讨论涵盖AI对数据治理的独特挑战、利用历史未使用数据的价值、将业务目标与创新对齐，以及云部署和人才的演变趋势。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官（主持人）            
+- Andrew Ng，DeepLearning.AI          摘要：Andrew Ng定义代理式AI系统（Agentic AI Systems）为具有“自主程度”的系统，强调其通过迭代、多步骤任务对企业工作流程的变革性影响。他讨论了代理式设计结合推理模型（Reasoning Models）和MCP等工具如何通过自动化复杂流程和加速原型设计带来显著投资回报，同时讨论人才获取和可观测性的持续挑战。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt，BCG          摘要：本场演讲探讨了代理式AI的变革性影响，定义代理为具有记忆、规划、工具和评估能力的系统。演讲概述了AI如何通过置于人类与记录系统之间重塑业务运营。演讲者强调企业需战略性聚焦于部署、改造和创新AI，同时通过结构化培训和工作重新设计应对能力无知、习惯惯性和身份威胁等人类采用挑战。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Susan Linger，Microsoft（主持人）            
+- Desiree Gossby，Walmart          摘要：Desiree Gossby讨论了沃尔玛如何将代理式AI视为类似互联网的深刻转折点，渗透其运营的各个方面，从客户体验到内部流程和开发者工具。讨论强调了如Sparky购物助手和高级库存管理等具体应用场景，突出沃尔玛以人为本的方法，通过消除摩擦和自动化手动任务建立信任和交付价值。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Kay，GenSpark首席技术官          摘要：GenSpark的Kay介绍了其“超级代理（Super Agent）”平台，展示其在研究、内容创建和数据分析中的自主能力。核心理念是“更少控制，更多工具”，倡导具有灵活规划和广泛工具的代理，而非刚性工作流程系统，支持快速增长并应对复杂用户请求。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：James Thomasson，VentureBeat高级技术撰稿人（主持人）            
+- Steve Bowman，雪佛龙全球人工智能总经理          摘要：Steve Bowman详细阐述了全球能源巨头雪佛龙如何通过模块化代理式架构（Modular Agent Architecture）将AI融入其价值链的每个部分。讨论涵盖AI如何改变数据交互、雪佛龙对可证明投资回报的关注而非长期试点、云数据基础的关键作用，以及在高度监管行业中对负责任AI的严格方法。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Carl，VentureBeat（主持人）            
+- Olivier，OpenAI          摘要：OpenAI的Olivier讨论了AI应用场景从简单问答到行动导向代理的演变，强调OpenAI的里程碑，如100万月活跃开发者及Responses API和Agents SDK的推出。他详细介绍了单代理与多代理系统的架构、跟踪和评估框架对信任的重要性，并识别了企业常见的高价值代理式自动化。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官（主持人）            
+- Amjad Masad，Replit首席执行官          摘要：Amjad Masad展示Replit作为一个从创意到部署软件应用的平台，其AI代理能够自主设计、配置、编码和部署全栈应用，无需编写一行代码。他强调Replit的内置安全、治理和全栈能力，定位其为显著降低企业工具成本并民主化软件创建的工具。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Deepak Agarwal，LinkedIn首席AI官            
+- Tejas，LinkedIn          摘要：LinkedIn的Deepak Agarwal和Tejas详细阐述了AI，特别是多代理LLM系统（Multi-Agent LLM Systems），如何变革工作未来并推动LinkedIn的经济机会愿景。他们深入探讨了LinkedIn招聘助手，解释其以人为本的协作方法、多代理技术栈（主管和子代理）以及LinkedIn如何平台化代理开发以实现一致性、规模和跨产品的负责任AI。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官（主持人）            
+- Michael，Stanford University          摘要：斯坦福大学的Michael讨论了ChatEHR，一个嵌入电子健康记录（EHR）的生产LLM，使临床医生可直接与患者数据对话，显著减少行政任务和临床医生倦怠。他强调了在医疗保健中部署AI的挑战，因严格的隐私和准确性要求，突出多学科团队、开放实验和将AI直接嵌入现有工作流程以实现实时洞察和自动化的重要性。          内容：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p80wPLhyveg1st380iadeSH5kflv4kibWYBbeuib9pxsLj7iccDOGmU1W8VtmnAlxNxLrSAmHFeqicEgLg/640?wx_fmt=png)
+- 参与者：Matt Marshall，VentureBeat首席执行官（主持人）            
+- Varun Mohan，Windsurf创始人兼首席执行官          摘要：Windsurf的Varun Mohan讨论了从自动驾驶到AI驱动编码IDE的转型，源于对通用模型将变革深度学习的信念。他强调“每个人都将是构建者”，概述了扩展AI驱动开发所需的工具、培训和治理转变。Mohan突出Windsurf通过浏览器集成代理和个性化能力实现差异化，同时讨论快速演变的行业中扩展人员和测量投资回报的挑战。          内容：  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

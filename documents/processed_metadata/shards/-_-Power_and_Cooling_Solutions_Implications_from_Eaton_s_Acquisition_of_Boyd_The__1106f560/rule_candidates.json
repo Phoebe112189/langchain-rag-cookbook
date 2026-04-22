@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "doc_id": "008d07637b66",
+  "content_hash": "008d07637b66f47f29091e1a31b7f50ef53a6801854d964230072fae47e6b444",
+  "source_folder": "documents/研报/电力与冷却解决方案 - 伊顿收购博伊德热控的影响-Power and Cooling Solutions – Implications from Eaton's Acquisition of Boyd Thermal",
+  "source_files": {
+    "md": "documents/研报/电力与冷却解决方案 - 伊顿收购博伊德热控的影响-Power and Cooling Solutions – Implications from Eaton's Acquisition of Boyd Thermal/电力与冷却解决方案 - 伊顿收购博伊德热控的影响-Power and Cooling Solutions – Implications from Eaton's Acquisition of Boyd Thermal.md",
+    "content_list": "documents/研报/电力与冷却解决方案 - 伊顿收购博伊德热控的影响-Power and Cooling Solutions – Implications from Eaton's Acquisition of Boyd Thermal/电力与冷却解决方案 - 伊顿收购博伊德热控的影响-Power and Cooling Solutions – Implications from Eaton's Acquisition of Boyd Thermal+内容列表.json",
+    "layout": "documents/研报/电力与冷却解决方案 - 伊顿收购博伊德热控的影响-Power and Cooling Solutions – Implications from Eaton's Acquisition of Boyd Thermal/电力与冷却解决方案 - 伊顿收购博伊德热控的影响-Power and Cooling Solutions – Implications from Eaton's Acquisition of Boyd Thermal+布局.json",
+    "model": "documents/研报/电力与冷却解决方案 - 伊顿收购博伊德热控的影响-Power and Cooling Solutions – Implications from Eaton's Acquisition of Boyd Thermal/ee984571-9143-4df8-b690-0f7b634eb11f_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Greater China Technology Hardware | Asia Pacific Power and Cooling Solutions - Implications from Eaton's Acquisition of Boyd Thermal",
+  "subtitle": "Read-across to our coverage - Room for valuation multiple expansion:",
+  "language": "en",
+  "publish_date_raw": "12 November 2025",
+  "publish_date_iso": "2025-11-12T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1762905600,
+  "ingest_time": 1771156182,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 123,
+      "list": 5,
+      "image": 3,
+      "header": 29,
+      "page_number": 8,
+      "footer": 4,
+      "table": 3
+    },
+    "table_count": 3,
+    "image_count": 3,
+    "text_count": 123,
+    "list_count": 5
+  },
+  "tickers": [
+    "ETN",
+    "MS",
+    "TEL",
+    "TFC"
+  ],
+  "primary_ticker": "TEL",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ETN",
+      "MSCI"
+    ],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "ETN",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "On November 3, Eaton (ETN.N, OW, covered by Chris Snyder) announced an agreement to acquire Boyd Thermal for US\\(9.5bn, implying 22.5x 2026e EBITDA. Boyd Thermal is expected to generate revenue of US\\)1.7bn in 2026, of which US\\)1.5bn is in liquid cooling. The",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1762905600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

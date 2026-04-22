@@ -1,0 +1,249 @@
+{
+  "status": "ok",
+  "doc_id": "5ed34397a4d1",
+  "content_hash": "5ed34397a4d1e30b1a9edefeabbd2c33782f8714b31a4f90f7960126d33d05b2",
+  "source_folder": "documents/研报/能源与电力行业 - 数据时代的能源未来Energy & Power-The Future of Energy in the Data Era",
+  "source_files": {
+    "md": "documents/研报/能源与电力行业 - 数据时代的能源未来Energy & Power-The Future of Energy in the Data Era/能源与电力行业 - 数据时代的能源未来Energy & Power-The Future of Energy in the Data Era.md",
+    "content_list": "documents/研报/能源与电力行业 - 数据时代的能源未来Energy & Power-The Future of Energy in the Data Era/能源与电力行业 - 数据时代的能源未来Energy & Power-The Future of Energy in the Data Era+内容列表.json",
+    "layout": "documents/研报/能源与电力行业 - 数据时代的能源未来Energy & Power-The Future of Energy in the Data Era/能源与电力行业 - 数据时代的能源未来Energy & Power-The Future of Energy in the Data Era+布局.json",
+    "model": "documents/研报/能源与电力行业 - 数据时代的能源未来Energy & Power-The Future of Energy in the Data Era/576c5289-aeda-4eb8-82a3-a9a713b3ed65_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Energy & Power: The Future of Energy in the Data Era",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "October 28, 2025 10:00 PM GMT",
+  "publish_date_iso": "2025-10-28T22:00:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1761688800,
+  "ingest_time": 1771156254,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 61,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 369,
+      "image": 144,
+      "header": 185,
+      "page_number": 59,
+      "list": 9,
+      "footer": 35,
+      "table": 29
+    },
+    "table_count": 29,
+    "image_count": 144,
+    "text_count": 369,
+    "list_count": 9
+  },
+  "tickers": [
+    "AEE",
+    "AEP",
+    "AES",
+    "ALLE",
+    "AME",
+    "AMP",
+    "APA",
+    "ATO",
+    "BKR",
+    "CARR",
+    "CAT",
+    "CEG",
+    "CMI",
+    "CMS",
+    "CNP",
+    "COP",
+    "CRH",
+    "CTRA",
+    "CVX",
+    "D",
+    "DOV",
+    "DTE",
+    "DUK",
+    "DVN",
+    "ED",
+    "EIX",
+    "EMR",
+    "EOG",
+    "EQT",
+    "ES",
+    "ETN",
+    "ETR",
+    "EXC",
+    "EXE",
+    "FANG",
+    "FE",
+    "FSLR",
+    "FTV",
+    "GEV",
+    "GWW",
+    "HAL",
+    "HUBB",
+    "IR",
+    "JCI",
+    "KMI",
+    "LII",
+    "LIN",
+    "MLM",
+    "MMM",
+    "MPC",
+    "MS",
+    "NEE",
+    "NRG",
+    "OKE",
+    "OTIS",
+    "OXY",
+    "PCAR",
+    "PCG",
+    "PEG",
+    "PNW",
+    "PPL",
+    "PSX",
+    "PTC",
+    "ROK",
+    "SLB",
+    "SO",
+    "SRE",
+    "SWK",
+    "TRGP",
+    "TT",
+    "URI",
+    "VLO",
+    "VMC",
+    "VST",
+    "WAB",
+    "WMB",
+    "XEL",
+    "XOM"
+  ],
+  "primary_ticker": "D",
+  "causal_signals": [
+    "capacity",
+    "vs"
+  ],
+  "quality_flags": [
+    "excessive_tickers"
+  ],
+  "quality_score": 0.9,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AES",
+      "BKR",
+      "CVX",
+      "EQT",
+      "EXE",
+      "GEV",
+      "HAL",
+      "ICE",
+      "KMI",
+      "NEE",
+      "OXY",
+      "SLB",
+      "VLO",
+      "VST",
+      "WMB",
+      "XOM"
+    ],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 2
+    },
+    "mapped_enum_counts": {
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "XOM",
+        "target_eid_candidate": "CVX",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "4. Carbon capture remains an underappreciated decarboniza- tion tool. It is one of the few scalable technologies available to meaningfully close the gap between the current emissions trajectory and stated goals. We have developed a proprietary US carbon captur",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1761688800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ICE",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Gasoline. After falling sharply in 2020, US gasoline demand has now recovered to levels fairly close to pre-Covid averages. Our Morgan Stanley Autos team forecasts battery electric vehicle (BEV) penetration in new sales to rise from  $8\\%$  in 2024 to  $40\\%$ ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1761688800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ICE",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "next few years. Longer term, our Morgan Stanley Autos team forecasts battery electric vehicle (BEV) new sales penetration to rise from  $8\\%$  in 2024 to  $40\\%$  in 2035, surpassing internal combustion engine vehicles (ICE). Alongside a modest assumed improve",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1761688800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

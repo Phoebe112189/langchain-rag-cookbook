@@ -1,0 +1,193 @@
+# 删除报告：DeepSeek_链接和模因（太多模因）____一家由对冲基金衍生出来的中国人工智能实验室如何震撼了整个科技行业.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/DeepSeek_链接和模因（太多模因）____一家由对冲基金衍生出来的中国人工智能实验室如何震撼了整个科技行业.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__DeepSeek__5a4569f0.md
+
+## 统计
+- 原始行数: 802
+- 正则后行数: 411
+- 最终行数: 411
+- 正则删除行数(估算): 87
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 87
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO6nmJPRCPJ2wweS4ZoiaKVVRH741L977sCiaWsH1JetS04ROZmhO4bjxg/0?wx_fmt=jpeg)
+- 原创 a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO61vL5ibicicMqsTqFcevhr1ZTc7sWJicEHKNqu8TljRSssBu35yIggGYeA/640?wx_fmt=jpeg&from=appmsg)
+- *   **知识重于利润（致力于开放模式 vs. 封闭模式）：**对梁的更多采访翻译显示了 DeepSeek 的创始人为何更喜欢与年轻的研究人员合作。虽然他们的薪水很高，但经济利益并不是这份工作的主要目的。这些员工也没有来自竞争激烈的中国科技界的负担，这种科技界重视地位和严格的管理路线图。此外，梁用他的对冲基金收益自筹资金创办了 DeepSeek，几乎没有创业压力。这些年轻的研究人员希望进行人工智能创新，与世界分享，赢得西方的尊重。其开放的方法与 OpenAI、Anthropic 和 Google Gemini 的封闭方法形成鲜明对比（扎克伯格对 LLaMa 采取开放的方法，因为 Meta 不需要直接将其人工智能模型货币化，而是受益于更大的社区改进其工作）。梁在谈到年轻的 DeepSeek 员工时说：_“我不确定这是否疯狂，但这个世界上存在许多无法解释的现象。以许多程序员为例——他们是开源社区的热情贡献者。即使经过了疲惫的一天，他们仍然会抽出时间来贡献代码……这就像步行 50 公里——你的身体已经筋疲力尽，但你的精神却感到非常充实……不是每个人都能终生保持热情。但大多数人在年轻时可以全心全意地献身于某件事，没有任何物质目标。”_  
+- *   **DeepSeek 的工作环境就像一个大学校园（这在中国并不常见）：**JS Tan 写道，2010 年代中国的互联网行业以“996”工作文化而闻名，即每周工作六天，早上 9 点到晚上 9 点。艰苦的工作时间、严格的管理控制和残酷的工作环境虽然取得了成果，但可能并未培养出最多的创造力。  
+-     相反，DeepSeek 保持了扁平的结构，_“研究小组是根据特定目标组建的，没有固定的等级制度或严格的角色。团队成员专注于他们擅长的任务，自由协作，并在遇到挑战时咨询跨小组的专家。这种方法可确保每个有潜力的想法都能获得蓬勃发展所需的资源。”_没有关键绩效指标。没有每周报告。没有标准企业界的管理废话（梁的一位商业伙伴告诉《_金融时报》_，_“DeepSeek 的办公室就像是严肃研究人员的大学校园”_ ）。  
+- > 
+- > 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOJbib3IUgnltYNuf9q6wcR0fOxnso8n65ftolg3e1mSJh4qal9FJtCug/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOTaVYoxPBggiaMTIoicE7CWWicoTyjEfzZvGeX61ay7FUUS4g1eZWn3CSA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOBAKibABlVqQsdbqgwUY21a03gWXnSVibP4VbOIfyB66ibD041xxabZXrQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOFlnzibibqcic4TFSjWurJTScMSyCp6g3Sl21h3PG52os2kUibEaauyn5tA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO5glEj1ic4pcfIjGEmt5THDUic4bhibWFciampJiadXfoDgbDMh1cL2XUh6w/640?wx_fmt=jpeg&from=appmsg)\*\*\*
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXORd9s4OcphswWMicEcgosbsXUyvY9YHFNBUJWuxgrphHHhoR4kqefOFA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOrqHGR9ZXsPXCwjr7ibQdmfqJJUJe2QVwAjt19MNgXs6MWeUC1ulpcXg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO7JTDj3PuYcGWdzlSiaAGvLqXWQIEibNyQk5BEtic9LW4amhncqibeUUVyQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOEvmicUVZ9ibCFYZq0MEjmwqgz7NF4AXEEKv6HQqib76pjVH78psZYMBjQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO1Qnz1PBHXo1shdk2qU7bR11xApFesJnS5RGuTMdKRLVf0ib2PvoVZEQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOZRxicg8QkUNUlBKvicv5UerEMteqibicAno8k8vvSBWOAfORRfT8ibScIQg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOZu0APODbY6ebK8h5MdYzpV5FxLofG0dQMiaBQzN4z8yazNW7XibGXFRA/640?wx_fmt=jpeg&from=appmsg)
+- > 
+- > 
+- 人们还可以使用 DeepSeek 的开放权重推理模型以6,000 美元的价格启动完全本地的 AI 硬件设置。在学术界，风险投资公司 a16z 的 Anjney Midha写道：“从斯坦福大学到麻省理工学院，deepseek r1 几乎一夜之间就成为美国顶尖大学研究人员的首选模型。”
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOzGLSjlDzicUkd7oUOArIPUF3vc7omWWnbrICj4AfkUO7LnuUxM8icwsw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOoIVowYnlndC7qfHE4iclGaHH5dTVpMXPIMk5iaPNrCxiaCKS76eNiaibPOA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOPhsfxhhlffWQFUddfRlcIdU59Mr8TK9ET1gw1miaIYD2QX1eUIej1jQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOWX3QuIvwWp5icsdaFaAvrBDtfYaaaFEfiaujAdkblicnxQXtRctiadbzCQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOmK5J6dU8Lh0fEDLmK9yt8MN29yA37eUXKhERLH1Ed2GjIaELrjVUEA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOFeibBRI0yicnPr5pQFtpcfxuPTG5sSibYQFiaUHibialcvTy2ZLpq77NymMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOawAs5dgZf2ic6AjdwHVib0ha4KV1WIpmbq5xruXlsVBmfzRoFjzK0gTw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOjYJSeVQZH4XJvaeBlrtzxWDymmKjc1L6iblc3tnLDShmCoblklOJPtA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOUHv1C7edAPYBXlYb1Sz99SiaJ6CeCHOlgWQlHDicCcCnY0bRtYSItt7Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOGIrCZINl9mwGskq4mCIwUFGMrX6BEITMC9kTQq4LcgSbCc7VVZuW5A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOK2pdn2QIY37Onlrh4wpMiaCHn5ibSPxCoBkqSib3aQKQ6ecqerVgAg0yw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXODJoibJ35Pic1jCfuR6SWhjprxrqL9XkotV9eIQkdmEgLvz0PZdfAzVkQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOouaQ8bhWia13M99DVsjtMmnZOml3JFHVBg8vUmUXBj8LIuMyrIWhcicg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOq9JibXgU657T3yR6jbIPqdvtGOqKJkA5gXTIDYDnrLVO5htfomiavL9w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOktG6LfuLdrdI7LdQPavNSy3AAr5lnZV6mT0BDeEBWTt1rvUczibk9xw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXObibc8IuBSGa1eKf4BZYZB0GB8ibPbytiamVnpFhQyrc2azBbfjbibicGwMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOrDlwGSTQohriaVgfAeuhyPt3hrjxosR074m0nslich3frd9yemaVy7vg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO99X8ZtN0aw7zXR6OzjOPHEibmb6oRUzuUqUGhUCgUomNRYtCxD6X5Dw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOpyeRibnXGqNW6P42Nko5ybYicXdDTib7iaA7ia6grWFkDuWXv8diaLHT2C9A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOxs9iaCNHT5zRqspq9dyhmxK8WibrWuY6yttAxTjRZRCm6nQvr83QaMHQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO3tBicKxPyx5Y2OE975zdr7R37D5CExQKNp65kHKmlPclDbfiboCXs7YA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOc5ibKdDibvWcyhHBDkWlibpDJ0mm8HPOoD76iayh1icuBHRFibdoQ5sKf6UA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOyMQ3tC1GRgl1L9r9QNYmUcFc5eMPgjVF9X9PNEkyHWZK9ebD4uaVnQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOeH9Q13KWX7pwic7SRUvDPh9GnDVjPPM2HzibJh6b3PuntkP0SdkePEXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOla7Nv3MsjRibic5fRjlsd3wkN9qvuzpJaDSJ3FGUV86AINA3ftH45EEw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO5941c1jkmiabOle8kyTL1TLUBrwXJC6a8k8xhKiboZyUhCSvduW5EAWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO7PGE5AfORU8G5HVibzPPaAaAdjZJedkwFxDfjw6lIViayGMzia9TiazV8Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOrsR5zUrTQg8hSty0C0LwN4PtPDyLp9RIWJYXVprm2MoNsibRibsU136Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOZFWI0fxRA7wZ8vaE5doH1nDm3rMiaBUeSiahfUiaw09nLaIgH8iaV6DY9Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOLUoSQl48wpWls2JOYBdeoLaqU3QKptVAdT8pAiccbnCx6MiaKN7N887g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOibKF2AUSplD1y9fgXD01AicygibbEgSHypE22FubdxC26Z5v3VVFUhn7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO6ZHWfO4Qy1VBDgDSIv5HYqvmMu4dX4ribfInt0EzloszWMR5vJlaMYw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOXo3iapEQKkFCUQ4eMY9j0vPDDWtDMZfh5gmREkAh7Y63M5tqaBriblvg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOtAlFDI1QTt4fMf8JIz5RqGvbPTX7NoZ14hILeB3CWiapmUJbicnhx15w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOtOPZy2ImcTuGiaruGBsQt2ibseUlNP5L7h2Ma8q2bLnKD9GboTRpYApg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOWqgk3HEbQcOsS8goiazn0xots0JKkLAib9KicDy8IVuibe0ibJXcVEzSXMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOtA2X4WqqjaYhZL0ibdnc40CzoDvmibTibWld0aN8JG08qj9Xg5KzKP3Fw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOiaB4AoudlW0MOExQ98icwxuBD6UvVYZibUicYosp2yYH66dAEuP7ZyKYGg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOpRLIOp9Uw3AiaAuJwjapwCicV3zoHOOXhzOAuYYTWLiaiaLvTtqA16Usfw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOlDsV8pw3nkxjoQ8iaCHP2iayicG0Du96IB3wZ4JkofLma5TnXKJT7bRIQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXORJ9SRT2NOnBkvexWHJ3E9mX2Zy0npXOIhUBEH11Z3wkYbeUVYJuHNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOo9QYDQHpcmnX2GrxQLQgKS7v2LNKnOibNM6CC9Pstq8f98VYwSlYnkw/640?wx_fmt=jpeg&from=appmsg)
+- > 
+- 台湾的关税似乎不足以成为推动此类价格行动的理由。DeepSeek 的效率提升——即使由于普遍误解“600 万美元培训成本”的说法而被夸大——似乎更有可能成为电力行业衰退的催化剂。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOHictkweHtK6JS7mswGMLEIZRK3GsubZlpibOYCdwStW656ppoWnXfStg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOCjnveSyh8qVia8icaS67jXoEB8HqvFUdJ46K963GpEGPyibp6naZwvTXQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO6aoFW18sZc0LmVEmObViaB2dicib95j6xb9nZe2hNXykQNjFjYrLGiandQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOelFibhYyJAuMeia2SgmzdOzxRNn9THkt16lIt67HtaUAZSIeibZkRYib8g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOpceM0dOiaBxciamz6DibndCEfjSwbStPwMULogPs1pzsKmibvGTM1L0ErQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOlj59O8V0wdiceft9bf2vIzlM43MdsrA534YLaibr9qibeb1qePOm7oQ4w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOQJv5efqaHAiaSTiaobsG9PKKKcnmltUiaFjoLC3b8aKJkZlkVovqortiag/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOnicj5ZvTkHYCp78ib6uKh5icPxH2xCa8rFlNghBIxiaYKQPvfMdwf71sicg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOqopt0yCVARrK1nRbbrQSU4A9IUNQ0GCEibibt3jVEoeRhTmqapoM3BqA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOwuFviaicsAfCpZFOPommbyRbocpq4oLic2Wke0YosBlqFwF2sIdNibiba1A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOjkiboFwdtcEHFhuGsTegiaydknAvZVTAKJ2ibmNEB27q0g9Vz418YSb3g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO9cBXTJP6ZxyxkuxydVHJ79ZIQ14HibVSqFQuNscOicaLl4rlNUbAqwnA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOkF5JacAJArkyIOo5oYx8UsHMTe99PzXLZj7WmdnLjZ2Gk3I4xc9Flw/640?wx_fmt=jpeg&from=appmsg)
+- **GPT Wrapper 可能是真正的护城河：**投资者Balaji Srinivasan 写道，_“GPT Wrapper 可能比 GPT 有更多护城河。这对 GPT3 的发明者来说并不是负面的——这是一项历史性的成就。  
+- **DeepSeek（或类似的东西）是不可避免的：**投资者和长期担任微软高管（领导 Windows）的Steven Sinofsky 写道，技术的历史趋势是越来越便宜。  
+- _“回到谷歌。\[在他们上市前的 S1 文件中\]，他们描述了他们如何能够超越大型机的可扩展性限制，并且（多年来！）一直在运行一台更庞大的联网超级计算机，该超级计算机由数千台商用机器组成，具有最佳的性价比 - 即不是更昂贵的前沿技术 - 所有这些都由内部编写的容错分布式算法连接在一起。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOHkUgsY89HxWROv0rPLvxlte8bJ3vJkoJPpUsLLyrjhZ9JBqJHCuRWw/640?wx_fmt=jpeg&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO6nmJPRCPJ2wweS4ZoiaKVVRH741L977sCiaWsH1JetS04ROZmhO4bjxg/0?wx_fmt=jpeg)
+- 原创 a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO61vL5ibicicMqsTqFcevhr1ZTc7sWJicEHKNqu8TljRSssBu35yIggGYeA/640?wx_fmt=jpeg&from=appmsg)
+- *   **知识重于利润（致力于开放模式 vs. 封闭模式）：**对梁的更多采访翻译显示了 DeepSeek 的创始人为何更喜欢与年轻的研究人员合作。虽然他们的薪水很高，但经济利益并不是这份工作的主要目的。这些员工也没有来自竞争激烈的中国科技界的负担，这种科技界重视地位和严格的管理路线图。此外，梁用他的对冲基金收益自筹资金创办了 DeepSeek，几乎没有创业压力。这些年轻的研究人员希望进行人工智能创新，与世界分享，赢得西方的尊重。其开放的方法与 OpenAI、Anthropic 和 Google Gemini 的封闭方法形成鲜明对比（扎克伯格对 LLaMa 采取开放的方法，因为 Meta 不需要直接将其人工智能模型货币化，而是受益于更大的社区改进其工作）。梁在谈到年轻的 DeepSeek 员工时说：_“我不确定这是否疯狂，但这个世界上存在许多无法解释的现象。以许多程序员为例——他们是开源社区的热情贡献者。即使经过了疲惫的一天，他们仍然会抽出时间来贡献代码……这就像步行 50 公里——你的身体已经筋疲力尽，但你的精神却感到非常充实……不是每个人都能终生保持热情。但大多数人在年轻时可以全心全意地献身于某件事，没有任何物质目标。”_  
+- *   **DeepSeek 的工作环境就像一个大学校园（这在中国并不常见）：**JS Tan 写道，2010 年代中国的互联网行业以“996”工作文化而闻名，即每周工作六天，早上 9 点到晚上 9 点。艰苦的工作时间、严格的管理控制和残酷的工作环境虽然取得了成果，但可能并未培养出最多的创造力。  
+-     相反，DeepSeek 保持了扁平的结构，_“研究小组是根据特定目标组建的，没有固定的等级制度或严格的角色。团队成员专注于他们擅长的任务，自由协作，并在遇到挑战时咨询跨小组的专家。这种方法可确保每个有潜力的想法都能获得蓬勃发展所需的资源。”_没有关键绩效指标。没有每周报告。没有标准企业界的管理废话（梁的一位商业伙伴告诉《_金融时报》_，_“DeepSeek 的办公室就像是严肃研究人员的大学校园”_ ）。  
+- > 
+- > 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOJbib3IUgnltYNuf9q6wcR0fOxnso8n65ftolg3e1mSJh4qal9FJtCug/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOTaVYoxPBggiaMTIoicE7CWWicoTyjEfzZvGeX61ay7FUUS4g1eZWn3CSA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOBAKibABlVqQsdbqgwUY21a03gWXnSVibP4VbOIfyB66ibD041xxabZXrQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOFlnzibibqcic4TFSjWurJTScMSyCp6g3Sl21h3PG52os2kUibEaauyn5tA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO5glEj1ic4pcfIjGEmt5THDUic4bhibWFciampJiadXfoDgbDMh1cL2XUh6w/640?wx_fmt=jpeg&from=appmsg)\*\*\*
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXORd9s4OcphswWMicEcgosbsXUyvY9YHFNBUJWuxgrphHHhoR4kqefOFA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOrqHGR9ZXsPXCwjr7ibQdmfqJJUJe2QVwAjt19MNgXs6MWeUC1ulpcXg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO7JTDj3PuYcGWdzlSiaAGvLqXWQIEibNyQk5BEtic9LW4amhncqibeUUVyQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOEvmicUVZ9ibCFYZq0MEjmwqgz7NF4AXEEKv6HQqib76pjVH78psZYMBjQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO1Qnz1PBHXo1shdk2qU7bR11xApFesJnS5RGuTMdKRLVf0ib2PvoVZEQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOZRxicg8QkUNUlBKvicv5UerEMteqibicAno8k8vvSBWOAfORRfT8ibScIQg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOZu0APODbY6ebK8h5MdYzpV5FxLofG0dQMiaBQzN4z8yazNW7XibGXFRA/640?wx_fmt=jpeg&from=appmsg)
+- > 
+- > 
+- 人们还可以使用 DeepSeek 的开放权重推理模型以6,000 美元的价格启动完全本地的 AI 硬件设置。在学术界，风险投资公司 a16z 的 Anjney Midha写道：“从斯坦福大学到麻省理工学院，deepseek r1 几乎一夜之间就成为美国顶尖大学研究人员的首选模型。”
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOzGLSjlDzicUkd7oUOArIPUF3vc7omWWnbrICj4AfkUO7LnuUxM8icwsw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOoIVowYnlndC7qfHE4iclGaHH5dTVpMXPIMk5iaPNrCxiaCKS76eNiaibPOA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOPhsfxhhlffWQFUddfRlcIdU59Mr8TK9ET1gw1miaIYD2QX1eUIej1jQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOWX3QuIvwWp5icsdaFaAvrBDtfYaaaFEfiaujAdkblicnxQXtRctiadbzCQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOmK5J6dU8Lh0fEDLmK9yt8MN29yA37eUXKhERLH1Ed2GjIaELrjVUEA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOFeibBRI0yicnPr5pQFtpcfxuPTG5sSibYQFiaUHibialcvTy2ZLpq77NymMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOawAs5dgZf2ic6AjdwHVib0ha4KV1WIpmbq5xruXlsVBmfzRoFjzK0gTw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOjYJSeVQZH4XJvaeBlrtzxWDymmKjc1L6iblc3tnLDShmCoblklOJPtA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOUHv1C7edAPYBXlYb1Sz99SiaJ6CeCHOlgWQlHDicCcCnY0bRtYSItt7Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOGIrCZINl9mwGskq4mCIwUFGMrX6BEITMC9kTQq4LcgSbCc7VVZuW5A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOK2pdn2QIY37Onlrh4wpMiaCHn5ibSPxCoBkqSib3aQKQ6ecqerVgAg0yw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXODJoibJ35Pic1jCfuR6SWhjprxrqL9XkotV9eIQkdmEgLvz0PZdfAzVkQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOouaQ8bhWia13M99DVsjtMmnZOml3JFHVBg8vUmUXBj8LIuMyrIWhcicg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOq9JibXgU657T3yR6jbIPqdvtGOqKJkA5gXTIDYDnrLVO5htfomiavL9w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOktG6LfuLdrdI7LdQPavNSy3AAr5lnZV6mT0BDeEBWTt1rvUczibk9xw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXObibc8IuBSGa1eKf4BZYZB0GB8ibPbytiamVnpFhQyrc2azBbfjbibicGwMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOrDlwGSTQohriaVgfAeuhyPt3hrjxosR074m0nslich3frd9yemaVy7vg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO99X8ZtN0aw7zXR6OzjOPHEibmb6oRUzuUqUGhUCgUomNRYtCxD6X5Dw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOpyeRibnXGqNW6P42Nko5ybYicXdDTib7iaA7ia6grWFkDuWXv8diaLHT2C9A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOxs9iaCNHT5zRqspq9dyhmxK8WibrWuY6yttAxTjRZRCm6nQvr83QaMHQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO3tBicKxPyx5Y2OE975zdr7R37D5CExQKNp65kHKmlPclDbfiboCXs7YA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOc5ibKdDibvWcyhHBDkWlibpDJ0mm8HPOoD76iayh1icuBHRFibdoQ5sKf6UA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOyMQ3tC1GRgl1L9r9QNYmUcFc5eMPgjVF9X9PNEkyHWZK9ebD4uaVnQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOeH9Q13KWX7pwic7SRUvDPh9GnDVjPPM2HzibJh6b3PuntkP0SdkePEXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOla7Nv3MsjRibic5fRjlsd3wkN9qvuzpJaDSJ3FGUV86AINA3ftH45EEw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO5941c1jkmiabOle8kyTL1TLUBrwXJC6a8k8xhKiboZyUhCSvduW5EAWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO7PGE5AfORU8G5HVibzPPaAaAdjZJedkwFxDfjw6lIViayGMzia9TiazV8Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOrsR5zUrTQg8hSty0C0LwN4PtPDyLp9RIWJYXVprm2MoNsibRibsU136Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOZFWI0fxRA7wZ8vaE5doH1nDm3rMiaBUeSiahfUiaw09nLaIgH8iaV6DY9Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOLUoSQl48wpWls2JOYBdeoLaqU3QKptVAdT8pAiccbnCx6MiaKN7N887g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOibKF2AUSplD1y9fgXD01AicygibbEgSHypE22FubdxC26Z5v3VVFUhn7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO6ZHWfO4Qy1VBDgDSIv5HYqvmMu4dX4ribfInt0EzloszWMR5vJlaMYw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOXo3iapEQKkFCUQ4eMY9j0vPDDWtDMZfh5gmREkAh7Y63M5tqaBriblvg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOtAlFDI1QTt4fMf8JIz5RqGvbPTX7NoZ14hILeB3CWiapmUJbicnhx15w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOtOPZy2ImcTuGiaruGBsQt2ibseUlNP5L7h2Ma8q2bLnKD9GboTRpYApg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOWqgk3HEbQcOsS8goiazn0xots0JKkLAib9KicDy8IVuibe0ibJXcVEzSXMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOtA2X4WqqjaYhZL0ibdnc40CzoDvmibTibWld0aN8JG08qj9Xg5KzKP3Fw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOiaB4AoudlW0MOExQ98icwxuBD6UvVYZibUicYosp2yYH66dAEuP7ZyKYGg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOpRLIOp9Uw3AiaAuJwjapwCicV3zoHOOXhzOAuYYTWLiaiaLvTtqA16Usfw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOlDsV8pw3nkxjoQ8iaCHP2iayicG0Du96IB3wZ4JkofLma5TnXKJT7bRIQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXORJ9SRT2NOnBkvexWHJ3E9mX2Zy0npXOIhUBEH11Z3wkYbeUVYJuHNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOo9QYDQHpcmnX2GrxQLQgKS7v2LNKnOibNM6CC9Pstq8f98VYwSlYnkw/640?wx_fmt=jpeg&from=appmsg)
+- > 
+- 台湾的关税似乎不足以成为推动此类价格行动的理由。DeepSeek 的效率提升——即使由于普遍误解“600 万美元培训成本”的说法而被夸大——似乎更有可能成为电力行业衰退的催化剂。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOHictkweHtK6JS7mswGMLEIZRK3GsubZlpibOYCdwStW656ppoWnXfStg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOCjnveSyh8qVia8icaS67jXoEB8HqvFUdJ46K963GpEGPyibp6naZwvTXQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO6aoFW18sZc0LmVEmObViaB2dicib95j6xb9nZe2hNXykQNjFjYrLGiandQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOelFibhYyJAuMeia2SgmzdOzxRNn9THkt16lIt67HtaUAZSIeibZkRYib8g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOpceM0dOiaBxciamz6DibndCEfjSwbStPwMULogPs1pzsKmibvGTM1L0ErQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOlj59O8V0wdiceft9bf2vIzlM43MdsrA534YLaibr9qibeb1qePOm7oQ4w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOQJv5efqaHAiaSTiaobsG9PKKKcnmltUiaFjoLC3b8aKJkZlkVovqortiag/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOnicj5ZvTkHYCp78ib6uKh5icPxH2xCa8rFlNghBIxiaYKQPvfMdwf71sicg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOqopt0yCVARrK1nRbbrQSU4A9IUNQ0GCEibibt3jVEoeRhTmqapoM3BqA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOwuFviaicsAfCpZFOPommbyRbocpq4oLic2Wke0YosBlqFwF2sIdNibiba1A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOjkiboFwdtcEHFhuGsTegiaydknAvZVTAKJ2ibmNEB27q0g9Vz418YSb3g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXO9cBXTJP6ZxyxkuxydVHJ79ZIQ14HibVSqFQuNscOicaLl4rlNUbAqwnA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOkF5JacAJArkyIOo5oYx8UsHMTe99PzXLZj7WmdnLjZ2Gk3I4xc9Flw/640?wx_fmt=jpeg&from=appmsg)
+- **GPT Wrapper 可能是真正的护城河：**投资者Balaji Srinivasan 写道，_“GPT Wrapper 可能比 GPT 有更多护城河。这对 GPT3 的发明者来说并不是负面的——这是一项历史性的成就。  
+- **DeepSeek（或类似的东西）是不可避免的：**投资者和长期担任微软高管（领导 Windows）的Steven Sinofsky 写道，技术的历史趋势是越来越便宜。  
+- _“回到谷歌。\[在他们上市前的 S1 文件中\]，他们描述了他们如何能够超越大型机的可扩展性限制，并且（多年来！）一直在运行一台更庞大的联网超级计算机，该超级计算机由数千台商用机器组成，具有最佳的性价比 - 即不是更昂贵的前沿技术 - 所有这些都由内部编写的容错分布式算法连接在一起。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIndPicqUPmCn1g9qDTFdHXOHkUgsY89HxWROv0rPLvxlte8bJ3vJkoJPpUsLLyrjhZ9JBqJHCuRWw/640?wx_fmt=jpeg&from=appmsg)

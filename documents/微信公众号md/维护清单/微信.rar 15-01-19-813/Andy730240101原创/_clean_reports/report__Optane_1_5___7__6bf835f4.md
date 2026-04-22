@@ -1,0 +1,141 @@
+# 删除报告：非易失性存储器在数据存储中的应用_后Optane时代的未来（论文）（第1_5章_共7章）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/非易失性存储器在数据存储中的应用_后Optane时代的未来（论文）（第1_5章_共7章）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Optane_1_5___7__6bf835f4.md
+
+## 统计
+- 原始行数: 744
+- 正则后行数: 707
+- 最终行数: 707
+- 正则删除行数(估算): 61
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 61
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8QomS9H89VicBpaxetbt25Tv5XEffsK9PEmsM5n7huuaMtXicdnCdILv6ibCH8B4DE6TeXOQ3xPx5ibw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 新兴NVM技术概览：对FeRAM、ReRAM、MRAM、PCM等多种新兴NVM技术的工作原理、应用前景及面临的挑战进行了详细阐述与比较。  
+- Intel Optane PMem 案例分析：以Intel Optane PMem（基于3D XPoint技术）为例，深入剖析了商用高密度NVM技术的部署经验、市场失利原因及其提供的宝贵经验教训。案例表明，尽管Optane PMem在读取性能上表现优异，但在写入性能和成本效率上存在明显劣势，且其性能优势高度依赖于特定的工作负载和软件优化。  
+- 软件与系统协同：强调了实现NVM潜力所需的编程模型、内核支持、标准化接口和开发工具包的关键性。NVM的应用需要系统软件栈、数据结构乃至应用层的重新设计与适配。  
+- 贡献总结：文献提供了新兴NVM技术的详细分类与比较，深入分析了NVM编程的原子性与持久性挑战，介绍了SNIA提出的NVM访问模式，并回顾了NVM在日志记录、文件系统、数据结构等领域的研究应用。  
+- 潜在应用：NVM适用于工业自动化、嵌入式系统、企业存储、数据中心缓存、HPC、数据库和实时分析等广泛领域。CXL协议有望进一步拓展NVM的应用边界，支持内存扩展、池化及计算存储集成。  
+- 因此，这一形势凸显了对数据存储和内存架构进行全面重新思考和重新设计的需求。解决方案不仅需解决延迟/吞吐量、容量、能效和可扩展性等即时局限性，还需预见计算系统未来处理日益增长数据量的需求\[32, 220, 286\]。在解决传统内存和存储技术局限性的基础上，非易失性存储器解决方案引起了越来越多的关注，这些解决方案有望革新数据存储和访问。非易失性存储器，如相变存储器（Phase Change Memory, PCM）、电阻式随机存取存储器（Resistive RAM, ReRAM）、铁电随机存取存储器（FeRAM）和磁阻随机存取存储器（Magnetoresistive RAM, MRAM），提供了弥合易失性存储器延迟与块存储持久性之间差距的潜力。PCM利用某些材料在无定形和晶态之间切换的独特能力实现数据存储，以其提供高密度存储解决方案的潜力而闻名，适用于需要低延迟和持久性结合的应用\[187\]。ReRAM通过改变介电固态材料的电阻来操作，以其简单结构、可扩展性和低功耗受到赞誉，使其成为未来内存技术的候选者\[423\]。FeRAM利用铁电材料的特性存储数据，提供低延迟写入和高耐久性，对于需要频繁数据更新的应用具有优势\[3\]。MRAM使用磁性存储元件记录数据，以其耐久性、低延迟和与CMOS的兼容性为特点，便于集成到现有半导体制造工艺中\[308\]。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TS0bxB2UM5WMdZ3K9CYk77npGSRuZIKkQgEVxtkO9Dibe5KG8Ba9sWpg/640?wx_fmt=png&from=appmsg)
+- 图1. 存储器分类：易失性和新兴非易失性技术的概览 \[48, 49, 52, 65, 67, 83, 143, 230, 236, 251, 263, 277, 372\]  
+- 注释：此列表并非详尽无遗。  
+- † 基准技术 ★ 新兴技术  
+- ± 短暂存在：英特尔在2022年停止了其基于3D-XPoint的Optane产品的进一步开发\[66\]。 
+- ‡ 原型阶段：此类别涵盖从早期测试芯片到商业产品的广泛成熟度范围。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25T6StiapHpVLrSlDQRLuA9Jfic4Vn9ASg624YuLqmjZGJSOHLsRMicWLakw/640?wx_fmt=png&from=appmsg)
+- 表1. 新兴NVM技术的特性：基于各种属性的比较分析，数值来源于不同参考文献  
+- 由于来源之间的显著差异，数值以范围形式呈现，以考虑这些差异。此外，各自变体的数值，例如STT-MRAM，包含在表中的主要分类下。为帮助区分每种属性的优越技术，采用了颜色编码方案，图例中提供了键：最佳 \[ \] 普通。  
+- ◦ 密度指每个芯片存储字节的容量。  
+- ⋄ 特征尺寸是半导体制造工艺能力的衡量指标，指示可制造的最小单个组件（如最窄导线或晶体管元件的宽度）。它是半导体设备缩放的关键因素，因为更小的特征可导致更紧凑、更快速的芯片。  
+- □ 单元尺寸指芯片上单个功能存储单元实际占用的空间。单元尺寸决定存储密度；更小的单元意味着在相同物理空间内可封装更多存储器。  
+- △ 耐久性指存储设备在性能或数据完整性开始退化之前可可靠执行的最大写入/擦除周期数。  
+- ▽ 保留时间指存储/存储设备在无需刷新情况下可靠维护存储数据完整性的持续时间。  
+- ⊕ CMOS兼容性指技术与互补金属氧化物半导体（CMOS）制造工艺的集成程度。  
+- ⊙ 多级切换允许存储单元通过采用多种不同状态表示多个位。  
+- ⊗ 来源提及了电压、时间和电流。我们使用这些值计算写入操作消耗的能量。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TKv0aA91AAZARDCdyXuyb2rQ6ss5e1owbsib5Q61GNrYgmg6icbY8AA0Q/640?wx_fmt=png&from=appmsg)
+- 表2. 行业中的新兴NVM技术：该表对新兴NVM技术进行分类，详细说明其成熟度水平、根据存储层次结构位置的子类别分类以及当前使用或预期部署的应用领域  
+- † Mouser Electronics, Inc. 列出了ROHM Semiconductor的几种FeRAM产品，但公司网站上未提供产品细节。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25T7ibTicJLq5vK8wOXqkjdhRbico2nQWwNiarStYD9mHZZiaic1RceJv2HWAoA/640?wx_fmt=png&from=appmsg)
+- 图2. 基本铁电随机存取存储器（FeRAM）单元布局  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TRPeHiclly34gh9GeLx30UV6Eib7nQsekr2RgTVGSIXaHFOpgl7NOGxhg/640?wx_fmt=png&from=appmsg)
+- 图3. 基本磁阻随机存取存储器（MRAM，场切换）单元布局，展示读取（左）和写入或编程模式（右）  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TwECOA8JLNDFruVdpmZh9CUor92F5BJ2uf49Q7TTgibIEic2LibTywia3VA/640?wx_fmt=png&from=appmsg)
+- 图4. 基本相变存储器（PCM，也称为蘑菇单元）布局  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25Tj27xt97qND2yUuiaiavR8wBnI3bASwTkZySAOUQlQBiagFd7oBzapKPIw/640?wx_fmt=png&from=appmsg)
+- 图5. 基本电阻式随机存取存储器（ReRAM）单元布局，展示低电阻状态（LRS，左）和高电阻状态（HRS，右）  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TUbLGyHDVhDXyUPmTRW9vHyG1eD3nicUQUibLPpR1VfDB9ox7kxceicZzw/640?wx_fmt=png&from=appmsg)
+- 表3. Optane PMem与不同NVMe SSD技术的成本和容量差异  
+- † \[405\]仅提及$/GB成本。设备的容量和价格基于论文发表时的市场价格计算。  
+- ◦ \[240\]提及吞吐量为2300 MB/s。  
+- ∗ 由于参考论文未提及数字，数值从在线来源获取。  
+- ⋄ \[162\]提及Optane PMem和Optane SSD P4800X的总CPU成本。其余设备的数字使用\[162\]中遵循的相同数字和程序生成。  
+- ⊥ IOPS值基于SSD的最大队列深度选择，对于Optane PMem，值使用4 KB访问大小计算。  
+- ⊞ 数字说明了成本差异，显示Optane PMem相较于其他选项的更高费用以及替代方案的相对可负担性。例如，Optane PMem的每GB成本比Optane SSD P4800X高1.6倍，每GB/IOPS成本高3.6倍。  
+- ⊛ 以下英特尔官方来源（链接1和2）呈现的数据不一致，显示同一代产品的不同值，因此我们依赖\[189\]中报告的带宽指标。  
+- 1\. https://www.intel.co.id/content/www/id/id/products/docs/memory-storage/optane-persistent-memory/optane-dc-persistent-memory-brief.html  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TdWbPzibJIsjZGWIOfgW8yAZAmhPmf9o4AHpr36q5Jkc4Krb2eDIyWLg/640?wx_fmt=png&from=appmsg)
+- 表4. 基于\[162\]的Optane PMem与Optane SSD P4800X的成本和性能差异  
+- ◦ 配置表示配备6个Optane PMem DIMM作为持久介质的机器\[162\]。  
+- ⋄ 配置表示配备2个Optane P4800X SSD作为存储介质的机器\[162\]。  
+- † \[162\]使用不同DRAM缓冲区大小评估工作负载。我们选择了缓冲区大小等于90%的数字。  
+- ‡ \[162\]将FPTree和BzTree与B+-树比较，将Dash与哈希表比较。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25T7icRN7UONjTkdA3hDNyU7p3NOmialnibZQSk7unSHkOHgXH5rhuDZlhBQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25Tn80NVpFLO0EBEibWXsfDxGfQ87phiclpv8gtVpSVat4OUEqZyMTQv5qA/640?wx_fmt=png&from=appmsg)
+- 表5. 各调查论文仿真性能总结及其分类  
+- a：他们在DRAM上执行wbc + mfence + clflush。  
+- b：所有数字使用128MB的块大小。  
+- 4.  [NVIDIA Dynamo：大规模AI推理的操作系统](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247503645&idx=1&sn=84e6b93b49003e2221e011fb5eeef604&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8QomS9H89VicBpaxetbt25Tv5XEffsK9PEmsM5n7huuaMtXicdnCdILv6ibCH8B4DE6TeXOQ3xPx5ibw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 新兴NVM技术概览：对FeRAM、ReRAM、MRAM、PCM等多种新兴NVM技术的工作原理、应用前景及面临的挑战进行了详细阐述与比较。  
+- Intel Optane PMem 案例分析：以Intel Optane PMem（基于3D XPoint技术）为例，深入剖析了商用高密度NVM技术的部署经验、市场失利原因及其提供的宝贵经验教训。案例表明，尽管Optane PMem在读取性能上表现优异，但在写入性能和成本效率上存在明显劣势，且其性能优势高度依赖于特定的工作负载和软件优化。  
+- 软件与系统协同：强调了实现NVM潜力所需的编程模型、内核支持、标准化接口和开发工具包的关键性。NVM的应用需要系统软件栈、数据结构乃至应用层的重新设计与适配。  
+- 贡献总结：文献提供了新兴NVM技术的详细分类与比较，深入分析了NVM编程的原子性与持久性挑战，介绍了SNIA提出的NVM访问模式，并回顾了NVM在日志记录、文件系统、数据结构等领域的研究应用。  
+- 潜在应用：NVM适用于工业自动化、嵌入式系统、企业存储、数据中心缓存、HPC、数据库和实时分析等广泛领域。CXL协议有望进一步拓展NVM的应用边界，支持内存扩展、池化及计算存储集成。  
+- 因此，这一形势凸显了对数据存储和内存架构进行全面重新思考和重新设计的需求。解决方案不仅需解决延迟/吞吐量、容量、能效和可扩展性等即时局限性，还需预见计算系统未来处理日益增长数据量的需求\[32, 220, 286\]。在解决传统内存和存储技术局限性的基础上，非易失性存储器解决方案引起了越来越多的关注，这些解决方案有望革新数据存储和访问。非易失性存储器，如相变存储器（Phase Change Memory, PCM）、电阻式随机存取存储器（Resistive RAM, ReRAM）、铁电随机存取存储器（FeRAM）和磁阻随机存取存储器（Magnetoresistive RAM, MRAM），提供了弥合易失性存储器延迟与块存储持久性之间差距的潜力。PCM利用某些材料在无定形和晶态之间切换的独特能力实现数据存储，以其提供高密度存储解决方案的潜力而闻名，适用于需要低延迟和持久性结合的应用\[187\]。ReRAM通过改变介电固态材料的电阻来操作，以其简单结构、可扩展性和低功耗受到赞誉，使其成为未来内存技术的候选者\[423\]。FeRAM利用铁电材料的特性存储数据，提供低延迟写入和高耐久性，对于需要频繁数据更新的应用具有优势\[3\]。MRAM使用磁性存储元件记录数据，以其耐久性、低延迟和与CMOS的兼容性为特点，便于集成到现有半导体制造工艺中\[308\]。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TS0bxB2UM5WMdZ3K9CYk77npGSRuZIKkQgEVxtkO9Dibe5KG8Ba9sWpg/640?wx_fmt=png&from=appmsg)
+- 图1. 存储器分类：易失性和新兴非易失性技术的概览 \[48, 49, 52, 65, 67, 83, 143, 230, 236, 251, 263, 277, 372\]  
+- 注释：此列表并非详尽无遗。  
+- † 基准技术 ★ 新兴技术  
+- ± 短暂存在：英特尔在2022年停止了其基于3D-XPoint的Optane产品的进一步开发\[66\]。 
+- ‡ 原型阶段：此类别涵盖从早期测试芯片到商业产品的广泛成熟度范围。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25T6StiapHpVLrSlDQRLuA9Jfic4Vn9ASg624YuLqmjZGJSOHLsRMicWLakw/640?wx_fmt=png&from=appmsg)
+- 表1. 新兴NVM技术的特性：基于各种属性的比较分析，数值来源于不同参考文献  
+- 由于来源之间的显著差异，数值以范围形式呈现，以考虑这些差异。此外，各自变体的数值，例如STT-MRAM，包含在表中的主要分类下。为帮助区分每种属性的优越技术，采用了颜色编码方案，图例中提供了键：最佳 \[ \] 普通。  
+- ◦ 密度指每个芯片存储字节的容量。  
+- ⋄ 特征尺寸是半导体制造工艺能力的衡量指标，指示可制造的最小单个组件（如最窄导线或晶体管元件的宽度）。它是半导体设备缩放的关键因素，因为更小的特征可导致更紧凑、更快速的芯片。  
+- □ 单元尺寸指芯片上单个功能存储单元实际占用的空间。单元尺寸决定存储密度；更小的单元意味着在相同物理空间内可封装更多存储器。  
+- △ 耐久性指存储设备在性能或数据完整性开始退化之前可可靠执行的最大写入/擦除周期数。  
+- ▽ 保留时间指存储/存储设备在无需刷新情况下可靠维护存储数据完整性的持续时间。  
+- ⊕ CMOS兼容性指技术与互补金属氧化物半导体（CMOS）制造工艺的集成程度。  
+- ⊙ 多级切换允许存储单元通过采用多种不同状态表示多个位。  
+- ⊗ 来源提及了电压、时间和电流。我们使用这些值计算写入操作消耗的能量。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TKv0aA91AAZARDCdyXuyb2rQ6ss5e1owbsib5Q61GNrYgmg6icbY8AA0Q/640?wx_fmt=png&from=appmsg)
+- 表2. 行业中的新兴NVM技术：该表对新兴NVM技术进行分类，详细说明其成熟度水平、根据存储层次结构位置的子类别分类以及当前使用或预期部署的应用领域  
+- † Mouser Electronics, Inc. 列出了ROHM Semiconductor的几种FeRAM产品，但公司网站上未提供产品细节。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25T7ibTicJLq5vK8wOXqkjdhRbico2nQWwNiarStYD9mHZZiaic1RceJv2HWAoA/640?wx_fmt=png&from=appmsg)
+- 图2. 基本铁电随机存取存储器（FeRAM）单元布局  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TRPeHiclly34gh9GeLx30UV6Eib7nQsekr2RgTVGSIXaHFOpgl7NOGxhg/640?wx_fmt=png&from=appmsg)
+- 图3. 基本磁阻随机存取存储器（MRAM，场切换）单元布局，展示读取（左）和写入或编程模式（右）  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TwECOA8JLNDFruVdpmZh9CUor92F5BJ2uf49Q7TTgibIEic2LibTywia3VA/640?wx_fmt=png&from=appmsg)
+- 图4. 基本相变存储器（PCM，也称为蘑菇单元）布局  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25Tj27xt97qND2yUuiaiavR8wBnI3bASwTkZySAOUQlQBiagFd7oBzapKPIw/640?wx_fmt=png&from=appmsg)
+- 图5. 基本电阻式随机存取存储器（ReRAM）单元布局，展示低电阻状态（LRS，左）和高电阻状态（HRS，右）  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TUbLGyHDVhDXyUPmTRW9vHyG1eD3nicUQUibLPpR1VfDB9ox7kxceicZzw/640?wx_fmt=png&from=appmsg)
+- 表3. Optane PMem与不同NVMe SSD技术的成本和容量差异  
+- † \[405\]仅提及$/GB成本。设备的容量和价格基于论文发表时的市场价格计算。  
+- ◦ \[240\]提及吞吐量为2300 MB/s。  
+- ∗ 由于参考论文未提及数字，数值从在线来源获取。  
+- ⋄ \[162\]提及Optane PMem和Optane SSD P4800X的总CPU成本。其余设备的数字使用\[162\]中遵循的相同数字和程序生成。  
+- ⊥ IOPS值基于SSD的最大队列深度选择，对于Optane PMem，值使用4 KB访问大小计算。  
+- ⊞ 数字说明了成本差异，显示Optane PMem相较于其他选项的更高费用以及替代方案的相对可负担性。例如，Optane PMem的每GB成本比Optane SSD P4800X高1.6倍，每GB/IOPS成本高3.6倍。  
+- ⊛ 以下英特尔官方来源（链接1和2）呈现的数据不一致，显示同一代产品的不同值，因此我们依赖\[189\]中报告的带宽指标。  
+- 1\. https://www.intel.co.id/content/www/id/id/products/docs/memory-storage/optane-persistent-memory/optane-dc-persistent-memory-brief.html  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25TdWbPzibJIsjZGWIOfgW8yAZAmhPmf9o4AHpr36q5Jkc4Krb2eDIyWLg/640?wx_fmt=png&from=appmsg)
+- 表4. 基于\[162\]的Optane PMem与Optane SSD P4800X的成本和性能差异  
+- ◦ 配置表示配备6个Optane PMem DIMM作为持久介质的机器\[162\]。  
+- ⋄ 配置表示配备2个Optane P4800X SSD作为存储介质的机器\[162\]。  
+- † \[162\]使用不同DRAM缓冲区大小评估工作负载。我们选择了缓冲区大小等于90%的数字。  
+- ‡ \[162\]将FPTree和BzTree与B+-树比较，将Dash与哈希表比较。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25T7icRN7UONjTkdA3hDNyU7p3NOmialnibZQSk7unSHkOHgXH5rhuDZlhBQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8QomS9H89VicBpaxetbt25Tn80NVpFLO0EBEibWXsfDxGfQ87phiclpv8gtVpSVat4OUEqZyMTQv5qA/640?wx_fmt=png&from=appmsg)
+- 表5. 各调查论文仿真性能总结及其分类  
+- a：他们在DRAM上执行wbc + mfence + clflush。  
+- b：所有数字使用128MB的块大小。  
+- 4.  [NVIDIA Dynamo：大规模AI推理的操作系统](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247503645&idx=1&sn=84e6b93b49003e2221e011fb5eeef604&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

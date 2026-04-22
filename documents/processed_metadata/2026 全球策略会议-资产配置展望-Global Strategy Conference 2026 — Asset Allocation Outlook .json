@@ -1,0 +1,177 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Christian Mueller-Glissmann",
+            "type": "Person"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "US Equity",
+            "type": "Sector"
+        },
+        {
+            "name": "Risk Appetite Indicator",
+            "type": "Metric"
+        },
+        {
+            "name": "Alternatives",
+            "type": "Sector"
+        },
+        {
+            "name": "Bonds",
+            "type": "Product"
+        },
+        {
+            "name": "Credit",
+            "type": "Sector"
+        },
+        {
+            "name": "Goldilocks",
+            "type": "Macro"
+        },
+        {
+            "name": "Business Cycle",
+            "type": "Macro"
+        },
+        {
+            "name": "Carry Trades",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "DRAWDOWN_RISK_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": ">20% probability",
+                "numeric_value": 0.2,
+                "unit": "percentage",
+                "logic": "Our equity tail risk framework points to a modestly negative asymmetry; multi-variate logit model indicates probability of drawdown >20% in 12m.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Risk Appetite Indicator",
+            "type": "METRIC_STATUS",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Elevated",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Our Risk Appetite Indicator has been at elevated levels after ‘risk on’ start to the year.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Alternatives",
+            "target": "Goldman Sachs",
+            "type": "DIVERSIFICATION_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "Likely to pick up",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Diversification benefits from alternatives are likely to pick up in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Equity",
+            "target": "Macro Conditions",
+            "type": "VALUATION_SUPPORT",
+            "properties": {
+                "year": "2026-E",
+                "value": "Elevated but supported",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "US equity valuations are elevated but reflect supportive macro conditions like anchored inflation.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Business Cycle",
+            "target": "Goldman Sachs",
+            "type": "CYCLE_VIEW",
+            "properties": {
+                "year": "2026-E",
+                "value": "Supportive",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Business cycle supportive after modest growth slowdown with material policy easing.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldilocks",
+            "target": "Market Narrative",
+            "type": "NARRATIVE_ADOPTION",
+            "properties": {
+                "year": "2026-E",
+                "value": "Primary driver",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Markets have shifted between narratives and embraced ‘Goldilocks’ – growth likely more important driver in 2026.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Equity",
+            "target": "Credit",
+            "type": "ASYMMETRY_ADVANTAGE",
+            "properties": {
+                "year": "2026-E",
+                "value": "Better asymmetry in late cycle",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "When shifting more late cycle, equities usually offer a better asymmetry than credit.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "S&P 500",
+            "target": "Bonds",
+            "type": "CORRELATION_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "More negative",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Equity/bond correlations more negative with growth shocks becoming more important vs. rate shocks.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Carry Trades",
+            "target": "Risk Premia",
+            "type": "PREMIA_COMPRESSION",
+            "properties": {
+                "year": "2026-E",
+                "value": "Compressed",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Carry risk premia across asset have compressed again, which is typical late cycle.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

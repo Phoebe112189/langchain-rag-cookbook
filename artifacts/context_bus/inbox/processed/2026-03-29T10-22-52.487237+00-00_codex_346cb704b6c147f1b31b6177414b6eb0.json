@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "legacy-session-transcript:transcript_019c9422_structured",
+  "thread_id": null,
+  "task_id": "legacy_migration",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T10:22:52.487237+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "transcript",
+    "codex",
+    "turn_93"
+  ],
+  "excerpt": "assistant: 我会优先落地三件事：  \n1) 在 `build_doc_tree.py` 增加可调用的降噪函数（供 Hook 用）；  \n2) 在事实抽取前接入降噪 Hook + `noise_patterns.jsonl` 闭环；  \n3) 调整 `logic_sentinel`（Macro/Strategy 的 `evidence_only_no_structure` 由 Block 改 Warn，并加上下文窗口补主体）。  \n然后再补观察值回流。",
+  "summary": "assistant: 我会优先落地三件事：  \n1) 在 `build_doc_tree.py` 增加可调用的降噪函数（供 Hook 用）；  \n2) 在事实抽取前接入降噪 Hook + `noise_patterns.jsonl` 闭环；  \n3) 调整 `logic_sentinel`（Macro/Strategy 的 `evidence_only_no_structure` 由 Block 改 Warn，并加上下文窗口补主体）。  \n然后再补观察值回流。",
+  "payload": {
+    "user_text_excerpt": "",
+    "assistant_text_excerpt": "我会优先落地三件事：  \n1) 在 `build_doc_tree.py` 增加可调用的降噪函数（供 Hook 用）；  \n2) 在事实抽取前接入降噪 Hook + `noise_patterns.jsonl` 闭环；  \n3) 调整 `logic_sentinel`（Macro/Strategy 的 `evidence_only_no_structure` 由 Block 改 Warn，并加上下文窗口补主体）。  \n然后再补观察值回流。"
+  },
+  "need_raw": false,
+  "importance": 40
+}

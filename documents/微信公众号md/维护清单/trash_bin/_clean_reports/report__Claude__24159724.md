@@ -1,0 +1,165 @@
+# 删除报告：与_Claude_一起进行交付真实代码现场笔记_氛围编码不仅仅是一种氛围.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/与_Claude_一起进行交付真实代码现场笔记_氛围编码不仅仅是一种氛围.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__Claude__24159724.md
+
+## 统计
+- 原始行数: 818
+- 正则后行数: 655
+- 最终行数: 655
+- 正则删除行数(估算): 73
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 73
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6lpicVQh6kUpgiafFLiaEsPbK4MlIxA036IPLzVLjbtBarfAVjE0p69PlA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![闪光物质——杰克逊·波洛克](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6qjVvSmlSRm3axulFuMPicuuK66V4dz3zJcExgcuzkCuGEoy1uVZU6ibg/640?wx_fmt=jpeg&from=appmsg)闪光物质——杰克逊·波洛克
+- > 
+- ![“氛围编码”的诞生](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo60RmjRpOicvCUZKCbpbia0Uxib7icrgPSNLcPvNUl6fiavxibibwgIN80jkmRA/640?wx_fmt=png&from=appmsg)“氛围编码”的诞生
+- ![“请修复”](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6xIDQz7Vx9hABq2QtC8OtJ9VlvgoMkAfFf4ice73Wu1uDQK4jMm1yNuw/640?wx_fmt=png&from=appmsg)“请修复”
+- ###   
+- ![打火机油](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6lkYXJcAibP5zHGNGm5Ihy6wsp1hXGKWO9EicvJBUZEzsgUgEYiaqhRkEA/640?wx_fmt=png&from=appmsg)打火机油
+- ###   
+- ![编译](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6frG2FfMF195M7ibUlcVIKMBgMpcVq39f3IFutmPhP9XiamBewvnQ0xdQ/640?wx_fmt=other&from=appmsg)编译
+- > 
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+-     ## Project: Analytics Dashboard  This is a Next.js dashboard for visualizing user analytic:  ### Architecture Decisions  - Server Components by default, Client Components only when necessary  - tRPC for type-safe API calls  - Prisma for database access with explicit select statements  - Tailwind for styling (no custom CSS files)  ### Code Style  - Formatting: Prettier with 100-char lines  - Imports: sorted with simple-import-sort  - Components: Pascal case, co-located with their tests  - Hooks: always prefix with 'use'  ### Patterns to Follow  - Data fetching happens in Server Components  - Client Components receive data as props  - Use Zod schemas for all external data  - Error boundaries around every data display component  ### What NOT to Do  - Don't use useEffect for data fetching  - Don't create global state without explicit approval  - Don't bypass TypeScript with 'any' types  
+-     // AIDEV-NOTE: This component uses virtual scrolling for performance  // See: https://tanstack.com/virtual/latest  // Don't convert to regular mapping—we handle 10k+ items  exportfunctionDataTable({ items }: DataTableProps) {  // Claude, when you edit this, maintain the virtual scrolling    ...  }  
+-     ## Anchor comments  Add specially formatted comments throughout the codebase, where appropriate, for yourself as inline knowledge that can be easily `grep`ped for.  ### Guidelines:  - Use `AIDEV-NOTE:`, `AIDEV-TODO:`, or `AIDEV-QUESTION:` (all-caps prefix) for comments aimed at AI and developers.  - Keep them concise (≤ 120 chars).  -**Important:** Before scanning files, always first try to **locate existing anchors**`AIDEV-*` in relevant subdirectories.  -**Update relevant anchors** when modifying associated code.  -**Do not remove `AIDEV-NOTE`s** without explicit human instruction.  Example:  # AIDEV-NOTE: perf-hot-path; avoid extra allocations (see ADR-24)  async def render_feed(...):      ...  
+- ###   
+- ![阅读手册](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6y9liaiaQSvEU4VGPAMXyrB3FXl8SMiaar3As6y5KPNy8zsK8d1pFWCMmA/640?wx_fmt=other&from=appmsg)阅读手册
+-     # AIDEV-NOTE: API Contract Boundary - v2.3.1  # ANY changes require version bump and migration plan  # See: docs/api-versioning.md  @router.get("/users/{user_id}/feed")  asyncdefget_user_feed(user_id: UUID) -> FeedResponse:# Claude: the response shape here is sacred  # Changes break real apps in production      ...  
+-     # `CLAUDE.md` - Julep Backend Service  ## The Golden Rule  When unsure about implementation details, ALWAYS ask the developer.  ## Project Context  Julep enables developers to build stateful AI agents using declarative  workflows.  ## Critical Architecture Decisions  ### Why Temporal?  We use Temporal for workflow orchestration because:  1. Workflows can run for days/weeks with perfect reliability  2. Automatic recovery from any failure point  ### Why PostgreSQL + pgvector?  1. ACID compliance for workflow state (can't lose user data)  2. Vector similarity search for agent memory  ### Why TypeSpec?  Single source of truth for API definitions:  - OpenAPI specs  - TypeScript/Python clients  - Validation schemas  ## Code Style and Patterns  ### Anchor comments  Add specially formatted comments throughout the codebase, where appropriate, for yourself as inline knowledge that can be easily `grep`ped for.  ### Guidelines:  - Use `AIDEV-NOTE:`, `AIDEV-TODO:`, or `AIDEV-QUESTION:` (all-caps prefix) for comments aimed at AI and developers.  -**Important:** Before scanning files, always first try to **grep for existing anchors**`AIDEV-*` in relevant subdirectories.  -**Update relevant anchors** when modifying associated code.  -**Do not remove `AIDEV-NOTE`s** without explicit human instruction.  - Make sure to add relevant anchor comments, whenever a file or piece of code is:    * too complex, or    * very important, or    * confusing, or    * could have a bug  ## Domain Glossary (Claude, learn these!)  -**Agent**: AI entity with memory, tools, and defined behavior  -**Task**: Workflow definition composed of steps (NOT a Celery task)  -**Execution**: Running instance of a task  -**Tool**: Function an agent can call (browser, API, etc.)  -**Session**: Conversation context with memory  -**Entry**: Single interaction within a session  ## What AI Must NEVER Do  1.**Never modify test files** - Tests encode human intent  2.**Never change API contracts** - Breaks real applications  3.**Never alter migration files** - Data loss risk  4.**Never commit secrets** - Use environment variables  5.**Never assume business logic** - Always ask  6.**Never remove AIDEV- comments** - They're there for a reason  Remember: We optimize for maintainability over cleverness.  When in doubt, choose the boring solution.  
+- ###   
+-     # AIDEV-NOTE: Critical performance path - this serves 100k req/sec  # DO NOT add database queries here  defget_user_feed(user_id: UUID, cached_data: FeedCache) -> List[FeedItem]:# We need to avoid mutating the cached data      items = cached_data.items[:]  # AIDEV-TODO: Implement pagination (ticket: FEED-123)  # Need cursor-based pagination for infinite scroll  # AIDEV-QUESTION: Why do we filter private items here instead of in cache?  # AIDEV-ANSWER: Historical context: Privacy rules can change between cache updates      filtered = [item for item in items if user_has_access(user_id, item)]  return filtered  
+- ###   
+-     # Create an AI playground without polluting main  git worktree add ../ai-experiments/cool-feature -b ai/cool-feature  # Let Claude go wild in the isolated worktree  cd ../ai-experiments/cool-feature  # ... lots of experimental commits ...  # Cherry-pick the good stuff back to main  cd ../main-repo  git cherry-pick abc123  # Just the commits that worked  # Clean up when done  git worktree remove ../ai-experiments/cool-feature  
+-     feat: implement user feed caching [AI]  - Add Redis-based cache for user feeds  - Implement cache warming on user login  - Add metrics for cache hit rate  AI-assisted: core logic generated, tests human-written  
+- ![提防…](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo67iaJwT68lep4ibK0h6RGl8r1U3RWeGDsgewz1FJE2yz3cMmjZLq5oIKw/640?wx_fmt=png&from=appmsg)提防…
+-     deftest_rate_limiter():    limiter = RateLimiter(max_requests=3, window_seconds=60)  assert limiter.is_allowed("user1") == Trueassert limiter.is_allowed("user1") == Trueassert limiter.is_allowed("user1") == Trueassert limiter.is_allowed("user1") == False# Limit reached  
+- ![最佳的 Vibe 编码](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6Cn19uh5EuHKI54cicwbj8icDxzGia1WRkRJFWmZxkYTz62ShPz5EPW8hg/640?wx_fmt=png&from=appmsg)最佳的 Vibe 编码
+-     ## Testing Discipline  | What | AI CAN Do | AI MUST NOT Do |  |------|-----------|----------------|  | Implementation | Generate business logic | Touch test files |  | Test Planning | Suggest test scenarios | Write test code |  | Debugging | Analyze test failures | Modify test expectations |  If an AI tool touches a test file, the PR gets rejected. No exceptions.  
+-     "Add caching to the user endpoint"  
+-     Add Redis caching to the GET /users/{id} endpoint.  Context:  - This endpoint serves 50k requests/minute  - We run 12 API servers behind a load balancer  - User data changes infrequently (few times per day)  - We already have Redis at cache.redis.internal:6379  - Use our standard cache key pattern: "user:v1:{id}"  - Include cache hit/miss metrics (we use Prometheus)  - Implement cache-aside pattern with 1 hour TTL  - Handle cache stampede with probabilistic early expiration  See our caching guide: docs/patterns/caching.md  
+- ###   
+-     # SPEC.md - Error Hierarchy Design (Human-Written)  ## Error Philosophy  - Client errors (4xx) must include actionable feedback  - System errors (5xx) must include trace IDs for debugging  - All errors must be JSON-serializable  - Error codes must be stable (clients depend on them)  ## Hierarchy  BaseError  ├── ClientError (4xx)  │   ├── ValidationError  │   │   ├── SchemaValidationError - Request doesn't match schema  │   │   ├── BusinessRuleError - Valid schema, invalid business logic  │   │   └── RateLimitError - Too many requests  │   └── AuthError  │       ├── AuthenticationError - Who are you?  │       └── AuthorizationError - You can't do that  └── SystemError (5xx)      ├── DatabaseError - Connection, timeout, deadlock      ├── ExternalServiceError - APIs, webhooks failing      └── InfrastructureError - Disk full, OOM, etc.  ## Error Response Format  {    "error": {      "code": "VALIDATION_FAILED",     // Stable code for clients      "message": "Email already exists", // Human-readable      "details": { ... },               // Structured data      "trace_id": "abc-123-def"         // For debugging    }  }  
+-     ### Prompt to Claude:  Refactor our error handling to match SPEC.md.  Current state:  - raise ValueError("Invalid email")  - return {"error": "Something went wrong"}, 500  Target state:  - Use error hierarchy from SPEC.md  - Include proper error codes  - Add trace_id to all 5xx errors  Start with the auth module. Show me the plan before implementing.  
+-     1. Create error hierarchy in `common/errors.py`  2. Create error response formatter  3. Update each module systematically  4. Add error handling middleware  
+-     # Before (Claude found these patterns):  ifnot user:  raise Exception("User not found")  # After (Claude's refactoring):  ifnot user:  raise AuthenticationError(          message="User not found",          code="USER_NOT_FOUND",          details={"identifier": email}      )  
+- > 
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+- ###   
+-     □ Read team `CLAUDE.md` files (start with root, then service-specific)  □ Set up development environment  □ Make first PR (human-written, no AI)  
+-     □ Set up Claude with team templates  □ Complete "toy problem" with AI assistance  □ Practice prompt patterns  □ Create first AI-assisted PR (with supervision)  
+-     □ Ship first significant AI-assisted feature  □ Write tests for another developer's AI output  □ Lead one code review session  
+- ###   
+-     # Our .gitmessage template  # feat/fix/docs: <description> [AI]?  #  # [AI] - Significant AI assistance (>50% generated)  # [AI-minor] - Minor AI assistance (<50% generated)  # [AI-review] - AI used for code review only  #   # Example:  # feat: add Redis caching to user service [AI]  #  # AI generated the cache implementation and Redis client setup.  # I designed the cache key structure and wrote all tests.  # Manually verified cache invalidation logic works correctly.  
+- ###   
+-     -- migrations/2024_01_15_restructure_users.sql  -- DO NOT LET AI TOUCH THIS  -- One wrong move = data loss = career loss  ALTERTABLEusersADDCOLUMN subscription_tier VARCHAR(20);  UPDATEusersSET subscription_tier = 'free'WHERE subscription_tier ISNULL;  ALTERTABLEusersALTERCOLUMN subscription_tier SETNOTNULL;  
+-     # auth/jwt_validator.py  # HUMAN EYES ONLY - Security boundary  defvalidate_token(token: str) -> Optional[UserClaims]:# Every line here has been security-reviewed  # Changes require security team approval  # AI suggestions actively dangerous here  
+-     # openapi.yaml  # Breaking this = breaking every client  # AI doesn't understand mobile app release cycles  paths:/api/v1/users/{id}:get:responses:200:schema:$ref:'#/definitions/UserResponse'# FROZEN until v2  
+-     # config/production.py  DATABASE_URL = os.environ["DATABASE_URL"]  # Never hardcode  STRIPE_SECRET_KEY = os.environ["STRIPE_SECRET_KEY"]  # Obviously  FEATURE_FLAGS = {  "new_pricing": False,  # Requires product decision  }  
+- ###   
+- ###   
+- 📄**我们经过实战检验的`CLAUDE.md`模板：**  
+- 4.    
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6On5DTarYpjgoSyKpgHWictvSkibFyGmibrvMJVCavEEYv58ceH8MZUrLA/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6lpicVQh6kUpgiafFLiaEsPbK4MlIxA036IPLzVLjbtBarfAVjE0p69PlA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![闪光物质——杰克逊·波洛克](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6qjVvSmlSRm3axulFuMPicuuK66V4dz3zJcExgcuzkCuGEoy1uVZU6ibg/640?wx_fmt=jpeg&from=appmsg)闪光物质——杰克逊·波洛克
+- > 
+- ![“氛围编码”的诞生](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo60RmjRpOicvCUZKCbpbia0Uxib7icrgPSNLcPvNUl6fiavxibibwgIN80jkmRA/640?wx_fmt=png&from=appmsg)“氛围编码”的诞生
+- ![“请修复”](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6xIDQz7Vx9hABq2QtC8OtJ9VlvgoMkAfFf4ice73Wu1uDQK4jMm1yNuw/640?wx_fmt=png&from=appmsg)“请修复”
+- ###   
+- ![打火机油](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6lkYXJcAibP5zHGNGm5Ihy6wsp1hXGKWO9EicvJBUZEzsgUgEYiaqhRkEA/640?wx_fmt=png&from=appmsg)打火机油
+- ###   
+- ![编译](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6frG2FfMF195M7ibUlcVIKMBgMpcVq39f3IFutmPhP9XiamBewvnQ0xdQ/640?wx_fmt=other&from=appmsg)编译
+- > 
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+-     ## Project: Analytics Dashboard  This is a Next.js dashboard for visualizing user analytic:  ### Architecture Decisions  - Server Components by default, Client Components only when necessary  - tRPC for type-safe API calls  - Prisma for database access with explicit select statements  - Tailwind for styling (no custom CSS files)  ### Code Style  - Formatting: Prettier with 100-char lines  - Imports: sorted with simple-import-sort  - Components: Pascal case, co-located with their tests  - Hooks: always prefix with 'use'  ### Patterns to Follow  - Data fetching happens in Server Components  - Client Components receive data as props  - Use Zod schemas for all external data  - Error boundaries around every data display component  ### What NOT to Do  - Don't use useEffect for data fetching  - Don't create global state without explicit approval  - Don't bypass TypeScript with 'any' types  
+-     // AIDEV-NOTE: This component uses virtual scrolling for performance  // See: https://tanstack.com/virtual/latest  // Don't convert to regular mapping—we handle 10k+ items  exportfunctionDataTable({ items }: DataTableProps) {  // Claude, when you edit this, maintain the virtual scrolling    ...  }  
+-     ## Anchor comments  Add specially formatted comments throughout the codebase, where appropriate, for yourself as inline knowledge that can be easily `grep`ped for.  ### Guidelines:  - Use `AIDEV-NOTE:`, `AIDEV-TODO:`, or `AIDEV-QUESTION:` (all-caps prefix) for comments aimed at AI and developers.  - Keep them concise (≤ 120 chars).  -**Important:** Before scanning files, always first try to **locate existing anchors**`AIDEV-*` in relevant subdirectories.  -**Update relevant anchors** when modifying associated code.  -**Do not remove `AIDEV-NOTE`s** without explicit human instruction.  Example:  # AIDEV-NOTE: perf-hot-path; avoid extra allocations (see ADR-24)  async def render_feed(...):      ...  
+- ###   
+- ![阅读手册](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6y9liaiaQSvEU4VGPAMXyrB3FXl8SMiaar3As6y5KPNy8zsK8d1pFWCMmA/640?wx_fmt=other&from=appmsg)阅读手册
+-     # AIDEV-NOTE: API Contract Boundary - v2.3.1  # ANY changes require version bump and migration plan  # See: docs/api-versioning.md  @router.get("/users/{user_id}/feed")  asyncdefget_user_feed(user_id: UUID) -> FeedResponse:# Claude: the response shape here is sacred  # Changes break real apps in production      ...  
+-     # `CLAUDE.md` - Julep Backend Service  ## The Golden Rule  When unsure about implementation details, ALWAYS ask the developer.  ## Project Context  Julep enables developers to build stateful AI agents using declarative  workflows.  ## Critical Architecture Decisions  ### Why Temporal?  We use Temporal for workflow orchestration because:  1. Workflows can run for days/weeks with perfect reliability  2. Automatic recovery from any failure point  ### Why PostgreSQL + pgvector?  1. ACID compliance for workflow state (can't lose user data)  2. Vector similarity search for agent memory  ### Why TypeSpec?  Single source of truth for API definitions:  - OpenAPI specs  - TypeScript/Python clients  - Validation schemas  ## Code Style and Patterns  ### Anchor comments  Add specially formatted comments throughout the codebase, where appropriate, for yourself as inline knowledge that can be easily `grep`ped for.  ### Guidelines:  - Use `AIDEV-NOTE:`, `AIDEV-TODO:`, or `AIDEV-QUESTION:` (all-caps prefix) for comments aimed at AI and developers.  -**Important:** Before scanning files, always first try to **grep for existing anchors**`AIDEV-*` in relevant subdirectories.  -**Update relevant anchors** when modifying associated code.  -**Do not remove `AIDEV-NOTE`s** without explicit human instruction.  - Make sure to add relevant anchor comments, whenever a file or piece of code is:    * too complex, or    * very important, or    * confusing, or    * could have a bug  ## Domain Glossary (Claude, learn these!)  -**Agent**: AI entity with memory, tools, and defined behavior  -**Task**: Workflow definition composed of steps (NOT a Celery task)  -**Execution**: Running instance of a task  -**Tool**: Function an agent can call (browser, API, etc.)  -**Session**: Conversation context with memory  -**Entry**: Single interaction within a session  ## What AI Must NEVER Do  1.**Never modify test files** - Tests encode human intent  2.**Never change API contracts** - Breaks real applications  3.**Never alter migration files** - Data loss risk  4.**Never commit secrets** - Use environment variables  5.**Never assume business logic** - Always ask  6.**Never remove AIDEV- comments** - They're there for a reason  Remember: We optimize for maintainability over cleverness.  When in doubt, choose the boring solution.  
+- ###   
+-     # AIDEV-NOTE: Critical performance path - this serves 100k req/sec  # DO NOT add database queries here  defget_user_feed(user_id: UUID, cached_data: FeedCache) -> List[FeedItem]:# We need to avoid mutating the cached data      items = cached_data.items[:]  # AIDEV-TODO: Implement pagination (ticket: FEED-123)  # Need cursor-based pagination for infinite scroll  # AIDEV-QUESTION: Why do we filter private items here instead of in cache?  # AIDEV-ANSWER: Historical context: Privacy rules can change between cache updates      filtered = [item for item in items if user_has_access(user_id, item)]  return filtered  
+- ###   
+-     # Create an AI playground without polluting main  git worktree add ../ai-experiments/cool-feature -b ai/cool-feature  # Let Claude go wild in the isolated worktree  cd ../ai-experiments/cool-feature  # ... lots of experimental commits ...  # Cherry-pick the good stuff back to main  cd ../main-repo  git cherry-pick abc123  # Just the commits that worked  # Clean up when done  git worktree remove ../ai-experiments/cool-feature  
+-     feat: implement user feed caching [AI]  - Add Redis-based cache for user feeds  - Implement cache warming on user login  - Add metrics for cache hit rate  AI-assisted: core logic generated, tests human-written  
+- ![提防…](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo67iaJwT68lep4ibK0h6RGl8r1U3RWeGDsgewz1FJE2yz3cMmjZLq5oIKw/640?wx_fmt=png&from=appmsg)提防…
+-     deftest_rate_limiter():    limiter = RateLimiter(max_requests=3, window_seconds=60)  assert limiter.is_allowed("user1") == Trueassert limiter.is_allowed("user1") == Trueassert limiter.is_allowed("user1") == Trueassert limiter.is_allowed("user1") == False# Limit reached  
+- ![最佳的 Vibe 编码](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6Cn19uh5EuHKI54cicwbj8icDxzGia1WRkRJFWmZxkYTz62ShPz5EPW8hg/640?wx_fmt=png&from=appmsg)最佳的 Vibe 编码
+-     ## Testing Discipline  | What | AI CAN Do | AI MUST NOT Do |  |------|-----------|----------------|  | Implementation | Generate business logic | Touch test files |  | Test Planning | Suggest test scenarios | Write test code |  | Debugging | Analyze test failures | Modify test expectations |  If an AI tool touches a test file, the PR gets rejected. No exceptions.  
+-     "Add caching to the user endpoint"  
+-     Add Redis caching to the GET /users/{id} endpoint.  Context:  - This endpoint serves 50k requests/minute  - We run 12 API servers behind a load balancer  - User data changes infrequently (few times per day)  - We already have Redis at cache.redis.internal:6379  - Use our standard cache key pattern: "user:v1:{id}"  - Include cache hit/miss metrics (we use Prometheus)  - Implement cache-aside pattern with 1 hour TTL  - Handle cache stampede with probabilistic early expiration  See our caching guide: docs/patterns/caching.md  
+- ###   
+-     # SPEC.md - Error Hierarchy Design (Human-Written)  ## Error Philosophy  - Client errors (4xx) must include actionable feedback  - System errors (5xx) must include trace IDs for debugging  - All errors must be JSON-serializable  - Error codes must be stable (clients depend on them)  ## Hierarchy  BaseError  ├── ClientError (4xx)  │   ├── ValidationError  │   │   ├── SchemaValidationError - Request doesn't match schema  │   │   ├── BusinessRuleError - Valid schema, invalid business logic  │   │   └── RateLimitError - Too many requests  │   └── AuthError  │       ├── AuthenticationError - Who are you?  │       └── AuthorizationError - You can't do that  └── SystemError (5xx)      ├── DatabaseError - Connection, timeout, deadlock      ├── ExternalServiceError - APIs, webhooks failing      └── InfrastructureError - Disk full, OOM, etc.  ## Error Response Format  {    "error": {      "code": "VALIDATION_FAILED",     // Stable code for clients      "message": "Email already exists", // Human-readable      "details": { ... },               // Structured data      "trace_id": "abc-123-def"         // For debugging    }  }  
+-     ### Prompt to Claude:  Refactor our error handling to match SPEC.md.  Current state:  - raise ValueError("Invalid email")  - return {"error": "Something went wrong"}, 500  Target state:  - Use error hierarchy from SPEC.md  - Include proper error codes  - Add trace_id to all 5xx errors  Start with the auth module. Show me the plan before implementing.  
+-     1. Create error hierarchy in `common/errors.py`  2. Create error response formatter  3. Update each module systematically  4. Add error handling middleware  
+-     # Before (Claude found these patterns):  ifnot user:  raise Exception("User not found")  # After (Claude's refactoring):  ifnot user:  raise AuthenticationError(          message="User not found",          code="USER_NOT_FOUND",          details={"identifier": email}      )  
+- > 
+- >     
+- >       
+- >     
+- >     
+- >       
+- >     
+- ###   
+-     □ Read team `CLAUDE.md` files (start with root, then service-specific)  □ Set up development environment  □ Make first PR (human-written, no AI)  
+-     □ Set up Claude with team templates  □ Complete "toy problem" with AI assistance  □ Practice prompt patterns  □ Create first AI-assisted PR (with supervision)  
+-     □ Ship first significant AI-assisted feature  □ Write tests for another developer's AI output  □ Lead one code review session  
+- ###   
+-     # Our .gitmessage template  # feat/fix/docs: <description> [AI]?  #  # [AI] - Significant AI assistance (>50% generated)  # [AI-minor] - Minor AI assistance (<50% generated)  # [AI-review] - AI used for code review only  #   # Example:  # feat: add Redis caching to user service [AI]  #  # AI generated the cache implementation and Redis client setup.  # I designed the cache key structure and wrote all tests.  # Manually verified cache invalidation logic works correctly.  
+- ###   
+-     -- migrations/2024_01_15_restructure_users.sql  -- DO NOT LET AI TOUCH THIS  -- One wrong move = data loss = career loss  ALTERTABLEusersADDCOLUMN subscription_tier VARCHAR(20);  UPDATEusersSET subscription_tier = 'free'WHERE subscription_tier ISNULL;  ALTERTABLEusersALTERCOLUMN subscription_tier SETNOTNULL;  
+-     # auth/jwt_validator.py  # HUMAN EYES ONLY - Security boundary  defvalidate_token(token: str) -> Optional[UserClaims]:# Every line here has been security-reviewed  # Changes require security team approval  # AI suggestions actively dangerous here  
+-     # openapi.yaml  # Breaking this = breaking every client  # AI doesn't understand mobile app release cycles  paths:/api/v1/users/{id}:get:responses:200:schema:$ref:'#/definitions/UserResponse'# FROZEN until v2  
+-     # config/production.py  DATABASE_URL = os.environ["DATABASE_URL"]  # Never hardcode  STRIPE_SECRET_KEY = os.environ["STRIPE_SECRET_KEY"]  # Obviously  FEATURE_FLAGS = {  "new_pricing": False,  # Requires product decision  }  
+- ###   
+- ###   
+- 📄**我们经过实战检验的`CLAUDE.md`模板：**  
+- 4.    
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLSyCcJSJuj7rAiahga07Fo6On5DTarYpjgoSyKpgHWictvSkibFyGmibrvMJVCavEEYv58ceH8MZUrLA/640?wx_fmt=png&from=appmsg)

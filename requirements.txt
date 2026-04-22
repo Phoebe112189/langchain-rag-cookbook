@@ -85,6 +85,7 @@ langchain-community==0.3.27
 langchain-core==0.3.68
 langchain-experimental==0.3.4
 langchain-openai==0.3.27
+langchain-nvidia-ai-endpoints>=0.3.0
 langchain-postgres==0.0.15
 langchain-text-splitters==0.3.8
 langdetect==1.0.9
@@ -119,10 +120,12 @@ numpy==2.3.1
 olefile==0.47
 onnxruntime==1.22.0
 openai==1.93.0
+openpyxl==3.1.5
 orjson==3.10.18
 ormsgpack==1.10.0
 overrides==7.7.0
 packaging==24.2
+pandas==2.2.3
 pandocfilters==1.5.1
 parso==0.8.4
 pexpect==4.9.0
@@ -204,3 +207,8 @@ wrapt==1.17.2
 xxhash==3.5.0
 yarl==1.20.1
 zstandard==0.23.0
+ragas>=0.2.0,<0.3.0
+datasets>=2.14.0
+# Optional: Ensemble scoring (cross-encoder re-ranking)
+# sentence-transformers>=2.2.0
+boto3

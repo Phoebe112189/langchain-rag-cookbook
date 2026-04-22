@@ -1,0 +1,125 @@
+{
+  "status": "ok",
+  "doc_id": "c3bff0096f4a",
+  "content_hash": "c3bff0096f4a0ea5a76873971f58c4c6c8b891ca71d254c5809253b714050907",
+  "source_folder": "documents/研报/瑞银：2026 年前瞻 - 突破增速-Year Ahead 2026-Escape velocity Chief Investment Office Investment Research",
+  "source_files": {
+    "md": "documents/研报/瑞银：2026 年前瞻 - 突破增速-Year Ahead 2026-Escape velocity Chief Investment Office Investment Research/瑞银：2026 年前瞻 - 突破增速-Year Ahead 2026-Escape velocity Chief Investment Office Investment Research.md",
+    "content_list": "documents/研报/瑞银：2026 年前瞻 - 突破增速-Year Ahead 2026-Escape velocity Chief Investment Office Investment Research/瑞银：2026 年前瞻 - 突破增速-Year Ahead 2026-Escape velocity Chief Investment Office Investment Research+内容列表.json",
+    "layout": "documents/研报/瑞银：2026 年前瞻 - 突破增速-Year Ahead 2026-Escape velocity Chief Investment Office Investment Research/瑞银：2026 年前瞻 - 突破增速-Year Ahead 2026-Escape velocity Chief Investment Office Investment Research+布局.json",
+    "model": "documents/研报/瑞银：2026 年前瞻 - 突破增速-Year Ahead 2026-Escape velocity Chief Investment Office Investment Research/ad5218d8-a58f-46eb-a9c5-432d6204ee59_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Year Ahead 2026",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "12 November 2025",
+  "publish_date_iso": "2025-11-12T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1762905600,
+  "ingest_time": 1771156175,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 68,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 480,
+      "header": 67,
+      "footer": 8,
+      "aside_text": 2,
+      "image": 60,
+      "page_number": 52,
+      "list": 10,
+      "equation": 3,
+      "table": 10,
+      "page_footnote": 2
+    },
+    "table_count": 10,
+    "image_count": 60,
+    "text_count": 480,
+    "list_count": 10
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "GS",
+    "MSCI",
+    "NDAQ"
+  ],
+  "primary_ticker": "MSCI",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "capacity",
+    "performance",
+    "better"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

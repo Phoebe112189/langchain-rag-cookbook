@@ -1,0 +1,225 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Timothy Moe",
+            "type": "Person"
+        },
+        {
+            "name": "MXAPJ",
+            "type": "Metric"
+        },
+        {
+            "name": "Asian Equities",
+            "type": "Sector"
+        },
+        {
+            "name": "North Asia",
+            "type": "Sector"
+        },
+        {
+            "name": "India",
+            "type": "Sector"
+        },
+        {
+            "name": "Japan",
+            "type": "Sector"
+        },
+        {
+            "name": "China",
+            "type": "Sector"
+        },
+        {
+            "name": "Korea",
+            "type": "Sector"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Real GDP Growth",
+            "type": "Macro"
+        },
+        {
+            "name": "US Dollar",
+            "type": "Macro"
+        },
+        {
+            "name": "P/E Ratio",
+            "type": "Metric"
+        },
+        {
+            "name": "AI",
+            "type": "Macro"
+        },
+        {
+            "name": "US Reindustrialization",
+            "type": "Macro"
+        },
+        {
+            "name": "Power Up Asia",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "MXAPJ",
+            "type": "FORECAST_TARGET",
+            "properties": {
+                "year": "2026-E",
+                "value": "825",
+                "numeric_value": 825.0,
+                "unit": "index points",
+                "logic": "Goldman Sachs refreshed 12M MXAPJ target is 825 for end-2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MXAPJ",
+            "target": "EPS",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "19%",
+                "numeric_value": 0.19,
+                "unit": "percentage",
+                "logic": "12m total returns to MXAPJ target are driven mainly by 19% earnings growth in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MXAPJ",
+            "target": "Real GDP Growth",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "4.8%",
+                "numeric_value": 0.048,
+                "unit": "percentage",
+                "logic": "Real GDP growth for AEJ is forecasted at 4.8% for 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Japan",
+            "type": "ALLOCATION_VIEW",
+            "properties": {
+                "year": "2026-E",
+                "value": "Market-weight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Goldman Sachs lowers Japan to Market-weight on strong 2025 gain and full valuation.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "China",
+            "type": "ALLOCATION_VIEW",
+            "properties": {
+                "year": "2026-E",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Goldman Sachs maintains focus on North Asia, including Overweight on China and China A.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "India",
+            "type": "ALLOCATION_VIEW",
+            "properties": {
+                "year": "2026-E",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Goldman Sachs favors Indian markets, expecting India to regain form.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Korea",
+            "type": "ALLOCATION_VIEW",
+            "properties": {
+                "year": "2026-E",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Goldman Sachs maintains an Overweight allocation for the Korea market.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Dollar",
+            "target": "Asian Equities",
+            "type": "MACRO_IMPACT",
+            "properties": {
+                "year": "2026-E",
+                "value": "Supportive (Softer dollar)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "A softer dollar typically favors Asian equities in the context of solid growth.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MXAPJ",
+            "target": "P/E Ratio",
+            "type": "VALUATION_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "14.6x",
+                "numeric_value": 14.6,
+                "unit": "multiple",
+                "logic": "Valuations for MXAPJ are expected to contract slightly to 14.6x by end-2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI",
+            "target": "Asian Equities",
+            "type": "THEME_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "Forefront of growth",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Tech is at the forefront with AI and subthemes like Power Up Asia as core growth drivers.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Reindustrialization",
+            "target": "Asian Equities",
+            "type": "GEOPOLITIC_OPPORTUNITY",
+            "properties": {
+                "year": "2026-E",
+                "value": "Continued performance",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Asian stocks under the US Reindustrialization theme may continue to perform well in 2026.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

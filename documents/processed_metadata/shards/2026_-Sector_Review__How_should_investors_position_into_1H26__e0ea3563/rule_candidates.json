@@ -1,0 +1,121 @@
+{
+  "status": "ok",
+  "doc_id": "815683bed4ad",
+  "content_hash": "815683bed4ad32c4393334264b63b2a3679c7fd8abc5b243b6b42e01717f9ce9",
+  "source_folder": "documents/研报/行业回顾_投资者应如何布局 2026 年上半年-Sector Review_ How should investors position into 1H26_",
+  "source_files": {
+    "md": "documents/研报/行业回顾_投资者应如何布局 2026 年上半年-Sector Review_ How should investors position into 1H26_/行业回顾_投资者应如何布局 2026 年上半年-Sector Review_ How should investors position into 1H26_.md",
+    "content_list": "documents/研报/行业回顾_投资者应如何布局 2026 年上半年-Sector Review_ How should investors position into 1H26_/行业回顾_投资者应如何布局 2026 年上半年-Sector Review_ How should investors position into 1H26_+内容列表.json",
+    "layout": "documents/研报/行业回顾_投资者应如何布局 2026 年上半年-Sector Review_ How should investors position into 1H26_/行业回顾_投资者应如何布局 2026 年上半年-Sector Review_ How should investors position into 1H26_+布局.json",
+    "model": "documents/研报/行业回顾_投资者应如何布局 2026 年上半年-Sector Review_ How should investors position into 1H26_/a7405378-96aa-4747-acfc-c99bf3d09c2f_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "Sector Review: Europe Corporate Credit Strategy",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "04 November 2025",
+  "publish_date_iso": "2025-11-04T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1762214400,
+  "ingest_time": 1771156260,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 79,
+      "header": 82,
+      "footer": 2,
+      "table": 4,
+      "page_number": 8,
+      "list": 1
+    },
+    "table_count": 4,
+    "image_count": 0,
+    "text_count": 79,
+    "list_count": 1
+  },
+  "tickers": [
+    "AAPL",
+    "AMP",
+    "AMZN",
+    "META",
+    "MSFT",
+    "ORCL",
+    "SPGI",
+    "UPS"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

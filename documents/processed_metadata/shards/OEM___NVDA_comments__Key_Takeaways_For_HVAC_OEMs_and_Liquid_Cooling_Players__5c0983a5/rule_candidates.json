@@ -1,0 +1,211 @@
+{
+  "status": "ok",
+  "doc_id": "700a27c7d510",
+  "content_hash": "700a27c7d5102249f695f9ea90588be293cd0ee03a37bb4d00ba182734087faf",
+  "source_folder": "documents/研报/英伟达相关评论：暖通空调 OEM 与液冷厂商的核心启示_ NVDA comments_ Key Takeaways For HVAC OEMs and Liquid Cooling Players",
+  "source_files": {
+    "md": "documents/研报/英伟达相关评论：暖通空调 OEM 与液冷厂商的核心启示_ NVDA comments_ Key Takeaways For HVAC OEMs and Liquid Cooling Players/英伟达相关评论：暖通空调 OEM 与液冷厂商的核心启示_ NVDA comments_ Key Takeaways For HVAC OEMs and Liquid Cooling Players.md",
+    "content_list": "documents/研报/英伟达相关评论：暖通空调 OEM 与液冷厂商的核心启示_ NVDA comments_ Key Takeaways For HVAC OEMs and Liquid Cooling Players/英伟达相关评论：暖通空调 OEM 与液冷厂商的核心启示_ NVDA comments_ Key Takeaways For HVAC OEMs and Liquid Cooling Players+内容列表.json",
+    "layout": "documents/研报/英伟达相关评论：暖通空调 OEM 与液冷厂商的核心启示_ NVDA comments_ Key Takeaways For HVAC OEMs and Liquid Cooling Players/英伟达相关评论：暖通空调 OEM 与液冷厂商的核心启示_ NVDA comments_ Key Takeaways For HVAC OEMs and Liquid Cooling Players+布局.json",
+    "model": "documents/研报/英伟达相关评论：暖通空调 OEM 与液冷厂商的核心启示_ NVDA comments_ Key Takeaways For HVAC OEMs and Liquid Cooling Players/cd2279a3-1748-411a-b280-4b5f8069b47e_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Americas Multi-Industry: NVDA comments: Key Takeaways For HVAC OEMs and Liquid Cooling Players",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "7 January 2026",
+  "publish_date_iso": "2026-01-07T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1767744000,
+  "ingest_time": 1771156259,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 103,
+      "header": 25,
+      "footer": 8,
+      "image": 7,
+      "page_number": 7,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 7,
+    "text_count": 103,
+    "list_count": 0
+  },
+  "tickers": [
+    "ALLE",
+    "APH",
+    "CARR",
+    "DOV",
+    "FDS",
+    "GEV",
+    "GM",
+    "GS",
+    "IR",
+    "ITW",
+    "JBL",
+    "JCI",
+    "KEYS",
+    "LII",
+    "MSFT",
+    "NVDA",
+    "PH",
+    "REG",
+    "ROK",
+    "ROP",
+    "SWK",
+    "TEL",
+    "TSLA",
+    "TT"
+  ],
+  "primary_ticker": "NVDA",
+  "causal_signals": [
+    "cost",
+    "capacity",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "CARR",
+      "JCI",
+      "NVDA"
+    ],
+    "candidate_count": 5,
+    "relation_type_counts": {
+      "MANUFACTURES": 1,
+      "FORECAST_METRIC": 2,
+      "USES_TECHNOLOGY": 2
+    },
+    "mapped_enum_counts": {
+      "MANUFACTURES": 1,
+      "FORECAST_METRIC": 2,
+      "USES_TECHNOLOGY": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 5,
+        "accepted_candidate_count": 5,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "JCI",
+        "relation_type_candidate": "MANUFACTURES",
+        "mapped_enum_type": "MANUFACTURES",
+        "evidence": "Implications. The bottom line is we see this as a positive for the overall Liquid Cooling companies (NVT, VRT) and believe the sell off for the applied HVAC OEMs was unwarranted. A few key points: First, traditional chillers are still needed to cool the broade",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_mfg_directional_pair",
+        "observation_time": 1767744000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CARR",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Valuation. We are Buy rated on CARR. Our 12-month price target of $68 is based on 16.0x our Q5-Q8 EBITDA.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1767744000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "JCI",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Valuation. We are Buy rated on JCI. Our 12-month price target of $137 is based on 18.5x our Q5-Q8 EBITDA.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1767744000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "JCI",
+        "target_eid_candidate": "CARR",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "What happened. This week at CES 2026, NVIDIA (covered by James Schneider) CEO Jensen Huang discussed major power/efficiency advancements in the new Vera Rubin chip platform. As part of his discussion, he made a comment that water chillers were not going to be ",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1767744000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "JCI",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Implications. The bottom line is we see this as a positive for the overall Liquid Cooling companies (NVT, VRT) and believe the sell off for the applied HVAC OEMs was unwarranted. A few key points: First, traditional chillers are still needed to cool the broade",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1767744000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

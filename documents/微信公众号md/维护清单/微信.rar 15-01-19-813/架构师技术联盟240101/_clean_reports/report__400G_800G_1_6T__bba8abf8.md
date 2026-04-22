@@ -1,0 +1,255 @@
+# 删除报告：400G_800G_1_6T高速光模块从入门到精通.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/400G_800G_1_6T高速光模块从入门到精通.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__400G_800G_1_6T__bba8abf8.md
+
+## 统计
+- 原始行数: 256
+- 正则后行数: 6
+- 最终行数: 6
+- 正则删除行数(估算): 118
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 118
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBOD5UiccxL0TgmNjGfIhZCItYcaJGjYCkUicpnuPEDUtdgT5iaUaOT3EhwrVVHVEYic9ubx9OuOCIuNQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SnC5tiavqbaUKv7FBV7I5UxOORO41gg80VicNSia1MzWkKjtQoJ3rseqIrQCYkxVH6LOuChzjqMICZaQ/640?wx_fmt=png&from=appmsg)
+- ### ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **下载链接：**
+- ****艾瑞咨询：2024年中国企业级SaaS行业研究报告****
+- **艾瑞咨询：2024年中国SDN与SD-WAN行业研究报告**
+- **中国电信天翼视联：视联网云化技术白皮书（2024）**
+- **数据智能白皮书（2024年）**
+- **光通信深度：以太网在AI算力中的Why、How和What**
+- **2024面向 AI 智算数据中心网络架构与连接技术的发展路线展望白皮书**
+- 光通信深度：以太网在AI算力中的Why、How和What
+- **工业交换机专题：连接工业设备，赋能新型工业（2024）**
+- **NVMe over RoCEv2 网络优化技术要求和测试规范**
+- **云计算研究报告**
+- **2024年中国边缘云市场报告**
+- 《IPv6+创新与标准技术合集》
+- 1、IPv6+创新与标准 2、IPv6创新赋能：可预期智算网络
+- 《VMware Tanzu容器技术合集》
+- 基于IPv6网络的移动目标防御与访问控制融合防护方法
+- 空间数据智能：概念、技术与挑战
+- 泛在计算安全综述
+- 国产服务器操作系统发展报告（2023年）
+- 面向物联网的数据基础设施白皮书
+- 数据中心2030：探索未来数据中心引领智能时代
+- 全球及中国云计算行业分析报告
+- 全球及中国分布式存储行业分析报告
+- 全球及中国光模块行业分析报告
+- 全球及中国大数据行业分析报告
+- 全球及中国云安全行业分析报告
+- 2023年中国SaaS厂商生态发展白皮书
+- 《光模块系列报告合集》
+- 1、光模块系列报告：降本降耗趋势显著，聚焦技术创新 2、光模块系列报告（二）：AI算力时代，光模块新技术演进路径 3、光模块系列报告（三）：光芯片—速率升级和份额提升驱动产业加速成长
+- 《云计算技术基础知识合集》
+- 专题3：边缘智能：边缘计算时代的人工智能专题2：MapReduce的概念、原理与应用
+- 专题1：云计算的概念、技术与应用
+- 《物联网RFID技术专题合集》
+- 1、专题：RFID的识别与估算机制 2、专题：物联网的定位机制以及基于位置的服务 3、专题：从识别到感知，基于RFID的可标记无源感知技术研究
+- 《华为云海外监管遵从性指南合集》
+- 本文不再赘述背景，直接给出一些干货材料供大家参考！
+- AI等业务的快速发展驱动高速率数据传输需求日益增长，400G、800G甚至1.6T光模块快速迭代演进。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5exWXdWRxoOxUiaQFXYVQTLM2HTvo9ZwtTAycMHoK1YMXw6sejpazrLg/640?wx_fmt=jpeg&from=appmsg&wxfrom=13)
+- **封装方式的变化**  
+- 随着光电子器件的发展和集成度的不断提高，光电器件的性能和传输带宽逐渐增加，光模块的封装方式也在持续演进，更高速率传输和更小的尺寸是发展的方向指引。针对不同的速率和场景，可以选择不同的封装形式。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q542SDqjuezEPa1T4pbicd5G1OA7JFicRDLrZyxbMaPluUTw1wqW9UYO8A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 不同封装模式的尺寸对比如下  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5FU5KmLpmg3THSlYsrDzDq6vOBJ7bg15WVfTYpzDT5n3DQ0a7aJeKTw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q52kRfbd68UBo6mRnmj8f7KXvu3dGKnlfm6iaWOQSHXwAtX7jwnKWE5SQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **如何提升光模块的速率**
+- 提升光模块的速率有三种思路：
+- *   更高阶的调制技术，如NRZ→PAM4→xQAM
+- *   提升光器件速率（更高的波特率），如从25G→50G→100G→200G
+- *   增加并行通道数量（更多lane）：方法一，增加光纤对数，如4对多模光纤的SR4，传输100G（每通道25G）；方法二，采用波分复用，如1对单模光纤的LR4，传输100G（每波长25G），再如40G BiDi，传输40G（单纤双向，每波长20G）
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5kYPpP0mk8jiadZJU6YQLtZlMDOn0BS3IIprkPPFpVU7SzWIMqfbJe4Q/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 关于并行通道数量（更多lane）：普通的SFP（Small Form-factor Pluggable，小型可插拔式光模块）、SFP+、SFP28等走的是单通道速率提升的路子； QSFP（Quad Small Form Factor Pluggable，Quad代表4通道）、OSFP（Octal Small Formfactor Pluggable，Octal代表8通道）、QSFP-DD（Quad Small Form Factor Pluggable-Double Density，4通道基础上Double Density也是8通道）等走的是多通道的技术路线。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5KXBP1AfKAcDWMr94HJX0fg8DToqrHK5TFJEKZt5ZlgGhMajhXAmUCw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **关于光模块的传输距离的区分**  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5icGUmG4GAmTS78yibRycdPgH03sAC0R4ROUsL9qx0HQV7f4tA3TIWGxg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **以太网联盟定义的最新的光模块接口和命名**  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q57xIRT5Sx6xRHZySGtpPRaIxfCN6BbVjWModlpt8VJxsxevhkTPKNNA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 在数据中心场景中，重点关注一下MMF多模光模块的这一列，国内数据中心由于机房模块面积的限制，一般机房模块内部用多模光模块就可以满足要求了。  
+- ****部分典型光模块实现比较****
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5AsrxAD10QUXRU0fic2FpFx6GEsnn1twV1uPf6Exso03XMG7pK6s4hQA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ****部分典型光模块实现原理框图****  
+- *   **100G光模块原理框图**
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMJiap3swu5YUBhqpcRqwwqwT5o1SjMBIY8ZKzJ2uXCm0kcjKib2HufjDSDs5VpPtJibNKvVTfmF5r2aw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- *   **400G光模块原理框图**
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5z1jvmFhPCibdUVCmWyQbWflFpdicw0qGA9ALDhs3fbp00d8pJDBHRSaQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5oBNJT4qTiclRyveibV2n2hiaVg4KxP0ichzOqx0jA1G8cWopoV2Krog5HQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5mV01pICfxXaGViaO2O166wtBnng2Pibwl0HDOmn2kabnfHaRhN6qKicHw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- *   **800G光模块原理框图**
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5lQ8PImSCoicicQNMIRfrRtRiajnAvkgdaiao82dTwcicjKTt8Rds93GSQkQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5EUpEXBNTQjxlyWZHqTXw3fMkF0n1iaC6QfdeMoFe9LnAAhZHxSDCatg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ****光模块速率提升与更高速光模块实现路线****
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5MQAaFtRia8Yo0Y3dV2lsp6ibltSkeI7YibnVOkEdksUc9YcoA1wPJ5DFA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5vWjoMSl0ScuZ37jMG55vLI1Lk7uibIUaVlMibvOwvtG2cxdc4LDldMMQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ****写在最后****
+- 随着对更快、更高效数据传输需求的不断增长，400G/800G/1.6T光模块的时代已全面到来。国产光模块厂商也迎来快速发展的良机，LightCounting最新发布的2023年全球光模块厂商TOP10，分别为中际旭创、Coherent、华为（海思）、思科、光迅、海信、新易盛、华工正源、索尔思、Marvell，国内共7家厂商上榜。
+- 来源：西贝吹风
+- **相关阅读：**
+- **[**模型即服务：MaaS框架与应用研究报告（2024年）**](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247519391&idx=1&sn=1175453d07ff66c8ef6fec5bdf880228&chksm=faa27495cdd5fd83a9e4af2eb50d1edd7531afcdabd3bb2d3d97c71a96e4d820bc08a701ed83&token=642691505&lang=zh_CN&scene=21#wechat_redirect)**
+- **[英伟达最新GPU和互联路线图（2024）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247519042&idx=1&sn=a6d8a92b4a3c981b0009231549151faa&chksm=faa27348cdd5fa5ef596524288f594de30adc565d7209696e01c35cc2e0f27eb47d143244012&token=597158320&lang=zh_CN&scene=21#wechat_redirect)**
+- *   [InfiniBand，撼动不了以太网？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515681&idx=1&sn=48589a00763aa234e22f07424b513ff8&chksm=faa2462bcdd5cf3dbe7a117c2a5d73c5c3cec9d3e0f801c51d32ee28078edde141ff7ac8624a&scene=21#wechat_redirect)  
+- *   [英伟达Quantum-2 Infiniband平台技术A&Q](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510133&idx=1&sn=6fc630ae5c11d680f3c224a5db7d0571&chksm=faa2507fcdd5d969ca578b27a414a93da4ddde464efb7741514d109c655bb6ad9e4a6336899e&scene=21#wechat_redirect)  
+- *   [一颗Jericho3-AI芯片，用来替代InfiniBand？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508114&idx=1&sn=0119183534ceb14642a309a3bb854816&chksm=faa25898cdd5d18ed9bf725bc86bec470f94bf8cbd3f1c53eaa0e298d7bf883e1c799fe43ffc&scene=21#wechat_redirect)  
+- *   [RoCE技术在HPC中的应用分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247502818&idx=1&sn=098ea9fb709d23160862866739101a5a&chksm=faa233e8cdd5bafe29f8657943d4cb0ef2d1a58ed5096bae8a5d65f7c4dd4ee0f690b4f5f277&scene=21#wechat_redirect)
+- *   [GPU集群：NVLink、InfiniBand、ROCE、DDC技术分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746941&idx=1&sn=f155bcaae02c4c9c0c97d1ab58598a60&chksm=83e8f65cb49f7f4ac27bea816c8344120a267a8cce49e166cd74b64da42982eb2645be38f99c&scene=21#wechat_redirect)  
+- *   [InfiniBand高性能网络设计概述](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746639&idx=1&sn=d12e2887add2d520f89bbc44221fe231&chksm=83e8e96eb49f60784eaa307da8d45c3a71940d9051ab152ba165beffcb5004080d5610dcde79&scene=21#wechat_redirect)  
+- *   [一文了解InfiniBand和RoCE网络技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746445&idx=1&sn=f323ccd4c68aef2243f930207ad87411&chksm=83e8e82cb49f613a7bcd235ac3f155d6d40853fe0df8a2e1fe37f014cc4a95fb755679557cb1&scene=21#wechat_redirect)  
+- *   [关于InfiniBand和RDMA网络配置实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736160&idx=1&sn=855d05ac0d0040534284052cf2de9bcc&chksm=83e8c041b49f49577a00ebea361c03560a169a7d88c9586f2dcc0c597a165f0287ba23d3291a&scene=21#wechat_redirect)
+- *   [工业交换机研究框架（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746932&idx=1&sn=829784d2851997f0e2415c24655a7701&chksm=83e8f655b49f7f434d84a7c97c4362debe1fc3d69e113c5ae3e6957d0665232fae6ad441c8d9&scene=21#wechat_redirect)  
+- *   [中国交换机行业短报告（行业概况、分类、架构、市场规模、竞争格局 、产业链等）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745882&idx=1&sn=56b06fc4ec1f8ebe5c9d496a4b3623ac&chksm=83e8ea7bb49f636dceabc3d070b0df3821ed1750431ae395bf10fa78bfabe0ffdf1462a4504c&scene=21#wechat_redirect)  
+- *   [聊聊AI需要什么样的交换机？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745256&idx=1&sn=c9f4806e48bf2ad80846d7b47de02af2&chksm=83e8efc9b49f66dfe801be2e75bec13c3298e5c2590a0138669b437fc6530a3c95ade35ea92c&scene=21#wechat_redirect)  
+- *   [2023年以太网交换芯片行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745243&idx=1&sn=75c3034d8d525420d9ebc06e603e72ac&chksm=83e8effab49f66ec3399e884b20b5c5bff8e493ad2759e2251710736f345124faff29891f05e&scene=21#wechat_redirect)  
+- *   [交换机行业分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744465&idx=1&sn=94a51ca7693309f6d315d3588b44585d&chksm=83e8e0f0b49f69e6c3063164632419d2c73d0b519cbe1a44112a28e36de3316183e624aa9de8&scene=21#wechat_redirect)  
+- *   [干货：聊聊交换机和AI有什么关系？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741408&idx=1&sn=aebec1e2d114bef363a60e8e65a542ce&chksm=83e8dcc1b49f55d7bb5f281e41cf4833ae989fb0a3906eb2dc9136f5ddbd9aaeba734de75845&scene=21#wechat_redirect)  
+- *   [交换机产业及厂商分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741331&idx=1&sn=bf97fbb59b78d0c7678d95478ebe8d23&chksm=83e8dc32b49f5524f966794ffe2a119cd2b8582409f7d67448d37030ca917e207b228d2d4f32&scene=21#wechat_redirect)  
+- *   [核心交换机链路聚合、冗余、堆叠、热备份](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736866&idx=1&sn=cb63505f20e59ec815cce82624a816ea&chksm=83e8ce83b49f479556309d6d858fbd02861d9066b3335c0101c0bffa17edf71226ad94d854e6&scene=21#wechat_redirect)
+- *   [InfiniBand高性能网络设计概述](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746639&idx=1&sn=d12e2887add2d520f89bbc44221fe231&chksm=83e8e96eb49f60784eaa307da8d45c3a71940d9051ab152ba165beffcb5004080d5610dcde79&scene=21#wechat_redirect)  
+- *   [面向E级计算的4款高性能处理器概述](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740548&idx=1&sn=6cfcceeff52b167cebd66fa52e8bbe66&chksm=83e8d125b49f5833adc3309c0002a0293f31256045e289203020a78aaa389042333b79c3e039&scene=21#wechat_redirect)  
+- *   [基于鲲鹏处理器的高性能计算实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739375&idx=1&sn=afccb02deaeb007623e5a5ead7cf4b7f&chksm=83e8d4ceb49f5dd88d512c53aa0a487a039613c8f6e2525bab87423ec64b4456e9ec95ec593e&scene=21#wechat_redirect)  
+- *   [高性能计算关键组件核心知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739369&idx=1&sn=a3f83234fc0fcd4e09d711a22c5c67b6&chksm=83e8d4c8b49f5dde138fe7608a95f4c8d10bc0d72534a6bc99d3c83f60561c0bd46d9a3d7a39&scene=21#wechat_redirect)  
+- *   [一文全解高性能制造仿真技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738975&idx=1&sn=ab3fe53331bbd94cbd6c1fb78ef759be&chksm=83e8d77eb49f5e68618ec0145735877fe9e9a9f29932cd080c2b97f7a0c0ac3af10c29c58475&scene=21#wechat_redirect)  
+- *   [高性能计算：RoCE技术分析及应用](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736522&idx=1&sn=27986044f31655a68b05d390fc74b720&chksm=83e8c1ebb49f48fd4e550e3f86b8e497d33964edc830ba47d05e3b6262a97bbb2170edbfdec8&scene=21#wechat_redirect)  
+- *   [高性能计算：谈谈被忽视的国之重器](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735930&idx=1&sn=22157992ad27ee0d3065f318e5623f95&chksm=83e8c35bb49f4a4d16dc3ad99a3b92e8ddeb5437c9e2c43d1cd2717b9f3839b7c4229d5c52b1&scene=21#wechat_redirect)  
+- *   [高性能计算：RoCE v2 vs. InfiniBand网络该怎么选？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735777&idx=1&sn=8e9b3cc436b2a684fdeb3bfde72aed37&chksm=83e8c2c0b49f4bd65e00543b10c0481b4b7aca432c25609c90ab470d6713800dc625c427ed36&scene=21#wechat_redirect)  
+- *   [高性能网络全面向RDMA进军](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650734046&idx=1&sn=0d247e5b0d01b4ba72d5c76ad7eca354&chksm=83e93bbfb49eb2a95f869dd5c2414095cce0e530a851610ea014ce983c45a8157577cad6fb76&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**399**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBOD5UiccxL0TgmNjGfIhZCItYcaJGjYCkUicpnuPEDUtdgT5iaUaOT3EhwrVVHVEYic9ubx9OuOCIuNQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SnC5tiavqbaUKv7FBV7I5UxOORO41gg80VicNSia1MzWkKjtQoJ3rseqIrQCYkxVH6LOuChzjqMICZaQ/640?wx_fmt=png&from=appmsg)
+- ### ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **下载链接：**
+- ****艾瑞咨询：2024年中国企业级SaaS行业研究报告****
+- **艾瑞咨询：2024年中国SDN与SD-WAN行业研究报告**
+- **中国电信天翼视联：视联网云化技术白皮书（2024）**
+- **数据智能白皮书（2024年）**
+- **光通信深度：以太网在AI算力中的Why、How和What**
+- **2024面向 AI 智算数据中心网络架构与连接技术的发展路线展望白皮书**
+- 光通信深度：以太网在AI算力中的Why、How和What
+- **工业交换机专题：连接工业设备，赋能新型工业（2024）**
+- **NVMe over RoCEv2 网络优化技术要求和测试规范**
+- **云计算研究报告**
+- **2024年中国边缘云市场报告**
+- 《IPv6+创新与标准技术合集》
+- 1、IPv6+创新与标准 2、IPv6创新赋能：可预期智算网络
+- 《VMware Tanzu容器技术合集》
+- 基于IPv6网络的移动目标防御与访问控制融合防护方法
+- 空间数据智能：概念、技术与挑战
+- 泛在计算安全综述
+- 国产服务器操作系统发展报告（2023年）
+- 面向物联网的数据基础设施白皮书
+- 数据中心2030：探索未来数据中心引领智能时代
+- 全球及中国云计算行业分析报告
+- 全球及中国分布式存储行业分析报告
+- 全球及中国光模块行业分析报告
+- 全球及中国大数据行业分析报告
+- 全球及中国云安全行业分析报告
+- 2023年中国SaaS厂商生态发展白皮书
+- 《光模块系列报告合集》
+- 1、光模块系列报告：降本降耗趋势显著，聚焦技术创新 2、光模块系列报告（二）：AI算力时代，光模块新技术演进路径 3、光模块系列报告（三）：光芯片—速率升级和份额提升驱动产业加速成长
+- 《云计算技术基础知识合集》
+- 专题3：边缘智能：边缘计算时代的人工智能专题2：MapReduce的概念、原理与应用
+- 专题1：云计算的概念、技术与应用
+- 《物联网RFID技术专题合集》
+- 1、专题：RFID的识别与估算机制 2、专题：物联网的定位机制以及基于位置的服务 3、专题：从识别到感知，基于RFID的可标记无源感知技术研究
+- 《华为云海外监管遵从性指南合集》
+- 本文不再赘述背景，直接给出一些干货材料供大家参考！
+- AI等业务的快速发展驱动高速率数据传输需求日益增长，400G、800G甚至1.6T光模块快速迭代演进。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5exWXdWRxoOxUiaQFXYVQTLM2HTvo9ZwtTAycMHoK1YMXw6sejpazrLg/640?wx_fmt=jpeg&from=appmsg&wxfrom=13)
+- **封装方式的变化**  
+- 随着光电子器件的发展和集成度的不断提高，光电器件的性能和传输带宽逐渐增加，光模块的封装方式也在持续演进，更高速率传输和更小的尺寸是发展的方向指引。针对不同的速率和场景，可以选择不同的封装形式。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q542SDqjuezEPa1T4pbicd5G1OA7JFicRDLrZyxbMaPluUTw1wqW9UYO8A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 不同封装模式的尺寸对比如下  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5FU5KmLpmg3THSlYsrDzDq6vOBJ7bg15WVfTYpzDT5n3DQ0a7aJeKTw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q52kRfbd68UBo6mRnmj8f7KXvu3dGKnlfm6iaWOQSHXwAtX7jwnKWE5SQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **如何提升光模块的速率**
+- 提升光模块的速率有三种思路：
+- *   更高阶的调制技术，如NRZ→PAM4→xQAM
+- *   提升光器件速率（更高的波特率），如从25G→50G→100G→200G
+- *   增加并行通道数量（更多lane）：方法一，增加光纤对数，如4对多模光纤的SR4，传输100G（每通道25G）；方法二，采用波分复用，如1对单模光纤的LR4，传输100G（每波长25G），再如40G BiDi，传输40G（单纤双向，每波长20G）
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5kYPpP0mk8jiadZJU6YQLtZlMDOn0BS3IIprkPPFpVU7SzWIMqfbJe4Q/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 关于并行通道数量（更多lane）：普通的SFP（Small Form-factor Pluggable，小型可插拔式光模块）、SFP+、SFP28等走的是单通道速率提升的路子； QSFP（Quad Small Form Factor Pluggable，Quad代表4通道）、OSFP（Octal Small Formfactor Pluggable，Octal代表8通道）、QSFP-DD（Quad Small Form Factor Pluggable-Double Density，4通道基础上Double Density也是8通道）等走的是多通道的技术路线。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5KXBP1AfKAcDWMr94HJX0fg8DToqrHK5TFJEKZt5ZlgGhMajhXAmUCw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **关于光模块的传输距离的区分**  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5icGUmG4GAmTS78yibRycdPgH03sAC0R4ROUsL9qx0HQV7f4tA3TIWGxg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **以太网联盟定义的最新的光模块接口和命名**  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q57xIRT5Sx6xRHZySGtpPRaIxfCN6BbVjWModlpt8VJxsxevhkTPKNNA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 在数据中心场景中，重点关注一下MMF多模光模块的这一列，国内数据中心由于机房模块面积的限制，一般机房模块内部用多模光模块就可以满足要求了。  
+- ****部分典型光模块实现比较****
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5AsrxAD10QUXRU0fic2FpFx6GEsnn1twV1uPf6Exso03XMG7pK6s4hQA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ****部分典型光模块实现原理框图****  
+- *   **100G光模块原理框图**
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMJiap3swu5YUBhqpcRqwwqwT5o1SjMBIY8ZKzJ2uXCm0kcjKib2HufjDSDs5VpPtJibNKvVTfmF5r2aw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- *   **400G光模块原理框图**
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5z1jvmFhPCibdUVCmWyQbWflFpdicw0qGA9ALDhs3fbp00d8pJDBHRSaQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5oBNJT4qTiclRyveibV2n2hiaVg4KxP0ichzOqx0jA1G8cWopoV2Krog5HQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5mV01pICfxXaGViaO2O166wtBnng2Pibwl0HDOmn2kabnfHaRhN6qKicHw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- *   **800G光模块原理框图**
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5lQ8PImSCoicicQNMIRfrRtRiajnAvkgdaiao82dTwcicjKTt8Rds93GSQkQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5EUpEXBNTQjxlyWZHqTXw3fMkF0n1iaC6QfdeMoFe9LnAAhZHxSDCatg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ****光模块速率提升与更高速光模块实现路线****
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5MQAaFtRia8Yo0Y3dV2lsp6ibltSkeI7YibnVOkEdksUc9YcoA1wPJ5DFA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/SN00GhdHicMKaKc006hW8vSB82OPib32Q5vWjoMSl0ScuZ37jMG55vLI1Lk7uibIUaVlMibvOwvtG2cxdc4LDldMMQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ****写在最后****
+- 随着对更快、更高效数据传输需求的不断增长，400G/800G/1.6T光模块的时代已全面到来。国产光模块厂商也迎来快速发展的良机，LightCounting最新发布的2023年全球光模块厂商TOP10，分别为中际旭创、Coherent、华为（海思）、思科、光迅、海信、新易盛、华工正源、索尔思、Marvell，国内共7家厂商上榜。
+- 来源：西贝吹风
+- **相关阅读：**
+- **[**模型即服务：MaaS框架与应用研究报告（2024年）**](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247519391&idx=1&sn=1175453d07ff66c8ef6fec5bdf880228&chksm=faa27495cdd5fd83a9e4af2eb50d1edd7531afcdabd3bb2d3d97c71a96e4d820bc08a701ed83&token=642691505&lang=zh_CN&scene=21#wechat_redirect)**
+- **[英伟达最新GPU和互联路线图（2024）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247519042&idx=1&sn=a6d8a92b4a3c981b0009231549151faa&chksm=faa27348cdd5fa5ef596524288f594de30adc565d7209696e01c35cc2e0f27eb47d143244012&token=597158320&lang=zh_CN&scene=21#wechat_redirect)**
+- *   [InfiniBand，撼动不了以太网？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515681&idx=1&sn=48589a00763aa234e22f07424b513ff8&chksm=faa2462bcdd5cf3dbe7a117c2a5d73c5c3cec9d3e0f801c51d32ee28078edde141ff7ac8624a&scene=21#wechat_redirect)  
+- *   [英伟达Quantum-2 Infiniband平台技术A&Q](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510133&idx=1&sn=6fc630ae5c11d680f3c224a5db7d0571&chksm=faa2507fcdd5d969ca578b27a414a93da4ddde464efb7741514d109c655bb6ad9e4a6336899e&scene=21#wechat_redirect)  
+- *   [一颗Jericho3-AI芯片，用来替代InfiniBand？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508114&idx=1&sn=0119183534ceb14642a309a3bb854816&chksm=faa25898cdd5d18ed9bf725bc86bec470f94bf8cbd3f1c53eaa0e298d7bf883e1c799fe43ffc&scene=21#wechat_redirect)  
+- *   [RoCE技术在HPC中的应用分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247502818&idx=1&sn=098ea9fb709d23160862866739101a5a&chksm=faa233e8cdd5bafe29f8657943d4cb0ef2d1a58ed5096bae8a5d65f7c4dd4ee0f690b4f5f277&scene=21#wechat_redirect)
+- *   [GPU集群：NVLink、InfiniBand、ROCE、DDC技术分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746941&idx=1&sn=f155bcaae02c4c9c0c97d1ab58598a60&chksm=83e8f65cb49f7f4ac27bea816c8344120a267a8cce49e166cd74b64da42982eb2645be38f99c&scene=21#wechat_redirect)  
+- *   [InfiniBand高性能网络设计概述](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746639&idx=1&sn=d12e2887add2d520f89bbc44221fe231&chksm=83e8e96eb49f60784eaa307da8d45c3a71940d9051ab152ba165beffcb5004080d5610dcde79&scene=21#wechat_redirect)  
+- *   [一文了解InfiniBand和RoCE网络技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746445&idx=1&sn=f323ccd4c68aef2243f930207ad87411&chksm=83e8e82cb49f613a7bcd235ac3f155d6d40853fe0df8a2e1fe37f014cc4a95fb755679557cb1&scene=21#wechat_redirect)  
+- *   [关于InfiniBand和RDMA网络配置实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736160&idx=1&sn=855d05ac0d0040534284052cf2de9bcc&chksm=83e8c041b49f49577a00ebea361c03560a169a7d88c9586f2dcc0c597a165f0287ba23d3291a&scene=21#wechat_redirect)
+- *   [工业交换机研究框架（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746932&idx=1&sn=829784d2851997f0e2415c24655a7701&chksm=83e8f655b49f7f434d84a7c97c4362debe1fc3d69e113c5ae3e6957d0665232fae6ad441c8d9&scene=21#wechat_redirect)  
+- *   [中国交换机行业短报告（行业概况、分类、架构、市场规模、竞争格局 、产业链等）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745882&idx=1&sn=56b06fc4ec1f8ebe5c9d496a4b3623ac&chksm=83e8ea7bb49f636dceabc3d070b0df3821ed1750431ae395bf10fa78bfabe0ffdf1462a4504c&scene=21#wechat_redirect)  
+- *   [聊聊AI需要什么样的交换机？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745256&idx=1&sn=c9f4806e48bf2ad80846d7b47de02af2&chksm=83e8efc9b49f66dfe801be2e75bec13c3298e5c2590a0138669b437fc6530a3c95ade35ea92c&scene=21#wechat_redirect)  
+- *   [2023年以太网交换芯片行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745243&idx=1&sn=75c3034d8d525420d9ebc06e603e72ac&chksm=83e8effab49f66ec3399e884b20b5c5bff8e493ad2759e2251710736f345124faff29891f05e&scene=21#wechat_redirect)  
+- *   [交换机行业分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744465&idx=1&sn=94a51ca7693309f6d315d3588b44585d&chksm=83e8e0f0b49f69e6c3063164632419d2c73d0b519cbe1a44112a28e36de3316183e624aa9de8&scene=21#wechat_redirect)  
+- *   [干货：聊聊交换机和AI有什么关系？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741408&idx=1&sn=aebec1e2d114bef363a60e8e65a542ce&chksm=83e8dcc1b49f55d7bb5f281e41cf4833ae989fb0a3906eb2dc9136f5ddbd9aaeba734de75845&scene=21#wechat_redirect)  
+- *   [交换机产业及厂商分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741331&idx=1&sn=bf97fbb59b78d0c7678d95478ebe8d23&chksm=83e8dc32b49f5524f966794ffe2a119cd2b8582409f7d67448d37030ca917e207b228d2d4f32&scene=21#wechat_redirect)  
+- *   [核心交换机链路聚合、冗余、堆叠、热备份](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736866&idx=1&sn=cb63505f20e59ec815cce82624a816ea&chksm=83e8ce83b49f479556309d6d858fbd02861d9066b3335c0101c0bffa17edf71226ad94d854e6&scene=21#wechat_redirect)
+- *   [InfiniBand高性能网络设计概述](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746639&idx=1&sn=d12e2887add2d520f89bbc44221fe231&chksm=83e8e96eb49f60784eaa307da8d45c3a71940d9051ab152ba165beffcb5004080d5610dcde79&scene=21#wechat_redirect)  
+- *   [面向E级计算的4款高性能处理器概述](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740548&idx=1&sn=6cfcceeff52b167cebd66fa52e8bbe66&chksm=83e8d125b49f5833adc3309c0002a0293f31256045e289203020a78aaa389042333b79c3e039&scene=21#wechat_redirect)  
+- *   [基于鲲鹏处理器的高性能计算实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739375&idx=1&sn=afccb02deaeb007623e5a5ead7cf4b7f&chksm=83e8d4ceb49f5dd88d512c53aa0a487a039613c8f6e2525bab87423ec64b4456e9ec95ec593e&scene=21#wechat_redirect)  
+- *   [高性能计算关键组件核心知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739369&idx=1&sn=a3f83234fc0fcd4e09d711a22c5c67b6&chksm=83e8d4c8b49f5dde138fe7608a95f4c8d10bc0d72534a6bc99d3c83f60561c0bd46d9a3d7a39&scene=21#wechat_redirect)  
+- *   [一文全解高性能制造仿真技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738975&idx=1&sn=ab3fe53331bbd94cbd6c1fb78ef759be&chksm=83e8d77eb49f5e68618ec0145735877fe9e9a9f29932cd080c2b97f7a0c0ac3af10c29c58475&scene=21#wechat_redirect)  
+- *   [高性能计算：RoCE技术分析及应用](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736522&idx=1&sn=27986044f31655a68b05d390fc74b720&chksm=83e8c1ebb49f48fd4e550e3f86b8e497d33964edc830ba47d05e3b6262a97bbb2170edbfdec8&scene=21#wechat_redirect)  
+- *   [高性能计算：谈谈被忽视的国之重器](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735930&idx=1&sn=22157992ad27ee0d3065f318e5623f95&chksm=83e8c35bb49f4a4d16dc3ad99a3b92e8ddeb5437c9e2c43d1cd2717b9f3839b7c4229d5c52b1&scene=21#wechat_redirect)  
+- *   [高性能计算：RoCE v2 vs. InfiniBand网络该怎么选？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735777&idx=1&sn=8e9b3cc436b2a684fdeb3bfde72aed37&chksm=83e8c2c0b49f4bd65e00543b10c0481b4b7aca432c25609c90ab470d6713800dc625c427ed36&scene=21#wechat_redirect)  
+- *   [高性能网络全面向RDMA进军](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650734046&idx=1&sn=0d247e5b0d01b4ba72d5c76ad7eca354&chksm=83e93bbfb49eb2a95f869dd5c2414095cce0e530a851610ea014ce983c45a8157577cad6fb76&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**399**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

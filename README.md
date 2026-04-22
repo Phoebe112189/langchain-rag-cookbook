@@ -36,3 +36,7 @@ There are separate notebooks for each technique.
 2. [Agentic RAG](./rag/agentic_rag.py)
 
    Agentic RAG is an advanced RAG pipeline that implements intelligent document grading and question rewriting for improved retrieval accuracy. Unlike naive RAG, it uses a graph-based approach with conditional routing to handle irrelevant documents and optimize queries.
+
+## Provider Configuration
+
+Unified provider switches are supported for Embedding / Rerank / LLM. See [PROVIDER_CONFIG.md](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/PROVIDER_CONFIG.md).

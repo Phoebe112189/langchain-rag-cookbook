@@ -1,0 +1,76 @@
+version: 1
+pipeline_version: "v2"
+
+contracts:
+  chunk_record:
+    required_fields:
+      - doc_id
+      - chunk_id
+      - chunk_type
+      - section_path
+      - content_hash
+      - pipeline_version
+    optional_fields:
+      - parent_doc_id
+      - parent_chunk_id
+      - parent_content_hash
+      - start
+      - end
+      - source
+      - source_path
+      - publish_date_iso
+      - observation_time
+      - knowledge_depth
+      - ticker
+      - chunk_index
+      - embedding_model
+      - embedding_dim
+      - embedding_profile
+    chunk_type_values: ["parent", "child", "summary", "leaf"]
+
+  embedding_record:
+    required_fields:
+      - content_hash
+      - embedding_mode
+      - embedding_model
+      - embedding_dim
+      - embedding_profile
+      - pipeline_version
+    embedding_mode_values: ["passage", "query"]
+    embedding_profile_values: ["full", "compact"]
+
+feature_flags:
+  CHUNKING_PIPELINE_V2: false
+  EMBEDDING_PIPELINE_V2: false
+  PARENT_CHILD_RETRIEVAL_V2: false
+  ENABLE_MRL_COARSE_FILTER: false
+
+chunking:
+  header_aware: true
+  semantic_chunking: true
+  min_chunk_size: 300
+  max_chunk_size: 1500
+  overlap: 100
+  dynamic_sizing: true
+  parent_child_index: true
+  summary_layer:
+    enabled: true
+    min_section_length: 500
+    model: "deepseek-chat"
+
+embedding:
+  provider: "nvidia"
+  model: "nvidia/nv-embedqa-e5-v5"
+  query_prefix: "query: "
+  passage_prefix: "passage: "
+  batch_size: 32
+  max_retries: 3
+  retry_backoff_base_seconds: 1.0
+  cache:
+    enabled: true
+    max_entries: 10000
+    key_template: "{content_hash}:{model}:{dim}:{profile}:{mode}:{collection}"
+  mrl:
+    enabled: true
+    compact_dim: 256
+    full_dim: 1024

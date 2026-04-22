@@ -1,0 +1,143 @@
+# 删除报告：2025_中国AI现状与发展剖析.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/2025_中国AI现状与发展剖析.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__2025__AI__c4e300df.md
+
+## 统计
+- 原始行数: 143
+- 正则后行数: 10
+- 最终行数: 10
+- 正则删除行数(估算): 62
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 62
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCJ8Eicc426HTxOsIAqkGlkCHHTU3KFRvPbvrgHazCoEzvf6eFVL3nq3licXVhXDd0RBG3q8DZxTgqw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicDL3STEibf1daZSOXgB0ibMt4U3ODHLvdsMgL1CjE5wJqz8fddaQybTsg/640?wx_fmt=jpeg&from=appmsg&wxfrom=13&tp=wxpic)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaiccXtibEFb3g7V9dXG15HKswFutshJv7QLQu5stDGRBjDUARjwGdAoknA/640?wx_fmt=jpeg&from=appmsg&wxfrom=13&tp=wxpic)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicuwmxALSI4hX2pgMyshlqnoF6ynvGE3Y6QaIjgzLFz8DiaT8dvmI5STA/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicwgplzjookTzBCJ5xL9PI3Xiaibnu46scCbQILhUjNV97KjO7CdWHyp9A/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicyW6nuzHe7PeiaGOAeicuhynTqFbkACy5YjfLMsXb9vwYnVBiaHcJ334xg/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicXIB1TXpn0vUbJJiayHhVcHIFTqPwG2MLmdWVtUic4AnZZROXvTkvWE3w/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaiccv6WWVcnY51swBqGRkXjoo8ZzzicfSdic1xwkBn9s7IfiaVaKIUOicob4Q/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicnHXs5WTvZq8dWLtwicicibNqKE3iazccmCEwwR29oZ75T7QhVuamWUKBmg/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicwUaKH25XPkp42hshV48pMpttdl52kE8Lb83fWdiccibtiaGQfwJEPOomg/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicPKhEO3MB4gRzyj9ePtgOX2dC03glS18Rxs9HomZ4C3kEyYibcT5q4Ew/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicGQmAJ8LNDc1MzUOLgomib0CAy2HMbsDOibBH6hBlHYueickPnC6qgxeRA/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicWOTtTlRE5J5pVPXpibOtvt4aqKIMlnCozttQchcbic3phswjVQXmaWhw/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicd0PjGCAiaSjvymbrrcFUuyD0EmMoFc8SjNa95sKYPnK3jPglvia69AxA/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicwLVXsNyibqx6nPl9fibmbm55HtYPOpjQiceUQrdng4DJXIfiaQDfIYliafg/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- 下载链接：
+- 清华大学：AIGC理论与实践（2025）
+- 湖南大学：我们该如何看待DeepSeek？
+- 《145+份DeepSeek技术报告合集》
+- 清华大学：AIGC理论与实践（2025）
+- 北京大学：DeepSeek与AIGC应用（研讨版）
+- 北京大学：DeepSeek提示词工程和落地场景（研讨版）
+- DeepSeek行业级应用白皮书
+- 少年商学院：DeepSeek中小学生使用手册（2025）
+- AI现状：中国（2025年）
+- 《DeepSeek入门宝典（技术全集）》
+- 1、DeepSeek入门宝典：技术解析篇
+- 2、DeepSeek入门宝典：开发实战篇
+- 3、DeepSeek入门宝典：行业应用篇
+- 4、DeepSeek入门宝典：个人应用篇
+- **《清华大学：DeepSeek五部曲合集》**
+- 1、清华大学第一弹：DeepSeek从入门到精通 
+- 2、清华大学第二弹：DeepSeek赋能职场 
+- 3、清华大学第三弹：普通人如何抓住DeepSeek红利 
+- 4、清华大学第四弹：DeepSeek + Deep Research应用
+- 5、清华大学第五弹：DeepSeek +DeepResearch 让科研像聊天一样简单
+- **Deepseek引爆通信产业新机遇**
+- 2025年DeepSeek模型本地部署简介
+- DeepSeek研究框架（2025）
+- **清华大学：DeepSeek如何赋能职场应用**
+- **天津大学：深度解读DeepSeek：原理与效应**
+- **厦门大学：大模型概念、技术与应用实践**
+- **清华大学：DeepSeek从入门到精通（2025）**
+- 《DeepSeek技术报告合集》
+- 《**********800+份重磅ChatGPT专业报告**********》
+- **《42篇半导体行业深度报告&图谱（合集）**
+- ......
+- **SSD闪存技术基础知识全解（知识星球版）**
+- **服务器基础知识全解（知识星球版）**
+- **存储系统基础知识全解（知识星球版）**
+- 2025新技术前瞻专题系列合集
+- 本号资料全部上传至知识星球，更多内容请登录**智能计算芯知识（知识星球）**星球下载全部资料。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **温馨提示：**  
+- 请搜索“**AI\_Architect**”或“**扫码**”关注公众号实时掌握深度技术分享，点击“**阅读原文**”获取更多**原创****技术**干货。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoTYm7P8oMJibV13PXIITpfib4Pz9BkkOSFiad0yI4jI6Ldiano3vAEMkLd2qLkQhdBw9tP7T0eG7icXq7A/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=wxpic)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCJ8Eicc426HTxOsIAqkGlkCHHTU3KFRvPbvrgHazCoEzvf6eFVL3nq3licXVhXDd0RBG3q8DZxTgqw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicDL3STEibf1daZSOXgB0ibMt4U3ODHLvdsMgL1CjE5wJqz8fddaQybTsg/640?wx_fmt=jpeg&from=appmsg&wxfrom=13&tp=wxpic)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaiccXtibEFb3g7V9dXG15HKswFutshJv7QLQu5stDGRBjDUARjwGdAoknA/640?wx_fmt=jpeg&from=appmsg&wxfrom=13&tp=wxpic)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicuwmxALSI4hX2pgMyshlqnoF6ynvGE3Y6QaIjgzLFz8DiaT8dvmI5STA/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicwgplzjookTzBCJ5xL9PI3Xiaibnu46scCbQILhUjNV97KjO7CdWHyp9A/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicyW6nuzHe7PeiaGOAeicuhynTqFbkACy5YjfLMsXb9vwYnVBiaHcJ334xg/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicXIB1TXpn0vUbJJiayHhVcHIFTqPwG2MLmdWVtUic4AnZZROXvTkvWE3w/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaiccv6WWVcnY51swBqGRkXjoo8ZzzicfSdic1xwkBn9s7IfiaVaKIUOicob4Q/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicnHXs5WTvZq8dWLtwicicibNqKE3iazccmCEwwR29oZ75T7QhVuamWUKBmg/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicwUaKH25XPkp42hshV48pMpttdl52kE8Lb83fWdiccibtiaGQfwJEPOomg/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicPKhEO3MB4gRzyj9ePtgOX2dC03glS18Rxs9HomZ4C3kEyYibcT5q4Ew/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicGQmAJ8LNDc1MzUOLgomib0CAy2HMbsDOibBH6hBlHYueickPnC6qgxeRA/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicWOTtTlRE5J5pVPXpibOtvt4aqKIMlnCozttQchcbic3phswjVQXmaWhw/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicd0PjGCAiaSjvymbrrcFUuyD0EmMoFc8SjNa95sKYPnK3jPglvia69AxA/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicwLVXsNyibqx6nPl9fibmbm55HtYPOpjQiceUQrdng4DJXIfiaQDfIYliafg/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- 下载链接：
+- 清华大学：AIGC理论与实践（2025）
+- 湖南大学：我们该如何看待DeepSeek？
+- 《145+份DeepSeek技术报告合集》
+- 清华大学：AIGC理论与实践（2025）
+- 北京大学：DeepSeek与AIGC应用（研讨版）
+- 北京大学：DeepSeek提示词工程和落地场景（研讨版）
+- DeepSeek行业级应用白皮书
+- 少年商学院：DeepSeek中小学生使用手册（2025）
+- AI现状：中国（2025年）
+- 《DeepSeek入门宝典（技术全集）》
+- 1、DeepSeek入门宝典：技术解析篇
+- 2、DeepSeek入门宝典：开发实战篇
+- 3、DeepSeek入门宝典：行业应用篇
+- 4、DeepSeek入门宝典：个人应用篇
+- **《清华大学：DeepSeek五部曲合集》**
+- 1、清华大学第一弹：DeepSeek从入门到精通 
+- 2、清华大学第二弹：DeepSeek赋能职场 
+- 3、清华大学第三弹：普通人如何抓住DeepSeek红利 
+- 4、清华大学第四弹：DeepSeek + Deep Research应用
+- 5、清华大学第五弹：DeepSeek +DeepResearch 让科研像聊天一样简单
+- **Deepseek引爆通信产业新机遇**
+- 2025年DeepSeek模型本地部署简介
+- DeepSeek研究框架（2025）
+- **清华大学：DeepSeek如何赋能职场应用**
+- **天津大学：深度解读DeepSeek：原理与效应**
+- **厦门大学：大模型概念、技术与应用实践**
+- **清华大学：DeepSeek从入门到精通（2025）**
+- 《DeepSeek技术报告合集》
+- 《**********800+份重磅ChatGPT专业报告**********》
+- **《42篇半导体行业深度报告&图谱（合集）**
+- ......
+- **SSD闪存技术基础知识全解（知识星球版）**
+- **服务器基础知识全解（知识星球版）**
+- **存储系统基础知识全解（知识星球版）**
+- 2025新技术前瞻专题系列合集
+- 本号资料全部上传至知识星球，更多内容请登录**智能计算芯知识（知识星球）**星球下载全部资料。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **温馨提示：**  
+- 请搜索“**AI\_Architect**”或“**扫码**”关注公众号实时掌握深度技术分享，点击“**阅读原文**”获取更多**原创****技术**干货。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoTYm7P8oMJibV13PXIITpfib4Pz9BkkOSFiad0yI4jI6Ldiano3vAEMkLd2qLkQhdBw9tP7T0eG7icXq7A/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=wxpic)
+- [阅读原文](javascript:;)

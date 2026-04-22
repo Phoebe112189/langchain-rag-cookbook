@@ -1,0 +1,103 @@
+# 删除报告：美国国会听证会_AI创新与监管_中美竞争与美国政策路径（全文）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/美国国会听证会_AI创新与监管_中美竞争与美国政策路径（全文）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AI__0430afdf.md
+
+## 统计
+- 原始行数: 1013
+- 正则后行数: 994
+- 最终行数: 994
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyY5N6CsR5DARKpVTgw9rHjuZSLWyeFfMDFx66deZn4hjHzF83YDS1Jqw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyY1XMTic0QwQUVX77QVjDAulaxPo8sfRZDtDFXcWBPGiaedUy63JogItWg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYFaT3gldWq93lmvVWwzThcicNFRYzWjfYeYR2ZXrggN74MPQLf7LWnHg/640?wx_fmt=png&from=appmsg)
+- *   日期：2025年5月8日（星期四） 
+- *   主办机构：美国参议院商务、科学与运输委员会 (Senate Committee on Commerce, Science, and Transportation) 
+- *   委员会成员： 
+- *   Ted Cruz（德克萨斯州共和党，委员会主席） 
+- *   Maria Cantwell（华盛顿州民主党，排名靠前成员） 
+- *   Tim Sheey（蒙大拿州共和党） 
+- *   Bernie Moreno（俄亥俄州共和党） 
+- *   Amy Klobuchar（明尼苏达州民主党） 
+- *   Ben Ray Luján（新墨西哥州民主党） 
+- *   Cynthia Lummis（怀俄明州共和党） 
+- *   Jacky Rosen（内华达州民主党） 
+- *   Dan Sullivan（阿拉斯加州共和党） 
+- *   Ed Markey（马萨诸塞州民主党） 
+- *   Gary Peters（密歇根州民主党） 
+- *   证人： 
+- *   Sam Altman（OpenAI联合创始人兼首席执行官） 
+- *   Brad Smith（微软副主席兼总裁） 
+- *   Lisa Su（AMD主席兼首席执行官） 
+- 主题： 
+- *   AI监管框架（联邦 vs. 州级、轻触式监管、标准制定） 
+- *   技术创新与基础设施（数据中心、能源、供应链本地化） 
+- *   社会影响（算法偏见、深伪造、反犹主义、儿童保护） 
+- *   国家安全与全球竞争（出口控制、DeepSeek等对抗性AI） 
+- *   人才培养与劳动力发展 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYdSibdZ5EWNCibOanqZgLicvDYmuXTtNWDJfianNQ4LicQIT9Q4lxF6S4xyQ/640?wx_fmt=png&from=appmsg)
+- 我认为有五件事最重要： 
+- 持续加速：这是一场竞赛，我们必须跑得更快。美国因大胆决策和创新经济领先，但必须确保计算资源充足。Altman提到的阿比林项目是私营部门快速扩展计算基础设施的绝佳例子。 
+- 开放生态系统：开放生态是美国领导力的基石，降低进入壁垒、增强安全、创造竞争性市场。 
+- 强大的国内供应链：半导体行业备受关注，我们需要更多美国制造。《芯片与科学法案》取得进展，但还有更多工作要做。 
+- 投资人才：美国应成为学习和工作AI的最佳地点，通过公私合作培养人才。 
+- 我们正处于全球AI竞争的关键时刻。领先AI基础设施的国家将设定全球经济议程并塑造人类未来。我们的最大竞争对手中国已投入大量资源强化其地位。我想聚焦四个政策要素： 
+- 战略投资稳定性：AI基础设施资本密集，需要稳定的政策框架、安全的供应链和促进创新的监管环境。 
+- 能源基础设施发展：需确保充足且负担得起的能源供应，改革许可和监管流程以加速数据中心建设。 
+- 全球市场准入：通过出口控制和贸易协定平衡国家安全与美国AI技术的全球扩散。 
+- 来源：https://www.commerce.senate.gov/2025/5/winning-the-ai-race-strengthening-u-s-capabilities-in-computing-and-innovation\_2
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyY5N6CsR5DARKpVTgw9rHjuZSLWyeFfMDFx66deZn4hjHzF83YDS1Jqw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyY1XMTic0QwQUVX77QVjDAulaxPo8sfRZDtDFXcWBPGiaedUy63JogItWg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYFaT3gldWq93lmvVWwzThcicNFRYzWjfYeYR2ZXrggN74MPQLf7LWnHg/640?wx_fmt=png&from=appmsg)
+- *   日期：2025年5月8日（星期四） 
+- *   主办机构：美国参议院商务、科学与运输委员会 (Senate Committee on Commerce, Science, and Transportation) 
+- *   委员会成员： 
+- *   Ted Cruz（德克萨斯州共和党，委员会主席） 
+- *   Maria Cantwell（华盛顿州民主党，排名靠前成员） 
+- *   Tim Sheey（蒙大拿州共和党） 
+- *   Bernie Moreno（俄亥俄州共和党） 
+- *   Amy Klobuchar（明尼苏达州民主党） 
+- *   Ben Ray Luján（新墨西哥州民主党） 
+- *   Cynthia Lummis（怀俄明州共和党） 
+- *   Jacky Rosen（内华达州民主党） 
+- *   Dan Sullivan（阿拉斯加州共和党） 
+- *   Ed Markey（马萨诸塞州民主党） 
+- *   Gary Peters（密歇根州民主党） 
+- *   证人： 
+- *   Sam Altman（OpenAI联合创始人兼首席执行官） 
+- *   Brad Smith（微软副主席兼总裁） 
+- *   Lisa Su（AMD主席兼首席执行官） 
+- 主题： 
+- *   AI监管框架（联邦 vs. 州级、轻触式监管、标准制定） 
+- *   技术创新与基础设施（数据中心、能源、供应链本地化） 
+- *   社会影响（算法偏见、深伪造、反犹主义、儿童保护） 
+- *   国家安全与全球竞争（出口控制、DeepSeek等对抗性AI） 
+- *   人才培养与劳动力发展 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYdSibdZ5EWNCibOanqZgLicvDYmuXTtNWDJfianNQ4LicQIT9Q4lxF6S4xyQ/640?wx_fmt=png&from=appmsg)
+- 我认为有五件事最重要： 
+- 持续加速：这是一场竞赛，我们必须跑得更快。美国因大胆决策和创新经济领先，但必须确保计算资源充足。Altman提到的阿比林项目是私营部门快速扩展计算基础设施的绝佳例子。 
+- 开放生态系统：开放生态是美国领导力的基石，降低进入壁垒、增强安全、创造竞争性市场。 
+- 强大的国内供应链：半导体行业备受关注，我们需要更多美国制造。《芯片与科学法案》取得进展，但还有更多工作要做。 
+- 投资人才：美国应成为学习和工作AI的最佳地点，通过公私合作培养人才。 
+- 我们正处于全球AI竞争的关键时刻。领先AI基础设施的国家将设定全球经济议程并塑造人类未来。我们的最大竞争对手中国已投入大量资源强化其地位。我想聚焦四个政策要素： 
+- 战略投资稳定性：AI基础设施资本密集，需要稳定的政策框架、安全的供应链和促进创新的监管环境。 
+- 能源基础设施发展：需确保充足且负担得起的能源供应，改革许可和监管流程以加速数据中心建设。 
+- 全球市场准入：通过出口控制和贸易协定平衡国家安全与美国AI技术的全球扩散。 
+- 来源：https://www.commerce.senate.gov/2025/5/winning-the-ai-race-strengthening-u-s-capabilities-in-computing-and-innovation\_2
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg)
+- [阅读原文](javascript:;)

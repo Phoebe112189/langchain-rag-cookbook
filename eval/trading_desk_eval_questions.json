@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "question": "TMTB早盘综述中，2026年3月27日美股期货跌了多少？亚洲隔夜表现中哪些市场走强？",
+    "question_en": "In the TMTB Morning Wrap, how much did US futures drop on March 27, 2026, and which Asian markets outperformed overnight?",
+    "semantic_intent": "event",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "Futures down 55 basis points. Trump's Iran deadline pushed from 3/27 to 4/6; reports indicate 10K additional troops to Middle East. Oil up 2%, 10-year yields up 5 basis points. Bitcoin down 3%. Asia overnight: TPX +0.19%, NKY -0.43%, Hang Seng +0.38%, HSCEI +0.76%, SHCOMP +0.63%, Shenzhen +1.29%, Taiwan TAIEX -0.68%, Korea KOSPI -0.4%. S&P 500 futures: -0.38%, Nasdaq: -0.59%, Russell: -0.57%.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_event_prompt", "A-2_macro_scope"]
+  },
+  {
+    "id": 2,
+    "question": "TMTB Wrap 里盘前涨幅最大的5只股票是什么？跌幅最大的呢？",
+    "question_en": "What are the top 5 pre-market winners and losers in the TMTB Wrap?",
+    "semantic_intent": "doc_parse",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "TMT Pre-market Movers/Shakers: Winners: U +13.3%, NTES +1.9%, TER +1.4%, AMC +1.2%, LITE +1.0%. Losers: CRWD -6.5%, PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_fallback_hard_template"]
+  },
+  {
+    "id": 3,
+    "question": "Unity (U) 在TMTB早盘综述中的业绩表现如何？Vector增长和EBITDA利润率分别是多少？",
+    "question_en": "What were Unity's key performance metrics in the TMTB Morning Wrap? What were Vector growth and EBITDA margin?",
+    "semantic_intent": "single_stock",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "Unity (U): Vector growth +41% q/q; divesting ironSource and Supersonic; revenue $506.5M +16.4% YoY; EBITDA $123.25M +57.9% YoY at 26.2% margin. Stock up +13.3% pre-market.",
+    "ticker": "U",
+    "tests_phase_a": ["A-1_single_stock_prompt", "A-2_scope_boost"]
+  },
+  {
+    "id": 4,
+    "question": "TMT交易台3月25日对半导体板块的情绪如何？MU的相对表现有什么异常？",
+    "question_en": "What was the TMT Trading Desk sentiment on semiconductors on March 25, and what was unusual about MU's relative performance?",
+    "semantic_intent": "single_stock",
+    "doc_type": "trading_desk",
+    "source_doc": "TMT 交易台 260325",
+    "context": "NDX +70 bps today; up ~1% on week. Market volumes: -17bn shares traded, -10% below YTD average. Dispersion elevated, especially in Semis + Hardware. Micron (MU) 5-day underperformance vs SOX: ~20 points (largest 5-day relative weakness since 2011). Memory weakness notable across SNDK, MU.",
+    "ticker": "MU",
+    "tests_phase_a": ["A-1_single_stock_prompt", "A-2_scope_boost"]
+  },
+  {
+    "id": 5,
+    "question": "TMT交易台提到了哪些'令人沮丧'的股票？GOOG近期走势如何？",
+    "question_en": "Which stocks did the TMT Trading Desk describe as 'frustrating', and how has GOOG been performing?",
+    "semantic_intent": "single_stock",
+    "doc_type": "trading_desk",
+    "source_doc": "TMT 交易台 260325",
+    "context": "DASH/SPOT described as 'really frustrating stocks'. GOOG 'continues to leak lower'. Strength in MRVL. Questions on HPE/HPO/DELL runs. Software pockets weak: MDB, INTU, NOW, WDAY.",
+    "ticker": "GOOG",
+    "tests_phase_a": ["A-1_single_stock_prompt", "A-2_scope_boost"]
+  },
+  {
+    "id": 6,
+    "question": "高盛对AI agent（如OpenClaw）在PC出货量中的影响怎么看？2026年PC市场预期是什么？",
+    "question_en": "What is Goldman Sachs' view on AI agents like OpenClaw for PC shipments, and what is the 2026 PC market outlook?",
+    "semantic_intent": "macro",
+    "doc_type": "trading_desk",
+    "source_doc": "TMT 交易台 260325",
+    "context": "GS note: AI agents like OpenClaw not strong enough to move needle on 2026 PC unit shipments (expecting double-digit % declines). View of emerging AI use cases supporting industry mix toward higher ASP, AI-capable devices.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_macro_prompt", "A-2_no_scope_penalty"]
+  },
+  {
+    "id": 7,
+    "question": "BofA Flow Show 3月27日当周，美股资金净流出了多少？黄金和短久期债券分别有什么异常流动？",
+    "question_en": "In the BofA Flow Show for the week of March 27, what were US equity net outflows, and what unusual flows occurred in gold and short-duration bonds?",
+    "semantic_intent": "macro",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show - The Lame Buck 260327",
+    "context": "Weekly Flows: Cash: $35.0bn outflow (first, largest in 10 weeks). Gold: $6.3bn outflow (largest since Oct'25). US Treasuries: $6.8bn inflow. Short-term bonds (<4 years): $13.3bn inflow (3rd largest ever). Long-term bonds (>6 years): $4.7bn outflow (largest since Mar'20). HY bonds: $3.3bn outflow. US equities: $23.6bn outflow (largest in 13 weeks). Materials: $10.5bn outflow (largest ever).",
+    "ticker": null,
+    "tests_phase_a": ["A-1_macro_prompt", "A-2_no_scope_penalty"]
+  },
+  {
+    "id": 8,
+    "question": "BofA Bull & Bear指标从多少降至多少？这个信号变化意味着什么？历史上类似信号后3个月平均回报如何？",
+    "question_en": "How did the BofA Bull & Bear indicator change, what does this signal shift mean, and what are historical 3-month average returns after similar signals?",
+    "semantic_intent": "macro",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show - The Lame Buck 260327",
+    "context": "BofA Bull & Bear Indicator: Down sharply from 8.4 to 7.4 (lowest since July 2025). Contrarian 'sell signal' ends (since Dec 17: SPX -5%, peak-to-trough -7%). Historical precedent: Average 3-month returns post-signal ~1%. 336 stocks (67% of index) down >10%; 143 stocks (28% of index) down >20% since late October.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_macro_prompt"]
+  },
+  {
+    "id": 9,
+    "question": "2026年1月初的BofA Flow Show中，Bull & Bear指标处于什么水平？与3月底相比变化了多少？这对市场定位意味着什么？",
+    "question_en": "What was the BofA Bull & Bear indicator level in early January 2026, how did it change vs late March, and what does this imply for positioning?",
+    "semantic_intent": "compare",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show - Long Boom short Bubble 260108 + The Lame Buck 260327",
+    "context": "January 8, 2026 Flow Show: BofA Bull & Bear Indicator stays at 9.0 (very bullish). Global equity breadth: 98% of country indices above 200-day moving average. BofA Global Fund Manager Survey cash: Record low 3.3%. March 27, 2026 Flow Show: BofA Bull & Bear Indicator dropped sharply from 8.4 to 7.4 (lowest since July 2025). Contrarian sell signal ended. SPX -5% since December 17.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_compare_prompt", "A-2_no_scope_penalty"]
+  },
+  {
+    "id": 10,
+    "question": "BofA私人客户（$4.2万亿AUM）的资产配置在3月底有什么变化？股票占比降至多少？",
+    "question_en": "How did BofA Private Client allocation ($4.2tn AUM) shift by late March? What was the equity allocation?",
+    "semantic_intent": "macro",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show - The Lame Buck 260327",
+    "context": "BofA Private Clients ($4.2tn AUM): 63.4% stocks (lowest since May'25), 18.4% bonds (highest since Jun'25), 10.9% cash (highest since May'25). January comparison: $4.3tn AUM, 64.2% stocks, 17.6% bonds, 11% cash.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_macro_prompt"]
+  },
+  {
+    "id": 11,
+    "question": "TMTB早盘综述中关于Anthropic有哪些重要新闻？包括估值、IPO计划和法律事件。",
+    "question_en": "What major Anthropic news was covered in the TMTB Morning Wrap, including valuation, IPO plans, and legal events?",
+    "semantic_intent": "single_stock",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "Anthropic new model 'Claude Mythos' with 'step change' in capabilities; 3,000 unpublished assets exposed. Anthropic IPO consideration as soon as October; valued at $380B; could raise >$60B. Court order blocking Pentagon's national security threat designation of Anthropic.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_single_stock_prompt", "A-2_scope_boost"]
+  },
+  {
+    "id": 12,
+    "question": "OpenAI的ChatGPT广告业务在TMTB报告中表现如何？SoftBank对OpenAI的总投资额是多少？",
+    "question_en": "How did OpenAI's ChatGPT advertising business perform per TMTB, and what is SoftBank's total OpenAI investment?",
+    "semantic_intent": "single_stock",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "OpenAI: ChatGPT advertising pilot exceeded $100M annualized revenue in 6 weeks (showing to <20% of US free users); 600+ advertisers secured; self-serve ad platform planned for April. SoftBank: $40B bridge loan for OpenAI stake ($30B follow-on investment); total OpenAI investment now >$60B.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_single_stock_prompt", "A-2_scope_boost"]
+  },
+  {
+    "id": 13,
+    "question": "3月底和1月初的Flow Show对比，各大资产类别的YTD表现发生了什么逆转？原油和美股的排名变化最突出吗？",
+    "question_en": "Comparing Flow Show YTD performance between late March and early January, which asset classes saw the biggest rank reversals? Were oil and US equities the most dramatic?",
+    "semantic_intent": "compare",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show - Long Boom short Bubble 260108 + The Lame Buck 260327",
+    "context": "January 8 YTD: Bitcoin +4.1%, Gold +2.9%, US stocks +1.5%, Oil -1.7%. March 27 YTD: Oil +63.4%, Commodities +44.7%, Gold +1.0%, US stocks -5.4%, Bitcoin -21.6%. Biggest reversal: Oil from worst (-1.7%) to best (+63.4%); US stocks from positive (+1.5%) to deep negative (-5.4%); Bitcoin from best (+4.1%) to worst (-21.6%).",
+    "ticker": null,
+    "tests_phase_a": ["A-1_compare_prompt"]
+  },
+  {
+    "id": 14,
+    "question": "最近交易台和研报中，NVIDIA的竞争格局怎么看？护城河是否在缩小？ASIC和AMD份额分别是多少？",
+    "question_en": "Based on recent trading desk and research notes, how is NVIDIA's competitive landscape viewed? Are moats shrinking? What are ASIC and AMD market shares?",
+    "semantic_intent": "single_stock",
+    "doc_type": "research",
+    "source_doc": "NVDA research compilation",
+    "context": "NVIDIA's revenue share is about 85%, with ASIC just above 10% and AMD just below 5%. Moats have eroded a little bit, mostly because of the scale of frontier model developers taking an architecturally agnostic approach to compute. But from checks, preference for NVIDIA persists. The two biggest users of ASICs and potential AMD users are each likely to grow their NVIDIA business by 80%+ in CY26. The product every customer is most focused on is Rubin, shipping H2.",
+    "ticker": "NVDA",
+    "tests_phase_a": ["A-1_single_stock_prompt", "A-2_scope_boost"]
+  },
+  {
+    "id": 15,
+    "question": "CRWD盘前为什么大跌？交易台和TMTB Wrap分别提供了什么信息？",
+    "question_en": "Why did CRWD drop heavily pre-market? What context did the trading desk and TMTB Wrap each provide?",
+    "semantic_intent": "compound",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 260327 + TMT 交易台 260325",
+    "context": "TMTB Morning Wrap: CRWD -6.5% pre-market (largest loser among TMT). TMT Trading Desk (March 25): RSA Security Software Conference upcoming with CRWD keynote. Software pockets weak: MDB, INTU, NOW, WDAY. Security sector broadly under pressure alongside PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+    "ticker": "CRWD",
+    "tests_phase_a": ["A-1_fallback_hard_template", "A-2_scope_boost"]
+  },
+  {
+    "id": 16,
+    "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+    "question_en": "What's been happening in the market lately? How's trading desk sentiment?",
+    "semantic_intent": "vague",
+    "doc_type": "mixed",
+    "source_doc": "multiple sources",
+    "context": "NDX +70 bps (March 25), then futures down 55 bps (March 27). Market volumes -10% below YTD average. Dispersion elevated in Semis + Hardware. BofA Bull & Bear dropped from 8.4 to 7.4. Cash outflows $35bn, US equities outflow $23.6bn. 67% of S&P 500 stocks down >10% since late October. Trump Iran deadline pushed. Oil up sharply. Security software sector under broad pressure.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_fallback_hard_template", "A-2_no_scope_penalty"]
+  },
+  {
+    "id": 17,
+    "question": "外资交易台对2026年GDP增速和消费者前景的共识是什么？哪些领域存在分歧？",
+    "question_en": "What is the foreign trading desk consensus on 2026 GDP growth and consumer outlook? Where is there disagreement?",
+    "semantic_intent": "macro",
+    "doc_type": "trading_desk",
+    "source_doc": "外资交易台：市场宏观 - 2026年的重大课题",
+    "context": "Trading desk Q&A format with contributors from macro, consumer, housing, policy, bonds teams. Collaborative intelligence covering: GDP growth trajectory, US consumer outlook, housing market, policy changes, federal deficit, bond market, valuations, AI earnings acceleration, investor positioning. Focus on volatility metrics. Mix of fundamental macro views and tactical insights.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_macro_prompt", "A-2_no_scope_penalty"]
+  },
+  {
+    "id": 18,
+    "question": "台积电的CoWoS产能扩张对AI GPU收入有什么指示意义？非台积电的产能来自谁？",
+    "question_en": "What is the signaling value of TSMC's CoWoS expansion for AI GPU revenue, and who provides non-TSMC capacity?",
+    "semantic_intent": "single_stock",
+    "doc_type": "research",
+    "source_doc": "TSMC research",
+    "context": "TSMC's CoWoS capacity expansion has emerged as a key leading indicator for global AI GPU and AI ASIC revenue, planning to expand another 80% y/y to around 120kwpm by end-2026. CoWoS expected to account for around 15% of TSMC's total revenue in 2026. Non-TSMC CoWoS capacity mainly from ASE/SPIL and Amkor; expected to double to 50kwpm in 2026 and reach around 80kwpm in 2027.",
+    "ticker": "TSMC",
+    "tests_phase_a": ["A-1_single_stock_prompt", "A-2_scope_boost"]
+  },
+  {
+    "id": 19,
+    "question": "对比1月和3月的Flow Show数据，BofA私人客户的资产配置发生了哪些变化？这反映了什么风险偏好转变？",
+    "question_en": "Comparing January and March Flow Show data, how did BofA Private Client allocations shift, and what risk appetite change does this reflect?",
+    "semantic_intent": "compare",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show 260108 + 260327",
+    "context": "January: $4.3tn AUM, 64.2% stocks, 17.6% bonds, 11% cash, Mag 7 at 17% of AUM, international 4%. Bull & Bear at 9.0. March: $4.2tn AUM (down $100bn), 63.4% stocks, 18.4% bonds, 10.9% cash. Bull & Bear dropped to 7.4. Global fund manager cash at record low 3.3% in January vs elevated outflows by March.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_compare_prompt"]
+  },
+  {
+    "id": 20,
+    "question": "GS Cyclicals/Defensives配对交易最近的连胜记录是什么？交易台对此的解读和市场成交量情况如何？",
+    "question_en": "What is the recent winning streak of the GS Cyclicals/Defensives pair trade, and how does the desk interpret this alongside market volumes?",
+    "semantic_intent": "event",
+    "doc_type": "trading_desk",
+    "source_doc": "TMT 交易台 260325",
+    "context": "GS Cyclicals/Defensives pair: 7-day winning streak (longest since early December). Market volumes: 17bn shares traded, -10% below YTD average. Dispersion elevated especially in Semis + Hardware. NDX +70 bps on the day, up ~1% on the week.",
+    "ticker": null,
+    "tests_phase_a": ["A-1_event_prompt", "A-2_no_scope_penalty"]
+  }
+]

@@ -1,0 +1,100 @@
+{
+    "company_focus": "Citigroup (Citi Research)",
+    "entities": [
+      {"name": "Palantir Technologies Inc (PLTR)", "type": "Company"},
+      {"name": "Citigroup", "type": "Company"},
+      {"name": "Enterprise AI+ Agentic expansion", "type": "Macro"},
+      {"name": "Defense Modernization", "type": "Macro"},
+      {"name": "Government Supercycle", "type": "Macro"},
+      {"name": "RDV (Remaining Deal Value)", "type": "Metric"},
+      {"name": "Target Price", "type": "Metric"},
+      {"name": "Revenue Growth", "type": "Metric"},
+      {"name": "EPS", "type": "Metric"}
+    ],
+    "relations": [
+      {
+        "source": "Citigroup",
+        "target": "Palantir Technologies Inc (PLTR)",
+        "type": "STOCK_RATING",
+        "properties": {
+          "year": "2026",
+          "value": "Upgrade to Buy / High Risk",
+          "numeric_value": null,
+          "unit": null,
+          "logic": "Poised for significant positive estimate revisions driven by enterprise AI acceleration and defense budget tailwinds.",
+          "weight": 1.0,
+          "is_forecast": false
+        }
+      },
+      {
+        "source": "Citigroup",
+        "target": "Target Price",
+        "type": "TARGET_PRICE_FORECAST",
+        "properties": {
+          "year": "2026",
+          "value": "US$ 235",
+          "numeric_value": 235.0,
+          "unit": "USD",
+          "logic": "Target price raised from $210, implying ~68x FY27 EV/Sales on base case estimates.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Palantir Technologies Inc (PLTR)",
+        "target": "Revenue Growth",
+        "type": "FINANCIAL_FORECAST",
+        "properties": {
+          "year": "FY26",
+          "value": "51% - 80%",
+          "numeric_value": 0.51,
+          "unit": "percentage",
+          "logic": "Base case of 51% YoY growth; upside case of 70-80% based on strong RDV disclosure and AI deployment efficiency.",
+          "weight": 1.0,
+          "is_forecast": true
+        }
+      },
+      {
+        "source": "Enterprise AI+ Agentic expansion",
+        "target": "Palantir Technologies Inc (PLTR)",
+        "type": "GROWTH_DRIVER",
+        "properties": {
+          "year": "2026",
+          "value": "Accelerating use cases",
+          "numeric_value": null,
+          "unit": null,
+          "logic": "AI budgets and use cases are accelerating in the enterprise, aligning with PLTR's strengths in data ontology.",
+          "weight": 0.9,
+          "is_forecast": false
+        }
+      },
+      {
+        "source": "Defense Modernization",
+        "target": "Government Supercycle",
+        "type": "MARKET_DYNAMIC",
+        "properties": {
+          "year": "2026",
+          "value": "Strong tailwinds",
+          "numeric_value": null,
+          "unit": null,
+          "logic": "Accelerating defense budgets and global modernization urgency create a government supercycle.",
+          "weight": 0.9,
+          "is_forecast": false
+        }
+      },
+      {
+        "source": "RDV (Remaining Deal Value)",
+        "target": "Revenue Growth",
+        "type": "LEADING_INDICATOR",
+        "properties": {
+          "year": "2026",
+          "value": ">250% Growth (Q3 proxy)",
+          "numeric_value": 2.5,
+          "unit": "multiplier",
+          "logic": "Adj. RDV growth is a proxy for expansion potential in corporate customers.",
+          "weight": 0.8,
+          "is_forecast": false
+        }
+      }
+    ]
+  }

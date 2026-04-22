@@ -1,0 +1,160 @@
+{
+  "status": "ok",
+  "doc_id": "68cce8fb6f32",
+  "content_hash": "68cce8fb6f325f6c5949c1d6c374b35281f3f8aafc67274da0b5785da953d8d7",
+  "source_folder": "documents/研报/全球冷却行业：引入 2027 年预期；因人工智能服务器销量增长上调全球服务器冷却总可寻址市场（TAM）-Global Cooling_ 2027E introduced; Global Server cooling TAM raised on highe",
+  "source_files": {
+    "md": "documents/研报/全球冷却行业：引入 2027 年预期；因人工智能服务器销量增长上调全球服务器冷却总可寻址市场（TAM）-Global Cooling_ 2027E introduced; Global Server cooling TAM raised on highe/全球冷却行业：引入 2027 年预期；因人工智能服务器销量增长上调全球服务器冷却总可寻址市场（TAM）-Global Cooling_ 2027E introduced; Global Server cooling TAM raised on highe.md",
+    "content_list": "documents/研报/全球冷却行业：引入 2027 年预期；因人工智能服务器销量增长上调全球服务器冷却总可寻址市场（TAM）-Global Cooling_ 2027E introduced; Global Server cooling TAM raised on highe/全球冷却行业：引入 2027 年预期；因人工智能服务器销量增长上调全球服务器冷却总可寻址市场（TAM）-Global Cooling_ 2027E introduced; Global Server cooling TAM raised on highe+内容列表.json",
+    "layout": "documents/研报/全球冷却行业：引入 2027 年预期；因人工智能服务器销量增长上调全球服务器冷却总可寻址市场（TAM）-Global Cooling_ 2027E introduced; Global Server cooling TAM raised on highe/全球冷却行业：引入 2027 年预期；因人工智能服务器销量增长上调全球服务器冷却总可寻址市场（TAM）-Global Cooling_ 2027E introduced; Global Server cooling TAM raised on highe+布局.json",
+    "model": "documents/研报/全球冷却行业：引入 2027 年预期；因人工智能服务器销量增长上调全球服务器冷却总可寻址市场（TAM）-Global Cooling_ 2027E introduced; Global Server cooling TAM raised on highe/682824cc-597e-4e36-a357-cdeb6e4d6fc9_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Global Cooling: 2027E introduced; Global Server cooling TAM raised on higher AI server volumes",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "30 October 2025",
+  "publish_date_iso": "2025-10-30T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1761782400,
+  "ingest_time": 1771155951,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 125,
+      "table": 9,
+      "image": 7,
+      "header": 28,
+      "footer": 9,
+      "page_number": 8
+    },
+    "table_count": 9,
+    "image_count": 7,
+    "text_count": 125,
+    "list_count": 0
+  },
+  "tickers": [
+    "DELL",
+    "GS",
+    "HPE",
+    "MMM",
+    "SMCI"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "RATING_ACTION": 3
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 3
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "SMCI",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 9: Liquid cooling key suppliers | Supermicro SMCI Michael Ng, CFA Sell 31,312 52.69 14% 24",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1761782400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "DELL",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 9: Liquid cooling key suppliers | Dell DELL Michael Ng, CFA Buy 109,645 163.60 24% 23",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1761782400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "HPE",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 9: Liquid cooling key suppliers | HP HPE Michael Ng, CFA Neutral 32,023 24 33% 12",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1761782400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "run_id": "20260405_214155",
+  "generated_at": "2026-04-06T01:00:05.581734",
+  "summary": {
+    "total_tests": 20,
+    "average_scores": {
+      "faithfulness": 0.5143984000175951,
+      "context_recall": 0.12380952380952379,
+      "context_precision": 0.0303030303,
+      "context_entities_recall": 0.0,
+      "answer_relevancy": 0.15071372301979297,
+      "entity_match": 0.95
+    },
+    "timeout_count": 0,
+    "timeout_rate": 0.0,
+    "top_3_failed_cases": [
+      {
+        "question": "高盛对AI agent（如OpenClaw）在PC出货量中的影响怎么看？2026年PC市场预期是什么？",
+        "avg_score": 0.16,
+        "scores": {
+          "faithfulness": 0.8,
+          "context_recall": 0.0,
+          "context_precision": 0.0,
+          "context_entities_recall": null,
+          "answer_relevancy": 0.0,
+          "entity_match": 0.0
+        }
+      },
+      {
+        "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+        "avg_score": 0.2,
+        "scores": {
+          "faithfulness": 0.0,
+          "context_recall": 0.0,
+          "context_precision": 0.0,
+          "context_entities_recall": null,
+          "answer_relevancy": 0.0,
+          "entity_match": 1.0
+        }
+      },
+      {
+        "question": "BofA Flow Show 3月27日当周，美股资金净流出了多少？黄金和短久期债券分别有什么异常流动？",
+        "avg_score": 0.25,
+        "scores": {
+          "faithfulness": 0.0,
+          "context_recall": 0.0,
+          "context_precision": null,
+          "context_entities_recall": null,
+          "answer_relevancy": 0.0,
+          "entity_match": 1.0
+        }
+      }
+    ],
+    "batch_timeout_rates": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0
+    }
+  },
+  "batch_summaries": [
+    {
+      "run_id": "20260405_214155",
+      "batch_id": 1,
+      "status": "completed",
+      "range_start": 0,
+      "range_end": 5,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.5823062558356675,
+        "context_recall": 0.0,
+        "context_precision": 0.0,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.1861685262650953,
+        "entity_match": 1.0
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [
+        {
+          "question": "TMTB早盘综述中，2026年3月27日美股期货跌了多少？亚洲隔夜表现中哪些市场走强？",
+          "avg_score": 0.26666666666666666,
+          "scores": {
+            "faithfulness": 0.3333333333333333,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "TMT交易台3月25日对半导体板块的情绪如何？MU的相对表现有什么异常？",
+          "avg_score": 0.3611111111111111,
+          "scores": {
+            "faithfulness": 0.4444444444444444,
+            "context_recall": 0.0,
+            "context_precision": null,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "TMT交易台提到了哪些'令人沮丧'的股票？GOOG近期走势如何？",
+          "avg_score": 0.40970301882907245,
+          "scores": {
+            "faithfulness": 0.5833333333333334,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.46518176081202883,
+            "entity_match": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "20260405_214155",
+      "batch_id": 2,
+      "status": "completed",
+      "range_start": 5,
+      "range_end": 10,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.16,
+        "context_recall": 0.0,
+        "context_precision": 0.0,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.0,
+        "entity_match": 0.8
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [
+        {
+          "question": "高盛对AI agent（如OpenClaw）在PC出货量中的影响怎么看？2026年PC市场预期是什么？",
+          "avg_score": 0.16,
+          "scores": {
+            "faithfulness": 0.8,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 0.0
+          }
+        },
+        {
+          "question": "BofA Flow Show 3月27日当周，美股资金净流出了多少？黄金和短久期债券分别有什么异常流动？",
+          "avg_score": 0.25,
+          "scores": {
+            "faithfulness": 0.0,
+            "context_recall": 0.0,
+            "context_precision": null,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "BofA Bull & Bear指标从多少降至多少？这个信号变化意味着什么？历史上类似信号后3个月平均回报如何？",
+          "avg_score": 0.25,
+          "scores": {
+            "faithfulness": 0.0,
+            "context_recall": 0.0,
+            "context_precision": null,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "20260405_214155",
+      "batch_id": 3,
+      "status": "completed",
+      "range_start": 10,
+      "range_end": 15,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.6902323991797676,
+        "context_recall": 0.2,
+        "context_precision": 0.0,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.15123504858214815,
+        "entity_match": 1.0
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [
+        {
+          "question": "OpenAI的ChatGPT广告业务在TMTB报告中表现如何？SoftBank对OpenAI的总投资额是多少？",
+          "avg_score": 0.2909090909090909,
+          "scores": {
+            "faithfulness": 0.45454545454545453,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "TMTB早盘综述中关于Anthropic有哪些重要新闻？包括估值、IPO计划和法律事件。",
+          "avg_score": 0.32,
+          "scores": {
+            "faithfulness": 0.6,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "CRWD盘前为什么大跌？交易台和TMTB Wrap分别提供了什么信息？",
+          "avg_score": 0.34285714285714286,
+          "scores": {
+            "faithfulness": 0.7142857142857143,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "20260405_214155",
+      "batch_id": 4,
+      "status": "completed",
+      "range_start": 15,
+      "range_end": 20,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.625054945054945,
+        "context_recall": 0.2952380952380952,
+        "context_precision": 0.083333333325,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.2654513172319284,
+        "entity_match": 1.0
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [
+        {
+          "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+          "avg_score": 0.2,
+          "scores": {
+            "faithfulness": 0.0,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "GS Cyclicals/Defensives配对交易最近的连胜记录是什么？交易台对此的解读和市场成交量情况如何？",
+          "avg_score": 0.3142857142857143,
+          "scores": {
+            "faithfulness": 0.5714285714285714,
+            "context_recall": 0.0,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        },
+        {
+          "question": "外资交易台对2026年GDP增速和消费者前景的共识是什么？哪些领域存在分歧？",
+          "avg_score": 0.5067054949572467,
+          "scores": {
+            "faithfulness": 0.7333333333333333,
+            "context_recall": 0.3333333333333333,
+            "context_precision": 0.0,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.466860808119567,
+            "entity_match": 1.0
+          }
+        }
+      ]
+    }
+  ]
+}

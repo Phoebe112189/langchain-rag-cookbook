@@ -1,0 +1,159 @@
+{
+  "status": "ok",
+  "doc_id": "3645a840652d",
+  "content_hash": "3645a840652ddeb1a2b55d3a9194343d6cba130246da77b345c37ba12003948e",
+  "source_folder": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips",
+  "source_files": {
+    "md": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips.md",
+    "content_list": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips+内容列表.json",
+    "layout": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips+布局.json",
+    "model": "documents/研报/野村-下一代人工智能芯片的散热革命-Nomura-ANCHOR REPORT：Cooling revolutions for next_gen AI chips/171e0b3e-3307-4c12-b43e-d30b692b3ff0_model.json"
+  },
+  "source": "NOMURA",
+  "source_full_name": "Nomura",
+  "source_account": "NOMURA",
+  "title": "ANCHOR REPORT: Asia AI Thermal",
+  "subtitle": "Cooling revolutions for next-gen AI chips",
+  "language": "en",
+  "publish_date_raw": "16 October 2025",
+  "publish_date_iso": "2025-10-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1760572800,
+  "ingest_time": 1771156267,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 58,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 376,
+      "image": 94,
+      "list": 6,
+      "header": 125,
+      "footer": 6,
+      "page_number": 53,
+      "table": 38
+    },
+    "table_count": 38,
+    "image_count": 94,
+    "text_count": 376,
+    "list_count": 6
+  },
+  "tickers": [
+    "AMD",
+    "AMP",
+    "CNC",
+    "IBM",
+    "LIN",
+    "MAR",
+    "MMM",
+    "MSFT",
+    "NVDA",
+    "PGR"
+  ],
+  "primary_ticker": "LIN",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMD",
+      "IBM",
+      "MSFT",
+      "NVDA"
+    ],
+    "candidate_count": 2,
+    "relation_type_counts": {
+      "USES_TECHNOLOGY": 2
+    },
+    "mapped_enum_counts": {
+      "USES_TECHNOLOGY": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 2,
+        "accepted_candidate_count": 2,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "INTC",
+        "target_eid_candidate": "AMD",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Rubin Ultra TDP to reach  $3,500\\mathrm{W}+$ ). We have already observed indium TIM adoption by Intel (INTC US, Not rated) and AMD in CPU packages, and we think Rubin Ultra could potentially start using indium metal TIM.",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1760572800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "GOOG",
+        "target_eid_candidate": "AMD",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Stiffeners are metal rings, usually made of copper or stainless steel, adhered to the periphery of the IC package substrates to protect the bare dies and exert additional mechanical support to constrain package warpage during thermal cycling. Stiffeners are us",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1760572800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

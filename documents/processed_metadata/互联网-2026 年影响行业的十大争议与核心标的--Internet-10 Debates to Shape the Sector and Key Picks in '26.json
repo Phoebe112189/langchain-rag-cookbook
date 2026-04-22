@@ -1,0 +1,205 @@
+{
+    "company_focus": "China Internet Sector / Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Tencent",
+            "type": "Company"
+        },
+        {
+            "name": "Meituan",
+            "type": "Company"
+        },
+        {
+            "name": "Alibaba",
+            "type": "Company"
+        },
+        {
+            "name": "Pinduoduo (PDD)",
+            "type": "Company"
+        },
+        {
+            "name": "Trip.com",
+            "type": "Company"
+        },
+        {
+            "name": "Kuaishou",
+            "type": "Company"
+        },
+        {
+            "name": "NetEase",
+            "type": "Company"
+        },
+        {
+            "name": "Tencent Music (TME)",
+            "type": "Company"
+        },
+        {
+            "name": "Baidu",
+            "type": "Company"
+        },
+        {
+            "name": "Beike (KE Holdings)",
+            "type": "Company"
+        },
+        {
+            "name": "Full Truck Alliance",
+            "type": "Company"
+        },
+        {
+            "name": "Local Services",
+            "type": "Sector"
+        },
+        {
+            "name": "E-commerce",
+            "type": "Sector"
+        },
+        {
+            "name": "Online Gaming",
+            "type": "Sector"
+        },
+        {
+            "name": "Generative AI",
+            "type": "Sector"
+        },
+        {
+            "name": "Revenue Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Profit Margin",
+            "type": "Metric"
+        },
+        {
+            "name": "Valuation",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "China Internet Sector",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2026",
+                "value": "Attractive / Top Picks",
+                "logic": "高盛认为 2026 年是互联网行业的转折点，估值具有吸引力，盈利增长稳健。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Meituan",
+            "type": "EQUITY_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy / Core Pick",
+                "logic": "美团被列为核心标的，受益于本地服务渗透率提升和竞争格局稳定。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Tencent",
+            "type": "EQUITY_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy / Core Pick",
+                "logic": "腾讯凭借其多元化的投资组合和在游戏、广告领域的领先地位被视为核心选股。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Trip.com",
+            "type": "EQUITY_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy / Core Pick",
+                "logic": "由于旅游需求的强劲恢复和国际业务的扩张，携程被列为核心推荐。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "E-commerce",
+            "target": "Revenue Growth",
+            "type": "SECTOR_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Low double-digit",
+                "numeric_value": 0.12,
+                "unit": "percentage",
+                "logic": "电商行业预计将实现低双位数的收入增长，竞争重点转向效率和盈利。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Generative AI",
+            "target": "China Internet Sector",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Emerging contribution",
+                "logic": "生成式 AI 开始为互联网公司贡献实际收入，特别是在云服务和搜索领域。",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Pinduoduo (PDD)",
+            "type": "EQUITY_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "logic": "拼多多继续通过国内外业务扩张维持高速增长。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Local Services",
+            "target": "Profit Margin",
+            "type": "SECTOR_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Expansion",
+                "logic": "随着补贴减少和运营效率提高，本地服务板块的利润率有望进一步扩张。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "NetEase",
+            "target": "Online Gaming",
+            "type": "MARKET_POSITION",
+            "properties": {
+                "year": "2026",
+                "value": "Strong pipeline",
+                "logic": "网易通过强劲的新游戏管线维持其在游戏市场的竞争力。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Baidu",
+            "target": "Generative AI",
+            "type": "STRATEGIC_FOCUS",
+            "properties": {
+                "year": "2026",
+                "value": "AI-centric transformation",
+                "logic": "百度继续推进以 AI 为中心的转型，重点在于文心一言的商业化。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

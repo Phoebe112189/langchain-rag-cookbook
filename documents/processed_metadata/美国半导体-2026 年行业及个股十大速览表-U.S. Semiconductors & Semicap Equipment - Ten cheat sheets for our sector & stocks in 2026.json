@@ -1,0 +1,227 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "WDC",
+            "type": "Company"
+        },
+        {
+            "name": "Marvell",
+            "type": "Company"
+        },
+        {
+            "name": "Broadcom",
+            "type": "Company"
+        },
+        {
+            "name": "Arm",
+            "type": "Company"
+        },
+        {
+            "name": "Intel",
+            "type": "Company"
+        },
+        {
+            "name": "AMD",
+            "type": "Company"
+        },
+        {
+            "name": "Micron",
+            "type": "Company"
+        },
+        {
+            "name": "Applied Materials",
+            "type": "Company"
+        },
+        {
+            "name": "Lam Research",
+            "type": "Company"
+        },
+        {
+            "name": "ASML",
+            "type": "Company"
+        },
+        {
+            "name": "AI Semiconductors",
+            "type": "Sector"
+        },
+        {
+            "name": "Semicap Equipment",
+            "type": "Sector"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        },
+        {
+            "name": "Blackwell",
+            "type": "Product"
+        },
+        {
+            "name": "Custom Silicon",
+            "type": "Product"
+        },
+        {
+            "name": "WFE",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "NVIDIA",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Top pick in AI; Blackwell cycle driving significant growth.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "NVIDIA",
+            "target": "Blackwell",
+            "type": "PRODUCT_REVENUE_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "Major ramp",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Blackwell architecture is the primary driver for NVIDIA's data center growth in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "WDC",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Forced mapping (SanDisk/WDC); top pick in Memory/Storage.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Marvell",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Beneficiary of custom silicon and electro-optics demand in AI clusters.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Semiconductors",
+            "target": "Revenue",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "+25%",
+                "numeric_value": 0.25,
+                "unit": "percentage",
+                "logic": "Sustained high growth expected in AI-related semiconductor categories.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Applied Materials",
+            "target": "WFE",
+            "type": "MARKET_SHARE",
+            "properties": {
+                "year": "2026-E",
+                "value": "Leading",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strong position in logic and foundry spending.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Micron",
+            "target": "HBM",
+            "type": "SUPPLY_CHAIN",
+            "properties": {
+                "year": "2026-E",
+                "value": "Tight supply",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "HBM capacity remains a bottleneck for AI server production.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Intel",
+            "target": "EPS",
+            "type": "FORECAST_REVISION",
+            "properties": {
+                "year": "2026-E",
+                "value": "Stabilizing",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Focus on foundry execution and core PC/Server recovery.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Broadcom",
+            "target": "Custom Silicon",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "$12B+",
+                "numeric_value": 12000000000.0,
+                "unit": "USD",
+                "logic": "Strong demand from hyperscalers for custom AI accelerators.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Semicap Equipment",
+            "target": "WFE",
+            "type": "SECTOR_OUTLOOK",
+            "properties": {
+                "year": "2026-E",
+                "value": "$110B",
+                "numeric_value": 110000000000.0,
+                "unit": "USD",
+                "logic": "Global Wafer Fab Equipment spending expected to hit new highs.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

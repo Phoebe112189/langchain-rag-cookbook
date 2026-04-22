@@ -1,0 +1,211 @@
+{
+    "company_focus": "Broadcom Inc (AVGO)",
+    "entities": [
+        {
+            "name": "Broadcom Inc",
+            "type": "Company"
+        },
+        {
+            "name": "Bernstein",
+            "type": "Company"
+        },
+        {
+            "name": "Charlie Kawwas",
+            "type": "Person"
+        },
+        {
+            "name": "Google",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "ByteDance",
+            "type": "Company"
+        },
+        {
+            "name": "OpenAI",
+            "type": "Company"
+        },
+        {
+            "name": "Custom AI Accelerators",
+            "type": "Product"
+        },
+        {
+            "name": "Tomahawk 6",
+            "type": "Product"
+        },
+        {
+            "name": "Jericho3-AI",
+            "type": "Product"
+        },
+        {
+            "name": "PCIe Gen 7",
+            "type": "Product"
+        },
+        {
+            "name": "Thor 2",
+            "type": "Product"
+        },
+        {
+            "name": "Ethernet",
+            "type": "Sector"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Revenue",
+            "type": "Metric"
+        },
+        {
+            "name": "Custom Silicon TAM",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Bernstein",
+            "target": "Broadcom Inc",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "US$475.00",
+                "numeric_value": 475.0,
+                "unit": "USD",
+                "logic": "Target Price maintained at $475.00 with Outperform rating.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Broadcom Inc",
+            "target": "Custom AI Accelerators",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Vast majority of AI growth",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The vast majority of the incremental $2B+ in AI revenue this year is expected to come from the third custom AI accelerator customer.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Broadcom Inc",
+            "target": "Google",
+            "type": "STRATEGIC_PARTNERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "TPU v7",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Google's TPU v7 is expected to be a key driver for Broadcom's custom silicon business.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Broadcom Inc",
+            "target": "Meta",
+            "type": "STRATEGIC_PARTNERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "MTIA ramp",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Continued partnership with Meta on their custom MTIA accelerators.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Broadcom Inc",
+            "target": "ByteDance",
+            "type": "STRATEGIC_PARTNERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "Third customer",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "ByteDance identified as the likely third custom AI accelerator customer ramping up in 2026.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Broadcom Inc",
+            "target": "Tomahawk 6",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026",
+                "value": "102.4T",
+                "numeric_value": 102.4,
+                "unit": "Tbps",
+                "logic": "Tomahawk 6 (102.4T) expected to sample in late 2025/early 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Ethernet",
+            "target": "AI Infrastructure",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2027-E",
+                "value": "$10B+ opportunity",
+                "numeric_value": 10.0,
+                "unit": "USD bn",
+                "logic": "Broadcom expects Ethernet for AI clusters to exceed $10B in revenue as cluster sizes reach 1M GPUs.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Broadcom Inc",
+            "target": "Thor 2",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026",
+                "value": "400G/800G NIC",
+                "numeric_value": 800.0,
+                "unit": "Gbps",
+                "logic": "Thor 2 Ethernet NICs are seeing strong adoption in AI backend networks.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Broadcom Inc",
+            "target": "Custom Silicon TAM",
+            "type": "MARKET_METRIC",
+            "properties": {
+                "year": "2026",
+                "value": "$30B+",
+                "numeric_value": 30.0,
+                "unit": "USD bn",
+                "logic": "Total addressable market for custom AI silicon is expanding rapidly as more hyperscalers move in-house.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Broadcom Inc",
+            "target": "OpenAI",
+            "type": "STRATEGIC_PARTNERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "Potential fourth customer",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "OpenAI is cited as a potential future partner for custom silicon design.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

@@ -1,0 +1,119 @@
+{
+  "status": "ok",
+  "doc_id": "d53c6a7eec0c",
+  "content_hash": "d53c6a7eec0ca125529ab024d46bf3f27ebb70bb822fb03ffc14abe9ee1febff",
+  "source_folder": "documents/研报/我们究竟身处多大的泡沫之中？瑞银策略师揭示泡沫即将见顶的预警信号_ZeroHedge",
+  "source_files": {
+    "md": "documents/研报/我们究竟身处多大的泡沫之中？瑞银策略师揭示泡沫即将见顶的预警信号_ZeroHedge/我们究竟身处多大的泡沫之中？瑞银策略师揭示泡沫即将见顶的预警信号_ZeroHedge.md",
+    "content_list": "documents/研报/我们究竟身处多大的泡沫之中？瑞银策略师揭示泡沫即将见顶的预警信号_ZeroHedge/我们究竟身处多大的泡沫之中？瑞银策略师揭示泡沫即将见顶的预警信号_ZeroHedge+内容列表.json",
+    "layout": "documents/研报/我们究竟身处多大的泡沫之中？瑞银策略师揭示泡沫即将见顶的预警信号_ZeroHedge/我们究竟身处多大的泡沫之中？瑞银策略师揭示泡沫即将见顶的预警信号_ZeroHedge+布局.json",
+    "model": "documents/研报/我们究竟身处多大的泡沫之中？瑞银策略师揭示泡沫即将见顶的预警信号_ZeroHedge/d4eaa9b1-6d1f-4d80-a492-4d8e8a079012_model.json"
+  },
+  "source": "ZEROHEDGE",
+  "source_full_name": "ZeroHedge",
+  "source_account": "ZEROHEDGE",
+  "title": "我们究竟身处多大的泡沫之中？瑞银策略师揭示泡沫即将达到顶峰的预警信号。",
+  "subtitle": null,
+  "language": "zh",
+  "publish_date_raw": "15 July 1999",
+  "publish_date_iso": "1999-07-15T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 931996800,
+  "ingest_time": 1771156138,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "image": 19,
+      "text": 42,
+      "header": 17,
+      "footer": 17,
+      "page_number": 8,
+      "list": 6,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 19,
+    "text_count": 42,
+    "list_count": 6
+  },
+  "tickers": [
+    "AMP",
+    "MAR",
+    "META",
+    "MSCI",
+    "NDAQ"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "yield",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [
+    "observation_time_out_of_range"
+  ],
+  "quality_score": 0.9,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

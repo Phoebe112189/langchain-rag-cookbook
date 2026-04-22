@@ -1,0 +1,75 @@
+[
+  {
+    "query": "AAPL 最新季报分析",
+    "expected_primary": "graph",
+    "expected_entities": ["AAPL"],
+    "category": "single_stock"
+  },
+  {
+    "query": "MSFT 和 NVDA 在 AI 资本开支上的差异",
+    "expected_primary": "hybrid",
+    "expected_entities": ["MSFT", "NVDA"],
+    "expected_hyperedge": "M7",
+    "category": "compare"
+  },
+  {
+    "query": "科技股整体估值水平",
+    "expected_primary": "vector",
+    "expected_entities": [],
+    "category": "vague"
+  },
+  {
+    "query": "高盛下调评级",
+    "expected_primary": "fts5",
+    "expected_entities": [],
+    "category": "event"
+  },
+  {
+    "query": "美联储加息对纳斯达克影响",
+    "expected_primary": "hybrid",
+    "expected_entities": [],
+    "category": "macro"
+  },
+  {
+    "query": "AAPL 2024Q3 营收是多少",
+    "expected_primary": "graph",
+    "expected_entities": ["AAPL"],
+    "category": "single_stock"
+  },
+  {
+    "query": "CoWoS 产能瓶颈对 2026 年的影响",
+    "expected_primary": "graph",
+    "expected_entities": [],
+    "category": "macro"
+  },
+  {
+    "query": "META 最新广告业务增长驱动",
+    "expected_primary": "graph",
+    "expected_entities": ["META"],
+    "category": "single_stock"
+  },
+  {
+    "query": "英伟达和 AMD 成本效益对比",
+    "expected_primary": "hybrid",
+    "expected_entities": ["NVDA", "AMD"],
+    "category": "compare"
+  },
+  {
+    "query": "最近有什么市场大事",
+    "expected_primary": "hybrid",
+    "expected_entities": [],
+    "category": "vague"
+  },
+  {
+    "query": "AMZN 云业务季度增速",
+    "expected_primary": "graph",
+    "expected_entities": ["AMZN"],
+    "category": "single_stock"
+  },
+  {
+    "query": "半导体行业趋势与风险",
+    "expected_primary": "graph",
+    "expected_entities": [],
+    "category": "macro"
+  }
+]

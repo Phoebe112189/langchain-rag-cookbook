@@ -1,0 +1,155 @@
+# 删除报告：AI产品榜_2024_年_2_月_33_个榜单_国产Kimi大模型月活破百万.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/小熊跑的快240101转载/AI产品榜_2024_年_2_月_33_个榜单_国产Kimi大模型月活破百万.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/小熊跑的快240101转载/_clean_reports/report__AI__2024___2___33____Kimi__4c6c677b.md
+
+## 统计
+- 原始行数: 267
+- 正则后行数: 147
+- 最终行数: 147
+- 正则删除行数(估算): 68
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 68
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/nenjCgGvomI6vmmLBogeOIxxOA83I2BFRFMicMzVN36BgT8vKm2vRib3ajyfwwOS4XedXdZ5GSS2TwiaiaXBWrmabQ/0?wx_fmt=jpeg)
+- [小熊跑的快](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于AI产品榜 ，作者李榜主
+- [
+- ![](http://wx.qlogo.cn/mmhead/A7sq8BD8oex3G5sPicrEN2oqib4pSkwsRoHXRHWmhWrTjhu2EnDhSsNRN5PtnoxvxTUbl0HLOZkpM/0)
+- **AI产品榜** .
+- AI产品榜 aicpb.com：全球影响力AI产品榜单，互联网女皇 Mary Meeker 都在引用！按月发布；AI产品榜大会：你必参的 AI 行业盛会；发起人：李榜主 wx：QBB2387
+- ](#)
+- **AI 产品榜（2024 年 2 月）**   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFzxB70GW8xzHSH5LMHMIDqMZ8A1Qjte2vwo4DhFqr4iccRD82KpkODuw/640?wx_fmt=png&from=appmsg)
+- 总共 33 个重要榜单，更多榜单文末点击 “阅读原文 ” 免费访问 或 直接访问 AI 产品榜官网 aicpb.com。
+- > 
+- > 
+- > 
+- > 
+- > 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomJaDiaa4ib2bTFrfQnyhF8gxRV3NQpWLLvk4IaGib0fCiblIjiarrtqRWfaibSR12nXPoP8j1fxUaJmicGyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomJaDiaa4ib2bTFrfQnyhF8gxRxnZia3vofn2Zib8lC0dUMGKcfrw3iaSXlvQZonG0rCoZZj6K3aoepztFg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFPuiaRbMjTNlUPz5FDT0eM0QAiabdgewHIz1L6LMiap5tTdWIp5QmTVdOA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFY3ZEyuFxx1pctrlNXA2a3lQRQ5BuJzW9cHrZj2NrNbS5ibN4eVE4Ydg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFJpibFFhDV54MwbDZMTH8ZpogDl1SSK1uFSaXYQuTicKWJy6mA7DE4aWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF6UI94PrNjrnjLHw2hfIOGWrD2KI0xFGgZJZzSOic3zibupib1lOaHVKbg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF2brIBfWp1fYPyiacAANzCqAACmusRicdI90VunWibqKTMWylosJ4U973w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFsGibXMvVIlbiaicuAnqdObvqHXMskXnyFDKH3TgHJYzkUxPcm49hday7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF5N7N7Viau8qL981fGgBED0N1GPNZKvX9iaA8c0doPXnuIAuspAtrtYDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFBeY6dYmMWHnEibE2hCfk9FHUOp1eaJZp3icyQ0dTNet9g7AW7Gib5oXWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFTCW7Yk6Gd0nmtXcDGO96LESacribQwzuuHDrT9c2b0eMM9VEmjYL8yg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFtEg62UACAUByDKoZSoUCIx3VtJdKxrqIXQjI7rYibpV5rDXh0icBQsHw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFkxpRbVgFBDiarUtiayRPJUpY2sTRHllCVCu3V2tRoo2tArWvWx3GGNIA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFkhoOjWp1lAHUDEewF66ebEAwROFELH8G9ia43tOuCXEhm3RKTsZp6kA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFuSianq8uWl10H1JrQuYgR8GPdlbd9tOg0gcTLassD5DlC8eVWkjTd3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFuNxn7bibHia91OHvTk1NPVq2KJ0lqWohOYKXMuS4ibgIgWR3lDKxZZj0A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFDkQsqicWHAKiccLBDrtAj2MiciacQYicKaW7Hr4ia1sD6cRXETbLFicD9OnicA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFQ3SbGV8murWlEj8tybwxiaa9ib9kG65icEic784KvfWKpnaqU0B4m5cHxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFTj6HLQRdfiaATjXOfV5TVuSom95yiaahbkGjgtTsHOHB4l0kXkj6plDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFnemArVoExxzUwSUwTibF3cwBGUfMLl5akT7Lb3RGsETLINZFfUWwB3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomJaDiaa4ib2bTFrfQnyhF8gxRHicnzDfpKWOHjLxekyHmPMaS2ch0nl5HjDIx4UAPR1xuoba8g5ia61Hg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF6MmiaCh1Jaib913YhQOp1FjNkXdsianp2MhN3pXtj3hT7QJQhwCsTrvGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFDGW8q4w3cwHVGBUdiaop5nmu2z8CZw6LiamdJCFkmGNSSia10U2e79uRA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFR2awECjnpGQwugcsE2GSJEfeusLw018aJS4BkhMfN0Hiab66cPI3KMQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFuyAq13squFreytqhB7iagtvyJoxmw1JHsZYtNn57NrBzzsWGEUBHibWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFAQI7ibKEPMTb8BwQK0lRguKUyJauFpLw4sNABWKUEv2fq58blM9xvVA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFHakpzEcj8s1nacCibNWMZxw3exd1VTZbKvBUzdOex6ttGmWS0GAgOTQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFibicSgOPiaaibGCEofhwrAgFJDDO0K9XGmI54eWdM79sneibQwQ0euSOdyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFibNBobE2Ir5ibyZ6w9WhWmhjyW3sP2JU3rdZiaDqWWhTeQ2JliaCgzfHBw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF4I3RkdXtWZf3c2s0I30qpg5HUbxTwMsQYQ266RPEIic91Nkl6aWVJcw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFNlETOuogOgteqISzPI0zZxZWOfJ7Q9f2ZwsNZ9I9rAdiaTJFBzqFzRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFNDSLItlO4jzOLl6DPRSEVpX1oicGyoGK5SySMUPkXTnibq1rEAncZ2mw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFlwibw3ibfHRID36FiaSqBb06sp0KBngWvfNUAnSUeovQzibp3ImBbZLePQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCibibcN6Mns2seAztq7S9GqORLFUz4nodNEQGBuHa9t9o1kflcNvfQFrQ/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFqLjk4BZ7cThPFOTAaHOdus8ukchTicTfGc4SnkA8E8fUMR73Kib2Vzvw/640?wx_fmt=png&from=appmsg)
+- **鸣谢** 
+- _原由公众号AIhackathon发布的AI产品榜，从本期榜单起，由AI产品榜同名公众号发布_  
+- [GPT-4V深度前瞻，以及行业应用](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247486027&idx=1&sn=c2fdbb0d2497dc92ca3438e8b186082a&scene=21#wechat_redirect)  
+- [Coreweave 何方神圣？](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247485952&idx=1&sn=fe0548d75b55be726de96b401aa1cafc&scene=21#wechat_redirect)  
+- [大模型未来三年的十个假设](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486395&idx=1&sn=8856ac8d66efeab83683c528e3151cb2&scene=21#wechat_redirect)  
+- [EP09 如何突破英伟达垄断（万字长文）](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486017&idx=1&sn=52397108a65999fd7656261302092943&scene=21#wechat_redirect)  
+- [如何成为初代 AGI 产品经理？](https://mp.weixin.qq.com/s?__biz=MzIwODA3MDUwOQ==&mid=2652773466&idx=1&sn=18fda10c7a5cde758f9f57e3d877bedf&scene=21#wechat_redirect)  
+- [一个挥之不去的有趣想法：也许神经网络里的参数和Prompt 本质是一个东西](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484684&idx=1&sn=9d371c88e033c1b1ccd754aaf48c0b58&scene=21#wechat_redirect)  
+- [看看是谁还没用上史上最快大模型, 目前免费!](https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247487067&idx=1&sn=10fc3802ab452b5e1dd70fa3126af168&scene=21#wechat_redirect)**[](https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247487067&idx=1&sn=10fc3802ab452b5e1dd70fa3126af168&scene=21#wechat_redirect)  
+- [Claude3深夜“奇袭”GPT，OpenAI半天就更新了这？](https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247487144&idx=1&sn=ce1c734a3478cad0e3eaaf51337c0f3d&scene=21#wechat_redirect)  
+- [光芯片硅光专题](https://mp.weixin.qq.com/s?__biz=MzUxNDEwMjAyMA==&mid=2247492761&idx=1&sn=36f9eed7c7542cc345f18842d8877f37&scene=21#wechat_redirect)  
+- [液冷服务器梳理](https://mp.weixin.qq.com/s?__biz=MzUxNDEwMjAyMA==&mid=2247492766&idx=1&sn=0e8b75b8593ebe9074096d132ffb044a&scene=21#wechat_redirect)  
+- [对比8家日本顶尖AI公司，中日技术差距多少年？](https://mp.weixin.qq.com/s?__biz=MzU2Njg0OTEyNQ==&mid=2247483976&idx=1&sn=46deb34a5071c5cf8df0865df4e4d067&scene=21#wechat_redirect)  
+- 左下角点击阅读原文 进入AI 产品榜官网  aicpb.com
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/nenjCgGvomI6vmmLBogeOIxxOA83I2BFRFMicMzVN36BgT8vKm2vRib3ajyfwwOS4XedXdZ5GSS2TwiaiaXBWrmabQ/0?wx_fmt=jpeg)
+- [小熊跑的快](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于AI产品榜 ，作者李榜主
+- [
+- ![](http://wx.qlogo.cn/mmhead/A7sq8BD8oex3G5sPicrEN2oqib4pSkwsRoHXRHWmhWrTjhu2EnDhSsNRN5PtnoxvxTUbl0HLOZkpM/0)
+- **AI产品榜** .
+- AI产品榜 aicpb.com：全球影响力AI产品榜单，互联网女皇 Mary Meeker 都在引用！按月发布；AI产品榜大会：你必参的 AI 行业盛会；发起人：李榜主 wx：QBB2387
+- ](#)
+- **AI 产品榜（2024 年 2 月）**   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFzxB70GW8xzHSH5LMHMIDqMZ8A1Qjte2vwo4DhFqr4iccRD82KpkODuw/640?wx_fmt=png&from=appmsg)
+- 总共 33 个重要榜单，更多榜单文末点击 “阅读原文 ” 免费访问 或 直接访问 AI 产品榜官网 aicpb.com。
+- > 
+- > 
+- > 
+- > 
+- > 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomJaDiaa4ib2bTFrfQnyhF8gxRV3NQpWLLvk4IaGib0fCiblIjiarrtqRWfaibSR12nXPoP8j1fxUaJmicGyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomJaDiaa4ib2bTFrfQnyhF8gxRxnZia3vofn2Zib8lC0dUMGKcfrw3iaSXlvQZonG0rCoZZj6K3aoepztFg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFPuiaRbMjTNlUPz5FDT0eM0QAiabdgewHIz1L6LMiap5tTdWIp5QmTVdOA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFY3ZEyuFxx1pctrlNXA2a3lQRQ5BuJzW9cHrZj2NrNbS5ibN4eVE4Ydg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFJpibFFhDV54MwbDZMTH8ZpogDl1SSK1uFSaXYQuTicKWJy6mA7DE4aWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF6UI94PrNjrnjLHw2hfIOGWrD2KI0xFGgZJZzSOic3zibupib1lOaHVKbg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF2brIBfWp1fYPyiacAANzCqAACmusRicdI90VunWibqKTMWylosJ4U973w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFsGibXMvVIlbiaicuAnqdObvqHXMskXnyFDKH3TgHJYzkUxPcm49hday7g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF5N7N7Viau8qL981fGgBED0N1GPNZKvX9iaA8c0doPXnuIAuspAtrtYDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFBeY6dYmMWHnEibE2hCfk9FHUOp1eaJZp3icyQ0dTNet9g7AW7Gib5oXWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFTCW7Yk6Gd0nmtXcDGO96LESacribQwzuuHDrT9c2b0eMM9VEmjYL8yg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFtEg62UACAUByDKoZSoUCIx3VtJdKxrqIXQjI7rYibpV5rDXh0icBQsHw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFkxpRbVgFBDiarUtiayRPJUpY2sTRHllCVCu3V2tRoo2tArWvWx3GGNIA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFkhoOjWp1lAHUDEewF66ebEAwROFELH8G9ia43tOuCXEhm3RKTsZp6kA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFuSianq8uWl10H1JrQuYgR8GPdlbd9tOg0gcTLassD5DlC8eVWkjTd3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFuNxn7bibHia91OHvTk1NPVq2KJ0lqWohOYKXMuS4ibgIgWR3lDKxZZj0A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFDkQsqicWHAKiccLBDrtAj2MiciacQYicKaW7Hr4ia1sD6cRXETbLFicD9OnicA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFQ3SbGV8murWlEj8tybwxiaa9ib9kG65icEic784KvfWKpnaqU0B4m5cHxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFTj6HLQRdfiaATjXOfV5TVuSom95yiaahbkGjgtTsHOHB4l0kXkj6plDg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFnemArVoExxzUwSUwTibF3cwBGUfMLl5akT7Lb3RGsETLINZFfUWwB3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomJaDiaa4ib2bTFrfQnyhF8gxRHicnzDfpKWOHjLxekyHmPMaS2ch0nl5HjDIx4UAPR1xuoba8g5ia61Hg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF6MmiaCh1Jaib913YhQOp1FjNkXdsianp2MhN3pXtj3hT7QJQhwCsTrvGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFDGW8q4w3cwHVGBUdiaop5nmu2z8CZw6LiamdJCFkmGNSSia10U2e79uRA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFR2awECjnpGQwugcsE2GSJEfeusLw018aJS4BkhMfN0Hiab66cPI3KMQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFuyAq13squFreytqhB7iagtvyJoxmw1JHsZYtNn57NrBzzsWGEUBHibWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFAQI7ibKEPMTb8BwQK0lRguKUyJauFpLw4sNABWKUEv2fq58blM9xvVA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFHakpzEcj8s1nacCibNWMZxw3exd1VTZbKvBUzdOex6ttGmWS0GAgOTQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFibicSgOPiaaibGCEofhwrAgFJDDO0K9XGmI54eWdM79sneibQwQ0euSOdyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFibNBobE2Ir5ibyZ6w9WhWmhjyW3sP2JU3rdZiaDqWWhTeQ2JliaCgzfHBw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BF4I3RkdXtWZf3c2s0I30qpg5HUbxTwMsQYQ266RPEIic91Nkl6aWVJcw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFNlETOuogOgteqISzPI0zZxZWOfJ7Q9f2ZwsNZ9I9rAdiaTJFBzqFzRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFNDSLItlO4jzOLl6DPRSEVpX1oicGyoGK5SySMUPkXTnibq1rEAncZ2mw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFlwibw3ibfHRID36FiaSqBb06sp0KBngWvfNUAnSUeovQzibp3ImBbZLePQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCibibcN6Mns2seAztq7S9GqORLFUz4nodNEQGBuHa9t9o1kflcNvfQFrQ/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFqLjk4BZ7cThPFOTAaHOdus8ukchTicTfGc4SnkA8E8fUMR73Kib2Vzvw/640?wx_fmt=png&from=appmsg)
+- **鸣谢** 
+- _原由公众号AIhackathon发布的AI产品榜，从本期榜单起，由AI产品榜同名公众号发布_  
+- [GPT-4V深度前瞻，以及行业应用](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247486027&idx=1&sn=c2fdbb0d2497dc92ca3438e8b186082a&scene=21#wechat_redirect)  
+- [Coreweave 何方神圣？](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247485952&idx=1&sn=fe0548d75b55be726de96b401aa1cafc&scene=21#wechat_redirect)  
+- [大模型未来三年的十个假设](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486395&idx=1&sn=8856ac8d66efeab83683c528e3151cb2&scene=21#wechat_redirect)  
+- [EP09 如何突破英伟达垄断（万字长文）](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486017&idx=1&sn=52397108a65999fd7656261302092943&scene=21#wechat_redirect)  
+- [如何成为初代 AGI 产品经理？](https://mp.weixin.qq.com/s?__biz=MzIwODA3MDUwOQ==&mid=2652773466&idx=1&sn=18fda10c7a5cde758f9f57e3d877bedf&scene=21#wechat_redirect)  
+- [一个挥之不去的有趣想法：也许神经网络里的参数和Prompt 本质是一个东西](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484684&idx=1&sn=9d371c88e033c1b1ccd754aaf48c0b58&scene=21#wechat_redirect)  
+- [看看是谁还没用上史上最快大模型, 目前免费!](https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247487067&idx=1&sn=10fc3802ab452b5e1dd70fa3126af168&scene=21#wechat_redirect)**[](https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247487067&idx=1&sn=10fc3802ab452b5e1dd70fa3126af168&scene=21#wechat_redirect)  
+- [Claude3深夜“奇袭”GPT，OpenAI半天就更新了这？](https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247487144&idx=1&sn=ce1c734a3478cad0e3eaaf51337c0f3d&scene=21#wechat_redirect)  
+- [光芯片硅光专题](https://mp.weixin.qq.com/s?__biz=MzUxNDEwMjAyMA==&mid=2247492761&idx=1&sn=36f9eed7c7542cc345f18842d8877f37&scene=21#wechat_redirect)  
+- [液冷服务器梳理](https://mp.weixin.qq.com/s?__biz=MzUxNDEwMjAyMA==&mid=2247492766&idx=1&sn=0e8b75b8593ebe9074096d132ffb044a&scene=21#wechat_redirect)  
+- [对比8家日本顶尖AI公司，中日技术差距多少年？](https://mp.weixin.qq.com/s?__biz=MzU2Njg0OTEyNQ==&mid=2247483976&idx=1&sn=46deb34a5071c5cf8df0865df4e4d067&scene=21#wechat_redirect)  
+- 左下角点击阅读原文 进入AI 产品榜官网  aicpb.com
+- [阅读原文](javascript:;)

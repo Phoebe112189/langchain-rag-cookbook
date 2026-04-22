@@ -1,0 +1,1691 @@
+{
+  "status": "ok",
+  "doc_id": "65180bd8a15e",
+  "content_hash": "65180bd8a15e2b6eff176a6a930290da3d87588ad7b6db2b9496204986db217d",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/英伟达-投资者目光超越财报，聚焦 2026 年 GTC 大会.pdf-182a9d2e-bc20-4ddd-9eed-985e0314bd7f",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/英伟达-投资者目光超越财报，聚焦 2026 年 GTC 大会.pdf-182a9d2e-bc20-4ddd-9eed-985e0314bd7f/英伟达-投资者目光超越财报，聚焦 2026 年 GTC 大会.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/英伟达-投资者目光超越财报，聚焦 2026 年 GTC 大会.pdf-182a9d2e-bc20-4ddd-9eed-985e0314bd7f/英伟达-投资者目光超越财报，聚焦 2026 年 GTC 大会+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/英伟达-投资者目光超越财报，聚焦 2026 年 GTC 大会.pdf-182a9d2e-bc20-4ddd-9eed-985e0314bd7f/英伟达-投资者目光超越财报，聚焦 2026 年 GTC 大会+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/英伟达-投资者目光超越财报，聚焦 2026 年 GTC 大会.pdf-182a9d2e-bc20-4ddd-9eed-985e0314bd7f/cf5d51bc-ab7b-4c87-acc5-d3a7320f795b_model.json"
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "NVIDIA Corp (NVDA.O): Preview - Investors Looking Past Earnings to GTC 2026",
+  "subtitle": "CITI'S TAKE",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "16 Feb 2026 20:54:33 ET",
+  "publish_date_iso": "2026-02-16T20:54:33-05:00",
+  "publish_timezone": "ET",
+  "observation_time": 1771293273,
+  "ingest_time": 1772561530,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 18,
+  "page_count_header": 18,
+  "page_count_consistent": true,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 139,
+      "table": 16,
+      "image": 8,
+      "header": 70,
+      "page_number": 17,
+      "ref_text": 1,
+      "list": 12
+    },
+    "table_count": 16,
+    "image_count": 8,
+    "text_count": 139,
+    "list_count": 12
+  },
+  "tickers": [
+    "AMP",
+    "AMZN",
+    "C",
+    "FDS",
+    "MAR",
+    "META",
+    "MSFT",
+    "NVDA",
+    "ORCL"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "latency",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_03b7368f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "NVIDIA reports Jan-Q earnings on 2/25. We model Jan-Q sales of 67B above Street 65.6B and expect Apr-Q guide of 73B vs Street 71.6B. We expect continued strong ramp of B300 with Rubin launch to drive a 34% H/H acceleration in CY2H26 sales vs 27% in CY1H26. We believe most investors are looking past the earnings to annu",
+      "evidence_span": {
+        "start": 132,
+        "end": 452
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "nvidia"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0588,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "NVIDIA reports Jan-Q earnings on 2/25. We model Jan-Q sales of 67B above Street 65.6B",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_8b994126",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "valuation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "al GTC conference in mid-March for NVIDIA to talk about inference roadmap using Groq's low latency SRAM IP and provide an early outlook for 2026/27 AI sales. We expect FY27 GM outlook of ~75% and assume high-30% opex growth or same as FY26. We recommend investors add to NVDA as valuation looks attractive with the stock",
+      "evidence_span": {
+        "start": 452,
+        "end": 772
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low",
+        "nvda",
+        "nvidia"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1467,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "provide an early outlook for 2026/27 AI sales. We expect FY27 GM outlook of ~75%",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8548,
+        "calibrated": 0.8406,
+        "final": 0.8406
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_bfb4a2e1",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "target price",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "likely to outperform in 2H26 as demand visibility extends into 2027. We lift our FY25/26/27E EPS ~1% and maintain our target price of $270 on consistent P/E of 30x CY27E EPS. Maintain Buy.",
+      "evidence_span": {
+        "start": 772,
+        "end": 962
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "maintain our target price of $270 on consistent P/E of 30x CY27E EPS. Maintain Buy.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8837,
+        "calibrated": 0.8684,
+        "final": 0.8684
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_584ea67c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "KEY",
+      "object": "pe",
+      "value": "70",
+      "numeric_value": 70.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Key Investor Topics — a) Higher component costs impact to expected mid 70s gross margins;",
+      "evidence_span": {
+        "start": 963,
+        "end": 1052
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_1476e611",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "yperscaler cloud revenues accelerated 5pts QoQ and reached 81.7B in Q4, after +2pts in Q3 with the incremental YoY growth coming from the continued demand for AI infrastructure and solutions, particularly inference.",
+      "evidence_span": {
+        "start": 1519,
+        "end": 1735
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "reached 81.7B in Q4, after +2pts in Q3 with the incremental YoY growth coming from the continued demand for AI infrastructure",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.831,
+        "calibrated": 0.8178,
+        "final": 0.8178
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_6173df86",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NVDA",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Increased Competition on Inference is Natural - We expect the inference market to be more diversified in nature, leaving room for more optionality in model size and specificity in 2026. Therefore, by nature we expect room for a variety in AI accelerator usage. That said, at a system level, we expect NVIDIA to continue",
+      "evidence_span": {
+        "start": 1736,
+        "end": 2056
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1326,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "specificity in 2026. Therefore, by nature we expect room for a variety in AI accelerator usage. That said, at a system level, we expect NVIDIA to continue",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8112,
+        "calibrated": 0.7988,
+        "final": 0.7988
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_6222b97f",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "NVDA",
+      "object": "supply",
+      "value": "75%",
+      "numeric_value": 75.0,
+      "unit": "%",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Maintain ~ 75% GM in 2026 despite memory price increases — We model NVIDIA to maintain ~ 75% gross margins on supply chain scale and ability to pass along higher costs to customers given the strong demand for its products.",
+      "evidence_span": {
+        "start": 2225,
+        "end": 2448
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.087,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Maintain ~ 75% GM in 2026 despite memory price increases — We model NVIDIA to maintain ~ 75% gross margins on supply chain scale",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7958,
+        "calibrated": 0.824,
+        "final": 0.824
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_208d13c8",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>EPS (US$)</td><td>Q1</td><td>Q2</td><td>Q3</td><td>Q4</td><td>FY</td><td>FC Cons</td><td>VA Cons</td></tr><tr><td>2025A</td><td>0.61A</td><td>0.68A</td><td>0.81A</td><td>0.89A</td><td>2.99A</td><td>2.99A</td><td>2.99A</td></tr><tr><td>2026E</td><td>0.81A</td><td>1.04A</td><td>1.30A</td><td>1.55E</td><td>",
+      "evidence_span": {
+        "start": 2449,
+        "end": 2769
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_e3e17940",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "4.70",
+      "numeric_value": 4.7,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4.70E</td><td>4.68E</td><td>4.71E</td></tr><tr><td>Previous</td><td>0.81A</td><td>1.04A</td><td>1.30A</td><td>1.49E</td><td>4.64E</td><td>na</td><td>na</td></tr><tr><td>2027E</td><td>1.68E</td><td>1.86E</td><td>2.15E</td><td>2.48E</td><td>8.17E</td><td>7.72E</td><td>7.74E</td></tr><tr><td>Previous</td><td>1.66E</td><td",
+      "evidence_span": {
+        "start": 2769,
+        "end": 3089
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_4a0ed30c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "1.84",
+      "numeric_value": 1.84,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ">1.84E</td><td>2.13E</td><td>2.46E</td><td>8.10E</td><td>na</td><td>na</td></tr><tr><td>2028E</td><td>2.49E</td><td>2.53E</td><td>2.56E</td><td>2.57E</td><td>10.16E</td><td>9.97E</td><td>9.71E</td></tr><tr><td>Previous</td><td>2.47E</td><td>2.51E</td><td>2.54E</td><td>2.55E</td><td>10.08E</td><td>na</td><td>na</td></tr",
+      "evidence_span": {
+        "start": 3089,
+        "end": 3409
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_ba5294c8",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "target price",
+      "value": "13",
+      "numeric_value": 13.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Buy</td><td></td></tr><tr><td>Price (13 Feb 26 16:00)</td><td>US182.81</td></tr><tr><td>Target price</td><td>US270.00</td></tr><tr><td>Expected share price return</td><td>47.7%</td></tr><tr><td>Expected dividend yield</td><td>0.0%</td></tr><tr><td>Expected total return</td><td>47.7%</td></tr><tr><td>Mark",
+      "evidence_span": {
+        "start": 3586,
+        "end": 3906
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0323,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "<table><tr><td>Buy</td><td></td></tr><tr><td>Price (13 Feb 26 16:00)</td><td>US182.81</td></tr><tr><td>Target price</td><td>US270.00</td></tr><tr><td>Expected share price return</td><td>47.7%</td></tr",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8393,
+        "calibrated": 0.8257,
+        "final": 0.8257
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_2782ec62",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "$4,442,283M",
+      "numeric_value": 4442283.0,
+      "unit": "M",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "et Cap</td><td>US$4,442,283M</td></tr></table>",
+      "evidence_span": {
+        "start": 3906,
+        "end": 3953
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_f95cc68a",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "C",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Atif Malik $$",
+      "evidence_span": {
+        "start": 3955,
+        "end": 3969
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3385,
+        "calibrated": 0.345,
+        "final": 0.345
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_84711f79",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "-1",
+      "numeric_value": -1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "# See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "evidence_span": {
+        "start": 3971,
+        "end": 4074
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_25f765dc",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "C",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Citi Research is a division of Citigroup Global Markets Inc. (the \"Firm\"), which does and seeks to do business with companies covered in its research reports. As a result, investors should be aware that the Firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider",
+      "evidence_span": {
+        "start": 4075,
+        "end": 4395
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "citigroup"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5369,
+        "calibrated": 0.5355,
+        "final": 0.5355
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_39ec780f",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ARE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "this report as only a single factor in making their investment decision. Certain products (not inconsistent with the author's published research) are available only on Citi's portals.",
+      "evidence_span": {
+        "start": 4395,
+        "end": 4579
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "this report as only a single factor in making their investment decision. Certain products (not inconsistent with the author's published research) are available only on Citi's portals.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5369,
+        "calibrated": 0.5355,
+        "final": 0.5355
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_e6cd8773",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "NVDA",
+      "object": "observed_metric",
+      "value": "31",
+      "numeric_value": 31.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "NVDA.O: Fiscal year end 31-Jan",
+      "evidence_span": {
+        "start": 4580,
+        "end": 4614
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "nvda"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.8505,
+        "final": 0.8505
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_e1e653d4",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "182.81",
+      "numeric_value": 182.81,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Price: US182.81;",
+      "evidence_span": {
+        "start": 4614,
+        "end": 4630
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7503,
+        "calibrated": 0.7402,
+        "final": 0.7402
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_412027fe",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "270.00",
+      "numeric_value": 270.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "TP: US270.00;",
+      "evidence_span": {
+        "start": 4630,
+        "end": 4644
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6457,
+        "calibrated": 0.6398,
+        "final": 0.6398
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_20dbe78f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "$4,442,283m",
+      "numeric_value": 4442283.0,
+      "unit": "m",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Market Cap: US$4,442,283m;",
+      "evidence_span": {
+        "start": 4644,
+        "end": 4671
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-02-16T20:54:33-05:00",
+        "observation_time": 1771293273
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7503,
+        "calibrated": 0.7402,
+        "final": 0.7402
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "b) updates on Anthropic/OpenAI investments;",
+      "evidence_span": {
+        "start": 1052,
+        "end": 1096
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "b) updates on Anthropic/OpenAI investments",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "c) inference competition, and d) impact of the Groq licensing agreement on NVIDIA's product roadmap.",
+      "evidence_span": {
+        "start": 1096,
+        "end": 1198
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "HBM_ROADMAP",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "d) impact of the Groq licensing agreement on NVIDIA's product roadmap.",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Market Concerns on Al Froth - While rising capex levels among U.S. hyperscalers continue to raise concerns among investors, Citi believes these investments will deliver long-term returns as these investments reaccelerate industry revenue and earnings growth, economies of scale, and platform stickiness. Aggregate U.S. h",
+      "evidence_span": {
+        "start": 1199,
+        "end": 1519
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.1217,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "While rising capex levels among U.S. hyperscalers continue to raise concerns among investors, Citi believes these investments will deliver long-term returns as these investments reaccelerate industry ",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "to be the leader across both training and reasoning focused inference workloads, and rely on MLPerf as the best apples-to-apples comparison metric for AI accelerators.",
+      "evidence_span": {
+        "start": 2056,
+        "end": 2224
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "rely on MLPerf as the best apples-to-apples comparison metric for AI accelerators.",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 7,
+      "FORECAST_FACT": 1,
+      "SUPPLY_CHAIN_FACT": 1,
+      "OBSERVED_METRIC_FACT": 8,
+      "EVIDENCE_ONLY_FACT": 3
+    },
+    "avg_fact_confidence": 0.7413,
+    "high_confidence_count": 2,
+    "medium_confidence_count": 14,
+    "low_confidence_count": 4,
+    "observation_count": 4,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 3,
+    "fact_candidate_count": 343,
+    "shadow_scored_fact_count": 18,
+    "shadow_high_alignment_fact_count": 3,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 3,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 7,
+      "EARNINGS_EXPECTATION": 1,
+      "SUPPLY_CHAIN_CONSTRAINT": 1,
+      "WHISPER_NUMBER": 1,
+      "HBM_ROADMAP": 1,
+      "CAPEX_ALLOCATION": 1
+    },
+    "section_index_count": 4,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 23,
+      "pattern_counts": {
+        "analyst_identity": 15,
+        "phone": 4,
+        "email": 2,
+        "disclaimer": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "NVIDIA Corp (NVDA.O): Preview - Investors Looking Past Earnings to GTC 2026",
+    "subtitle": "CITI'S TAKE",
+    "source": "CITI",
+    "source_full_name": "Citi",
+    "publish_date_iso": "2026-02-16T20:54:33-05:00",
+    "publish_timezone": "ET",
+    "observation_time": 1771293273,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

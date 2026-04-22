@@ -1,0 +1,263 @@
+{
+  "status": "ok",
+  "doc_id": "bdec508e24e5",
+  "content_hash": "bdec508e24e53952dd297983acced6a6cf1b49e1d5334ad3aa8d777877d58144",
+  "source_folder": "documents/研报/美洲科技硬件_Communacopia + 2025 年科技大会_通信技术与 IT 硬件-关键要点-Americas Technology_ Hardware_ Communacopia + Technology Conference 2025_ CommTech & IT Hardware — Key Takeaways",
+  "source_files": {
+    "md": "documents/研报/美洲科技硬件_Communacopia + 2025 年科技大会_通信技术与 IT 硬件-关键要点-Americas Technology_ Hardware_ Communacopia + Technology Conference 2025_ CommTech & IT Hardware — Key Takeaways/美洲科技硬件_Communacopia + 2025 年科技大会_通信技术与 IT 硬件-关键要点-Americas Technology_ Hardware_ Communacopia + Technology Conference 2025_ CommTech & IT Hardware — Key Takeaways.md",
+    "content_list": "documents/研报/美洲科技硬件_Communacopia + 2025 年科技大会_通信技术与 IT 硬件-关键要点-Americas Technology_ Hardware_ Communacopia + Technology Conference 2025_ CommTech & IT Hardware — Key Takeaways/美洲科技硬件_Communacopia + 2025 年科技大会_通信技术与 IT 硬件-关键要点-Americas Technology_ Hardware_ Communacopia + Technology Conference 2025_ CommTech & IT Hardware — Key Takeaways+内容列表.json",
+    "layout": "documents/研报/美洲科技硬件_Communacopia + 2025 年科技大会_通信技术与 IT 硬件-关键要点-Americas Technology_ Hardware_ Communacopia + Technology Conference 2025_ CommTech & IT Hardware — Key Takeaways/美洲科技硬件_Communacopia + 2025 年科技大会_通信技术与 IT 硬件-关键要点-Americas Technology_ Hardware_ Communacopia + Technology Conference 2025_ CommTech & IT Hardware — Key Takeaways+布局.json",
+    "model": "documents/研报/美洲科技硬件_Communacopia + 2025 年科技大会_通信技术与 IT 硬件-关键要点-Americas Technology_ Hardware_ Communacopia + Technology Conference 2025_ CommTech & IT Hardware — Key Takeaways/fe3d61fe-46ed-4993-9f93-e32a0654650d_model.json"
+  },
+  "source": "GS",
+  "source_full_name": "Goldman Sachs",
+  "source_account": "GS",
+  "title": "Americas Technology: Hardware: Communacopia + Technology Conference 2025:",
+  "subtitle": "CommTech & IT Hardware Key Takeaways",
+  "language": "en",
+  "publish_date_raw": "11 September 2025",
+  "publish_date_iso": "2025-09-11T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1757548800,
+  "ingest_time": 1771156245,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 17,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 168,
+      "image": 3,
+      "header": 53,
+      "footer": 17,
+      "table": 1,
+      "page_number": 16,
+      "list": 3
+    },
+    "table_count": 1,
+    "image_count": 3,
+    "text_count": 168,
+    "list_count": 3
+  },
+  "tickers": [
+    "AMP",
+    "ANET",
+    "AXON",
+    "CSCO",
+    "DELL",
+    "FFIV",
+    "GS",
+    "HPE",
+    "HPQ",
+    "NTAP",
+    "SMCI"
+  ],
+  "primary_ticker": "HPQ",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "capacity",
+    "performance",
+    "latency",
+    "better",
+    "worse"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ANET",
+      "AXON",
+      "DELL",
+      "FFIV",
+      "HPE",
+      "HPQ",
+      "NTAP",
+      "SMCI"
+    ],
+    "candidate_count": 10,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 8,
+      "USES_TECHNOLOGY": 2
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 8,
+      "USES_TECHNOLOGY": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 10,
+        "accepted_candidate_count": 10,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "HPQ",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are Neutral-rated on HPQ with a 12-month target price of $28 reflecting 7.5X NTM+1Y EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "FFIV",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are Neutral rated on FFIV with a 12-month target price of $315 based on 18X NTM+1Y EPS forecast.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ANET",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are Buy-rated on ANET with a 12-month target price of $155 based on 40X our NTM+1Y EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "FFIV",
+        "target_eid_candidate": "AXON",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "and (c) growing AI PC adoption. INGM emphasized the strength its distribution business is observing in relation to PCs, smartphones, and networking refresh. For FFIV, the ongoing refresh of aging ADCs has benefited the company's Systems segment, and views its ",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "DELL",
+        "target_eid_candidate": "HPE",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "opportunity on the horizon. First on AI servers, 650 Group observes that DELL is gaining share from SMCI at the high end of the market & HPE is growing but remains margin conscious. That said, 650 Group expects that by 2027, some of the more sophisticated neoc",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ANET",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "AI infrastructure demand remains robust. Companies exposed to AI infrastructure are seeing demand strength across an increasingly diversified group of customers. 650 Group expects hyperscaler and tier 2 cloud demand for data center infrastructure should contin",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "HPQ",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "AI PCs adoption continues to grow, with AI PCs representing  $\\sim 25\\%$  of HPQ's overall PC shipments 3Q, ahead of initial expectations for  $\\sim 25\\%$  of shipments by year end. HPQ reiterated its expectations for AI PCs to represent  $\\sim 50\\%$  of total",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "FFIV",
+        "target_eid_candidate": "METRIC_EPS",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are Neutral rated on FFIV with a 12-month target price of $315 based on 18X NTM+1Y EPS forecast.",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AXON",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "- Sizable opportunity in nascent markets including enterprise, federal, and international. AXON sees ample runway in a number of adjacent, more nascent markets including enterprise, federal, international, and corrections. Specifically, management is bullish o",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ANET",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "ANET to benefit from diversifying AI customer base as networking product innovation cycles accelerate. ANET reiterated its expectation to at least generate  $750 mn back-end AI networking revenue and$ 750 mn in AI front-end networking revenue in 2025, supporte",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1757548800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

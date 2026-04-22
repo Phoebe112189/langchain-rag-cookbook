@@ -1,0 +1,123 @@
+# 删除报告：扩展强化学习_环境_奖励_代理_扩展数据__基础设施瓶颈与变革_蒸馏_数据护城河_递归式自我提升_强化学习训练_中国加速卡.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/扩展强化学习_环境_奖励_代理_扩展数据__基础设施瓶颈与变革_蒸馏_数据护城河_递归式自我提升_强化学习训练_中国加速卡.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__doc__a8566309.md
+
+## 统计
+- 原始行数: 437
+- 正则后行数: 383
+- 最终行数: 383
+- 正则删除行数(估算): 52
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 52
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCc3yKIK33L2dEkdibIxRxBNhvh94kTcXbZugZ8EYyN5Rhs7T8ywgnMicxA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcciau0uWbvOsroJ9cY7pcNx8raR6WviarialTPFic0vC8EMibk51dPsOknQw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcqKiaxe620nQ4eqqCKWQGLsuu8ibiaVn82Lk5FZfUxKGyZ6ddqQEwhHllg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCc40libEtyoNXrk0xE6hpdoFksEhVsdvT1OZiaOTJz1ia5A7TPv1KJabNibA/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcHtNiaNWcH9osiamFSOGjcqYeDR4ia6nsGsm4zaiaC1Hd2pjjcHnRYCv9iag/640?wx_fmt=png&from=appmsg)
+- 研究最流行的强化学习算法之一，有助于我们了解强化学习在推理方面的复杂程度。组相对策略优化 (GRPO) 是一种常用算法，DeepSeek 正是用它训练 R1 的。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcznGQbiaoGy1HdeclJsySNkb3E6y0jcBOYwF4DytTqMnGWKBfAs0eCjA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcPjEgRIDcbfVvF0Cdiac2O4j16Rbic1OFibw0XmicF6fia0Jr5icNSRlyWlJw/640?wx_fmt=png&from=appmsg)
+- 来源：Shao 等人。
+- 从概念上讲，强化学习下模型的主要目标是最大化总奖励。例如，如果训练一个模型下国际象棋，它的主要目标是在不违反任何规则的情况下赢得比赛。该模型可以下国际象棋，并通过在不同情况下找出哪些走法有助于获胜来不断改进。模型可以通过其运行的环境获得反馈。我们稍后会深入讨论这一点，但在国际象棋的例子中，它可以被认为是模型可以与之交互的棋盘和棋子。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCciaMDrg4g2qKGQv4INkwI5Im2ptyDyHmuCrWLvjOWP2R3lrEZguNo4ow/640?wx_fmt=png&from=appmsg)
+- 来源：Mirhoseini 等人。
+- 这引导模型最小化重要因素：线长、拥塞和密度。需要注意的是，即使对于一个相对简单的奖励函数，设置起来也并非易事。拥塞和密度都有标量值来调整其重要性（用 Alpha 和 Gamma 表示）。这些值是经过大量实验后得出的，基于工程师想要做出的权衡，最终确定线长是最重要的因素。  
+- 推理能力不仅有助于数学运算，也有助于完成许多其他任务，包括不可验证的任务。例如，在很多情况下，推理能力帮助模型更好地区分哪些情况需要拒绝，哪些情况不需要拒绝。然而，不可否认的是，在不可验证的领域，某些因素也比其他因素更重要。例如，模型人格会严重影响写作风格。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcMUqUJpMDLH0GiaAAMqbT6Rg646jQ47U9T1jVluKHVFgJo9eq43ERZsg/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- 不可验证领域的强化学习也更加不稳定——GPT-4o 的谄媚行为部分源于 OpenAI 对用户偏好数据进行强化学习。这是一个善意的奖励函数导致不良行为的例子。  
+- 阿里巴巴的 Qwen-3 也采用了 LLM 作为评判者的做法，它利用大量合成数据并结合 LLM-Judges 在没有参考答案的情况下提供信号。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcgqpAMmugZEGgIV9jqNySFrRtyDxaAo7d8OibAuLTN2p6cwy8rASj1Vg/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCclk7D5ic2zr4R95ibXo5r96xoVy6WXL0x6sO9Vash0iawIDiaFS7UMflcXg/640?wx_fmt=gif&from=appmsg)
+- 来源：Popov 等人。
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcib2JwGRqFc2MOsej8h4RBmVPTibIXwVdvCibC6hZr6K2ozAkvibrRz4DZA/640?wx_fmt=gif&from=appmsg)
+- 来源：Code Bullet
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcjylPv4YD4KWTfDKMpvrsZuR34pyRlcOh35qcz4PWgPYiaTmzL7fTsUQ/640?wx_fmt=png&from=appmsg)
+- 来源：Anthropic Claude 4系统卡
+- 数据和样本效率 
+- 乍一看，强化学习似乎非常具有样本效率：在训练 Qwen 模型的“推理强化学习”阶段，查询-答案对的数量不到 4000 对。这使得其性能相对于基础模型有了显著提升，并声称其样本效率很高。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcVAqaegFa1ZgcObZeBATHdqnibwWib6dh1icJqRg1txCbSWVbASQoGsI8g/640?wx_fmt=png&from=appmsg)
+- 来源：Mercor。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCccBlNR9421sod1pNnYMpGiajMcCf8TIlHEpbCicGb49JCJB287T5VMaNQ/640?wx_fmt=png&from=appmsg)
+- 来源：METR
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcZv00WrHxm7tHs7Bmic0amyIoSMxPJnAWf2icxP6bpGQmx3YRJBy1mLkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcznGQbiaoGy1HdeclJsySNkb3E6y0jcBOYwF4DytTqMnGWKBfAs0eCjA/640?wx_fmt=png&from=appmsg)
+- 强化学习的所有阶段都需要推理，但推理并不需要像训练前时代那样集中化。强化学习需要大量的计算，但不需要位于同一位置。  
+- 在硬件设计方面，推理能力的增强和长远代理任务使得内存变得更加重要。强化学习比预训练使用的 FLOP 更少，但仍然需要大量的内存。长远来看，硬件开发将会随之改变，以适应这一变化。这包括网络拓扑等其他因素。我们认为强化学习改变的不仅仅是硬件设计，它还在改变研究的组织方式。    
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcN5b6WROQe9GdOAnsK5BFDKpV9XicXe3bWrBRX7pCiaon6ibn4Ct9MA1yA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis加速器模型
+- 字节跳动和阿里巴巴也都在开发自己的定制芯片，我们正在加速器模型中密切跟踪这些芯片。  
+- 我们预计，由于新范式的出现，Anthropic 将对其 Claude 模型发布比以前更多的更新。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcuZyQVKDxicGQDxPycPuXH8Mewb3oHHVpYKM8Ls5MdNCntLkX7Ia6K4g/640?wx_fmt=png&from=appmsg)
+- 来源：Anthropic Claude 4系统卡
+- Zürich’s population density is \*\*≈ 4 586 people /km²\*\*  
+- (using population = 402 762 and area = 87.88 km²).  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcibIVgFoCtRfEibs5NL8aoMANvutWFHASmXL3VBAU3v3zwOly6lOeicgHA/640?wx_fmt=png&from=appmsg)
+- 来源：王等人。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcxDFAtUTPiaEmXCHTPFicibibpUibqN1BcficiaNoAAIvicBHRqY6fBm5rKqSbg/640?wx_fmt=png&from=appmsg)
+- 来源：王等人。
+- 我们预计这种行为不仅仅适用于棋盘游戏。这会无意中教会模型在新的、未经训练的场景中产生幻觉，将错误的推理扩展到更广泛的情境中。使用推理模型作为裁判会在一定程度上有助于解决这个问题，因为它们可以纠正整个推理轨迹。其他想法包括更具体的奖励信号，对每个标记进行不同的奖励，惩罚错误的逻辑，同时奖励正确的答案。  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCc3yKIK33L2dEkdibIxRxBNhvh94kTcXbZugZ8EYyN5Rhs7T8ywgnMicxA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcciau0uWbvOsroJ9cY7pcNx8raR6WviarialTPFic0vC8EMibk51dPsOknQw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcqKiaxe620nQ4eqqCKWQGLsuu8ibiaVn82Lk5FZfUxKGyZ6ddqQEwhHllg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCc40libEtyoNXrk0xE6hpdoFksEhVsdvT1OZiaOTJz1ia5A7TPv1KJabNibA/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcHtNiaNWcH9osiamFSOGjcqYeDR4ia6nsGsm4zaiaC1Hd2pjjcHnRYCv9iag/640?wx_fmt=png&from=appmsg)
+- 研究最流行的强化学习算法之一，有助于我们了解强化学习在推理方面的复杂程度。组相对策略优化 (GRPO) 是一种常用算法，DeepSeek 正是用它训练 R1 的。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcznGQbiaoGy1HdeclJsySNkb3E6y0jcBOYwF4DytTqMnGWKBfAs0eCjA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcPjEgRIDcbfVvF0Cdiac2O4j16Rbic1OFibw0XmicF6fia0Jr5icNSRlyWlJw/640?wx_fmt=png&from=appmsg)
+- 来源：Shao 等人。
+- 从概念上讲，强化学习下模型的主要目标是最大化总奖励。例如，如果训练一个模型下国际象棋，它的主要目标是在不违反任何规则的情况下赢得比赛。该模型可以下国际象棋，并通过在不同情况下找出哪些走法有助于获胜来不断改进。模型可以通过其运行的环境获得反馈。我们稍后会深入讨论这一点，但在国际象棋的例子中，它可以被认为是模型可以与之交互的棋盘和棋子。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCciaMDrg4g2qKGQv4INkwI5Im2ptyDyHmuCrWLvjOWP2R3lrEZguNo4ow/640?wx_fmt=png&from=appmsg)
+- 来源：Mirhoseini 等人。
+- 这引导模型最小化重要因素：线长、拥塞和密度。需要注意的是，即使对于一个相对简单的奖励函数，设置起来也并非易事。拥塞和密度都有标量值来调整其重要性（用 Alpha 和 Gamma 表示）。这些值是经过大量实验后得出的，基于工程师想要做出的权衡，最终确定线长是最重要的因素。  
+- 推理能力不仅有助于数学运算，也有助于完成许多其他任务，包括不可验证的任务。例如，在很多情况下，推理能力帮助模型更好地区分哪些情况需要拒绝，哪些情况不需要拒绝。然而，不可否认的是，在不可验证的领域，某些因素也比其他因素更重要。例如，模型人格会严重影响写作风格。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcMUqUJpMDLH0GiaAAMqbT6Rg646jQ47U9T1jVluKHVFgJo9eq43ERZsg/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- 不可验证领域的强化学习也更加不稳定——GPT-4o 的谄媚行为部分源于 OpenAI 对用户偏好数据进行强化学习。这是一个善意的奖励函数导致不良行为的例子。  
+- 阿里巴巴的 Qwen-3 也采用了 LLM 作为评判者的做法，它利用大量合成数据并结合 LLM-Judges 在没有参考答案的情况下提供信号。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcgqpAMmugZEGgIV9jqNySFrRtyDxaAo7d8OibAuLTN2p6cwy8rASj1Vg/640?wx_fmt=png&from=appmsg)
+- 来源：OpenAI
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCclk7D5ic2zr4R95ibXo5r96xoVy6WXL0x6sO9Vash0iawIDiaFS7UMflcXg/640?wx_fmt=gif&from=appmsg)
+- 来源：Popov 等人。
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcib2JwGRqFc2MOsej8h4RBmVPTibIXwVdvCibC6hZr6K2ozAkvibrRz4DZA/640?wx_fmt=gif&from=appmsg)
+- 来源：Code Bullet
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcjylPv4YD4KWTfDKMpvrsZuR34pyRlcOh35qcz4PWgPYiaTmzL7fTsUQ/640?wx_fmt=png&from=appmsg)
+- 来源：Anthropic Claude 4系统卡
+- 数据和样本效率 
+- 乍一看，强化学习似乎非常具有样本效率：在训练 Qwen 模型的“推理强化学习”阶段，查询-答案对的数量不到 4000 对。这使得其性能相对于基础模型有了显著提升，并声称其样本效率很高。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcVAqaegFa1ZgcObZeBATHdqnibwWib6dh1icJqRg1txCbSWVbASQoGsI8g/640?wx_fmt=png&from=appmsg)
+- 来源：Mercor。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCccBlNR9421sod1pNnYMpGiajMcCf8TIlHEpbCicGb49JCJB287T5VMaNQ/640?wx_fmt=png&from=appmsg)
+- 来源：METR
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcZv00WrHxm7tHs7Bmic0amyIoSMxPJnAWf2icxP6bpGQmx3YRJBy1mLkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcznGQbiaoGy1HdeclJsySNkb3E6y0jcBOYwF4DytTqMnGWKBfAs0eCjA/640?wx_fmt=png&from=appmsg)
+- 强化学习的所有阶段都需要推理，但推理并不需要像训练前时代那样集中化。强化学习需要大量的计算，但不需要位于同一位置。  
+- 在硬件设计方面，推理能力的增强和长远代理任务使得内存变得更加重要。强化学习比预训练使用的 FLOP 更少，但仍然需要大量的内存。长远来看，硬件开发将会随之改变，以适应这一变化。这包括网络拓扑等其他因素。我们认为强化学习改变的不仅仅是硬件设计，它还在改变研究的组织方式。    
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcN5b6WROQe9GdOAnsK5BFDKpV9XicXe3bWrBRX7pCiaon6ibn4Ct9MA1yA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis加速器模型
+- 字节跳动和阿里巴巴也都在开发自己的定制芯片，我们正在加速器模型中密切跟踪这些芯片。  
+- 我们预计，由于新范式的出现，Anthropic 将对其 Claude 模型发布比以前更多的更新。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcuZyQVKDxicGQDxPycPuXH8Mewb3oHHVpYKM8Ls5MdNCntLkX7Ia6K4g/640?wx_fmt=png&from=appmsg)
+- 来源：Anthropic Claude 4系统卡
+- Zürich’s population density is \*\*≈ 4 586 people /km²\*\*  
+- (using population = 402 762 and area = 87.88 km²).  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcibIVgFoCtRfEibs5NL8aoMANvutWFHASmXL3VBAU3v3zwOly6lOeicgHA/640?wx_fmt=png&from=appmsg)
+- 来源：王等人。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhI3O8U3MQKp1Oibu688MLUCcxDFAtUTPiaEmXCHTPFicibibpUibqN1BcficiaNoAAIvicBHRqY6fBm5rKqSbg/640?wx_fmt=png&from=appmsg)
+- 来源：王等人。
+- 我们预计这种行为不仅仅适用于棋盘游戏。这会无意中教会模型在新的、未经训练的场景中产生幻觉，将错误的推理扩展到更广泛的情境中。使用推理模型作为裁判会在一定程度上有助于解决这个问题，因为它们可以纠正整个推理轨迹。其他想法包括更具体的奖励信号，对每个标记进行不同的奖励，惩罚错误的逻辑，同时奖励正确的答案。  

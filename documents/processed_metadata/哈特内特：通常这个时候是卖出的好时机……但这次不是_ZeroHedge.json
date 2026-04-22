@@ -1,0 +1,221 @@
+{
+    "company_focus": "Bank of America (BofA) Global Research",
+    "entities": [
+        {
+            "name": "Bank of America",
+            "type": "Company"
+        },
+        {
+            "name": "Michael Hartnett",
+            "type": "Person"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Donald Trump",
+            "type": "Person"
+        },
+        {
+            "name": "Bank of Greenland",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Macro"
+        },
+        {
+            "name": "DXY",
+            "type": "Macro"
+        },
+        {
+            "name": "Gold",
+            "type": "Product"
+        },
+        {
+            "name": "Oil",
+            "type": "Product"
+        },
+        {
+            "name": "Copper",
+            "type": "Product"
+        },
+        {
+            "name": "US Treasuries",
+            "type": "Product"
+        },
+        {
+            "name": "BofA Bull & Bear Indicator",
+            "type": "Metric"
+        },
+        {
+            "name": "CPI",
+            "type": "Metric"
+        },
+        {
+            "name": "Unemployment Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "Money Market Funds",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Michael Hartnett",
+            "target": "S&P 500",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "14% EPS growth",
+                "numeric_value": 0.14,
+                "unit": "percentage",
+                "logic": "The consensus for S&P 500 EPS growth is 14%, reflecting expectations of economic prosperity.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "BofA Bull & Bear Indicator",
+            "target": "Market Sentiment",
+            "type": "SIGNAL_GENERATION",
+            "properties": {
+                "year": "2025-12",
+                "value": "9.0 (Sell Signal)",
+                "numeric_value": 9.0,
+                "unit": "index_points",
+                "logic": "A sell signal was triggered as the indicator hit 9.0, meaning extremely bullish sentiment usually precedes a correction.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Money Market Funds",
+            "target": "Capital Flow",
+            "type": "METRIC_RECORD",
+            "properties": {
+                "year": "2026-01",
+                "value": "$148.5 billion inflow",
+                "numeric_value": 148500000000.0,
+                "unit": "USD",
+                "logic": "The first week of 2026 saw $148.5bn flow into cash markets, the 3rd biggest inflow ever.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Donald Trump",
+            "target": "US Treasuries",
+            "type": "POLICY_INTERVENTION",
+            "properties": {
+                "year": "2026-E",
+                "value": "$1 trillion debt increase",
+                "numeric_value": 1000000000000.0,
+                "unit": "USD",
+                "logic": "US Treasuries will increase by $1tn in the next 100 days, necessitating QE to maintain demand.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "War Events",
+            "target": "Oil",
+            "type": "HISTORICAL_RETURN",
+            "properties": {
+                "year": "Post-1939",
+                "value": "8.3%",
+                "numeric_value": 0.083,
+                "unit": "percentage",
+                "logic": "Median 3-month return for Oil after major geopolitical/war events.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "War Events",
+            "target": "Gold",
+            "type": "HISTORICAL_RETURN",
+            "properties": {
+                "year": "Post-1939",
+                "value": "18.9%",
+                "numeric_value": 0.189,
+                "unit": "percentage",
+                "logic": "Median 6-month return for Gold after major geopolitical/war events.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Donald Trump",
+            "target": "Approval Rating",
+            "type": "POLITICAL_METRIC",
+            "properties": {
+                "year": "2026",
+                "value": "43%",
+                "numeric_value": 0.43,
+                "unit": "percentage",
+                "logic": "Trump's approval rating is near record lows at 43%, pressuring for anti-inflation policies.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Michael Hartnett",
+            "target": "USD",
+            "type": "CONTRA_TRADE_STRATEGY",
+            "properties": {
+                "year": "2026",
+                "value": "Long USD",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Hartnett suggests it's the best time to go long USD as a contrarian play against debt devaluation efforts.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Bank of America",
+            "target": "Private Wealth AUM",
+            "type": "FINANCIAL_METRIC",
+            "properties": {
+                "year": "2026-01",
+                "value": "$4.3 trillion",
+                "numeric_value": 4300000000000.0,
+                "unit": "USD",
+                "logic": "Private wealth AUM at BofA started the year at $4.3tn with 64.2% in stocks.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Michael Hartnett",
+            "target": "Cycle Rotation",
+            "type": "INVESTMENT_STRATEGY",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Long Prosperity, Short Bubble",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Suggests rotating into banks, materials, and value cyclical stocks while underweighting AI 'bubble' debt.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Bank of Greenland",
+            "target": "Stock Price",
+            "type": "MARKET_REACTION",
+            "properties": {
+                "year": "2026-01",
+                "value": "+33%",
+                "numeric_value": 0.33,
+                "unit": "percentage",
+                "logic": "Shares rose 33% in 4 days due to speculation about the 'Greenland New Deal'.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

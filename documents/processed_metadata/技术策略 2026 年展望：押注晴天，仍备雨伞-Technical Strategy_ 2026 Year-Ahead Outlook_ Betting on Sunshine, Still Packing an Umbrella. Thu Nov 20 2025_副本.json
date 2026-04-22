@@ -1,0 +1,209 @@
+{
+    "company_focus": "Global Market Technical Strategy / UBS",
+    "entities": [
+        {
+            "name": "UBS",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Macro"
+        },
+        {
+            "name": "Russell 2000",
+            "type": "Macro"
+        },
+        {
+            "name": "NASDAQ",
+            "type": "Macro"
+        },
+        {
+            "name": "US 10-Year Treasury",
+            "type": "Product"
+        },
+        {
+            "name": "Gold",
+            "type": "Product"
+        },
+        {
+            "name": "Bitcoin",
+            "type": "Product"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "Apple",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "Alphabet",
+            "type": "Company"
+        },
+        {
+            "name": "Tesla",
+            "type": "Company"
+        },
+        {
+            "name": "MAG7",
+            "type": "Sector"
+        },
+        {
+            "name": "Growth Stocks",
+            "type": "Sector"
+        },
+        {
+            "name": "Value Stocks",
+            "type": "Sector"
+        },
+        {
+            "name": "Small Caps",
+            "type": "Sector"
+        },
+        {
+            "name": "Yields",
+            "type": "Metric"
+        },
+        {
+            "name": "Support Levels",
+            "type": "Metric"
+        },
+        {
+            "name": "Resistance Levels",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "UBS",
+            "target": "S&P 500",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "Upside Potential to 6,600 - 7,000",
+                "numeric_value": 6800.0,
+                "unit": "index_points",
+                "logic": "UBS 技术策略预计标普 500 指数在 2026 年将继续保持牛市趋势，目标区间上移至 6,600 至 7,000 点。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "S&P 500",
+            "target": "Support Levels",
+            "type": "TECHNICAL_INDICATOR",
+            "properties": {
+                "year": "2026",
+                "value": "5,650 - 5,850",
+                "numeric_value": 5750.0,
+                "unit": "index_points",
+                "logic": "关键的下行支撑区域位于 5,650 至 5,850 点之间，这是『备好雨伞』策略的核心参考。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Russell 2000",
+            "target": "Small Caps",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2026",
+                "value": "Relative Strength Improving",
+                "logic": "随着市场广度的扩大，罗素 2000 指数代表的小盘股在 2026 年预计将表现出更强的相对强度。",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "UBS",
+            "target": "US 10-Year Treasury",
+            "type": "YIELD_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "4.50% - 4.75%",
+                "numeric_value": 0.0463,
+                "unit": "percentage",
+                "logic": "预计 10 年期美债收益率将维持在 4.50% 以上的高位震荡，这对估值构成压力。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Gold",
+            "target": "Price Target",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "$2,800 - $3,000",
+                "numeric_value": 2900.0,
+                "unit": "USD/oz",
+                "logic": "作为地缘政治和通胀的避险工具，黄金技术目标指向 2,800 至 3,000 美元。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MAG7",
+            "target": "Market Concentration",
+            "type": "TECHNICAL_OBSERVATION",
+            "properties": {
+                "year": "2026",
+                "value": "Diverging performance",
+                "logic": "七巨头（MAG7）内部表现将出现分化，不再是整齐划一的上涨趋势。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bitcoin",
+            "target": "Price Target",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "$100,000+",
+                "numeric_value": 100000.0,
+                "unit": "USD",
+                "logic": "技术突破暗示比特币有潜力在 2026 年挑战并站稳 10 万美元大关。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Nvidia",
+            "target": "Bullish Trend",
+            "type": "TECHNICAL_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Leader with support at $130",
+                "logic": "英伟达仍是技术面领头羊，其关键技术支撑位在 130 美元附近。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Value Stocks",
+            "target": "Relative Rotation",
+            "type": "MARKET_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Catching up",
+                "logic": "2026 年将看到价值股对成长股的追赶行情，资金轮动特征明显。",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        }
+    ]
+}

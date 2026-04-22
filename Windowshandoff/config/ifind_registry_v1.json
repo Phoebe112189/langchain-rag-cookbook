@@ -1,0 +1,164 @@
+{
+  "version": "v1",
+  "owner": "quant_agent_bootstrap",
+  "notes": "Structured-first registry. Exclude FDA + industry L2/L3 for phase-1.",
+  "datasets": [
+    {
+      "dataset_name": "security_master_raw",
+      "source_file": "上市公司一览.xlsx",
+      "enabled": true,
+      "grain": "security_snapshot",
+      "primary_keys": [
+        "股票代码"
+      ],
+      "update_cadence": "monthly_or_weekly",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "none"
+    },
+    {
+      "dataset_name": "company_valuation_snapshot_raw",
+      "source_file": "公司估值分析260319.xlsx",
+      "enabled": true,
+      "grain": "security_snapshot",
+      "primary_keys": [
+        "证券代码"
+      ],
+      "update_cadence": "daily",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "none"
+    },
+    {
+      "dataset_name": "market_trade_exchange_daily_raw",
+      "source_file": "市场交易统计(交易所公布250101-260319).xlsx",
+      "enabled": true,
+      "grain": "daily_market",
+      "primary_keys": [
+        "时间"
+      ],
+      "update_cadence": "daily",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "summary_only"
+    },
+    {
+      "dataset_name": "market_trade_ifind_daily_raw",
+      "source_file": "市场交易统计(同花顺统计).xlsx",
+      "enabled": true,
+      "grain": "daily_market",
+      "primary_keys": [
+        "时间"
+      ],
+      "update_cadence": "daily",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "summary_only"
+    },
+    {
+      "dataset_name": "market_valuation_daily_raw",
+      "source_file": "市场估值分析260101-260319.xlsx",
+      "enabled": true,
+      "grain": "daily_market",
+      "primary_keys": [
+        "日期"
+      ],
+      "update_cadence": "daily",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "summary_only"
+    },
+    {
+      "dataset_name": "etf_snapshot_daily_raw",
+      "source_file": "美股ETF行情统计260318.xlsx",
+      "enabled": true,
+      "grain": "etf_snapshot",
+      "primary_keys": [
+        "证券代码"
+      ],
+      "update_cadence": "daily",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "none"
+    },
+    {
+      "dataset_name": "solvency_factor_periodic_raw",
+      "source_file": "偿债能力25年三大指数成分股.xlsx",
+      "enabled": true,
+      "grain": "security_periodic",
+      "primary_keys": [
+        "证券代码"
+      ],
+      "update_cadence": "quarterly",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "none"
+    },
+    {
+      "dataset_name": "industry_valuation_l1_raw",
+      "source_file": "行业规模与估值一级.xlsx",
+      "enabled": true,
+      "grain": "industry_snapshot_l1",
+      "primary_keys": [
+        "行业"
+      ],
+      "update_cadence": "daily_or_weekly",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "summary_only"
+    },
+    {
+      "dataset_name": "industry_valuation_l4_raw",
+      "source_file": "行业规模与估值四级数据.xlsx",
+      "enabled": true,
+      "grain": "industry_snapshot_l4",
+      "primary_keys": [
+        "行业"
+      ],
+      "update_cadence": "daily",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "summary_only"
+    },
+    {
+      "dataset_name": "industry_trade_l4_daily_raw",
+      "source_file": "行业交易统计260318四级（需每日导出）.xlsx",
+      "enabled": true,
+      "grain": "industry_daily_l4",
+      "primary_keys": [
+        "行业代码"
+      ],
+      "update_cadence": "daily",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "summary_only"
+    },
+    {
+      "dataset_name": "fda_event_calendar_raw",
+      "source_file": "FDA医药审批260319.xlsx",
+      "enabled": false,
+      "grain": "event_calendar",
+      "primary_keys": [
+        "证券代码",
+        "药品名称"
+      ],
+      "update_cadence": "daily",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "summary_only"
+    },
+    {
+      "dataset_name": "industry_valuation_l2_raw",
+      "source_file": "行业规模与估值二级.xlsx",
+      "enabled": false,
+      "grain": "industry_snapshot_l2",
+      "primary_keys": [
+        "行业"
+      ],
+      "update_cadence": "daily_or_weekly",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "none"
+    },
+    {
+      "dataset_name": "industry_valuation_l3_raw",
+      "source_file": "行业规模与估值三级.xlsx",
+      "enabled": false,
+      "grain": "industry_snapshot_l3",
+      "primary_keys": [
+        "行业"
+      ],
+      "update_cadence": "daily_or_weekly",
+      "storage_target": "structured_fact_store",
+      "vectorization_policy": "none"
+    }
+  ]
+}

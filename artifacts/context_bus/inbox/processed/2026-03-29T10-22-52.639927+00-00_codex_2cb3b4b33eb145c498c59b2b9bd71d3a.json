@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "legacy-session-transcript:transcript_019c9422_structured",
+  "thread_id": null,
+  "task_id": "legacy_migration",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T10:22:52.639927+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "transcript",
+    "codex",
+    "turn_317"
+  ],
+  "excerpt": "user: 好的，整理判定表\nassistant: | rule_id | 触发模式（输入） | 文档类型 | publish_date_iso 处理 | observation_start | observation_end | valid_thru | L2置信度建议 | 备注 |\n|---|---|---|---|---|---|---|---|---|\n| `L1_EXACT_TS` | 明确时间戳：`YYYY-MM-DD HH:mm TZ` / `Month DD, YYYY HH:mm TZ` | 通用 | 直接取显式发布日期（转UTC） | 同时间点 | 同时间点 | 空 | 0.95 | 最优先，非L2但列入总表 |\n| `QTR_MAP_V1` | `2024Q1` / `Q1 2024` | 财报/宏观 | 若无显式发布日，保持空或走其他规则 | `2024-01-01` | `2024-03-31` | 空 | 0.88 | 季度区间映射 |\n| `FY_QTR_MAP_V1` | `FY24 Q4` | 财报 | 同上 | 需财年锚点计算 | 需财年锚点计算 | 空 | 0.82 | 无财年锚点则降L3 |\n| `FY_YEAR_MAP_V1` | `FY2023` / `full year 2023` | 财报/研究 | 同上 | `2023-01-01`（或财年起点） | `2023-12-31`（或财年终点） | 空 | 0.84 | 财年≠自然年需公司锚点 |\n| `MONTH_MAP_V1` | `Jan 2026` / `2026-01` | 新闻/宏观/研究 | 同上 | `2026-01-01` | `2026-01-31` | 空 | 0.80 | 月末按自然月 |\n| `EVENT_DAY_V1` | `on March 5`/`于2026年3月5日宣布` | 新闻事件 | 若该日",
+  "summary": "user: 好的，整理判定表\nassistant: | rule_id | 触发模式（输入） | 文档类型 | publish_date_iso 处理 | observation_start | observation_end | valid_thru | L2置信度建议 | 备注 |\n|---|---|---|---|---|---|---|---|---|\n| `L1_EXACT_TS` | 明确时间戳：`YYYY-MM-DD HH:mm TZ` / `Month DD, YYYY HH:mm TZ` | 通用 | 直接取显式发布日期（转UTC） | 同时间点 | 同时间点 | 空 | 0.95 | 最优先，非L2但列入总表 |\n| `QTR_MAP_V1` | `2024Q1` / `Q1 2024` | 财报/宏观 | 若无显式发布日，保持空或走其他规则 | `2024-01-01` | `2024-03-31` | 空 | 0.88 | 季度区间映射 |\n| `FY_QTR_MAP_V1` | `FY24 Q4` | 财报 | 同上 | 需财年锚点计算 | 需财年锚点计算 | 空 | 0.82 | 无财年锚点则降L3 |\n| `FY_YEAR_MAP_V1` | `FY2023` / `full year 2023` | 财报/研究 | 同上 | `2023-01-01`（或财年起点） | `2023-12-31`（或财年终点） | 空 | 0.84 | 财年≠自然年需公司锚点 |\n| `MONTH_MAP_V1` | `Jan 2026` / `2026-01` | 新闻/宏观/研究 | 同上 | `2026-01-01` | `2026-01-31` | 空 | 0.80 | 月末按自然月 |\n| `EVENT_DAY_V1` | `on March 5`/`于2026年3月5日宣布` | 新闻事件 | 若该日",
+  "payload": {
+    "user_text_excerpt": "好的，整理判定表",
+    "assistant_text_excerpt": "| rule_id | 触发模式（输入） | 文档类型 | publish_date_iso 处理 | observation_start | observation_end | valid_thru | L2置信度建议 | 备注 |\n|---|---|---|---|---|---|---|---|---|\n| `L1_EXACT_TS` | 明确时间戳：`YYYY-MM-DD HH:mm TZ` / `Month DD, YYYY HH:mm TZ` | 通用 | 直接取显式发布日期（转UTC） | 同时间点 | 同时间点 | 空 | 0.95 | 最优先，非L2但列入总表 |\n| `QTR_MAP_V1` | `2024Q1` / `Q1 2024` | 财报/宏观 | 若无显式发布日，保持空或走其他规则 | `2024-01-01` | `2024-03-31` | 空 | 0.88 | 季度区间映射 |\n| `FY_QTR_MAP_V1` | `FY24 Q4` | 财报 | 同上 | 需财年锚点计算 | 需财年锚点计算 | 空 | 0.82 | 无财年锚点则降L3 |\n| `FY_YEAR_MAP_V1` | `FY2023` / `full year 2023` | 财报/研究 | 同上 | `2023-01-01`（或财年起点） | `2023-12-31`（或财年终点） | 空 | 0.84 | 财年≠自然年需公司锚点 |\n| `MONTH_MAP_V1` | `Jan 2026` / `2026-01` | 新闻/宏观/研究 | 同上 | `2026-01-01` | `2026-01-31` | 空 | 0.80 | 月末按自然月 |\n| `EVENT_DAY_V1` | `on March 5`/`于2026年3月5日宣布` | 新闻事件 | 若该日期明确为发布日可同步写入 | `2026-03-05` | `2026-03-05` | 空 | 0.86 | 事件发生时点 |\n| `POLICY_EFFECTIVE_V1` | `effective from ...` / `生效于...` | 政策监管 | 发布日用公告日期 | 生效日 | 生效日 | 空 | 0.90 | 公告日与生效日分离 |\n| `FORECAST_12M_V1` | `next 12 months` / `未来12个月` | 预测研究 | 需有发布日锚点 | publish_date | publish_date+12M | publish_date+12M | 0.83 | 无发布日锚点则降L3 |\n| `FORECAST_YE_V1` | `2026E` / `FY26E` | 预测研究 | 同上 | `2026-01-01`（或财年起点） | `2026-12-31`（或财年终点） | observation_end | 0.81 | 预测窗口必须可追溯 |\n| `RESTATEMENT_V1` | `revised/restated/correction` + 期别 | 修正重述 | 用修正公告发布日 | 原归属期起点 | 原归属期终点 | 空 | 0.87 | obs保持原期，publish更新 |\n| `RELATIVE_TIME_V1` | `last week/yesterday/this quarter` | 通用 | 不直接改 publish | 依赖发布日锚点换算 | 依赖发布日锚点换算 | 空 | 0.76 | 无锚点禁止写入 |\n| `DATE_ONLY_SAFE_OFFSET_V1` | 只有日级日期，无时分 | 通用 | 可写 `YYYY-MM-DD` | 依据上层规则得出日期 | 同 start 或区间终点 | 空 | 0.78 | `observation_time` 取安全偏移（T+1可交易时点） |\n\n**统一约束（所有规则都要过）**\n- `observation_end >= observation_start`\n- `observation_end` 不得早于事实归属期逻辑\n- `reporting period` 不得写成 `publish_date_iso`\n- 写入时必须附带：`evidence_snippet`, `time_evidence_level`, `rule_id`, `confidence`\n\n**建议附加字段（审计）**\n- `time_evidence_level`: `L1/L2/L3/L4`\n- `time_rule_version`: 如 `v1.0`\n- `evidence_source`: `title/header/body/footer/sour"
+  },
+  "need_raw": false,
+  "importance": 40
+}

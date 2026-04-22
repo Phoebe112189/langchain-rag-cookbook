@@ -1,0 +1,163 @@
+{
+  "status": "ok",
+  "doc_id": "aeeee76b4069",
+  "content_hash": "aeeee76b4069255c87d09874a22359713466c8f1ba1c08d612d9ec9404ddf8ee",
+  "source_folder": "documents/研报/亚洲科技-人工智能需求激增、价格上涨将推动 2026 年上半年每股收益上调；半导体设备（SPE）成下一个受益者，2026 Asia Tech Strategy_ Supercharged AI demand, price hikes to",
+  "source_files": {
+    "md": "documents/研报/亚洲科技-人工智能需求激增、价格上涨将推动 2026 年上半年每股收益上调；半导体设备（SPE）成下一个受益者，2026 Asia Tech Strategy_ Supercharged AI demand, price hikes to/亚洲科技-人工智能需求激增、价格上涨将推动 2026 年上半年每股收益上调；半导体设备（SPE）成下一个受益者，2026 Asia Tech Strategy_ Supercharged AI demand, price hikes to.md",
+    "content_list": "documents/研报/亚洲科技-人工智能需求激增、价格上涨将推动 2026 年上半年每股收益上调；半导体设备（SPE）成下一个受益者，2026 Asia Tech Strategy_ Supercharged AI demand, price hikes to/亚洲科技-人工智能需求激增、价格上涨将推动 2026 年上半年每股收益上调；半导体设备（SPE）成下一个受益者，2026 Asia Tech Strategy_ Supercharged AI demand, price hikes to+内容列表.json",
+    "layout": "documents/研报/亚洲科技-人工智能需求激增、价格上涨将推动 2026 年上半年每股收益上调；半导体设备（SPE）成下一个受益者，2026 Asia Tech Strategy_ Supercharged AI demand, price hikes to/亚洲科技-人工智能需求激增、价格上涨将推动 2026 年上半年每股收益上调；半导体设备（SPE）成下一个受益者，2026 Asia Tech Strategy_ Supercharged AI demand, price hikes to+布局.json",
+    "model": "documents/研报/亚洲科技-人工智能需求激增、价格上涨将推动 2026 年上半年每股收益上调；半导体设备（SPE）成下一个受益者，2026 Asia Tech Strategy_ Supercharged AI demand, price hikes to/ac228863-3a62-409d-b94f-4a45dc754476_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "Asia Tech Strategy: Technology and Telecoms",
+  "subtitle": "Gokul Hariharan AC",
+  "language": "en",
+  "publish_date_raw": "13 October 2025",
+  "publish_date_iso": "2025-10-13T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1760313600,
+  "ingest_time": 1771155840,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 15,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 111,
+      "list": 5,
+      "header": 93,
+      "footer": 2,
+      "page_number": 14,
+      "image": 12,
+      "table": 3
+    },
+    "table_count": 3,
+    "image_count": 12,
+    "text_count": 111,
+    "list_count": 5
+  },
+  "tickers": [
+    "AMD",
+    "AVGO",
+    "JPM",
+    "NVDA",
+    "ORCL"
+  ],
+  "primary_ticker": "NVDA",
+  "causal_signals": [
+    "tco",
+    "capacity",
+    "performance",
+    "better"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMD",
+      "JPM",
+      "NVDA"
+    ],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "SUPPLIES": 2,
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "SUPPLIES": 2,
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "AMD",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "Semi Bubbles require capacity build and that has not yet happened: The way typical semi/tech bubbles happen is when new areas of demand surface really quickly (this time Gen AI since 2023), and the supply chain scrambles to build capacity to accommodate this d",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1760313600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMD",
+        "target_eid_candidate": "NVDA",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "AI foodchain - Google /Broadcom foodchain to see strongest growth followed by NVDA and AMD, AWS likely lower than the rest: Within the Datacenter AI foodchain, we believe the Google TPU food chain is likely to show the fastest growth in 2026, followed by NVDA ",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1760313600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "METRIC_EPS",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We continue to remain positive on the Asian Tech space, as EPS upgrades are again picking up (after a brief pause in May-Aug due to tariff concerns) with continued strong AI infrastructure demand and price hikes spreading to more subsectors in Asian Tech. We e",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1760313600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

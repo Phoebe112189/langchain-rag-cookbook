@@ -1,0 +1,237 @@
+{
+    "company_focus": "MPI Corp (6223.TW)",
+    "entities": [
+        {
+            "name": "MPI Corp",
+            "type": "Company"
+        },
+        {
+            "name": "ASE Technology Holding",
+            "type": "Company"
+        },
+        {
+            "name": "King Yuan Electronics",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "WinWay",
+            "type": "Company"
+        },
+        {
+            "name": "Chunghwa Precision Test",
+            "type": "Company"
+        },
+        {
+            "name": "Chroma",
+            "type": "Company"
+        },
+        {
+            "name": "Hon Precision",
+            "type": "Company"
+        },
+        {
+            "name": "GPTC",
+            "type": "Company"
+        },
+        {
+            "name": "Formfactor",
+            "type": "Company"
+        },
+        {
+            "name": "Technoprobe",
+            "type": "Company"
+        },
+        {
+            "name": "CoWoS",
+            "type": "Product"
+        },
+        {
+            "name": "MEMS Probe Card",
+            "type": "Product"
+        },
+        {
+            "name": "AI ASIC",
+            "type": "Product"
+        },
+        {
+            "name": "Target_Price",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Capacity",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citi",
+            "target": "MPI Corp",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "NT$2,800",
+                "numeric_value": 2800.0,
+                "unit": "NT$",
+                "logic": "We initiate on MPI at Buy/High Risk with TP of NT$2,800 based on transitioning to a structural beneficiary of AI-driven test complexity.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "ASE Technology Holding",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "NT$340",
+                "numeric_value": 340.0,
+                "unit": "NT$",
+                "logic": "We lift TP for ASEH to NT$340.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "King Yuan Electronics",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "NT$330",
+                "numeric_value": 330.0,
+                "unit": "NT$",
+                "logic": "We lift TP for KYEC to NT$330.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "CoWoS",
+            "type": "MARKET_SIZE_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "1.2-1.3m wafers",
+                "numeric_value": 1.25,
+                "unit": "million wafers",
+                "logic": "We expect TSMC's CoWoS capacity to reach 1.2-1.3m wafers in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "CoWoS",
+            "type": "MARKET_SIZE_FORECAST",
+            "properties": {
+                "year": "2027",
+                "value": "1.8-2m wafers",
+                "numeric_value": 1.9,
+                "unit": "million wafers",
+                "logic": "We expect TSMC's CoWoS capacity to reach 1.8-2m wafers in 2027.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MPI Corp",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "56.7",
+                "numeric_value": 56.7,
+                "unit": "NT$",
+                "logic": "MPI EPS forecast for 2026 is 56.7.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MPI Corp",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "93.2",
+                "numeric_value": 93.2,
+                "unit": "NT$",
+                "logic": "MPI EPS forecast for 2027 is 93.2.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MPI Corp",
+            "target": "Revenue",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2025-27E",
+                "value": "48% CAGR",
+                "numeric_value": 0.48,
+                "unit": "percentage",
+                "logic": "Aggressive MEMS expansion... should drive a strong sales CAGR of 48% in 2025-27E.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ASE Technology Holding",
+            "target": "Revenue",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "US$4bn",
+                "numeric_value": 4.0,
+                "unit": "USD bn",
+                "logic": "We estimate ASEH's leading edge advanced packaging revenue to reach US$4bn in 2027.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Nvidia",
+            "target": "ASE Technology Holding",
+            "type": "SUPPLY_CHAIN",
+            "properties": {
+                "year": "2026",
+                "value": "Wafer testing",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "ASEH executing complex CoWoS processes, they are also doing wafer testing for Nvidia.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "MPI Corp",
+            "target": "MEMS Probe Card",
+            "type": "PRODUCT_STRATEGY",
+            "properties": {
+                "year": "2026",
+                "value": "77% earnings growth",
+                "numeric_value": 0.77,
+                "unit": "percentage",
+                "logic": "We are looking for 77% earnings growth in 2026 thanks to... MEMS probe card.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

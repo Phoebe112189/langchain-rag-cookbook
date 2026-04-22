@@ -1,0 +1,199 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "US EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "AI Productivity",
+            "type": "Macro"
+        },
+        {
+            "name": "Information Technology",
+            "type": "Sector"
+        },
+        {
+            "name": "Financials",
+            "type": "Sector"
+        },
+        {
+            "name": "Healthcare",
+            "type": "Sector"
+        },
+        {
+            "name": "Consumer Discretionary",
+            "type": "Sector"
+        },
+        {
+            "name": "Magnificent 7",
+            "type": "Sector"
+        },
+        {
+            "name": "Real GDP Growth",
+            "type": "Macro"
+        },
+        {
+            "name": "P/E Multiple",
+            "type": "Metric"
+        },
+        {
+            "name": "Treasury Yields",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "S&P 500",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "7,800",
+                "numeric_value": 7800.0,
+                "unit": "index_point",
+                "logic": "Base case target driven by 13% EPS growth and stable multiples.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "US EPS",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "+13%",
+                "numeric_value": 0.13,
+                "unit": "percentage",
+                "logic": "Earnings growth supported by AI-driven margin expansion and resilient macro.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Productivity",
+            "target": "US EPS",
+            "type": "PERFORMANCE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Margin tailwind",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AI diffusion moving from capex to operational efficiency gains.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Information Technology",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Secular AI growth and strong balance sheets justify premium valuations.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Financials",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Deregulation tailwinds and capital return potential.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Healthcare",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Equal-weight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Defensive growth profile balanced by legislative pricing risks.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Magnificent 7",
+            "target": "P/E Multiple",
+            "type": "VALUATION_ANALYSIS",
+            "properties": {
+                "year": "2026",
+                "value": "28x NTM",
+                "numeric_value": 28.0,
+                "unit": "multiple",
+                "logic": "Valuations remain elevated but supported by superior earnings power.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Real GDP Growth",
+            "type": "MACRO_IMPACT",
+            "properties": {
+                "year": "2026-E",
+                "value": "1.8%",
+                "numeric_value": 0.018,
+                "unit": "percentage",
+                "logic": "Soft landing remains the base case with controlled inflation.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Consumer Discretionary",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Underweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Concerns over consumer spending fatigue and tariff impacts.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Treasury Yields",
+            "target": "S&P 500",
+            "type": "MARKET_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "Negative correlation",
+                "numeric_value": -0.4,
+                "unit": "correlation",
+                "logic": "Higher-for-longer rates pose a risk to equity valuation expansion.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

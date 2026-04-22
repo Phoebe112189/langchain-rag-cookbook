@@ -1,0 +1,103 @@
+# 删除报告：2025_年人工智能扩散出口管制__微软监管俘获_Oracle_Tears_量化影响_模型限制.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/2025_年人工智能扩散出口管制__微软监管俘获_Oracle_Tears_量化影响_模型限制.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__2025______Oracle_Tears__e72b727e.md
+
+## 统计
+- 原始行数: 348
+- 正则后行数: 295
+- 最终行数: 295
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hROowQgjia7o7T8Epst6SLKVWb9MSpDtFQBCqhU8QmH5gBI4sotD8fl2A/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRWl2mhrKraialicqyJTHrz8fY9zsJEg3iaYgicG3IcrQzE8XTLhz16zltxg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hR03x8j0zZruq0OWBqcPo5Jyw8GUsRib2VQpdl88L4IEnm7dMAutMz1Zg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRscJbNkP06ib0jict1jTAhgIDGiaMKVdTtAJQsdmkcMV4sxEZauUTxM8Qg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、BIS
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hR5C9bvmpyhnV6Sia9ayicExQhxUO2baCphAqCy83vkLHTh9UwEKpHSaFA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRdPFHibNjWEgHD0vMYW1IvysrNj3FTWuoeGhMY5jWx5pgicibVnd3qjq1w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRbxDjWZtExTAkK8tOef38kyOoibwMBiaazWlaCodred81ialKDST4hiawWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hReUU2xXaq2761gGia4VHH3y1A0JLq8EkvDOuTTiaEdWTUIDyhJ1RUNnaA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、工业和安全局
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRvZD7xeib49sMP79Z2e76v7qBma2r5hdQFQ4NEHJveE07uNfUNxDvpUQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、工业和安全局
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRAA5tjk27JpMibYmDe5ibuddo7N3ewU2tAwf5YpmhsEeNYx2HCbAdRlnQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、工业和安全局
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hR2KG3E5CTmbKhJK6PpicIwDsCibZwAiawnzqYLZDjBnYT2icd4dGeDx7oBw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 此外，根据各种基准测试，使用 FLOP 少于开发最佳广泛可用开放模型所用数量的模型也不受此规定的约束。但这需要自我分类，必须遵循 BIS 的建议或美国人工智能安全研究所和能源部的技术意见。   
+- 这意味着不受监管的模型主要有三类：在 1e26 FLOPs 下训练的模型、开源模型、以及使用的 FLOPs 比在给定时间内训练最佳可用开源模型所用的 FLOPs 更少的模型。 
+- 从长远来看，这意味着如果有一个模型在训练中超过了 1e26，那么用于训练该开源模型的 Flops 将被用作受监管的下限。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRuWqJ0iclqq4kGMM2cPtXJ7SwIcKex0MhGxChsSUobv2yRx10KOfMFhQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、工业和安全局
+- 模型权重是模型在训练后出现的学习参数，并且始终受到控制，因为它们代表模型本身，但现在对权重的存储、传输位置和方式等有了额外的控制。 
+- BIS 加倍努力，对模型重量应用外国直接产品规则。这意味着对于所有通过美国控制的硬件开发的模型，无论模型在何处开发，美国出口管制和法规都将适用。同样，如果最终模型是开源模型，这将不适用，但适用于任何大于 1e26 计算预算的模型。这意味着获得适当的许可证并遵守模型重量安全要求。 
+- 在与模型权重交互时，还增加了相当多的网络安全要求。例如，模型权重必须存储在其他组织未使用的专用设备上（甚至未托管其他组织的数据）。其他要求包括详细审查所有可以直接和间接访问权重的方法，同时在持续监控下限制此类设备的输出速率。 
+- 总体目标是严格控制和监控芯片和模型权重的物理位置，同时允许通过受控 API 访问模型。 
+- 执法将需要多个不同组织采取多方面的方法：自我报告、监控、遵守 BIS 以及从多个机构获得许可都是这一过程的一部分。此外，在这些报告发布时，技术层面上还有一些变化必须浮出水面，例如 CPS 对裸露精神租赁的监控。这些变化将比其他变化更容易，例如找出一个标准来计算一个模型用于生成数据以训练另一个模型的操作次数（如果它超过模型训练数据的 10%）至少会非常困难。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRWukicHr9vceIG4SsuVZh7W2ZUZ07njFo81icVNxRM1FS2YOZpiaWObF3w/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、美国工业和安全局
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRzK50ZoAKYnArwdK7WulaZrNbUPFcHniaZ5MkHqyF1hheSOnnGRFbcqQ/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hR5C9bvmpyhnV6Sia9ayicExQhxUO2baCphAqCy83vkLHTh9UwEKpHSaFA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRjbALM1cOpPW8SuwXBPqLxjzuuiaMibl1eTicqVCzFPmCuAialMojNttmog/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRdoZs7QHqYBnbBtZx7gwL1KY8ewsRfT9LmZCCdejmtCQAYuLgNgEtiaA/640?wx_fmt=png&from=appmsg)
+- 来源：Scala 数据中心
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hROcibEDxOfKnQdmicZjf4FQDgwP1AaQumtk0dUgBsyHXNbhFJe4xVsK6g/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hROowQgjia7o7T8Epst6SLKVWb9MSpDtFQBCqhU8QmH5gBI4sotD8fl2A/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRWl2mhrKraialicqyJTHrz8fY9zsJEg3iaYgicG3IcrQzE8XTLhz16zltxg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hR03x8j0zZruq0OWBqcPo5Jyw8GUsRib2VQpdl88L4IEnm7dMAutMz1Zg/640?wx_fmt=jpeg&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRscJbNkP06ib0jict1jTAhgIDGiaMKVdTtAJQsdmkcMV4sxEZauUTxM8Qg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、BIS
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hR5C9bvmpyhnV6Sia9ayicExQhxUO2baCphAqCy83vkLHTh9UwEKpHSaFA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRdPFHibNjWEgHD0vMYW1IvysrNj3FTWuoeGhMY5jWx5pgicibVnd3qjq1w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRbxDjWZtExTAkK8tOef38kyOoibwMBiaazWlaCodred81ialKDST4hiawWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hReUU2xXaq2761gGia4VHH3y1A0JLq8EkvDOuTTiaEdWTUIDyhJ1RUNnaA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、工业和安全局
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRvZD7xeib49sMP79Z2e76v7qBma2r5hdQFQ4NEHJveE07uNfUNxDvpUQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、工业和安全局
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRAA5tjk27JpMibYmDe5ibuddo7N3ewU2tAwf5YpmhsEeNYx2HCbAdRlnQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、工业和安全局
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hR2KG3E5CTmbKhJK6PpicIwDsCibZwAiawnzqYLZDjBnYT2icd4dGeDx7oBw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 此外，根据各种基准测试，使用 FLOP 少于开发最佳广泛可用开放模型所用数量的模型也不受此规定的约束。但这需要自我分类，必须遵循 BIS 的建议或美国人工智能安全研究所和能源部的技术意见。   
+- 这意味着不受监管的模型主要有三类：在 1e26 FLOPs 下训练的模型、开源模型、以及使用的 FLOPs 比在给定时间内训练最佳可用开源模型所用的 FLOPs 更少的模型。 
+- 从长远来看，这意味着如果有一个模型在训练中超过了 1e26，那么用于训练该开源模型的 Flops 将被用作受监管的下限。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRuWqJ0iclqq4kGMM2cPtXJ7SwIcKex0MhGxChsSUobv2yRx10KOfMFhQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、工业和安全局
+- 模型权重是模型在训练后出现的学习参数，并且始终受到控制，因为它们代表模型本身，但现在对权重的存储、传输位置和方式等有了额外的控制。 
+- BIS 加倍努力，对模型重量应用外国直接产品规则。这意味着对于所有通过美国控制的硬件开发的模型，无论模型在何处开发，美国出口管制和法规都将适用。同样，如果最终模型是开源模型，这将不适用，但适用于任何大于 1e26 计算预算的模型。这意味着获得适当的许可证并遵守模型重量安全要求。 
+- 在与模型权重交互时，还增加了相当多的网络安全要求。例如，模型权重必须存储在其他组织未使用的专用设备上（甚至未托管其他组织的数据）。其他要求包括详细审查所有可以直接和间接访问权重的方法，同时在持续监控下限制此类设备的输出速率。 
+- 总体目标是严格控制和监控芯片和模型权重的物理位置，同时允许通过受控 API 访问模型。 
+- 执法将需要多个不同组织采取多方面的方法：自我报告、监控、遵守 BIS 以及从多个机构获得许可都是这一过程的一部分。此外，在这些报告发布时，技术层面上还有一些变化必须浮出水面，例如 CPS 对裸露精神租赁的监控。这些变化将比其他变化更容易，例如找出一个标准来计算一个模型用于生成数据以训练另一个模型的操作次数（如果它超过模型训练数据的 10%）至少会非常困难。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRWukicHr9vceIG4SsuVZh7W2ZUZ07njFo81icVNxRM1FS2YOZpiaWObF3w/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、美国工业和安全局
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRzK50ZoAKYnArwdK7WulaZrNbUPFcHniaZ5MkHqyF1hheSOnnGRFbcqQ/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hR5C9bvmpyhnV6Sia9ayicExQhxUO2baCphAqCy83vkLHTh9UwEKpHSaFA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRjbALM1cOpPW8SuwXBPqLxjzuuiaMibl1eTicqVCzFPmCuAialMojNttmog/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hRdoZs7QHqYBnbBtZx7gwL1KY8ewsRfT9LmZCCdejmtCQAYuLgNgEtiaA/640?wx_fmt=png&from=appmsg)
+- 来源：Scala 数据中心
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJFPADHc7eFlK3QDXH8R9hROcibEDxOfKnQdmicZjf4FQDgwP1AaQumtk0dUgBsyHXNbhFJe4xVsK6g/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis 数据中心模型

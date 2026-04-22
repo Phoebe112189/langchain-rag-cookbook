@@ -1,0 +1,113 @@
+{
+  "status": "ok",
+  "doc_id": "216cab732a96",
+  "content_hash": "216cab732a9646215fc3350103dd4ea1af35173ab0f15495fd42df900928cf99",
+  "source_folder": "documents/研报/全球宏观策略_黄金贬值_获利了结-Global Macro Strategy_ Gold Debased_ Take Profit",
+  "source_files": {
+    "md": "documents/研报/全球宏观策略_黄金贬值_获利了结-Global Macro Strategy_ Gold Debased_ Take Profit/全球宏观策略_黄金贬值_获利了结-Global Macro Strategy_ Gold Debased_ Take Profit.md",
+    "content_list": "documents/研报/全球宏观策略_黄金贬值_获利了结-Global Macro Strategy_ Gold Debased_ Take Profit/全球宏观策略_黄金贬值_获利了结-Global Macro Strategy_ Gold Debased_ Take Profit+内容列表.json",
+    "layout": "documents/研报/全球宏观策略_黄金贬值_获利了结-Global Macro Strategy_ Gold Debased_ Take Profit/全球宏观策略_黄金贬值_获利了结-Global Macro Strategy_ Gold Debased_ Take Profit+布局.json",
+    "model": "documents/研报/全球宏观策略_黄金贬值_获利了结-Global Macro Strategy_ Gold Debased_ Take Profit/6e413e44-727f-495e-bc40-86e4aaea561a_model.json"
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "Global Macro Strategy: CITI'S TAKE",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "21 Oct 2025 12:51:17 ET",
+  "publish_date_iso": "2025-10-21T12:51:17-05:00",
+  "publish_timezone": "ET",
+  "observation_time": 1761069077,
+  "ingest_time": 1771156014,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 10,
+  "page_count_header": 10,
+  "page_count_consistent": true,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 73,
+      "header": 39,
+      "image": 2,
+      "page_number": 9,
+      "table": 2,
+      "list": 2
+    },
+    "table_count": 2,
+    "image_count": 2,
+    "text_count": 73,
+    "list_count": 2
+  },
+  "tickers": [
+    "C",
+    "TRI",
+    "XYZ"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "benefit",
+    "tco",
+    "yield",
+    "performance"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

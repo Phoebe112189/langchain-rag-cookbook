@@ -1,0 +1,127 @@
+# 删除报告：万字长文___异构算力技术架构与核心组件解析.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/算泥250101/万字长文___异构算力技术架构与核心组件解析.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/算泥250101/_clean_reports/report__doc__3d51b615.md
+
+## 统计
+- 原始行数: 291
+- 正则后行数: 238
+- 最终行数: 238
+- 正则删除行数(估算): 54
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 54
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsoyZCNiarc2WSLN43fdhu7ohfjfrngTqGV9sX1NzevpKNQlyIKpqxowcapbazljNYbjIXPPWicpmerbg/0?wx_fmt=jpeg)
+- 原创 suani suani [算泥](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+-  AI大模型与异构算力融合技术白皮书 
+- **主流AI芯片对比** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd4efWJuibzyKTToOljjwgUbNEC9ZIp5sGw6c5bqIsHmxicJkqickT8iabZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdoobSJH3cYHtW8DwrbF7xP2HL91qQYoqGSjWLwXGvkmajiaIRQkIqnsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdQH7NN9OU5fjkgN3GRbmVZnEz7JgVoj0x29TxZunAJ55lKOLF9PhIdQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdakVpPPJYic5ib1EsyialvZfQCMibhR2Gb3ibI06FpJUOFTrCnoYccLol0Ew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdBEk9oL8YhavghVgwF422Q5zrmd5Q1OYYjUQnRoicJIO6yFnbQ49cvCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdabA97vsUZ64NrmOEkPhnyicCWQw1cydTyuWV62O1OwYfe9BLYFUuyxA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdmcy9kJp9LkZcG5jbuufzZswI01qdv3I4noe1JQAWOojqZ9ica6gC5fw/640?wx_fmt=png&from=appmsg)
+- 从性能功耗比来看，ASIC作为定制芯片表现最优，GPU次之，FPGA再次之，CPU最低。但从灵活性和开发难度来看，则正好相反。在实际的异构计算系统中，通常采用CPU+GPU的组合用于通用AI训练，CPU+FPGA的组合用于需要定制化加速的场景，CPU+ASIC的组合则用于大规模推理部署。这种多样化的硬件组合，为不同场景下的AI计算提供了最优解决方案。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdNiaIpkZu6BP1gM5ibibdicCGbeTceRaJNgC91DibHrLQzpZpLBeGYXB4xeA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdL6pcGsj04ZfMV4LRj3fE8G7ECvcdNia5J797Hwd8MLgaialVBiaTt9YNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdYxloibsbXsFbSTSJdIB9Mh3EHZAhY1SFicKdxGbtTD5FvS6b2TpaWstQ/640?wx_fmt=png&from=appmsg)
+- 从技术路线来看，国产AI芯片主要分为三类：一是以寒武纪为代表的NPU路线，专注于神经网络处理；二是以华为昇腾为代表的达芬奇架构路线，强调3D Cube计算技术；三是以壁仞为代表的类GPU路线，兼容CUDA生态。这些不同的技术路线反映了国产AI芯片在追赶国际先进水平过程中的多元化探索。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd69Kia8K9tuc3A67FrqVLbA3f48zCrTySPHSenbteCdDMSPMIrBDeNJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdeq42h2C2aYWVDx9KFJaejiaTlfqyiba0ibS0PoqxP5qTpb3NDbM87zseA/640?wx_fmt=png&from=appmsg)
+- 在国产芯片与国际标杆的对比中，寒武纪MLU370、昇腾910B等国产芯片在算力指标上已接近NVIDIA A100/H100的水平，但在软件生态、编程模型等方面仍有差距。随着技术的不断进步和生态的持续完善，国产AI芯片的性能和能效将进一步提升，为大模型训练和推理提供强有力的硬件支撑。  
+-  AI大模型与异构算力融合技术白皮书 
+- ### **  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd5DxzebiakAGoAK3S81IgI6zMnsYiaU3Jvc2n4rwftX1hTnzHIrlDCQ5Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdeXqj1nBsKPq6G81AAoLYrI6JkF6AaXbRd74vGkX9FibL6qgkWyM6gTg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdtg22gBJwclXZxFXarODyVbKjbt8b5DFnMad0O90Olu0RYuhDibpicbOg/640?wx_fmt=png&from=appmsg)
+- 这些高速互联技术在带宽、延迟、扩展性等方面各有特点。PCIe提供通用互联，CXL增强内存一致性，NVLink提供超高带宽GPU互联，RoCEv2实现标准以太网上的RDMA。在实际系统设计中，需要根据应用场景和性能需求，选择合适的高速互联技术，构建高效的异构算力系统。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd5pUw19AnDP0SjDXJficXbdr4v4kzpcf3dk7PGLbgeSicCHyJRhjcAV7w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd9Nu3icUEmibfk1Atutae951KibRVKJvcndIwI5oic0SibMgYFKlZCeRqMdQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdMcazNHPmmLub3JnWcKfcyJ1icO63TKP6GyCIQbKLyICN0VdyqyRO9NA/640?wx_fmt=png&from=appmsg)
+- ####   
+- 在实际部署中，智算中心网络拓扑设计需要考虑多个因素：集群规模、通信模式、成本预算、管理复杂度等。对于中小规模集群，通常采用简单的二层或三层CLOS架构；对于大规模集群，可能需要更复杂的拓扑结构，如Dragonfly或其变种。此外，网络拓扑设计还需要与机柜布局、线缆管理、散热设计等物理设施相协调，实现整体系统的最优化。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdVy1bqgvBickt5nibPYTISmib8GdaJegcnqFdoiaPfayF2OZAjJ3pIQUWYA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdsyYQl90JRXVqib6VG6OseCZluxDNH9pyibJNZ2UrwWyBtRD0sDxicWAtg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdm3u2PJzH8xUyhgTfhke9MI1KyzrUOUOqGPrj8hcnEHCzshib0XfiaqfA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd8RibO6dUibzmGhbd8r6b9dH7icPiafVfIuqw0PgpRhVcvk5IX0gQwRCA5w/640?wx_fmt=png&from=appmsg)
+- 在大规模AI集群中，集群通信优化是一个系统工程，需要硬件、网络、软件、算法等多层面的协同优化。随着集群规模的不断扩大和模型复杂度的持续增加，集群通信优化将成为异构算力系统设计的关键挑战和研究热点。  
+-  AI大模型与异构算力融合技术白皮书 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd6ldqYMXKesichND2Cx4k2uJibV7K7VFB4TUb40qFEFjGU21icZeUXnwwg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdYlibcFON4rAFtiaTyvwQnd2MrZFc3RVC6o59ibzkBIzRYFOppzB6svPmA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd79u99K0uk5XUic87mhibHHkByt7sricsn9UBZmqMmlZzuwEQcg86WCBJA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdjnegF7gM4ic4obtoyvB2ROI4qzhyoaKhNUL2Tczqia96B8Vibkuu5K6ng/640?wx_fmt=png&from=appmsg)
+- 为了满足大模型存储需求，存储系统需要具备以下特性：高容量、高带宽、高IOPS、低延迟、可扩展性、可靠性等。在实际系统设计中，通常采用分层存储架构，将热数据存储在高性能存储介质（如NVMe SSD）上，冷数据存储在大容量存储介质（如HDD）上，实现成本与性能的平衡。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdVzIqXZM15rT9icuVq9C8fhBibqnSsateH0Wr6SMN6CAj82fCHDLzZbfQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdjcmhf2RlGcnAtGfJkvdUz4XXYX3b5ksUibQkHkBkIaR7ckA5rGm45ag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd0ncR85toicACwpX284v5qDqR8hCupu98Tj2ndJWTx2MQhxUvc7x3kUA/640?wx_fmt=png&from=appmsg)
+- 在大模型训练中，分布式存储技术的选择需要考虑多个因素：数据访问模式、性能需求、成本预算、管理复杂度等。对于大规模顺序访问为主的训练场景，Lustre是理想选择；对于需要多种存储接口的复杂环境，Ceph提供统一解决方案；对于企业级关键应用，GPFS提供全面的特性支持。在实际部署中，通常采用混合存储架构，结合不同存储技术的优势，构建最适合大模型训练的存储系统。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdEkHthP4xlJoCeMCoEdMpcmqaaBa9sMts349iaIn7Ujiaia0laQaFicu2NQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdRrF9FAQcKicSRNxXjiciaP4bnCOOJdhFXE0eqU4TJNLyBg4hA5Kearz0Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdn3Q6kA23jJzk2dEmdibURsUAqYXiaZ71oQpichtjFUDFXyQPsmlI1QOsQ/640?wx_fmt=png&from=appmsg)
+- 完整版报告，请扫描下方二维码或点击【阅读原文】下载。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsozmK9hMZWbibNQib7oK54oiaspjVTmBC2TDpmJTIGDfhP8iaRwjLrmyL8y5MMPHPZcoRTwygOicDDamHjw/640?wx_fmt=png&from=appmsg)
+- [![图片](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsozm1f5IVDjbb02aCxUxVtC8EE2H12ScaYS5ibMf6jQe2yIy6vYb2UzwAV3vYicBlvvVH1jspPZ9LtTQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=5)](https://mp.weixin.qq.com/s?__biz=MzE5OTExNjAzNw==&mid=2247485114&idx=1&sn=e1e4d2cbebc62c14833e8607479598ac&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsozodDVq67I6Ntb5tZWFiawibwtYicrXagUQ8XUg4yU2wJArw8kqODLHDsnTLq7CaTLibcQ4eokj0aDB0Q/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=6)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsoyZCNiarc2WSLN43fdhu7ohfjfrngTqGV9sX1NzevpKNQlyIKpqxowcapbazljNYbjIXPPWicpmerbg/0?wx_fmt=jpeg)
+- 原创 suani suani [算泥](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+-  AI大模型与异构算力融合技术白皮书 
+- **主流AI芯片对比** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd4efWJuibzyKTToOljjwgUbNEC9ZIp5sGw6c5bqIsHmxicJkqickT8iabZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdoobSJH3cYHtW8DwrbF7xP2HL91qQYoqGSjWLwXGvkmajiaIRQkIqnsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdQH7NN9OU5fjkgN3GRbmVZnEz7JgVoj0x29TxZunAJ55lKOLF9PhIdQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdakVpPPJYic5ib1EsyialvZfQCMibhR2Gb3ibI06FpJUOFTrCnoYccLol0Ew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdBEk9oL8YhavghVgwF422Q5zrmd5Q1OYYjUQnRoicJIO6yFnbQ49cvCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdabA97vsUZ64NrmOEkPhnyicCWQw1cydTyuWV62O1OwYfe9BLYFUuyxA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdmcy9kJp9LkZcG5jbuufzZswI01qdv3I4noe1JQAWOojqZ9ica6gC5fw/640?wx_fmt=png&from=appmsg)
+- 从性能功耗比来看，ASIC作为定制芯片表现最优，GPU次之，FPGA再次之，CPU最低。但从灵活性和开发难度来看，则正好相反。在实际的异构计算系统中，通常采用CPU+GPU的组合用于通用AI训练，CPU+FPGA的组合用于需要定制化加速的场景，CPU+ASIC的组合则用于大规模推理部署。这种多样化的硬件组合，为不同场景下的AI计算提供了最优解决方案。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdNiaIpkZu6BP1gM5ibibdicCGbeTceRaJNgC91DibHrLQzpZpLBeGYXB4xeA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdL6pcGsj04ZfMV4LRj3fE8G7ECvcdNia5J797Hwd8MLgaialVBiaTt9YNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdYxloibsbXsFbSTSJdIB9Mh3EHZAhY1SFicKdxGbtTD5FvS6b2TpaWstQ/640?wx_fmt=png&from=appmsg)
+- 从技术路线来看，国产AI芯片主要分为三类：一是以寒武纪为代表的NPU路线，专注于神经网络处理；二是以华为昇腾为代表的达芬奇架构路线，强调3D Cube计算技术；三是以壁仞为代表的类GPU路线，兼容CUDA生态。这些不同的技术路线反映了国产AI芯片在追赶国际先进水平过程中的多元化探索。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd69Kia8K9tuc3A67FrqVLbA3f48zCrTySPHSenbteCdDMSPMIrBDeNJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdeq42h2C2aYWVDx9KFJaejiaTlfqyiba0ibS0PoqxP5qTpb3NDbM87zseA/640?wx_fmt=png&from=appmsg)
+- 在国产芯片与国际标杆的对比中，寒武纪MLU370、昇腾910B等国产芯片在算力指标上已接近NVIDIA A100/H100的水平，但在软件生态、编程模型等方面仍有差距。随着技术的不断进步和生态的持续完善，国产AI芯片的性能和能效将进一步提升，为大模型训练和推理提供强有力的硬件支撑。  
+-  AI大模型与异构算力融合技术白皮书 
+- ### **  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd5DxzebiakAGoAK3S81IgI6zMnsYiaU3Jvc2n4rwftX1hTnzHIrlDCQ5Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdeXqj1nBsKPq6G81AAoLYrI6JkF6AaXbRd74vGkX9FibL6qgkWyM6gTg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdtg22gBJwclXZxFXarODyVbKjbt8b5DFnMad0O90Olu0RYuhDibpicbOg/640?wx_fmt=png&from=appmsg)
+- 这些高速互联技术在带宽、延迟、扩展性等方面各有特点。PCIe提供通用互联，CXL增强内存一致性，NVLink提供超高带宽GPU互联，RoCEv2实现标准以太网上的RDMA。在实际系统设计中，需要根据应用场景和性能需求，选择合适的高速互联技术，构建高效的异构算力系统。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd5pUw19AnDP0SjDXJficXbdr4v4kzpcf3dk7PGLbgeSicCHyJRhjcAV7w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd9Nu3icUEmibfk1Atutae951KibRVKJvcndIwI5oic0SibMgYFKlZCeRqMdQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdMcazNHPmmLub3JnWcKfcyJ1icO63TKP6GyCIQbKLyICN0VdyqyRO9NA/640?wx_fmt=png&from=appmsg)
+- ####   
+- 在实际部署中，智算中心网络拓扑设计需要考虑多个因素：集群规模、通信模式、成本预算、管理复杂度等。对于中小规模集群，通常采用简单的二层或三层CLOS架构；对于大规模集群，可能需要更复杂的拓扑结构，如Dragonfly或其变种。此外，网络拓扑设计还需要与机柜布局、线缆管理、散热设计等物理设施相协调，实现整体系统的最优化。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdVy1bqgvBickt5nibPYTISmib8GdaJegcnqFdoiaPfayF2OZAjJ3pIQUWYA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdsyYQl90JRXVqib6VG6OseCZluxDNH9pyibJNZ2UrwWyBtRD0sDxicWAtg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdm3u2PJzH8xUyhgTfhke9MI1KyzrUOUOqGPrj8hcnEHCzshib0XfiaqfA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd8RibO6dUibzmGhbd8r6b9dH7icPiafVfIuqw0PgpRhVcvk5IX0gQwRCA5w/640?wx_fmt=png&from=appmsg)
+- 在大规模AI集群中，集群通信优化是一个系统工程，需要硬件、网络、软件、算法等多层面的协同优化。随着集群规模的不断扩大和模型复杂度的持续增加，集群通信优化将成为异构算力系统设计的关键挑战和研究热点。  
+-  AI大模型与异构算力融合技术白皮书 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd6ldqYMXKesichND2Cx4k2uJibV7K7VFB4TUb40qFEFjGU21icZeUXnwwg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdYlibcFON4rAFtiaTyvwQnd2MrZFc3RVC6o59ibzkBIzRYFOppzB6svPmA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd79u99K0uk5XUic87mhibHHkByt7sricsn9UBZmqMmlZzuwEQcg86WCBJA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdjnegF7gM4ic4obtoyvB2ROI4qzhyoaKhNUL2Tczqia96B8Vibkuu5K6ng/640?wx_fmt=png&from=appmsg)
+- 为了满足大模型存储需求，存储系统需要具备以下特性：高容量、高带宽、高IOPS、低延迟、可扩展性、可靠性等。在实际系统设计中，通常采用分层存储架构，将热数据存储在高性能存储介质（如NVMe SSD）上，冷数据存储在大容量存储介质（如HDD）上，实现成本与性能的平衡。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdVzIqXZM15rT9icuVq9C8fhBibqnSsateH0Wr6SMN6CAj82fCHDLzZbfQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdjcmhf2RlGcnAtGfJkvdUz4XXYX3b5ksUibQkHkBkIaR7ckA5rGm45ag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pd0ncR85toicACwpX284v5qDqR8hCupu98Tj2ndJWTx2MQhxUvc7x3kUA/640?wx_fmt=png&from=appmsg)
+- 在大模型训练中，分布式存储技术的选择需要考虑多个因素：数据访问模式、性能需求、成本预算、管理复杂度等。对于大规模顺序访问为主的训练场景，Lustre是理想选择；对于需要多种存储接口的复杂环境，Ceph提供统一解决方案；对于企业级关键应用，GPFS提供全面的特性支持。在实际部署中，通常采用混合存储架构，结合不同存储技术的优势，构建最适合大模型训练的存储系统。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdEkHthP4xlJoCeMCoEdMpcmqaaBa9sMts349iaIn7Ujiaia0laQaFicu2NQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1PdRrF9FAQcKicSRNxXjiciaP4bnCOOJdhFXE0eqU4TJNLyBg4hA5Kearz0Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoxop3F7iaYlwMlIyuFiaeB1Pdn3Q6kA23jJzk2dEmdibURsUAqYXiaZ71oQpichtjFUDFXyQPsmlI1QOsQ/640?wx_fmt=png&from=appmsg)
+- 完整版报告，请扫描下方二维码或点击【阅读原文】下载。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsozmK9hMZWbibNQib7oK54oiaspjVTmBC2TDpmJTIGDfhP8iaRwjLrmyL8y5MMPHPZcoRTwygOicDDamHjw/640?wx_fmt=png&from=appmsg)
+- [![图片](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsozm1f5IVDjbb02aCxUxVtC8EE2H12ScaYS5ibMf6jQe2yIy6vYb2UzwAV3vYicBlvvVH1jspPZ9LtTQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=5)](https://mp.weixin.qq.com/s?__biz=MzE5OTExNjAzNw==&mid=2247485114&idx=1&sn=e1e4d2cbebc62c14833e8607479598ac&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsozodDVq67I6Ntb5tZWFiawibwtYicrXagUQ8XUg4yU2wJArw8kqODLHDsnTLq7CaTLibcQ4eokj0aDB0Q/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=6)
+- [阅读原文](javascript:;)

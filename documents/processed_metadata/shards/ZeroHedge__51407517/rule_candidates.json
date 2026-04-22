@@ -1,0 +1,110 @@
+{
+  "status": "ok",
+  "doc_id": "d0c4f47e5cfc",
+  "content_hash": "d0c4f47e5cfc3ae6b548fe21b96bd102e66bcda17f4df993f8919e040ce86974",
+  "source_folder": "documents/研报/白银即将崩盘：两家银行为何认为下周将发生崩盘_ZeroHedge",
+  "source_files": {
+    "md": "documents/研报/白银即将崩盘：两家银行为何认为下周将发生崩盘_ZeroHedge/白银即将崩盘：两家银行为何认为下周将发生崩盘_ZeroHedge.md",
+    "content_list": "documents/研报/白银即将崩盘：两家银行为何认为下周将发生崩盘_ZeroHedge/白银即将崩盘：两家银行为何认为下周将发生崩盘_ZeroHedge+内容列表.json",
+    "layout": "documents/研报/白银即将崩盘：两家银行为何认为下周将发生崩盘_ZeroHedge/白银即将崩盘：两家银行为何认为下周将发生崩盘_ZeroHedge+布局.json",
+    "model": "documents/研报/白银即将崩盘：两家银行为何认为下周将发生崩盘_ZeroHedge/f1d7f6c0-7900-48ab-8aa9-42398c20ed62_model.json"
+  },
+  "source": "ZEROHEDGE",
+  "source_full_name": "ZeroHedge",
+  "source_account": "ZEROHEDGE",
+  "title": "白银即将崩盘：两家银行为何认为下周将发生崩盘",
+  "subtitle": null,
+  "language": "zh",
+  "publish_date_raw": "2026年1月8日",
+  "publish_date_iso": "2026-01-08T00:00:00+08:00",
+  "publish_timezone": "CST",
+  "observation_time": 1767801600,
+  "ingest_time": 1771156184,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 6,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "image": 16,
+      "text": 34,
+      "header": 14,
+      "footer": 5,
+      "page_number": 5,
+      "table": 2,
+      "list": 1
+    },
+    "table_count": 2,
+    "image_count": 16,
+    "text_count": 34,
+    "list_count": 1
+  },
+  "tickers": [
+    "GS"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "成本",
+    "短缺"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

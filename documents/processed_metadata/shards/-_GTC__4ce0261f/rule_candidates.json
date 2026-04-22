@@ -1,0 +1,1635 @@
+{
+  "status": "ok",
+  "doc_id": "93b0a210ebcf",
+  "doc_id_v2": "9488a067e6a65fb05922",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "93b0a210ebcf9d9a70eb9f449b9b9c5acf315c05d3d8c6fdbc2d16c2b4522eaf",
+  "source_path_canonical": "documents/研报/英伟达- gtc 预览:工作负载的解耦/英伟达- gtc 预览:工作负载的解耦.md",
+  "source_folder": "documents/研报/英伟达- GTC 预览：工作负载的解耦",
+  "source_files": {
+    "md": "documents/研报/英伟达- GTC 预览：工作负载的解耦/英伟达- GTC 预览：工作负载的解耦.md",
+    "content_list": "documents/研报/英伟达- GTC 预览：工作负载的解耦/英伟达- GTC 预览：工作负载的解耦+内容列表.json",
+    "layout": "documents/研报/英伟达- GTC 预览：工作负载的解耦/英伟达- GTC 预览：工作负载的解耦+布局.json",
+    "model": "documents/研报/英伟达- GTC 预览：工作负载的解耦/0406465f-b142-40df-af7a-411727188744_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "NVIDIA Corp: GTC Preview: Disaggregation of Workloads",
+  "subtitle": "Summary Thoughts",
+  "analyst_names": [
+    "LSEG Eikon"
+  ],
+  "analyst_emails": [
+    "timothy.arcuri@ubs.com",
+    "natalia.winkler@ubs.com",
+    "gianmarco.vella@ubs.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "06 Mar 2026",
+  "publish_date_iso": "2026-03-06T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1772755200,
+  "ingest_time": 1774437337,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 18,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 123,
+      "table": 12,
+      "header": 24,
+      "footer": 20,
+      "page_number": 15,
+      "list": 2,
+      "image": 2
+    },
+    "table_count": 12,
+    "image_count": 2,
+    "text_count": 123,
+    "list_count": 2
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "INTC",
+    "MAR",
+    "NVDA"
+  ],
+  "primary_ticker": "MAR",
+  "causal_signals": [
+    "cost",
+    "roi",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_40225a1f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ility, networking leadership, and AI capex durability. We maintain our estimates for C2027E/2028E EPS at ~$13/~$15, which at the current price suggests a seemingly unsustainable 12x P/E multiple on C2028E.",
+      "evidence_span": {
+        "start": 399,
+        "end": 605
+      },
+      "section_path": "Summary Thoughts",
+      "section_heading": "Summary Thoughts",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8066,
+        "calibrated": 0.7943,
+        "final": 0.7943
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_8d42f866",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MAR",
+      "object": "capacity",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "w is the fact that SRAM-based architectures today face inherent scaling limitations, particularly around capacity, with even the most advanced SRAM implementations",
+      "evidence_span": {
+        "start": 2250,
+        "end": 2414
+      },
+      "section_path": "Read-throughs to memory",
+      "section_heading": "Read-throughs to memory",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.65,
+        "calibrated": 0.644,
+        "final": 0.644
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_5c98d8b9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "12-month rating",
+      "evidence_span": {
+        "start": 2453,
+        "end": 2469
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7181,
+        "calibrated": 0.7094,
+        "final": 0.7094
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_e14b2437",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "valuation",
+      "value": "12m",
+      "numeric_value": 12.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "12m price target US$245.00",
+      "evidence_span": {
+        "start": 2475,
+        "end": 2502
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7181,
+        "calibrated": 0.7094,
+        "final": 0.7094
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_16f30735",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "06 M",
+      "numeric_value": 6.0,
+      "unit": "M",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Price (06 Mar 2026) US$177.82",
+      "evidence_span": {
+        "start": 2503,
+        "end": 2533
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7181,
+        "calibrated": 0.7094,
+        "final": 0.7094
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_4c136599",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "52",
+      "numeric_value": 52.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>52-wk range</td><td>US$207.04-94.31</td></tr><tr><td>Market cap.</td><td>US$4,322b</td></tr><tr><td>Shares o/s</td><td>24,305m (COM)</td></tr><tr><td>Free float</td><td>96%</td></tr><tr><td>Avg. daily volume (&#x27;",
+      "evidence_span": {
+        "start": 2592,
+        "end": 2822
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_2bfac071",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "000",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "000)</td><td>176,397</td></tr><tr><td>Avg. daily value (m)</td><td>US$32,544</td></tr><tr><td>Common s/h equity (01/27E)</td><td>US$278b</td></tr><tr><td>P/BV (01/27E)</td><td>15.1x</td></tr><tr><td>Net debt to EBITDA (01/27E)</td><td>NM</td></tr></table>",
+      "evidence_span": {
+        "start": 2822,
+        "end": 3078
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_96633dd6",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"2\"></td><td colspan=\"2\">01/27E</td></tr><tr><td>UBS</td><td>Cons.</td></tr><tr><td>Q1E</td><td>1.76</td><td>1.75</td></tr><tr><td>Q2E</td><td>2.00</td><td>1.92</td></tr><tr><td>Q3E</td><td>2.34</td><td>2.16</td></tr><tr><td>Q4E</td><td>2.79</td><td>2.45</td></tr><tr><td>01/27E</td><td>8.89</td><",
+      "evidence_span": {
+        "start": 3108,
+        "end": 3428
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_193bffaa",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "8.22",
+      "numeric_value": 8.22,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "td>8.22</td></tr><tr><td>01/28E</td><td>12.68</td><td>10.92</td></tr><tr><td>01/29E</td><td>14.77</td><td>12.76</td></tr></table>",
+      "evidence_span": {
+        "start": 3428,
+        "end": 3558
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_4fb7b3e5",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "+1-415-352 5676",
+      "evidence_span": {
+        "start": 3608,
+        "end": 3624
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5488,
+        "calibrated": 0.5469,
+        "final": 0.5469
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_bfc6501f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "+1-415-352 4626",
+      "evidence_span": {
+        "start": 3672,
+        "end": 3688
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5488,
+        "calibrated": 0.5469,
+        "final": 0.5469
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_37698be9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "+1-415-352 4555",
+      "evidence_span": {
+        "start": 3750,
+        "end": 3766
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7181,
+        "calibrated": 0.7094,
+        "final": 0.7094
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_038_da10be96",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "01",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Highlights (US$m)</td><td>01/24</td><td>01/25</td><td>01/26</td><td>01/27E</td><td>01/28E</td><td>01/29E</td><td>01/30E</td><td>01/31E</td></tr><tr><td>Revenues</td><td>60,922</td><td>130,497</td><td>215,938</td><td>392,572</td><td>548,361</td><td>640,060</td><td>575,698</td><td>506,037</td></tr><tr><td>",
+      "evidence_span": {
+        "start": 3767,
+        "end": 4087
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_039_ad03a4ab",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "37,134",
+      "numeric_value": 37134.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "EBIT (UBS)</td><td>37,134</td><td>86,788</td><td>137,299</td><td>261,396</td><td>368,426</td><td>434,144</td><td>376,912</td><td>317,470</td></tr><tr><td>Net earnings (UBS)</td><td>32,312</td><td>74,266</td><td>116,996</td><td>216,016</td><td>305,256</td><td>351,201</td><td>305,480</td><td>257,543</td></tr><tr><td>EPS",
+      "evidence_span": {
+        "start": 4087,
+        "end": 4407
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_040_01ac5503",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "1.30",
+      "numeric_value": 1.3,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(UBS, diluted) (US$)</td><td>1.30</td><td>3.00</td><td>4.78</td><td>8.89</td><td>12.68</td><td>14.77</td><td>13.04</td><td>11.24</td></tr><tr><td>DPS (net) (US$)</td><td>0.02</td><td>0.03</td><td>0.04</td><td>0.05</td><td>0.06</td><td>0.07</td><td>0.08</td><td>0.10</td></tr><tr><td>Net (debt) / cash</td><td>16,275</td>",
+      "evidence_span": {
+        "start": 4407,
+        "end": 4727
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_ba9c4c33",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "valuation",
+      "value": "34,747",
+      "numeric_value": 34747.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<td>34,747</td><td>54,088</td><td>133,009</td><td>299,982</td><td>497,251</td><td>658,655</td><td>730,711</td></tr><tr><td>Profitability/valuation</td><td>01/24</td><td>01/25</td><td>01/26</td><td>01/27E</td><td>01/28E</td><td>01/29E</td><td>01/30E</td><td>01/31E</td></tr><tr><td>EBIT (UBS) margin %</td><td>61.0</td><t",
+      "evidence_span": {
+        "start": 4727,
+        "end": 5047
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_042_7e0401d9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "valuation",
+      "value": "66.5",
+      "numeric_value": 66.5,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d>66.5</td><td>63.6</td><td>66.6</td><td>67.2</td><td>67.8</td><td>65.5</td><td>62.7</td></tr><tr><td>ROIC (EBIT) %</td><td>282.6</td><td>432.2</td><td>335.2</td><td>335.0</td><td>330.3</td><td>323.0</td><td>267.7</td><td>240.4</td></tr><tr><td>EV/EBITDA (UBS core) x</td><td>24.9</td><td>31.4</td><td>27.1</td><td>16.1<",
+      "evidence_span": {
+        "start": 5047,
+        "end": 5367
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_043_4642eb82",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "valuation",
+      "value": "11.5",
+      "numeric_value": 11.5,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td>11.5</td><td>9.7</td><td>11.2</td><td>13.2</td></tr><tr><td>P/E (UBS, diluted) x</td><td>30.7</td><td>38.2</td><td>33.1</td><td>20.0</td><td>14.0</td><td>12.0</td><td>13.6</td><td>15.8</td></tr><tr><td>Equity FCF (UBS) yield %</td><td>2.8</td><td>2.2</td><td>2.5</td><td>4.4</td><td>6.9</td><td>8.1</td><td>7.7</",
+      "evidence_span": {
+        "start": 5367,
+        "end": 5687
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_044_649641a5",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "6.6",
+      "numeric_value": 6.6,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "td><td>6.6</td></tr><tr><td>Dividend yield (net) %</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.1</td></tr></table>",
+      "evidence_span": {
+        "start": 5687,
+        "end": 5852
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_046_c8935746",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "5x",
+      "numeric_value": 5.0,
+      "unit": "x",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "offering significantly lower memory capacity than HBM (as much as ~5x higher for HBM). Furthermore, our checks following the NVDA-Groq deal suggested that Groq's 2nd gen chip (which never ultimately taped out) had already explored adopting HBM rather than relying exclusively on SRAM. Notably, hybrid approaches today al",
+      "evidence_span": {
+        "start": 6081,
+        "end": 6401
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "We expect NVDA to address key debates and provide key roadmap updates. We do see an upside bias for the stock on the event, although it is hard to see NVDA being able to provide thesis-altering commentary that creates a breakout for the stock but we do see the company providing some more confidence around system scalab",
+      "evidence_span": {
+        "start": 79,
+        "end": 399
+      },
+      "section_path": "Summary Thoughts",
+      "section_heading": "Summary Thoughts",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "We expect GTC to underscore NVDA’s continued push toward system-level optimization enabled by disaggregation and extreme co-design, building on the NVDA SuperPod architecture presented at CES. NVDA is increasingly expanding the definition of an AI system beyond a simple compute plus networking rack to include heterogen",
+      "evidence_span": {
+        "start": 635,
+        "end": 955
+      },
+      "section_path": "System level optimization",
+      "section_heading": "System level optimization",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "eous compute configurations (including CPX and now adding Groq-based solutions to the roadmap), dedicated networking, and memory/cache offload via BlueField DPUs. In our view, this reframing shifts performance discussions away from standalone GPU generations and toward how workloads are decomposed, orchestrated, and sc",
+      "evidence_span": {
+        "start": 955,
+        "end": 1275
+      },
+      "section_path": "System level optimization",
+      "section_heading": "System level optimization",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "aled across the full system—effectively adding another layer to NVDA’s software stack and reinforcing the durability of its platform advantage with Rubin (featuring CPX and memory offload) and further with Rubin Ultra.",
+      "evidence_span": {
+        "start": 1275,
+        "end": 1494
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "System level optimization",
+      "section_heading": "System level optimization",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "We expect networking to remain front and center at the event. NVDA highlighted its strong share gains as it measured as largest networking semiconductor vendor by revenue and expects its year end run rate to exceed the cumulative revenues of other players combined. We expect to hear more about CPO scale up use cases, w",
+      "evidence_span": {
+        "start": 1523,
+        "end": 1843
+      },
+      "section_path": "Networking - a key focus",
+      "section_heading": "Networking - a key focus",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "hich we sense are likely to be used in Feynman generation.",
+      "evidence_span": {
+        "start": 1843,
+        "end": 1902
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Networking - a key focus",
+      "section_heading": "Networking - a key focus",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "While we acknowledge the potentially negative optics for DRAM (particularly HBM) stemming from the introduction of SRAM-based architectures - including designs building on Groq's hardware - we reiterate our view that DRAM will remain the fundamental differentiating factor in AI hardware performance. Reinforcing our vie",
+      "evidence_span": {
+        "start": 1930,
+        "end": 2250
+      },
+      "section_path": "Read-throughs to memory",
+      "section_heading": "Read-throughs to memory",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Semiconductors",
+      "evidence_span": {
+        "start": 2437,
+        "end": 2452
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "RIC: NVDA.O BBG: NVDA US",
+      "evidence_span": {
+        "start": 2534,
+        "end": 2559
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "EPS (UBS, diluted) (USD)",
+      "evidence_span": {
+        "start": 3079,
+        "end": 3107
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Timothy Arcuri",
+      "evidence_span": {
+        "start": 3559,
+        "end": 3574
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "timothy.arcuri@ubs.com",
+      "evidence_span": {
+        "start": 3584,
+        "end": 3607
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Natalia Winkler, CFA",
+      "evidence_span": {
+        "start": 3625,
+        "end": 3646
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "natalia.winkler@ubs.com",
+      "evidence_span": {
+        "start": 3647,
+        "end": 3671
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Gianmarco Vella",
+      "evidence_span": {
+        "start": 3689,
+        "end": 3705
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Associate Analyst",
+      "evidence_span": {
+        "start": 3706,
+        "end": 3724
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "gianmarco.vella@ubs.com",
+      "evidence_span": {
+        "start": 3725,
+        "end": 3749
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 6,
+      "SUPPLY_CHAIN_FACT": 1,
+      "OBSERVED_METRIC_FACT": 13
+    },
+    "avg_fact_confidence": 0.7203,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 17,
+    "low_confidence_count": 3,
+    "observation_count": 17,
+    "sentinel_block_count": 9,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 301,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 9,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": false,
+      "removed_count": 0,
+      "pattern_counts": {}
+    },
+    "noise_pattern_suggestions": [
+      {
+        "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b",
+        "tag": "email",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "timothy.arcuri@ubs.com"
+      },
+      {
+        "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b",
+        "tag": "email",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "natalia.winkler@ubs.com"
+      },
+      {
+        "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b",
+        "tag": "email",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "gianmarco.vella@ubs.com"
+      }
+    ]
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "NVIDIA Corp: GTC Preview: Disaggregation of Workloads",
+    "subtitle": "Summary Thoughts",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-06T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1772755200,
+    "analyst_names": [
+      "LSEG Eikon"
+    ],
+    "analyst_emails": [
+      "timothy.arcuri@ubs.com",
+      "natalia.winkler@ubs.com",
+      "gianmarco.vella@ubs.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [
+      "missing_source"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AVGO",
+      "INTC",
+      "NVDA"
+    ],
+    "candidate_count": 4,
+    "relation_type_counts": {
+      "RATING_ACTION": 1,
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 2
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 1,
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 4,
+        "accepted_candidate_count": 4,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Company Disclosures  | NVIDIA Corp16,28,8 NVDA.O Buy US$177.82 06 Mar 2026",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1772755200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AVGO",
+        "target_eid_candidate": "NVDA",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "On that point, co packaged optics (CPO) itself is likely to remain an important point of discussion, particularly in light of recent AVGO commentary suggesting that many customers will push copper based solutions to their limits before transitioning due to sim",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1772755200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "METRIC_EPS",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect NVDA to address key debates and provide key roadmap updates. We do see an upside bias for the stock on the event, although it is hard to see NVDA being able to provide thesis-altering commentary that creates a breakout for the stock but we do see the",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1772755200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We also expect NVDA to lean more heavily into the longevity of AI capex debate and the underlying token economics (\"tokenomics\"). An argument we heard from Colette being framed in parallel to early cloud build outs, where hyperscalers were willing to invest in",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1772755200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}
