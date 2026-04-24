@@ -1,0 +1,1459 @@
+{
+  "status": "ok",
+  "doc_id": "fa8884c238fd",
+  "doc_id_v2": "27d7168846ec4f93e137",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "fa8884c238fd8da7cc7ec2574bfc87dcc8f20315d7e26b61d0e00d1d26b8337b",
+  "source_path_canonical": "documents/研报/ah股/中国保险- 解答潜在注资相关核心问题-china insurance_ addressing key questions around a potential capital injection/中国保险- 解答潜在注资相关核心问题-china insurance_ addressing key questions around a potential capital injection.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国保险- 解答潜在注资相关核心问题-China Insurance_ Addressing key questions around a potential capital injection",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国保险- 解答潜在注资相关核心问题-China Insurance_ Addressing key questions around a potential capital injection/中国保险- 解答潜在注资相关核心问题-China Insurance_ Addressing key questions around a potential capital injection.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国保险- 解答潜在注资相关核心问题-China Insurance_ Addressing key questions around a potential capital injection/中国保险- 解答潜在注资相关核心问题-China Insurance_ Addressing key questions around a potential capital injection+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国保险- 解答潜在注资相关核心问题-China Insurance_ Addressing key questions around a potential capital injection/中国保险- 解答潜在注资相关核心问题-China Insurance_ Addressing key questions around a potential capital injection+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China Insurance: Addressing key questions around a potential capital injection",
+  "subtitle": "Q1. Why these three companies, and are there other insurers that could qualify?",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "2 February 2026",
+  "publish_date_iso": "2026-02-02T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1769990400,
+  "ingest_time": 1776855776,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 97,
+      "header": 28,
+      "footer": 9,
+      "table": 3,
+      "page_number": 8,
+      "image": 7
+    },
+    "table_count": 3,
+    "image_count": 7,
+    "text_count": 97,
+    "list_count": 0
+  },
+  "tickers": [
+    "GS",
+    "PGR"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_f8e265ef",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "GS",
+      "object": "pe",
+      "value": "30",
+      "numeric_value": 30.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "On Friday (Jan 30), Bloomberg reported that China is considering using Rmb200bn special government bond proceeds to help recapitalize state-controlled insurance companies, which include China Life Insurance Group, PICC Group, and China Taiping Insurance Group. We note that the potential impact could vary widely dependi",
+      "evidence_span": {
+        "start": 82,
+        "end": 402
+      },
+      "section_path": "China Insurance: Addressing key questions around a potential capital injection",
+      "section_heading": "China Insurance: Addressing key questions around a potential capital injection",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_9898bd64",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "All three named companies mentioned in the article are majority-owned by the Ministry of Finance, suggesting that recapitalization could be aimed at centrally controlled insurance companies, similar to 2024's capital injection into SOE banks.",
+      "evidence_span": {
+        "start": 621,
+        "end": 864
+      },
+      "section_path": "Q1. Why these three companies, and are there other insurers that could qualify?",
+      "section_heading": "Q1. Why these three companies, and are there other insurers that could qualify?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "all"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_3b45ba6b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "For illustrative purposes, below we examine the financial standings of the 3 insurers named in the article.",
+      "evidence_span": {
+        "start": 865,
+        "end": 973
+      },
+      "section_path": "Q1. Why these three companies, and are there other insurers that could qualify?",
+      "section_heading": "Q1. Why these three companies, and are there other insurers that could qualify?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_587b468b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "$137",
+      "numeric_value": 137.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Based on our calculations, we believe there is no immediate capital need for the three, large listed insurers, given their core solvency ratio range is $137 - 156\\%$ as of 3Q25. This compares to $119\\%$ for the life insurance industry as a whole at 3Q25.",
+      "evidence_span": {
+        "start": 1028,
+        "end": 1283
+      },
+      "section_path": "Q2. Possible use cases for the additional capital?",
+      "section_heading": "Q2. Possible use cases for the additional capital?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_aa4371c8",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "GS",
+      "object": "causal_claim",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Having said that, we see potential drags to life insurers' solvency ratios in 2026E/2027E, as the minimum capital requirement is rising at a faster pace, due to two main factors: 1) liability is calculated using the 3-year average bond yield, which continues to trend lower;",
+      "evidence_span": {
+        "start": 1284,
+        "end": 1558
+      },
+      "section_path": "Q2. Possible use cases for the additional capital?",
+      "section_heading": "Q2. Possible use cases for the additional capital?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_94cf2d9a",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "GS",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 2) a continued increase in equity asset allocation, which has a higher capital charge vs. fixed income assets currently. At the same time, several insurers have noted considering adopting a stable/progressive dividend policy. From this perspective, any additional capital could allow for greater flexibility in inve",
+      "evidence_span": {
+        "start": 1558,
+        "end": 1878
+      },
+      "section_path": "Q2. Possible use cases for the additional capital?",
+      "section_heading": "Q2. Possible use cases for the additional capital?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "has",
+        "progressive"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_5e4ad058",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "GS",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "stment asset allocation and/or shareholder return.",
+      "evidence_span": {
+        "start": 1878,
+        "end": 1929
+      },
+      "section_path": "Q2. Possible use cases for the additional capital?",
+      "section_heading": "Q2. Possible use cases for the additional capital?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6509,
+        "calibrated": 0.6449,
+        "final": 0.6449
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_6adb6e43",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "WELL",
+      "object": "valuation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Compared to the capital injection into the SOE banks in 2024, we believe the most important difference is valuation, with China Life trading well above 1X FY26E P/B, and above 2X on the A-share. In comparison, the capital injection for the banks was done at 0.7X P/B (on average). Given A-share insurers tend to offer a",
+      "evidence_span": {
+        "start": 1990,
+        "end": 2310
+      },
+      "section_path": "Q3. Key differences vs. the 2024 bank capital injection?",
+      "section_heading": "Q3. Key differences vs. the 2024 bank capital injection?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "well"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "WELL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_072d7060",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "GS",
+      "object": "comparative",
+      "value": "$3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "dividend yield of less than $3\\%$ (vs. c.5% for A-share banks), the implied return for the government would likely be lower.",
+      "evidence_span": {
+        "start": 2310,
+        "end": 2435
+      },
+      "section_path": "Q3. Key differences vs. the 2024 bank capital injection?",
+      "section_heading": "Q3. Key differences vs. the 2024 bank capital injection?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_1a6a49d9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "GS",
+      "object": "pe",
+      "value": "200b",
+      "numeric_value": 200.0,
+      "unit": "b",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Assuming the purpose of the capital injection is to help life insurers (rather than P&C insurers) in a lower-for-longer yield environment, we believe it's more relevant to consider the domestic life insurance operations of the three companies cited above. Assuming the reported Rmb200bn capital injection were ultimately",
+      "evidence_span": {
+        "start": 2506,
+        "end": 2826
+      },
+      "section_path": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_heading": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_fa8821e2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "GS",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "channeled to the life insurance operations of the companies, we estimate it could lift their 3Q25 pro-forma solvency ratios by 26pt, and reduce asset-to-equity leverage from 12.3X to 10.0X.",
+      "evidence_span": {
+        "start": 2826,
+        "end": 3017
+      },
+      "section_path": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_heading": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_56c67e3d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "valuation",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "In terms of split among companies, we note that 1) China Life has the largest balance sheet and lowest core solvency ratio at 3Q25, but this is at least partially due to a more conservative bond portfolio valuation;",
+      "evidence_span": {
+        "start": 3018,
+        "end": 3233
+      },
+      "section_path": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_heading": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_f1f85d22",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "HAS",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 2) in terms of asset-to-equity leverage, Taiping Life has the highest existing leverage (at 3Q25).",
+      "evidence_span": {
+        "start": 3233,
+        "end": 3337
+      },
+      "section_path": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_heading": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_6b712095",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "ARE",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "In addition, we note that China Life Insurance Group and China Taiping Insurance Group (mentioned in the article) are non-listed Group holding companies of the list cos. Potential capital needs in other parts of the group could therefore dilute the impact for the listed cos.",
+      "evidence_span": {
+        "start": 3338,
+        "end": 3614
+      },
+      "section_path": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_heading": "Q4. Potential split of fund and impact on balance sheet strength?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6577,
+        "calibrated": 0.6514,
+        "final": 0.6514
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_ed8a2035",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "GS",
+      "object": "relative",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as comparative statement due to explicit comparison markers.",
+      "evidence_text": "Large SOE life insurers already have an above-average solvency ratio, and their balance sheets could be further strengthened by capital injections. This could further increase the gap vs. small and medium-sized insurers, which also compare unfavorably in terms of relative distribution capability.",
+      "evidence_span": {
+        "start": 3673,
+        "end": 3971
+      },
+      "section_path": "Q5. How could this affect non large SOE life insurers?",
+      "section_heading": "Q5. How could this affect non large SOE life insurers?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6577,
+        "calibrated": 0.6514,
+        "final": 0.6514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_5c8efb61",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "COST",
+      "object": "pe",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Comparison vs. the other large life insurers that were not reported to receive a potential capital injection is less straightforward, and could vary depending on the quality of distribution and cost of liability on the existing policy portfolio.",
+      "evidence_span": {
+        "start": 3972,
+        "end": 4218
+      },
+      "section_path": "Q5. How could this affect non large SOE life insurers?",
+      "section_heading": "Q5. How could this affect non large SOE life insurers?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5382,
+        "calibrated": 0.5366,
+        "final": 0.5366
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "numeric_required_missing"
+      }
+    },
+    {
+      "fact_id": "fact_024_65cd8efe",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: On aggregate, Rmb200bn represents $16\\%$ of FY25E net assets for the 3 insurers",
+      "evidence_span": {
+        "start": 4219,
+        "end": 4310
+      },
+      "section_path": "Q5. How could this affect non large SOE life insurers?",
+      "section_heading": "Q5. How could this affect non large SOE life insurers?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_6c4d1511",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "RMB bn</td><td>Sub-total</td></tr><tr><td colspan=\"5\">Total asset</td></tr><tr><td>1H25</td><td>7,292.4</td><td>1,874.1</td><td>1,878.1</td><td>11,044.6</td></tr><tr><td>FY25E</td><td>7,656.2</td><td>1,962.2</td><td>1,972.2</td><td>11,590.6</td></tr><tr><td colspan=\"5\">Net asset</td></tr><tr><td>1H25</td><td>535.6</td>",
+      "evidence_span": {
+        "start": 4401,
+        "end": 4721
+      },
+      "section_path": "Q5. How could this affect non large SOE life insurers?",
+      "section_heading": "Q5. How could this affect non large SOE life insurers?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_c7c69248",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "136.4",
+      "numeric_value": 136.4,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<td>136.4</td><td>390.6</td><td>1,062.7</td></tr><tr><td>FY25E</td><td>634.6</td><td>153.4</td><td>425.8</td><td>1,213.7</td></tr><tr><td colspan=\"5\">Asset-to-equity leverage (X)</td></tr><tr><td>1H25</td><td>13.6</td><td>13.7</td><td>4.8</td><td>10.4</td></tr><tr><td>FY25E</td><td>12.1</td><td>12.8</td><td>4.6</td><td",
+      "evidence_span": {
+        "start": 4721,
+        "end": 5041
+      },
+      "section_path": "Q5. How could this affect non large SOE life insurers?",
+      "section_heading": "Q5. How could this affect non large SOE life insurers?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_ad69182d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "9.5",
+      "numeric_value": 9.5,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ">9.5</td></tr></table>",
+      "evidence_span": {
+        "start": 5041,
+        "end": 5064
+      },
+      "section_path": "Q5. How could this affect non large SOE life insurers?",
+      "section_heading": "Q5. How could this affect non large SOE life insurers?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-02T00:00:00+00:00",
+        "observation_time": 1769990400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7161,
+        "calibrated": 0.7074,
+        "final": 0.7074
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "ng on the size, timing, and price of a capital injection. Within this note, we address key questions investors may have at this stage.",
+      "evidence_span": {
+        "start": 402,
+        "end": 537
+      },
+      "reflow_candidate": true,
+      "subject_hint": "GS",
+      "section_path": "China Insurance: Addressing key questions around a potential capital injection",
+      "section_heading": "China Insurance: Addressing key questions around a potential capital injection",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "<table><tr><td></td><td>China Life",
+      "evidence_span": {
+        "start": 4311,
+        "end": 4346
+      },
+      "reflow_candidate": true,
+      "subject_hint": "GS",
+      "section_path": "Q5. How could this affect non large SOE life insurers?",
+      "section_heading": "Q5. How could this affect non large SOE life insurers?",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "RMB bn</td><td>China Taiping",
+      "evidence_span": {
+        "start": 4346,
+        "end": 4375
+      },
+      "reflow_candidate": true,
+      "subject_hint": "GS",
+      "section_path": "Q5. How could this affect non large SOE life insurers?",
+      "section_heading": "Q5. How could this affect non large SOE life insurers?",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "HK$ bn</td><td>PICC Group",
+      "evidence_span": {
+        "start": 4375,
+        "end": 4401
+      },
+      "reflow_candidate": true,
+      "subject_hint": "GS",
+      "section_path": "Q5. How could this affect non large SOE life insurers?",
+      "section_heading": "Q5. How could this affect non large SOE life insurers?",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 7,
+      "OBSERVED_METRIC_FACT": 8,
+      "CAUSAL_CLAIM_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 2,
+      "COMPARATIVE_FACT": 2
+    },
+    "avg_fact_confidence": 0.7224,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 18,
+    "low_confidence_count": 2,
+    "observation_count": 4,
+    "sentinel_block_count": 4,
+    "sentinel_warn_count": 1,
+    "fact_candidate_count": 284,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 8,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 26,
+      "pattern_counts": {
+        "analyst_identity": 20,
+        "phone": 2,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 2,
+        "email": 2,
+        "disclaimer": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Insurance: Addressing key questions around a potential capital injection",
+    "subtitle": "Q1. Why these three companies, and are there other insurers that could qualify?",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-02-02T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1769990400,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

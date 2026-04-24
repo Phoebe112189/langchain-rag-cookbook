@@ -1,0 +1,1722 @@
+{
+  "status": "ok",
+  "doc_id": "e09584d66e1d",
+  "doc_id_v2": "a30b1dae75456d09fcde",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "e09584d66e1d38a5b69f4b20ea4bb63f99b02ed668a2738b51cd66ce1376033b",
+  "source_path_canonical": "documents/研报/ah股/宁德时代_买入_应对原材料价格波动/宁德时代_买入_应对原材料价格波动-6aea2105a609.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/宁德时代_买入_应对原材料价格波动",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/宁德时代_买入_应对原材料价格波动/宁德时代_买入_应对原材料价格波动-6aea2105a609.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/宁德时代_买入_应对原材料价格波动/宁德时代_买入_应对原材料价格波动+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/宁德时代_买入_应对原材料价格波动/宁德时代_买入_应对原材料价格波动+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "CATL (300750 CH/3750 HK): A/H: Buy/Buy: Navigate raw material price volatility",
+  "subtitle": "Equities Automobil",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "19 Jan 2026",
+  "publish_date_iso": "2026-01-19T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1768780800,
+  "ingest_time": 1776855961,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 93,
+      "list": 6,
+      "image": 7,
+      "table": 14,
+      "header": 44,
+      "footer": 6,
+      "page_number": 8
+    },
+    "table_count": 14,
+    "image_count": 7,
+    "text_count": 93,
+    "list_count": 6
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "ESS",
+    "MAR",
+    "MMM",
+    "PEG",
+    "REG"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "roi",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_ad2d9da9",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "$\\diamond$ Stock price correction reflects concerns on raw material price volatility;",
+      "evidence_span": {
+        "start": 113,
+        "end": 198
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_006_407271f1",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AVGO",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "$\\diamond$ Battery supply chain entering a broad price inflation phase;",
+      "evidence_span": {
+        "start": 236,
+        "end": 307
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "broad"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "$\\diamond$ Battery supply chain entering a broad price inflation phase",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6733,
+        "calibrated": 0.7363,
+        "final": 0.7363
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_c1a3f247",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "COST",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "we believe CATL is more resilient against cost volatility",
+      "evidence_span": {
+        "start": 307,
+        "end": 366
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "we believe CATL is more resilient against cost volatility",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_008_5fc368fc",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating",
+      "value": "450",
+      "numeric_value": 450.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "$\\diamond$ Maintain Buy/Buy ratings for A/H shares, with unchanged TPs at RMB450 and HKD594",
+      "evidence_span": {
+        "start": 366,
+        "end": 458
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "$\\diamond$ Maintain Buy/Buy ratings for A/H shares, with unchanged TPs at RMB450",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_563b8e86",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "AMP",
+      "object": "comparative",
+      "value": "$8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Stock price correction reflects concerns over rising raw material costs. CATL's A- and H-shares have declined $8\\%$ and $7\\%$ YTD (vs. $+1\\%$ for CSI 300 and $+6\\%$ for HSCI), primarily on market concerns over margin pressure amid the sharp rise in lithium carbonate prices. According to Wind, lithium carbonate prices a",
+      "evidence_span": {
+        "start": 459,
+        "end": 779
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_c67e5d99",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "supply",
+      "value": "$53",
+      "numeric_value": 53.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "re up $53\\%$ YTD, driven by strong near-term demand (such as front-loaded shipments ahead of the battery export tax rebate reduction in 1Q) and some supply delays (see Lithium: Surplus vanishing quickly, 19 Jan 2026). We note the battery segment has entered an upward cycle since 4Q25 (see China EV and ESS battery: The",
+      "evidence_span": {
+        "start": 779,
+        "end": 1099
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "ess",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INVENTORY_CYCLE",
+        "best_score": 0.04,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "some supply delays (see Lithium: Surplus vanishing quickly, 19 Jan 2026). We note the battery segment has entered an upward cycle since 4Q25 (see China EV",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7587,
+        "calibrated": 0.7483,
+        "final": 0.7483
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_219ce85d",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "supply",
+      "value": "11",
+      "numeric_value": 11.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "tide has turned - signs of the recovery are everywhere, 11 Nov 2025), with the rebalance of supply and demand putting the whole industrial chain into a price inflation phase. For battery makers, most suppliers has established raw material cost pass-through mechanisms with downstream customers in the previous cycle;",
+      "evidence_span": {
+        "start": 1099,
+        "end": 1415
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "cost",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.117,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "demand putting the whole industrial chain into a price inflation phase. For battery makers, most suppliers has established raw material cost pass-through mechanisms with downstream customers in the pr",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8116,
+        "calibrated": 0.7991,
+        "final": 0.7991
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_5753e1af",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "HAS",
+      "object": "observed_metric",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and the industry's overall battery ASP has risen about $10\\%$ since September last year (Wind data), though the increase has not fully matched the rise in material costs (Exhibit 2). We attribute this to: 1) raw material inventories delaying the full impact of spot prices;",
+      "evidence_span": {
+        "start": 1415,
+        "end": 1689
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "ASP_TREND",
+        "best_score": 0.0294,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "and the industry's overall battery ASP has risen about $10\\%$ since September last year (Wind data), though the increase has not fully matched the rise in material costs (Exhibit 2). We attribute this",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_19b92c93",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COST",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) varying negotiation cycles (monthly/quarterly) with customers affecting the pace of cost pass-through;",
+      "evidence_span": {
+        "start": 1689,
+        "end": 1795
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7167,
+        "calibrated": 0.708,
+        "final": 0.708
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_7b731634",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "AMP",
+      "object": "comparative",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 3) some battery makers strategically sharing cost pressure with key clients or prioritizing volumes over price amid 1Q weak season in certain segments (e.g., EVs).",
+      "evidence_span": {
+        "start": 1795,
+        "end": 1964
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "cost",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "and 3) some battery makers strategically sharing cost pressure with key clients or prioritizing volumes over price amid 1Q weak season in certain segments (e.g., EVs).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_ec8fa4bc",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "capacity",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "CATL is relatively better positioned in navigating cost volatility. We believe CATL has greater resilience against cost fluctuations due to: 1) additional operating leverage and cost reduction from scale as capacity bottlenecks ease this year;",
+      "evidence_span": {
+        "start": 1965,
+        "end": 2208
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "cost",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.1,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "cost reduction from scale as capacity bottlenecks ease this year",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7825,
+        "calibrated": 0.7712,
+        "final": 0.7712
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_d1a81e8a",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) stronger bargaining power and lock-in with upstream suppliers (CATL's procurement scale 2-5x larger than other battery makers, per our estimates);",
+      "evidence_span": {
+        "start": 2208,
+        "end": 2358
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "2) stronger bargaining power",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7167,
+        "calibrated": 0.708,
+        "final": 0.708
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_8144490e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COST",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3) vertical integration that better hedges cost swings (e.g., strategic investments in upstream metals and battery recycling);",
+      "evidence_span": {
+        "start": 2358,
+        "end": 2485
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "3) vertical integration that better hedges cost swings (e.g., strategic investments in upstream metals",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7167,
+        "calibrated": 0.708,
+        "final": 0.708
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_9d849559",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "HAS",
+      "object": "observed_metric",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 4) improving product mix (higher pack share) and overseas exposure. In the previous battery cycle, CATL's pricing has also showed greater stability than industry averages (Exhibit 3). We see CATL in a better position to navigate the current material price volatility and maintain relatively stable unit profitabilit",
+      "evidence_span": {
+        "start": 2485,
+        "end": 2805
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "maintain relatively stable unit profitabilit",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_6f004dea",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "y. We are positive on its earnings growth outlook, mainly driven by volume growth amid domestic and overseas capacity ramps up. CATL's A/H shares trade at $<1\\times 2026\\mathrm{E}$ PEG, which we see as attractive. Solid 4Q results and sustainable high utilisation rates could serve as near-term catalysts.",
+      "evidence_span": {
+        "start": 2805,
+        "end": 3111
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "peg"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "y. We are positive on its earnings growth outlook, mainly driven by volume growth amid domestic",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_5efeef58",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "AMP",
+      "object": "risk",
+      "value": "450",
+      "numeric_value": 450.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Maintain Buy ratings on A/H shares with TPs and estimates unchanged. Our A/H TPs are unchanged at RMB450 and HKD594, implying c33% and c27% upside and we maintain our Buy ratings. We are constructive on CATL's robust volume and earnings growth outlook. Key downside risks see page 4.",
+      "evidence_span": {
+        "start": 3112,
+        "end": 3396
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "Maintain Buy ratings on A/H shares with TPs",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8314,
+        "calibrated": 0.8181,
+        "final": 0.8181
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_b2fa3f2e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TGT",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "PREVIOUS TARGET (CNY)",
+      "evidence_span": {
+        "start": 3518,
+        "end": 3540
+      },
+      "section_path": "A: MAINTAIN BUY",
+      "section_heading": "A: MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_12407c64",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "SHARE PRICE (CNY)",
+      "evidence_span": {
+        "start": 3557,
+        "end": 3575
+      },
+      "section_path": "A: MAINTAIN BUY",
+      "section_heading": "A: MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_027_00e21101",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "27",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(as of 27 Jan 2026)",
+      "evidence_span": {
+        "start": 3609,
+        "end": 3629
+      },
+      "section_path": "A: MAINTAIN BUY",
+      "section_heading": "A: MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7047,
+        "calibrated": 0.6966,
+        "final": 0.6966
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_8d9d5afc",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TGT",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "PREVIOUS TARGET (HKD)",
+      "evidence_span": {
+        "start": 3669,
+        "end": 3691
+      },
+      "section_path": "H: MAINTAIN BUY",
+      "section_heading": "H: MAINTAIN BUY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-19T00:00:00+00:00",
+        "observation_time": 1768780800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "we see current valuations attractive",
+      "evidence_span": {
+        "start": 198,
+        "end": 236
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/0fb08d0a6496bf9da65439d94e03eec91d093aa4d9a41b48087cf823df8b0e28.jpg)",
+      "evidence_span": {
+        "start": 3398,
+        "end": 3478
+      },
+      "section_path": "Equities Automobil",
+      "section_heading": "Equities Automobil",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "TARGET PRICE (CNY)",
+      "evidence_span": {
+        "start": 3498,
+        "end": 3517
+      },
+      "section_path": "A: MAINTAIN BUY",
+      "section_heading": "A: MAINTAIN BUY",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "UPSIDE/DOWNSIDE",
+      "evidence_span": {
+        "start": 3576,
+        "end": 3592
+      },
+      "section_path": "A: MAINTAIN BUY",
+      "section_heading": "A: MAINTAIN BUY",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "TARGET PRICE (HKD)",
+      "evidence_span": {
+        "start": 3649,
+        "end": 3668
+      },
+      "section_path": "H: MAINTAIN BUY",
+      "section_heading": "H: MAINTAIN BUY",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 5,
+      "SUPPLY_CHAIN_FACT": 4,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "COMPARATIVE_FACT": 2,
+      "OBSERVED_METRIC_FACT": 5,
+      "VALUATION_FACT": 2,
+      "RISK_SCENARIO_FACT": 1
+    },
+    "avg_fact_confidence": 0.6658,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 15,
+    "low_confidence_count": 5,
+    "observation_count": 5,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 5,
+    "fact_candidate_count": 306,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 7,
+      "INFLATION_EXPECTATION": 2,
+      "INVENTORY_CYCLE": 1,
+      "ASP_TREND": 1,
+      "CAPACITY_BOTTLENECK": 1,
+      "RATE_PATH": 1
+    },
+    "section_index_count": 8,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 12,
+      "pattern_counts": {
+        "phone": 6,
+        "analyst_identity": 2,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 2,
+        "email": 2,
+        "disclaimer": 3,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "CATL (300750 CH/3750 HK): A/H: Buy/Buy: Navigate raw material price volatility",
+    "subtitle": "Equities Automobil",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-01-19T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1768780800,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

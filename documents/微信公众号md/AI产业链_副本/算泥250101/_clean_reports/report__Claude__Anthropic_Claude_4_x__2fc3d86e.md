@@ -1,0 +1,21 @@
+# 删除报告：超棒Claude官方提示词_Anthropic发布Claude_4_x提示工程最佳实践.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/算泥250101/超棒Claude官方提示词_Anthropic发布Claude_4_x提示工程最佳实践.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/算泥250101/_clean_reports/report__Claude__Anthropic_Claude_4_x__2fc3d86e.md
+
+## 统计
+- 原始行数: 345
+- 正则后行数: 345
+- 最终行数: 345
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

@@ -1,0 +1,2505 @@
+{
+  "status": "ok",
+  "doc_id": "f01d0af0783b",
+  "doc_id_v2": "8c486baeba4966591ae1",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "f01d0af0783b00833ccec2823d6af8cb0df714dd20c364c12af6191fca650c26",
+  "source_path_canonical": "documents/研报/ah股/高盛闭门会-亚洲首席策略师展望,2026年亚洲五大投资主题20251123/高盛闭门会-亚洲首席策略师展望,2026年亚洲五大投资主题20251123.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主题20251123",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主题20251123/高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主题20251123.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主题20251123/高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主题20251123+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主题20251123/高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主题20251123+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主题20251123/df7c0aa8-7497-474b-b75a-e023ba75eae3_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主: 题 20251123",
+  "subtitle": "摘要",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "fallback_mtime:2026-04-22",
+  "publish_date_iso": "2026-04-22T09:46:13+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1776851173,
+  "ingest_time": 1776854889,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 5,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 42,
+      "list": 1,
+      "header": 5
+    },
+    "table_count": 0,
+    "image_count": 0,
+    "text_count": 42,
+    "list_count": 1
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "成本",
+    "产能",
+    "短缺"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_dc4aeeb2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$80",
+      "numeric_value": 80.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 科技板块在北亚股市中占据重要地位，约  $80\\%$  的市值与人工智能相关收益有关，今年超过  $90\\%$  的指数涨幅来自AI领域，是推动股市上涨的关键动力。",
+      "evidence_span": {
+        "start": 6,
+        "end": 90
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "今年超过  $90\\%$  的指数涨幅来自AI领域",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.553,
+        "calibrated": 0.5509,
+        "final": 0.5509
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_20b5d591",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": null,
+      "object": "风险",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 亚洲区域干旱风险模型显示未来3-12个月市场存在修正风险，建议投资者采取下行保护措施，如看跌期权价差策略，降低保护成本，创造非对称风险收益特征。",
+      "evidence_span": {
+        "start": 254,
+        "end": 328
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5952,
+        "calibrated": 0.5914,
+        "final": 0.5914
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_3758d5d7",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预测",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "高盛预测2025年美国GDP增长为  $2.1\\%$  ，2026年为  $2\\%$  至  $2.5\\%$  。",
+      "evidence_span": {
+        "start": 414,
+        "end": 471
+      },
+      "section_path": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_heading": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_5e9368eb",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预测",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "中国的GDP预测也有所上调，预计2025年和2026年的全球GDP增长接近  $3\\%$  。",
+      "evidence_span": {
+        "start": 471,
+        "end": 518
+      },
+      "section_path": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_heading": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6566,
+        "calibrated": 0.6503,
+        "final": 0.6503
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_91477f1f",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "政策",
+      "value": "9",
+      "numeric_value": 9.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "这种增长背景得到了广泛的政策宽松环境的补充，美联储预计将在未来9个月内",
+      "evidence_span": {
+        "start": 520,
+        "end": 556
+      },
+      "section_path": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_heading": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6566,
+        "calibrated": 0.6503,
+        "final": 0.6503
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_e88eb403",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$80",
+      "numeric_value": 80.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "韩国上涨  $80\\%$  ，中国上涨  $35\\%$  ，日本上涨约  $25\\%$  。",
+      "evidence_span": {
+        "start": 675,
+        "end": 721
+      },
+      "section_path": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_heading": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_ebb15ae5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "估值",
+      "value": "20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "尽管估值上升，但从绝对水平来看仍处于过去20年的较高范围内，相比全球其他国家指数仍显合理。",
+      "evidence_span": {
+        "start": 754,
+        "end": 799
+      },
+      "section_path": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_heading": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_1231e08c",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "此外，高盛预计明年（2026年）韩国盈利增长将达到  $30\\%$  至  $35\\%$  ，中国市场盈利反弹约  $14\\%$  ，日本市场盈利增长约  $9\\%$  。",
+      "evidence_span": {
+        "start": 799,
+        "end": 885
+      },
+      "section_path": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_heading": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_8b896699",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预测",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "高盛预测人民币将在未来12个月内升值约  $3\\%$  。",
+      "evidence_span": {
+        "start": 910,
+        "end": 939
+      },
+      "section_path": "人民币汇率在未来12个月内会如何变化？",
+      "section_heading": "人民币汇率在未来12个月内会如何变化？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5387,
+        "calibrated": 0.5371,
+        "final": 0.5371
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_95904ded",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "同时，与该地区其他国家相比，印度的增长差距仍然明显且略有扩大。",
+      "evidence_span": {
+        "start": 1044,
+        "end": 1075
+      },
+      "section_path": "印度市场目前的估值和前景如何？",
+      "section_heading": "印度市场目前的估值和前景如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3001,
+        "calibrated": 0.3081,
+        "final": 0.3081
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_3f280377",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$80",
+      "numeric_value": 80.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "通过分析每个指数成分与AI相关收入，可以发现目前约  $80\\%$  的市值来自于一些人工智能相关收益。",
+      "evidence_span": {
+        "start": 1193,
+        "end": 1245
+      },
+      "section_path": "科技板块在亚洲股票中的地位如何？",
+      "section_heading": "科技板块在亚洲股票中的地位如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "通过分析每个指数成分与AI相关收入",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_15196757",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "今年（2025年）超过  $90\\%$  的指数涨幅来自于AI领域，而韩国、中国和日本约  $50\\%$  到  $60\\%$  的涨幅也源自此领域。",
+      "evidence_span": {
+        "start": 1245,
+        "end": 1320
+      },
+      "section_path": "科技板块在亚洲股票中的地位如何？",
+      "section_heading": "科技板块在亚洲股票中的地位如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "今年（2025年）超过  $90\\%$  的指数涨幅来自于AI领域",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_042_cf83fd55",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "例如，尽管智能手机市场长期处于次要地位，但我们对其前景更加乐观，特别是考虑到苹果公司将在2026年推出新款便携式iPhone，这将带动需求。",
+      "evidence_span": {
+        "start": 1607,
+        "end": 1677
+      },
+      "section_path": "智能手机、服务器和AIPC等市场需求如何？",
+      "section_heading": "智能手机、服务器和AIPC等市场需求如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_048_22bc5d67",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "相比于ChatGPT3引入时，它们仍在恢复中。",
+      "evidence_span": {
+        "start": 1866,
+        "end": 1889
+      },
+      "section_path": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_heading": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5387,
+        "calibrated": 0.5371,
+        "final": 0.5371
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_056_ad08d9be",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": null,
+      "object": "风险",
+      "value": "6",
+      "numeric_value": 6.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "地缘政治风险指数波动时，市场通常会出现下跌，但在6个月至9个月后会有所回升。",
+      "evidence_span": {
+        "start": 2108,
+        "end": 2146
+      },
+      "section_path": "地缘政治风险如何转化为投资机会？",
+      "section_heading": "地缘政治风险如何转化为投资机会？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.577,
+        "calibrated": 0.5739,
+        "final": 0.5739
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_062_82e900f5",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "supply_chain",
+      "value": "10倍",
+      "numeric_value": 10.0,
+      "unit": "倍",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "今年出版的一些重要书籍也探讨了中国的发展，例如《苹果在中国》指出苹果公司在中国电子制造业上的投入超过美国二战后通过马歇尔计划重建欧洲投入总额10倍。",
+      "evidence_span": {
+        "start": 2363,
+        "end": 2437
+      },
+      "section_path": "中国在高科技制造业方面的发展情况如何？",
+      "section_heading": "中国在高科技制造业方面的发展情况如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "例如《苹果在中国》指出苹果公司在中国电子制造业上的投入超过美国二战后通过马歇尔计划重建欧洲投入总额10倍",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.577,
+        "calibrated": 0.5739,
+        "final": 0.5739
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_070_a8409a6c",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预测",
+      "value": "$3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "我们引入了名为RADAR的亚洲区域干旱风险模型，该模型预测未来  $3\\sim 12$  个月内，有  $10\\%$  左右发生修正（深蓝色线条）的概率，以及  $20\\%$  左右发生严重修正（浅蓝色线条）的概率。",
+      "evidence_span": {
+        "start": 2729,
+        "end": 2837
+      },
+      "section_path": "亚洲区域干旱风险模型预测未来几个月内市场调整概率如何？",
+      "section_heading": "亚洲区域干旱风险模型预测未来几个月内市场调整概率如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_076_797b4aad",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "然而，更聪明的方式是考虑一个3个月95-85的看跌期权价差策略。",
+      "evidence_span": {
+        "start": 3056,
+        "end": 3088
+      },
+      "section_path": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_heading": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_077_7db9713e",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": null,
+      "object": "风险",
+      "value": "95",
+      "numeric_value": 95.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "如果认为中度调整的风险较高但严重调整的风险较低，那么不必为95水平的看跌期权支付额外费用。",
+      "evidence_span": {
+        "start": 3088,
+        "end": 3133
+      },
+      "section_path": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_heading": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.577,
+        "calibrated": 0.5739,
+        "final": 0.5739
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_078_46e92be5",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": null,
+      "object": "rating_recommendation",
+      "value": "85",
+      "numeric_value": 85.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "通过不买入85水平的看跌期权，可以节省  $40\\%$  到  $50\\%$  的成本。",
+      "evidence_span": {
+        "start": 3133,
+        "end": 3177
+      },
+      "section_path": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_heading": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:13+00:00",
+        "observation_time": 1776851173
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.577,
+        "calibrated": 0.5739,
+        "final": 0.5739
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 全球科技行业前景乐观，云计算和超大规模资本投资将显著增加，亚洲供应链受益。",
+      "evidence_span": {
+        "start": 91,
+        "end": 130
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "DRAM和NAND领域供需失衡，利好价格和盈利能力，半导体行业利润改善显著。",
+      "evidence_span": {
+        "start": 130,
+        "end": 168
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 美国再工业化进程为亚太地区股票市场带来投资机会，关注中国、日本、澳大利亚等关键市场，以及工业、半导体和技术硬件等行业。",
+      "evidence_span": {
+        "start": 169,
+        "end": 230
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "中国加大先进制造业投入，提升GDP增长贡献率。",
+      "evidence_span": {
+        "start": 230,
+        "end": 253
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "中国加大先进制造业投入，提升GDP增长贡献率。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当前的宏观经济环境非常有利于股票市场，主要原因包括经济增长良好、利率下降以及美元走弱。",
+      "evidence_span": {
+        "start": 371,
+        "end": 414
+      },
+      "section_path": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_heading": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "降息三次，这将进一步推动美元贬值。",
+      "evidence_span": {
+        "start": 557,
+        "end": 574
+      },
+      "section_path": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_heading": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "降息三次，这将进一步推动美元贬值。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "亚洲央行也将采取宽松政策，但力度不及美联储。",
+      "evidence_span": {
+        "start": 574,
+        "end": 596
+      },
+      "section_path": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_heading": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这种环境下，无论是全球周期性行业还是国内周期性行业，都会表现良好。",
+      "evidence_span": {
+        "start": 596,
+        "end": 629
+      },
+      "section_path": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_heading": "2025年和2026年的宏观经济环境对亚洲股票市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在当前宏观环境下，东北亚地区表现出色。",
+      "evidence_span": {
+        "start": 656,
+        "end": 675
+      },
+      "section_path": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_heading": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "科技板块是主要驱动力，同时印度市场也被看好，高盛最近将其评级提升。",
+      "evidence_span": {
+        "start": 721,
+        "end": 754
+      },
+      "section_path": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_heading": "在当前宏观环境下，哪些市场和板块表现较好？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这意味着投资者可以通过货币敏感性或更广泛的全球增长机会进行投资，从而体现出一个股票友好的环境。",
+      "evidence_span": {
+        "start": 939,
+        "end": 986
+      },
+      "section_path": "人民币汇率在未来12个月内会如何变化？",
+      "section_heading": "人民币汇率在未来12个月内会如何变化？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "印度的估值相对于该地区其他国家已经从之前非常高的水平下降到更加合理的位置。",
+      "evidence_span": {
+        "start": 1007,
+        "end": 1044
+      },
+      "section_path": "印度市场目前的估值和前景如何？",
+      "section_heading": "印度市场目前的估值和前景如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这使得印度现在比一年前更加具有吸引力，因此高盛调高了对印度市场的评级，并采取超配头寸。",
+      "evidence_span": {
+        "start": 1075,
+        "end": 1118
+      },
+      "section_path": "印度市场目前的估值和前景如何？",
+      "section_heading": "印度市场目前的估值和前景如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "目前在印度整体市场氛围乐观。",
+      "evidence_span": {
+        "start": 1118,
+        "end": 1132
+      },
+      "section_path": "印度市场目前的估值和前景如何？",
+      "section_heading": "印度市场目前的估值和前景如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "科技板块尤其是在北亚地区占据重要地位，是推动该地区取得巨大进步的重要动力之一。",
+      "evidence_span": {
+        "start": 1154,
+        "end": 1193
+      },
+      "section_path": "科技板块在亚洲股票中的地位如何？",
+      "section_heading": "科技板块在亚洲股票中的地位如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，科技特别是人工智能相关领域在推动北亚股市表现中起到了关键作用。",
+      "evidence_span": {
+        "start": 1320,
+        "end": 1354
+      },
+      "section_path": "科技板块在亚洲股票中的地位如何？",
+      "section_heading": "科技板块在亚洲股票中的地位如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "全球科技行业的前景依然非常鼓舞人心，尤其是云计算和超大规模资本投资领域。",
+      "evidence_span": {
+        "start": 1388,
+        "end": 1424
+      },
+      "section_path": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_heading": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们预计未来几年内，这些领域的资本投资将显著增加，从而使亚洲供应链受益。",
+      "evidence_span": {
+        "start": 1424,
+        "end": 1460
+      },
+      "section_path": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_heading": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_037",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "超大规模数据中心的资本投资已经显著增长，并且在DRAM和NAND领域出现了供需严重失衡，这对价格和盈利能力都有积极影响。",
+      "evidence_span": {
+        "start": 1460,
+        "end": 1520
+      },
+      "section_path": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_heading": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "半导体行业由于其高操作杠杆特性，利润改善将非常显著。",
+      "evidence_span": {
+        "start": 1520,
+        "end": 1546
+      },
+      "section_path": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_heading": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这也是韩国数字表现强劲的重要原因之一。",
+      "evidence_span": {
+        "start": 1546,
+        "end": 1565
+      },
+      "section_path": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_heading": "当前全球科技行业的前景如何，特别是对亚洲科技行业的影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_041",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "总可寻址市场依然强劲并在增长。",
+      "evidence_span": {
+        "start": 1592,
+        "end": 1607
+      },
+      "section_path": "智能手机、服务器和AIPC等市场需求如何？",
+      "section_heading": "智能手机、服务器和AIPC等市场需求如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_043",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "此外，服务器需求快速增长，与超大规模投资息息相关，即使AIPC市场增速不如预期，但整体表现仍然不错。",
+      "evidence_span": {
+        "start": 1677,
+        "end": 1727
+      },
+      "section_path": "智能手机、服务器和AIPC等市场需求如何？",
+      "section_heading": "智能手机、服务器和AIPC等市场需求如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "即使AIPC市场增速不如预期",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_044",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这为亚洲硬件制造商创造了非常强劲的市场环境。",
+      "evidence_span": {
+        "start": 1727,
+        "end": 1749
+      },
+      "section_path": "智能手机、服务器和AIPC等市场需求如何？",
+      "section_heading": "智能手机、服务器和AIPC等市场需求如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_046",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "AI相关投资标的包括物理AI（如机器人技术）、物联网机器人、辅助驾驶以及AIGC（人工智能生成内容）应用。",
+      "evidence_span": {
+        "start": 1778,
+        "end": 1831
+      },
+      "section_path": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_heading": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1356,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "AI相关投资标的包括物理AI（如机器人技术）、物联网机器人、辅助驾驶以及AIGC（人工智能生成内容）应用",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_047",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这些都是大型中国科技生态系统的重要组成部分，包括腾讯和阿里巴巴等公司。",
+      "evidence_span": {
+        "start": 1831,
+        "end": 1866
+      },
+      "section_path": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_heading": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_049",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，我们可能会集中在AIGC应用和物理AI上。",
+      "evidence_span": {
+        "start": 1889,
+        "end": 1913
+      },
+      "section_path": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_heading": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "我们可能会集中在AIGC应用和物理AI上",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_050",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "此外，我们认为半导体和硬件整体利润前景依然积极。",
+      "evidence_span": {
+        "start": 1913,
+        "end": 1937
+      },
+      "section_path": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_heading": "在 AI 相关投资方面，有哪些值得关注的标的？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_052",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "电力短缺是一个我们非常看好的全球主题，并且我们在这些投资组合中进行了布局，包括核电、可再生能源以及核心电力主题。",
+      "evidence_span": {
+        "start": 1962,
+        "end": 2018
+      },
+      "section_path": "电力短缺主题对全球及亚洲市场有何影响？",
+      "section_heading": "电力短缺主题对全球及亚洲市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "电力短缺是一个我们非常看好的全球主题",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_053",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "核电已经有了很好的表现，而可再生能源正在追赶上来。",
+      "evidence_span": {
+        "start": 2018,
+        "end": 2043
+      },
+      "section_path": "电力短缺主题对全球及亚洲市场有何影响？",
+      "section_heading": "电力短缺主题对全球及亚洲市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_054",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "核心电力公司则向不断扩大产能的公用事业公司销售电力，因此这些领域都具有良好的发展潜力。",
+      "evidence_span": {
+        "start": 2043,
+        "end": 2086
+      },
+      "section_path": "电力短缺主题对全球及亚洲市场有何影响？",
+      "section_heading": "电力短缺主题对全球及亚洲市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "核心电力公司则向不断扩大产能的公用事业公司销售电力",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_057",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "中美关系占据地缘政治风险的大部分，美国正在经历再工业化和产业回流过程，例如船舶制造领域，美国与日本、韩国达成协议，共同参与制造包括核潜艇在内的船只。",
+      "evidence_span": {
+        "start": 2146,
+        "end": 2220
+      },
+      "section_path": "地缘政治风险如何转化为投资机会？",
+      "section_heading": "地缘政治风险如何转化为投资机会？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_058",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这说明美国正在进行再工业化，而亚洲作为供应链的一部分，为亚洲投资者提供了机会。",
+      "evidence_span": {
+        "start": 2220,
+        "end": 2259
+      },
+      "section_path": "地缘政治风险如何转化为投资机会？",
+      "section_heading": "地缘政治风险如何转化为投资机会？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "这说明美国正在进行再工业化，而亚洲作为供应链的一部分，为亚洲投资者提供了机会。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_060",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "中国正在加大对先进制造业和高科技领域的投入，以提升自身实力并增强全球供应链中的主导地位。",
+      "evidence_span": {
+        "start": 2284,
+        "end": 2328
+      },
+      "section_path": "中国在高科技制造业方面的发展情况如何？",
+      "section_heading": "中国在高科技制造业方面的发展情况如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "中国正在加大对先进制造业和高科技领域的投入",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_061",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "例如，中国政府明确表示，在大国竞争中，大力发展高科技制造业是关键所在。",
+      "evidence_span": {
+        "start": 2328,
+        "end": 2363
+      },
+      "section_path": "中国在高科技制造业方面的发展情况如何？",
+      "section_heading": "中国在高科技制造业方面的发展情况如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_063",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "此外，《疾驰》一书指出，中国领导者多出自工程背景，更注重建设，而美国则多出自法律背景，更注重监管，这造就了两国基础设施建设方面巨大的差异。",
+      "evidence_span": {
+        "start": 2437,
+        "end": 2506
+      },
+      "section_path": "中国在高科技制造业方面的发展情况如何？",
+      "section_heading": "中国在高科技制造业方面的发展情况如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_065",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "美国重新工业化进程带来了大量相关股票值得关注，例如中国、日本、澳大利亚等关键市场，以及工业、半导体和技术硬件等行业。",
+      "evidence_span": {
+        "start": 2537,
+        "end": 2595
+      },
+      "section_path": "美国重新工业化进程及其对亚太地区股票市场有何影响？",
+      "section_heading": "美国重新工业化进程及其对亚太地区股票市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_066",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在原材料领域也存在增量投资机会，这是一个将地缘政治风险转化为机遇的方法。",
+      "evidence_span": {
+        "start": 2595,
+        "end": 2631
+      },
+      "section_path": "美国重新工业化进程及其对亚太地区股票市场有何影响？",
+      "section_heading": "美国重新工业化进程及其对亚太地区股票市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_067",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "同时，中国也积极行动，加大先进制造业投入，以提升GDP增长贡献率。",
+      "evidence_span": {
+        "start": 2631,
+        "end": 2664
+      },
+      "section_path": "美国重新工业化进程及其对亚太地区股票市场有何影响？",
+      "section_heading": "美国重新工业化进程及其对亚太地区股票市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "同时，中国也积极行动，加大先进制造业投入，以提升GDP增长贡献率。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_068",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，无论是在美国还是中国，再工业化主题都提供了丰富的投资机会。",
+      "evidence_span": {
+        "start": 2664,
+        "end": 2696
+      },
+      "section_path": "美国重新工业化进程及其对亚太地区股票市场有何影响？",
+      "section_heading": "美国重新工业化进程及其对亚太地区股票市场有何影响？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_071",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "目前估值指标处于高位水平，而基本宏观指标如信用利差仍相对健康，不太可能引发严重回调。",
+      "evidence_span": {
+        "start": 2837,
+        "end": 2879
+      },
+      "section_path": "亚洲区域干旱风险模型预测未来几个月内市场调整概率如何？",
+      "section_heading": "亚洲区域干旱风险模型预测未来几个月内市场调整概率如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_072",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，我们认为近期涨幅可能会有所消化，对于认同整体战略前景但担心波动性的投资者来说，可以采取一些下行保护措施以应对潜在波动。",
+      "evidence_span": {
+        "start": 2879,
+        "end": 2941
+      },
+      "section_path": "亚洲区域干旱风险模型预测未来几个月内市场调整概率如何？",
+      "section_heading": "亚洲区域干旱风险模型预测未来几个月内市场调整概率如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_074",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "尽管韩国市场出现了一些回调，导致VIX有所上涨，但对于中国和更广泛的新兴市场来说，VIX水平仍然相对温和。",
+      "evidence_span": {
+        "start": 2968,
+        "end": 3021
+      },
+      "section_path": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_heading": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_075",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "投资者可以选择多种下行保护措施，其中最简单的是三个月期的普通看跌期权。",
+      "evidence_span": {
+        "start": 3021,
+        "end": 3056
+      },
+      "section_path": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_heading": "在当前市场环境下，如何有效地进行下行保护？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 7,
+      "RISK_SCENARIO_FACT": 3,
+      "FORECAST_FACT": 5,
+      "MACRO_POLICY_FACT": 1,
+      "VALUATION_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 1,
+      "SUPPLY_CHAIN_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 1
+    },
+    "avg_fact_confidence": 0.5729,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 2,
+    "low_confidence_count": 18,
+    "observation_count": 44,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 1,
+    "fact_candidate_count": 230,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 3,
+    "shadow_scored_observation_count": 44,
+    "shadow_high_alignment_observation_count": 2,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 6,
+      "CAPEX_ALLOCATION": 4,
+      "SUPPLY_CHAIN_CONSTRAINT": 2,
+      "RATE_PATH": 1,
+      "CAPACITY_BOTTLENECK": 1
+    },
+    "section_index_count": 20,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 6,
+      "pattern_counts": {
+        "phone": 4,
+        "analyst_identity": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "高盛闭门会-亚洲首席策略师展望，2026年亚洲五大投资主: 题 20251123",
+    "subtitle": "摘要",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-22T09:46:13+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1776851173,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source",
+    "missing_tickers"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block"
+}

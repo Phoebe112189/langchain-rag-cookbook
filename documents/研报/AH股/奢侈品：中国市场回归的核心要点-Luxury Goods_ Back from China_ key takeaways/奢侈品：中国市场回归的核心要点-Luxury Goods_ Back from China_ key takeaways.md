@@ -6,13 +6,13 @@ We spent last week in Greater China, meeting with corporates and industry contac
 
 # Key Takeaways
 
-While Chinese spend on luxury goods continues to strengthen sequentially, improvement remains pedestrian, industry contacts indicate   
-As the industry remains largely unable to recruit from younger generations/the middle-income consumer, we expect full-year spend to be up LSD to MSD   
-Our trip to China reinforces our view that European luxury brands will remain largely immune from local competition in the foreseeable future   
-However, dupes (and fakes) are a concern   
-If gold prices continue to come down in the coming months, this could translate to wallet shift relief for European luxury brands   
-When it comes to individual brands, "Chanel mania" in the West has not yet landed in China but if and when it does, it could potentially impact peers such as Hermes, Dior or Miu Miu   
-■ As for Moncler and Burberry, despite relatively significant exposure to the middle-income consumer, we think the brands are off to a strong start in China   
+While Chinese spend on luxury goods continues to strengthen sequentially, improvement remains pedestrian, industry contacts indicate
+As the industry remains largely unable to recruit from younger generations/the middle-income consumer, we expect full-year spend to be up LSD to MSD
+Our trip to China reinforces our view that European luxury brands will remain largely immune from local competition in the foreseeable future
+However, dupes (and fakes) are a concern
+If gold prices continue to come down in the coming months, this could translate to wallet shift relief for European luxury brands
+When it comes to individual brands, "Chanel mania" in the West has not yet landed in China but if and when it does, it could potentially impact peers such as Hermes, Dior or Miu Miu
+■ As for Moncler and Burberry, despite relatively significant exposure to the middle-income consumer, we think the brands are off to a strong start in China
 - Apart from Luxury, categories currently doing well in China: premium sportswear, outdoor, premium fashion
 
 Bottom line: While Chinese spending on luxury goods continues to improve sequentially, the recovery remains modest, with industry contacts pointing to only low- to mid-single-digit growth for the full year in China, as brands still struggle to recruit younger and middle-income consumers (a key growth engine for the industry pre-Covid). On the positive side, our trip reinforces our view that European luxury houses should remain largely insulated from local competition for now; however, the rise of dupes (and counterfeit) is an increasing concern, as purchasing such alternatives is gradually shifting from a social stigma to being perceived as a "smart shopper" behaviour. Over the past 18 months, spending on Chinese gold jewellery brands has grown very strongly (Laopu's sales alone grew by $2.7bn in 2025, while Chinese spend on European luxury goods worldwide is estimated by Bain at approx.$ 73.5bn, to put things into perspective), partially as it is increasingly seen as a form of "consumption-as-savings", especially in a more uncertain economic environment. With households' saving rate at a record high (~35%), there is only so much discretionary spending that can be allocated to personal luxury goods. Thus, a potential decline in gold prices could also reduce the recent "wallet shift" toward gold jewellery, offering some relief to traditional luxury categories such as ready-to
@@ -21,27 +21,19 @@ Bottom line: While Chinese spending on luxury goods continues to improve sequent
 
 # Edouard Aubin
 
-Equity Analyst
-
-Edouard.Aubin@morganstanley.com +44 20 7425-3160
-
-# Grace Smalley, CFA
 
 Equity Analyst
 
-Grace.Smalley@morganstanley.com +44 20 7425-9629
 
 # Natasha Bonnet
 
 Equity Analyst
 
-Natasha.Bonnet@morganstanley.com +44 20 7677-5723
 
 # Cedric Norest
 
 Research Associate
 
-Cedric.Norest@morganstanley.com +44 20 7425-1462
 
 # BRANDS
 
@@ -65,14 +57,14 @@ What's new? We lay out the key takeaways from our trip below.
 
 Our sample of views is statistically non-significant, and the comments below should be considered anecdotal feedback. Should you have any specific questions on any of these market participants, please do not hesitate to reach out.
 
-1 - 1Q26. Opinions varied across the first few days of our trip; however, general sentiment among those we spoke with seemed to suggest further sequential improvement in 1Q26, as experienced in 4Q25 vs. 3Q25. However, the improvement remains overall relatively pedestrian, partly because trends seem to have slightly softened in March, after a decent Chinese New Year in February. As a result, most believe that, on aggregate, the sector should grow from $+2\%$ to $+4\%$ YoY in 1Q26 in Greater China. A small part of the growth should be driven by further re-shoring (with Chinese spend in Europe and Japan likely contracting YoY in 1Q26). Using LVMH's Fashion & Leather Goods division as a proxy for the sector, we anticipate that spend by the Chinese cohort worldwide will go from approximately $-4\%$ YoY in 4Q25 to $-1.5\%$ YoY in 1Q26 (i.e. still slightly negative).   
-2026 Outlook. Overall, our contacts expected 2026 to sequentially improve from the contraction experienced in 2025 (c-.4%) and in 2024 (c-.18%, as per Bain). However, the growth, as for 1Q26, should remain overall sluggish, up LSD to MSD. This is seen as a function of a number of factors: 1) the comparison basis becoming materially more difficult in 2H26; 2) the wealth effect likely to continue to weigh on households, with the housing market likely reaching a bottom around mid-2027 only; and 3) continued difficulty in increasing the industry's TAM this year, as most luxury brands should find it difficult to recruit younger and/or middle-income consumers (see below).   
+1 - 1Q26. Opinions varied across the first few days of our trip; however, general sentiment among those we spoke with seemed to suggest further sequential improvement in 1Q26, as experienced in 4Q25 vs. 3Q25. However, the improvement remains overall relatively pedestrian, partly because trends seem to have slightly softened in March, after a decent Chinese New Year in February. As a result, most believe that, on aggregate, the sector should grow from $+2\%$ to $+4\%$ YoY in 1Q26 in Greater China. A small part of the growth should be driven by further re-shoring (with Chinese spend in Europe and Japan likely contracting YoY in 1Q26). Using LVMH's Fashion & Leather Goods division as a proxy for the sector, we anticipate that spend by the Chinese cohort worldwide will go from approximately $-4\%$ YoY in 4Q25 to $-1.5\%$ YoY in 1Q26 (i.e. still slightly negative).
+2026 Outlook. Overall, our contacts expected 2026 to sequentially improve from the contraction experienced in 2025 (c-.4%) and in 2024 (c-.18%, as per Bain). However, the growth, as for 1Q26, should remain overall sluggish, up LSD to MSD. This is seen as a function of a number of factors: 1) the comparison basis becoming materially more difficult in 2H26; 2) the wealth effect likely to continue to weigh on households, with the housing market likely reaching a bottom around mid-2027 only; and 3) continued difficulty in increasing the industry's TAM this year, as most luxury brands should find it difficult to recruit younger and/or middle-income consumers (see below).
 3 - a K shaped economy: while HNWIs continue to spend on luxury, benefiting from the rise of the equity market (Shanghai index up c.+20% over the past 12 months), one of the historically important growth engines of the luxury market - younger generations/middle-income consumers - are widely expected to remain hesitant when it comes to spending on luxury, despite the saving rate being near
 
-record highs in China ( $\sim 35\%$ ). High unemployment rates, concerns about the impact of AI on the white collar job market, etc. are cited as important concerns for these cohorts. Thus, the sector is likely to find it difficult to recruit and grow its total addressable market (TAM). This is an issue for large brands with relatively high exposure to more aspirational customers (e.g. Vuitton, Gucci, etc.). And this explains why brands at the top of the pyramid (Cucinelli, Loro Piana, Chanel, etc.) are doing well in China, as well as premium brands (such as Coach, Longchamp, Ralph Lauren, etc.).   
-#4 - In terms of product categories, there seems to be 'bag fatigue' still, due to a combination of full closets and, on average, high price points for most of the leading brands. This is leading consumers who want to make a purchase to gravitate more towards accessible items, such as accessories (e.g. Burberry's scarves) or ready-to-wear (e.g. Moncler's down jackets). As per market participants, this is one of the reasons why these two brands, which have a relatively large exposure to the (struggling) middle-income consumer, are managing to post solid growth currently - as discussed below, we expect both Moncler and Burberry to grow HSD-LDD YoY in 1Q26 in China, above industry average.   
-# 5 - Structural vs. Cyclical. The debate continues, as our feedback contained mixed opinions as to whether the luxury anemic growth is structural or cyclical - we see it as likely a mixture of both. Our conversations highlighted further significant growth in spend in the outdoor category (which is getting increasingly competitive), part of a broader focus on health and wellness. Per our channel checks, such a shift in spend seems to have supported the likes of Moncler, Arc'teryx, adidas, On Running, Hoka and other sporting goods brands. Overall, most industry participants expect the market to grow MSD to HSD over the medium term, with the days of consistent double-digit annual growth seen as likely over (a function of lower GDP growth, lower benefit from urbanisation, lower gifting, increased spending on experiences, etc.).   
-6 - Rise of the 'smart shopper': Increasingly, Chinese consumers value the quality of materials and the cuts over the logo, a powerful secular shift. Related to that, consumers are increasingly focused on buying "investment pieces, such as jewellery products" (particularly high jewellery, which has higher share in China than in the rest of the world). This should clearly benefit brands such as Brunello Cucinelli, Loro Piana, Van Cleef and, to a lesser extent, Hermes.   
+record highs in China ( $\sim 35\%$ ). High unemployment rates, concerns about the impact of AI on the white collar job market, etc. are cited as important concerns for these cohorts. Thus, the sector is likely to find it difficult to recruit and grow its total addressable market (TAM). This is an issue for large brands with relatively high exposure to more aspirational customers (e.g. Vuitton, Gucci, etc.). And this explains why brands at the top of the pyramid (Cucinelli, Loro Piana, Chanel, etc.) are doing well in China, as well as premium brands (such as Coach, Longchamp, Ralph Lauren, etc.).
+#4 - In terms of product categories, there seems to be 'bag fatigue' still, due to a combination of full closets and, on average, high price points for most of the leading brands. This is leading consumers who want to make a purchase to gravitate more towards accessible items, such as accessories (e.g. Burberry's scarves) or ready-to-wear (e.g. Moncler's down jackets). As per market participants, this is one of the reasons why these two brands, which have a relatively large exposure to the (struggling) middle-income consumer, are managing to post solid growth currently - as discussed below, we expect both Moncler and Burberry to grow HSD-LDD YoY in 1Q26 in China, above industry average.
+# 5 - Structural vs. Cyclical. The debate continues, as our feedback contained mixed opinions as to whether the luxury anemic growth is structural or cyclical - we see it as likely a mixture of both. Our conversations highlighted further significant growth in spend in the outdoor category (which is getting increasingly competitive), part of a broader focus on health and wellness. Per our channel checks, such a shift in spend seems to have supported the likes of Moncler, Arc'teryx, adidas, On Running, Hoka and other sporting goods brands. Overall, most industry participants expect the market to grow MSD to HSD over the medium term, with the days of consistent double-digit annual growth seen as likely over (a function of lower GDP growth, lower benefit from urbanisation, lower gifting, increased spending on experiences, etc.).
+6 - Rise of the 'smart shopper': Increasingly, Chinese consumers value the quality of materials and the cuts over the logo, a powerful secular shift. Related to that, consumers are increasingly focused on buying "investment pieces, such as jewellery products" (particularly high jewellery, which has higher share in China than in the rest of the world). This should clearly benefit brands such as Brunello Cucinelli, Loro Piana, Van Cleef and, to a lesser extent, Hermes.
 #7 - Gold prices going up significantly have likely penalised European luxury brands in recent quarters. According to our contacts in China, it is highly possible that rapidly rising gold prices, combined with a weaker economic backdrop, have contributed to a "wallet shift" among Chinese consumers toward gold jewellery, which is widely perceived not only as a luxury good but also as a store of value. As per our contacts, this is illustrated by the strong momentum of domestic players such as Laopu Gold – reporting very high sales per store and triple-digit growth – as well as by the increasing participation of younger consumers (notably those aged 25–34, who account for a large share of gold demand). To put things into perspective, estimates for the total jewellery market in China vary depending on methodology, but most consistent data points suggest a market of roughly $90bn in 2024 and around $94bn in 2025 (i.e. a ~$4bn increase in 2025). Looking at Laopu
 
 Gold more specifically, the brands' turnover has expanded from \(1.2bn in 2024 to \)3.9bn in 2025 (or a substantial ~\(2.7bn in 2025 alone). To put things further into perspective, according to Bain, Chinese spend on personal luxury goods worldwide is estimated to have been \)73.5bn in 2025 (down from \(81bn, or \)7.5bn), including spend by Chinese nationals abroad (Bain estimates that the spend was ~65% Mainland and ~35% outside of Mainland in 2025). Anecdotally, industry contacts we spoke with were flagging that Laopu Gold, and jewellery brands with a similar product offering, were capturing a disproportionate share of the industry growth and had significant clients overlap (as evidenced by loyalty cards from mall operators) to most European luxury brands (e.g. Vuitton, Cartier or even Hermès). Our colleague Hildy Ling (see her latest note here) expects Laopu sales to reach RMB 42.2bn in 2026 (or $6.0bn) and RMB 49.6bn (or $7.0bn) in 2027. To put things into perspective, we expect the Vuitton brand to generate ~\)6.8bn of sales with Chinese nationals worldwide in 2026. However, the silver lining for European luxury brand could come if gold prices weaken further in the coming months, translating to discretionary budgets being re-allocated to categories such as handbags or ready-to-wear.
@@ -101,15 +93,15 @@ stock-outs of key items (bags, shoes, accessories), with some observers describi
 
 15 - Dior $(= / + )$ Most market participants believe that Dior's commercial performance should continue to strengthen gradually this year (after a poor 4Q25), benefiting from Jonathan Anderson's input on the product side. In China, as in the rest of the world, Jonathan Anderson is viewed as a creative genius who is able to transform his ideas into commercial success (Loewe grew 10x while he was at the helm there). That being said, commercially the brand seems to be off to a relatively slow start in China YTD, with industry contacts describing sales so far as "so so" or "OKish" and indicated that stores remain "quite empty" and that "while the relaunch of the Lady Dior bag is doing OK, unlike Chanel, Dior currently does not have a new 'it bag'" (worldwide, we expect that Dior fashion & leather goods will go from a c.-5% YoY contraction in 4Q25 to c.-3% YoY in 1Q26). This despite the fact that LVMH is investing continuously behind the brand in China (and elsewhere), as per industry contacts. Still, Dior's bulls in China flagged that "from an aesthetics standpoint, it is already quite clear how the new Dior looks like. When you have a strong creative director and strong execution and marketing spend, this means that Dior's long-term prospects are solid". Related to that, as per some contacts: "Dior's new creative director, Jonathan Anderson, is trying to elevate the brand again. Under the previous Creative Director at Dior, Maria Grazia Chiuri, Dior was chasing sales and relying too much on handbags".
 
-16 - Cucinelli (+) Apart from limited comments regarding discounting activities, observers were universally positive on the brand's prospects in China. According to industry contacts, Brunello Cucinelli will open its first restaurant in Asia in Shanghai in the second half of 2026, in the Plaza 66 luxury mall extension (often called the "Pavilion Extension" or Phase 3).   
+16 - Cucinelli (+) Apart from limited comments regarding discounting activities, observers were universally positive on the brand's prospects in China. According to industry contacts, Brunello Cucinelli will open its first restaurant in Asia in Shanghai in the second half of 2026, in the Plaza 66 luxury mall extension (often called the "Pavilion Extension" or Phase 3).
 17 - Burberry $(= / + )$ Overall, the brand seems to be off to a solid start YTD,
 
 although from a very depressed base. Most observers indicated they think the strategy pursued is the right one (focus on outerwear, Britishness, reversing to a certain extent the brand elevation strategy pursued for over two decades, etc.). Some caution though on the fact that it is "easier to go down market than up market" and that the long-term positioning of the brand remains unclear.
 
-18 - Moncler (+) Overall, the brand seems to benefit from the confluence of a number of positive secular industry trends (growth of outerwear category, move from formal wear to casual wear in the workplace, price-conscious consumers looking for "affordable luxury", etc.). Additionally, the quality of its local management team was praised. Local competition is not viewed as a serious threat by most.   
-19 - Saint Laurent (-) Start to the year is viewed as difficult by industry contacts. Some observers believe that, in recent years, the brand has pushed too hard to sell commercial, accessible products (mostly handbags, which account for $>60\%$ sales). And this has made Saint Laurent dependent on this product category. So, "while the Saint Laurent brand should be a premium fashion house, similar to Chanel and Dior, as a result of the product offering, it is mostly viewed as a fashion brand selling relatively commercial and accessible products".   
-20 - Prada (=/). Overall, contacts made relatively few comments about the Prada brand but noted that the brand was not very visible in China currently, be it in terms of advertising or clients events.   
-21 - Miu Miu $(= +)$ The majority of contacts we spoke with remain positive on Miu Miu. While the brand is certainly no longer growing as fast as in recent years, contacts believed it was still growing LDD in China YTD. As per one contact "Miu Miu has done a good job in recent years elevating the brand, with consumers' perception moving from a premium brand to a luxury brand".   
+18 - Moncler (+) Overall, the brand seems to benefit from the confluence of a number of positive secular industry trends (growth of outerwear category, move from formal wear to casual wear in the workplace, price-conscious consumers looking for "affordable luxury", etc.). Additionally, the quality of its local management team was praised. Local competition is not viewed as a serious threat by most.
+19 - Saint Laurent (-) Start to the year is viewed as difficult by industry contacts. Some observers believe that, in recent years, the brand has pushed too hard to sell commercial, accessible products (mostly handbags, which account for $>60\%$ sales). And this has made Saint Laurent dependent on this product category. So, "while the Saint Laurent brand should be a premium fashion house, similar to Chanel and Dior, as a result of the product offering, it is mostly viewed as a fashion brand selling relatively commercial and accessible products".
+20 - Prada (=/). Overall, contacts made relatively few comments about the Prada brand but noted that the brand was not very visible in China currently, be it in terms of advertising or clients events.
+21 - Miu Miu $(= +)$ The majority of contacts we spoke with remain positive on Miu Miu. While the brand is certainly no longer growing as fast as in recent years, contacts believed it was still growing LDD in China YTD. As per one contact "Miu Miu has done a good job in recent years elevating the brand, with consumers' perception moving from a premium brand to a luxury brand".
 #22 - Jewellery. The four leading Western jewellery houses - Cartier, Van Cleef & Arpels, Bulgari and Tiffany - have shown relative resilience but mixed momentum in China over the past 12-18 months. After a sharp contraction in 2024 (with jewellery consumption in China down roughly $17 - 18\%$ ), demand has begun to stabilise into 2025, particularly for high-end pieces and in Tier 1 cities. Cartier, Van Cleef and Bulgari have been the strongest performers, benefiting from iconic collections and reporting renewed growth. As per contacts, Tiffany' sales have remained relatively soft despite further store opening/enlargements in China over the past few quarters. Contacts are quoting story telling and, more importantly, the product line as issues: i.e. still an over exposure to engagement rings/diamonds as well as to silver category - despite the fact that Tiffany has been working hard since being part of the LVMH group to de-emphasise these product categories - and not enough iconic gold jewellery lines. As per contacts, it will likely take time (years) for the Lock or the Knot to really gain momentum in China. Unsurprisingly, contacts were also citing Van Cleef's Alhambra's ubiquity as a potential risk, as well as the fast increasing number of fakes and dupes. While industry contacts in China indicated that Van Cleef's desirability remains strong in China and trending up, they also heard that a number of their friends had shifted from Van Cleef to Buccellati (another Richemont brand). Although the same contacts also indicated that fake Opera jewellery
 
 (Buccellati's most iconic line with the Macri line) were also proliferating...
@@ -134,198 +126,48 @@ Chinese platforms have periodically cracked down on content that flaunts wealth 
 
 # Appendix
 
-Exhibit 1: Mainland China personal luxury market (RMB bn)   
-![](images/d7b3fb74f9965fdc24326fadfcdd71ff9d35d79f5395babeb40443d19798d000.jpg)  
-Source: Bain
+Exhibit 1: Mainland China personal luxury market (RMB bn)
+![](images/d7b3fb74f9965fdc24326fadfcdd71ff9d35d79f5395babeb40443d19798d000.jpg)
 
-Exhibit 2: Geographic breakdown for Chinese luxury goods spending (€bn)   
-![](images/62f736468578c1c191a61848427d8548eda69ecfc5777ca0423f99da3eb0ca62.jpg)  
-Source:Bain   
+Exhibit 2: Geographic breakdown for Chinese luxury goods spending (€bn)
+![](images/62f736468578c1c191a61848427d8548eda69ecfc5777ca0423f99da3eb0ca62.jpg)
 Note: Overseas refers to markets outside mainland China, including the Hong Kong, Macau, and Taiwan regions of China
 
-Exhibit 3: Mainland China personal luxury market year-over-year growth rate by quarter   
-![](images/83f7062e6fae0d80eac5b3814bd5051a1ae10a1cb4d8d8943152f9723ff2eae3.jpg)  
-Source: Bain
+Exhibit 3: Mainland China personal luxury market year-over-year growth rate by quarter
+![](images/83f7062e6fae0d80eac5b3814bd5051a1ae10a1cb4d8d8943152f9723ff2eae3.jpg)
 
-Exhibit 4: Mainland China personal luxury market year-over-year growth by category   
-![](images/886758c0769aa45b7da55661ded481e76dd73faf0b87fc9a682debeae64b6215.jpg)  
-Source: Bain
+Exhibit 4: Mainland China personal luxury market year-over-year growth by category
+![](images/886758c0769aa45b7da55661ded481e76dd73faf0b87fc9a682debeae64b6215.jpg)
 
-Exhibit 5: Market cap trajectory for top 5 jewellers since January 2019 (\$m)   
-![](images/b545ae7c1735de9366828f5cd23013201db2a282c1bb0f78026370814f41fe20.jpg)  
-Source: Factset Note: Laupu Gold IPOed in 2014 2024. Non-traded shares included for the stocks.
+Exhibit 5: Market cap trajectory for top 5 jewellers since January 2019 (\$m)
+![](images/b545ae7c1735de9366828f5cd23013201db2a282c1bb0f78026370814f41fe20.jpg)
 
-Exhibit 6: Market cap of top 5 jewellers today (\(bn)   
-![](images/ec70adad5be97fc9fe6f5382fab613daeca814b72a501d37d2f65a3e7a354a36.jpg)  
-Source:Factset Note:Non-traded shares included for the stocks. As of 23rd March 2026
+Exhibit 6: Market cap of top 5 jewellers today (\(bn)
+![](images/ec70adad5be97fc9fe6f5382fab613daeca814b72a501d37d2f65a3e7a354a36.jpg)
 
-Exhibit 7: Laopu Gold Sales: 2020-2028E implying a $21\%$ CAGR in the next 3 years ( $\mathbb{S}\mathfrak{m}$ )   
-![](images/816db49c3db60db2a618b411ca6fdf0ba235102f981a0449d1582fee9485cc6b.jpg)  
-Source: Company reported sale for 2020-25, rest is Visible Alpha as of March 23, 2026
+Exhibit 7: Laopu Gold Sales: 2020-2028E implying a $21\%$ CAGR in the next 3 years ( $\mathbb{S}\mathfrak{m}$ )
+![](images/816db49c3db60db2a618b411ca6fdf0ba235102f981a0449d1582fee9485cc6b.jpg)
 
-Exhibit 8: Revenue of top jewellery brands, 2024 - (MS estimates in €bn)   
-![](images/96e38c51b78b6d4d4f1b8405345b4fc5ee3c74ccf07e741eb3c1500a9e0ed4da.jpg)  
-Source: Company data, Thomson Reuters, Bain Altagamma, Morgan Stanley Research estimates Note: 1/ Chow Tai Fook has year end March. Revenue in the chart is 12m ending Sep-24. 2/ Lao Feng Xiang figures is 12m ending Sep-24. 3/ Lao Miao figure is for 12m ending Sep-24 and we assumed Lao Miao accounts for c.65% of the parent company sales 4/ Chow Sang Sang figure is 12m ending Jun-24. 5/ Luk Fook has year end March and revenue in the chart is 12m ending Sep-24. 6/ For Tanishq, we used the implied sales from the parent company Titan World Company. 7/ : based on channel checks and discussions with the company, we believe that Graff Diamonds Holding, the parent company of Graff Diamonds International (an entity incorporated in the UK), posted total sales of US$ 1,051m in 2024 (or € 1,008m), up from US$ 1,025m in 2023. Back in 2023, Graff Diamonds International reported sales of US$ 1,025m (2024 numbers have not yet been reported by Graff Diamonds International). . 8/ Swarovski sales was EUR1.83bn in 2023 and we applied 7% industry growth for 2024. 9/Blue Nile was acquired by Signet in 2022. Signet, in a statement, says Blue Nile delivered revenue of more than $500 million in 2021. We assumed +5% yoy growth for the brand in 2022, and then +4% yoy growth in 2023 and +7% yoy growth in 2024 - in line with fine jewellery industry average. 10/ CY 2024, where we assumed 26% of reported Jewellery Maison sales is VC&A, 72.5% is Cartier with the rest from Buccellati. 12/ The rest is MS estimates
+Exhibit 8: Revenue of top jewellery brands, 2024 - (MS estimates in €bn)
+![](images/96e38c51b78b6d4d4f1b8405345b4fc5ee3c74ccf07e741eb3c1500a9e0ed4da.jpg)
 
-Exhibit 9: China Consumer Preference Survey-2021   
-![](images/2907351559ed3b5740d610ba885c9930b92aa102c85079470f2743edb23c9a57.jpg)  
-Source: Accenture 2021 China Consumer Survey (N=10,140), Morgan Stanley Research   
+Exhibit 9: China Consumer Preference Survey-2021
+![](images/2907351559ed3b5740d610ba885c9930b92aa102c85079470f2743edb23c9a57.jpg)
 Note: Survey questions: 1) Which categories of products have you purchased recently? 2) When purchasing the following categories, what is your preference?
 
-Exhibit 10: China Consumer Preference Survey 2023   
-![](images/837365691a78bfe6f5ae3eaacb63036719f76fc492a19a1af96a6100c3260f36.jpg)  
-Source: Accenture 2025 China Consumer Survey (N=5,000), Morgan Stanley Research   
+Exhibit 10: China Consumer Preference Survey 2023
+![](images/837365691a78bfe6f5ae3eaacb63036719f76fc492a19a1af96a6100c3260f36.jpg)
 Note: Survey questions: 1) Which categories of products have you purchased recently? 2) When purchasing the following categories, what is your preference?
 
-Exhibit 11: Composite Consumer Confidence for China   
-![](images/c944cbb01eeecfc4646b63215417595b64c43a930545ca26b7f77cc193dee1fd.jpg)  
-Source: OECD, Morgan Stanley Research   
+Exhibit 11: Composite Consumer Confidence for China
+![](images/c944cbb01eeecfc4646b63215417595b64c43a930545ca26b7f77cc193dee1fd.jpg)
 Note: The OECD Composite Consumer Confidence Indicator (China), sourced via FRED (CSCICP02CNM460S), is a seasonally adjusted survey-based measure summarising household sentiment. It is constructed as a normalised balance statistic from responses on households' financial situation, economic outlook, unemployment expectations, and savings intentions. The index is centred at 100, where values above (below) 100 indicate net optimism (pessimism). As a diffusion-type measure, it reflects the direction of sentiment rather than its magnitude.
 
-![](images/2ee65b08ddac3468b53bc26e6a02a7b7b257d63d9a4658feb4257c9b74cb62d2.jpg)  
+![](images/2ee65b08ddac3468b53bc26e6a02a7b7b257d63d9a4658feb4257c9b74cb62d2.jpg)
 Exhibit 12: The Cognac category in China has been challenged, particularly in the higher-end XO segment
 
-![](images/eed2d78e52a65480e8b704da43b81192d4e35493d8a944bb1f7170c16259edc3.jpg)  
+![](images/eed2d78e52a65480e8b704da43b81192d4e35493d8a944bb1f7170c16259edc3.jpg)
 Exhibit 14: Overall Cognac shipments to Asia remain in decline
 
-![](images/681d56700fe2fb06fa550fcf07932ee73704df32dc57402feebeac0c2a16ccf8.jpg)  
+![](images/681d56700fe2fb06fa550fcf07932ee73704df32dc57402feebeac0c2a16ccf8.jpg)
 Exhibit 13: Hennessy has lost market share over the years, with Pernod (Martell) the biggest beneficiary
-
-# Disclosure Section
-
-The information and opinions in Morgan Stanley Research were prepared or are disseminated by Morgan Stanley Europe S.E., regulated by Bundesanstalt fuer Finanzdienstleistungsaufsicht (BaFin) and/or Morgan Stanley & Co. International plc, authorized by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority. Morgan Stanley & Co. International plc disseminates in the UK research that it has prepared, and which has been prepared by any of its affiliates, only to persons who (i) are investment professionals falling within Article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (as amended, the "Order"); (ii) are persons who are high net worth entities falling within Article 49(2)(a) to (d) of the Order; or (iii) are persons to whom an invitation or inducement to engage in investment activity (within the meaning of section 21 of the Financial Services and Markets Act 2000, as amended) may otherwise lawfully be communicated or caused to be communicated. As used in this disclosure section, Morgan Stanley includes RMB Morgan Stanley Proprietary Limited, Morgan Stanley Europe S.E., Morgan Stanley & Co International plc and its affiliates.
-
-For important disclosures, stock price charts and equity rating histories regarding companies that are the subject of this report, please see the Morgan Stanley Research Disclosure Website at www.morganstanley.com/eqr/disclosures/webapp/generalresearch, or contact your investment representative or Morgan Stanley Research at 1585 Broadway, (Attention: Research Management), New York, NY, 10036 USA.
-
-For valuation methodology and risks associated with any recommendation, rating or price target referenced in this research report, please contact the Client Support Team as follows: US/Canada +1 800 303-2495; Hong Kong +852 2848-5999; Latin America +1 718 754-5444 (U.S.); London +44 (O)20-7425-8169; Singapore +65 6834-6860; Sydney +61 (O)2-9770-1505; Tokyo +81 (O)3-6836-9000. Alternatively you may contact your investment representative or Morgan Stanley Research at 1585 Broadway, (Attention: Research Management), New York, NY 10036 USA.
-
-# Analyst Certification
-
-The following analysts hereby certify that their views about the companies and their securities discussed in this report are accurately expressed and that they have not received and will not receive direct or indirect compensation in exchange for expressing specific recommendations or views in this report: Edouard Aubin; Natasha Bonnet; Cedric Norest; Grace Smalley, CFA.
-
-# Global Research Conflict Management Policy
-
-Morgan Stanley Research has been published in accordance with our conflict management policy, which is available at www.morganstanley.com/institutional/research/conflictpolicies. A Portuguese version of the policy can be found at www.morganstanley.com.br
-
-# Important Regulatory Disclosures on Subject Companies
-
-As of February 27, 2026, Morgan Stanley beneficially owned $1 \%$ or more of a class of common equity securities of the following companies covered in Morgan Stanley Research: Adidas, Birkenstock Holding plc, Burberry, Ferrari NV, Hugo Boss AG, Kering, LVMiMoet Hennessy Louis Vuitton SA, Moncler SpA, Pandora A/S, PUMA SE, Richemont SA.
-
-Within the last 12 months, Morgan Stanley managed or managed a public offering (or 144A offering) of securities of Birkenstock Holding plc.
-
-Within the last 12 months, Morgan Stanley has received compensation for investment banking services from LVMH Moet Hennessy Louis Vuitton SA, Richemont SA. In the next 3 months, Morgan Stanley expects to receive or intends to seek compensation for investment banking services from Adidas, Burberry, Essilor Luxottica SA, Ferrari NV, Hermes International S.C.A., Kering, Lux experience BV, LVMH Moet Hennessy Louis Vuitton SA, Moncler SpA, Pandora A/S, Prada SpA, PUMA Srl, Richemont SA, Salvatore Ferragamo Spa.
-
-Within the last 12 months, Morgan Stanley has received compensation for products and services other than investment banking services from Adidas, EssilorLuxottica SA, Ferrari NV, Kering, LVMoet Hennessy Louis Vuitton SA, Richemont SA.
-
-Within the last 12 months, Morgan Stanley has provided or is providing investment banking services to or has an investment banking client relationship with, the following company: Adidas, Birkenstock Holding plc, Burberry, EssilorLuxottica SA, Ferrari NV, Hermes International S.C.A., Kering, Luxexperience BV, LVMH Moet Hennessy Louis Vuitton SA, Moncler SpA, Pandora A/S, Prada SpA, PUMA SE, Richemont SA, Salvatore Ferragamo Spa.
-
-Within the last 12 months, Morgan Stanley has either provided or is providing non-investment banking, securities-related services to and/or in the past has entered into an agreement to provide services or has a client relationship with the following company: Adidas, Burberry, EssilorLuxottica SA, Ferrari NV, Kering, LVMH Moet Hennessy Louis Vuitton SA, Richemont SA.
-
-Morgan Stanley & Co. LLC makes a market in the securities of Ermenegildo Zegna.
-
-Morgan Stanley & Co. International plc is a corporate broker to Burberry.
-
-The equity research analysts or strategists principally responsible for the preparation of Morgan Stanley Research have received compensation based upon various factors, including quality of research, investor client feedback, stock picking, competitive factors, firm revenues and overall investment banking revenues. Equity Research analysts' or strategists' compensation is not linked to investment banking or capital markets transactions performed by Morgan Stanley or the profitability or revenues of particular trading desks.
-
-Morgan Stanley and its affiliates do business that relates to companies/instruments covered in Morgan Stanley Research, including market making, providing liquidity, fund management, commercial banking, extension of credit, investment services and investment banking. Morgan Stanley sells to and buys from customers the securities/instruments of companies covered in Morgan Stanley Research on a principal basis. Morgan Stanley may have a position in the debt of the Company or instruments discussed in this report. Morgan Stanley trades or may trade as principal in the debt securities (or in related derivatives) that are the subject of the debt research report.
-
-Certain disclosures listed above are also for compliance with applicable regulations in non-US jurisdictions.
-
-# STOCK RATINGS
-
-Morgan Stanley uses a relative rating system using terms such as Overweight, Equal-weight, Not-Rated or Underweight (see definitions below). Morgan Stanley does not assign ratings of Buy, Hold or Sell to the stocks we cover. Overweight, Equal-weight, Not-Rated and Underweight are not the equivalent of buy, hold and sell. Investors should carefully read the definitions of all ratings used in Morgan Stanley Research. In addition, since Morgan Stanley Research contains more complete information concerning the analyst's views, investors should carefully read Morgan Stanley Research, in its entirety, and not infer the contents from the rating alone. In any case, ratings (or research) should not be used or relied upon as investment advice. An investor's decision to buy or sell a stock should depend on individual circumstances (such as the investor's existing holdings) and other considerations.
-
-# Global Stock Ratings Distribution
-
-(as of February 28, 2026)
-
-The Stock Ratings described below apply to Morgan Stanley's Fundamental Equity Research and do not apply to Debt Research produced by the Firm. For disclosure purposes only (in accordance with FINRA requirements), we include the category headings of Buy, Hold, and Sell alongside our ratings of Overweight, Equal-weight, Not-Rated and Underweight. Morgan Stanley does not assign ratings of Buy, Hold or Sell to the stocks we cover. Overweight, Equal-weight, Not-Rated and Underweight are not the equivalent of buy, hold, and sell but represent recommended relative weightings (see definitions below). To satisfy regulatory requirements, we correspond Overweight, our most positive stock rating, with a
-
-buy recommendation; we correspond Equal-weight and Not-Rated to hold and Underweight to sell recommendations, respectively.
-
-<table><tr><td></td><td colspan="2">Coverage Universe</td><td colspan="3">Investment Banking Clients (IBC)</td><td colspan="2">Other Material Investment ServicesClients (MISC)</td></tr><tr><td>Stock RatingCategory</td><td>Count</td><td>% of Total</td><td>Count</td><td>% of Total IBC</td><td>% of RatingCategory</td><td>Count</td><td>% of Total OtherMISC</td></tr><tr><td>Overweight/Buy</td><td>1528</td><td>41%</td><td>444</td><td>49%</td><td>29%</td><td>690</td><td>42%</td></tr><tr><td>Equal-weight/Hold</td><td>1590</td><td>43%</td><td>374</td><td>41%</td><td>24%</td><td>725</td><td>44%</td></tr><tr><td>Not-Rated/Hold</td><td>4</td><td>0%</td><td>1</td><td>0%</td><td>25%</td><td>1</td><td>0%</td></tr><tr><td>Underweight/Sell</td><td>588</td><td>16%</td><td>87</td><td>10%</td><td>15%</td><td>220</td><td>13%</td></tr><tr><td>Total</td><td>3,710</td><td></td><td>906</td><td></td><td></td><td>1636</td><td></td></tr></table>
-
-Data include common stock and ADRs currently assigned ratings. Investment Banking Clients are companies from whom Morgan Stanley received investment banking compensation in the last 12 months. Due to rounding off of decimals, the percentages provided in the $\%$ of total column may not add up to exactly 100 percent.
-
-# AnalystStockRatings
-
-Overweight (O). The stock's total return is expected to exceed the average total return of the analyst's industry (or industry team's) coverage universe, on a risk-adjusted basis, over the next 12-18 months.
-
-Equal-weight (E). The stock's total return is expected to be in line with the average total return of the analyst's industry (or industry team's) coverage universe, on a risk-adjusted basis, over the next 12-18 months.
-
-Not-Rated (NR). Currently the analyst does not have adequate conviction about the stock's total return relative to the average total return of the analyst's industry (or industry team's) coverage universe, on a risk-adjusted basis, over the next 12-18 months.
-
-Underweight (U). The stock's total return is expected to be below the average total return of the analyst's industry (or industry team's) coverage universe, on a risk-adjusted basis, over the next 12-18 months.
-
-Unless otherwise specified, the time frame for price targets included in Morgan Stanley Research is 12 to 18 months.
-
-# Analyst Industry Views
-
-Attractive (A): The analyst expects the performance of his or her industry coverage universe over the next 12-18 months to be attractive vs. the relevant broad market benchmark, as indicated below.
-
-In-Line (I): The analyst expects the performance of his or her industry coverage universe over the next 12-18 months to be in line with the relevant broad market benchmark, as indicated below. Cautious (C): The analyst views the performance of his or her industry coverage universe over the next 12-18 months with caution vs. the relevant broad market benchmark, as indicated below. Benchmarks for each region are as follows: North America - S&P 500; Latin America - relevant MSCI country index or MSCI Latin America Index; Europe - MSCI Europe; Japan - TOPIX; Asia - relevant MSCI country index or MSCI sub-regional index or MSCI AC Asia Pacific ex Japan Index.
-
-# Important Disclosures for Morgan Stanley Smith Barney LLC Customers
-
-Important disclosures regarding any material conflict of interest that can reasonably be expected to have influenced Morgan Stanley Smith Barney LLC's choice of a third-party research provider or the subject company of a third-party research report, are available on the Morgan Stanley Wealth Management disclosure website at www.morganstanley.com/online/researchdisclosures.
-
-For Morgan Stanley specific disclosures, you may refer to https://www.morganstanley.com/eqr/disclosures/webapp/generalresearch.
-
-Each Morgan Stanley research report is reviewed and approved on behalf of Morgan Stanley Smith Barney LLC. This review and approval is conducted by the same person who reviews the research report on behalf of Morgan Stanley. This could create a conflict of interest.
-
-# Other Important Disclosures
-
-m  t   t basis (weekly/monthly/quarterly/annual) and will ordinarily be updated with that frequency, unless the Research Analyst and Research Management determine that a different publication schedule is appropriate based on current conditions.
-
-Morgan Stanley is not acting as a municipal advisor and the opinions or views contained herein are not intended to be, and do not constitute, advice within the meaning of Section 975 of the Dodd-Frank Wall Street Reform and Consumer Protection Act.
-
-m your sales representative or go to Matrix at http://www.morganstanley.com/matrix.
-
-Morgan Stanley Research is provided to our clients through our proprietary research portal on Matrix and also distributed electronically by Morgan Stanley to clients. Certain, but not all, Morgan Stanley Research products are also made available to clients through third-party vendors or redistributed to clients through alternate electronic means as a convenience. For access to all available Morgan Stanley Research, please contact your sales representative or go to Matrix at http://www.morganstanley.com/matrix.
-
-Any access and/or use of Morgan Stanley Research is subject to Morgan Stanley's Terms of Use (http://www.morganstanley.com/terms.html). By accessing and/or using Morgan Stanley Research, you are indicating that you have read and agree to be bound by our Terms of Use (http://www.morganstanley.com/terms.html). In addition, you consent to Morgan Stanley processing your personal data and using cookies in accordance with our Privacy Policy and our Global Cookies Policy (http://www.morganstanley.com/privacy_pledge.html), including for the purposes of setting your preferences and to collect readership data so that we can deliver better and more personalized service and products to you. To find out more information about how Morgan Stanley processes personal data, how we use cookies and how to reject cookies see our Privacy Policy and our Global Cookies Policy (http://www.morganstanley.com/privacy_pledge.html). Please use the provided link to review the Terms and Conditions and Most Important Terms and Conditions for Morgan Stanley India Company Private Limited (https://www.morganstanley.com/assets/pdfs/about-us-global-offices/india/Terms_and_conditions.pdf) and the following link to review the audit report (https://ny.matrix.ms.com/eqr/research/webapp/researchdocs/
-
-MSICPL_Morgan_Stanley_Research_Audit_Report.pdf).
-
-If you do not agree to our Terms of Use and/or if you do not wish to provide your consent to Morgan Stanley processing your personal data or using cookies please do not access our research. Morgan Stanley Research does not provide individually tailored investment advice. Morgan Stanley Research has been prepared without regard to the circumstances and objectives of those who receive it. Morgan Stanley recommends that investors independently evaluate particular investments and strategies, and encourages investors to seek the advice of a financial adviser. The appropriateness of an investment or strategy will depend on an investor's circumstances and objectives. The securities, instruments, or strategies discussed in Morgan Stanley Research may not be suitable for all investors, and certain investors may not be eligible to purchase or participate in some or all of them. Morgan Stanley Research is not an offer to buy or sell or the solicitation of an offer to buy or sell any security/instrument or to participate in any particular trading strategy. The value of and income from your investments may vary because of changes in interest rates, foreign exchange rates, default rates, prepayment rates, securities/instruments prices, market indexes, operational or financial conditions of companies or other factors. There may be time limitations on the exercise of options or other rights in securities/instruments transactions. Past performance is not necessarily a guide to future performance. Estimates of future performance are based on assumptions that may not be realized. If provided, and unless otherwise stated, the closing price on the cover page is that of the primary exchange for the subject company's securities/instruments.
-
-The fixed income research analysts, strategists or economists principally responsible for the preparation of Morgan Stanley Research have received compensation based upon various factors, including quality, accuracy and value of research, firm profitability or revenues (which include fixed income trading and capital markets profitability or revenues), client feedback and competitive factors. Fixed Income Research analysts, strategists' or economists' compensation is not linked to investment banking or capital markets transactions performed by Morgan Stanley or the profitability or revenues of particular trading desks.
-
-The "Important Regulatory Disclosures on Subject Companies" section in Morgan Stanley Research lists all companies mentioned where Morgan Stanley owns $1 \%$ or more of a class of common equity securities of the companies. For all other companies mentioned in Morgan Stanley Research, Morgan Stanley may have an investment of less than $1 \%$ in securities/instruments or derivatives of securities/instruments of companies and may trade them in ways different from those discussed in Morgan Stanley Research. Employees of Morgan Stanley not involved in the preparation of Morgan Stanley Research may have investments in securities/instruments or derivatives of securities/instruments of companies mentioned and may trade them in ways different from those discussed in Morgan Stanley Research. Derivatives may be issued by Morgan Stanley or associated persons.
-
-With the exception of information regarding Morgan Stanley, Morgan Stanley Research is based on public information. Morgan Stanley makes every effort to use reliable, comprehensive information, but we make no representation that it is accurate or complete. We have no obligation to tell you when opinions or information in Morgan Stanley Research change apart from when we intend to discontinue equity research coverage of a subject company. Facts and views presented in Morgan Stanley Research have not been reviewed by, and may not reflect information known to, professionals in other Morgan Stanley business areas, including investment banking personnel.
-
-Morgan Stanley Research personnel may participate in company events such as site visits and are generally prohibited from accepting payment by the company of associated expenses unless pre-approved by authorized members of Research management.
-
-Morgan Stanley may make investment decisions that are inconsistent with the recommendations or views in this report.
-
-To our readers based in Taiwan or trading in Taiwan securities/instruments: Information on securities/instruments that trade in Taiwan is distributed by Morgan Stanley Taiwan Limited ("MSTL"). Such information is for your reference only. The reader should independently evaluate the investment risks and is solely responsible for their investment decisions. Morgan Stanley Research may not be distributed to the public media or quoted or used by the public media without the express written consent of Morgan Stanley. Any non-customer reader within the scope of Article 7-1 of the Taiwan Stock Exchange Recommendation Regulations accessing and/or receiving Morgan Stanley Research is not permitted to provide Morgan Stanley Research to any third party (including but not limited to related parties, affiliated companies and any other third parties) or engage in any activities regarding Morgan Stanley Research which may create or give the appearance of creating a conflict of interest. Information on securities/instruments that do not trade in Taiwan is for informational purposes only and is not to be construed as a recommendation or a solicitation to trade in such securities/instruments. MSTL may not execute transactions for clients in these securities/instruments.
-
-Morgan Stanley is not incorporated under PRC law and the research in relation to this report is conducted outside the PRC. Morgan Stanley Research does not constitute an offer to sell or the solicitation of an offer to buy any securities in the PRC. PRC investors shall have the relevant qualifications to invest in such securities and shall be responsible for obtaining all relevant approvals, licenses, verifications and/or registrations from the relevant governmental authorities themselves. Neither this report nor any part of it is intended as, or shall constitute, provision of any consultancy or advisory service of securities investment as defined under PRC law. Such information is provided for your reference only.
-
-Morgan Stanley Research is disseminated in Brazil by Morgan Stanley C.T.V.M. S.A. located at Av. Brigadeiro Faria Lima, 3600, 6th floor, São Paulo - SP, Brazil; and is regulated by the Comissao de Valores Mobiliarios; in Mexico by Morgan Stanley Mexico, Casa de Bolsa, S.A. de C.V which is regulated by Comision Nacional Bancaria y de Valores. Paseo de los Tamarindos 90, Torre 1, Col. Bosques de Las Lomas Floor 29, 05120 Mexico City; in Japan by Morgan Stanley MUFG Securities Co., Ltd. and, for Commodities related research reports only, Morgan Stanley Capital Group Japan Co., Ltd; in Hong Kong by Morgan Stanley Asia Limited (which accepts responsibility for its contents) and by Morgan Stanley Bank Asia Limited; in Singapore by Morgan Stanley Asia (Singapore) Pte. (Registration number 199206298Z) and/or Morgan Stanley Asia (Singapore) Securities Pte Ltd (Registration number 200008434H), regulated by the Monetary Authority of Singapore (which accepts legal responsibility for its contents and should be contacted with respect to any matters arising from, or in connection with, Morgan Stanley Research) and by Morgan Stanley Bank Asia Limited, Singapore Branch (Registration number T14FC0118); in Australia to "wholesale clients" within the meaning of the Australian Corporations Act by Morgan Stanley Australia Limited A.B.N. 67 003 734 576, holder of Australian financial services license No. 233742, which accepts responsibility for its contents; in Australia to "wholesale clients" and "retail clients" within the meaning of the Australian Corporations Act by Morgan Stanley Wealth Management Australia Pty Ltd (A.B.N. 19 009 145 555, holder of Australian financial services license No. 240813, which accepts responsibility for its contents; in Korea by Morgan Stanley & Co International plc, Seoul Branch; in India by Morgan Stanley India Company Private Limited having Corporate Identification No (CIN) U22990MH1998PTC115305, regulated by the Securities and Exchange Board of India ("SEBI") and holder of licenses as a Research Analyst (SEBI Registration No. INHOOOO01105); Stock Broker (SEBI Stock Broker Registration No. INZOOO244+438), Merchant Banker (SEBI Registration No. INMOOOO11203), and depository participant with National Securities Depository Limited (SEBI Registration No. IN-DP-NSDL-567-2021) having registered office at Altimus, Level 39 & 40, Pandurang Budhkar Marg, Worli, Mumbai 400018, India; Telephone no. +91-22-6181000; Compliance Officer Details: Mr. Tejarshi Hardas, Tel. No.: +91-22-6181000 or Email: msic-compliance@morganstanley.com. Morgan Stanley India Company Private Limited (MSICPL) may use AI tools in providing research services. All recommendations contained herein are made by the duly qualified research analysts; in Canada by Morgan Stanley Canada Limited; in Germany and the European Economic Area where required by Morgan Stanley Europe S.E., authorised and regulated by Bundesanstalt fuer Finanzdienstleistungsaufsicht (BaFin) under the reference number 149169; in the US by Morgan Stanley & Co. LLC, which accepts responsibility for its contents. Morgan Stanley & Co. International plc, authorized by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority, disseminates in the UK research that it has prepared, and research which has been prepared by any of its affiliates, only to persons who (i) are investment professionals falling within Article 19(S) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (as amended, the "Order"); (ii) are persons who are high net worth entities falling within Article 49(2)(a) to (d) of the Order; or (iii) are persons to whom an invitation or inducement to engage in investment activity (within the meaning of section 21of the Financial Services and Markets Act 2000, as amended) may otherwise lawfully be communicated or caused to be communicated. RMB Morgan Stanley Proprietary Limited is a member of the JSE Limited and A2X (Pty) Ltd. RMB Morgan Stanley Proprietary Limited is a joint venture owned equally by Morgan Stanley International Holdings Inc. and RMB Investment Advisory
-
-(Proprietary) Limited, which is wholly owned by FirstRand Limited. The information in Morgan Stanley Research is being disseminated by Morgan Stanley Saudi Arabia, regulated by the Capital Market Authority in the Kingdom of Saudi Arabia, and is directed at Sophisticated investors only.
-
-The information in Morgan Stanley Research is being communicated by Morgan Stanley & Co. International plc (DIFC Branch), regulated by the Dubai Financial Services Authority (the DFSA) or by Morgan Stanley & Co. International plc (ADGM Branch), regulated by the Financial Services Regulatory Authority Abu Dhabi (the FSRA), and is directed at Professional Clients only, as defined by the DFSA or the FSRA, respectively. The financial products or financial services to which this research relates will only be made available to a customer who we are satisfied meets the regulatory criteria of a Professional Client. A distribution of the different MS Research ratings or recommendations, in percentage terms for Investments in each sector covered, is available upon request from your sales representative.
-
-The information in Morgan Stanley Research is being communicated by Morgan Stanley & Co. International plc (QFC Branch), regulated by the Qatar Financial Centre Regulatory Authority (the QFCRA), and is directed at business customers and market counterparties only and is not intended for Retail Customers as defined by the QFCRA.
-
-As required by the Capital Markets Board of Turkey, investment information, comments and recommendations stated here, are not within the scope of investment advisory activity. Investment advisory service is provided exclusively to persons based on their risk and income preferences by the authorized firms. Comments and recommendations stated here are general in nature. These opinions may not fit to your financial status, risk and return preferences. For this reason, to make an investment decision by relying solely to this information stated here may not bring about outcomes that fit your expectations.
-
-The trademarks and service marks contained in Morgan Stanley Research are the property of their respective owners. Third-party data providers make no warranties or representations relating to the accuracy, completeness, or timeliness of the data they provide and shall not have liability for any damages relating to such data. The Global Industry Classification Standard (GICS) was developed by and is the exclusive property of MSCI and S&P.
-
-Morgan Stanley Research, or any portion thereof may not be reprinted, sold or redistributed without the written consent of Morgan Stanley.
-
-Indicators and trackers referenced in Morgan Stanley Research may not be used as, or treated as, a benchmark under Regulation EU 2016/1011, or any other similar framework.
-
-The issuers and/or fixed income products recommended or discussed in certain fixed income research reports may not be continuously followed. Accordingly, investors should regard those fixed income research reports as providing stand-alone analysis and should not expect continuing analysis or additional reports relating to such issuers and/or individual fixed income products. Morgan Stanley may hold, from time to time, material financial and commercial interests regarding the company subject to the Research report.
-
-Registration granted by SEBl and certification from the National Institute of Securities Markets (NISM) in no way guarantee performance of the intermediary or provide any assurance of returns to investors. Investment in securities market are subject to market risks. Read all the related documents carefully before investing.
-
-INDUSTRY COVERAGE: Brands   
-
-<table><tr><td>COMPANY (TICKER)</td><td>RATING (AS OF)</td><td>PRICE* (03/27/2026)</td></tr><tr><td colspan="3">Edouard Aubin</td></tr><tr><td>Adidas (ADSGn.DE)</td><td>O (04/15/2024)</td><td>€132.05</td></tr><tr><td>Birkenstock Holding plc (BIRK.N)</td><td>E (11/06/2023)</td><td>US$34.19</td></tr><tr><td>Ferrari NV (RACE.N)</td><td>E (12/07/2025)</td><td>US$317.40</td></tr><tr><td>Ferrari NV (RACE.MI)</td><td>E (12/09/2025)</td><td>€278.30</td></tr><tr><td>Hermes International S.C.A. (HRMS.PA)</td><td>E (10/06/2025)</td><td>€1,621.50</td></tr><tr><td>Kering (PRTP.PA)</td><td>O (10/06/2025)</td><td>€248.30</td></tr><tr><td>LVMH Moet Hennessy Louis Vuitton SA (LVMH.PA)</td><td>E (01/19/2026)</td><td>€455.75</td></tr><tr><td>Moncler SpA (MONC.MI)</td><td>E (06/24/2020)</td><td>€50.14</td></tr><tr><td>Prada SpA (1913.HK)</td><td>E (10/06/2025)</td><td>HK$36.50</td></tr><tr><td>Richemont SA (CFR.S)</td><td>O (02/05/2025)</td><td>SFr 138.05</td></tr><tr><td colspan="3">Grace Smalley, CFA</td></tr><tr><td>Burberry (BRBY.L)</td><td>E (10/16/2015)</td><td>1,027p</td></tr><tr><td>EssilorLuxottica SA (ESLX.PA)</td><td>O (07/05/2023)</td><td>€194.80</td></tr><tr><td>Hugo Boss AG (BOSSn.DE)</td><td>E (07/09/2024)</td><td>€36.00</td></tr><tr><td>Luxexperience BV (LUXE.N)</td><td>E (09/15/2023)</td><td>US$7.83</td></tr><tr><td>Pandora A/S (PNDORA.CO)</td><td>E (01/16/2023)</td><td>DKr 460.00</td></tr><tr><td>PUMA SE (PUMG.DE)</td><td>++</td><td>€21.47</td></tr><tr><td colspan="3">Natasha Bonnet</td></tr><tr><td>Brunello Cucinelli (BCU.MI)</td><td>O (01/27/2026)</td><td>€71.78</td></tr><tr><td>Ermenegildo Zegna (ZGN.N)</td><td>E (02/12/2026)</td><td>US$9.76</td></tr><tr><td>Salvatore Ferragamo Spa (SFER.MI)</td><td>U (02/12/2026)</td><td>€6.40</td></tr></table>
-
-Stock Ratings are subject to change. Please see latest research for each company.   
-* Historical prices are not split adjusted.

@@ -1,0 +1,1730 @@
+{
+  "status": "ok",
+  "doc_id": "27b7961f4e58",
+  "doc_id_v2": "0ed53629da11a320d98f",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "27b7961f4e58411ec4e0293a505ff9d0946c20963eef5e0775970db91639d2bc",
+  "source_path_canonical": "documents/研报/ah股/投资者 - 中国宏观主题investor presentation-china macro themes/投资者 - 中国宏观主题investor presentation-china macro themes-86ab846bd0f3.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/投资者 - 中国宏观主题Investor Presentation-China Macro Themes",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/投资者 - 中国宏观主题Investor Presentation-China Macro Themes/投资者 - 中国宏观主题Investor Presentation-China Macro Themes-86ab846bd0f3.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/投资者 - 中国宏观主题Investor Presentation-China Macro Themes/投资者 - 中国宏观主题Investor Presentation-China Macro Themes+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/投资者 - 中国宏观主题Investor Presentation-China Macro Themes/投资者 - 中国宏观主题Investor Presentation-China Macro Themes+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Mapping the Oil Shock Impact on China: US-China Relations: Different Scenarios",
+  "subtitle": "Summit cancelled",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "20 April 2025",
+  "publish_date_iso": "2025-04-20T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1745107200,
+  "ingest_time": 1776855966,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 10,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 48,
+      "header": 36,
+      "footer": 7,
+      "image": 8,
+      "page_number": 9,
+      "list": 6,
+      "table": 4
+    },
+    "table_count": 4,
+    "image_count": 8,
+    "text_count": 48,
+    "list_count": 6
+  },
+  "tickers": [
+    "ADP",
+    "AMP",
+    "MS"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_e088303c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 0,
+        "end": 29
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_007_0ea12f89",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "- Escalation in US-Iran conflict (and China's possible more explicit role in the conflict).",
+      "evidence_span": {
+        "start": 230,
+        "end": 322
+      },
+      "section_path": "Triggers:",
+      "section_heading": "Triggers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4472,
+        "calibrated": 0.4493,
+        "final": 0.4493
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_008_1c68907f",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Deterioration in US-China relations.",
+      "evidence_span": {
+        "start": 322,
+        "end": 359
+      },
+      "section_path": "Triggers:",
+      "section_heading": "Triggers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_55c97635",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Potential planned concessions (e.g. expanded Chinese purchase of US agricultural products or limited tariff relief) would likely be deferred.",
+      "evidence_span": {
+        "start": 442,
+        "end": 584
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_012_b0d64799",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Additional (and likely targeted) export controls or investment restrictions could emerge",
+      "evidence_span": {
+        "start": 584,
+        "end": 673
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_015_9ead5109",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Vague statements emphasizing dialogue without substance.",
+      "evidence_span": {
+        "start": 775,
+        "end": 832
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_016_7ccb0db1",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Tariffs and export controls would remain largely unchanged.",
+      "evidence_span": {
+        "start": 832,
+        "end": 892
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "export controls would remain largely unchanged.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_017_8f80f7dc",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "AMP",
+      "object": "policy",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "- Renewed tensions of policy escalation might follow, particularly if domestic political pressures or geopolitical developments become a larger focus of the administration vs. these negotiations.",
+      "evidence_span": {
+        "start": 892,
+        "end": 1088
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.0385,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Renewed tensions of policy escalation might follow, particularly if domestic political pressures or geopolitical developments become a larger focus of the administration vs. these negotiations.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5635,
+        "calibrated": 0.561,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_70d27dee",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Large-scale Chinese commitments to purchasing US agricultural and energy products.",
+      "evidence_span": {
+        "start": 1187,
+        "end": 1270
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_56bee79e",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Reciprocal market access commitments, and clearer frameworks addressing investment screening and supply-chain security.",
+      "evidence_span": {
+        "start": 1295,
+        "end": 1415
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.1818,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "supply-chain security.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6949,
+        "calibrated": 0.6871,
+        "final": 0.6871
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_5fd2ca81",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "- Advanced chip restrictions remain, but both sides establish clearer licensing for lower-end chips and commercial semi equipment.",
+      "evidence_span": {
+        "start": 1487,
+        "end": 1618
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.2467,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "commercial semi equipment.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4472,
+        "calibrated": 0.4493,
+        "final": 0.4493
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_a742a224",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Stable and predictable rare earth exports from China",
+      "evidence_span": {
+        "start": 1618,
+        "end": 1671
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_030_80d06ca2",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "US might offer modest tariff adjustments, exemptions or delays in additional trade restrictions.",
+      "evidence_span": {
+        "start": 2037,
+        "end": 2134
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_e8391245",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Overall, incremental commitments rather than structural change",
+      "evidence_span": {
+        "start": 2135,
+        "end": 2198
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_034_47d84e75",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "China's global dominance in rare earths and lithium batteries",
+      "evidence_span": {
+        "start": 2353,
+        "end": 2415
+      },
+      "section_path": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_heading": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_035_05610d7f",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "How durable is China's dominance?",
+      "evidence_span": {
+        "start": 2416,
+        "end": 2449
+      },
+      "section_path": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_heading": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_036_a0970ec8",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ARE",
+      "object": "capacity",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td colspan=\"2\">Rare Earths</td></tr><tr><td>Reserve</td><td>No dominance. REE deposits are fairly spread throughout the globe</td></tr><tr><td>Mine Production</td><td>No bottleneck on reserves, but significantly expanding mining capacity will need at least 3-5 years</td></tr><tr><td>Refined Production</td><",
+      "evidence_span": {
+        "start": 2451,
+        "end": 2771
+      },
+      "section_path": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_heading": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "<table><tr><td colspan=\"2\">Rare Earths</td></tr><tr><td>Reserve</td><td>No dominance. REE deposits are fairly spread throughout the globe</td></tr><tr><td>Mine Production</td><td>No bottleneck on rese",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7926,
+        "calibrated": 0.7809,
+        "final": 0.7809
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_a80782a7",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "td>Plausible but not easy, given bottlenecks on technological know-how and the pollution issue during the process</td></tr><tr><td>Magnet Supply</td><td>The most difficult, given technological know-how. Currently only China and Japan are able to produce the magnets in large quantities. China has banned exports of techn",
+      "evidence_span": {
+        "start": 2771,
+        "end": 3091
+      },
+      "section_path": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_heading": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0385,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "the pollution issue during the process</td></tr><tr><td>Magnet Supply</td><td>The most difficult, given technological know-how. Currently only China",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7573,
+        "calibrated": 0.747,
+        "final": 0.747
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_038_23297aaa",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2023",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ology and equipment used in rare earths separation, metal production and REPM production from 2023</td></tr><tr><td colspan=\"2\">Lithium Battery</td></tr><tr><td>Battery production and sales</td><td>Strong and sustainable dominance, given China&#x27;",
+      "evidence_span": {
+        "start": 3091,
+        "end": 3340
+      },
+      "section_path": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_heading": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "equipment used in rare earths separation, metal production",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_039_fe7b5edc",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "COST",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "s complete value chain, rapid technology iteration, and unmatched scale and cost advantages in lithium-ion batteries.</td></tr></table>",
+      "evidence_span": {
+        "start": 3340,
+        "end": 3476
+      },
+      "section_path": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_heading": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2025-04-20T00:00:00+00:00",
+        "observation_time": 1745107200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "s complete value chain, rapid technology iteration,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/c7e99ce6c79b2f45f935d5f2f9fa9eebf8c76eb7adbda9f4a8fe2d687aa23aa9.jpg)",
+      "evidence_span": {
+        "start": 73,
+        "end": 153
+      },
+      "section_path": "Mapping the Oil Shock Impact on China",
+      "section_heading": "Mapping the Oil Shock Impact on China",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "- Existing trade tensions and tech restrictions persist or intensify.",
+      "evidence_span": {
+        "start": 372,
+        "end": 442
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Formal tariff rollbacks.",
+      "evidence_span": {
+        "start": 1270,
+        "end": 1295
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- Possibly extended to fentanyl cooperation or financial market access.",
+      "evidence_span": {
+        "start": 1415,
+        "end": 1487
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "- China could agree to incremental purchases of US commodities (e.g. soybeans, aircraft and energy), signal greater openness to non-advanced US chips, ease regulatory pressure on certain US companies operating locally and offer more clarity on future exports of critical materials.",
+      "evidence_span": {
+        "start": 1755,
+        "end": 2037
+      },
+      "section_path": "Outcome:",
+      "section_heading": "Outcome:",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "China could agree to incremental purchases of US commodities (e.g. soybeans, aircraft",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/f6dc0a1d881684e39eb20e75cb6c2f1c1151c314b714b6f347f96a08f30ae2e0.jpg)",
+      "evidence_span": {
+        "start": 2273,
+        "end": 2353
+      },
+      "section_path": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_heading": "Near/Medium-term Escalation is Bound by Chips/Rare Earths Equilibrium",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 15,
+      "MACRO_POLICY_FACT": 1,
+      "SUPPLY_CHAIN_FACT": 3,
+      "OBSERVED_METRIC_FACT": 1
+    },
+    "avg_fact_confidence": 0.5289,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 4,
+    "low_confidence_count": 16,
+    "observation_count": 6,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 16,
+    "fact_candidate_count": 198,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 3,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 4,
+      "SUPPLY_CHAIN_CONSTRAINT": 2,
+      "EQUIPMENT_ORDER": 2,
+      "POLICY_EXPECTATION_GAP": 1
+    },
+    "section_index_count": 16,
+    "fact_section_path_coverage": 0.95,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 9,
+      "pattern_counts": {
+        "phone": 2,
+        "analyst_identity": 6,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 1,
+        "email": 1,
+        "disclaimer": 2,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Mapping the Oil Shock Impact on China: US-China Relations: Different Scenarios",
+    "subtitle": "Summit cancelled",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2025-04-20T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1745107200,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

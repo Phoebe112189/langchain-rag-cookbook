@@ -1,0 +1,1701 @@
+{
+  "status": "ok",
+  "doc_id": "10ae330c5bb5",
+  "doc_id_v2": "391ae66d594c67af5ac7",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "10ae330c5bb587207bd442b10c31fcd4c7bd2f9476feab0c015693e6f7d5880c",
+  "source_path_canonical": "documents/研报/ah股/bofa securities-us semiconductors cloud capex preview: expect increased cy27 visibility throughout the year-260407/bofa securities-us semiconductors cloud capex preview: expect increased cy27 visibility throughout the year-260407.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/BofA Securities-US Semiconductors Cloud Capex Preview： expect increased CY27 visibility throughout the year-260407",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/BofA Securities-US Semiconductors Cloud Capex Preview： expect increased CY27 visibility throughout the year-260407/BofA Securities-US Semiconductors Cloud Capex Preview： expect increased CY27 visibility throughout the year-260407.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/BofA Securities-US Semiconductors Cloud Capex Preview： expect increased CY27 visibility throughout the year-260407/BofA Securities-US Semiconductors Cloud Capex Preview： expect increased CY27 visibility throughout the year-260407+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/BofA Securities-US Semiconductors Cloud Capex Preview： expect increased CY27 visibility throughout the year-260407/BofA Securities-US Semiconductors Cloud Capex Preview： expect increased CY27 visibility throughout the year-260407+布局.json",
+    "model": ""
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "US Semiconductors: Cloud Capex Preview: expect increased CY27 visibility throughout the year",
+  "subtitle": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "07 April 2026",
+  "publish_date_iso": "2026-04-07T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1775520000,
+  "ingest_time": 1776855740,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 186,
+      "header": 16,
+      "page_number": 12,
+      "footer": 24,
+      "table": 12
+    },
+    "table_count": 12,
+    "image_count": 0,
+    "text_count": 186,
+    "list_count": 0
+  },
+  "tickers": [
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AMP",
+    "AMZN",
+    "AVGO",
+    "CDNS",
+    "GOOGL",
+    "INTC",
+    "KLAC",
+    "LRCX",
+    "MAR",
+    "MCHP",
+    "META",
+    "MRVL",
+    "MSFT",
+    "MU",
+    "NVDA",
+    "NXPI",
+    "ORCL",
+    "QCOM",
+    "SNPS",
+    "SWKS",
+    "TER",
+    "TXN",
+    "VZ"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "cost",
+    "roi",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_c43e26cb",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AVGO",
+      "object": "forecast",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Data center remains the key stronghold into Q1 semis earnings, with four major US hyperscalers (Google, Microsoft, Meta, Amazon) set to report in the coming weeks. Ahead of earnings, our tracker indicates Q1 global hyperscale capex at $166bn, up +13% QoQ or +87% YoY. For CY26/CY27, capex points to $750bn/$872bn or up +",
+      "evidence_span": {
+        "start": 148,
+        "end": 468
+      },
+      "section_path": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+      "section_heading": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "amazon",
+        "key",
+        "meta",
+        "microsoft"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8492,
+        "calibrated": 0.9152,
+        "final": 0.9152
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_d3bb3e77",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "57%",
+      "numeric_value": 57.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "57%/+16% YoY now, generally in-line with +56%/+16% post-Q4 results in February. Importantly, capex sustainability into CY27 remains the big question, though we believe a continued wave of data center buildout partnerships/announcements over the last two months help improve the visibility (such as AMD/Meta, AVGO/Anthrop",
+      "evidence_span": {
+        "start": 468,
+        "end": 788
+      },
+      "section_path": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+      "section_heading": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd",
+        "avgo",
+        "meta",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.7921,
+        "final": 0.7921
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_20d6037e",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "27",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ic, Nvidia CY27 outlook). While cloud hyperscale FCF margins remain tight today, we also expect them to improve toward 5-10% over the next few years as sales/ROI improve (more below). Overall, our top AI picks include Nvidia, AVGO, MRVL, AMD, CRDO, along with related semicap (KLAC, LRCX, AMAT), EDA, and optics (MTSI) l",
+      "evidence_span": {
+        "start": 788,
+        "end": 1108
+      },
+      "section_path": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+      "section_heading": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd",
+        "amat",
+        "avgo",
+        "klac",
+        "lrcx",
+        "nvidia",
+        "mrvl"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.7921,
+        "final": 0.7921
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_11a8aece",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "$1.4",
+      "numeric_value": 1.4,
+      "unit": null,
+      "currency": "$",
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "evered to our $1.4Tn 2030 AI spending thesis.",
+      "evidence_span": {
+        "start": 1108,
+        "end": 1154
+      },
+      "section_path": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+      "section_heading": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.7921,
+        "final": 0.7921
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_12c49b41",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AVGO",
+      "object": "supply",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Since Q4 earnings in early February, multiple new DC projects and supply agreements have been announced for 2027-beyond deployment, supporting our view that AI capex is likely sustainable: 1) AMD/Meta deal to provide 6 GW capacity through 2030, with an obligatory 1 GW beginning 2H26;",
+      "evidence_span": {
+        "start": 1208,
+        "end": 1492
+      },
+      "section_path": "New DC projects improve visibility for CY27 capex",
+      "section_heading": "New DC projects improve visibility for CY27 capex",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "amd",
+        "meta"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8433,
+        "calibrated": 0.8996,
+        "final": 0.8996
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_f72288eb",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "NVDA",
+      "object": "forecast",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "2) NVIDIA DC sales outlook of ~$500bn in CY27, up +50% YoY;",
+      "evidence_span": {
+        "start": 1492,
+        "end": 1552
+      },
+      "section_path": "New DC projects improve visibility for CY27 capex",
+      "section_heading": "New DC projects improve visibility for CY27 capex",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7743,
+        "calibrated": 0.8434,
+        "final": 0.8434
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_57adc266",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARM",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3) ARM AI CPU TAM of $100bn by CY30, growing from ~$50bn today (though we see $35-40bn);",
+      "evidence_span": {
+        "start": 1552,
+        "end": 1641
+      },
+      "section_path": "New DC projects improve visibility for CY27 capex",
+      "section_heading": "New DC projects improve visibility for CY27 capex",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "arm"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7743,
+        "calibrated": 0.7634,
+        "final": 0.7634
+      },
+      "industry_context": {
+        "ticker": "ARM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_4c15514e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": "2031",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4) AVGO/GOOGL TPU/networking deal through 2031, with AVGO likely remaining the main design partner for the high-end $15-25k+ SKU;",
+      "evidence_span": {
+        "start": 1641,
+        "end": 1771
+      },
+      "section_path": "New DC projects improve visibility for CY27 capex",
+      "section_heading": "New DC projects improve visibility for CY27 capex",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "googl",
+        "avgo"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7743,
+        "calibrated": 0.7934,
+        "final": 0.7934
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_e5e87124",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AVGO",
+      "object": "capacity",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 5) Anthropic TPU deal to install 3.5 GW of custom compute capacity beginning 2027.",
+      "evidence_span": {
+        "start": 1771,
+        "end": 1859
+      },
+      "section_path": "New DC projects improve visibility for CY27 capex",
+      "section_heading": "New DC projects improve visibility for CY27 capex",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.777,
+        "calibrated": 0.8359,
+        "final": 0.8359
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_99d0b80e",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "LOW",
+      "object": "pe",
+      "value": "$9",
+      "numeric_value": 9.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2018",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "FCF remains very tight at top hyperscalers, reaching $9 \\%$ of sales in CY25 and just low- single- digit $\\%$ in CY26E versus historical 15- $20 \\%$ pre- AI (2018- 2024). However, we flag capex is an upfront investment for future token generation abilities (i.e. revenue in the AI world), and FCF margin could recover ba",
+      "evidence_span": {
+        "start": 1913,
+        "end": 2233
+      },
+      "section_path": "FCF tight through CY28, but ROI improving quickly",
+      "section_heading": "FCF tight through CY28, but ROI improving quickly",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8224,
+        "calibrated": 0.8095,
+        "final": 0.8095
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_7511feb7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ck to 5- $10 \\%$ level over the next few years as ROI improves with new $2 ^ { \\text{nd} }$ gen AI applications such as OpenClaw. Despite the low FCF margin, there also remains FCF buffer/cushion today, with META claiming it generates sufficient cash to fund all infra investments in 2026, MSFT monetizing AI products at",
+      "evidence_span": {
+        "start": 2233,
+        "end": 2553
+      },
+      "section_path": "FCF tight through CY28, but ROI improving quickly",
+      "section_heading": "FCF tight through CY28, but ROI improving quickly",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "all",
+        "gen",
+        "low",
+        "meta",
+        "msft"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8224,
+        "calibrated": 0.8095,
+        "final": 0.8095
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_2a05f427",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AMZN",
+      "object": "forecast",
+      "value": "60",
+      "numeric_value": 60.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "+60- 180% YoY pace, and AMZN monetizing AI capacity as quickly as it can install.",
+      "evidence_span": {
+        "start": 2553,
+        "end": 2636
+      },
+      "section_path": "FCF tight through CY28, but ROI improving quickly",
+      "section_heading": "FCF tight through CY28, but ROI improving quickly",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amzn"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.8721,
+        "final": 0.8721
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_d07dc28d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "$180",
+      "numeric_value": 180.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We highlight AI compute bottom-up view (combined DC sales at NVDA, AVGO, AMD) points to $180-200bn incremental sales YoY in CY27 (>50% YoY), well above the current hyperscale cloud capex growth outlook of $120bn YoY (+16% YoY). While we believe hyperscalers comprise of just 60-70% of global AI capex, we just flag that",
+      "evidence_span": {
+        "start": 2696,
+        "end": 3016
+      },
+      "section_path": "CY27 vendor view requires faster capex - potential risk",
+      "section_heading": "CY27 vendor view requires faster capex - potential risk",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd",
+        "avgo",
+        "nvda",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.7921,
+        "final": 0.7921
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_5e50f9f8",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "27",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "for every vendor's CY27 expectations to be realized, we could still require cloud capex of >$1.0Tn vs. current $872bn consensus. However, as we saw throughout CY25, there could be further capex revisions throughout the year, and capex from the remaining 30-40% – large private programs (i.e. Stargate), sovereigns, enter",
+      "evidence_span": {
+        "start": 3016,
+        "end": 3336
+      },
+      "section_path": "CY27 vendor view requires faster capex - potential risk",
+      "section_heading": "CY27 vendor view requires faster capex - potential risk",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.7921,
+        "final": 0.7921
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_bfab7c1b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "See page 8 for a Glossary of stock symbols and abbreviations used in the report.",
+      "evidence_span": {
+        "start": 3991,
+        "end": 4072
+      },
+      "section_path": "07 April 2026",
+      "section_heading": "07 April 2026",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.8221,
+        "final": 0.8221
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_a211dd03",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Cloud/Carrier Capex Overview 3",
+      "evidence_span": {
+        "start": 4085,
+        "end": 4116
+      },
+      "section_path": "Contents",
+      "section_heading": "Contents",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.7921,
+        "final": 0.7921
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_9f5364ba",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Glossary: 5",
+      "evidence_span": {
+        "start": 4117,
+        "end": 4129
+      },
+      "section_path": "Contents",
+      "section_heading": "Contents",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.478,
+        "calibrated": 0.5089,
+        "final": 0.5089
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_b1257dc2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: Consensus/BofA aggregate projections suggest capex across major cloud vendors can grow $+57\\% / + 16\\%$ YoY in CY26/27E Summary of Cloud Capex Outlook (incl. leases)",
+      "evidence_span": {
+        "start": 4162,
+        "end": 4339
+      },
+      "section_path": "Cloud/Carrier Capex Overview",
+      "section_heading": "Cloud/Carrier Capex Overview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.7921,
+        "final": 0.7921
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_65603250",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>CapEx ($mn)</td><td>C1Q25</td><td>C2Q25</td><td>C3Q25</td><td>C4Q25</td><td>C1Q26E</td><td>C2Q26E</td><td>C3Q26E</td><td>C4Q26E</td></tr><tr><td>Top 5 US</td><td>82,419</td><td>104,919</td><td>121,279</td><td>139,046</td><td>158,943</td><td>168,660</td><td>183,689</td><td>203,364</td></tr><tr><td>Google<",
+      "evidence_span": {
+        "start": 4340,
+        "end": 4660
+      },
+      "section_path": "Cloud/Carrier Capex Overview",
+      "section_heading": "Cloud/Carrier Capex Overview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.7921,
+        "final": 0.7921
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_72a03ca9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "17,197",
+      "numeric_value": 17197.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td>17,197</td><td>22,446</td><td>23,953</td><td>27,851</td><td>35,704</td><td>42,134</td><td>47,327</td><td>53,086</td></tr><tr><td>Microsoft (incl. leases)</td><td>21,400</td><td>24,200</td><td>34,900</td><td>37,500</td><td>35,221</td><td>38,004</td><td>38,737</td><td>41,713</td></tr><tr><td>Amazon (incl. leases)",
+      "evidence_span": {
+        "start": 4660,
+        "end": 4980
+      },
+      "section_path": "Cloud/Carrier Capex Overview",
+      "section_heading": "Cloud/Carrier Capex Overview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "amazon",
+        "microsoft"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8042,
+        "calibrated": 0.8221,
+        "final": 0.8221
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "prises – could also pick up.",
+      "evidence_span": {
+        "start": 3336,
+        "end": 3365
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "CY27 vendor view requires faster capex - potential risk",
+      "section_heading": "CY27 vendor view requires faster capex - potential risk",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "BofA Securities does and seeks to do business with issuers covered in its research reports. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider this report as only a single factor in making their investment deci",
+      "evidence_span": {
+        "start": 3366,
+        "end": 3686
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "CY27 vendor view requires faster capex - potential risk",
+      "section_heading": "CY27 vendor view requires faster capex - potential risk",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RISK_SCENARIO_FACT",
+      "evidence_text": "sion. Refer to important disclosures on page 10 to 13. Analyst Certification on page 9. Price Objective Basis/Risk on page 6. 12956121",
+      "evidence_span": {
+        "start": 3686,
+        "end": 3821
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AVGO",
+      "section_path": "CY27 vendor view requires faster capex - potential risk",
+      "section_heading": "CY27 vendor view requires faster capex - potential risk",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Semiconductors",
+      "evidence_span": {
+        "start": 3848,
+        "end": 3863
+      },
+      "section_path": "07 April 2026",
+      "section_heading": "07 April 2026",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Cloud Capex Tracker: Alibaba, Amazon, Baidu, Google, Meta, Microsoft, Oracle, Tencent",
+      "evidence_span": {
+        "start": 3904,
+        "end": 3990
+      },
+      "section_path": "07 April 2026",
+      "section_heading": "07 April 2026",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 3,
+      "VALUATION_FACT": 10,
+      "SUPPLY_CHAIN_FACT": 2,
+      "OBSERVED_METRIC_FACT": 5
+    },
+    "avg_fact_confidence": 0.8016,
+    "high_confidence_count": 3,
+    "medium_confidence_count": 16,
+    "low_confidence_count": 1,
+    "observation_count": 5,
+    "sentinel_block_count": 3,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 288,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 9,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 29,
+      "pattern_counts": {
+        "analyst_identity": 18,
+        "phone": 6,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "disclaimer": 3,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2
+      }
+    },
+    "noise_pattern_suggestions": [
+      {
+        "pattern": "(important disclosures?|analyst certification|investment ratings|for important disclosures|免责声明|风险提示|评级说明)",
+        "tag": "disclaimer",
+        "trigger_reason": "entity_grounding_fail",
+        "example_text": "sion. Refer to important disclosures on page 10 to 13. Analyst Certification on page 9. Price Objective Basis/Risk on page 6. 12956121",
+        "run_id": "ahgu_full_20260422_relax_model",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/BofA Securities-US Semiconductors Cloud Capex Preview： expect increased CY27 visibility throughout the year-260407",
+        "doc_type": "Earnings Preview"
+      }
+    ]
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "US Semiconductors: Cloud Capex Preview: expect increased CY27 visibility throughout the year",
+    "subtitle": "AI capex CY26/27 outlook now up +57%/+16% YoY",
+    "source": "BOFA",
+    "source_full_name": "BofA Securities",
+    "publish_date_iso": "2026-04-07T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1775520000,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

@@ -1,0 +1,1582 @@
+{
+  "status": "ok",
+  "doc_id": "a94e251a6be0",
+  "doc_id_v2": "dfc1b8e20d2726a5cae6",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "a94e251a6be0173b812d9a8b03f8297b27cdc8aac70d6aa96be0c2bf30bba9ce",
+  "source_path_canonical": "documents/研报/ah股/中国市场三件事-china_ three things in china/中国市场三件事-china_ three things in china.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场三件事-China_ Three things in China",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场三件事-China_ Three things in China/中国市场三件事-China_ Three things in China.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场三件事-China_ Three things in China/中国市场三件事-China_ Three things in China+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场三件事-China_ Three things in China/中国市场三件事-China_ Three things in China+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China: Three things in China",
+  "subtitle": null,
+  "analyst_names": [
+    "Asia Economics"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "1 April 2026",
+  "publish_date_iso": "2026-04-01T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1775001600,
+  "ingest_time": 1776855822,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 6,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 84,
+      "image": 2,
+      "header": 19,
+      "footer": 6,
+      "page_number": 5,
+      "ref_text": 10
+    },
+    "table_count": 0,
+    "image_count": 2,
+    "text_count": 84,
+    "list_count": 0
+  },
+  "tickers": [
+    "MPC"
+  ],
+  "primary_ticker": "MPC",
+  "causal_signals": [
+    "cost",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_3c935463",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MPC",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Three quick highlights from China:",
+      "evidence_span": {
+        "start": 32,
+        "end": 67
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_003_5ec59cb5",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Mixed March PMIs: Official NBS PMIs rose in March after weak readings in February, while unofficial RatingDog PMIs fell in March following strong February prints. We believe the timing of the Lunar New Year and residual seasonality distorted both sets of data. Overall, Q1 PMIs indicate that manufacturing activity str",
+      "evidence_span": {
+        "start": 68,
+        "end": 388
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_688d1a64",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ALL",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "engthened into 2026, while services remained uneven (for example, tourism was strong but real estate services were sluggish). In manufacturing PMIs, all price sub-indices jumped to their highest levels since early 2022.",
+      "evidence_span": {
+        "start": 388,
+        "end": 608
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "engthened into 2026, while services remained uneven (for example, tourism was strong",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_05b364f7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MPC",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2022",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Price sub-indices of NBS manufacturing PMI jumped to their highest levels since early 2022",
+      "evidence_span": {
+        "start": 609,
+        "end": 700
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_964bf93c",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "rate",
+      "value": "31",
+      "numeric_value": 31.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "■ No policy rate cut expected this year: On March 31, the PBOC released its Q1 MPC meeting statement. The tone remained largely unchanged from the Q4 statement, but subtle shifts—such as renewed emphasis on lowering intermediary financing fees—indicate a greater reluctance to cut policy rates. With January–February dat",
+      "evidence_span": {
+        "start": 702,
+        "end": 1022
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mpc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.13,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "■ No policy rate cut expected this year: On March 31, the PBOC released its Q1 MPC meeting statement. The tone remained largely unchanged from the Q4 statement,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8058,
+        "calibrated": 0.7936,
+        "final": 0.7936
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_84a9916e",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "inflation",
+      "value": "10bp",
+      "numeric_value": 10.0,
+      "unit": "bp",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "a exceeding expectations, PPI inflation projected to turn positive in March, and financial risks under control, we have dropped our call for a 10bp rate cut in 2026. In our view, the PBOC would only cut rates if the growth outlook deteriorates significantly. The last 10bp rate cut occurred in May 2025, when US–China bi",
+      "evidence_span": {
+        "start": 1022,
+        "end": 1342
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.2509,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "a exceeding expectations, PPI inflation projected to turn positive in March,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8239,
+        "calibrated": 0.8109,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_008_8277e2e0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "$100",
+      "numeric_value": 100.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "lateral tariff rates exceeded $100\\%$ .",
+      "evidence_span": {
+        "start": 1342,
+        "end": 1382
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "lateral tariff rates exceeded $100\\%$ .",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_58cc9641",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "rate",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "We expect no policy rate cut this year",
+      "evidence_span": {
+        "start": 1383,
+        "end": 1422
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "We expect no policy rate cut this year",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6435,
+        "calibrated": 0.6377,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_01de01f1",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "30",
+      "numeric_value": 30.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Limited impact from higher energy prices so far: Our most recent weekly tracking shows that, despite significantly higher domestic fuel prices, most high-frequency data indicate stable economic activity. During his visit to Sichuan Province from March 30 to April 1, Premier Li Qiang emphasized the need to \"leverage Chi",
+      "evidence_span": {
+        "start": 1504,
+        "end": 1824
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_d3046ab8",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MPC",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "na's resource advantages, continually expand the supply of green electricity, and actively promote the construction of new power grids\" to implement the new energy security strategy. Policymakers willingness and ability to boost coal production and accelerate green and grid investment contributed to why we only factore",
+      "evidence_span": {
+        "start": 1824,
+        "end": 2144
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "actively promote the construction of new power grids\" to implement the new energy security strategy. Policymakers willingness",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6949,
+        "calibrated": 0.6871,
+        "final": 0.6871
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_35fa3e5e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "0.2",
+      "numeric_value": 0.2,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d in a 0.2 pp drag to Chinese real GDP growth this year from the Middle East conflict.",
+      "evidence_span": {
+        "start": 2144,
+        "end": 2231
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_56347e39",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "1 M",
+      "numeric_value": 1.0,
+      "unit": "M",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China: PBOC reaffirms its measured easing stance at Q1 MPC meeting;",
+      "evidence_span": {
+        "start": 2314,
+        "end": 2381
+      },
+      "section_path": "Policy rate, 15th FYP, and forecast changes:",
+      "section_heading": "Policy rate, 15th FYP, and forecast changes:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mpc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_2237e27a",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "rate",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "we drop our 2026 rate cut call, 1 April 2026",
+      "evidence_span": {
+        "start": 2381,
+        "end": 2427
+      },
+      "section_path": "Policy rate, 15th FYP, and forecast changes:",
+      "section_heading": "Policy rate, 15th FYP, and forecast changes:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "we drop our 2026 rate cut call, 1 April 2026",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_018_0d9062fa",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "15",
+      "numeric_value": 15.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Asia Economics Analyst: China's \"Barbell Strategy\" for High-Quality Growth in the 15th FYP, 26 March 2026",
+      "evidence_span": {
+        "start": 2428,
+        "end": 2534
+      },
+      "section_path": "Policy rate, 15th FYP, and forecast changes:",
+      "section_heading": "Policy rate, 15th FYP, and forecast changes:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Asia Economics Analyst: China's \"Barbell Strategy\" for High-Quality Growth in the 15th FYP, 26 March 2026",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_72f68feb",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MPC",
+      "object": "supply",
+      "value": "24 M",
+      "numeric_value": 24.0,
+      "unit": "M",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Asia Economics Analyst: A Tighter Squeeze on Asia's Energy Supply, 24 March 2026",
+      "evidence_span": {
+        "start": 2535,
+        "end": 2616
+      },
+      "section_path": "Policy rate, 15th FYP, and forecast changes:",
+      "section_heading": "Policy rate, 15th FYP, and forecast changes:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0526,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Asia Economics Analyst: A Tighter Squeeze on Asia's Energy Supply, 24 March 2026",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_9f7be859",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "23 M",
+      "numeric_value": 23.0,
+      "unit": "M",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Asia in Focus: Oil Shock Reflation in China Likely Confined to Upstream Sectors, 23 March 2026",
+      "evidence_span": {
+        "start": 2617,
+        "end": 2712
+      },
+      "section_path": "Policy rate, 15th FYP, and forecast changes:",
+      "section_heading": "Policy rate, 15th FYP, and forecast changes:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_2faee1d1",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MPC",
+      "object": "risk",
+      "value": "23 M",
+      "numeric_value": 23.0,
+      "unit": "M",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China Matters: Near-term Risks and Medium-term Opportunities, 23 March 2026",
+      "evidence_span": {
+        "start": 2713,
+        "end": 2789
+      },
+      "section_path": "Policy rate, 15th FYP, and forecast changes:",
+      "section_heading": "Policy rate, 15th FYP, and forecast changes:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_00e0b5ae",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China: Unofficial services PMI fell in March, 3 April 2026",
+      "evidence_span": {
+        "start": 2821,
+        "end": 2880
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_de292fe7",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "macro_policy",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "AEJ Week Ahead: CPIs around the region;",
+      "evidence_span": {
+        "start": 2881,
+        "end": 2920
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "AEJ Week Ahead: CPIs around the region",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5831,
+        "calibrated": 0.5798,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_0d6b53d4",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "BOK/RBI meetings, 2 April 2026",
+      "evidence_span": {
+        "start": 2920,
+        "end": 2952
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/8943969e95e958a95ef0c14a3deaa230dc3825f0e03a9e2d1b8b89fe3bdeceee.jpg)",
+      "evidence_span": {
+        "start": 1423,
+        "end": 1503
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 1,
+      "OBSERVED_METRIC_FACT": 9,
+      "VALUATION_FACT": 2,
+      "MACRO_POLICY_FACT": 5,
+      "SUPPLY_CHAIN_FACT": 2,
+      "RISK_SCENARIO_FACT": 1
+    },
+    "avg_fact_confidence": 0.6803,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 14,
+    "low_confidence_count": 6,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 6,
+    "fact_candidate_count": 199,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 4,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "RATE_PATH": 6,
+      "INFLATION_EXPECTATION": 2,
+      "AI_ROI": 1,
+      "SUPPLY_CHAIN_CONSTRAINT": 1
+    },
+    "section_index_count": 11,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 36,
+      "pattern_counts": {
+        "phone": 14,
+        "analyst_identity": 14,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 7,
+        "email": 7,
+        "disclaimer": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China: Three things in China",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-01T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1775001600,
+    "analyst_names": [
+      "Asia Economics"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [
+      "missing_source"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

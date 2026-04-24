@@ -1,0 +1,1585 @@
+{
+  "status": "ok",
+  "doc_id": "1ff78d6ceee3",
+  "doc_id_v2": "fc29df37944110a3486e",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "1ff78d6ceee36287d74a048df6c7bcbca306e4858e0011b7c43559aa2ebb36a8",
+  "source_path_canonical": "documents/研报/ah股/美团 - 阿里巴巴前瞻带来的正向传导效应/美团 - 阿里巴巴前瞻带来的正向传导效应.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美团 - 阿里巴巴前瞻带来的正向传导效应",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美团 - 阿里巴巴前瞻带来的正向传导效应/美团 - 阿里巴巴前瞻带来的正向传导效应.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美团 - 阿里巴巴前瞻带来的正向传导效应/美团 - 阿里巴巴前瞻带来的正向传导效应+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美团 - 阿里巴巴前瞻带来的正向传导效应/美团 - 阿里巴巴前瞻带来的正向传导效应+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Positive read-across from Alibaba preview",
+  "subtitle": "Meituan (3690.HK, 3690 HK)",
+  "analyst_names": [
+    "Seoul Branch"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "Apr 8, 2026",
+  "publish_date_iso": "2026-04-08T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1775606400,
+  "ingest_time": 1776855985,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 105,
+      "table": 5,
+      "header": 30,
+      "page_number": 8,
+      "list": 2,
+      "footer": 4,
+      "image": 1
+    },
+    "table_count": 5,
+    "image_count": 1,
+    "text_count": 105,
+    "list_count": 2
+  },
+  "tickers": [
+    "EQR",
+    "MS",
+    "PDD",
+    "TEL"
+  ],
+  "primary_ticker": "PDD",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_b77ca516",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "This supports our view that competition should have peaked, with Alibaba's near-term focus on improving profitability. We reiterate our expectations for CLC OP to break even in 2Q and food delivery UE to be $>$ Rmb1 from 2027 onwards, but we will keep an eye on in-store competition.",
+      "evidence_span": {
+        "start": 45,
+        "end": 329
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7601,
+        "calibrated": 0.7497,
+        "final": 0.7497
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_003_0a963f1e",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The positive read-across from Alibaba's 4Q preview further reaffirms that the food delivery war should have peaked. We think Alibaba's key focus area now is to secure current market share (we estimate GMV share at $\\sim 40\\%$ ) while achieving its profitability target by F29. Alibaba laid out a clear break-even traject",
+      "evidence_span": {
+        "start": 330,
+        "end": 650
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "key",
+        "now",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_92f2cd36",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "NOW",
+      "object": "comparative",
+      "value": "27",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ory - F27 QC loss to halve vs. F26, and F28 loss to halve again vs. F27. We now project Alibaba's QC loss at Rmb86bn in F26, Rmb43bn in F27, and Rmb21.5bn in F28. This also aligns with the government's stance of maintaining healthy, sustainable, anti-involutionary industry development.",
+      "evidence_span": {
+        "start": 650,
+        "end": 937
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7136,
+        "calibrated": 0.7051,
+        "final": 0.7051
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_bddbfb4c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "This further strengthens our expectation that Meituan can achieve CLC OP (including in-store) break-even by 2Q, with food delivery and instashopping break-even by 3Q. During its latest results call, Meituan highlighted that both order and GMV share improved in 4Q25, and that market share of AOV Rmb30+ orders has been s",
+      "evidence_span": {
+        "start": 938,
+        "end": 1258
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_76e10d61",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "$70",
+      "numeric_value": 70.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ecured at $70\\%$ , while the UE gap vs. peers has widened to an estimated Rmb2/order. We estimate food delivery UE loss to narrow to Rmb1.3/order in 1Q26 (vs. Rmb2 in 4Q25 and Rmb2.5 in 3Q25), with break-even by 3Q. With a clearer competitive landscape now, we are more confident in this break-even trajectory.",
+      "evidence_span": {
+        "start": 1258,
+        "end": 1569
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "has",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_e3d5d61a",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "HAS",
+      "object": "guidance",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "However, we note that Douyin has increased competitive intensity, so we will keep an eye on the in-store competitive landscape. But Meituan's 1Q guidance suggested manageable impact – i.e., a slight dip in revenue growth (estimated at +9% in 1Q) with stable margin QoQ at 25%.",
+      "evidence_span": {
+        "start": 1570,
+        "end": 1847
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8324,
+        "calibrated": 0.8191,
+        "final": 0.8191
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_93c381ca",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "PDD",
+      "object": "forecast",
+      "value": "26",
+      "numeric_value": 26.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Our F26 CLC OP estimate is unchanged at Rmb12bn (Rmb6bn on-demand loss and Rmb18bn in-store profit). We project new initiatives loss at Rmb9.8bn.",
+      "evidence_span": {
+        "start": 1848,
+        "end": 1994
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_7161cfd5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "valuation",
+      "value": "13x",
+      "numeric_value": 13.0,
+      "unit": "x",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Meituan is currently trading at 13x 2027E P/E (vs. Tencent at 13x 2027e, BABA at 16x F28e).",
+      "evidence_span": {
+        "start": 1995,
+        "end": 2087
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_ee83b188",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "TGT",
+      "object": "rating",
+      "value": "$120.00",
+      "numeric_value": 120.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Stock Rating</td><td>Overweight</td></tr><tr><td>Industry View</td><td>Attractive</td></tr><tr><td>Price target</td><td>HK$120.00</td></tr><tr><td>Up/downside to price target (%)</td><td>36</td></tr><tr><td>Shr price, close (Apr 8, 2026)</td><td>HK$88.50</td></tr><tr><td>52-Week Range</td><td>HK$152.30-7",
+      "evidence_span": {
+        "start": 2162,
+        "end": 2482
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_7b24b5b4",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PDD",
+      "object": "observed_metric",
+      "value": "3.60",
+      "numeric_value": 3.6,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3.60</td></tr><tr><td>Sh out, dil, curr (mn)</td><td>6,112</td></tr><tr><td>Mkt cap, curr (mn)</td><td>US$69,025</td></tr><tr><td>EV, curr (mn)</td><td>US$44,882</td></tr><tr><td>Avg daily trading value (mn)</td><td>US$792</td></tr></table>",
+      "evidence_span": {
+        "start": 2482,
+        "end": 2723
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_bd87b215",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PDD",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Fiscal Year Ending</td><td>12/25</td><td>12/26e</td><td>12/27e</td><td>12/28e</td></tr><tr><td>EPS (Rmb)**</td><td>(3.15)</td><td>(0.44)</td><td>5.97</td><td>8.31</td></tr><tr><td>Prior EPS (Rmb)**</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>EPS (Rmb)§</td><td>(2.71)</td><td>(0.01)</td><td>4",
+      "evidence_span": {
+        "start": 2724,
+        "end": 3044
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_0e00d422",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "valuation",
+      "value": "73",
+      "numeric_value": 73.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ".73</td><td>7.18</td></tr><tr><td>Revenue, net (Rmb bn)</td><td>364.9</td><td>417.6</td><td>490.7</td><td>554.0</td></tr><tr><td>ModelWare net inc (Rmb bn)</td><td>(23.4)</td><td>(9.0)</td><td>28.5</td><td>41.3</td></tr><tr><td>P/E</td><td>NM</td><td>NM</td><td>16.6</td><td>11.5</td></tr><tr><td>EV/revenue*</td><td>1.3",
+      "evidence_span": {
+        "start": 3044,
+        "end": 3364
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_282896cf",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "valuation",
+      "value": "0.9",
+      "numeric_value": 0.9,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</td><td>0.9</td><td>0.7</td><td>0.5</td></tr><tr><td>EV/EBITDA</td><td>NM</td><td>59.6</td><td>5.1</td><td>3.0</td></tr><tr><td>P/BV</td><td>3.8</td><td>3.2</td><td>2.5</td><td>2.0</td></tr><tr><td>ROE (%)</td><td>(13.5)</td><td>(5.9)</td><td>19.2</td><td>22.2</td></tr></table>",
+      "evidence_span": {
+        "start": 3364,
+        "end": 3644
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_2b9fd953",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: Meituan financial estimates",
+      "evidence_span": {
+        "start": 4704,
+        "end": 4743
+      },
+      "section_path": "Exhibit",
+      "section_heading": "Exhibit",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.5733,
+        "final": 0.5733
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_84787e25",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "COST",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Financials (Rmb mn)</td><td>2025</td><td>2026e</td><td>YoY (%)</td><td>Consensus</td><td>Diff (%)</td></tr><tr><td>Total revenues</td><td>364,855</td><td>417,644</td><td>14%</td><td>402,252</td><td>3.8%</td></tr><tr><td>Cost of Revenue</td><td>253,846</td><td>291,931</td><td>15%</td><td>276,301</td><td>5",
+      "evidence_span": {
+        "start": 4744,
+        "end": 5064
+      },
+      "section_path": "Exhibit",
+      "section_heading": "Exhibit",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7601,
+        "calibrated": 0.7497,
+        "final": 0.7497
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_72421fb1",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "7%",
+      "numeric_value": 7.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ".7%</td></tr><tr><td>Gross Profit</td><td>111,009</td><td>125,713</td><td>13%</td><td>125,952</td><td>-0.2%</td></tr><tr><td>Operating profit/(loss)</td><td>(25,041)</td><td>(9,072)</td><td>-64%</td><td>(11,228)</td><td>-19.2%</td></tr><tr><td>Net profit/(loss)</td><td>(23,355)</td><td>(8,982)</td><td>-62%</td><td>(10,",
+      "evidence_span": {
+        "start": 5064,
+        "end": 5384
+      },
+      "section_path": "Exhibit",
+      "section_heading": "Exhibit",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_5d6825da",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PDD",
+      "object": "observed_metric",
+      "value": "697",
+      "numeric_value": 697.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "697)</td><td>-16.0%</td></tr><tr><td>Non-IFRS measures:</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Adjusted EBITDA</td><td>(13,783)</td><td>8,639</td><td>-163%</td><td>1,125</td><td>668.2%</td></tr><tr><td>Adjusted EBITDA margin</td><td>-3.8%</td><td>2.1%</td><td>5.8%pt</td><td>0.4%</td><td>1.7%pt</t",
+      "evidence_span": {
+        "start": 5384,
+        "end": 5704
+      },
+      "section_path": "Exhibit",
+      "section_heading": "Exhibit",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_789550eb",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PDD",
+      "object": "observed_metric",
+      "value": "18,648",
+      "numeric_value": 18648.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d></tr><tr><td>Adjusted net profit/(loss)</td><td>(18,648)</td><td>(2,199)</td><td>-88%</td><td>(5,749)</td><td>-61.7%</td></tr><tr><td>Adjusted net margin</td><td>-5.1%</td><td>-0.5%</td><td>4.6%pt</td><td>-2.1%</td><td>1.6%pt</td></tr><tr><td>Core local commerce:</td><td></td><td></td><td></td><td></td><td></td></tr>",
+      "evidence_span": {
+        "start": 5704,
+        "end": 6024
+      },
+      "section_path": "Exhibit",
+      "section_heading": "Exhibit",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_073d3057",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "260,826",
+      "numeric_value": 260826.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<tr><td>Revenues</td><td>260,826</td><td>294,890</td><td>13%</td><td>278,765</td><td>5.8%</td></tr><tr><td>Operating profit</td><td>(6,904)</td><td>12,402</td><td>-280%</td><td>4,056</td><td>205.8%</td></tr><tr><td>OP margin</td><td>-2.6%</td><td>4.2%</td><td>6.9%pt</td><td>1.5%</td><td>2.8%pt</td></tr><tr><td></td><td",
+      "evidence_span": {
+        "start": 6024,
+        "end": 6344
+      },
+      "section_path": "Exhibit",
+      "section_heading": "Exhibit",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.5733,
+        "final": 0.5733
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_d0daf3b9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PDD",
+      "object": "observed_metric",
+      "value": "680",
+      "numeric_value": 680.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ">6800</td><td>7000</td><td></td><td></td><td></td></tr><tr><td>Number of on-demand delivery transactions (mn)</td><td>29,241</td><td>32,236</td><td>10%</td><td>31,258</td><td>3.1%</td></tr><tr><td>Daily average orders (mn)</td><td>80.1</td><td>88.3</td><td>10%</td><td>85.6</td><td>3.1%</td></tr><tr><td>New initiatives:",
+      "evidence_span": {
+        "start": 6344,
+        "end": 6664
+      },
+      "section_path": "Exhibit",
+      "section_heading": "Exhibit",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 2088,
+        "end": 2117
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "China Internet and Other Services | China",
+      "evidence_span": {
+        "start": 2119,
+        "end": 2161
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Unless otherwise noted, all metrics are based on Morgan Stanley ModelWare framework.",
+      "evidence_span": {
+        "start": 3645,
+        "end": 3730
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1,
+      "alias_ambiguity": true,
+      "matched_aliases": [
+        "are",
+        "all",
+        "morgan stanley"
+      ]
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "$\\mathcal{P}^{\\star}$ Based on consensus methodology",
+      "evidence_span": {
+        "start": 3730,
+        "end": 3783
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "$S =$ Consensus data is provided by Refinitiv Estimates",
+      "evidence_span": {
+        "start": 3783,
+        "end": 3839
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "$^{*} =$ GAAP or approximated based on GAAP",
+      "evidence_span": {
+        "start": 3839,
+        "end": 3883
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "e = Morgan Stanley Research estimates",
+      "evidence_span": {
+        "start": 3883,
+        "end": 3921
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 3922,
+        "end": 4242
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 4242,
+        "end": 4276
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 4277,
+        "end": 4404
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "$+ =$ Analysts employed by non-U.S. affiliates are not registered with FINRA, may not be associated persons of the member and may not be subject to FINRA restrictions on communications with a subject company, public appearances and trading securities held by a research analyst account.",
+      "evidence_span": {
+        "start": 4405,
+        "end": 4692
+      },
+      "section_path": "Positive read-across from Alibaba preview",
+      "section_heading": "Positive read-across from Alibaba preview",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 9,
+      "COMPARATIVE_FACT": 1,
+      "FORECAST_FACT": 4,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "OBSERVED_METRIC_FACT": 5
+    },
+    "avg_fact_confidence": 0.7181,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 18,
+    "low_confidence_count": 2,
+    "observation_count": 11,
+    "sentinel_block_count": 8,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 271,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 7,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 13,
+      "pattern_counts": {
+        "analyst_identity": 7,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 2,
+        "email": 2,
+        "phone": 2,
+        "disclaimer": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 3
+      }
+    },
+    "noise_pattern_suggestions": [
+      {
+        "pattern": "(important disclosures?|analyst certification|investment ratings|for important disclosures|免责声明|风险提示|评级说明)",
+        "tag": "disclaimer",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+        "run_id": "ahgu_full_20260422_relax_model",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美团 - 阿里巴巴前瞻带来的正向传导效应",
+        "doc_type": "Market Data"
+      }
+    ]
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Positive read-across from Alibaba preview",
+    "subtitle": "Meituan (3690.HK, 3690 HK)",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-08T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1775606400,
+    "analyst_names": [
+      "Seoul Branch"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [
+      "missing_source"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

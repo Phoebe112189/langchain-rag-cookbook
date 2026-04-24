@@ -1,0 +1,21 @@
+# 删除报告：如果_MCP_是_AI_代理的_USB_C_那么_A2A_就是它们的以太网.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/如果_MCP_是_AI_代理的_USB_C_那么_A2A_就是它们的以太网.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/_clean_reports/report__MCP___AI___USB_C___A2A__56e9f0a8.md
+
+## 统计
+- 原始行数: 51
+- 正则后行数: 51
+- 最终行数: 51
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

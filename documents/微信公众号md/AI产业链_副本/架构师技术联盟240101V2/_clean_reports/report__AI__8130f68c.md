@@ -1,0 +1,24 @@
+# 删除报告：百花齐放_AI杀手级别应用落地几何_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链_副本/架构师技术联盟240101V2/百花齐放_AI杀手级别应用落地几何_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链_副本/架构师技术联盟240101V2/_clean_reports/report__AI__8130f68c.md
+
+## 统计
+- 文档模式: wechat
+- 原始行数: 14
+- 正则后行数: 14
+- 最终行数: 14
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+- 披露截断锚点: 无
+- 块级删除统计: analyst=0, disclosure=0, copyright=0
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

@@ -1,0 +1,24 @@
+# 删除报告：研究表明_较旧的聊天机器人与人类一样_表现出认知障碍的迹象_在通常用于人类患者的测试中的几个重要指标中失败.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链_副本/F8AI250101/研究表明_较旧的聊天机器人与人类一样_表现出认知障碍的迹象_在通常用于人类患者的测试中的几个重要指标中失败.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链_副本/F8AI250101/_clean_reports/report__doc__c2adb6f6.md
+
+## 统计
+- 文档模式: wechat
+- 原始行数: 22
+- 正则后行数: 22
+- 最终行数: 22
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+- 披露截断锚点: 无
+- 块级删除统计: analyst=0, disclosure=0, copyright=0
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

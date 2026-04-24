@@ -1,0 +1,1655 @@
+{
+  "status": "ok",
+  "doc_id": "28be23b7dbe5",
+  "doc_id_v2": "a3ae631212e586844f49",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "28be23b7dbe541945be9732671cefeb8f0d72f09e2dac87b489e575a148b29d9",
+  "source_path_canonical": "documents/研报/ah股/兆易创新:2026 年上半年利润率持续扩张/兆易创新:2026 年上半年利润率持续扩张-ebc14f59984e.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/兆易创新：2026 年上半年利润率持续扩张",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/兆易创新：2026 年上半年利润率持续扩张/兆易创新：2026 年上半年利润率持续扩张-ebc14f59984e.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/兆易创新：2026 年上半年利润率持续扩张/兆易创新：2026 年上半年利润率持续扩张+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/兆易创新：2026 年上半年利润率持续扩张/兆易创新：2026 年上半年利润率持续扩张+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/兆易创新：2026 年上半年利润率持续扩张/c645cc14-8c2f-4799-8fe8-9543c879741f_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "GigaDevice Semiconductor Beijing Inc | Asia Pacific",
+  "subtitle": "Expanding Margin in 1H26",
+  "analyst_names": [
+    "Seoul Branch"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "Jan 22, 2026",
+  "publish_date_iso": "2026-01-22T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1769040000,
+  "ingest_time": 1776854858,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 105,
+      "list": 8,
+      "table": 5,
+      "header": 26,
+      "page_number": 7,
+      "footer": 4,
+      "image": 1
+    },
+    "table_count": 5,
+    "image_count": 1,
+    "text_count": 105,
+    "list_count": 8
+  },
+  "tickers": [
+    "MS",
+    "TEL"
+  ],
+  "primary_ticker": "TEL",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "performance",
+    "better"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_2e680775",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "TEL",
+      "object": "forecast",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "4Q25 revenue was Rmb2.4bn, -12% Q/Q, +39% Y/Y, 30% below our estimate and 12% below consensus.",
+      "evidence_span": {
+        "start": 120,
+        "end": 215
+      },
+      "section_path": "4Q25 preliminary earnings missed:",
+      "section_heading": "4Q25 preliminary earnings missed:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.1111,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "12% below consensus.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_92e92be3",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "TEL",
+      "object": "forecast",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- 4Q25 net profit was Rmb527mn, +4% Q/Q, +95% Y/Y, 29% below our estimate and 1% above consensus.",
+      "evidence_span": {
+        "start": 215,
+        "end": 313
+      },
+      "section_path": "4Q25 preliminary earnings missed:",
+      "section_heading": "4Q25 preliminary earnings missed:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.125,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "1% above consensus.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7628,
+        "calibrated": 0.7523,
+        "final": 0.7523
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_7e183e77",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEL",
+      "object": "actual",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- in 2025, the actual amount incurred was Rmb1,182mn, roughly in line with budget of Rmb1,161mn.",
+      "evidence_span": {
+        "start": 355,
+        "end": 452
+      },
+      "section_path": "Related party transactions with CXMT:",
+      "section_heading": "Related party transactions with CXMT:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8058,
+        "calibrated": 0.7936,
+        "final": 0.7936
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_3b325335",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COST",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- For 1H26, the budget is Rmb1,547mn,  $31\\%$  higher than full-year 2025 budget, owing to higher DRAM wafer cost.",
+      "evidence_span": {
+        "start": 452,
+        "end": 567
+      },
+      "section_path": "Related party transactions with CXMT:",
+      "section_heading": "Related party transactions with CXMT:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7628,
+        "calibrated": 0.7523,
+        "final": 0.7523
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_50af0cef",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COST",
+      "object": "observed_metric",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- The cost hike is lower than the DDR4 pricing hike (50% to 100%), suggesting higher GM in 1H26.",
+      "evidence_span": {
+        "start": 567,
+        "end": 664
+      },
+      "section_path": "Related party transactions with CXMT:",
+      "section_heading": "Related party transactions with CXMT:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7628,
+        "calibrated": 0.7523,
+        "final": 0.7523
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_2d63e73d",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Keep OW: We remain optimistic that GigaDevice will benefit from:",
+      "evidence_span": {
+        "start": 665,
+        "end": 730
+      },
+      "section_path": "Related party transactions with CXMT:",
+      "section_heading": "Related party transactions with CXMT:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Keep OW: We remain optimistic that GigaDevice will benefit from:",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_7f791e47",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEL",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- The continued price hike of DRR/3, NOR Flash, and SLC NAND (link),",
+      "evidence_span": {
+        "start": 731,
+        "end": 800
+      },
+      "section_path": "Related party transactions with CXMT:",
+      "section_heading": "Related party transactions with CXMT:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7628,
+        "calibrated": 0.7523,
+        "final": 0.7523
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_07dc3c0a",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "- Long-term potential in customized DRAM (link), and",
+      "evidence_span": {
+        "start": 800,
+        "end": 853
+      },
+      "section_path": "Related party transactions with CXMT:",
+      "section_heading": "Related party transactions with CXMT:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.482,
+        "calibrated": 0.4827,
+        "final": 0.4827
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_013_14ff9a46",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "- A strong MCU business aiming to gain share in China (link).",
+      "evidence_span": {
+        "start": 853,
+        "end": 915
+      },
+      "section_path": "Related party transactions with CXMT:",
+      "section_heading": "Related party transactions with CXMT:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "A strong MCU business aiming to gain share in China (link).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.482,
+        "calibrated": 0.4827,
+        "final": 0.4827
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_017_e088303c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 985,
+        "end": 1014
+      },
+      "section_path": "Charlie Chan",
+      "section_heading": "Charlie Chan",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_9cb2b930",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Greater China Technology Semiconductors | China",
+      "evidence_span": {
+        "start": 1111,
+        "end": 1159
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_2facb72d",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "TGT",
+      "object": "rating",
+      "value": "288.00",
+      "numeric_value": 288.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Stock Rating</td><td>Overweight</td></tr><tr><td>Industry View</td><td>Attractive</td></tr><tr><td>Price target</td><td>Rmb288.00</td></tr><tr><td>Up/downside to price target (%)</td><td>(4)</td></tr><tr><td>Shr price, close (Jan 22, 2026)</td><td>Rmb301.47</td></tr><tr><td>52-Week Range</td><td>Rmb314.8",
+      "evidence_span": {
+        "start": 1160,
+        "end": 1480
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7999,
+        "calibrated": 0.7879,
+        "final": 0.7879
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_cfa7ef18",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEL",
+      "object": "observed_metric",
+      "value": "0",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "0-98.87</td></tr><tr><td>Sh out, dil, curr (mn)</td><td>667</td></tr><tr><td>Mkt cap, curr (mn)</td><td>Rmb201,221</td></tr><tr><td>Avg daily trading value (mn)</td><td>Rmb4,625</td></tr></table>",
+      "evidence_span": {
+        "start": 1480,
+        "end": 1676
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "0-98.87</td></tr><tr><td>Sh out, dil, curr (mn)</td><td>667</td></tr><tr><td>Mkt cap, curr (mn)</td><td>Rmb201,221</td></tr><tr><td>Avg daily trading value (mn)</td><td>Rmb4,625</td></tr></table>",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_598b3cf2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEL",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Fiscal Year Ending</td><td>12/24</td><td>12/25e</td><td>12/6e</td><td>12/27e</td></tr><tr><td>EPS (Rmb)**</td><td>1.66</td><td>2.65</td><td>6.69</td><td>8.69</td></tr><tr><td>EPS (Rmb)§</td><td>1.67</td><td>2.49</td><td>3.88</td><td>4.95</td></tr><tr><td>Revenue, net (Rmb mn)</td><td>7,356</td><td>10,211",
+      "evidence_span": {
+        "start": 1677,
+        "end": 1997
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_77162a45",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TEL",
+      "object": "valuation",
+      "value": "18,594",
+      "numeric_value": 18594.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</td><td>18,594</td><td>22,450</td></tr><tr><td>EBITDA (Rmb mn)</td><td>1,185</td><td>1,943</td><td>4,802</td><td>6,172</td></tr><tr><td>ModelWare net inc (Rmb mn)</td><td>1,103</td><td>1,761</td><td>4,459</td><td>5,788</td></tr><tr><td>P/E</td><td>64.5</td><td>80.9</td><td>45.1</td><td>34.7</td></tr><tr><td>P/BV</td><",
+      "evidence_span": {
+        "start": 1997,
+        "end": 2317
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_1fe94cb7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TEL",
+      "object": "valuation",
+      "value": "4.3",
+      "numeric_value": 4.3,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "td>4.3</td><td>7.8</td><td>9.1</td><td>7.6</td></tr><tr><td>ROE (%)</td><td>7.3</td><td>10.6</td><td>24.5</td><td>26.1</td></tr><tr><td>EV/EBITDA</td><td>50.0</td><td>66.7</td><td>38.8</td><td>29.6</td></tr><tr><td>Div yld (%)</td><td>0.3</td><td>0.4</td><td>0.7</td><td>0.9</td></tr></table>",
+      "evidence_span": {
+        "start": 2317,
+        "end": 2610
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_d9ff9d19",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Unless otherwise noted, all metrics are based on Morgan Stanley ModelWare framework.",
+      "evidence_span": {
+        "start": 2611,
+        "end": 2696
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "all",
+        "morgan stanley"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_028_108fac4c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "$\\star \\star =$  Based on consensus methodology",
+      "evidence_span": {
+        "start": 2697,
+        "end": 2745
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.1,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "$\\star \\star =$  Based on consensus methodology",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_cf7e3f04",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 2841,
+        "end": 3161
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_032_91962e53",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 3161,
+        "end": 3195
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "MORGAN STANLEY TAIWAN LIMITED+",
+      "evidence_span": {
+        "start": 916,
+        "end": 947
+      },
+      "section_path": "Related party transactions with CXMT:",
+      "section_heading": "Related party transactions with CXMT:",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "MORGAN STANLEY TAIWAN LIMITED+",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "$S =$  Consensus data is provided by Refinitiv Estimates",
+      "evidence_span": {
+        "start": 2745,
+        "end": 2802
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "$S =$  Consensus data is provided by Refinitiv Estimates",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "e = Morgan Stanley Research estimates",
+      "evidence_span": {
+        "start": 2802,
+        "end": 2840
+      },
+      "section_path": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_heading": "GigaDevice Semiconductor Beijing Inc (603986.SS, 603986 CG)",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 2,
+      "OBSERVED_METRIC_FACT": 6,
+      "EVIDENCE_ONLY_FACT": 9,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "VALUATION_FACT": 2
+    },
+    "avg_fact_confidence": 0.6569,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 11,
+    "low_confidence_count": 9,
+    "observation_count": 3,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 9,
+    "fact_candidate_count": 299,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 3,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "EARNINGS_EXPECTATION": 4,
+      "AI_ROI": 4
+    },
+    "section_index_count": 15,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 34,
+      "pattern_counts": {
+        "analyst_identity": 16,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 8,
+        "email": 8,
+        "phone": 8,
+        "disclaimer": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "GigaDevice Semiconductor Beijing Inc | Asia Pacific",
+    "subtitle": "Expanding Margin in 1H26",
+    "source": "MS",
+    "source_full_name": "Morgan Stanley",
+    "publish_date_iso": "2026-01-22T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1769040000,
+    "analyst_names": [
+      "Seoul Branch"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

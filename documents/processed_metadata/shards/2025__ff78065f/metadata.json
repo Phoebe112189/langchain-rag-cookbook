@@ -1,0 +1,1641 @@
+{
+  "status": "ok",
+  "doc_id": "ed18fbec3366",
+  "doc_id_v2": "35956cec433e56a980a8",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "ed18fbec3366f674bbda04b931a07a2e66c21ee2f46a89da5cc6f37368796316",
+  "source_path_canonical": "documents/研报/ah股/华虹:2025 年第四季度业绩符合预期;扩张期内利用率有所下滑/华虹:2025 年第四季度业绩符合预期;扩张期内利用率有所下滑.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/华虹：2025 年第四季度业绩符合预期；扩张期内利用率有所下滑",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/华虹：2025 年第四季度业绩符合预期；扩张期内利用率有所下滑/华虹：2025 年第四季度业绩符合预期；扩张期内利用率有所下滑.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/华虹：2025 年第四季度业绩符合预期；扩张期内利用率有所下滑/华虹：2025 年第四季度业绩符合预期；扩张期内利用率有所下滑+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/华虹：2025 年第四季度业绩符合预期；扩张期内利用率有所下滑/华虹：2025 年第四季度业绩符合预期；扩张期内利用率有所下滑+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/华虹：2025 年第四季度业绩符合预期；扩张期内利用率有所下滑/48bea1b6-a5bf-4061-9ce6-88d2a268b7bb_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Hua Hong Semiconductor Ltd | Asia Pacific",
+  "subtitle": "4Q25 in line; UTR dips amid expansion",
+  "analyst_names": [
+    "Seoul Branch"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "Feb 12, 2026",
+  "publish_date_iso": "2026-02-12T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1770854400,
+  "ingest_time": 1776854861,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 118,
+      "image": 2,
+      "table": 5,
+      "header": 26,
+      "list": 2,
+      "page_number": 7,
+      "footer": 4
+    },
+    "table_count": 5,
+    "image_count": 2,
+    "text_count": 118,
+    "list_count": 2
+  },
+  "tickers": [
+    "EQR",
+    "MS",
+    "TEL"
+  ],
+  "primary_ticker": "TEL",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_fa04a342",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "UTR dips amid expansion",
+      "evidence_span": {
+        "start": 60,
+        "end": 85
+      },
+      "section_path": "4Q25 in line; UTR dips amid expansion",
+      "section_heading": "4Q25 in line; UTR dips amid expansion",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_005_cb2c573b",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Impact to our thesis",
+      "evidence_span": {
+        "start": 121,
+        "end": 142
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_006_43e2f61d",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": null,
+      "object": "comparative",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as comparative statement due to explicit comparison markers.",
+      "evidence_text": "Financial results versus consensus",
+      "evidence_span": {
+        "start": 152,
+        "end": 187
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.1,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Financial results versus consensus",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5617,
+        "calibrated": 0.5592,
+        "final": 0.5592
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_397c9c6a",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Modest revision lower",
+      "evidence_span": {
+        "start": 270,
+        "end": 292
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_009_3975819b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEL",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Direction of next 12-month consensus EPS",
+      "evidence_span": {
+        "start": 293,
+        "end": 334
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0833,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Direction of next 12-month consensus EPS",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_c686247f",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "TEL",
+      "object": "guidance",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "4Q25 revenue in line: Revenue reached US\\(660mn (+4% QoQ / +22% YoY), with GM at 13%, matching guidance and MSe. Overall utilization (UTR) was 104% (down 5.7ppts QoQ), reflecting the Fab 9A capacity ramp.",
+      "evidence_span": {
+        "start": 336,
+        "end": 541
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.0667,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "MSe. Overall utilization (UTR) was 104% (down 5.7ppts QoQ), reflecting the Fab 9A capacity ramp.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8719,
+        "calibrated": 0.857,
+        "final": 0.857
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_e4e71c08",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "TEL",
+      "object": "guidance",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "1Q26 revenue growth slowdown, but GM remains in healthy recovery: Hua Hong guided 1Q26 revenue of US $650-660mn (flat to -1.5% QoQ), slightly below MSe, which we attribute to seasonal headwinds and UTR dilution from new capacity ramp. GM guidance of 13-15% signals a healthy recovery trend.$ 2026",
+      "evidence_span": {
+        "start": 542,
+        "end": 839
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "GM remains in healthy recovery: Hua Hong guided 1Q26 revenue of US $650-660mn (flat to -1.5% QoQ), slightly below MSe, which we attribute to seasonal headwinds",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8561,
+        "calibrated": 0.8418,
+        "final": 0.8418
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_79790dd6",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TEL",
+      "object": "pe",
+      "value": "9B",
+      "numeric_value": 9.0,
+      "unit": "B",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Fab 9B expansion on schedule: Management expects tool move-in for Fab 9B in 4Q26, with production ramp-up by year end 2026 or early 2027. The remaining US $1.2-1.3bn capex for Fab 9 will be spread across 2026 and 2027.",
+      "evidence_span": {
+        "start": 840,
+        "end": 1059
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.117,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Fab 9B expansion on schedule: Management expects tool move-in for Fab 9B in 4Q26, with production ramp-up by year end 2026 or early 2027. The remaining US $1.2-1.3bn capex for Fab 9 will be spread acr",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_a9bf1e17",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TEL",
+      "object": "pe",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "HLMC Fab 5 acquisition: This strategic move adds 40kwpm of 12-inch capacity (4.0/SSnm nodes), leveraging Hua Hong's specialized technology platforms to further scale its leadership.",
+      "evidence_span": {
+        "start": 1060,
+        "end": 1242
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "HLMC Fab 5 acquisition: This strategic move adds 40kwpm of 12-inch capacity (4.0/SSnm nodes), leveraging Hua Hong's specialized technology platforms to further scale its leadership.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_e088303c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 1276,
+        "end": 1305
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_016_edad5c18",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Daisy Dai, CFA",
+      "evidence_span": {
+        "start": 1306,
+        "end": 1321
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Daisy Dai, CFA",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3475,
+        "calibrated": 0.3536,
+        "final": 0.3536
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_9cb2b930",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Greater China Technology Semiconductors | China",
+      "evidence_span": {
+        "start": 1372,
+        "end": 1420
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_a675fd30",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "valuation",
+      "value": "$60.00",
+      "numeric_value": 60.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Stock Rating</td><td>Underweight</td></tr><tr><td>Industry View</td><td>Attractive</td></tr><tr><td>Price target</td><td>HK$60.00</td></tr><tr><td>Up/downside to price target (%)</td><td>(40)</td></tr><tr><td>Shr price, close (Feb 12, 2026)</td><td>HK$99.55</td></tr><tr><td>52-Week Range</td><td>HK$124.0",
+      "evidence_span": {
+        "start": 1421,
+        "end": 1741
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_9a25d690",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEL",
+      "object": "observed_metric",
+      "value": "0",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "0-24.75</td></tr><tr><td>Sh out, dil, curr (mn)</td><td>1,718</td></tr><tr><td>Mkt cap, curr (mn)</td><td>US$21,890</td></tr><tr><td>EV, curr (mn)</td><td>US$22,288</td></tr><tr><td>Avg daily trading value (mn)</td><td>HK$2,416</td></tr></table>",
+      "evidence_span": {
+        "start": 1741,
+        "end": 1987
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "0-24.75</td></tr><tr><td>Sh out, dil, curr (mn)</td><td>1,718</td></tr><tr><td>Mkt cap, curr (mn)</td><td>US$21,890</td></tr><tr><td>EV, curr (mn)</td><td>US$22,288</td></tr><tr><td>Avg daily trading ",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_5b961de1",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEL",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Fiscal Year Ending</td><td>12/24</td><td>12/25e</td><td>12/26e</td><td>12/27e</td></tr><tr><td>EPS (US$)**</td><td>0.03</td><td>0.05</td><td>0.22</td><td>0.26</td></tr><tr><td>Prior EPS (US$)**</td><td>-</td><td>-</td><td>-</td><td>shu</td></tr><tr><td>EPS (US$)§</td><td>0.06</td><td>0.04</td><td>0.12</t",
+      "evidence_span": {
+        "start": 1988,
+        "end": 2308
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_19c07f3a",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TEL",
+      "object": "valuation",
+      "value": "0.17",
+      "numeric_value": 0.17,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>0.17</td></tr><tr><td>Revenue, net (US$ mn)</td><td>2,004</td><td>2,396</td><td>3,138</td><td>3,517</td></tr><tr><td>EBITDA (US$ mn)</td><td>439</td><td>661</td><td>985</td><td>1,132</td></tr><tr><td>ModelWare net inc (US$ mn)</td><td>58</td><td>86</td><td>375</td><td>447</td></tr><tr><td>P/E</td><td>82.6</td><td",
+      "evidence_span": {
+        "start": 2308,
+        "end": 2628
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_c958702a",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TEL",
+      "object": "valuation",
+      "value": "190.8",
+      "numeric_value": 190.8,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ">190.8</td><td>58.6</td><td>49.2</td></tr><tr><td>BV</td><td>0.8</td><td>2.6</td><td>3.3</td><td>3.1</td></tr><tr><td>RNOA (%)</td><td>(1.9)</td><td>(0.1)</td><td>3.5</td><td>3.7</td></tr><tr><td>ROE (%)</td><td>0.9</td><td>1.4</td><td>5.9</td><td>6.7</td></tr><tr><td>EV/EBITDA</td><td>11.8</td><td>27.7</td><td>26.1</t",
+      "evidence_span": {
+        "start": 2628,
+        "end": 2948
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_53aebef0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEL",
+      "object": "observed_metric",
+      "value": "23.7",
+      "numeric_value": 23.7,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>23.7</td></tr><tr><td>Div yld (%)</td><td>1.5</td><td>0.1</td><td>0.1</td><td>0.4</td></tr><tr><td>FCF yld ratio (%)*</td><td>(22.4)</td><td>(8.6)</td><td>(9.2)</td><td>(4.4)</td></tr><tr><td>Leverage (EOP) (%)</td><td>(36.2)</td><td>(13.2)</td><td>18.0</td><td>32.2</td></tr></table>",
+      "evidence_span": {
+        "start": 2948,
+        "end": 3239
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_d9ff9d19",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Unless otherwise noted, all metrics are based on Morgan Stanley ModelWare framework.",
+      "evidence_span": {
+        "start": 3240,
+        "end": 3325
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "all",
+        "morgan stanley"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_027_8a86eb3d",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "\\*\\* = Based on consensus methodology",
+      "evidence_span": {
+        "start": 3381,
+        "end": 3419
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-12T00:00:00+00:00",
+        "observation_time": 1770854400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.1111,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "\\*\\* = Based on consensus methodology",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/2ca5d90f4183c34b407c09ab9b2b9839d1a6c0b00b1c5070e2ca011035fe750a.jpg)",
+      "evidence_span": {
+        "start": 189,
+        "end": 269
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "MORGAN STANLEY TAIWAN LIMITED+",
+      "evidence_span": {
+        "start": 1243,
+        "end": 1274
+      },
+      "section_path": "Reaction to earnings",
+      "section_heading": "Reaction to earnings",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "MORGAN STANLEY TAIWAN LIMITED+",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "$S =$ Consensus data is provided by Refinitiv Estimates",
+      "evidence_span": {
+        "start": 3325,
+        "end": 3381
+      },
+      "section_path": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_heading": "Hua Hong Semiconductor Ltd (1347.HK, 1347 HK)",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "$S =$ Consensus data is provided by Refinitiv Estimates",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 8,
+      "COMPARATIVE_FACT": 1,
+      "OBSERVED_METRIC_FACT": 4,
+      "FORECAST_FACT": 2,
+      "VALUATION_FACT": 5
+    },
+    "avg_fact_confidence": 0.6582,
+    "high_confidence_count": 1,
+    "medium_confidence_count": 10,
+    "low_confidence_count": 9,
+    "observation_count": 3,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 8,
+    "fact_candidate_count": 338,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 2,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "EARNINGS_EXPECTATION": 4,
+      "AI_ROI": 4,
+      "CAPACITY_BOTTLENECK": 1,
+      "CAPEX_ALLOCATION": 1,
+      "NODE_TRANSITION": 1
+    },
+    "section_index_count": 9,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 16,
+      "pattern_counts": {
+        "analyst_identity": 8,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3,
+        "phone": 3,
+        "disclaimer": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Hua Hong Semiconductor Ltd | Asia Pacific",
+    "subtitle": "4Q25 in line; UTR dips amid expansion",
+    "source": "MS",
+    "source_full_name": "Morgan Stanley",
+    "publish_date_iso": "2026-02-12T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1770854400,
+    "analyst_names": [
+      "Seoul Branch"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

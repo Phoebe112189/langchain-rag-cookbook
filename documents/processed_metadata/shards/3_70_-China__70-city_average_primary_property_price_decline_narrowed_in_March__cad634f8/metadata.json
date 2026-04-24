@@ -1,0 +1,1409 @@
+{
+  "status": "ok",
+  "doc_id": "fb852027d6e1",
+  "doc_id_v2": "60517e26a72fe58341cd",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "fb852027d6e1b50b66a023747a934e52826aabe8859b30db07af56b60f0bbdc0",
+  "source_path_canonical": "documents/研报/ah股/中国:3 月 70 城新建商品住宅价格平均跌幅收窄-china_ 70-city average primary property price decline narrowed in march/中国:3 月 70 城新建商品住宅价格平均跌幅收窄-china_ 70-city average primary property price decline narrowed in march.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国：3 月 70 城新建商品住宅价格平均跌幅收窄-China_ 70-city average primary property price decline narrowed in March",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国：3 月 70 城新建商品住宅价格平均跌幅收窄-China_ 70-city average primary property price decline narrowed in March/中国：3 月 70 城新建商品住宅价格平均跌幅收窄-China_ 70-city average primary property price decline narrowed in March.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国：3 月 70 城新建商品住宅价格平均跌幅收窄-China_ 70-city average primary property price decline narrowed in March/中国：3 月 70 城新建商品住宅价格平均跌幅收窄-China_ 70-city average primary property price decline narrowed in March+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国：3 月 70 城新建商品住宅价格平均跌幅收窄-China_ 70-city average primary property price decline narrowed in March/中国：3 月 70 城新建商品住宅价格平均跌幅收窄-China_ 70-city average primary property price decline narrowed in March+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China: 70-city average primary property price decline narrowed in March",
+  "subtitle": "Bottom line:",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "16 April 2026",
+  "publish_date_iso": "2026-04-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1776297600,
+  "ingest_time": 1776855925,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 6,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 70,
+      "list": 3,
+      "header": 19,
+      "page_footnote": 2,
+      "footer": 6,
+      "image": 3,
+      "page_number": 5
+    },
+    "table_count": 0,
+    "image_count": 3,
+    "text_count": 70,
+    "list_count": 3
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "cost",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_1be17e46",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "70",
+      "numeric_value": 70.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The National Bureau of Statistics' 70-city house price data suggest the weighted average property price in the primary market fell by $4.1\\%$ mom annualized in March after seasonal adjustments, less than the $4.3\\%$ decline in February. Home prices in Tier-1 cities increased sequentially, led by Shenzhen, while prices",
+      "evidence_span": {
+        "start": 91,
+        "end": 411
+      },
+      "section_path": "Bottom line:",
+      "section_heading": "Bottom line:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_4586784d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "-2",
+      "numeric_value": -2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "in Tier-2 and Tier-3 cities continued to fall. We emphasize the 70-city data are for primary market transactions (new home sales) only;",
+      "evidence_span": {
+        "start": 411,
+        "end": 546
+      },
+      "section_path": "Bottom line:",
+      "section_heading": "Bottom line:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_c282fab2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "secondary market data by NBS and some third-party platforms suggest price declines of $5 - 15\\%$ over the past year.",
+      "evidence_span": {
+        "start": 546,
+        "end": 664
+      },
+      "section_path": "Bottom line:",
+      "section_heading": "Bottom line:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_b743dcd2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "70",
+      "numeric_value": 70.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "NBS’ 70-city primary-market weighted average property price change in March :",
+      "evidence_span": {
+        "start": 682,
+        "end": 760
+      },
+      "section_path": "Key numbers:1",
+      "section_heading": "Key numbers:1",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_97719480",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "-4.1%",
+      "numeric_value": -4.1,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "-4.1% mom annualized (seasonally adjusted by GS), -3.5% yoy. February: -4.3% mom annualized, -3.3% yoy.",
+      "evidence_span": {
+        "start": 761,
+        "end": 865
+      },
+      "section_path": "Key numbers:1",
+      "section_heading": "Key numbers:1",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_4b540f4b",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": null,
+      "object": "comparative",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "1. After seasonal adjustments, weighted average house prices in the primary market fell by $4.1\\%$ mom annualized in March (vs. $-4.3\\%$ in February;",
+      "evidence_span": {
+        "start": 882,
+        "end": 1031
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5245,
+        "calibrated": 0.5235,
+        "final": 0.5235
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_a6cb9be4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1). The number of cities that experienced sequentially higher property prices increased in both primary and secondary markets in March (Exhibit 2). While year-over-year changes in the national weighted-average new home prices fell further by $3.5\\%$ in March (vs. $-3.3\\%$ in February), select cities—led by Sha",
+      "evidence_span": {
+        "start": 1031,
+        "end": 1351
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_02cdfcc0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "3.7",
+      "numeric_value": 3.7,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "nghai $(+3.7\\%)$ and Hangzhou $(+2.4)$ —continued to record year-over-year price gains. We emphasize the 70-city data are for primary market transactions (new home sales) only;",
+      "evidence_span": {
+        "start": 1351,
+        "end": 1527
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_100743bb",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "secondary market data by NBS and some third-party platforms suggest price declines of $5 - 15\\%$ over the past year (Exhibit 3).",
+      "evidence_span": {
+        "start": 1527,
+        "end": 1657
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_654ee4d4",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": null,
+      "object": "comparative",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2. By city tiers $^2$ , Tier-1 city house prices increased sequentially by $0.4\\%$ mom annualized in March (vs. $-0.8\\%$ in February), marking the first increase since April 2025. Shenzhen posted the strongest sequential increase among tier-1 cities, with prices up $5.3\\%$ mom annualized in March (vs. $-0.7\\%$ in Febru",
+      "evidence_span": {
+        "start": 1657,
+        "end": 1977
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5691,
+        "calibrated": 0.5663,
+        "final": 0.5663
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_9077b0ab",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": null,
+      "object": "comparative",
+      "value": "-3",
+      "numeric_value": -3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ary). The sequential decline in home prices in Tier-3 cities also narrowed slightly to $-5.2\\%$ mom annualized in March (vs. $-5.4\\%$ in February). For Tier-2 cities, house prices declined sequentially by $4.7\\%$ mom annualized (vs. $-4.5\\%$ in February).",
+      "evidence_span": {
+        "start": 1977,
+        "end": 2233
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5691,
+        "calibrated": 0.5663,
+        "final": 0.5663
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_6bd704d3",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: In the primary market, the sequential decline in 70-city weighted average property price eased to $4.1\\%$ mom annualized in March",
+      "evidence_span": {
+        "start": 2251,
+        "end": 2392
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_05dd8a41",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 2: The share of cities that experienced sequentially higher property prices increased in both primary and secondary markets in March",
+      "evidence_span": {
+        "start": 2393,
+        "end": 2534
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_2d00c73a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 3: NBS 70-city secondary home prices continued to decline in March",
+      "evidence_span": {
+        "start": 2616,
+        "end": 2691
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_e53c1eea",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2023",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Beike suspended the release of secondary home price data in October 2023, Guoxinda suspended its price series in December 2023, and Zhuge suspended its 100-city property price series in December 2025. Latest data for Centaline 6-city property prices are as of February 2026.",
+      "evidence_span": {
+        "start": 2691,
+        "end": 2966
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_eb004dd8",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "70",
+      "numeric_value": 70.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China: 70-city average primary property price decline narrowed in March",
+      "evidence_span": {
+        "start": 3093,
+        "end": 3165
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_1be17e46",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "70",
+      "numeric_value": 70.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The National Bureau of Statistics' 70-city house price data suggest the weighted average property price in the primary market fell by $4.1\\%$ mom annualized in March after seasonal adjustments, less than the $4.3\\%$ decline in February. Home prices in Tier-1 cities increased sequentially, led by Shenzhen, while prices",
+      "evidence_span": {
+        "start": 3178,
+        "end": 3498
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_4586784d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "-2",
+      "numeric_value": -2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "in Tier-2 and Tier-3 cities continued to fall. We emphasize the 70-city data are for primary market transactions (new home sales) only;",
+      "evidence_span": {
+        "start": 3498,
+        "end": 3633
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_c282fab2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "secondary market data by NBS and some third-party platforms suggest price declines of $5 - 15\\%$ over the past year.",
+      "evidence_span": {
+        "start": 3633,
+        "end": 3751
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_ae8fcfd4",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "KEY",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Key numbers:1",
+      "evidence_span": {
+        "start": 3751,
+        "end": 3765
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5999,
+        "calibrated": 0.5959,
+        "final": 0.5959
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/4889d1a700195c80ab593661aaa9ca22f419856b0410fc9f637cc5252f311725.jpg)",
+      "evidence_span": {
+        "start": 2535,
+        "end": 2615
+      },
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Bottom line:",
+      "evidence_span": {
+        "start": 3165,
+        "end": 3178
+      },
+      "reflow_candidate": true,
+      "subject_hint": null,
+      "section_path": "Chelsea Song",
+      "section_heading": "Chelsea Song",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 8,
+      "OBSERVED_METRIC_FACT": 8,
+      "FORECAST_FACT": 1,
+      "COMPARATIVE_FACT": 3
+    },
+    "avg_fact_confidence": 0.6246,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 4,
+    "low_confidence_count": 16,
+    "observation_count": 2,
+    "sentinel_block_count": 1,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 156,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 12,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 35,
+      "pattern_counts": {
+        "phone": 13,
+        "analyst_identity": 15,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 5,
+        "email": 5,
+        "disclaimer": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China: 70-city average primary property price decline narrowed in March",
+    "subtitle": "Bottom line:",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-16T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1776297600,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source",
+    "missing_tickers"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block"
+}

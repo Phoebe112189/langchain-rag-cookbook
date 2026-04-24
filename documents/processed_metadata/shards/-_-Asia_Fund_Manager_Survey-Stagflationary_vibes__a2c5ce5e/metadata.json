@@ -1,0 +1,1740 @@
+{
+  "status": "ok",
+  "doc_id": "75852919d40b",
+  "doc_id_v2": "0609f69b1010c4ae4875",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "75852919d40b8e41eafdb53b2309fb4756fb9d46c22e0b4c572725e2b65d0cf7",
+  "source_path_canonical": "documents/研报/ah股/亚洲基金经理调查-滞胀氛围显现-asia fund manager survey-stagflationary vibes/亚洲基金经理调查-滞胀氛围显现-asia fund manager survey-stagflationary vibes.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/亚洲基金经理调查-滞胀氛围显现-Asia Fund Manager Survey-Stagflationary vibes",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/亚洲基金经理调查-滞胀氛围显现-Asia Fund Manager Survey-Stagflationary vibes/亚洲基金经理调查-滞胀氛围显现-Asia Fund Manager Survey-Stagflationary vibes.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/亚洲基金经理调查-滞胀氛围显现-Asia Fund Manager Survey-Stagflationary vibes/亚洲基金经理调查-滞胀氛围显现-Asia Fund Manager Survey-Stagflationary vibes+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/亚洲基金经理调查-滞胀氛围显现-Asia Fund Manager Survey-Stagflationary vibes/亚洲基金经理调查-滞胀氛围显现-Asia Fund Manager Survey-Stagflationary vibes+布局.json",
+    "model": ""
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "Asia Fund Manager Survey: Stagflationary vibes",
+  "subtitle": "17 March 2026",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "16 Mar 2026",
+  "publish_date_iso": "2026-03-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1773619200,
+  "ingest_time": 1776855931,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 117,
+      "image": 22,
+      "header": 27,
+      "footer": 25,
+      "page_number": 12,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 22,
+    "text_count": 117,
+    "list_count": 0
+  },
+  "tickers": [
+    "MAR"
+  ],
+  "primary_ticker": "MAR",
+  "causal_signals": [
+    "performance",
+    "better",
+    "worse"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_85995363",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "$66",
+      "numeric_value": 66.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "ion forecasts have jumped to the $66^{\\text{th}}$ percentile of historical levels, up from the $31^{\\text{st}}$ percentile last month.",
+      "evidence_span": {
+        "start": 372,
+        "end": 507
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_0638d48b",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "valuation",
+      "value": "$51",
+      "numeric_value": 51.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Return expectations reset. Return expectations for Asia ex-Japan equities plunged to the $51^{\\text{st}}$ percentile (from $90^{\\text{th}}$ last month), as profits are expected to weaken amid the conflict and valuations are viewed as merely fair despite recent price declines.",
+      "evidence_span": {
+        "start": 508,
+        "end": 785
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "valuations are viewed as merely fair despite recent price declines.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8406,
+        "calibrated": 0.827,
+        "final": 0.827
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_4bea92b4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "valuation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2023",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Remain preferred. Despite ongoing conflict-related turbulence, Japan continues to dominate investor preferences, remaining the region's top pick since its October 2023 inclusion. Growth outlook has softened, but market return expectations are unchanged as valuation views improved after the correction. Monetary policy n",
+      "evidence_span": {
+        "start": 786,
+        "end": 1106
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Remain preferred. Despite ongoing conflict-related turbulence, Japan continues to dominate investor preferences, remaining the region's top pick since its October 2023 inclusion. Growth outlook has so",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8561,
+        "calibrated": 0.8418,
+        "final": 0.8418
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_7a060e61",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "tors remain the dominant themes in China.",
+      "evidence_span": {
+        "start": 1576,
+        "end": 1618
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "tors remain the dominant themes in China.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_010_835792f2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "valuation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "Prefer north and hard assets. Alongside Japan, investors remain constructive on Taiwan and Korea, despite softer expectations for an AI upcycle. Australia and ASEAN (ex-Malaysia) sit at the bottom of the ranking. Sentiment toward India stays weak though allocations remain neutral, supported by better valuations. Sector",
+      "evidence_span": {
+        "start": 1619,
+        "end": 1939
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "Korea, despite softer expectations for an AI upcycle. Australia",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7292,
+        "calibrated": 0.72,
+        "final": 0.72
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_4b44a146",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "16 M",
+      "numeric_value": 16.0,
+      "unit": "M",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "-wise, tech hardware, semiconductors, industrials, and materials lead, while real estate, consumer discretionary, and software lag. See report: R.E.A.L. moats amid AI shockwaves 16 Mar 2026.",
+      "evidence_span": {
+        "start": 1939,
+        "end": 2130
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech",
+        "mar"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1467,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "software lag. See report: R.E.A.L. moats amid AI shockwaves 16 Mar 2026.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_76238b96",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: FMS now sees inflation pressure (66th percentile)",
+      "evidence_span": {
+        "start": 2131,
+        "end": 2192
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Exhibit 1: FMS now sees inflation pressure (66th percentile)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_fbf91770",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "12 m",
+      "numeric_value": 12.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Net % FMS investors expecting higher inflation in Asia Pacific ex-Japan in the next 12 months",
+      "evidence_span": {
+        "start": 2192,
+        "end": 2286
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Net % FMS investors expecting higher inflation in Asia Pacific ex-Japan in the next 12 months",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_37753058",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA GLOBAL RESEARCH",
+      "evidence_span": {
+        "start": 2286,
+        "end": 2307
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_016_4221d38e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": ">> Employed by a non-US affiliate of BofAS and is not registered/qualified as a research analyst under the FINRA rules.",
+      "evidence_span": {
+        "start": 2591,
+        "end": 2711
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_017_ce800d83",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Refer to \"Other Important Disclosures\" for information on certain BofA Securities entities that take responsibility for the information herein in particular jurisdictions.",
+      "evidence_span": {
+        "start": 2712,
+        "end": 2884
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Refer to \"Other Important Disclosures\" for information on certain BofA Securities entities that take responsibility for the information herein in particular jurisdictions.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_e5a411c8",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA Securities does and seeks to do business with issuers covered in its research reports. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider this report as only a single factor in making their investment deci",
+      "evidence_span": {
+        "start": 2885,
+        "end": 3205
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_ed14cefd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "11",
+      "numeric_value": 11.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Refer to important disclosures on page 11 to 13.",
+      "evidence_span": {
+        "start": 3212,
+        "end": 3261
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_8dedd375",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Ritesh Samadihiya, CFA >>",
+      "evidence_span": {
+        "start": 3312,
+        "end": 3338
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_cc3a2b2c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Merrill Lynch (Hong Kong)",
+      "evidence_span": {
+        "start": 3340,
+        "end": 3366
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_cc3a2b2c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Merrill Lynch (Hong Kong)",
+      "evidence_span": {
+        "start": 3383,
+        "end": 3409
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_029_cc3a2b2c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Merrill Lynch (Hong Kong)",
+      "evidence_span": {
+        "start": 3456,
+        "end": 3482
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_030_81cf68bf",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "FMS: Fund Manager Survey",
+      "evidence_span": {
+        "start": 3484,
+        "end": 3509
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_8a32caf4",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "APAC: Asia Pacific",
+      "evidence_span": {
+        "start": 3510,
+        "end": 3529
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_032_60cf9018",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "MAR",
+      "object": "positioning_flow",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "AA: Asset Allocation",
+      "evidence_span": {
+        "start": 3530,
+        "end": 3551
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-03-16T00:00:00+00:00",
+        "observation_time": 1773619200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.1429,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "AA: Asset Allocation",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5836,
+        "calibrated": 0.5802,
+        "final": 0.5802
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "From goldilocks to stagflation. Global growth expectations weakened sharply in March following the outbreak of the Iran conflict. Similarly, the APAC ex-Japan outlook ticked down after reaching a two-year high in January, as respondents lowered growth expectations for the region's oil-import-dependent economies. Inflat",
+      "evidence_span": {
+        "start": 52,
+        "end": 372
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "ormalization has emerged as a key theme, with inflation expectations rising on higher oil prices. Semiconductors and banks remain preferred sectors.",
+      "evidence_span": {
+        "start": 1106,
+        "end": 1255
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1467,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "ormalization has emerged as a key theme, with inflation expectations rising on higher oil prices. Semiconductors",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Losing momentum. China's growth trajectory continues to lose momentum, with expectations declining further in March. The long-term structural narrative has resurfaced as well. Investors have reduced allocations as they wait for more credible signs of policy easing and look for opportunities elsewhere. Al and semiconduc",
+      "evidence_span": {
+        "start": 1256,
+        "end": 1576
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Losing momentum. China's growth trajectory continues to lose momentum, with expectations declining further in March. The long-term structural narrative has resurfaced as well. Investors have reduced a",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Trading ideas and investment strategies discussed herein may give rise to significant risk and are not suitable for all investors. Investors should have experience in relevant markets and the financial resources to absorb any losses arising from applying these ideas or strategies.",
+      "evidence_span": {
+        "start": 2308,
+        "end": 2590
+      },
+      "section_path": "Stagflationary vibes",
+      "section_heading": "Stagflationary vibes",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "investment strategies discussed herein may give rise to significant risk",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Winnie Wu >>",
+      "evidence_span": {
+        "start": 3368,
+        "end": 3381
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Masashi Akutsu >>",
+      "evidence_span": {
+        "start": 3411,
+        "end": 3429
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 3430,
+        "end": 3441
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 3444,
+        "end": 3455
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 6,
+      "EVIDENCE_ONLY_FACT": 11,
+      "OBSERVED_METRIC_FACT": 2,
+      "POSITIONING_FLOW_FACT": 1
+    },
+    "avg_fact_confidence": 0.6177,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 8,
+    "low_confidence_count": 12,
+    "observation_count": 8,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 11,
+    "fact_candidate_count": 303,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 5,
+    "shadow_scored_observation_count": 5,
+    "shadow_high_alignment_observation_count": 1,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 7,
+      "INFLATION_EXPECTATION": 3,
+      "CAPEX_ALLOCATION": 1,
+      "RATE_PATH": 1
+    },
+    "section_index_count": 12,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 29,
+      "pattern_counts": {
+        "phone": 13,
+        "analyst_identity": 9,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "disclaimer": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Asia Fund Manager Survey: Stagflationary vibes",
+    "subtitle": "17 March 2026",
+    "source": "BOFA",
+    "source_full_name": "BofA Securities",
+    "publish_date_iso": "2026-03-16T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1773619200,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

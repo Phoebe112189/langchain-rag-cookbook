@@ -6,11 +6,9 @@ The Taste of Growth: Initiated coverage of seven leading players; top picks Luck
 
 # China Consumer
 
-Jessie Xu AC
 
 Phone: +852 2800-8590
 
-E-mail: jessie.j.xu@jpmorgan.com
 
 J.P. Morgan Securities (Asia Pacific) Limited
 
@@ -18,12 +16,11 @@ See the end pages of this presentation for analyst certification and important d
 
 J.P. Morgan does and seeks to do business with companies covered in its research reports. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider this report as only a single factor in making their investment decision.
 
-Valuation comps table   
+Valuation comps table
 
 <table><tr><td rowspan="2">Company</td><td rowspan="2">BBG ticker</td><td rowspan="2">Rating</td><td rowspan="2">MCap USDmn</td><td rowspan="2">Avg TO USDmn</td><td rowspan="2">Price (LC)</td><td rowspan="2">TP (LC)</td><td rowspan="2">Up/(dn) side</td><td rowspan="2">Rev cagr 25e-27e</td><td rowspan="2">EPS cagr 25e-27e</td><td rowspan="2">P/E (x) 2026E</td><td rowspan="2">PEG(x) 2027E</td><td rowspan="2">P/B (x) 2026E</td><td rowspan="2">ROE (%) 2027E</td><td>Div yield (%) 2026E</td><td colspan="4">Share performance</td><td>JPM analyst</td><td></td><td></td><td></td><td></td></tr><tr><td>5D</td><td>1M</td><td>3M</td><td>YTD</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan="19">CHINA FMD</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Mixue</td><td>2097 HK</td><td>OW</td><td>19,443</td><td>245</td><td>399.80</td><td>521.00</td><td>30%</td><td>14%</td><td>14%</td><td>20.2</td><td>17.7</td><td>1.3</td><td>4.8</td><td>3.9</td><td>25.3</td><td>23.3</td><td>1.4</td><td>1.5</td><td>-7%</td><td>-9%</td><td>2%</td><td>-2%</td><td>Jessie Xu</td></tr><tr><td>Luckin</td><td>LKNCY US</td><td>OW</td><td>9,135</td><td>72</td><td>32.25</td><td>55.00</td><td>71%</td><td>17%</td><td>25%</td><td>14.2</td><td>11.2</td><td>0.4</td><td>3.4</td><td>2.7</td><td>25.6</td><td>25.2</td><td>0.0</td><td>0.0</td><td>-3%</td><td>-4%</td><td>-21%</td><td>-4%</td><td>Jessie Xu</td></tr><tr><td>Guming</td><td>1364 HK</td><td>OW</td><td>8,628</td><td>154</td><td>28.32</td><td>36.00</td><td>27%</td><td>20%</td><td>14%</td><td>21.7</td><td>17.9</td><td>0.8</td><td>9.3</td><td>6.9</td><td>51.2</td><td>47.0</td><td>2.1</td><td>2.6</td><td>-3%</td><td>10%</td><td>32%</td><td>14%</td><td>Jessie Xu</td></tr><tr><td>Chagee</td><td>CHA US</td><td>UW</td><td>2,199</td><td>22</td><td>11.98</td><td>12.40</td><td>4%</td><td>16%</td><td>8%</td><td>7.4</td><td>6.4</td><td>0.4</td><td>1.6</td><td>1.4</td><td>23.1</td><td>22.9</td><td>1.0</td><td>2.0</td><td>1%</td><td>1%</td><td>-20%</td><td>3%</td><td>Jessie Xu</td></tr><tr><td>Baicha Baidao</td><td>2555 HK</td><td>NC</td><td>1,227</td><td>39</td><td>6.48</td><td>n.a.</td><td>n.a.</td><td>8%</td><td>10%</td><td>9.3</td><td>8.4</td><td>0.9</td><td>1.8</td><td>1.7</td><td>20.8</td><td>21.7</td><td>8.8</td><td>10.4</td><td>-5%</td><td>-4%</td><td>-14%</td><td>-2%</td><td></td></tr><tr><td>Auntea Jenny</td><td>2589 HK</td><td>NC</td><td>1,203</td><td>28</td><td>89.25</td><td>n.a.</td><td>n.a.</td><td>15%</td><td>18%</td><td>14.8</td><td>12.8</td><td>0.8</td><td>3.9</td><td>3.1</td><td>26.3</td><td>23.3</td><td>1.2</td><td>1.4</td><td>-3%</td><td>1%</td><td>-6%</td><td>4%</td><td></td></tr><tr><td colspan="10">Simple average</td><td>14.6</td><td>12.4</td><td>0.8</td><td>4.1</td><td>3.3</td><td>28.7</td><td>27.2</td><td>2.4</td><td>3.0</td><td colspan="5"></td></tr><tr><td colspan="10">Market cap weighted average</td><td>18.0</td><td>15.3</td><td>0.9</td><td>5.2</td><td>4.0</td><td>30.5</td><td>28.5</td><td>1.4</td><td>1.7</td><td colspan="5"></td></tr><tr><td colspan="23">CHINA Beverage</td><td></td></tr><tr><td>Nongfu Spring</td><td>9633 HK</td><td>OW</td><td>71,720</td><td>306</td><td>49.78</td><td>55.00</td><td>10%</td><td>13%</td><td>14%</td><td>29.0</td><td>25.7</td><td>2.0</td><td>10.6</td><td>8.9</td><td>39.9</td><td>40.5</td><td>2.5</td><td>2.8</td><td>-1%</td><td>6%</td><td>-5%</td><td>6%</td><td>Jessie Xu</td></tr><tr><td>Eastroc Beverage</td><td>605499 CH</td><td>N</td><td>21,198</td><td>584</td><td>262.50</td><td>300.00</td><td>14%</td><td>22%</td><td>23%</td><td>24.1</td><td>19.9</td><td>0.9</td><td>9.9</td><td>7.9</td><td>42.7</td><td>40.3</td><td>2.2</td><td>2.6</td><td>-2%</td><td>-2%</td><td>-8%</td><td>-2%</td><td>Jessie Xu</td></tr><tr><td>CR Beverage</td><td>2460 HK</td><td>N</td><td>3,152</td><td>77</td><td>10.26</td><td>11.00</td><td>7%</td><td>9%</td><td>22%</td><td>15.7</td><td>13.3</td><td>0.8</td><td>1.7</td><td>1.6</td><td>10.9</td><td>11.8</td><td>3.1</td><td>3.7</td><td>-1%</td><td>0%</td><td>-6%</td><td>2%</td><td>Jessie Xu</td></tr><tr><td colspan="10">Simple average</td><td>22.9</td><td>19.6</td><td>1.2</td><td>7.4</td><td>6.1</td><td>31.2</td><td>30.8</td><td>2.6</td><td>3.0</td><td colspan="5"></td></tr><tr><td colspan="10">Market cap weighted average</td><td>27.5</td><td>24.0</td><td>1.7</td><td>10.1</td><td>8.4</td><td>39.6</td><td>39.5</td><td>2.4</td><td>2.8</td><td colspan="5"></td></tr><tr><td colspan="23">CHINA F&amp;B, Dairy</td><td></td></tr><tr><td>Want Want</td><td>151 HK</td><td>N</td><td>7,197</td><td>35</td><td>4.76</td><td>4.90</td><td>2%</td><td>2%</td><td>2%</td><td>12.3</td><td>11.5</td><td>1.6</td><td>2.5</td><td>2.2</td><td>20.9</td><td>20.0</td><td>4.1</td><td>4.6</td><td>1%</td><td>2%</td><td>-7%</td><td>3%</td><td>Kevin Yin</td></tr><tr><td>Tingyi</td><td>322 HK</td><td>OW</td><td>8,701</td><td>128</td><td>12.05</td><td>14.50</td><td>20%</td><td>3%</td><td>7%</td><td>13.4</td><td>12.4</td><td>1.6</td><td>4.0</td><td>3.9</td><td>30.3</td><td>31.9</td><td>7.5</td><td>7.7</td><td>-1%</td><td>0%</td><td>9%</td><td>2%</td><td>Kevin Yin</td></tr><tr><td>Uni-President</td><td>220 HK</td><td>OW</td><td>4,388</td><td>68</td><td>7.93</td><td>11.60</td><td>46%</td><td>6%</td><td>9%</td><td>12.7</td><td>11.6</td><td>1.2</td><td>2.2</td><td>2.1</td><td>17.5</td><td>18.7</td><td>7.7</td><td>8.3</td><td>-2%</td><td>-4%</td><td>-8%</td><td>-2%</td><td>Kevin Yin</td></tr><tr><td>Yili</td><td>600887 CH</td><td>OW</td><td>24,433</td><td>1,355</td><td>26.83</td><td>33.00</td><td>23%</td><td>4%</td><td>9%</td><td>14.1</td><td>12.9</td><td>1.4</td><td>2.9</td><td>2.7</td><td>20.1</td><td>20.7</td><td>5.3</td><td>5.8</td><td>0%</td><td>-7%</td><td>-3%</td><td>-6%</td><td>Kevin Yin</td></tr><tr><td>Mengniu</td><td>2319 HK</td><td>OW</td><td>8,328</td><td>354</td><td>16.76</td><td>20.00</td><td>19%</td><td>3%</td><td>18%</td><td>11.1</td><td>10.0</td><td>0.9</td><td>1.2</td><td>1.1</td><td>11.4</td><td>11.6</td><td>4.4</td><td>4.9</td><td>6%</td><td>-13%</td><td>17%</td><td>12%</td><td>Kevin Yin</td></tr><tr><td>Feihe</td><td>6186 HK</td><td>OW</td><td>4,479</td><td>150</td><td>3.97</td><td>5.40</td><td>36%</td><td>4%</td><td>17%</td><td>10.2</td><td>9.5</td><td>1.2</td><td>1.2</td><td>1.1</td><td>11.4</td><td>11.9</td><td>7.7</td><td>8.2</td><td>0%</td><td>-3%</td><td>-5%</td><td>-2%</td><td>Kevin Yin</td></tr><tr><td colspan="10">Simple average</td><td>12.3</td><td>11.3</td><td>1.3</td><td>2.3</td><td>2.2</td><td>18.6</td><td>19.1</td><td>6.1</td><td>6.6</td><td colspan="5"></td></tr><tr><td colspan="10">Market cap weighted average</td><td>12.9</td><td>11.9</td><td>1.3</td><td>2.6</td><td>2.4</td><td>19.6</td><td>20.1</td><td>8.7</td><td>6.2</td><td colspan="5"></td></tr><tr><td colspan="23">CHINA Restaurants</td><td></td></tr><tr><td>Yum China YUMC US</td><td>YUMC US</td><td>OW</td><td>17,715</td><td>75</td><td>49.96</td><td>62.00</td><td>24%</td><td>6%</td><td>13%</td><td>17.6</td><td>15.7</td><td>1.3</td><td>3.1</td><td>2.6</td><td>18.0</td><td>19.0</td><td>1.9</td><td>2.3</td><td>2%</td><td>3%</td><td>14%</td><td>5%</td><td></td></tr><tr><td>Haidlaa</td><td>6862 HK</td><td>NC</td><td>11,489</td><td>344</td><td>16.09</td><td>n.a.</td><td>n.a.</td><td>6%</td><td>11%</td><td>16.5</td><td>14.9</td><td>1.4</td><td>6.3</td><td>5.6</td><td>41.4</td><td>42.2</td><td>5.6</td><td>6.1</td><td>2%</td><td>12%</td><td>23%</td><td>13%</td><td></td></tr><tr><td>Xiaocaiyuan</td><td>999 HK</td><td>NC</td><td>1,355</td><td>30</td><td>8.99</td><td>n.a.</td><td>n.a.</td><td>20%</td><td>20%</td><td>10.6</td><td>8.8</td><td>0.4</td><td>3.0</td><td>2.6</td><td>29.6</td><td>30.8</td><td>5.0</td><td>6.0</td><td>5%</td><td>-2%</td><td>-17%</td><td>-4%</td><td></td></tr><tr><td colspan="10">Simple average</td><td>14.9</td><td>13.1</td><td>1.1</td><td>4.1</td><td>3.7</td><td>29.7</td><td>30.7</td><td>4.2</td><td>4.8</td><td colspan="5"></td></tr><tr><td colspan="10">Market cap weighted average</td><td>16.8</td><td>15.1</td><td>1.3</td><td>4.3</td><td>3.8</td><td>27.3</td><td>28.3</td><td>3.4</td><td>3.9</td><td colspan="5"></td></tr><tr><td colspan="23">GLOBAL Peers - Beverage</td><td></td></tr><tr><td>Coca-cola</td><td>KO US</td><td>OW</td><td>314,276</td><td>1,130</td><td>73.06</td><td>79.00</td><td>8%</td><td>5%</td><td>7%</td><td>22.7</td><td>21.3</td><td>3.2</td><td>9.8</td><td>8.8</td><td>44.5</td><td>43.8</td><td>2.9</td><td>3.1</td><td>1%</td><td>4%</td><td>7%</td><td>5%</td><td>Andrea Teixeira</td></tr><tr><td>Pepsi</td><td>PEP US</td><td>OW</td><td>203,050</td><td>1,184</td><td>148.50</td><td>164.00</td><td>10%</td><td>4%</td><td>6%</td><td>17.4</td><td>16.3</td><td>2.6</td><td>8.8</td><td>7.9</td><td>54.8</td><td>52.7</td><td>4.0</td><td>4.2</td><td>1%</td><td>3%</td><td>2%</td><td>3%</td><td>Andrea Teixeira</td></tr><tr><td>Nestle</td><td>NESN SE</td><td>N</td><td>243,823</td><td>39</td><td>72.64</td><td>90.00</td><td>24%</td><td>2%</td><td>5%</td><td>16.3</td><td>15.3</td><td>2.4</td><td>4.7</td><td>4.5</td><td>28.9</td><td>29.2</td><td>4.4</td><td>4.4</td><td>-1%</td><td>-8%</td><td>-7%</td><td>-8%</td><td>Celine Pannuti</td></tr><tr><td>Danone</td><td>BN FP</td><td>OW</td><td>53,910</td><td>6</td><td>66.14</td><td>90.00</td><td>36%</td><td>3%</td><td>7%</td><td>16.6</td><td>15.3</td><td>1.9</td><td>2.2</td><td>2.1</td><td>13.3</td><td>13.7</td><td>3.6</td><td>3.8</td><td>-3%</td><td>-14%</td><td>-14%</td><td>-14%</td><td>Celine Pannuti</td></tr><tr><td>Monster Beverage</td><td>MNST US</td><td>N</td><td>79,061</td><td>383</td><td>80.92</td><td>75.00</td><td>-7%</td><td>9%</td><td>13%</td><td>35.7</td><td>31.8</td><td>2.6</td><td>8.9</td><td>7.7</td><td>25.6</td><td>25.1</td><td>0.0</td><td>0.0</td><td>-1%</td><td>4%</td><td>22%</td><td>6%</td><td>Andrea Teixeira</td></tr><tr><td>JDE Peet&#x27;s JDEEP NA</td><td>JDE JPNA N</td><td>N</td><td>18,476 18,476 18,476 18,476 18,476 18,476 18,476 18,476 18,476 18,476 18,476 18,476 18,476 18,476 18,476 19,454 215 37,115 37,115 37,115 37,115 37,115 37,115 37,115 37,115 37,115 37,115 37,115 37,115 37,115 37,115 37,110 37,110 37,110 37,110 37,110 37,110 37,110 37,110 37,110 37,110 37,110 37,110 37,110 37,110 37,110 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28、0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28,0 28、0 28,0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28,0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28、0 28、0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28,0 28、0 28,0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28,0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28、0 28,0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28,0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28,0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28,0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28、0 28、0 28、0 28,0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28、0 28,0 28、0 28,0 28、0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28、0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28,0 28</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
 
-Note: Revenue, EPS CAGR and valuation multiples based on Bloomberg consensus. Prices as of 29 Jan 2026 for Asia stocks, 28 Jan for non-Asia stocks.   
-Source: Bloomberg Finance L.P., J.P. Morgan estimates. Bloomberg consensus estimates used for stocks Not Covered (NC).
+Note: Revenue, EPS CAGR and valuation multiples based on Bloomberg consensus. Prices as of 29 Jan 2026 for Asia stocks, 28 Jan for non-Asia stocks.
 
 # Key thesis
 
@@ -33,51 +30,46 @@ On the supply side, the top 8 companies dominate with $25\%$ of total outlets by
 
 Order of preference: Luckin (OW) & Gumming (OW) > Mixue (OW) & Nongfu (OW) > Eastroc Beverage (N) > CR Beverage (N) > Chagee (UW).
 
-Well-rounded players take all: Entry barriers are fairly low for a small business, but to secure a meaningful position with decent margins, we see all of these factors as critical: attractive pricing, supply chain, product innovation and the ability to create buzz. Scale and store unit economics (UE) are the key to watch: we expect Mixue, Luckin and Guming to extend their fast pace into 2026 (net opens 9k, 4.8k and 3.5k, respectively) with healthy store UE.   
+Well-rounded players take all: Entry barriers are fairly low for a small business, but to secure a meaningful position with decent margins, we see all of these factors as critical: attractive pricing, supply chain, product innovation and the ability to create buzz. Scale and store unit economics (UE) are the key to watch: we expect Mixue, Luckin and Guming to extend their fast pace into 2026 (net opens 9k, 4.8k and 3.5k, respectively) with healthy store UE.
 Catalysts to watch: (1) New product launches and branching into new categories (coffee, milk, finger food) – how much this can help with user acquisition and repurchase rate? (2) the new Starbucks China targets 20k stores in China (vs 8k now) and may bring more competition to the low-tier market; (3) Luckin, Chagee and Mixue entered the US (collectively) in 2025, unveiling a new chapter.
 
 # Share price recap
 
-Due to the delivery subsidy campaign (Jul-Aug/Oct peak), sector performance has diverged from fundamentals since June 2025, with share prices retreating $30\% -60\%$ from peak to trough vs robust SSSG (e.g. Guming 1H25/3Q25 SSSG $+22\% /c.20\%$ ; Luckin 1Q/2Q/3Q SSSG $+8\% /13\% /14\%$ ).   
+Due to the delivery subsidy campaign (Jul-Aug/Oct peak), sector performance has diverged from fundamentals since June 2025, with share prices retreating $30\% -60\%$ from peak to trough vs robust SSSG (e.g. Guming 1H25/3Q25 SSSG $+22\% /c.20\%$ ; Luckin 1Q/2Q/3Q SSSG $+8\% /13\% /14\%$ ).
 - Considering new initiatives YTD (branching into coffee, bakery, desserts, and longer operating hours), we are more bullish than consensus for 2026, which could be better than feared for leading players.
 
-Recap of recent share price performance and key events for FMD stocks   
-![](images/61b978150869c18fbf9ab654989b1631fb9e30e92550c24be7afbe5a6f07b338.jpg)  
-Note: Chagee was listed on 17 Apr 2025.   
-Source: Bloomberg Finance L.P., J.P. Morgan.
+Recap of recent share price performance and key events for FMD stocks
+![](images/61b978150869c18fbf9ab654989b1631fb9e30e92550c24be7afbe5a6f07b338.jpg)
+Note: Chagee was listed on 17 Apr 2025.
 
 # Share price recap
 
-- Eastroc quarterly results missed market expectations for three consecutive quarters. Current buy side consensus for energy drink growth is $+15\%$ yoy for 2026 and $+10\%$ yoy for 2027.   
+- Eastroc quarterly results missed market expectations for three consecutive quarters. Current buy side consensus for energy drink growth is $+15\%$ yoy for 2026 and $+10\%$ yoy for 2027.
 Nongfu share price more than doubled from the trough (Sep-2024), trading between 25-30x forward P/E in a normalized competition environment.
 
-Recap of recent share price performance and key events for Nongfu Spring & Eastroc   
-![](images/edfc9985bc2bf02b07e19702a8688766c86613ee72ab64ca2db7775581dd365d.jpg)  
-Source: Bloomberg Finance L.P., J.P. Morgan.
+Recap of recent share price performance and key events for Nongfu Spring & Eastroc
+![](images/edfc9985bc2bf02b07e19702a8688766c86613ee72ab64ca2db7775581dd365d.jpg)
 
 # Key metrics at a glance
 
-Key operating metrics and key financials comparison – FMD players   
+Key operating metrics and key financials comparison – FMD players
 
 <table><tr><td rowspan="2">Rmb mn</td><td colspan="4">Luckin</td><td colspan="4">Guming</td><td colspan="4">Mixue</td><td colspan="4">Chagee</td></tr><tr><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td></tr><tr><td>Store network</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Total store #</td><td>16,248</td><td>22,340</td><td>30,764</td><td>36,730</td><td>9,001</td><td>9,914</td><td>13,214</td><td>16,714</td><td>37,565</td><td>46,479</td><td>56,029</td><td>65,029</td><td>3,511</td><td>6,440</td><td>7,410</td><td>7,925</td></tr><tr><td>YoY%</td><td>98%</td><td>37%</td><td>38%</td><td>19%</td><td>35%</td><td>10%</td><td>33%</td><td>26%</td><td>30%</td><td>24%</td><td>21%</td><td>16%</td><td>223%</td><td>83%</td><td>15%</td><td>7%</td></tr><tr><td>Franchise store #</td><td>5,620</td><td>7,749</td><td>10,782</td><td>13,169</td><td>8,995</td><td>9,907</td><td>13,206</td><td>16,705</td><td>37,516</td><td>46,458</td><td>56,012</td><td>65,012</td><td>3,472</td><td>6,271</td><td>7,021</td><td>7,516</td></tr><tr><td>Directly-operated store #</td><td>10,628</td><td>14,591</td><td>19,982</td><td>23,562</td><td>6</td><td>7</td><td>8</td><td>9</td><td>49</td><td>21</td><td>17</td><td>17</td><td>39</td><td>169</td><td>389</td><td>409</td></tr><tr><td>Net open YoY</td><td>8,034</td><td>6,092</td><td>8,424</td><td>5,966</td><td>2,332</td><td>913</td><td>3,300</td><td>3,500</td><td>8,582</td><td>8,914</td><td>9,550</td><td>9,000</td><td>2,424</td><td>2,929</td><td>970</td><td>515</td></tr><tr><td>Franchise store #</td><td>3,058</td><td>2,129</td><td>3,033</td><td>2,387</td><td>2,331</td><td>912</td><td>3,299</td><td>3,499</td><td>8,587</td><td>8,942</td><td>9,554</td><td>9,000</td><td>2,415</td><td>2,799</td><td>750</td><td>495</td></tr><tr><td>Directly-operated store #</td><td>4,976</td><td>3,963</td><td>5,391</td><td>3,580</td><td>1</td><td>1</td><td>1</td><td>1</td><td>-5</td><td>-28</td><td>-4</td><td>0</td><td>9</td><td>130</td><td>220</td><td>20</td></tr><tr><td>Store-level operating metrics</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Avg daily cups sold</td><td>431</td><td>411</td><td>445</td><td>431</td><td>417</td><td>384</td><td>430</td><td>404</td><td>609</td><td>556</td><td>614</td><td>589</td><td>800</td><td>837</td><td>521</td><td>469</td></tr><tr><td>YoY%</td><td>21%</td><td>-5%</td><td>8%</td><td>-3%</td><td>026</td><td>8%</td><td>-8%</td><td>12%</td><td>-6%</td><td>16%</td><td>-9%</td><td>10%</td><td>-4%</td><td>167%</td><td>5%</td><td>-38%</td></tr><tr><td>ASP per cup (Rmb)</td><td>14.0</td><td>13.5</td><td>13.3</td><td>13.0</td><td>16.3</td><td>16.9</td><td>17.3</td><td>17.1</td><td>6.5</td><td>6.8</td><td>6.9</td><td>6.9</td><td>20.1</td><td>20.4</td><td>20.4</td><td>20.4</td></tr><tr><td>YoY%</td><td>-7%</td><td>-3%</td><td>-1%</td><td>-2%</td><td>1%</td><td>4%</td><td>2%</td><td>-2%</td><td>-1%</td><td>6%</td><td>1%</td><td>0%</td><td>2%</td><td>1%</td><td>0%</td><td>0%</td></tr><tr><td>Daily GMV (Rmb)</td><td>6,018</td><td>5,545</td><td>5,906</td><td>5,588</td><td>6,800</td><td>6,500</td><td>7,455</td><td>6,902</td><td>3,940</td><td>3,799</td><td>4,226</td><td>4,066</td><td>16,090</td><td>17,057</td><td>10,622</td><td>9,560</td></tr><tr><td>YoY%</td><td>13%</td><td>报数-8%</td><td>7%</td><td>-5%</td><td>10%</td><td>-4%</td><td>15%</td><td>-7%</td><td>15%</td><td>-4%</td><td>11%</td><td>-4%</td><td>报数-72%</td><td>6%</td><td>-38%</td><td>-10%</td></tr><tr><td>SSSG</td><td colspan="4">-16.7%</td><td>9.4%</td><td colspan="3">-1.5%</td><td colspan="4">not disclosed</td><td>94.9%</td><td colspan="3">2.7%</td></tr><tr><td>Revenue breakdown</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Total revenue</td><td>24,903</td><td>34,475</td><td>50,639</td><td>58,733</td><td>7,676</td><td>8,791</td><td>12,139</td><td>14,633</td><td>20,302</td><td>24,829</td><td>32,594</td><td>36,955</td><td>4,640</td><td>12,406</td><td>12,640</td><td>12,785</td></tr><tr><td>- Sales of goods</td><td>4,158</td><td>5,539</td><td>7,118</td><td>8,103</td><td>5,778</td><td>6,563</td><td>8,551</td><td>10,493</td><td>19,160</td><td>23,452</td><td>30,958</td><td>35,180</td><td>3,585</td><td>9,891</td><td>9,918</td><td>9,545</td></tr><tr><td>- Sales of equipment</td><td>877</td><td>588</td><td>866</td><td>697</td><td>366</td><td>465</td><td>1,155</td><td>1,211</td><td>737</td><td>756</td><td>830</td><td>808</td><td>563</td><td>898</td><td>241</td><td>159</td></tr><tr><td>- Franchise management</td><td>1,191</td><td>1,618</td><td>3,833</td><td>3,664</td><td>1,519</td><td>1,750</td><td>2,416</td><td>2,814</td><td>406</td><td>620</td><td>806</td><td>967</td><td>248</td><td>843</td><td>1,127</td><td>1,232</td></tr><tr><td>- Revenue from direct-operated stores</td><td>18,677</td><td>26,730</td><td>38,821</td><td>46,268</td><td>12</td><td>14</td><td>16</td><td>-15</td><td>-</td><td>-</td><td>-</td><td>-</td><td>244</td><td>773</td><td>1,355</td><td>1,849</td></tr><tr><td>YoY change</td><td>87%</td><td>38%</td><td>47%</td><td>16%</td><td>38%</td><td>15%</td><td>38%</td><td>21%</td><td>50%</td><td>22%</td><td>31%</td><td>13%</td><td>844%</td><td>167%</td><td>2%</td><td>1%</td></tr><tr><td>- Sales of goods</td><td>107%</td><td>33%</td><td>29%</td><td>14%</td><td>35%</td><td>14%</td><td>30%</td><td>23%</td><td>53%</td><td>22%</td><td>32%</td><td>14%</td><td>926%</td><td>176%</td><td>0%</td><td>-4%</td></tr><tr><td>- Sales of equipment</td><td>215%</td><td>-33%</td><td>47%</td><td>-20%</td><td>65%</td><td>27%</td><td>149%</td><td>5%</td><td>-2%</td><td>3%</td><td>10%</td><td>-3%</td><td>1300%</td><td>59%</td><td>-73%</td><td>-34%</td></tr><tr><td>- Franchise management</td><td>53%</td><td>36%</td><td>137%</td><td>-4%</td><td>45%</td><td>15%</td><td>38%</td><td>21%</td><td>47%</td><td>53%</td><td>30%</td><td>20%</td><td>1102%</td><td>240%</td><td>34%</td><td>9%</td></tr><tr><td>- Revenue from direct-operated stores</td><td>83%</td><td>43%</td><td>45%</td><td>19%</td><td>26%</td><td>16%</td><td>15%</td><td>-7%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>200%</td><td>217%</td><td>75%</td><td>36%</td></tr><tr><td>% of total</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>- Sales of goods</td><td>17%</td><td>16%</td><td>14%</td><td>14%</td><td>75%</td><td>75%</td><td>70%</td><td>72%</td><td>94%</td><td>94%</td><td>95%</td><td>95%</td><td>77%</td><td>80%</td><td>78%</td><td>75%</td></tr><tr><td>- Sales of equipment</td><td>4%</td><td>2%</td><td>2%</td><td>1%</td><td>5%</td><td>5%</td><td>10%</td><td>8%</td><td>4%</td><td>3%</td><td>3%</td><td>2%</td><td>12%</td><td>7%</td><td>2%</td><td>1%</td></tr><tr><td>- Franchise management</td><td>5%</td><td>5%</td><td>8%</td><td>6%</td><td>20%</td><td>20%</td><td>20%</td><td>20%</td><td>2%</td><td>2%</td><td>2%</td><td>3%</td><td>5%</td><td>7%</td><td>9%</td><td>10%</td></tr><tr><td>- Revenue from direct-operated stores</td><td>75%</td><td>78%</td><td>77%</td><td>79%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5%</td><td>6%</td><td>11%</td><td>14%</td></tr></table>
 
-Source: Company data, J.P. Morgan estimates.
 
 # Key metrics at a glance
 
-Key operating metrics and key financials comparison – FMD players (cont'd)   
+Key operating metrics and key financials comparison – FMD players (cont'd)
 
 <table><tr><td rowspan="2">Rmb mn</td><td colspan="4">Luckin</td><td colspan="4">Guming</td><td colspan="4">Mixue</td><td colspan="4">Chagee</td></tr><tr><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td></tr><tr><td>Margin profile</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Gross margin</td><td>56.3%</td><td>59.1%</td><td>61.4%</td><td>60.0%</td><td>31.3%</td><td>30.6%</td><td>31.5%</td><td>31.2%</td><td>29.5%</td><td>32.5%</td><td>32.0%</td><td>32.0%</td><td>44.8%</td><td>49.6%</td><td>53.2%</td><td>52.5%</td></tr><tr><td>-yoy chg</td><td>-4.8%</td><td>2.8%</td><td>2.3%</td><td>-1.4%</td><td>3.2%</td><td>-0.7%</td><td>0.9%</td><td>-0.3%</td><td>1.2%</td><td>2.9%</td><td>-0.5%</td><td>0.0%</td><td>6.5%</td><td>4.8%</td><td>3.6%</td><td>-0.7%</td></tr><tr><td>Total Opex</td><td>5,127</td><td>7,162</td><td>12,661</td><td>12,704</td><td>818</td><td>1,023</td><td>1,305</td><td>1,544</td><td>2,014</td><td>2,459</td><td>3,229</td><td>3,564</td><td>625</td><td>2,222</td><td>3,596</td><td>2,881</td></tr><tr><td>Selling &amp; distribution expenses</td><td>3,297</td><td>4,741</td><td>9,603</td><td>9,248</td><td>337</td><td>479</td><td>662</td><td>798</td><td>1,319</td><td>1,599</td><td>2,100</td><td>2,291</td><td>262</td><td>1,109</td><td>1,320</td><td>1,310</td></tr><tr><td>Admin expenses</td><td>1,830</td><td>2,420</td><td>3,058</td><td>3,456</td><td>283</td><td>311</td><td>388</td><td>454</td><td>611</td><td>755</td><td>1,024</td><td>1,161</td><td>363</td><td>1,113</td><td>2,275</td><td>1,570</td></tr><tr><td>R&amp;D expenses</td><td></td><td></td><td></td><td></td><td>199</td><td>233</td><td>255</td><td>293</td><td>85</td><td>105</td><td>105</td><td>112</td><td></td><td></td><td></td><td></td></tr><tr><td>Total Opex as % of revenue</td><td>21%</td><td>21%</td><td>25%</td><td>22%</td><td>11%</td><td>12%</td><td>11%</td><td>11%</td><td>10%</td><td>10%</td><td>10%</td><td>10%</td><td>13%</td><td>18%</td><td>28%</td><td>23%</td></tr><tr><td>Selling &amp; distribution expenses</td><td>13%</td><td>14%</td><td>19%</td><td>16%</td><td>4%</td><td>5%</td><td>5%</td><td>5%</td><td>6%</td><td>6%</td><td>6%</td><td>6%</td><td>6%</td><td>9%</td><td>10%</td><td>10%</td></tr><tr><td>Admin expenses</td><td>7%</td><td>7%</td><td>6%</td><td>6%</td><td>4%</td><td>4%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>8%</td><td>9%</td><td>18%</td><td>12%</td></tr><tr><td>R&amp;D expenses</td><td></td><td></td><td></td><td></td><td>3%</td><td>3%</td><td>2%</td><td>2%</td><td>0.4%</td><td>0.4%</td><td>0%</td><td>0%</td><td></td><td></td><td></td><td></td></tr><tr><td>Core EBIT</td><td>3,026</td><td>3,554</td><td>5,350</td><td>7,150</td><td>1,585</td><td>1,664</td><td>2,518</td><td>3,021</td><td>3,985</td><td>5,601</td><td>7,201</td><td>8,262</td><td>1,074</td><td>2,887</td><td>1,541</td><td>2,122</td></tr><tr><td>YoY%</td><td>162%</td><td>17%</td><td>51%</td><td>34%</td><td>60%</td><td>5%</td><td>51%</td><td>20%</td><td>57%</td><td>41%</td><td>29%</td><td>15%</td><td></td><td>169%</td><td>-47%</td><td>38%</td></tr><tr><td>EBIT margin</td><td>12.2%</td><td>10.3%</td><td>10.6%</td><td>12.2%</td><td>20.7%</td><td>18.9%</td><td>20.7%</td><td>20.6%</td><td>19.6%</td><td>22.6%</td><td>22.1%</td><td>22.4%</td><td>23.1%</td><td>23.3%</td><td>12.2%</td><td>16.6%</td></tr><tr><td>-yoy chg</td><td>3.5%</td><td>1.8%</td><td>0.3%</td><td>1.6%</td><td>2.9%</td><td>-1.7%</td><td>1.8%</td><td>-0.1%</td><td>0.9%</td><td>2.9%</td><td>-0.5%</td><td>0.3%</td><td>46.5%</td><td>0.1%</td><td>-11.1%</td><td>4.4%</td></tr><tr><td>Reported net profit</td><td>2,848</td><td>2,932</td><td>3,876</td><td>5,181</td><td>1,080</td><td>1,479</td><td>2,733</td><td>2,735</td><td>3,137</td><td>4,437</td><td>5,847</td><td>6,744</td><td>801</td><td>2,516</td><td>1,308</td><td>1,814</td></tr><tr><td>YoY%</td><td>483%</td><td>3%</td><td>32%</td><td>34%</td><td>194%</td><td>37%</td><td>85%</td><td>0%</td><td>57%</td><td>41%</td><td>32%</td><td>15%</td><td></td><td>214%</td><td>-48%</td><td>39%</td></tr><tr><td>Net margin</td><td>11%</td><td>9%</td><td>8%</td><td>9%</td><td>14%</td><td>17%</td><td>23%</td><td>19%</td><td>15%</td><td>18%</td><td>18%</td><td>18%</td><td>17%</td><td>20%</td><td>10%</td><td>14%</td></tr><tr><td>-yoy chg</td><td>8%</td><td>-3%</td><td>-1%</td><td>1%</td><td>7%</td><td>3%</td><td>6%</td><td>-4%</td><td>1%</td><td>2%</td><td>0%</td><td>0%</td><td>36%</td><td>3%</td><td>-10%</td><td>4%</td></tr><tr><td>Adjusted net profit</td><td>3,174</td><td>3,298</td><td>4,471</td><td>5,827</td><td>1,442</td><td>1,548</td><td>2,342</td><td>2,805</td><td>3,20</td><td>4,519</td><td>5,885</td><td>6,764</td><td>917</td><td>2,517</td><td>2,065</td><td>1,964</td></tr><tr><td>YoY%</td><td>203%</td><td>4%</td><td>36%</td><td>30%</td><td>84%</td><td>7%</td><td>51%</td><td>20%</td><td>58%</td><td>41%</td><td>30%</td><td>15%</td><td></td><td>174%</td><td>-18%</td><td>-5%</td></tr><tr><td>Net margin</td><td>12.7%</td><td>9.6%</td><td>8.8%</td><td>9.9%</td><td>18.8%</td><td>17.6%</td><td>19.3%</td><td>19.2%</td><td>15.8%</td><td>18.2%</td><td>18.1%</td><td>18.3%</td><td>19.8%</td><td>20.3%</td><td>16.3%</td><td>15.4%</td></tr><tr><td>-yoy chg</td><td>4.9%</td><td>-3.2%</td><td>-0.7%</td><td>1.1%</td><td>4.7%</td><td>-1.2%</td><td>1.7%</td><td>-0.1%</td><td>0.9%</td><td>2.4%</td><td>-0.1%</td><td>0.2%</td><td>37.4%</td><td>0.5%</td><td>-3.9%</td><td>-1.0%</td></tr></table>
 
-Source: Company data, J.P. Morgan estimates.
 
 # Key metrics at a glance
 
-Key operating metrics and key financials comparison – Beverage players   
+Key operating metrics and key financials comparison – Beverage players
 
 <table><tr><td rowspan="2">Rmb mn</td><td colspan="4">Nongfu</td><td colspan="4">Eastroc</td><td colspan="4">China Resources Beverage</td></tr><tr><td>2023A</td><td>2024A</td><td>2025e</td><td>2026e</td><td>2023A</td><td>2024A</td><td>2025e</td><td>2026e</td><td>2023A</td><td>2024A</td><td>2025e</td><td>2026e</td></tr><tr><td colspan="13">Growth Driver</td></tr><tr><td>Revenue</td><td>42,667</td><td>42,896</td><td>50,251</td><td>56,462</td><td>11,263</td><td>15,839</td><td>21,092</td><td>25,710</td><td>13,515</td><td>13,521</td><td>11,278</td><td>12,183</td></tr><tr><td>Water</td><td>20,262</td><td>15,952</td><td>18,209</td><td>20,056</td><td>-</td><td>-</td><td>-</td><td>-</td><td>12,447</td><td>12,124</td><td>9,635</td><td>10,282</td></tr><tr><td>Tea</td><td>12,659</td><td>16,745</td><td>20,102</td><td>23,118</td><td>520</td><td>1,023</td><td>1,787</td><td>2,497</td><td>1,068</td><td>1,397</td><td>1,643</td><td>1,900</td></tr><tr><td>Juice</td><td>3,534</td><td>4,085</td><td>4,943</td><td>5,536</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Functional drinks</td><td>4,902</td><td>4,932</td><td>5,643</td><td>6,264</td><td>10,336</td><td>13,304</td><td>15,900</td><td>18,548</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Others</td><td>1,311</td><td>1,182</td><td>1,353</td><td>1,489</td><td>407</td><td>1,512</td><td>3,404</td><td>4,666</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td colspan="13">Revenue mix</td></tr><tr><td>Water</td><td>47%</td><td>37%</td><td>36%</td><td>36%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>92%</td><td>90%</td><td>85%</td><td>84%</td></tr><tr><td>Tea</td><td>30%</td><td>39%</td><td>40%</td><td>41%</td><td>5%</td><td>6%</td><td>8%</td><td>10%</td><td>8%</td><td>10%</td><td>15%</td><td>16%</td></tr><tr><td>Juice</td><td>8%</td><td>10%</td><td>10%</td><td>10%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Functional drinks</td><td>11%</td><td>11%</td><td>11%</td><td>11%</td><td>92%</td><td>84%</td><td>75%</td><td>72%</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Others</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>4%</td><td>10%</td><td>16%</td><td>18%</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Revenue yoy (%)</td><td>28.4%</td><td>0.5%</td><td>17.1%</td><td>12.4%</td><td>32.4%</td><td>40.6%</td><td>33.2%</td><td>21.9%</td><td>7.1%</td><td>0.0%</td><td>-16.6%</td><td>8.0%</td></tr><tr><td>Water</td><td>10.9%</td><td>-21.3%</td><td>14.1%</td><td>10.1%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>4.5%</td><td>-2.6%</td><td>-20.5%</td><td>6.7%</td></tr><tr><td>Tea</td><td>83.3%</td><td>32.3%</td><td>20.1%</td><td>15.0%</td><td>63.1%</td><td>96.7%</td><td>74.7%</td><td>39.3%</td><td>49.0%</td><td>30.8%</td><td>17.6%</td><td>15.6%</td></tr><tr><td>Juice</td><td>22.7%</td><td>15.6%</td><td>21.0%</td><td>12.0%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Functional drinks</td><td>27.7%</td><td>0.6%</td><td>14.4%</td><td>11.0%</td><td>26.5%</td><td>28.7%</td><td>-</td><td>19.5%</td><td>16.6%</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Others</td><td>-3.2%</td><td>-9.8%</td><td>14.5%</td><td>10.0%</td><td>26.5%</td><td>28.7%</td><td>-</td><td>19.5%</td><td>16.6%</td><td>-</td><td>-</td><td>-</td></tr><tr><td colspan="13">Margin profile</td></tr><tr><td>Gross profit</td><td>25,407</td><td>24,916</td><td>29,749</td><td>33,764</td><td>4,851</td><td>7,097</td><td>9,539</td><td>11,685</td><td>6,035</td><td>6,397</td><td>5,118</td><td>5,595</td></tr><tr><td>Gross margin (%)</td><td>59.5%</td><td>58.1%</td><td>59.2%</td><td>59.8%</td><td>43.1%</td><td>44.8%</td><td>45.2%</td><td>45.5%</td><td>44.7%</td><td>47.3%</td><td>45.4%</td><td>45.9%</td></tr><tr><td colspan="13">Operating Expenses</td></tr><tr><td>Total Opex</td><td>(11,446)</td><td>(11,136)</td><td>(12,060)</td><td>(13,240)</td><td>(2,379)</td><td>(3,169)</td><td>(4,010)</td><td>(4,733)</td><td>(4,449)</td><td>(4,407)</td><td>(4,071)</td><td>(4,203)</td></tr><tr><td>Selling &amp; distribution expenses</td><td>(9,284)</td><td>(9,173)</td><td>(9,799)</td><td>(10,982)</td><td>(1,956)</td><td>(2,681)</td><td>(3,375)</td><td>(4,036)</td><td>(4,087)</td><td>(4,058)</td><td>(3,722)</td><td>(3,838)</td></tr><tr><td>Admin &amp; R&amp;D</td><td>(2,162)</td><td>(1,962)</td><td>(2,261)</td><td>(2,258)</td><td>(423)</td><td>(488)</td><td>(635)</td><td>(697)</td><td>(362)</td><td>(349)</td><td>(350)</td><td>(365)</td></tr><tr><td>Total Opex % of revenue</td><td>-26.8%</td><td>-26.0%</td><td>-24.0%</td><td>-23.5%</td><td>-21.1%</td><td>-20.0%</td><td>-19.0%</td><td>-18.4%</td><td>-32.9%</td><td>-32.6%</td><td>-36.1%</td><td>-34.5%</td></tr><tr><td>Selling &amp; distribution expenses</td><td>-21.8%</td><td>-21.4%</td><td>-19.5%</td><td>-19.5%</td><td>-17.4%</td><td>-16.9%</td><td>-16.0%</td><td>-15.7%</td><td>-30.2%</td><td>-30.0%</td><td>-33.0%</td><td>-31.5%</td></tr><tr><td>Admin &amp; R&amp;D</td><td>-5.1%</td><td>-4.6%</td><td>-4.5%</td><td>-4.0%</td><td>-3.8%</td><td>-3.1%</td><td>-3.0%</td><td>-2.7%</td><td>-2.7%</td><td>-2.6%</td><td>-3.1%</td><td>-3.0%</td></tr><tr><td>Core EBIT</td><td>14,797</td><td>15,013</td><td>18,744</td><td>21,484</td><td>2,351</td><td>3,768</td><td>5,297</td><td>6,669</td><td>1,587</td><td>1,990</td><td>1,046</td><td>1,392</td></tr><tr><td>EBIT yoy (%)</td><td>40.9%</td><td>1.5%</td><td>24.8%</td><td>14.6%</td><td>33.7%</td><td>60.2%</td><td>40.6%</td><td>25.9%</td><td>48.7%</td><td>25.4%</td><td>-47.4%</td><td>33.0%</td></tr><tr><td>EBIT margin (%)</td><td>34.7%</td><td>35.0%</td><td>37.3%</td><td>38.1%</td><td>20.9%</td><td>23.8%</td><td>25.1%</td><td>25.9%</td><td>11.7%</td><td>14.7%</td><td>9.3%</td><td>11.4%</td></tr></table>
 
-Source: Company data, J.P. Morgan estimates.
 
 # Demand side: Educated, addicted, inspired
 
@@ -85,68 +77,61 @@ Modern-day coffee culture was first introduced to China in 1999, by Starbucks. D
 
 # The new "moutai" for the younger generation
 
-Coffee & tea and baijiu in common: Stimulants, dopamine release, and quick stress relief.   
-Annual coffee consumption per capita in China grew by $+25\%$ CAGR from 9 cups in 2020 to over 22 cups in 2024   
-Beyond a cup - an affordable treat that can bring "emotional value".   
+Coffee & tea and baijiu in common: Stimulants, dopamine release, and quick stress relief.
+Annual coffee consumption per capita in China grew by $+25\%$ CAGR from 9 cups in 2020 to over 22 cups in 2024
+Beyond a cup - an affordable treat that can bring "emotional value".
 Playability to show lifestyle and identity. Customizable options (e.g. sugar level, toppings) allow for self-expression and make each drink unique. Sharing or gifting milk tea strengthens friendships, and is a popular topic for conversation and social media posts, helping users connect, show belonging and express identity.
 
-Low- and mid-priced freshly made drinks (below Rmb20) are the major growth drivers   
-Total GMV of FMD sector in China   
-![](images/de608be689bba7db6195c48b709baca6e5b8339c4ae31ec69a082e2057cd5b1c.jpg)  
-Source: CIC, J.P. Morgan estimates.
+Low- and mid-priced freshly made drinks (below Rmb20) are the major growth drivers
+Total GMV of FMD sector in China
+![](images/de608be689bba7db6195c48b709baca6e5b8339c4ae31ec69a082e2057cd5b1c.jpg)
 
-Annual coffee consumption per capita increased at a $25\%$ CAGR over the past 4 years; set to grow further in double digits   
-![](images/a0db6a9122b7b446f375a5248b553c94e9d80367a8fa96bfd81936eeaffda7c4.jpg)  
-Source: Canyin88, J.P. Morgan estimates.
+Annual coffee consumption per capita increased at a $25\%$ CAGR over the past 4 years; set to grow further in double digits
+![](images/a0db6a9122b7b446f375a5248b553c94e9d80367a8fa96bfd81936eeaffda7c4.jpg)
 
 # Supply side: Expansion, acceleration, consolidation
 
-Low entry barrier. Porter's five forces analysis would probably tell investors "don't bother", given the absence of barriers to entry and customer loyalty. China's total number of tea/ coffeehouses has been stable at around 600k for over two years, with $\sim 100\mathrm{k}$ store openings and a similar number of closures, according to Zhaimen.   
-- But we've seen significant consolidation, with leading brands (Mixue, Luckin, Guming) accelerating expansion in the past 1-2 years; CR8 accounts for about one-quarter of total outlets today vs a mere $10\%$ in 2022, on our estimates. We estimate a chain penetration rate of $\sim 40\%$ in the coffee segment, which suggests plenty of potential upside for the leading players.   
+Low entry barrier. Porter's five forces analysis would probably tell investors "don't bother", given the absence of barriers to entry and customer loyalty. China's total number of tea/ coffeehouses has been stable at around 600k for over two years, with $\sim 100\mathrm{k}$ store openings and a similar number of closures, according to Zhaimen.
+- But we've seen significant consolidation, with leading brands (Mixue, Luckin, Guming) accelerating expansion in the past 1-2 years; CR8 accounts for about one-quarter of total outlets today vs a mere $10\%$ in 2022, on our estimates. We estimate a chain penetration rate of $\sim 40\%$ in the coffee segment, which suggests plenty of potential upside for the leading players.
 Leading specialty chains have accelerated store expansion in 2025, as data show that the above-scale companies with existing store numbers above 1k and 10k have grown their store count by $71\%$ and $57\%$ YoY in the trailing 12 months (Oct-2025), respectively, significantly outpacing smaller players.
 
-Current chain penetration rate at $\sim 40\%$ in China's coffee segment, implying plenty of upside   
-![](images/1e03f1436886b99df4ed7a99efcb1abe1e7d1366ae0aaa26f54b50ecd8588d3c.jpg)  
-Source: J.P. Morgan estimates.
+Current chain penetration rate at $\sim 40\%$ in China's coffee segment, implying plenty of upside
+![](images/1e03f1436886b99df4ed7a99efcb1abe1e7d1366ae0aaa26f54b50ecd8588d3c.jpg)
 
-Above-scale players grew store count by $>50\%$ YoY in the past 12 months, significantly outpacing smaller players   
-![](images/2f86b9b1c7ba398092e1f4a8d90f6b4db1611070c300427c6e135b22e1405013.jpg)  
-Note: Data as of Oct 2025.   
-Source: Canyin88, J.P. Morgan.
+Above-scale players grew store count by $>50\%$ YoY in the past 12 months, significantly outpacing smaller players
+![](images/2f86b9b1c7ba398092e1f4a8d90f6b4db1611070c300427c6e135b22e1405013.jpg)
+Note: Data as of Oct 2025.
 
 # The dynamics of consumer 'belly share'
 
-An adult can typically take in around 2-3 liters of liquids every day, assuming no skipped meals. We have observed an ongoing structural trend with increasing penetration of packaged drinks; in China, tap water has dominated, and the penetration of packaged drinks is at $\sim 14\%$ of total (2023, according to CIC), vs. $60\%$ in the United States.   
-■ Which beverage categories are losing "belly share" to freshly made bubble tea and freshly brewed coffee? Per-capita retail sales value trends show that FMD and soft drinks significantly outpaced other beverage categories, with $9\%$ and $13\%$ 2019-24 CAGRs, respectively. Non-alcoholic beverages as a whole $(+3.7\%$ CAGR) outperformed alcoholic categories $(+0.6\%$ CAGR) over the period.   
+An adult can typically take in around 2-3 liters of liquids every day, assuming no skipped meals. We have observed an ongoing structural trend with increasing penetration of packaged drinks; in China, tap water has dominated, and the penetration of packaged drinks is at $\sim 14\%$ of total (2023, according to CIC), vs. $60\%$ in the United States.
+■ Which beverage categories are losing "belly share" to freshly made bubble tea and freshly brewed coffee? Per-capita retail sales value trends show that FMD and soft drinks significantly outpaced other beverage categories, with $9\%$ and $13\%$ 2019-24 CAGRs, respectively. Non-alcoholic beverages as a whole $(+3.7\%$ CAGR) outperformed alcoholic categories $(+0.6\%$ CAGR) over the period.
 We expect FMD and soft drink per capita consumption to deliver $12\%$ and $4\%$ CAGRs over 2025-30E.
 
-FMD and soft drinks are set to continue to outpace other categories   
-![](images/0bae3c07d8182e4e4f660d522eb89e2c7d925b7f650fb1306ca3edcee9e6849b.jpg)  
-Source: Euromonitor, J.P. Morgan estimates.
+FMD and soft drinks are set to continue to outpace other categories
+![](images/0bae3c07d8182e4e4f660d522eb89e2c7d925b7f650fb1306ca3edcee9e6849b.jpg)
 
-We expect FMD and soft drink per capita consumption to deliver $12\%$ and $4\%$ CAGRs over 2025-30E   
-![](images/586a4b74b67a116b14bef79a7cd75c8d0935325611584d5f9dfe23305e134006.jpg)  
-Source: Euromonitor, J.P. Morgan estimates.
+We expect FMD and soft drink per capita consumption to deliver $12\%$ and $4\%$ CAGRs over 2025-30E
+![](images/586a4b74b67a116b14bef79a7cd75c8d0935325611584d5f9dfe23305e134006.jpg)
 
 # The dynamics of consumer 'belly share'
 
-In 2024, the China market size of the soft drink and FMD segments reached Rmb687bn and Rmb222bn, accounting for $21\%$ and $7\%$ of the pie (total beverage retail sales value, per Euromonitor), respectively.   
-In 2025 YTD, we believe the fresh coffee and tea consumer base received a further boost from: (1) accelerated store expansion into low-tier cities; (2) a stronger presence from industry players after several IPOs this year (including Guming, Chagee, Chabaidao and Antea Jenny); and (3) extra F&B delivery subsidies from platforms (e.g. JD, Alibaba, Meituan). We expect FMD and soft drink per capita consumption to deliver $12\%$ and $4\%$ CAGRs over 2025-30E.   
+In 2024, the China market size of the soft drink and FMD segments reached Rmb687bn and Rmb222bn, accounting for $21\%$ and $7\%$ of the pie (total beverage retail sales value, per Euromonitor), respectively.
+In 2025 YTD, we believe the fresh coffee and tea consumer base received a further boost from: (1) accelerated store expansion into low-tier cities; (2) a stronger presence from industry players after several IPOs this year (including Guming, Chagee, Chabaidao and Antea Jenny); and (3) extra F&B delivery subsidies from platforms (e.g. JD, Alibaba, Meituan). We expect FMD and soft drink per capita consumption to deliver $12\%$ and $4\%$ CAGRs over 2025-30E.
 In our 2030 belly share model, soft drinks would take $24\%$ of the pie (similar to baijiu), and FMD would double its share to Rmb460bn with $13\%$ of the pie based on our forecasts.
 
 Our "belly share" model shows the combined share of FMD and soft drinks reaching $37\%$ by 2030E, from $20\%$ in 2012 and $28\%$ in 2024
 
 Total retail sales value (Rmb bn)
 
-![](images/568df1a022acb9a5a063461e25cd4a99cd29b7906039a42f2e383bf27dc7f7e7.jpg)  
+![](images/568df1a022acb9a5a063461e25cd4a99cd29b7906039a42f2e383bf27dc7f7e7.jpg)
 2012
 
-![](images/f5064fc3d7b7dbe06ef56c0ffa9c145137ef42ac8a3ddda0bcb5f5573169fdfd.jpg)  
+![](images/f5064fc3d7b7dbe06ef56c0ffa9c145137ef42ac8a3ddda0bcb5f5573169fdfd.jpg)
 2024
 
-2030E   
-![](images/71c40f752ff21a87c1e40cc1bdecb87705957ef1072638add7204f053ffe7387.jpg)  
-Source: Euromonitor, J.P. Morgan estimates
+2030E
+![](images/71c40f752ff21a87c1e40cc1bdecb87705957ef1072638add7204f053ffe7387.jpg)
 
 # Competitive landscape
 
@@ -154,17 +139,16 @@ Source: Euromonitor, J.P. Morgan estimates
 
 # 1) Affordability & scale (availability)
 
-- A foundation for higher penetration and market share gains. The current store network in China points to a very high correlation between pricing and scale. Chinese consumers are highly price sensitive for non-staple goods, and this is further amplified during a deflationary period.   
+- A foundation for higher penetration and market share gains. The current store network in China points to a very high correlation between pricing and scale. Chinese consumers are highly price sensitive for non-staple goods, and this is further amplified during a deflationary period.
 In the tea and coffee retail business, Mixue (and its Lucky Cup brand), Cotti and Luckin have collectively deployed this strategy in the past few years with aggressive low-price offerings and/or long-lasting, large-scale promotions.
 
-Store count vs average ticket size - tea brands   
-![](images/ace6c51d69ec01d3176224f774ed6d4401333a8ee6f1aa56da05b82ab0f56faf.jpg)  
+Store count vs average ticket size - tea brands
+![](images/ace6c51d69ec01d3176224f774ed6d4401333a8ee6f1aa56da05b82ab0f56faf.jpg)
 Note: All store # data as of end-Dec 2025, per Zhaimen Source: Zhaimen, J.P. Morgan.
 
-Store count vs average ticket size - coffee brands   
-![](images/2577d75278e61717fc36462ca8ea4a59485c6a540095a68dba7c6ac726dc2094.jpg)  
-Note: All store # data as of end-Dec 2025, per Zhaimen  
-Source: Zhaimen, J.P. Morgan.
+Store count vs average ticket size - coffee brands
+![](images/2577d75278e61717fc36462ca8ea4a59485c6a540095a68dba7c6ac726dc2094.jpg)
+Note: All store # data as of end-Dec 2025, per Zhaimen
 
 # Competitive landscape
 
@@ -172,18 +156,16 @@ Source: Zhaimen, J.P. Morgan.
 
 # 1) Affordability & scale (availability)
 
-- A faster pace of expansion, especially into lower-tier markets, provides better availability for consumers in under-penetrated markets. The early movers also enjoy advantages in consumer perception.   
+- A faster pace of expansion, especially into lower-tier markets, provides better availability for consumers in under-penetrated markets. The early movers also enjoy advantages in consumer perception.
 - Mixue Group is clearly a leading player, with tier-3 and below store counts of $68\%$ / $56\%$ for Lucky Cup brand and Mixue brand. Guming is also leading peers, as it is rooted in and well penetrated in low-tier markets in the coastal provinces.
 
-Store distribution by city tier - tea brands   
-![](images/8e546486b9b4ef7db5d28914405eaa4926c6b2cafe74d75ab522d80ab4b59cd5.jpg)  
-Note: Data as of end-Dec 2025.   
-Source: Zhaimen, J.P. Morgan.
+Store distribution by city tier - tea brands
+![](images/8e546486b9b4ef7db5d28914405eaa4926c6b2cafe74d75ab522d80ab4b59cd5.jpg)
+Note: Data as of end-Dec 2025.
 
-Store distribution by city tier - coffee brands   
-![](images/66835e6adf9763a62e2ba252cca177bcd1b0b844ecd1f41c7473c98119f4b908.jpg)  
-Note: Data as of end-Dec 2025.   
-Source: Zhaimen, J.P. Morgan.
+Store distribution by city tier - coffee brands
+![](images/66835e6adf9763a62e2ba252cca177bcd1b0b844ecd1f41c7473c98119f4b908.jpg)
+Note: Data as of end-Dec 2025.
 
 # Competitive landscape
 
@@ -191,7 +173,7 @@ Source: Zhaimen, J.P. Morgan.
 
 # 2) Supply chain
 
-- As the industry evolves towards a healthier product lineup over time, we believe short shelf-life fruit, fresh milk and tea will make up a higher portion of products. Fast-growing distribution networks and a longer delivery radius also give rise to questions about supply-chain management. In a period of fast expansion, we think the supply chain is critical.   
+- As the industry evolves towards a healthier product lineup over time, we believe short shelf-life fruit, fresh milk and tea will make up a higher portion of products. Fast-growing distribution networks and a longer delivery radius also give rise to questions about supply-chain management. In a period of fast expansion, we think the supply chain is critical.
 Guming has a leading advantage among peers. Guming has 22 warehouses and more than 300 vehicles equipped with specialized equipment that can precisely control temperature throughout the process, enabling two-day cold-chain delivery in China to $97\%$ of stores every two days (industry average: four days).
 
 # 3) Branding & marketing
@@ -200,50 +182,45 @@ While not denying the importance of brand equity in the long run, the current ma
 
 # Chagee's premium brand image and Mixue's well-recognised IP
 
-![](images/1c88fe81efcbb07cd6730fc415fcac291cae2fc1678f0e9ea911a011540ea457.jpg)  
+![](images/1c88fe81efcbb07cd6730fc415fcac291cae2fc1678f0e9ea911a011540ea457.jpg)
 Chagee
 
-![](images/df47c92ce5b10640eb7a0eb9d955d2b106ea5267072f943de7c0bd8725991d6a.jpg)  
+![](images/df47c92ce5b10640eb7a0eb9d955d2b106ea5267072f943de7c0bd8725991d6a.jpg)
 Mixue
 
 # 2025 new collaboration products from Luckin and Starbucks
 
-![](images/9360d16b34ff3941ccc247a5046ed5e7cd7108052651438e0712e936e799bfe5.jpg)  
-Source: Company prospectus, websites and apps.
+![](images/9360d16b34ff3941ccc247a5046ed5e7cd7108052651438e0712e936e799bfe5.jpg)
 
 # Operational and financial comparison
 
 # Scale and store UE are the top two performance metrics.
 
-Mixue has the largest scale with 53k stores by end of Jun-2025 and the highest low-tier market exposure (Mixue / Lucky Cup: $56\%$ / $72\%$ stores in tier-3 and below cities, per Zhaimen data).   
-Luckin Coffee is the absolute leader in the coffee space in terms of scale with 26k stores by end of Jun-2025 (no. 2 in all FMD, only next to Mixue), thanks to its early-mover advantage and scale- and market share-oriented strategy.   
-There is a high correlation between scale and pricing, which partly explains why Chagee's scale is much smaller than the others.   
+Mixue has the largest scale with 53k stores by end of Jun-2025 and the highest low-tier market exposure (Mixue / Lucky Cup: $56\%$ / $72\%$ stores in tier-3 and below cities, per Zhaimen data).
+Luckin Coffee is the absolute leader in the coffee space in terms of scale with 26k stores by end of Jun-2025 (no. 2 in all FMD, only next to Mixue), thanks to its early-mover advantage and scale- and market share-oriented strategy.
+There is a high correlation between scale and pricing, which partly explains why Chagee's scale is much smaller than the others.
 ■ Scalability needs to be built on a solid store UE, otherwise the chance of running off track will be high, and this could be damaging.
 
-Mixue, Lucky Cup and Guming are more heavily skewed to low-tier markets than their peers   
-![](images/d530f46884ae6cc2c2fda88a21de1b384f19fa59fc88887b7ed6757fd93f73a0.jpg)  
-Source: Zhaimen, J.P. Morgan
+Mixue, Lucky Cup and Guming are more heavily skewed to low-tier markets than their peers
+![](images/d530f46884ae6cc2c2fda88a21de1b384f19fa59fc88887b7ed6757fd93f73a0.jpg)
 
-We expect Guming and Lucky Cup to further grow store count by $50 - 65\%$ in the next two years   
-![](images/13d0886f1af1cd10a2c66f2243a2d28c4e6dd2ef96c5e88b7ed8048440779d2f.jpg)  
-Source: J.P. Morgan estimates.
+We expect Guming and Lucky Cup to further grow store count by $50 - 65\%$ in the next two years
+![](images/13d0886f1af1cd10a2c66f2243a2d28c4e6dd2ef96c5e88b7ed8048440779d2f.jpg)
 
 # Operational and financial comparison
 
-We expect Mixue (including Lucky Cup) and Luckin to maintain their fast expansion pace into 2026.   
-Guming is catching up very fast with a very balanced strategy and prudent operational management.   
-The pace of Chagee and Antea Jenny has been moderating as they focus more on store UE while going through internal adjustments.   
+We expect Mixue (including Lucky Cup) and Luckin to maintain their fast expansion pace into 2026.
+Guming is catching up very fast with a very balanced strategy and prudent operational management.
+The pace of Chagee and Antea Jenny has been moderating as they focus more on store UE while going through internal adjustments.
 - Starbucks China, upon completion of its announced transaction with Boyu Capital, may need to review product and pricing.
 
-Net store openings of key brands – Mixue and Luckin to maintain a fast pace; Guming to quickly catch up   
-![](images/a5121b93b75de8275c3f352a2de597934b8d720b71587e9afb3898ddb46c36ff.jpg)  
-Source: Company reports, J.P. Morgan, company guidance for Not Covered companies (Antea Jenny, ChaPanda)
+Net store openings of key brands – Mixue and Luckin to maintain a fast pace; Guming to quickly catch up
+![](images/a5121b93b75de8275c3f352a2de597934b8d720b71587e9afb3898ddb46c36ff.jpg)
 
-Luckin has a higher mix of directly operated stores; Chagee will likely maintain $400+$ direct stores; others among our coverage mainly rely on franchisees   
+Luckin has a higher mix of directly operated stores; Chagee will likely maintain $400+$ direct stores; others among our coverage mainly rely on franchisees
 
 <table><tr><td rowspan="2">Rmb mn</td><td colspan="4">Luckin</td><td colspan="4">Guming</td><td colspan="4">Mixue</td><td colspan="4">Chagee</td></tr><tr><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td><td>2023</td><td>2024</td><td>2025e</td><td>2026e</td></tr><tr><td>Store network</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Total store #</td><td>16,248</td><td>22,340</td><td>30,764</td><td>36,730</td><td>9,001</td><td>9,914</td><td>13,214</td><td>16,714</td><td>37,565</td><td>46,479</td><td>56,029</td><td>65,029</td><td>3,511</td><td>6,440</td><td>7,410</td><td>7,925</td></tr><tr><td>YoY%</td><td>98%</td><td>37%</td><td>38%</td><td>19%</td><td>35%</td><td>10%</td><td>33%</td><td>26%</td><td>30%</td><td>24%</td><td>21%</td><td>16%</td><td>223%</td><td>83%</td><td>15%</td><td>7%</td></tr><tr><td>Franchise store #</td><td>5,620</td><td>7,749</td><td>10,782</td><td>13,169</td><td>8,995</td><td>9,907</td><td>13,206</td><td>16,705</td><td>37,516</td><td>46,458</td><td>56,012</td><td>65,012</td><td>3,472</td><td>6,271</td><td>7,021</td><td>7,516</td></tr><tr><td>Directly-operated store #</td><td>10,628</td><td>14,591</td><td>19,982</td><td>23,562</td><td>6</td><td>7</td><td>8</td><td>9</td><td>49</td><td>21</td><td>17</td><td>17</td><td>39</td><td>169</td><td>389</td><td>409</td></tr><tr><td>Net open YoY</td><td>8,034</td><td>6,092</td><td>8,424</td><td>5,966</td><td>2,332</td><td>913</td><td>3,300</td><td>3,500</td><td>8,582</td><td>8,914</td><td>9,550</td><td>9,000</td><td>2,424</td><td>2,929</td><td>970</td><td>515</td></tr><tr><td>Franchise store #</td><td>3,058</td><td>2,129</td><td>3,033</td><td>2,387</td><td>2,331</td><td>912</td><td>3,299</td><td>3,499</td><td>8,587</td><td>8,942</td><td>9,554</td><td>9,000</td><td>2,415</td><td>2,799</td><td>750</td><td>495</td></tr><tr><td>Directly-operated store #</td><td>4,976</td><td>3,963</td><td>5,391</td><td>3,580</td><td>1</td><td>1</td><td>1</td><td>1</td><td>-5</td><td>-28</td><td>-4</td><td>0</td><td>9</td><td>130</td><td>220</td><td>20</td></tr></table>
 
-Source: Company data, J.P. Morgan estimates.
 
 # Operational and financial comparison
 
@@ -251,85 +228,76 @@ Franchisees care most about brand momentum, store traffic and profitability.
 
 A lower entry-barrier, attractive margins and a shorter investment return period should be highly appreciated by franchisees.
 
-- Total initial investment, which we consider a proxy for entry barriers, for each brand in descending order: Chagee (Rmb 860k) > Guming (Rmb 460k including coffee machine) > Luckin (Rmb 415k) > Mixue (Rmb 330k).   
-Operating margin: Luckin self-operated stores $(19\%) >$ Chagee $(18\%) >$ Luckin partnership stores $=$ Guming $=$ Mixue (all $15 - 16\%$ ).   
+- Total initial investment, which we consider a proxy for entry barriers, for each brand in descending order: Chagee (Rmb 860k) > Guming (Rmb 460k including coffee machine) > Luckin (Rmb 415k) > Mixue (Rmb 330k).
+Operating margin: Luckin self-operated stores $(19\%) >$ Chagee $(18\%) >$ Luckin partnership stores $=$ Guming $=$ Mixue (all $15 - 16\%$ ).
 - Return period: Luckin's directly-operated stores (10 months) $<$ Guming (14 months) $<$ Chagee (15 months) $<$ Luckin partnership stores = Mixue (19 months)
 
-Store UE and return period comparison   
+Store UE and return period comparison
 
 <table><tr><td rowspan="2">Rmb</td><td colspan="2">Luckin</td><td rowspan="2">Mixue
 Franchisee</td><td rowspan="2">Guming
 Franchisee</td><td rowspan="2">Chagee
 Franchisee</td></tr><tr><td>Partnership store</td><td>Self-op store</td></tr><tr><td>Total initial investment</td><td>415,000</td><td>368,000</td><td>326,800</td><td>460,000</td><td>860,800</td></tr><tr><td>Initial capex</td><td>395,000</td><td>368,000</td><td>310,000</td><td>460,000</td><td>819,800</td></tr><tr><td>- Store renovation</td><td>100,000</td><td>130,000</td><td>100,000</td><td>100,000</td><td>400,000</td></tr><tr><td>- Purchase of equipments</td><td>160,000</td><td>160,000</td><td>120,000</td><td>200,000</td><td>150,000</td></tr><tr><td>- Purchase of goods</td><td>60,000</td><td>78,000</td><td>70,000</td><td>50,000</td><td>150,000</td></tr><tr><td>- Security deposits</td><td>75,000</td><td>-</td><td>20,000</td><td>10,000</td><td>50,000</td></tr><tr><td>- Initial franchise fee</td><td></td><td>-</td><td></td><td>100,000</td><td>69,800</td></tr><tr><td>Recurring annual fee</td><td>20,000</td><td></td><td>16,800</td><td>33,333</td><td>41,000</td></tr><tr><td>- Franchise fee</td><td>-</td><td></td><td>10,000</td><td>33,333</td><td>38,000</td></tr><tr><td>- Management/training &amp; others</td><td>20,000</td><td></td><td>6,800</td><td>:</td><td>3,000</td></tr><tr><td>Daily cups sold</td><td>387</td><td>500</td><td>614</td><td>430</td><td>550</td></tr><tr><td>ASP (Rmb)</td><td>12.5</td><td>12.5</td><td>6.9</td><td>17.3</td><td>20.0</td></tr><tr><td>Daily GMV</td><td>4,847</td><td>6,267</td><td>4,226</td><td>7,455</td><td>11,000</td></tr><tr><td>Monthly GMV</td><td>145,400</td><td>188,017</td><td>126,774</td><td>223,642</td><td>330,000</td></tr><tr><td>Gross profit</td><td>63,976</td><td>82,728</td><td>44,371</td><td>89,457</td><td>158,400</td></tr><tr><td>Gross margin</td><td>44.0%</td><td>44.0%</td><td>35.0%</td><td>40.0%</td><td>48.0%</td></tr><tr><td>Monthly Opex</td><td>41,333</td><td>46,534</td><td>25,750</td><td>54,792</td><td>99,000</td></tr><tr><td>Labor cost</td><td>20,500</td><td>26,792</td><td>18,750</td><td>24,601</td><td>39,600</td></tr><tr><td>Labor cost as % of GMV</td><td>14.1%</td><td>14.3%</td><td>14.8%</td><td>11.0%</td><td>12.0%</td></tr><tr><td>Rental cost</td><td>15,833</td><td>14,101</td><td>5,000</td><td>11,182</td><td>26,400</td></tr><tr><td>Rental cost as % of GMV</td><td>10.9%</td><td>7.5%</td><td>3.9%</td><td>5.0%</td><td>8.0%</td></tr><tr><td>Utility &amp; other cost</td><td>5,000</td><td>5,641</td><td>2,000</td><td>19,010</td><td>33,000</td></tr><tr><td>Utility &amp; others as % of GMV</td><td>3.4%</td><td>3.0%</td><td>1.6%</td><td>8.5%</td><td>10.0%</td></tr><tr><td>Operating profit</td><td>22,643</td><td>36,193</td><td>18,621</td><td>34,664</td><td>59,400</td></tr><tr><td>Operating margin</td><td>15.6%</td><td>19.3%</td><td>14.7%</td><td>15.5%</td><td>18.0%</td></tr><tr><td>Recurring annual fee</td><td>20,000</td><td>-</td><td>16,800</td><td>33,333</td><td>41,000</td></tr><tr><td>Annualized net profit</td><td>251,713</td><td>434,320</td><td>206,651</td><td>382,640</td><td>671,800</td></tr><tr><td>Investment return period (month)</td><td>20</td><td>10</td><td>19</td><td>14</td><td>15</td></tr></table>
 
-Note: Initial investment per company website; calculations based on channel checks and our estimates. As of the latest available data for each brand.   
-Source: Company data, J.P. Morgan estimates.
+Note: Initial investment per company website; calculations based on channel checks and our estimates. As of the latest available data for each brand.
 
 # Operational and financial comparison
 
-Net opening pace diverging – Guming accelerating, Luckin moderating, Chagee to slow down (focusing more on store UE)   
-![](images/4011a93c049166c55a6410617903b851d4c024654eb06377c091259acb6fa4fc.jpg)  
-Source: Company data, J.P. Morgan estimates.
+Net opening pace diverging – Guming accelerating, Luckin moderating, Chagee to slow down (focusing more on store UE)
+![](images/4011a93c049166c55a6410617903b851d4c024654eb06377c091259acb6fa4fc.jpg)
 
-Gross margins to be largely maintained (ex-Chagee) – improvement yoy on economies of scale   
-![](images/715b37dd34d1220bb52ef9e4ee305572163a3c27d97c99a75bee2b0edf473be1.jpg)  
-Source: Company data, J.P. Morgan estimates.
+Gross margins to be largely maintained (ex-Chagee) – improvement yoy on economies of scale
+![](images/715b37dd34d1220bb52ef9e4ee305572163a3c27d97c99a75bee2b0edf473be1.jpg)
 
-Daily cups sold boosted by delivery subsidies (Alibaba, Meituan, JD) in 2025 – a high base for the year ahead   
-![](images/374da4ecbbb5232c25e609e355ef5ba4b24683e2d42994cf53d8a35d9b8ad55e.jpg)  
-Source: Company data, J.P. Morgan estimates.
+Daily cups sold boosted by delivery subsidies (Alibaba, Meituan, JD) in 2025 – a high base for the year ahead
+![](images/374da4ecbbb5232c25e609e355ef5ba4b24683e2d42994cf53d8a35d9b8ad55e.jpg)
 
-Operating margin to stay largely stable; Chagee to see a dip in 2025 due to upfront cost for overseas market   
-![](images/f35a2be72b3a08e41674d040985d17a87419c6ff531b2947f50487c3b9b03c05.jpg)  
-Source: Company data, J.P. Morgan estimates.
+Operating margin to stay largely stable; Chagee to see a dip in 2025 due to upfront cost for overseas market
+![](images/f35a2be72b3a08e41674d040985d17a87419c6ff531b2947f50487c3b9b03c05.jpg)
 
 # Catalysts ahead
 
 # 1) Innovation, expansion, fusion
 
-- FMD companies have pushed product innovation to new heights in 2025. Third-party surveys show there were an average of 2.5-2.6 new SKUs launched per month per brand.   
-We estimate that new launches from Luckin and Cotti could reach 120 and 100 in full-year 2025, respectively. Other local players including Heytea and Guming could roll out over 50 new SKUs in 2025, far above international brands (Starbucks & Peet's around or below 30).   
+- FMD companies have pushed product innovation to new heights in 2025. Third-party surveys show there were an average of 2.5-2.6 new SKUs launched per month per brand.
+We estimate that new launches from Luckin and Cotti could reach 120 and 100 in full-year 2025, respectively. Other local players including Heytea and Guming could roll out over 50 new SKUs in 2025, far above international brands (Starbucks & Peet's around or below 30).
 - Category expansion: More brands are branching into coffee, milk, bakery and light meals, including Mixue, Guming, etc..
 
-Survey results show an average of 2.5-2.6 new SKUs per brand per month in 2025 YTD   
+Survey results show an average of 2.5-2.6 new SKUs per brand per month in 2025 YTD
 
 <table><tr><td></td><td>Teahouse</td><td>Coffeehouse</td><td>Coffee</td><td>Non-coffee</td></tr><tr><td>Surveyed brand # (sample size)</td><td>73</td><td>32</td><td></td><td></td></tr><tr><td>No. of total new SKUs</td><td>1,305</td><td>707</td><td>539</td><td>168</td></tr><tr><td>New SKU# per brand in the period</td><td>18</td><td>22</td><td>17</td><td>5</td></tr><tr><td>New SKU# per brand per month</td><td>2.6</td><td>2.5</td><td>1.9</td><td>0.6</td></tr><tr><td>- Manner Coffee</td><td></td><td>4.2</td><td></td><td></td></tr><tr><td>- Peet&#x27;s</td><td></td><td>2.7</td><td></td><td></td></tr><tr><td>- Cotti</td><td></td><td>2.0</td><td></td><td></td></tr><tr><td>- Lucky Cup</td><td></td><td>1.6</td><td></td><td></td></tr><tr><td>- Luckin</td><td colspan="4">研报数据加V:</td></tr><tr><td></td><td></td><td>1.2</td><td></td><td></td></tr></table>
 
-Note: As of 9M25.   
-Source: Canyin 88, J.P. Morgan estimates.
+Note: As of 9M25.
 
 # Our reading from Manner and Heytea's 2025 new SKUs? With fusion everything is possible
 
-Manner   
-![](images/c8011e979c4e8c11be25a69afddf44effce84c52418089f5b752f9556b5519f5.jpg)  
-Source: Company websites, Company Apps, J.P. Morgan.
+Manner
+![](images/c8011e979c4e8c11be25a69afddf44effce84c52418089f5b752f9556b5519f5.jpg)
 
-![](images/534fbef9e08df679e6e17501235ef9b62ddfc2a2205ded435093b49f833093ae.jpg)  
-Heytea   
+![](images/534fbef9e08df679e6e17501235ef9b62ddfc2a2205ded435093b49f833093ae.jpg)
+Heytea
 Creative new products with food, seasoning and spirits
 
 # Catalysts ahead
 
 # 2) Starbucks China deal and implications
 
-- What does it mean for Starbucks in China? Starbucks China's value could be further unlocked and we believe change for a successful turnaround needs: (1) more smaller stores in low-tier markets; and (2) more attractive prices.   
-- Implications for China's FMD sector?   
-(1) the low-tier market will be the key battlefield, as only $13\%$ stores are located in tier 3 and lower tier city now.   
+- What does it mean for Starbucks in China? Starbucks China's value could be further unlocked and we believe change for a successful turnaround needs: (1) more smaller stores in low-tier markets; and (2) more attractive prices.
+- Implications for China's FMD sector?
+(1) the low-tier market will be the key battlefield, as only $13\%$ stores are located in tier 3 and lower tier city now.
 (2) the price advantage of local players could become less attractive, if Starbucks were to further cut prices or launch new products in a lower price range.
 
-Low-tier markets are set to lead the growth with $22\%$ GMV CAGR in 2024-2028E (accounting for $52\%$ of total GMV)   
-![](images/a6e9517a1acb1bcc23d4eeab49f54993a90d0f6d940aa102b2252695564e36ef.jpg)  
-Source: CIC, J.P. Morgan estimates.
+Low-tier markets are set to lead the growth with $22\%$ GMV CAGR in 2024-2028E (accounting for $52\%$ of total GMV)
+![](images/a6e9517a1acb1bcc23d4eeab49f54993a90d0f6d940aa102b2252695564e36ef.jpg)
 
-Tier-3 and below cities account for $37 \%$ of total (outpacing high- tier cities) - set to become the next battlefield   
-![](images/df459e108fe783762b890028ac01af4c302c405cc487798de0943c35481fa3c0.jpg)  
+Tier-3 and below cities account for $37 \%$ of total (outpacing high- tier cities) - set to become the next battlefield
+![](images/df459e108fe783762b890028ac01af4c302c405cc487798de0943c35481fa3c0.jpg)
 Note: As of Oct 2025. Source: Canyin 88, J.P. Morgan.
 
 Total GMV of FMD sector in China
 
-Mid- to low-priced (<Rmb20 / $3) categories to maintain over 20% GMV CAGR in 2024-2028E   
-![](images/0eb5476c5c66e83963bbf3e73bd7274190a5ba4d07785f7035aa42150f860a64.jpg)  
-Source: CIC, J.P. Morgan estimates.
+Mid- to low-priced (<Rmb20 / $3) categories to maintain over 20% GMV CAGR in 2024-2028E
+![](images/0eb5476c5c66e83963bbf3e73bd7274190a5ba4d07785f7035aa42150f860a64.jpg)
 
 # Catalysts ahead
 
@@ -337,15 +305,15 @@ Source: CIC, J.P. Morgan estimates.
 
 # What happened?
 
-- On Jan 8, Alibaba communicated with the market their plan to step up investment in food delivery/quick commerce. The investment cycle and budget seem to be beyond the original expectations of the market. On the same day, Guming (1364 HK) went up by $6\%$ (vs Index $-1\%$ ), and Chagee (CHA US) dropped by $4\%$ (vs Index $+0.01\%$ ), a reaction to a longer-than-expected subsidy cycle, which is positive for most milk tea brands, but negative for Chagee.   
+- On Jan 8, Alibaba communicated with the market their plan to step up investment in food delivery/quick commerce. The investment cycle and budget seem to be beyond the original expectations of the market. On the same day, Guming (1364 HK) went up by $6\%$ (vs Index $-1\%$ ), and Chagee (CHA US) dropped by $4\%$ (vs Index $+0.01\%$ ), a reaction to a longer-than-expected subsidy cycle, which is positive for most milk tea brands, but negative for Chagee.
 - On Jan 9, after market close, China's State Council announced plans to launch an investigation and assessment of the country's food delivery platforms, aiming to promote lawful, compliant and fair competition within the food delivery service industry. Post the announcement, Meituan, Alibaba, and JD.Com separately issued statements saying they will cooperate fully with the investigation.
 
 # Our take: back to organic
 
 Investment thesis for the China FMD sector is now leaning more towards organic fundamentals and away from the external swing factors. We expect to see more market discussions on the basics instead of the on-and-off of delivery subsidies.
 
-- SSSG held up well in 4Q25, a low season. Overall subsidy scale for the sector has come down a lot from the peak in the summer, a mixed result of both seasonality and a more targeted and refined strategy towards meals instead of coffee & tea beverages. Leading companies' SSSG were maintained at a very decent DD level, only slightly moderated from the peak, which is better than many investors had worried about.   
-- Product innovation to boost organic growth. Guming (OW, top pick) once again proved its capability in product innovation and supply chain by successfully launching a few new series during Nov-Dec 2025 - SSSG held up well at high-teens in 4Q25 (vs. $20\%$ in 3Q). ChaPanda (not covered) also realized DD growth with a few topical new launches in 4Q25.   
+- SSSG held up well in 4Q25, a low season. Overall subsidy scale for the sector has come down a lot from the peak in the summer, a mixed result of both seasonality and a more targeted and refined strategy towards meals instead of coffee & tea beverages. Leading companies' SSSG were maintained at a very decent DD level, only slightly moderated from the peak, which is better than many investors had worried about.
+- Product innovation to boost organic growth. Guming (OW, top pick) once again proved its capability in product innovation and supply chain by successfully launching a few new series during Nov-Dec 2025 - SSSG held up well at high-teens in 4Q25 (vs. $20\%$ in 3Q). ChaPanda (not covered) also realized DD growth with a few topical new launches in 4Q25.
 - Branching into more business to support store UE. 2025 was the first year that many tea brands started to pilot and launch coffee drinks. Coffee contributed nearly $20\%$ of total cups sold for Guming. Industry leaders are also actively exploring new growth areas, such as bakery (Guming, Luckin), breakfast (Mixue), ice cream (Heytea), snacks and blindbox (Mixue).
 
 # Catalysts ahead
@@ -358,55 +326,50 @@ Luckin entered the US market with two pickup-only stores in New York City on Jun
 
 Luckin Coffee store near New York University
 
-![](images/278288ee2caadba100469d4f4e820313e79ec1be129867486d3563a3a8a460a7.jpg)  
-Source: Company website.
+![](images/278288ee2caadba100469d4f4e820313e79ec1be129867486d3563a3a8a460a7.jpg)
 
 Mixue opened its first US store in Los Angeles on Dec 20, 2025, followed by 2 stores in New York on Dec 25.
 
 A staff member cuts the ribbon during the opening ceremony of Mixue Group's first store in the US in Hollywood, Los Angeles
 
-![](images/42e6387c3638aebdb6d01aeacf267b5c22368565be83deb3b6363e1a499e8225.jpg)  
-Source: China Daily.
+![](images/42e6387c3638aebdb6d01aeacf267b5c22368565be83deb3b6363e1a499e8225.jpg)
 
 # Takeaways from Jan 2026 expert call: positive
 
 We hosted an expert call on 9th Jan to understand the dynamics before and after the subsidy war, brand momentum, and outlook (mainly for Mixue and Guming). Key takeaways include:
 
-- Delivery order mix is likely to normalize in 2026. For stores owned by the speaker, the delivery order mix was $28\%$ in 2024, which reached $65\%$ during Jun-Jul 2025 thanks to the subsidy campaign, and then fell to $33 - 35\%$ during Nov-Dec 2025 due to seasonality. The speaker expects the delivery mix to be around $40\%$ in 2026, on par with the full-year average for 2025.   
+- Delivery order mix is likely to normalize in 2026. For stores owned by the speaker, the delivery order mix was $28\%$ in 2024, which reached $65\%$ during Jun-Jul 2025 thanks to the subsidy campaign, and then fell to $33 - 35\%$ during Nov-Dec 2025 due to seasonality. The speaker expects the delivery mix to be around $40\%$ in 2026, on par with the full-year average for 2025.
 - Store UE improved but not only due to 3P traffic. The speaker shared that the daily GMV of his Mixue stores saw $18\%$ YoY growth in 2025. ASP per cup slightly increased from RMB 6.4 to 6.5, but AOV increased by $18\%$ due to the richer offerings of non-beverage products (snacks, blind box, etc.). The implied number of items per order increased from 1.7 to 2.0, up by $16\%$ YoY. Payback period improved by approximately one month to 15 months in 2025. Store earnings increased YoY, although total OPM $(11\%)$ was diluted by a higher mix of delivery orders (commission and delivery fee = $12\%$ of GMV) and a lower mix of non-delivery orders (OPM $16\%$ ).
 
-Store metrics for the stores operated by the speaker   
+Store metrics for the stores operated by the speaker
 
 <table><tr><td></td><td></td><td>2024</td><td>2025</td><td>YoY</td><td>Jun-Jul 2025</td><td>4Q25</td></tr><tr><td colspan="7">Mixue</td></tr><tr><td>Daily GMV per store (Rmb k)</td><td>日销(千)</td><td>3.9</td><td>4.6</td><td>18%</td><td>5.0</td><td></td></tr><tr><td>Delivery mix</td><td>外卖单占比</td><td>28%</td><td>40%</td><td>12ppt</td><td>65%</td><td>33%-35%</td></tr><tr><td>ASP (Rmb per cup)</td><td>杯单价</td><td>6.4</td><td>6.5</td><td>1.6%</td><td></td><td></td></tr><tr><td>AOV (Rmb)</td><td>客单价</td><td>11</td><td>13</td><td>18%</td><td></td><td></td></tr><tr><td>No. of items per order</td><td>连带率</td><td>1.7</td><td>2.0</td><td>16%</td><td></td><td></td></tr><tr><td>Daily cup volume (cups)</td><td>杯量</td><td>609</td><td>708</td><td>16%</td><td></td><td></td></tr><tr><td>Payback period (month)</td><td>回本期(月)</td><td>16.0</td><td>15.3</td><td>c.1 month</td><td></td><td></td></tr><tr><td colspan="7">Lucky Cup</td></tr><tr><td>Daily GMV per store (Rmb k)</td><td></td><td>2.5</td><td></td><td></td><td></td><td>3.1</td></tr><tr><td>Delivery mix</td><td></td><td>30%</td><td>55%</td><td>25ppt</td><td></td><td></td></tr></table>
 
-Source: Expert speaker, J.P. Morgan.
 
 # Takeaways from Jan 2026 expert call: positive
 
 # - Fast expansion to continue into 2026 with ambitions in ASEAN and Latin America
 
-- Mixue's domestic and Lucky Cup should be largely inline with market expectations.   
-ASEAN remains a top priority for overseas business for Mixue, after a major restructuring in 2025.   
+- Mixue's domestic and Lucky Cup should be largely inline with market expectations.
+ASEAN remains a top priority for overseas business for Mixue, after a major restructuring in 2025.
 - The group has set a target to bring the total store count in ASEAN to 15k by 2029-3030, implying a CAGR of $25 - 32\%$ .
 
 # Product innovation and supply chain are critical.
 
-- Guming's new series (cassava and taro with milk) launched in Nov-2025 was a good example, a combined result of deep investment and know-how in the upstream supply chain, store SOP and marketing.   
+- Guming's new series (cassava and taro with milk) launched in Nov-2025 was a good example, a combined result of deep investment and know-how in the upstream supply chain, store SOP and marketing.
 - Mixue has been more reliant on classic menu and has lagged behind on innovation. Mixue has already improved a lot with monthly new launches in 2025, and has now set a $20\%$ GMV contribution target for each new product launch.
 
-Store count estimate   
+Store count estimate
 
 <table><tr><td>Store # (k)</td><td>2025</td><td>2026</td><td>YoY</td><td colspan="4">2026 estimates</td></tr><tr><td>Year-end</td><td>estimate</td><td>estimate</td><td></td><td>Net openings</td><td>New openings</td><td>Closures</td><td>Closure rate</td></tr><tr><td>Mixue brand</td><td>52.7</td><td>58.7</td><td>11%</td><td>6.0</td><td>9.5</td><td>3.5</td><td></td></tr><tr><td>Domestic</td><td>47.8</td><td>52.8</td><td>10%</td><td>5.0</td><td>8.0</td><td>3.0</td><td>6.3%</td></tr><tr><td>Overseas</td><td>4.9</td><td>5.9</td><td>20%</td><td>1.0</td><td>1.5</td><td>0.5</td><td>10.6%</td></tr><tr><td>Lucky Cup</td><td>11.0</td><td>14.0</td><td>27%</td><td>3.0</td><td>5.0</td><td>2.0</td><td>18.2%</td></tr><tr><td>Group total</td><td>63.7</td><td>72.7</td><td>14%</td><td>9.0</td><td>14.5</td><td>5.5</td><td></td></tr></table>
 
-Source: Expert, J.P. Morgan.
 
 # Recent new product launches of Guming
 
 ![](images/eaa0840948f8d139e089a6c6175e76a2d252a08c01613a02b444ee9784a549ec.jpg)
 
-Source: Guming mini program.
 
-Mixue's overseas store expansion   
+Mixue's overseas store expansion
 
 <table><tr><td>Geography</td><td>Future targets</td></tr><tr><td>ASEAN</td><td>No. 1 focus market. Currently c.5k stores (payback period 13 months), target to open 1.5k new stores in 2026 and target a total of 15k stores by 2029 or 2030, implying a CAGR of 25-32% (from 2025).</td></tr><tr><td>Japan/Korea</td><td>Opened 50 stores in 2025; payback period c. 2 years.</td></tr><tr><td>The Belt and Road countries</td><td>Plans to open 500-800 stores in the next 2-3 years.</td></tr><tr><td>North America</td><td>Focus on branding in early stage; TAM is estimated to be 1,500 stores.</td></tr><tr><td>South America</td><td>No.2 focus market. Target to open 1,000+ stores in 3 years.</td></tr></table>
 
@@ -414,50 +377,38 @@ Mixue's overseas store expansion
 
 We like Luckin for its consumer-centered vision, market-share-oriented growth strategy, and strong digitalization. Luckin is one of our top picks in the China FMD sector. Initiate at OW.
 
-Consumer-centered vision. Luckin is well equipped with high quality, convenience, affordability, and technology, utilizing mobile apps and big data to provide a convenient and cashless experience, which also paves the way for better digitalization and user engagement in the private domain.   
-■ Digitalization enables iteration. With big data, trial and error, and fast iteration, Luckin is able to identify the most popular flavors, toppings, and concepts with different user cohorts in different markets, supporting a higher hit rate.   
-Top class hit rate and blockbuster creator. Luckin is significantly ahead of its peers in new product launches with~5-6 new products per month vs its peers' average of 1-2 launches per month, per Zhaimen, with high hit rate for blockbusters – from Coconut Latte (Apr 2021), Orange Americano (2022), to Brown Butter Latte (Sep 2023), all becoming well-known signature coffee products for Luckin.   
+Consumer-centered vision. Luckin is well equipped with high quality, convenience, affordability, and technology, utilizing mobile apps and big data to provide a convenient and cashless experience, which also paves the way for better digitalization and user engagement in the private domain.
+■ Digitalization enables iteration. With big data, trial and error, and fast iteration, Luckin is able to identify the most popular flavors, toppings, and concepts with different user cohorts in different markets, supporting a higher hit rate.
+Top class hit rate and blockbuster creator. Luckin is significantly ahead of its peers in new product launches with~5-6 new products per month vs its peers' average of 1-2 launches per month, per Zhaimen, with high hit rate for blockbusters – from Coconut Latte (Apr 2021), Orange Americano (2022), to Brown Butter Latte (Sep 2023), all becoming well-known signature coffee products for Luckin.
 Market share-oriented growth strategy. We forecast Luckin to add 4.8k and 3.5k stores in each of the next two years to reach 39k stores by end-2027. Although more players are entering the market (Guming, Cotti, Lucky Cup, etc.), we believe the pie is growing fast and should be big enough for Luckin to maintain and further expand market share with its early-mover advantage, mindshare and big data.
 
 # Luckin (OW): Brewing to be the next coffee giant
 
-Total stores reached 29k: 19k direct-operated stores and over 10k partnership stores   
-![](images/783731ab2ab6be431ed1140dc686d17346dc3a56e66d32720ade89d95278ced6.jpg)  
-Source: Company data.
+Total stores reached 29k: 19k direct-operated stores and over 10k partnership stores
+![](images/783731ab2ab6be431ed1140dc686d17346dc3a56e66d32720ade89d95278ced6.jpg)
 
-Cumulative transacting customers reached 420mn, $36 \%$ higher YoY   
-![](images/22cb0e714f86593d2d8c51c966ab20f6285c61201be169ee8e85cfcf89eef0ce.jpg)  
-Source: Company data.
+Cumulative transacting customers reached 420mn, $36 \%$ higher YoY
+![](images/22cb0e714f86593d2d8c51c966ab20f6285c61201be169ee8e85cfcf89eef0ce.jpg)
 
-Net openings accelerated further in 3Q25, to 3k stores   
-![](images/be9b2f0b98ca62b3bcb3cfa9db213172d28bf16aa41cc5443c989dace75192c9.jpg)  
-Source: Company data.
-
-YoY growth in average monthly transacting customers reached 112mn, up $41\%$ YoY, an uptick from 1Q25 and 2Q25   
-![](images/0199afa112225c435aaac598f5003b8c9a50c848dbcdd90b1cbaca77339b5a5c.jpg)  
-Source: Company data.
+Net openings accelerated further in 3Q25, to 3k stores
+![](images/0199afa112225c435aaac598f5003b8c9a50c848dbcdd90b1cbaca77339b5a5c.jpg)
 
 # Luckin (OW): Brewing to be the next coffee giant
 
-Quarterly SSSG accelerated further in 3Q25, to $14.4\%$   
-![](images/a971ab10a6b70d036051ddb582ec0713b4a990e6fc5984571efe832932589ff1.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Quarterly SSSG accelerated further in 3Q25, to $14.4\%$
+![](images/a971ab10a6b70d036051ddb582ec0713b4a990e6fc5984571efe832932589ff1.jpg)
 
-The number of mature stores accounts for a higher percentage of the total, supporting SSSG   
-![](images/01a80a2e381d13d41d2f09dd469716fa90e319c14aecc188aeaad15befe1406f.jpg)  
-Source: Company data. Note: Mature store = store open for over four quarters
+The number of mature stores accounts for a higher percentage of the total, supporting SSSG
+![](images/01a80a2e381d13d41d2f09dd469716fa90e319c14aecc188aeaad15befe1406f.jpg)
 
-Revenue and YoY growth   
-![](images/14e0208ad5d72decd2498fde71242a33e4c584e55681e05946dfb7856741c91b.jpg)  
-Source: Company data.
+![](images/14e0208ad5d72decd2498fde71242a33e4c584e55681e05946dfb7856741c91b.jpg)
 
-Non-GAAP net income and margin trend   
-![](images/633c0cf934881f6baa61018915ed4ca1270dfcff738e5f46ae378ce7e3d9b4ad.jpg)  
-Source: Company data.
+Non-GAAP net income and margin trend
+![](images/633c0cf934881f6baa61018915ed4ca1270dfcff738e5f46ae378ce7e3d9b4ad.jpg)
 
 # Luckin (OW): Brewing to be the next coffee giant
 
-Key assumptions and operating metrics   
+Key assumptions and operating metrics
 
 <table><tr><td>FYE Dec 31 (Rmb mn)</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td colspan="6">Store count</td></tr><tr><td>Total number of stores</td><td>16,248</td><td>22,340</td><td>30,464</td><td>35,264</td><td>38,764</td></tr><tr><td>Self-operated stores</td><td>10,628</td><td>14,591</td><td>19,682</td><td>22,562</td><td>24,487</td></tr><tr><td>Partnership stores</td><td>5,620</td><td>7,749</td><td>10,782</td><td>12,702</td><td>14,277</td></tr><tr><td>China</td><td>16,218</td><td>22,289</td><td>30,323</td><td>35,043</td><td>38,463</td></tr><tr><td>Overseas</td><td>30</td><td>51</td><td>141</td><td>221</td><td>301</td></tr><tr><td>Total net addition</td><td>8,034</td><td>6,092</td><td>8,124</td><td>4,800</td><td>3,500</td></tr><tr><td>Self-operated stores</td><td>4,976</td><td>3,963</td><td>5,091</td><td>2,880</td><td>1,925</td></tr><tr><td>Partnership stores</td><td>3,058</td><td>2,129</td><td>3,033</td><td>1,920</td><td>1,575</td></tr><tr><td>China</td><td>8,004</td><td>6,071</td><td>8,034</td><td>4,720</td><td>3,420</td></tr><tr><td>Overseas</td><td>30</td><td>21</td><td>90</td><td>80</td><td>80</td></tr><tr><td colspan="6">Single store drivers外投行研报数据</td></tr><tr><td colspan="6">Self-operated stores</td></tr><tr><td>Average daily cups sold</td><td>456</td><td>451</td><td>471</td><td>450</td><td>450</td></tr><tr><td>YoY</td><td>27.8%</td><td>-1.1%</td><td>4.3%</td><td>-4.3%</td><td>0.0%</td></tr><tr><td>ASP per cup (Rmb)</td><td>13.2</td><td>12.3</td><td>12.5</td><td>12.4</td><td>12.4</td></tr><tr><td>YoY</td><td>-11.8%</td><td>-6.9%</td><td>1.4%</td><td>-0.7%</td><td>0.0%</td></tr><tr><td>Daily GMV (Rmb)</td><td>6,018</td><td>5,545</td><td>5,863</td><td>5,571</td><td>5,571</td></tr><tr><td>YoY</td><td>12.8%</td><td>-7.9%</td><td>5.7%</td><td>-5.0%</td><td>0.0%</td></tr><tr><td>Store-level OP margin</td><td>22.2%</td><td>18.9%</td><td></td><td></td><td></td></tr><tr><td>Group non-GAAP OP margin</td><td>13.1%</td><td>11.4%</td><td>11.9%</td><td>13.4%</td><td>13.5%</td></tr><tr><td colspan="6">Financials</td></tr><tr><td>Total net revenue</td><td>24,903</td><td>34,475</td><td>50,008</td><td>57,479</td><td>64,255</td></tr><tr><td>Revenues from product sales</td><td>18,677</td><td>26,730</td><td>38,200</td><td>44,742</td><td>49,831</td></tr><tr><td>Revenues from partnership stoi</td><td>6,226</td><td>7,745</td><td>11,808</td><td>12,737</td><td>14,425</td></tr><tr><td>YoY change</td><td>87%</td><td>38%</td><td>45%</td><td>15%</td><td>12%</td></tr><tr><td>Revenues from product sales</td><td>83%</td><td>43%</td><td>43%</td><td>17%</td><td>11%</td></tr><tr><td>Revenues from partnership stoi</td><td>103%</td><td>24%</td><td>52%</td><td>8%</td><td>13%</td></tr><tr><td>Non-GAAP net profit</td><td>3,174</td><td>3,298</td><td>4,484</td><td>5,799</td><td>6,657</td></tr><tr><td>YoY</td><td>203%</td><td>4%</td><td>36%</td><td>29%</td><td>15%</td></tr><tr><td>Net margin</td><td>12.7%</td><td>9.6%</td><td>9.0%</td><td>10.1%</td><td>10.4%</td></tr></table>
 
@@ -465,15 +416,12 @@ Key assumptions and operating metrics
 
 # Luckin (OW): Brewing to be the next coffee giant
 
-Key operational data by quarter - User engagement showing strong momentum   
+Key operational data by quarter - User engagement showing strong momentum
 
-<table><tr><td></td><td>1Q23</td><td>2Q23</td><td>3Q23</td><td>4Q23</td><td>1Q24</td><td>2Q24</td><td>3Q24</td><td>4Q24</td><td>1Q25</td><td>2Q25</td><td>3Q25</td><td>4Q25E</td></tr><tr><td colspan="13">Store count</td></tr><tr><td>Total number of stores</td><td>9,351</td><td>10,836</td><td>13,273</td><td>16,248</td><td>18,590</td><td>19,961</td><td>21,343</td><td>22,340</td><td>24,097</td><td>26,206</td><td>29,214</td><td>30,464</td></tr><tr><td>Self-operated stores</td><td>6,310</td><td>7,188</td><td>8,807</td><td>10,628</td><td>12,199</td><td>13,056</td><td>13,936</td><td>14,591</td><td>15,598</td><td>16,968</td><td>18,882</td><td>19,682</td></tr><tr><td>Partnership stores</td><td>3,041</td><td>3,648</td><td>4,466</td><td>5,620</td><td>6,391</td><td>6,905</td><td>7,407</td><td>7,749</td><td>8,499</td><td>9,238</td><td>10,332</td><td>10,782</td></tr><tr><td>China</td><td>9,349</td><td>10,829</td><td>13,255</td><td>16,218</td><td>18,558</td><td>19,924</td><td>21,298</td><td>22,289</td><td>24,032</td><td>26,117</td><td>29,096</td><td>30,323</td></tr><tr><td>Overseas</td><td>2</td><td>7</td><td>18</td><td>30</td><td>32</td><td>37</td><td>45</td><td>51</td><td>65</td><td>89</td><td>118</td><td>141</td></tr><tr><td>Total net addition QoQ</td><td>1,137</td><td>1,485</td><td>2,437</td><td>2,975</td><td>2,342</td><td>1,371</td><td>1,382</td><td>997</td><td>1,757</td><td>2,109</td><td>3,008</td><td>1,250</td></tr><tr><td>Self-operated stores</td><td>658</td><td>878</td><td>1,619</td><td>1,821</td><td>1,571</td><td>857</td><td>880</td><td>655</td><td>1,007</td><td>1,370</td><td>1,914</td><td>800</td></tr><tr><td>Partnership stores</td><td>479</td><td>602</td><td>818</td><td>1,154</td><td>771</td><td>514</td><td>502</td><td>342</td><td>750</td><td>739</td><td>1,094</td><td>450</td></tr><tr><td>China</td><td>1,135</td><td>1,480</td><td>2,426</td><td>2,963</td><td>2,340</td><td>1,366</td><td>1,374</td><td>991</td><td>1,743</td><td>2,085</td><td>2,979</td><td>1,227</td></tr><tr><td>Overseas</td><td>2</td><td>5</td><td>11</td><td>12</td><td>2</td><td>5</td><td>8</td><td>6</td><td>14</td><td>24</td><td>29</td><td>23</td></tr><tr><td>Total store count YoY%</td><td>42%</td><td>51%</td><td>69%</td><td>98%</td><td>99%</td><td>84%</td><td>61%</td><td>37%</td><td>30%</td><td>31%</td><td>37%</td><td>36%</td></tr><tr><td>Total store count QoQ%</td><td>14%</td><td>16%</td><td>22%</td><td>22%</td><td>14%</td><td>7%</td><td>7%</td><td>5%</td><td>8%</td><td>9%</td><td>11%</td><td>4%</td></tr><tr><td colspan="13">Operating metrics</td></tr><tr><td>GMV YoY change</td><td></td><td></td><td></td><td></td><td colspan="4">更多一手调研纪要和</td><td>42%</td><td>46%</td><td>48%</td><td>accelerating</td></tr><tr><td rowspan="2">Cumulative transacting customers (n YoY</td><td>150</td><td>170</td><td>200</td><td>230</td><td>253</td><td>278</td><td>309</td><td>334</td><td>354</td><td>380</td><td>420</td><td></td></tr><tr><td></td><td></td><td>63%</td><td>70%</td><td>69%</td><td>64%</td><td>55%</td><td>45%</td><td>40%</td><td>37%</td><td>36%</td><td></td></tr><tr><td rowspan="2">Avg monthly transacting customers (YoY</td><td>30</td><td>43</td><td>58</td><td>62</td><td>60</td><td>70</td><td>80</td><td>78</td><td>74</td><td>92</td><td>112</td><td>accelerating</td></tr><tr><td>85%</td><td>108%</td><td>133%</td><td>154%</td><td>103%</td><td>62%</td><td>36%</td><td>25%</td><td>24%</td><td>32%</td><td>41%</td><td></td></tr><tr><td>SSSG (self-operated stores)</td><td>29.6%</td><td>20.8%</td><td>19.9%</td><td>13.5%</td><td>-20.3%</td><td>-20.9%</td><td>-13.1%</td><td>-3.4%</td><td>8.1%</td><td>13.4%</td><td>14.4%</td><td></td></tr><tr><td rowspan="2">Store-level OPM (self-operated store: YoY</td><td>25.2%</td><td>29.1%</td><td>23.1%</td><td>13.5%</td><td>7.0%</td><td>21.5%</td><td>23.3%</td><td>19.6%</td><td>17.1%</td><td>21.0%</td><td>17.5%</td><td></td></tr><tr><td>6.7%</td><td>0.7%</td><td>-3.8%</td><td>-8.1%</td><td>-18.2%</td><td>-7.6%</td><td>0.2%</td><td>6.1%</td><td>10.1%</td><td>-0.5%</td><td>-5.8%</td><td></td></tr><tr><td>Non-GAAP OP margin</td><td>16.5%</td><td>19.9%</td><td>14.2%</td><td>3.9%</td><td>0.1%</td><td>13.7%</td><td>16.4%</td><td>11.4%</td><td>9.7%</td><td>15.0%</td><td>12.6%</td><td></td></tr><tr><td>YoY</td><td>12.6%</td><td>9.5%</td><td>-3.6%</td><td>-7.7%</td><td>-16.4%</td><td>-6.2%</td><td>2.2%</td><td>7.5%</td><td>9.7%</td><td>1.3%</td><td>-3.8%</td><td></td></tr><tr><td>Non-GAAP NP margin</td><td>13.9%</td><td>17.1%</td><td>15.9%</td><td>5.0%</td><td>-0.2%</td><td>11.6%</td><td>13.9%</td><td>9.7%</td><td>7.3%</td><td>11.3%</td><td>9.3%</td><td></td></tr><tr><td>YoY</td><td>9.8%</td><td>9.0%</td><td>2.7%</td><td>0.5%</td><td>-14.1%</td><td>-5.6%</td><td>-2.0%</td><td>4.7%</td><td>7.5%</td><td>-0.2%</td><td>-4.6%</td><td></td></tr></table>
-
-Source: Company data, J.P. Morgan estimates.
 
 # Luckin (OW): Brewing to be the next coffee giant
 
-3Q25 result summary   
+3Q25 result summary
 
 <table><tr><td>FYE Dec 31 (Rmb mn)</td><td>3Q24</td><td>2Q25</td><td>3Q25</td><td>YoY</td><td>JPMe</td><td>A vs. E</td></tr><tr><td>Net revenues</td><td>10,181</td><td>12,359</td><td>15,287</td><td>50%</td><td>14,332</td><td>7%</td></tr><tr><td>1. Revenues from product sales</td><td>7,840</td><td>9,491</td><td>11,488</td><td>47%</td><td>11,163</td><td>3%</td></tr><tr><td>- Revenues from self-operated stores</td><td>7,501</td><td>9,136</td><td>11,080</td><td>48%</td><td>10,682</td><td>4%</td></tr><tr><td>2. Revenues from partnership stores</td><td>2,341</td><td>2,867</td><td>3,799</td><td>62%</td><td>3,169</td><td>20%</td></tr><tr><td>Cost of materials</td><td>(3,940)</td><td>(4,601)</td><td>(5,540)</td><td>41%</td><td>(5,303)</td><td>4%</td></tr><tr><td>Gross profit</td><td>6,241</td><td>7,758</td><td>9,747</td><td>56%</td><td>9,029</td><td>8%</td></tr><tr><td>Gross margin</td><td>61.3%</td><td>62.8%</td><td>63.8%</td><td>2.5pp</td><td>63.0%</td><td>0.8pp</td></tr><tr><td>Store rental and other operating costs</td><td>(2,285)</td><td>(2,665)</td><td>(3,097)</td><td>36%</td><td>(2,991)</td><td>4%</td></tr><tr><td>Delivery expenses</td><td>(928)</td><td>(1,670)</td><td>(2,889)</td><td>211%</td><td>(1,935)</td><td>49%</td></tr><tr><td>Depreciation and amortization expenses</td><td>(310)</td><td>(375)</td><td>(410)</td><td>32%</td><td>(401)</td><td>2%</td></tr><tr><td>Sales and marketing expenses</td><td>(589)</td><td>(592)</td><td>(751)</td><td>28%</td><td>(803)</td><td>-6%</td></tr><tr><td>General and administrative expenses</td><td>(637)</td><td>(736)</td><td>(793)</td><td>25%</td><td>(889)</td><td>-11%</td></tr><tr><td>Store preopening and other expenses</td><td>(13)</td><td>(18)</td><td>(27)</td><td>104%</td><td>(21)</td><td>32%</td></tr><tr><td>Delivery cost as % of revenue</td><td>9%</td><td>14%</td><td>19%</td><td>9.8pp</td><td>14%</td><td>5.4pp</td></tr><tr><td>Other opex (ex-delivery) as % of revenue</td><td>38%</td><td>35%</td><td>33%</td><td>-4.4pp</td><td>36%</td><td>-2.4pp</td></tr><tr><td>Operating income</td><td>1,573</td><td>1,700</td><td>1,777</td><td>13%</td><td>1,990</td><td>-11%</td></tr><tr><td>Operating margin</td><td>15.5%</td><td>13.8%</td><td>11.6%</td><td>-3.8pp</td><td>13.9%</td><td>-2.3pp</td></tr><tr><td>Interest income</td><td>25</td><td>43</td><td>54</td><td></td><td>43</td><td>27%</td></tr><tr><td>Foreign exchange (loss) gain, net</td><td>68</td><td>(6)</td><td>(3)</td><td></td><td></td><td></td></tr><tr><td>Other (expenses)/income, net</td><td>7</td><td>43</td><td>10</td><td></td><td></td><td></td></tr><tr><td>Income before income taxes</td><td>1,671</td><td>1,780</td><td>1,838</td><td>10%</td><td>2,033</td><td>-10%</td></tr><tr><td>Income tax expense</td><td>(357)</td><td>(530)</td><td>(560)</td><td>57%</td><td>(610)</td><td>-8%</td></tr><tr><td>Effective tax rate</td><td>21.3%</td><td>29.8%</td><td>30.5%</td><td>9.1pp</td><td>30%</td><td>0.0pp</td></tr><tr><td>Net income to ordinary shareholders</td><td>1,314</td><td>1,250</td><td>1,278</td><td>-3%</td><td>1,423</td><td>-10%</td></tr><tr><td>Non-GAAP operating income</td><td>1,671</td><td>1,855</td><td>1,926</td><td>15%</td><td>2,148</td><td>-10%</td></tr><tr><td>Non-GAAP OP margin</td><td>16.4%</td><td>15.0%</td><td>12.6%</td><td>-3.8pp</td><td>15.0%</td><td>-2.4pp</td></tr><tr><td>Non-GAAP net income</td><td>1,413</td><td>1,399</td><td>1,421</td><td>1%</td><td>1,581</td><td>-10%</td></tr><tr><td>Non-GAAP net margin</td><td>13.9%</td><td>11.3%</td><td>9.3%</td><td>-4.6pp</td><td>11.0%</td><td>-1.7pp</td></tr></table>
 
@@ -481,7 +429,7 @@ Revenue beat due to faster store opening and user acquisition
 
 Gross margin beat on higher mix of non-coffee beverage
 
-Delivery cost surged due to higher mix of delivery orders  
+Delivery cost surged due to higher mix of delivery orders
 Economies of scale
 
 Margin contraction due to higher delivery cost ratio
@@ -490,57 +438,50 @@ Higher ETR due to withholding tax
 
 # Luckin (OW): Brewing to be the next coffee giant
 
-Consensus EBIT revisions – Luckin   
-![](images/305ce63772e136939ab174126f8e76600e1b339aa983bf9f02be3031f12f64ce.jpg)  
-Source: Bloomberg Finance L.P. estimates.
+Consensus EBIT revisions – Luckin
+![](images/305ce63772e136939ab174126f8e76600e1b339aa983bf9f02be3031f12f64ce.jpg)
 
-Share price vs consensus forward EPS - Luckin   
-![](images/f5692a7296d63e1428a9fa7739cbfa5c98a2e622b2be167059e09c79e36cd38e.jpg)  
-Source: Bloomberg Finance L.P.
+Share price vs consensus forward EPS - Luckin
+![](images/f5692a7296d63e1428a9fa7739cbfa5c98a2e622b2be167059e09c79e36cd38e.jpg)
 
-![](images/1a5b292805dee7a660f55061f7129914859f085eea7e0e8a2eea4d0d94477148.jpg)  
+![](images/1a5b292805dee7a660f55061f7129914859f085eea7e0e8a2eea4d0d94477148.jpg)
 12-month rolling P/E - Luckin
 
-![](images/09f300826f06ac606171005c07a18c2dedd247b92153b96e5cce15bb6f11f2d8.jpg)  
+![](images/09f300826f06ac606171005c07a18c2dedd247b92153b96e5cce15bb6f11f2d8.jpg)
 12-month rolling P/E band chart – Luckin
 
 # Guming - H (OW): Stay low, aim high
 
 Guming is one of our top picks in the China FMD sector. We like Guming for: 1) its low-profile management, focused strategy and strong execution; 2) its regional densification strategy has proved to be highly efficient and replicable; 3) fresh ingredients & affordable price-centered positioning – the future prototype of the modern teahouse, in our view; and 4) best-in-class supply chain to support fast expansion.
 
-2026 outlook - revising up. Management expects organic same-store GMV to be $-5\%$ to $0\%$ yoy in 2026, or up to $5\%$ yoy in case of faster penetration of new initiatives (breakfast, etc.). Investors have been gradually revising up 2026 SSSG estimates from a HSD-DD% decline to a MSD decline to flat yoy. We keep our estimate of a HSD decline unchanged for the calculated average store GMV.   
-■ More subsidies to franchisees - positive for franchisee network, slight negative for Guming's GPM. To encourage existing franchisees to open more stores in 1H26, Guming issued a new policy on Jan 12th, offering franchisee fee waivers ranging from Rmb25k to Rmb88k. We have revised up our 2025/2026 net store openings from 3.1k/3.3k to 3.3k/3.5k, which implies $26\%$ yoy growth in store count in 2026. This echoes Guming's strategic focus on the overall well-being of the franchisees, but we estimate GPM to be slightly impacted by more subsidies for new stores and new initiatives in the initial period.   
+2026 outlook - revising up. Management expects organic same-store GMV to be $-5\%$ to $0\%$ yoy in 2026, or up to $5\%$ yoy in case of faster penetration of new initiatives (breakfast, etc.). Investors have been gradually revising up 2026 SSSG estimates from a HSD-DD% decline to a MSD decline to flat yoy. We keep our estimate of a HSD decline unchanged for the calculated average store GMV.
+■ More subsidies to franchisees - positive for franchisee network, slight negative for Guming's GPM. To encourage existing franchisees to open more stores in 1H26, Guming issued a new policy on Jan 12th, offering franchisee fee waivers ranging from Rmb25k to Rmb88k. We have revised up our 2025/2026 net store openings from 3.1k/3.3k to 3.3k/3.5k, which implies $26\%$ yoy growth in store count in 2026. This echoes Guming's strategic focus on the overall well-being of the franchisees, but we estimate GPM to be slightly impacted by more subsidies for new stores and new initiatives in the initial period.
 Key competency = products + supply chain. Guming's competitiveness in product R&D is evidenced by its higher-than-peers repurchase rate: $30\%$ monthly repurchase rate & over $50\%$ quarterly repurchase rate - lower than Luckin but higher than tea beverage peers. Peers (e.g. Heytea and Mixue) also source from Guming (both materials and logistics solutions).
 
 # Guming - H (OW): Stay low, aim high
 
-Net openings to accelerate to reach 20k stores by 2027...   
-![](images/388e8942c08483a49529d483b9c07357cf9900918af175aa52ff949d6d44d56e.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Net openings to accelerate to reach 20k stores by 2027...
+![](images/388e8942c08483a49529d483b9c07357cf9900918af175aa52ff949d6d44d56e.jpg)
 
-...with daily sales volume relatively stable at 388 cups   
-![](images/b72d217ed253f1d07b8d42b457c39579813cd05a334744a1253c044a868ab3a1.jpg)  
-Source: J.P. Morgan estimates, Company data.
+...with daily sales volume relatively stable at 388 cups
+![](images/b72d217ed253f1d07b8d42b457c39579813cd05a334744a1253c044a868ab3a1.jpg)
 
-Revenue and YoY growth   
-![](images/c5e5fdec4f38b7b7c87020e7494d8002d7ad24d9c6f70e6b6300cf20697ec6e0.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Revenue and YoY growth
+![](images/c5e5fdec4f38b7b7c87020e7494d8002d7ad24d9c6f70e6b6300cf20697ec6e0.jpg)
 
-Adj. core net profits and YoY growth   
-![](images/5bf2ca1a614c99f0b14736330b79d2a447e9a231d18ec308443bc7cdfb617cc8.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Adj. core net profits and YoY growth
+![](images/5bf2ca1a614c99f0b14736330b79d2a447e9a231d18ec308443bc7cdfb617cc8.jpg)
 
 # Guming - H (OW): Stay low, aim high
 
-Key assumptions and operating metrics   
+Key assumptions and operating metrics
 
 <table><tr><td>FYE 31-Dec (Rmb mn)</td><td>2022</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>25E-27E CAGR</td><td>1H24</td><td>2H24</td><td>1H25</td><td>2H25E</td></tr><tr><td>Total GMV</td><td>14,004</td><td>19,214</td><td>22,397</td><td>31,309</td><td>37,512</td><td>43,649</td><td>18%</td><td>10,484</td><td>11,913</td><td>14,094</td><td>17,215</td></tr><tr><td>YoY %</td><td>32%</td><td>37%</td><td>17%</td><td>40%</td><td>20%</td><td>16%</td><td></td><td>0%</td><td>0%</td><td>34%</td><td>45%</td></tr><tr><td>Per-store daily GMV (Rmb</td><td>6.2</td><td>6.8</td><td>6.5</td><td>7.5</td><td>6.9</td><td>6.5</td><td>-6%</td><td>6.2</td><td>6.7</td><td>7.6</td><td>7.8</td></tr><tr><td>YoY %</td><td>3%</td><td>10%</td><td>-4%</td><td>15%</td><td>-7%</td><td>-5%</td><td></td><td>0%</td><td>0%</td><td>23%</td><td>17%</td></tr><tr><td>Per-store daily cups sold</td><td>385</td><td>417</td><td>384</td><td>430</td><td>404</td><td>388</td><td>-5%</td><td>374</td><td>387</td><td>439</td><td>451</td></tr><tr><td>YoY %</td><td>0%</td><td>8%</td><td>-8%</td><td>12%</td><td>-6%</td><td>-4%</td><td></td><td>0%</td><td>0%</td><td>17%</td><td>17%</td></tr><tr><td>ASP (Rmb/cup)</td><td>16.1</td><td>16.3</td><td>16.9</td><td>17.3</td><td>17.1</td><td>16.8</td><td>-2%</td><td>16.6</td><td>17.3</td><td>17.3</td><td>17.4</td></tr><tr><td>YoY %</td><td>3%</td><td>1%</td><td>4%</td><td>2%</td><td>-2%</td><td>-2%</td><td></td><td>0%</td><td>0%</td><td>4%</td><td>0%</td></tr><tr><td>Total store count</td><td>6,669</td><td>9,001</td><td>9,914</td><td>13,214</td><td>16,714</td><td>20,114</td><td>23%</td><td>9,516</td><td>9,914</td><td>11,179</td><td>13,214</td></tr><tr><td>YoY %</td><td>17%</td><td>35%</td><td>10%</td><td>33%</td><td>26%</td><td>20%</td><td></td><td></td><td></td><td>97%</td><td>33%</td></tr><tr><td>Net store increase</td><td>975</td><td>2,332</td><td>913</td><td>3,300</td><td>3,500</td><td>3,400</td><td></td><td>515</td><td>398</td><td>1,265</td><td>2,035</td></tr><tr><td>Total revenue</td><td>5,559</td><td>7,676</td><td>8,791</td><td>12,139</td><td>14,633</td><td>17,133</td><td>19%</td><td>4,009</td><td>4,782</td><td>5,663</td><td>6,476</td></tr><tr><td>YoY %</td><td>27%</td><td>38%</td><td>15%</td><td>38%</td><td>21%</td><td>17%</td><td></td><td></td><td></td><td>41%</td><td>35%</td></tr><tr><td>Gross margin</td><td>28.1%</td><td>31.3%</td><td>30.6%</td><td>31.5%</td><td>31.2%</td><td>31.2%</td><td></td><td>31.6%</td><td>29.7%</td><td>31.5%</td><td>31.5%</td></tr><tr><td>Core operating profit</td><td>989</td><td>1,585</td><td>1,664</td><td>2,518</td><td>3,021</td><td>3,554</td><td>19%</td><td>792</td><td>872</td><td>1,175</td><td>1,343</td></tr><tr><td>YoY %</td><td>5%</td><td>60%</td><td>5%</td><td>51%</td><td>20%</td><td>18%</td><td></td><td></td><td></td><td>48%</td><td>54%</td></tr><tr><td>Core operating margin</td><td>17.8%</td><td>20.7%</td><td>18.9%</td><td>20.7%</td><td>20.6%</td><td>20.7%</td><td></td><td>19.7%</td><td>18.2%</td><td>20.8%</td><td>20.7%</td></tr><tr><td>Reported net profit</td><td>367</td><td>1,080</td><td>1,479</td><td>2,733</td><td>2,735</td><td>3,221</td><td>9%</td><td>734</td><td>745</td><td>1,625</td><td>1,107</td></tr><tr><td>YoY %</td><td>1720%</td><td>194%</td><td>37%</td><td>85%</td><td>0%</td><td>18%</td><td></td><td></td><td></td><td>122%</td><td>49%</td></tr><tr><td>Rerported net margin</td><td>6.6%</td><td>14.1%</td><td>16.8%</td><td>22.5%</td><td>18.7%</td><td>18.8%</td><td></td><td>18.3%</td><td>15.6%</td><td>28.7%</td><td>17.1%</td></tr><tr><td>Adj. net profit</td><td>783</td><td>1,442</td><td>1,548</td><td>2,342</td><td>2,805</td><td>3,304</td><td>19%</td><td>756</td><td>791</td><td>1,135</td><td>1,207</td></tr><tr><td>YoY %</td><td>2%</td><td>84%</td><td>7%</td><td>51%</td><td>20%</td><td>18%</td><td></td><td></td><td></td><td>50%</td><td>53%</td></tr><tr><td>Adj. net margin</td><td>14.1%</td><td>18.8%</td><td>17.6%</td><td>19.3%</td><td>19.2%</td><td>19.3%</td><td></td><td>18.9%</td><td>16.6%</td><td>20.0%</td><td>18.6%</td></tr><tr><td>Adj. EPS - diluted (Rmb)</td><td></td><td>0.70</td><td>0.75</td><td>1.06</td><td>1.21</td><td>1.42</td><td>16%</td><td>0.40</td><td>0.38</td><td>0.49</td><td>0.52</td></tr><tr><td>YoY %</td><td></td><td></td><td>6%</td><td>42%</td><td>14%</td><td>18%</td><td></td><td></td><td></td><td>22%</td><td>36%</td></tr></table>
 
-Source: J.P. Morgan estimates, Company data
 
 # Guming - H (OW): Stay low, aim high
 
-Summary of Financials   
+Summary of Financials
 
 <table><tr><td>Balance sheet, Rmb mn</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Inventories</td><td>881</td><td>984</td><td>1,557</td><td>1,520</td><td>2,082</td></tr><tr><td>Trade receivables</td><td>70</td><td>291</td><td>291</td><td>312</td><td>256</td></tr><tr><td>Contract assets</td><td>9</td><td>35</td><td>26</td><td>48</td><td>39</td></tr><tr><td>Prepayments, other receivables and other assets</td><td>299</td><td>328</td><td>443</td><td>534</td><td>625</td></tr><tr><td>Financial assets at fair value through profit or loss</td><td>197</td><td>1,245</td><td>1,245</td><td>1,245</td><td>1,245</td></tr><tr><td>Restricted cash</td><td>124</td><td>42</td><td>42</td><td>42</td><td>42</td></tr><tr><td>Cash and bank balances</td><td>2,428</td><td>1,935</td><td>4,719</td><td>5,687</td><td>7,182</td></tr><tr><td>Other current assets</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Total current assets</td><td>4,009</td><td>4,860</td><td>8,321</td><td>9,387</td><td>11,470</td></tr><tr><td>Property, plant and equipment</td><td>590</td><td>954</td><td>1,090</td><td>1,489</td><td>1,682</td></tr><tr><td>Right-of-use assets</td><td>178</td><td>161</td><td>157</td><td>168</td><td>189</td></tr><tr><td>Other intangible assets</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>Equity invt. designated at FV through other comp. income</td><td>257</td><td>258</td><td>256</td><td>258</td><td>258</td></tr><tr><td>Other non-current assets</td><td>37</td><td>5</td><td>5</td><td>5</td><td>5</td></tr><tr><td>Deferred tax assets</td><td>40</td><td>25</td><td>25</td><td>25</td><td>25</td></tr><tr><td>Long-term bank deposits</td><td>11</td><td>502</td><td>502</td><td>502</td><td>502</td></tr><tr><td>Long-term trade receivables</td><td>-</td><td>105</td><td>250</td><td>230</td><td>130</td></tr><tr><td>Other non-current assets</td><td>-</td><td>5</td><td>5</td><td>5</td><td>5</td></tr><tr><td>Total non-current assets</td><td>1,144</td><td>2,015</td><td>2,291</td><td>2,682</td><td>2,796</td></tr><tr><td>Total assets</td><td>5,153</td><td>6,875</td><td>10,612</td><td>12,068</td><td>14,266</td></tr><tr><td>Trade payables</td><td>601</td><td>698</td><td>1,117</td><td>1,136</td><td>1,567</td></tr><tr><td>Other payables and accruals</td><td>322</td><td>391</td><td>528</td><td>638</td><td>746</td></tr><tr><td>Tax payables</td><td>39</td><td>65</td><td>120</td><td>121</td><td>142</td></tr><tr><td>Contract liabilities - current portion</td><td>76</td><td>79</td><td>135</td><td>123</td><td>180</td></tr><tr><td>Interest-bearing bank borrowings</td><td>124</td><td>-</td><td>1,488</td><td>1,488</td><td>1,488</td></tr><tr><td>Financial liabilities at fair value through profit or loss</td><td>3,156</td><td>3,182</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Lease liabilities - current portion</td><td>44</td><td>37</td><td>37</td><td>37</td><td>37</td></tr><tr><td>Other non-current liabilities</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Total current liabilities</td><td>4,362</td><td>4,452</td><td>3,427</td><td>3,542</td><td>4,160</td></tr><tr><td>Deferred tax liabilities</td><td>112</td><td>136</td><td>188</td><td>227</td><td>265</td></tr><tr><td>Contract liabilities - non current portion</td><td>27</td><td>25</td><td>25</td><td>25</td><td>25</td></tr><tr><td>Lease liabilities - non current portion</td><td>27</td><td>17</td><td>17</td><td>17</td><td>17</td></tr><tr><td>Interest-bearing bank borrowings</td><td>-</td><td>121</td><td>121</td><td>121</td><td>121</td></tr><tr><td>Other non-current liabilities</td><td>10</td><td>11</td><td>11</td><td>11</td><td>11</td></tr><tr><td>Total non-current liabilities</td><td>175</td><td>310</td><td>362</td><td>401</td><td>439</td></tr><tr><td>Total Liabilities</td><td>4,537</td><td>4,763</td><td>3,789</td><td>3,943</td><td>4,599</td></tr><tr><td>Share capital</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Reserves</td><td>583</td><td>2,066</td><td>6,755</td><td>8,029</td><td>9,539</td></tr><tr><td>Non-controlling interests</td><td>33</td><td>46</td><td>68</td><td>96</td><td>127</td></tr><tr><td>Total equity</td><td>616</td><td>2,112</td><td>6,824</td><td>8,125</td><td>9,667</td></tr><tr><td>Total Liabilities &amp; Equity</td><td>5,153</td><td>6,875</td><td>10,612</td><td>12,068</td><td>14,266</td></tr></table>
 
@@ -550,37 +491,32 @@ Summary of Financials
 
 <table><tr><td>Multiples</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Adjusted P/E (x)</td><td></td><td></td><td>24.0</td><td>21.1</td><td>18.0</td></tr><tr><td>Adjusted P/E, ex-cash (x)</td><td></td><td></td><td>22.1</td><td>19.1</td><td>15.7</td></tr><tr><td>P/B (x)</td><td></td><td></td><td>8.1</td><td>7.1</td><td>6.0</td></tr><tr><td>PEG (x)</td><td></td><td></td><td>0.6</td><td>1.5</td><td>1.0</td></tr></table>
 
-Source: Company reports and J.P. Morgan estimates
 
 # Guming - H (OW): Stay low, aim high
 
-Consensus EBIT revisions – Guming   
-![](images/3d63639138ce8ed12252ab0b1c19171857864701f96a801d01ba36ce55b31eab.jpg)  
-Source: Bloomberg Finance L.P. estimates.
+Consensus EBIT revisions – Guming
+![](images/3d63639138ce8ed12252ab0b1c19171857864701f96a801d01ba36ce55b31eab.jpg)
 
-Share price vs consensus forward EPS - Guming   
-![](images/10d0f06318e5c39807ffcd83e3e50c5353287149105227d92caac53fac4780b6.jpg)  
-Source: Bloomberg Finance L.P.
+Share price vs consensus forward EPS - Guming
+![](images/10d0f06318e5c39807ffcd83e3e50c5353287149105227d92caac53fac4780b6.jpg)
 
-12-month rolling P/E – Guming   
-![](images/474762e5129e2cd0bde92fa504c02ed2d94bcbf4cfe6514175ee638b6f332372.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E – Guming
+![](images/474762e5129e2cd0bde92fa504c02ed2d94bcbf4cfe6514175ee638b6f332372.jpg)
 
-12-month rolling P/E band chart – Guming   
-![](images/6d3a452e41b20fb0e47fcca09be02b4809e17a716d300acf198eeccdc650d8cd.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E band chart – Guming
+![](images/6d3a452e41b20fb0e47fcca09be02b4809e17a716d300acf198eeccdc650d8cd.jpg)
 
 # Mixue Group (OW): Distinctive positioning + scalability = the Snow King
 
 Mixue has a very distinctive position in the China FMD sector - a combination of value proposition + low-tier penetration + scalability + logistics + IP (Snow King). Before Covid, the market often referred to a critical point of 10k stores for retail businesses in China. Today, Mixue surprised the market year after year, with a total of 53k stores by Jun-2025, not only the largest chain in China, but also the largest in the world. What's more remarkable - daily cups sold per store didn't drop against the fast network expansion. Initiate at OW.
 
-- Value proposition + scalability. Through its low-priced ice cream (Rmb 2-3) and signature lemonade (Rmb 4-5), Mixue has gained significant consumer sympathy. Leveraging its pricing advantage and its strong proposition for price-sensitive consumers in the low-tier market, Mixue net opened 8.5k stores per year on average during 2021-2024, and further accelerated in 2025 (JPMe 9.6k). Store mix of tier 3 and below of Mixue accounts for $56\%$ of total (vs Chinese peers average of below $40\%$ ).   
-- Ceiling - what ceiling? How many stores can Mixue open in China - the answer has been raised almost every quarter for the past 1-2 years. We cautiously model 9k and 8.5k net openings for 2026 and 2027E (5.5k and 5.5k for Mixue stores, plus 3k and 2.5k Lucky Cup stores) and forecast total store # of 65k and 73.5k by end of 2026 and 2027.   
+- Value proposition + scalability. Through its low-priced ice cream (Rmb 2-3) and signature lemonade (Rmb 4-5), Mixue has gained significant consumer sympathy. Leveraging its pricing advantage and its strong proposition for price-sensitive consumers in the low-tier market, Mixue net opened 8.5k stores per year on average during 2021-2024, and further accelerated in 2025 (JPMe 9.6k). Store mix of tier 3 and below of Mixue accounts for $56\%$ of total (vs Chinese peers average of below $40\%$ ).
+- Ceiling - what ceiling? How many stores can Mixue open in China - the answer has been raised almost every quarter for the past 1-2 years. We cautiously model 9k and 8.5k net openings for 2026 and 2027E (5.5k and 5.5k for Mixue stores, plus 3k and 2.5k Lucky Cup stores) and forecast total store # of 65k and 73.5k by end of 2026 and 2027.
 Catalysts: overseas store expansion – the US and ASEAN.
 
 # Mixue Group (OW): Distinctive positioning + scalability = the Snow King
 
-Key assumptions and operating metrics   
+Key assumptions and operating metrics
 
 <table><tr><td>FYE 31-Dec (Rmb mn)</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Total GMV (Rmb bn)</td><td>48</td><td>58</td><td>79</td><td>90</td><td>100</td></tr><tr><td>Mainland China</td><td>45</td><td>55</td><td>76</td><td>86</td><td>96</td></tr><tr><td>Mixue</td><td>43</td><td>53</td><td>70</td><td>77</td><td>84</td></tr><tr><td>Lucky Cup</td><td>2</td><td>3</td><td>6</td><td>9</td><td>12</td></tr><tr><td>Overseas</td><td>3</td><td>3</td><td>3</td><td>4</td><td>4</td></tr><tr><td>Total store count (k)</td><td>37,565</td><td>46,479</td><td>56,029</td><td>65,029</td><td>73,529</td></tr><tr><td>Mainland China</td><td>33,234</td><td>41,584</td><td>51,484</td><td>59,984</td><td>67,984</td></tr><tr><td>Mixue</td><td>30,334</td><td>37,684</td><td>43,084</td><td>48,584</td><td>54,084</td></tr><tr><td>Lucky Cup</td><td>2,900</td><td>3,900</td><td>8,400</td><td>11,400</td><td>13,900</td></tr><tr><td>Overseas</td><td>4,331</td><td>4,895</td><td>4,545</td><td>5,045</td><td>5,545</td></tr><tr><td>YoY change</td><td>30%</td><td>24%</td><td>21%</td><td>16%</td><td>13%</td></tr><tr><td>Mainland China</td><td>22%</td><td>25%</td><td>24%</td><td>17%</td><td>13%</td></tr><tr><td>Mixue</td><td></td><td>24%</td><td>14%</td><td>13%</td><td>11%</td></tr><tr><td>Lucky Cup</td><td></td><td>34%</td><td>115%</td><td>36%</td><td>22%</td></tr><tr><td>Overseas</td><td>141%</td><td>13%</td><td>-7%</td><td>11%</td><td>10%</td></tr><tr><td>Net opening (k)</td><td>8,582</td><td>8,914</td><td>9,550</td><td>9,000</td><td>8,500</td></tr><tr><td>Mainland China</td><td>6,046</td><td>8,350</td><td>9,900</td><td>8,500</td><td>8,000</td></tr><tr><td>Mixue</td><td></td><td>7,350</td><td>5,400</td><td>5,500</td><td>5,300</td></tr><tr><td>Lucky Cup</td><td></td><td>1,000</td><td>4,500</td><td>3,000</td><td>2,500</td></tr><tr><td>Overseas</td><td>2,536</td><td>564</td><td>-350</td><td>500</td><td>500</td></tr><tr><td>Average GMV per store (Rmb k)</td><td>1,438</td><td>1,387</td><td>1,542</td><td>1,484</td><td>1,448</td></tr><tr><td>Mainland China</td><td>1,479</td><td>1,474</td><td>1,628</td><td>1,548</td><td>1,502</td></tr><tr><td>Mixue</td><td>1,542</td><td>1,544</td><td>1,729</td><td>1,677</td><td>1,644</td></tr><tr><td>Lucky Cup</td><td>772</td><td>780</td><td>967</td><td>948</td><td>929</td></tr><tr><td>Overseas</td><td>1,038</td><td>674</td><td>695</td><td>743</td><td>795</td></tr><tr><td>YoY change</td><td>15%</td><td>-4%</td><td>11%</td><td>-4%</td><td>-2%</td></tr><tr><td>Mainland China</td><td>16%</td><td>0%</td><td>10%</td><td>-5%</td><td>-3%</td></tr><tr><td>Mixue</td><td></td><td>0%</td><td>12%</td><td>-3%</td><td>-2%</td></tr><tr><td>Lucky Cup</td><td></td><td>1%</td><td>24%</td><td>-2%</td><td>-2%</td></tr><tr><td>Overseas</td><td>42%</td><td>-35%</td><td>3%</td><td>7%</td><td>7%</td></tr><tr><td>Total number of cups sold (bn)</td><td>7</td><td>9</td><td>11</td><td>13</td><td>15</td></tr><tr><td>YoY change</td><td>57%</td><td>15%</td><td>35%</td><td>13%</td><td>16%</td></tr><tr><td>ASP (Rmb)</td><td>6.5</td><td>6.8</td><td>6.9</td><td>6.9</td><td>6.7</td></tr><tr><td>YoY change</td><td>-1%</td><td>6%</td><td>1%</td><td>0%</td><td>-4%</td></tr><tr><td>Number of cups sold per day per store</td><td>609</td><td>556</td><td>614</td><td>589</td><td>596</td></tr><tr><td>YoY change</td><td>16%</td><td>-9%</td><td>10%</td><td>-4%</td><td>1%</td></tr></table>
 
@@ -590,17 +526,17 @@ Key assumptions and operating metrics
 
 # Mixue Group (OW): Distinctive positioning + scalability = the Snow King
 
-Key financial metrics   
+Key financial metrics
 
 <table><tr><td>FYE 31-Dec (Rmb mn)</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td colspan="6">Key financial metrics (Rmb mn)</td></tr><tr><td>Total revenue</td><td>20,302</td><td>24,829</td><td>32,594</td><td>36,955</td><td>41,209</td></tr><tr><td>YoY change</td><td>50%</td><td>22%</td><td>31%</td><td>13%</td><td>12%</td></tr><tr><td>Mainland China</td><td>18,816</td><td>23,554</td><td>29,622</td><td>33,721</td><td>37,582</td></tr><tr><td>YoY change</td><td>44%</td><td>25%</td><td>26%</td><td>14%</td><td>11%</td></tr><tr><td>Overseas</td><td>1,487</td><td>1,275</td><td>2,972</td><td>3,233</td><td>3,627</td></tr><tr><td>YoY change</td><td>175%</td><td>-14%</td><td>133%</td><td>9%</td><td>12%</td></tr><tr><td>Operating profit</td><td>3,985</td><td>5,601</td><td>7,201</td><td>8,262</td><td>9,303</td></tr><tr><td>YoY change</td><td>57%</td><td>41%</td><td>29%</td><td>15%</td><td>13%</td></tr><tr><td>Oerating margin</td><td>19.6%</td><td>22.6%</td><td>22.1%</td><td>22.4%</td><td>22.6%</td></tr><tr><td>Reported net profit</td><td>3,137</td><td>4,437</td><td>5,847</td><td>6,744</td><td>7,628</td></tr><tr><td>YoY change</td><td>57%</td><td>41%</td><td>32%</td><td>15%</td><td>13%</td></tr><tr><td>Net margin</td><td>15.5%</td><td>17.9%</td><td>17.9%</td><td>18.2%</td><td>18.5%</td></tr><tr><td>Adjusted net profit</td><td>3,207</td><td>4,519</td><td>5,885</td><td>6,764</td><td>7,647</td></tr><tr><td>YoY change</td><td>58%</td><td>41%</td><td>30%</td><td>15%</td><td>13%</td></tr><tr><td>Adj. net margin</td><td>15.8%</td><td>18.2%</td><td>18.1%</td><td>18.3%</td><td>18.6%</td></tr></table>
 
 <table><tr><td>2024-27E CAGR</td><td>1H24</td><td>2H24</td><td>1H25</td><td>2H25E</td></tr><tr><td>18%</td><td>10,677</td><td>14,152</td><td>14,875</td><td>17,719</td></tr><tr><td></td><td></td><td></td><td>39%</td><td>25%</td></tr><tr><td>17%</td><td></td><td></td><td></td><td></td></tr><tr><td>42%</td><td></td><td></td><td></td><td></td></tr><tr><td>18%</td><td>2,431</td><td>3,169</td><td>3,314</td><td>3,887</td></tr><tr><td></td><td></td><td></td><td>36%</td><td>28%</td></tr><tr><td></td><td>22.8%</td><td>22.4%</td><td>22.3%</td><td>21.9%</td></tr><tr><td>20%</td><td>1,884</td><td>2,552</td><td>2,693</td><td>3,154</td></tr><tr><td></td><td></td><td></td><td>43%</td><td>24%</td></tr><tr><td></td><td>17.6%</td><td>18.0%</td><td>18.1%</td><td>17.8%</td></tr><tr><td>19%</td><td>1906</td><td>2,612</td><td>2,708</td><td>3,177</td></tr><tr><td></td><td></td><td></td><td>42%</td><td>22%</td></tr><tr><td>调研纪要和海外推广</td><td>17.9%</td><td>18.5%</td><td>18.2%</td><td>17.9%</td></tr></table>
 
-Balance Sheet   
+Balance Sheet
 
 <table><tr><td>FYE 31-Dec (Rmb mn)</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Inventories</td><td>2,232</td><td>2,215</td><td>3,662</td><td>3,002</td><td>4,430</td></tr><tr><td>Trade receivables and others</td><td>433</td><td>538</td><td>706</td><td>798</td><td>887</td></tr><tr><td>Financial assets at FV through profit or loss</td><td>746</td><td>3,492</td><td>3,492</td><td>3,492</td><td>3,492</td></tr><tr><td>Restricted cash and time deposits</td><td>116</td><td>1,316</td><td>1,316</td><td>1,316</td><td>1,316</td></tr><tr><td>Cash and cash equivalents</td><td>5,622</td><td>4,335</td><td>11,026</td><td>16,751</td><td>19,743</td></tr><tr><td>Total current assets</td><td>9,148</td><td>11,896</td><td>20,202</td><td>25,358</td><td>29,867</td></tr><tr><td>Property, plant and equipment</td><td>3,390</td><td>5,318</td><td>7,328</td><td>9,339</td><td>11,349</td></tr><tr><td>Restricted cash and time deposits</td><td>300</td><td>1,967</td><td>1,967</td><td>1,967</td><td>1,967</td></tr><tr><td>Other non-current assets</td><td>1,177</td><td>96</td><td>96</td><td>96</td><td>96</td></tr><tr><td>Others</td><td>1,755</td><td>603</td><td>724</td><td>732</td><td>760</td></tr><tr><td>Total non-current assets</td><td>5,445</td><td>7,887</td><td>10,019</td><td>12,038</td><td>14,076</td></tr><tr><td>Total assets</td><td>14,594</td><td>19,783</td><td>30,221</td><td>37,396</td><td>43,943</td></tr><tr><td>Trade payables</td><td>1,317</td><td>1,767</td><td>2,309</td><td>2,313</td><td>2,841</td></tr><tr><td>Other payables and accruals</td><td>1,572</td><td>2,044</td><td>2,699</td><td>3,050</td><td>3,391</td></tr><tr><td>Others</td><td>846</td><td>706</td><td>694</td><td>797</td><td>896</td></tr><tr><td>Total current liabilities</td><td>3,734</td><td>4,517</td><td>5,701</td><td>6,159</td><td>7,128</td></tr><tr><td>Total non-current liabilities</td><td>264</td><td>206</td><td>255</td><td>281</td><td>305</td></tr><tr><td>Total Liabilities</td><td>3,998</td><td>4,723</td><td>5,956</td><td>6,440</td><td>7,433</td></tr><tr><td>Total equity</td><td>10,595</td><td>15,061</td><td>24,265</td><td>30,956</td><td>36,509</td></tr><tr><td>Total Liabilities &amp; Equity</td><td>14,594</td><td>19,783</td><td>30,221</td><td>37,396</td><td>43,943</td></tr></table>
 
-Cash flow statement   
+Cash flow statement
 
 <table><tr><td>FYE 31-Dec (Rmb mn)</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Profit before tax</td><td>4,154</td><td>5,811</td><td>7,560</td><td>8,710</td><td>9,844</td></tr><tr><td>DD&amp;A</td><td>268</td><td>419</td><td>419</td><td>419</td><td>419</td></tr><tr><td>Change in working capitals</td><td>243</td><td>1,077</td><td>(281)</td><td>1,157</td><td>(418)</td></tr><tr><td>Others</td><td>(94)</td><td>(140)</td><td>(253)</td><td>(302)</td><td>(382)</td></tr><tr><td>Cash generated from operations</td><td>4,651</td><td>7,214</td><td>7,451</td><td>9,984</td><td>9,463</td></tr><tr><td>Income tax paid</td><td>(911)</td><td>(1,280)</td><td>(1,663)</td><td>(1,916)</td><td>(2,166)</td></tr><tr><td>Interest received</td><td>54</td><td>75</td><td>153</td><td>200</td><td>280</td></tr><tr><td>Operating cash flow</td><td>3,794</td><td>6,009</td><td>5,940</td><td>8,268</td><td>7,578</td></tr><tr><td>Purchases of items of PP&amp;E</td><td>(1,685)</td><td>(1,439)</td><td>(2,343)</td><td>(2,325)</td><td>(2,325)</td></tr><tr><td>Others</td><td>860</td><td>(5,580)</td><td>(208)</td><td>(113)</td><td>(132)</td></tr><tr><td>Investing cash flow</td><td>(825)</td><td>(7,019)</td><td>(2,551)</td><td>(2,438)</td><td>(2,458)</td></tr><tr><td>Dividends paid</td><td>(100)</td><td>-</td><td>-</td><td>-</td><td>(2,023)</td></tr><tr><td>Net proceeds from issue of shares</td><td>-</td><td>-</td><td>3,409</td><td>-</td><td>-</td></tr><tr><td>Others</td><td>(11)</td><td>(277)</td><td>(107)</td><td>(105)</td><td>(105)</td></tr><tr><td>Financing cash flow</td><td>(111)</td><td>(277)</td><td>3,302</td><td>(105)</td><td>(2,128)</td></tr><tr><td></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Net increase in cash and cash equivalents</td><td>2,857</td><td>(1,288)</td><td>6,691</td><td>5,725</td><td>2,992</td></tr><tr><td>Cash and cash equivalents at yr-beginning</td><td>2,764</td><td>5,622</td><td>4,335</td><td>11,026</td><td>16,751</td></tr><tr><td>Effect of foreign exchange differences (net)</td><td>1</td><td>1</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Cash and cash equivalents at yr-end</td><td>5,622</td><td>4,335</td><td>11,026</td><td>16,751</td><td>19,743</td></tr></table>
 
@@ -608,21 +544,17 @@ Cash flow statement
 
 # Consensus revisions and valuation charts
 
-Consensus EBIT revisions – Mixue   
-![](images/61edbbe2201a34a19d1a46049a33423c8360249c1c19e2b67f1ecc697e0893c3.jpg)  
-Source: Bloomberg Finance L.P. estimates.
+Consensus EBIT revisions – Mixue
+![](images/61edbbe2201a34a19d1a46049a33423c8360249c1c19e2b67f1ecc697e0893c3.jpg)
 
-Share price vs consensus forward EPS - Mixue   
-![](images/cc83c34bf03dd39ac4dfea25a97a33d53ddee288dc523be94a7a4adc13ac741f.jpg)  
-Source: Bloomberg Finance L.P.
+Share price vs consensus forward EPS - Mixue
+![](images/cc83c34bf03dd39ac4dfea25a97a33d53ddee288dc523be94a7a4adc13ac741f.jpg)
 
-12-month rolling P/E - Mixue   
-![](images/3587a5c752d80ff38c19cd9484784dda1c9f4fa08589c5f62c5261c938f13e51.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E - Mixue
+![](images/3587a5c752d80ff38c19cd9484784dda1c9f4fa08589c5f62c5261c938f13e51.jpg)
 
-12-month rolling P/E band chart - Mixue   
-![](images/8cff033add85a3194cb6b5d423ed036e241fe312735a0362e9c0630460fab24d.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E band chart - Mixue
+![](images/8cff033add85a3194cb6b5d423ed036e241fe312735a0362e9c0630460fab24d.jpg)
 
 # Nongfu Spring (OW): A shining name in a highly competitive market
 
@@ -630,61 +562,51 @@ In the China non-alcoholic drinks subsector, Nongfu is the most well rounded pla
 
 # Good products + channel + brand = deep moat
 
-Good products with steady market share gains. Nongfu has the most balanced product portfolio in the China non-alcoholic drinks subsector, with bottled water and tea beverage revenue accounting for $37\%$ and $39\%$ of total in 2024. Nongfu is $\# 1$ in soft drinks with $9.7\%$ market share in 2025E (Euromonitor), also $\# 1$ in bottled water ( $12\%$ share), $\# 1$ in RTD tea ( $20\%$ share).   
-■ Strong incentives and shared success. Nongfu's sales team is regarded as being down to earth, hard working and competitive, thanks to the doer mentality influenced by the corporate culture. Nongfu also provides distributors with competitive margins and incentives. Margins of Nongfu's bottled water are higher than those of Wahaha and CR Beverage; tea buz also provides better margins than UPC and Tingyi, according to distributors.   
-■ Branding - slow is fast. Nongfu has been consistently investing in branding equity from the early years, digging into demand in niche markets and involving with consumer education in a patient way. As of today, Nongfu is still one step ahead of the market with a variety of products, e.g. spring water for infants & babies, for making tea & rice, etc.   
+Good products with steady market share gains. Nongfu has the most balanced product portfolio in the China non-alcoholic drinks subsector, with bottled water and tea beverage revenue accounting for $37\%$ and $39\%$ of total in 2024. Nongfu is $\# 1$ in soft drinks with $9.7\%$ market share in 2025E (Euromonitor), also $\# 1$ in bottled water ( $12\%$ share), $\# 1$ in RTD tea ( $20\%$ share).
+■ Strong incentives and shared success. Nongfu's sales team is regarded as being down to earth, hard working and competitive, thanks to the doer mentality influenced by the corporate culture. Nongfu also provides distributors with competitive margins and incentives. Margins of Nongfu's bottled water are higher than those of Wahaha and CR Beverage; tea buz also provides better margins than UPC and Tingyi, according to distributors.
+■ Branding - slow is fast. Nongfu has been consistently investing in branding equity from the early years, digging into demand in niche markets and involving with consumer education in a patient way. As of today, Nongfu is still one step ahead of the market with a variety of products, e.g. spring water for infants & babies, for making tea & rice, etc.
 Catalysts: growth from 2025 newly launched carbonated reduced-sugar tea冰茶.
 
 # Nongfu Spring (OW): A shining name in a highly competitive market
 
-Revenue breakdown by segment   
-![](images/ebe3d6cd81a06960203149da3dd7ca123a7ad1e8c1938187df7044de3a87c483.jpg)  
-Source: J.P. Morgan estimates, Company data.
+![](images/ebe3d6cd81a06960203149da3dd7ca123a7ad1e8c1938187df7044de3a87c483.jpg)
 
-Revenue and YoY growth   
-![](images/d8312d7ca659561712edd9fc81e2cf666eb2443a9f1634472f07f416e622e4cb.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Revenue and YoY growth
+![](images/d8312d7ca659561712edd9fc81e2cf666eb2443a9f1634472f07f416e622e4cb.jpg)
 
-PET price chart   
-![](images/4f68a1c8ea48b279a7163da978eb2e972be6af1f02f55f5a9bd64a7448b7d234.jpg)  
-Source: SunSirs China Commodity Data.
+PET price chart
+![](images/4f68a1c8ea48b279a7163da978eb2e972be6af1f02f55f5a9bd64a7448b7d234.jpg)
 
-Margins trend   
-![](images/1310fa8cf35a78d6b4152e892ec2d868a610ef397ca0a1bae108ad0f6df39efe.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Margins trend
+![](images/1310fa8cf35a78d6b4152e892ec2d868a610ef397ca0a1bae108ad0f6df39efe.jpg)
 
 # Nongfu Spring (OW): A shining name in a highly competitive market
 
-Operating profit breakdown   
-![](images/edb76d3bf43538e3ef7337f1ceba0b99c662c44775fc14d6eb1f87b9550f78a2.jpg)  
-Source: Company data.
+Operating profit breakdown
+![](images/edb76d3bf43538e3ef7337f1ceba0b99c662c44775fc14d6eb1f87b9550f78a2.jpg)
 
-Operating profit margin trend by segment   
-![](images/e482cf1803cf2ed6df88ac3e12849acc542b80b11f1b23dfdc6e0c67c45b77bb.jpg)  
-Source: Company data.
+Operating profit margin trend by segment
+![](images/e482cf1803cf2ed6df88ac3e12849acc542b80b11f1b23dfdc6e0c67c45b77bb.jpg)
 
-Core net income and YoY growth   
-![](images/9f7e5ef3e6bf9c2fc702b48885e837a44c3b79e4008665ec62c96a9b0a6ea21e.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Core net income and YoY growth
+![](images/9f7e5ef3e6bf9c2fc702b48885e837a44c3b79e4008665ec62c96a9b0a6ea21e.jpg)
 
-DPS trend   
-![](images/f675a356036d2a6ace4dc14e1191701a8ab28c306cb5573b4d06dd93dc939ae8.jpg)  
-Source: J.P. Morgan estimates, Company data.
+DPS trend
+![](images/f675a356036d2a6ace4dc14e1191701a8ab28c306cb5573b4d06dd93dc939ae8.jpg)
 
 # Nongfu Spring (OW): A shining name in a highly competitive market
 
 # Bear, Base and Bull scenarios for 2026
 
-- Nongfu has been taking back the market share that it lost during 2024, and this looks set to continue into 2026 and beyond   
+- Nongfu has been taking back the market share that it lost during 2024, and this looks set to continue into 2026 and beyond
 - For every $10\%$ PET price increase, Nongfu's GPM will be impacted by 0.9pp, and net earnings will be cut by $2.9\%$ .
 
 <table><tr><td>FYE Dec 31 (Rmb mn)</td><td>2019</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>1H24</td><td>2H24</td><td>2024</td><td>1H25</td><td>2H25E</td><td>2025E</td><td>2026E</td><td>2026E</td><td>2026E</td></tr><tr><td>Market share</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Bottled water mkt size YoY</td><td>6%</td><td>-6%</td><td>7%</td><td>4%</td><td>7%</td><td></td><td></td><td>5%</td><td></td><td></td><td>4%</td><td>4%</td><td>4%</td><td>4%</td></tr><tr><td>Mkt shr in bottled water</td><td>13.1%</td><td>12.0%</td><td>12.3%</td><td>13.7%</td><td>14.8%</td><td></td><td></td><td>11.6%</td><td></td><td></td><td>12.4%</td><td>13.0%</td><td>13.1%</td><td>13.3%</td></tr><tr><td>YoY chg</td><td></td><td>-1.1%</td><td>0.3%</td><td>1.4%</td><td>1.1%</td><td></td><td></td><td>-3.2%</td><td></td><td></td><td>0.8%</td><td>0.6%</td><td>0.8%</td><td>in0%</td></tr><tr><td>Nongfu&#x27;s revenue</td><td>24,021</td><td>22,877</td><td>29,696</td><td>33,239</td><td>42,667</td><td>22,173</td><td>20,723</td><td>42,896</td><td>25,622</td><td>24,629</td><td>50,251</td><td>55,361</td><td>56,462</td><td>58,191</td></tr><tr><td>- Packaged drinking water</td><td>14,346</td><td>13,966</td><td>17,058</td><td>18,263</td><td>20,262</td><td>8,531</td><td>7,421</td><td>15,952</td><td>9,443</td><td>8,767</td><td>18,209</td><td>19,848</td><td>20,056</td><td>20,394</td></tr><tr><td>- Tea beverage</td><td>3138</td><td>3,088</td><td>4,579</td><td>6,906</td><td>12,659</td><td>8,430</td><td>8,315</td><td>16,745</td><td>10,089</td><td>10,014</td><td>20,102</td><td>22,515</td><td>23,118</td><td>24,123</td></tr><tr><td>- Functional beverage</td><td>3,779</td><td>2,792</td><td>3,695</td><td>3,838</td><td>4,902</td><td>2,550</td><td>2,382</td><td>4,932</td><td>2,898</td><td>2,745</td><td>5,643</td><td>6,208</td><td>6,264</td><td>6,434</td></tr><tr><td>- Juice beverage</td><td>2,311</td><td>1,977</td><td>2,614</td><td>2,879</td><td>3,534</td><td>2,114</td><td>1,971</td><td>4,085</td><td>2,564</td><td>2,379</td><td>4,943</td><td>5,437</td><td>5,536</td><td>5,684</td></tr><tr><td>- Other products</td><td>447</td><td>1,054</td><td>1,750</td><td>1,354</td><td>1,311</td><td>548</td><td>634</td><td>1,182</td><td>629</td><td>724</td><td>1,353</td><td>1,353</td><td>1,489</td><td>1,556</td></tr><tr><td>YoY chg %</td><td>17%</td><td>-5%</td><td>30%</td><td>12%</td><td>28%</td><td>8%</td><td>-7%</td><td>1%</td><td>16%</td><td>19%</td><td>17%</td><td>10%</td><td>12%</td><td>16%</td></tr><tr><td>- Packaged drinking water</td><td>22%</td><td>-3%</td><td>22%</td><td>7%</td><td>11%</td><td>-18%</td><td>-24%</td><td>-21%</td><td>11%</td><td>18%</td><td>14%</td><td>9%</td><td>10%</td><td>12%</td></tr><tr><td>- Tea beverage</td><td>3%</td><td>-2%</td><td>48%</td><td>51%</td><td>83%</td><td>59%</td><td>13%</td><td>32%</td><td>20%</td><td>20%</td><td>20%</td><td>12%</td><td>15%</td><td>20%</td></tr><tr><td>- Functional beverage</td><td>14%</td><td>-26%</td><td>32%</td><td>4%</td><td>28%</td><td>4%</td><td>-3%</td><td>1%</td><td>14%</td><td>15%</td><td>14%</td><td>10%</td><td>11%</td><td>14%</td></tr><tr><td>- Juice beverage</td><td>25%</td><td>-14%</td><td>32%</td><td>10%</td><td>23%</td><td>25%</td><td>7%</td><td>16%</td><td>21%</td><td>21%</td><td>21%</td><td>10%</td><td>12%</td><td>15%</td></tr><tr><td>- Other products</td><td>-7%</td><td>136%</td><td>66%</td><td>-23%</td><td>-3%</td><td>-7%</td><td>-12%</td><td>-10%</td><td>15%</td><td>14%</td><td>15%</td><td>0%</td><td>10%</td><td>15%</td></tr><tr><td>COGS</td><td>(10,710)</td><td>(9,369)</td><td>(12,040)</td><td>(14,144)</td><td>(17,260)</td><td>(9,141)</td><td>(8,840)</td><td>(17,980)</td><td>(10,166)</td><td>(10,337)</td><td>(20,503)</td><td>(23,142)</td><td>(22,698)</td><td>(22,401)</td></tr><tr><td>PET</td><td>(3,382)</td><td>(2,444)</td><td>(3,940)</td><td>(5,019)</td><td>(5,120)</td><td></td><td></td><td>(4,484)</td><td></td><td></td><td>(4,499)</td><td>(5,439)</td><td>(4,994)</td><td>(4,697)</td></tr><tr><td>% of COGS</td><td>32%</td><td>26%</td><td>33%</td><td>35%</td><td>30%</td><td></td><td></td><td>25%</td><td></td><td></td><td>22%</td><td>24%</td><td>22%</td><td>21%</td></tr><tr><td>PET price (Rmb/ton)</td><td>7,180</td><td>7,180</td><td>7,180</td><td>8,369</td><td>7,330</td><td>7,231</td><td>6,574</td><td>6,892</td><td>6,106</td><td>5,887</td><td>5,988</td><td>6,586</td><td>6,048</td><td>5,688</td></tr><tr><td>PET price YoY%</td><td></td><td></td><td></td><td>17%</td><td>-12%</td><td>-3%</td><td>-9%</td><td>-6%</td><td>-16%</td><td>-10%</td><td>-13%</td><td>10%</td><td>1%</td><td>-5%</td></tr><tr><td>Gross profit</td><td>13,311</td><td>13,508</td><td>17,656</td><td>19,095</td><td>25,407</td><td>13,032</td><td>11,883</td><td>24,916</td><td>15,456</td><td>14,293</td><td>29,749</td><td>32,219</td><td>33,764</td><td>35,791</td></tr><tr><td>GPM</td><td>55.4%</td><td>59.0%</td><td>59.5%</td><td>57.4%</td><td>59.5%</td><td>58.8%</td><td>57.3%</td><td>58.1%</td><td>60.3%</td><td>58.0%</td><td>59.2%</td><td>58.2%</td><td>59.8%</td><td>61.5%</td></tr><tr><td>YoY chg</td><td></td><td></td><td></td><td></td><td>2.1%</td><td>-0.2%</td><td>-1.4%</td><td>-1.5%</td><td>3.0%</td><td>-2.3%</td><td>1.1%</td><td>-1.0%</td><td>0.6%</td><td>2.3%</td></tr><tr><td>Opex ratio and others</td><td>32.6%</td><td>34.6%</td><td>34.9%</td><td>32.6%</td><td>31.3%</td><td>30.7%</td><td>29.1%</td><td>29.9%</td><td>30.2%</td><td>28.8%</td><td>29.5%</td><td>31.0%</td><td>29.7%</td><td>29.2%</td></tr><tr><td>Net profit</td><td>5,487</td><td>5,581</td><td>7,280</td><td>8,249</td><td>12,073</td><td>6,220</td><td>5,863</td><td>12,083</td><td>7,714</td><td>7,188</td><td>14,901</td><td>15,057</td><td>17,008</td><td>18,799</td></tr><tr><td>YoY%</td><td>52%</td><td>2%</td><td>30%</td><td>13%</td><td>46%</td><td>-3%</td><td>-6%</td><td>0%</td><td>32%</td><td>-7%</td><td>23%</td><td>1%</td><td>14%</td><td>26%</td></tr><tr><td>NPM</td><td>22.8%</td><td>24.4%</td><td>24.5%</td><td>24.8%</td><td>28.3%</td><td>28.1%</td><td>28.3%</td><td>28.2%</td><td>30.1%</td><td>29.2%</td><td>29.7%</td><td>27.2%</td><td>30.1%</td><td>32.3%</td></tr><tr><td>YoY chg</td><td></td><td></td><td></td><td></td><td>3.5%</td><td>-1.0%</td><td>0.2%</td><td>-0.1%</td><td>1.8%</td><td>-0.9%</td><td>1.5%</td><td>-2.5%</td><td>0.5%</td><td>2.7%</td></tr></table>
 
-Source: J.P. Morgan estimates, Company data
 
 # Nongfu Spring (OW): A shining name in a highly competitive market
 
-Key assumptions and operating metrics   
+Key assumptions and operating metrics
 
 <table><tr><td>FYE Dec 31 (Rmb mn)</td><td>2022</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Total revenue</td><td>33,239</td><td>42,667</td><td>42,896</td><td>50,251</td><td>56,462</td><td>62,447</td></tr><tr><td>YoY</td><td>12%</td><td>28%</td><td>1%</td><td>17%</td><td>12%</td><td>11%</td></tr><tr><td>Gross Profit</td><td>19,095</td><td>25,407</td><td>24,916</td><td>29,749</td><td>33,764</td><td>37,156</td></tr><tr><td>Gross margin</td><td>57.4%</td><td>59.5%</td><td>58.1%</td><td>59.2%</td><td>59.8%</td><td>59.5%</td></tr><tr><td>SG&amp;A</td><td>(9,656)</td><td>(11,446)</td><td>(11,136)</td><td>(12,060)</td><td>(13,240)</td><td>(14,363)</td></tr><tr><td>Selling and distribution expense</td><td>(7,821)</td><td>(9,284)</td><td>(9,173)</td><td>(9,799)</td><td>(10,982)</td><td>(11,865)</td></tr><tr><td>Administrative expenses</td><td>(1,835)</td><td>(2,162)</td><td>(1,962)</td><td>(2,261)</td><td>(2,258)</td><td>(2,498)</td></tr><tr><td>Core operating profit</td><td>9,440</td><td>13,960</td><td>13,780</td><td>17,688</td><td>20,524</td><td>22,793</td></tr><tr><td>Core operating margin</td><td>28.4%</td><td>32.7%</td><td>32.1%</td><td>35.2%</td><td>36.4%</td><td>36.5%</td></tr><tr><td>Profit before tax</td><td>11,050</td><td>15,688</td><td>15,788</td><td>19,287</td><td>22,149</td><td>24,551</td></tr><tr><td>Income tax expense</td><td>(2,555)</td><td>(3,609)</td><td>(3,665)</td><td>(4,477)</td><td>(5,141)</td><td>(5,699)</td></tr><tr><td>Profit after tax</td><td>8,495</td><td>12,079</td><td>12,123</td><td>14,810</td><td>17,008</td><td>18,852</td></tr><tr><td>Reported net profit</td><td>8,495</td><td>12,079</td><td>12,123</td><td>14,810</td><td>17,008</td><td>18,852</td></tr><tr><td>YoY</td><td></td><td>42%</td><td>0%</td><td>22%</td><td>15%</td><td>11%</td></tr><tr><td>Net margin</td><td>25.6%</td><td>28.3%</td><td>28.3%</td><td>29.5%</td><td>30.1%</td><td>30.2%</td></tr><tr><td>Core net income</td><td>8,249</td><td>12,073</td><td>12,083</td><td>14,901</td><td>17,008</td><td>18,852</td></tr><tr><td>YoY</td><td>13%</td><td>46%</td><td>0%</td><td>23%</td><td>14%</td><td>11%</td></tr><tr><td>Core net margin</td><td>24.8%</td><td>28.3%</td><td>28.2%</td><td>29.7%</td><td>30.1%</td><td>30.2%</td></tr><tr><td>EPS, diluted (core)</td><td>0.73</td><td>1.07</td><td>1.07</td><td>1.32</td><td>1.51</td><td>1.68</td></tr><tr><td>YoY</td><td>13%</td><td>46%</td><td>0%</td><td>23%</td><td>14%</td><td>11%</td></tr></table>
 
@@ -702,7 +624,7 @@ Key assumptions and operating metrics
 
 # Nongfu Spring (OW): A shining name in a highly competitive market
 
-Summary of Financials   
+Summary of Financials
 
 <table><tr><td>Balance sheet, Rmb mn</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Cash and cash equivalents</td><td>24,125</td><td>10,722</td><td>14,804</td><td>19,989</td><td>26,242</td></tr><tr><td>Trade and bills receivables</td><td>547</td><td>581</td><td>681</td><td>765</td><td>846</td></tr><tr><td>Prepayments, deposits, and other receivables</td><td>695</td><td>1,218</td><td>1,427</td><td>1,604</td><td>1,774</td></tr><tr><td>Inventories</td><td>3,092</td><td>5,013</td><td>5,716</td><td>6,328</td><td>7,051</td></tr><tr><td>Pledged deposits</td><td>3</td><td>8</td><td>8</td><td>8</td><td>8</td></tr><tr><td>Right-of-use assets</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Other current assets</td><td>-</td><td>1,529</td><td>1,529</td><td>1,529</td><td>1,529</td></tr><tr><td>Total current assets</td><td>28,461</td><td>19,072</td><td>24,165</td><td>30,223</td><td>37,450</td></tr><tr><td>Net PP&amp;E/fixed assets</td><td>17,180</td><td>21,083</td><td>24,597</td><td>26,925</td><td>28,546</td></tr><tr><td>Net intangibles assets</td><td>74</td><td>72</td><td>68</td><td>62</td><td>56</td></tr><tr><td>Equity method investments</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Right-of-use assets</td><td>947</td><td>1,027</td><td>1,299</td><td>1,672</td><td>2,165</td></tr><tr><td>LT deferred tax asset</td><td>921</td><td>1,088</td><td>1,088</td><td>1,088</td><td>1,088</td></tr><tr><td>Long-term bank deposits</td><td>1,511</td><td>10,631</td><td>10,631</td><td>10,631</td><td>10,631</td></tr><tr><td>Other long term assets</td><td>43</td><td>188</td><td>488</td><td>188</td><td>188</td></tr><tr><td>Total Non-Current Assets</td><td>20,676</td><td>34,088</td><td>37,871</td><td>40,566</td><td>42,674</td></tr><tr><td>Total assets</td><td>49,137</td><td>53,160</td><td>62,037</td><td>70,789</td><td>80,124</td></tr><tr><td>Trade and bills payables</td><td>1,710</td><td>1,499</td><td>1,710</td><td>1,893</td><td>2,109</td></tr><tr><td>Tax payables</td><td>2,054</td><td>1,695</td><td>2,071</td><td>2,378</td><td>2,636</td></tr><tr><td>Contract liabilities</td><td>3,585</td><td>3,566</td><td>4,066</td><td>4,501</td><td>5,015</td></tr><tr><td>Other payables and accruals</td><td>9,289</td><td>9,544</td><td>11,071</td><td>12,257</td><td>13,657</td></tr><tr><td>Interest-bearing bank and other borrowings</td><td>3,121</td><td>3,625</td><td>3,625</td><td>3,625</td><td>3,625</td></tr><tr><td>Lease liabilities</td><td>58</td><td>56</td><td>56</td><td>56</td><td>56</td></tr><tr><td>Total current liabilities</td><td>19,877</td><td>19,985</td><td>22,598</td><td>24,710</td><td>27,098</td></tr><tr><td>Lease liabilities</td><td>31</td><td>66</td><td>66</td><td>66</td><td>66</td></tr><tr><td>Other LT liabilities</td><td>658</td><td>823</td><td>823</td><td>823</td><td>823</td></tr><tr><td>Total non-current liabilities</td><td>690</td><td>888</td><td>888</td><td>888</td><td>888</td></tr><tr><td>Total liabilities</td><td>20,566</td><td>20,873</td><td>23,487</td><td>25,598</td><td>27,987</td></tr><tr><td>Common shares</td><td>1,125</td><td>1,125</td><td>1,125</td><td>1,125</td><td>1,125</td></tr><tr><td>Additional paid-in capital</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Retained earnings (incl. proposed dividend of cur</td><td>27,446</td><td>31,163</td><td>37,425</td><td>44,066</td><td>51,013</td></tr><tr><td>Others</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Total common equity</td><td>28,571</td><td>32,287</td><td>38,550</td><td>45,191</td><td>52,137</td></tr><tr><td>Minority interests</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Total shareholders&#x27; equity</td><td>28,571</td><td>32,287</td><td>38,550</td><td>45,191</td><td>52,137</td></tr><tr><td>Total liabilities and equity</td><td>49,137</td><td>53,160</td><td>62,037</td><td>70,789</td><td>80,124</td></tr></table>
 
@@ -716,51 +638,43 @@ Summary of Financials
 
 # Consensus revisions and valuation charts
 
-Consensus EBIT revisions - Nongfu   
-![](images/23594866c4b63a86363d19493e6948df2c9d01e0be1cdd7c508388a02a2799af.jpg)  
-Source: Bloomberg Finance L.P. estimates.
+Consensus EBIT revisions - Nongfu
+![](images/23594866c4b63a86363d19493e6948df2c9d01e0be1cdd7c508388a02a2799af.jpg)
 
-Share price vs consensus forward EPS - Nongfu   
-![](images/2ecd7fbda1463ab7ebb4a29a6e66ab9b933fe822c7674d6274000fa5785901fd.jpg)  
-Source: Bloomberg Finance L.P.
+Share price vs consensus forward EPS - Nongfu
+![](images/2ecd7fbda1463ab7ebb4a29a6e66ab9b933fe822c7674d6274000fa5785901fd.jpg)
 
-12-month rolling P/E - Nongfu   
-![](images/c144becf60913227ecc7a9516bcb60522ecec512599987b0677e5e6044aa0d59.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E - Nongfu
+![](images/c144becf60913227ecc7a9516bcb60522ecec512599987b0677e5e6044aa0d59.jpg)
 
-12-month rolling P/E band chart - Nongfu   
-![](images/ab558cffaa4a1a3310fd46aa7aee4ee18229273c9acba02e48b2c58a9ff0dbca.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E band chart - Nongfu
+![](images/ab558cffaa4a1a3310fd46aa7aee4ee18229273c9acba02e48b2c58a9ff0dbca.jpg)
 
 # Eastroc Beverage (N): High-growth story with high expectations and not-so-high conviction
 
 Eastroc Beverage is a disruptor in China's traditional beverage industry, with a $28\%$ revenue CAGR and a $41\%$ earnings CAGR during 2017-24. Going forward, we expect strong growth in energy beverages to moderate with a $17\%$ revenue CAGR from 2024-2027E. Total revenue and earnings are expected to see $24\%$ and $28\%$ CAGR. Initiate at Neutral.
 
-■ A disruptor in a traditional market. Monster Beverage enjoyed a $32 \%$ retail sales share and $53 \%$ sales volume share in China’s energy drink industry in 2025 (vs $10 \%$ and $15 \%$ value and volume share in 2018), which we think is remarkable for anyone to have imagined a few years ago.   
-- Digitalization + channel expansion. Eastroc heavily invested in digitalization from the starting point, and is now a well recognized leader in digitalization and channel management. Strong control of 2C data enables Eastroc to better understand consumer behavior and swiftly adjust marketing strategy. Today Eastroc covers 4.2mn PoS in China vs 1.0mn in 2019 (started in southern China), with further potential upside (total 6mn quality PoS in China), especially in northern China. Sports drink "Water Boost" covers around 3mn PoS, implying $18\%$ upside vs a total of 4.2mn.   
+■ A disruptor in a traditional market. Monster Beverage enjoyed a $32 \%$ retail sales share and $53 \%$ sales volume share in China’s energy drink industry in 2025 (vs $10 \%$ and $15 \%$ value and volume share in 2018), which we think is remarkable for anyone to have imagined a few years ago.
+- Digitalization + channel expansion. Eastroc heavily invested in digitalization from the starting point, and is now a well recognized leader in digitalization and channel management. Strong control of 2C data enables Eastroc to better understand consumer behavior and swiftly adjust marketing strategy. Today Eastroc covers 4.2mn PoS in China vs 1.0mn in 2019 (started in southern China), with further potential upside (total 6mn quality PoS in China), especially in northern China. Sports drink "Water Boost" covers around 3mn PoS, implying $18\%$ upside vs a total of 4.2mn.
 New growth areas – might not be as easy. Energy beverages enjoy higher customer loyalty and hence repurchase rate due to their functionality. Moving on to other non/ less-functional beverages, will Eastroc be able to replicate the success story? On the bright side, the TAM of RTD tea (Rmb 154 bn) and other categories is significantly larger than that of energy drinks (Rmb 63 bn). The counter argument is that competition is fiercer with very strong competitors - Nongfu, UPC, Tingyi in tea, Coca-Cola, Pepsi in other beverages. 3Q25 revenue momentum adds more pressure to the concerns - energy beverages up $15\%$ YoY, below consensus expectations; sports drinks and other products up $84\%$ / $95\%$ YoY, slightly beat.
 
 # Eastroc Beverage (N): High-growth story with high expectations and not-so-high conviction
 
-Quarterly revenue and YoY growth   
-![](images/e3bef20b9be88d504ea1761655d7ed4357d8f4db9a5dd86fa5d353bda4dcbb9e.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Quarterly revenue and YoY growth
+![](images/e3bef20b9be88d504ea1761655d7ed4357d8f4db9a5dd86fa5d353bda4dcbb9e.jpg)
 
-Revenue breakdown   
-![](images/22e617505f721e0f1a09f62727e7cef1d2a0f880b048bd97194a5db56ecc70de.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Revenue breakdown
+![](images/22e617505f721e0f1a09f62727e7cef1d2a0f880b048bd97194a5db56ecc70de.jpg)
 
-Core net income and YoY growth   
-![](images/250068b106b8ada5ca7e46370106832742bfd80b76091f1bee63ec18811ba356.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Core net income and YoY growth
+![](images/250068b106b8ada5ca7e46370106832742bfd80b76091f1bee63ec18811ba356.jpg)
 
-DPS trend   
-![](images/3cd3fefd853e0c016d8e51e9c5fd643625c6c7402f11a4ea066055e4f5ef017c.jpg)  
-Source: J.P. Morgan estimates, Company data.
+DPS trend
+![](images/3cd3fefd853e0c016d8e51e9c5fd643625c6c7402f11a4ea066055e4f5ef017c.jpg)
 
 # Eastroc Beverage (N): High-growth story with high expectations and not-so-high conviction
 
-Key assumptions and operating metrics   
+Key assumptions and operating metrics
 
 <table><tr><td>FYE 31-Dec (Rmb mn)</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td colspan="8">Sales volume YoY</td></tr><tr><td>- Energy beverage</td><td>43%</td><td>24%</td><td>27.7%</td><td>29.3%</td><td>20.0%</td><td>17.0%</td><td>15.0%</td></tr><tr><td>- Sports beverage</td><td></td><td></td><td></td><td>280%</td><td>135%</td><td>40%</td><td>25%</td></tr><tr><td>- Other beverage</td><td></td><td></td><td>56%</td><td>60%</td><td>75%</td><td>40%</td><td>26%</td></tr><tr><td colspan="8">ASP YoY</td></tr><tr><td>- Energy beverage</td><td>-1.2%</td><td>0.2%</td><td>-1.0%</td><td>-0.5%</td><td>-0.4%</td><td>-0.3%</td><td>0.0%</td></tr><tr><td>- Sports beverage</td><td></td><td></td><td></td><td>-0.1%</td><td>-3.5%</td><td>-2.0%</td><td>0.0%</td></tr><tr><td>- Other beverage</td><td></td><td></td><td>4.3%</td><td>23.0%</td><td>-0.2%</td><td>-0.2%</td><td>-0.2%</td></tr><tr><td>Revenue</td><td>6,978</td><td>8,505</td><td>11,263</td><td>15,839</td><td>21,092</td><td>25,710</td><td>30,298</td></tr><tr><td>- Energy beverage</td><td>6,592</td><td>8,172</td><td>10,336</td><td>13,304</td><td>15,900</td><td>18,548</td><td>21,330</td></tr><tr><td>- Sports beverage</td><td>-</td><td>-</td><td>394</td><td>1,495</td><td>3,290</td><td>4,652</td><td>5,814</td></tr><tr><td>- Other beverage</td><td>372</td><td>319</td><td>520</td><td>1,023</td><td>1,787</td><td>2,497</td><td>3,140</td></tr><tr><td>YoY</td><td>41%</td><td>22%</td><td>32%</td><td>41%</td><td>33%</td><td>22%</td><td>18%</td></tr><tr><td>- Energy beverage</td><td>42%</td><td>24%</td><td>26%</td><td>29%</td><td>20%</td><td>17%</td><td>15%</td></tr><tr><td>- Sports beverage</td><td></td><td></td><td></td><td>279%</td><td>127%</td><td>37%</td><td>25%</td></tr><tr><td>- Other beverage</td><td>33%</td><td></td><td>63%</td><td>97%</td><td>75%</td><td>40%</td><td>26%</td></tr><tr><td colspan="8">% of total</td></tr><tr><td>- Energy beverage</td><td>94%</td><td>96%</td><td>92%</td><td>84%</td><td>75%</td><td>72%</td><td>70%</td></tr><tr><td>- Sports beverage</td><td>0%</td><td>0%</td><td>4%</td><td>9%</td><td>16%</td><td>18%</td><td>19%</td></tr><tr><td>- Other beverage</td><td>5%</td><td>4%</td><td>5%</td><td>6%</td><td>8%</td><td>10%</td><td>10%</td></tr><tr><td>Gross profit</td><td>3,096</td><td>3,600</td><td>4,851</td><td>7,097</td><td>9,539</td><td>11,685</td><td>13,957</td></tr><tr><td>Gross margin</td><td>44%</td><td>42%</td><td>43%</td><td>45%</td><td>45%</td><td>45%</td><td>46%</td></tr><tr><td>- Energy beverage</td><td>46.1%</td><td>42.5%</td><td>44.6%</td><td>47.5%</td><td>49.8%</td><td>50.8%</td><td>51.8%</td></tr><tr><td>- Sports beverage</td><td>0.0%</td><td>0.0%</td><td>25.7%</td><td>29.0%</td><td>31.3%</td><td>32.8%</td><td>34.3%</td></tr><tr><td>- Other beverage</td><td>11.9%</td><td>13.7%</td><td>8.2%</td><td>21.6%</td><td>21.6%</td><td>22.6%</td><td>23.6%</td></tr><tr><td>Core operating profit</td><td>1,357</td><td>1,759</td><td>2,351</td><td>3,768</td><td>5,297</td><td>6,669</td><td>8,228</td></tr><tr><td>YoY</td><td>36%</td><td>30%</td><td>34%</td><td>60%</td><td>41%</td><td>26%</td><td>23%</td></tr><tr><td>Core operating margin</td><td>19%</td><td>21%</td><td>21%</td><td>24%</td><td>25%</td><td>26%</td><td>27%</td></tr><tr><td>Net income</td><td>1,193</td><td>1,441</td><td>2,040</td><td>3,327</td><td>4,591</td><td>5,597</td><td>6,864</td></tr><tr><td>YoY</td><td>47%</td><td>21%</td><td>42%</td><td>63%</td><td>38%</td><td>22%</td><td>23%</td></tr><tr><td>Net margin</td><td>17%</td><td>17%</td><td>18%</td><td>21%</td><td>22%</td><td>22%</td><td>23%</td></tr><tr><td>Core net income</td><td>1,084</td><td>1,352</td><td>1,870</td><td>3,262</td><td>4,591</td><td>5,597</td><td>6,864</td></tr><tr><td>YoY</td><td>35%</td><td>25%</td><td>38%</td><td>74%</td><td>41%</td><td>22%</td><td>23%</td></tr><tr><td>Core net margin</td><td>16%</td><td>16%</td><td>17%</td><td>21%</td><td>22%</td><td>22%</td><td>23%</td></tr><tr><td>Core EPS - diluted</td><td>2.09</td><td>2.60</td><td>3.60</td><td>6.27</td><td>8.83</td><td>10.76</td><td>13.20</td></tr><tr><td>YoY</td><td>21%</td><td>25%</td><td>38%</td><td>74%</td><td>41%</td><td>22%</td><td>23%</td></tr></table>
 
@@ -773,16 +687,16 @@ Key assumptions and operating metrics
 
 更多
 
-30%   
-27%   
-28%   
+30%
+27%
+28%
 28%
 
 <table><tr><td>1Q24</td><td>2Q24</td><td>3Q24</td><td>4Q24</td><td>1Q25</td><td>2Q25</td><td>3Q25</td></tr><tr><td>3,482</td><td>4,391</td><td>4,685</td><td>3,281</td><td>4,848</td><td>5,889</td><td>6,107</td></tr><tr><td>3,103</td><td>3,752</td><td>3,652</td><td>2,797</td><td>3,901</td><td>4,460</td><td>4,203</td></tr><tr><td>158</td><td>318</td><td>735</td><td>284</td><td>570</td><td>923</td><td>1,354</td></tr><tr><td>217</td><td>314</td><td>281</td><td>200</td><td>375</td><td>503</td><td>547</td></tr><tr><td>40%</td><td>48%</td><td>47%</td><td>25%</td><td>39%</td><td>34%</td><td>30%</td></tr><tr><td>30%</td><td>36%</td><td>28%</td><td>19%</td><td>26%</td><td>19%</td><td>15%</td></tr><tr><td></td><td></td><td>300%</td><td>237%</td><td>261%</td><td>190%</td><td>84%</td></tr><tr><td></td><td></td><td>107%</td><td>5%</td><td>73%</td><td>60%</td><td>95%</td></tr><tr><td>89%</td><td>85%</td><td>78%</td><td>85%</td><td>80%</td><td>76%</td><td>69%</td></tr><tr><td>5%</td><td>7%</td><td>16%</td><td>9%</td><td>12%</td><td>16%</td><td>22%</td></tr><tr><td>16%</td><td>7%</td><td>6%</td><td>6%</td><td>8%</td><td>9%</td><td>9%</td></tr><tr><td>1,489</td><td>2,022</td><td>2,146</td><td>1,440</td><td>2,156</td><td>2,691</td><td>2,761</td></tr><tr><td>43%</td><td>46%</td><td>46%</td><td>44%</td><td>44%</td><td>46%</td><td>45%</td></tr><tr><td>743</td><td>1,237</td><td>1,136</td><td>653</td><td>1,163</td><td>1,602</td><td>1,593</td></tr><tr><td>29%</td><td>86%</td><td>84%</td><td>32%</td><td>57%</td><td>30%</td><td>40%</td></tr><tr><td>21%</td><td>28%</td><td>24%</td><td>20%</td><td>24%</td><td>27%</td><td>26%</td></tr><tr><td>664</td><td>1,067</td><td>977</td><td>619</td><td>980</td><td>1,394</td><td>1,387</td></tr><tr><td>34%</td><td>75%</td><td>78%</td><td>61%</td><td>48%</td><td>31%</td><td>42%</td></tr><tr><td>19%</td><td>24%</td><td>21%</td><td>19%</td><td>20%</td><td>24%</td><td>23%</td></tr><tr><td>624</td><td>1,082</td><td>956</td><td>599</td><td>959</td><td>1,311</td><td>1,270</td></tr><tr><td>26%</td><td>77%</td><td>75%</td><td>56%</td><td>54%</td><td>21%</td><td>33%</td></tr><tr><td>18%</td><td>25%</td><td>20%</td><td>18%</td><td>20%</td><td>22%</td><td>21%</td></tr><tr><td>1.20</td><td>2.08</td><td>1.84</td><td>1.15</td><td>1.84</td><td>2.52</td><td>2.44</td></tr></table>
 
 # Eastroc Beverage (N): High-growth story with high expectations and not-so-high conviction
 
-Summary of Financials   
+Summary of Financials
 
 <table><tr><td>Balance sheet, Rmb mn</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Cash and equivalents</td><td>6,058</td><td>5,653</td><td>8,021</td><td>9,228</td><td>10,740</td></tr><tr><td>Short-term investments</td><td>1,239</td><td>4,897</td><td>4,897</td><td>4,897</td><td>4,897</td></tr><tr><td>Inventory/stocks</td><td>569</td><td>1,068</td><td>1,412</td><td>1,714</td><td>1,997</td></tr><tr><td>Net receivables</td><td>89</td><td>110</td><td>146</td><td>178</td><td>210</td></tr><tr><td>Other current assets</td><td>815</td><td>978</td><td>978</td><td>978</td><td>978</td></tr><tr><td>Current assets</td><td>8,769</td><td>12,706</td><td>15,454</td><td>16,995</td><td>18,822</td></tr><tr><td>Net PP&amp;E/Fixed assets</td><td>3,301</td><td>4,224</td><td>5,249</td><td>6,380</td><td>7,642</td></tr><tr><td>Net intangibles</td><td>485</td><td>746</td><td>1,166</td><td>1,707</td><td>2,346</td></tr><tr><td>Total investments</td><td>-</td><td>-</td><td>110</td><td>210</td><td>310</td></tr><tr><td>Other long-term assets</td><td>2,155</td><td>5,001</td><td>5,001</td><td>5,001</td><td>5,001</td></tr><tr><td>Non-current assets</td><td>5,941</td><td>9,971</td><td>11,526</td><td>13,298</td><td>15,298</td></tr><tr><td>Total assets</td><td>14,710</td><td>22,676</td><td>26,979</td><td>30,292</td><td>34,120</td></tr><tr><td>Accounts payable</td><td>2,251</td><td>3,149</td><td>4,161</td><td>6,052</td><td>5,886</td></tr><tr><td>ST debt and current portion of LT debt</td><td>2,996</td><td>6,551</td><td>6,551</td><td>6,551</td><td>6,551</td></tr><tr><td>Contract liabilities</td><td>2,607</td><td>4,761</td><td>4,761</td><td>4,761</td><td>4,761</td></tr><tr><td>Other current liabilities</td><td>194</td><td>385</td><td>2,258</td><td>2,954</td><td>3,830</td></tr><tr><td>Current liabilities</td><td>8,047</td><td>14,845</td><td>17,732</td><td>19,318</td><td>21,028</td></tr><tr><td>Long-term debt</td><td>220</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Other long-term liabilities/creditors</td><td>119</td><td>140</td><td>140</td><td>140</td><td>140</td></tr><tr><td>Total long-term liabilities</td><td>339</td><td>140</td><td>140</td><td>140</td><td>140</td></tr><tr><td>Total liabilities</td><td>8,386</td><td>14,985</td><td>17,871</td><td>19,457</td><td>21,167</td></tr><tr><td>Preferred shares</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Common stock</td><td>400</td><td>520</td><td>520</td><td>520</td><td>520</td></tr><tr><td>Treasury stock</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Retained earnings</td><td>3,838</td><td>5,165</td><td>6,582</td><td>8,309</td><td>10,427</td></tr><tr><td>Other common equity</td><td>2,085</td><td>2,003</td><td>2,003</td><td>2,003</td><td>2,003</td></tr><tr><td>Total common equity</td><td>6,324</td><td>7,688</td><td>9,105</td><td>10,832</td><td>12,950</td></tr><tr><td>Minority interest (balance sheet)</td><td>-</td><td>4</td><td>3</td><td>3</td><td>3</td></tr><tr><td>Total shareholders funds/equity</td><td>6,324</td><td>7,692</td><td>9,108</td><td>10,835</td><td>12,953</td></tr><tr><td>Total liabilities and equity</td><td>14,710</td><td>22,676</td><td>26,979</td><td>30,292</td><td>34,120</td></tr></table>
 
@@ -792,58 +706,49 @@ Summary of Financials
 
 <table><tr><td>Multiples</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Adjusted P/E (x)</td><td></td><td></td><td>28.8</td><td>23.6</td><td>19.3</td></tr><tr><td>Adjusted P/E, ex-cash (x)</td><td></td><td></td><td>27.4</td><td>22.3</td><td>18.0</td></tr><tr><td>P/B (x)</td><td></td><td></td><td>14.5</td><td>12.2</td><td>10.2</td></tr><tr><td>PEG (x)</td><td></td><td></td><td>0.7</td><td>1.1</td><td>0.9</td></tr></table>
 
-Source: Company reports and J.P. Morgan estimates.
 
 # Eastroc Beverage (N): High-growth story with high expectations and not-so-high conviction
 
-Consensus revisions and valuation charts   
-Consensus EBIT revisions - Eastroc   
-![](images/82a41df7b15bd39ef49324289cd4629aa44dcc4424743906538e0634aed7fe76.jpg)  
-Source: Bloomberg Finance L.P. estimates.
+Consensus revisions and valuation charts
+Consensus EBIT revisions - Eastroc
+![](images/82a41df7b15bd39ef49324289cd4629aa44dcc4424743906538e0634aed7fe76.jpg)
 
-Share price vs consensus forward EPS - Eastroc   
-![](images/860f3e8688d17935184c2a595ddda9f04f4103fbd7c3ea60c873781b5bc17bbe.jpg)  
-Source: Bloomberg Finance L.P.
+Share price vs consensus forward EPS - Eastroc
+![](images/860f3e8688d17935184c2a595ddda9f04f4103fbd7c3ea60c873781b5bc17bbe.jpg)
 
-12-month rolling P/E - Eastroc   
-![](images/65afee4dccecb0cbddbdab684cbca4100d46849b4cd2846cfe568ac018d88aa7.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E - Eastroc
+![](images/65afee4dccecb0cbddbdab684cbca4100d46849b4cd2846cfe568ac018d88aa7.jpg)
 
-12-month rolling P/E band chart - Eastroc   
-![](images/f83da771c99c5e3286d479348c64b9ce9fd63074dda5aca389ef86fd65f66a66.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E band chart - Eastroc
+![](images/f83da771c99c5e3286d479348c64b9ce9fd63074dda5aca389ef86fd65f66a66.jpg)
 
 # CR Beverage (N): Worst seems to be behind us, but the recovery might not be linear
 
 CR Beverage is a pioneer in China's bottled water industry. After four decades of development, the company has grown into the second-largest company in the bottled water market, and the #1 in the purified drinking water market in 2023. Although its market share retreated in 2024-25 due to sharp changes in the competitive landscape, we believe the worst is already behind us. Initiate at Neutral.
 
-■ Robust growth in the beverage segment... Beverage products have been delivering stable growth, with $31\%$ YoY revenue growth in 2024 and another $21\%$ YoY growth in 1H25. Revenue from beverages now contributes $15\%$ of total (1H25), and management expects the segment to maintain double-digit YoY growth with a $20 - 30\%$ revenue contribution in 2-3 years.   
-Not enough to offset weakness in the water segment. CR Beverage was affected by the dispute between Wahaha and Nongfu since 2024 due to escalated competition. Nongfu, to defend its own shares, launched the "green bottle" purified water in 2024. With a retail price of Rmb 1 (vs CR Beverage's C'estbon more premium offering, selling at Rmb 2) and strong incentives to distributors, the green bottle surprised the market on the upside. As the market disruption is phasing out gradually from 2H25, we expect the impact to CR Beverage to be relatively mitigated, and forecast the revenue decline in 2H25 (JPMe -14%) to slightly narrow from 1H25 (-19% YoY).   
+■ Robust growth in the beverage segment... Beverage products have been delivering stable growth, with $31\%$ YoY revenue growth in 2024 and another $21\%$ YoY growth in 1H25. Revenue from beverages now contributes $15\%$ of total (1H25), and management expects the segment to maintain double-digit YoY growth with a $20 - 30\%$ revenue contribution in 2-3 years.
+Not enough to offset weakness in the water segment. CR Beverage was affected by the dispute between Wahaha and Nongfu since 2024 due to escalated competition. Nongfu, to defend its own shares, launched the "green bottle" purified water in 2024. With a retail price of Rmb 1 (vs CR Beverage's C'estbon more premium offering, selling at Rmb 2) and strong incentives to distributors, the green bottle surprised the market on the upside. As the market disruption is phasing out gradually from 2H25, we expect the impact to CR Beverage to be relatively mitigated, and forecast the revenue decline in 2H25 (JPMe -14%) to slightly narrow from 1H25 (-19% YoY).
 - Channel adjustment in the process. The company has been increasing support to terminal PoS, expanding to more catering and specialty channels, exploring e-Commerce channel, household channel and other emerging channels, to address previous shortcomings. We also understand from management that the distribution network will be flattened or consolidated in some regions - which means it won't be done in one go, and it will take time to see the effects.
 
 # CR Beverage (N): Worst seems to be behind us, but the recovery might not be linear
 
-Revenue and YoY growth   
-![](images/0b70c21f8c08e0b9a128cc6fe3cca709e20b2f39e6f339e29970b52cd04c882a.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Revenue and YoY growth
+![](images/0b70c21f8c08e0b9a128cc6fe3cca709e20b2f39e6f339e29970b52cd04c882a.jpg)
 
-Adjusted net income and YoY growth   
-![](images/42339e90926c1a4c4be62d03f9a78166e0e9a20bcf27a7dd872980b75a884140.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Adjusted net income and YoY growth
+![](images/42339e90926c1a4c4be62d03f9a78166e0e9a20bcf27a7dd872980b75a884140.jpg)
 
-Revenue breakdown (2024)   
-![](images/55266f518192a16f2e847992ebcb2bd98bbda90fb44956d0cf7a6395e57cf0bb.jpg)  
-Packaged drinking water   
-products, $90\%$   
-Source: Company data
+Revenue breakdown (2024)
+![](images/55266f518192a16f2e847992ebcb2bd98bbda90fb44956d0cf7a6395e57cf0bb.jpg)
+Packaged drinking water
+products, $90\%$
 
-Margins trend   
-![](images/8e160b5636cc33aa4028db151eb1d3837ae8a1b5742a1bd361e682d65541fee3.jpg)  
-Source: J.P. Morgan estimates, Company data.
+Margins trend
+![](images/8e160b5636cc33aa4028db151eb1d3837ae8a1b5742a1bd361e682d65541fee3.jpg)
 
 # CR Beverage (N): Worst seems to be behind us, but the recovery might not be linear
 
-Key assumptions and operating metrics   
+Key assumptions and operating metrics
 
 <table><tr><td>FYE 31-Dec (Rmb mn)</td><td>2022</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Revenues</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>- Packaged drinking water products</td><td>11,906</td><td>12,447</td><td>12,124</td><td>9,635</td><td>10,282</td><td>10,755</td></tr><tr><td>- Beverage products</td><td>717</td><td>1,068</td><td>1,397</td><td>1,643</td><td>1,900</td><td>2,141</td></tr><tr><td>Total</td><td>12,623</td><td>13,515</td><td>13,521</td><td>11,278</td><td>12,183</td><td>12,896</td></tr><tr><td>YoY</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>- Packaged drinking water products</td><td>10%</td><td>5%</td><td>-3%</td><td>-21%</td><td>7%</td><td>5%</td></tr><tr><td>- Beverage products</td><td>37%</td><td>49%</td><td>31%</td><td>18%</td><td>16%</td><td>13%</td></tr><tr><td>Total</td><td>11%</td><td>7%</td><td>0.0%</td><td>-16.6%</td><td>8.0%</td><td>5.9%</td></tr><tr><td>% of total</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>- Packaged drinking water products</td><td>94%</td><td>92%</td><td>90%</td><td>85%</td><td>84%</td><td>83%</td></tr><tr><td>- Beverage products</td><td>6%</td><td>8%</td><td>10%</td><td>15%</td><td>16%</td><td>17%</td></tr><tr><td>Key financial metrics (Rmb mn)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Total revenue</td><td>12,623</td><td>13,515</td><td>13,521</td><td>11,278</td><td>12,183</td><td>12,896</td></tr><tr><td>手烟</td><td>11%</td><td>7%</td><td>0%</td><td>-17%</td><td>8%</td><td>6%</td></tr><tr><td>Gross Profit</td><td>5,259</td><td>6,035</td><td>6,397</td><td>5,118</td><td>5,595</td><td>5,998</td></tr><tr><td>YoY</td><td>6%</td><td>15%</td><td>6%</td><td>-20%</td><td>9%</td><td>7%</td></tr><tr><td>Gross margin</td><td>41.7%</td><td>44.7%</td><td>47.3%</td><td>45.4%</td><td>45.9%</td><td>46.5%</td></tr><tr><td>Core operating profit</td><td>1,067</td><td>1,587</td><td>1,990</td><td>1,046</td><td>1,392</td><td>1,613</td></tr><tr><td>YoY</td><td>17.0%</td><td>48.7%</td><td>25.4%</td><td>-47.4%</td><td>33.0%</td><td>15.9%</td></tr><tr><td>Core OP margin</td><td>8.5%</td><td>11.7%</td><td>14.7%</td><td>9.3%</td><td>11.4%</td><td>12.5%</td></tr><tr><td>Reported net income</td><td>990</td><td>1,329</td><td>1,637</td><td>1,086</td><td>1,330</td><td>1,502</td></tr><tr><td>YoY</td><td>15%</td><td>34%</td><td>23%</td><td>-34%</td><td>23%</td><td>13%</td></tr><tr><td>Net margin, reported</td><td>7.8%</td><td>9.8%</td><td>12.1%</td><td>9.6%</td><td>10.9%</td><td>11.6%</td></tr><tr><td>EPS (Rmb)</td><td>0.49</td><td>0.66</td><td>0.79</td><td>0.46</td><td>0.56</td><td>0.63</td></tr><tr><td>YoY</td><td>15%</td><td>34%</td><td>19%</td><td>-42%</td><td>23%</td><td>13%</td></tr></table>
 
@@ -851,11 +756,10 @@ Key assumptions and operating metrics
 
 <table><tr><td>1H24</td><td>2H24</td><td>1H25</td><td>2H25E</td></tr><tr><td>6,829</td><td>5,295</td><td>5,251</td><td>4,384</td></tr><tr><td>787</td><td>610</td><td>955</td><td>688</td></tr><tr><td>7,616</td><td>5,905</td><td>6,206</td><td>5,072</td></tr><tr><td>3%</td><td>-9%</td><td>-23%</td><td>-17%</td></tr><tr><td>40%</td><td>20%</td><td>21%</td><td>13%</td></tr><tr><td>6%</td><td>-6%</td><td>-19%</td><td>-14%</td></tr><tr><td>90%</td><td>90%</td><td>85%</td><td>86%</td></tr><tr><td>10%</td><td>10%</td><td>15%</td><td>14%</td></tr><tr><td>7,616</td><td>5,905</td><td>6,206</td><td>5,072</td></tr><tr><td>6%</td><td>-6%</td><td>-19%</td><td>-14%</td></tr><tr><td>3,753</td><td>2,645</td><td>2,896</td><td>2,221</td></tr><tr><td>0%</td><td>0%</td><td>-23%</td><td>-16%</td></tr><tr><td>49.3%</td><td>44.8%</td><td>46.7%</td><td>43.8%</td></tr><tr><td>1,499</td><td>490</td><td>853</td><td>194</td></tr><tr><td>0.0%</td><td>0.0%</td><td>-43.1%</td><td>-60.5%</td></tr><tr><td>19.7%</td><td>8.3%</td><td>13.7%</td><td>3.8%</td></tr><tr><td>1,128</td><td>509</td><td>805</td><td>281</td></tr><tr><td>0%</td><td>0%</td><td>-29%</td><td>-45%</td></tr><tr><td>14.8%</td><td>8.6%</td><td>13.0%</td><td>5.5%</td></tr></table>
 
-Source: J.P. Morgan estimates, Company data.
 
 # CR Beverage (N): Worst seems to be behind us, but the recovery might not be linear
 
-Summary of Financials   
+Summary of Financials
 
 <table><tr><td>Balance sheet, Rmb mn</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Cash and cash equivalents</td><td>2,075</td><td>5,701</td><td>4,127</td><td>4,491</td><td>4,620</td></tr><tr><td>Structured deposits</td><td>2,297</td><td>4,947</td><td>4,947</td><td>4,947</td><td>4,947</td></tr><tr><td>Inventories</td><td>377</td><td>504</td><td>436</td><td>466</td><td>488</td></tr><tr><td>Trade and bills receivables</td><td>683</td><td>668</td><td>557</td><td>602</td><td>637</td></tr><tr><td>Prepayments, deposits, and other receivables</td><td>103</td><td>118</td><td>99</td><td>107</td><td>113</td></tr><tr><td>Right-of-use assets</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Other current assets</td><td>23</td><td>23</td><td>23</td><td>23</td><td>23</td></tr><tr><td>Total current assets</td><td>5,558</td><td>11,961</td><td>10,188</td><td>10,635</td><td>10,827</td></tr><tr><td>Net PP&amp;E/fixed assets</td><td>4,810</td><td>5,924</td><td>6,804</td><td>7,652</td><td>8,465</td></tr><tr><td>Equity method investments</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>LT deposits</td><td>1,577</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Right-of-use assets</td><td>518</td><td>579</td><td>628</td><td>666</td><td>694</td></tr><tr><td>LT deferred tax asset</td><td>243</td><td>92</td><td>119</td><td>119</td><td>119</td></tr><tr><td>Other long term assets</td><td>296</td><td>140</td><td>142</td><td>112</td><td>112</td></tr><tr><td>Total non-current Assets</td><td>7,444</td><td>6,734</td><td>7,663</td><td>8,548</td><td>9,390</td></tr><tr><td>Total assets</td><td>13,002</td><td>18,694</td><td>17,851</td><td>19,183</td><td>20,217</td></tr><tr><td>Accounts payable</td><td>5,022</td><td>3,719</td><td>3,216</td><td>3,439</td><td>3,601</td></tr><tr><td>Amounts due to shareholders</td><td>-</td><td>2,370</td><td>2,370</td><td>2,370</td><td>2,370</td></tr><tr><td>Tax payables</td><td>8</td><td>19</td><td>13</td><td>16</td><td>18</td></tr><tr><td>Contract liabilities</td><td>139</td><td>193</td><td>167</td><td>179</td><td>187</td></tr><tr><td>Other payables and accruals</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Bank borrowing - current</td><td>-</td><td>6</td><td>6</td><td>6</td><td>6</td></tr><tr><td>Lease liabilities</td><td>16</td><td>14</td><td>14</td><td>14</td><td>14</td></tr><tr><td>Other current liabilities</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Total current liabilities</td><td>5,188</td><td>6,322</td><td>5,786</td><td>6,024</td><td>6,196</td></tr><tr><td>Bank borrowing - non-current</td><td>-</td><td>11</td><td>11</td><td>11</td><td>11</td></tr><tr><td>Lease liabilities</td><td>20</td><td>25</td><td>25</td><td>25</td><td>25</td></tr><tr><td>Other liabilities</td><td>421</td><td>474</td><td>474</td><td>474</td><td>474</td></tr><tr><td>Total non-current liabilities</td><td>441</td><td>511</td><td>511</td><td>511</td><td>511</td></tr><tr><td>Total liabilities</td><td>5,629</td><td>6,833</td><td>6,297</td><td>6,535</td><td>6,707</td></tr><tr><td>Common shares</td><td>0.01</td><td>0.01</td><td>0.01</td><td>0.01</td><td>0.01</td></tr><tr><td>Additional paid-in capital</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Retained earnings</td><td>6,903</td><td>11,300</td><td>10,969</td><td>12,040</td><td>12,877</td></tr><tr><td>Total common equity</td><td>6,903</td><td>11,300</td><td>10,969</td><td>12,040</td><td>12,877</td></tr><tr><td>Minority interests</td><td>470</td><td>561</td><td>585</td><td>609</td><td>633</td></tr><tr><td>Total shareholders&#x27; equity</td><td>7,373</td><td>11,861</td><td>11,554</td><td>12,649</td><td>13,510</td></tr><tr><td>Total liabilities and equity</td><td>13,002</td><td>18,694</td><td>17,851</td><td>19,183</td><td>20,217</td></tr></table>
 
@@ -865,42 +769,37 @@ Summary of Financials
 
 <table><tr><td>Multiples</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Adjusted P/E (x)</td><td></td><td></td><td>20.1</td><td>16.4</td><td>14.5</td></tr><tr><td>Adjusted P/E, ex-cash (x)</td><td></td><td></td><td>11.8</td><td>9.3</td><td>8.2</td></tr><tr><td>P/B (x)</td><td></td><td></td><td>2.0</td><td>1.8</td><td>1.7</td></tr><tr><td>PEG (x)</td><td></td><td></td><td>n.m.</td><td>0.7</td><td>1.1</td></tr></table>
 
-Source: Company reports and J.P. Morgan estimates.
 
 # CR Beverage (N): Worst seems to be behind us, but the recovery might not be linear
 
 # Consensus revisions and valuation charts
 
-Consensus EBIT revisions – CR Beverage   
-![](images/cb4d969e1b8784e8c618d3ff65528294fee7349092f72bec7927960a1adea3a0.jpg)  
-Source: Bloomberg Finance L.P. estimates.
+Consensus EBIT revisions – CR Beverage
+![](images/cb4d969e1b8784e8c618d3ff65528294fee7349092f72bec7927960a1adea3a0.jpg)
 
-12-month rolling P/E - CR Beverage   
-![](images/3e5c50dab611b66afe9903be3b11873c8c3f70d9896c33ae533bb46eeb627e7e.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E - CR Beverage
+![](images/3e5c50dab611b66afe9903be3b11873c8c3f70d9896c33ae533bb46eeb627e7e.jpg)
 
-Share price vs consensus forward EPS - CR Beverage   
-![](images/bcc214dc1c1a43396b2f337e7ee905b3d07ce24fec4b225c4a2faa3293d3a0b9.jpg)  
-Source: Bloomberg Finance L.P.
+Share price vs consensus forward EPS - CR Beverage
+![](images/bcc214dc1c1a43396b2f337e7ee905b3d07ce24fec4b225c4a2faa3293d3a0b9.jpg)
 
-12-month rolling P/E band chart - CR Beverage   
-![](images/057523f9967307e529fdcad1500ed14da2628391407b1e872b8b8cf385323642.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E band chart - CR Beverage
+![](images/057523f9967307e529fdcad1500ed14da2628391407b1e872b8b8cf385323642.jpg)
 
 # Chagee (UW): Pioneer of the modern teahouse, from China to the world
 
 Chagee is a leading premium tea drinks brand, founded in 2017. As Chagee is in a transition period with seemingly worsening store UE in China and accelerated footprints overseas, we suspect the market will continue to take a wait and see approach. Initiate at UW.
 
-Premium modern teahouse from the East ... Chagee is the pioneer in promoting tea-drinking experience and "teaspresso" in China. Chagee is one step ahead of peers in (1) focusing on signature tea latte products - less pressure on supply chain and production SOP, and (2) modernizing the old tea industry with automated tea-making machines - both positive to operation efficiency, making it standardized and feasible to replicate into other countries.   
-- to the West. Chagee made its North American debut by opening its first US store in Los Angeles in April 2025, selling over 5,000 cups on opening day. By Jun-2025, Chagee already had a strong presence in Southeast Asia, and management is also actively preparing to enter new markets like Japan, South Korea, and the Middle East. We note from investors that this move looks bold and has diluted management focus in optimizing domestic store UE, therefore leading to many question marks.   
+Premium modern teahouse from the East ... Chagee is the pioneer in promoting tea-drinking experience and "teaspresso" in China. Chagee is one step ahead of peers in (1) focusing on signature tea latte products - less pressure on supply chain and production SOP, and (2) modernizing the old tea industry with automated tea-making machines - both positive to operation efficiency, making it standardized and feasible to replicate into other countries.
+- to the West. Chagee made its North American debut by opening its first US store in Los Angeles in April 2025, selling over 5,000 cups on opening day. By Jun-2025, Chagee already had a strong presence in Southeast Asia, and management is also actively preparing to enter new markets like Japan, South Korea, and the Middle East. We note from investors that this move looks bold and has diluted management focus in optimizing domestic store UE, therefore leading to many question marks.
 - Newness vs efficiency; price vs cost. There is a natural balance between a simple core menu and newness - the trial of the fruit-based new milk tea SKU proved that the supply chain is not Chagee's advantage, hence reinforced their determination in their core menu strategy. The flip side is not enough newness. Chagee's products are priced at a premium to other brands (Guming, ChaPanda, Antea Jenny, etc.), aligning with store format and much higher initial investment for franchisees (Rmb 860k for Chagee, 2-2.6x of that for a Guming, Luckin and Mixue store). But in the current weak macro environment, the premium price seems unjustified by mere brand image for mass consumers. This was further amplified during the 2025 food delivery subsidy campaign - where Chagee did not actively participate.
 
 # Chagee (UW): Pioneer of the modern teahouse, from China to the world
 
 # Updates on recent catalysts
 
-- New product launches. Chagee has launched a Pu'er tea-based "Yunnan series" from 20th Dec 2025. Performance since the debut is in-line with management expectations. In addition, Chagee is ready to launch another new series around mid-Jan; another new series is also scheduled to debut in Feb.   
-Profit-sharing model. The majority of franchisees have agreed to the new profit-sharing model, as their store-level EBITDA margin could be lifted by 1ppt after the transition. The effective date is 1 Jan 2026.   
+- New product launches. Chagee has launched a Pu'er tea-based "Yunnan series" from 20th Dec 2025. Performance since the debut is in-line with management expectations. In addition, Chagee is ready to launch another new series around mid-Jan; another new series is also scheduled to debut in Feb.
+Profit-sharing model. The majority of franchisees have agreed to the new profit-sharing model, as their store-level EBITDA margin could be lifted by 1ppt after the transition. The effective date is 1 Jan 2026.
 Cost reduction initiatives. Chagee has started to cut headcounts (mainly SG&A staff) from 4Q25 and likely through 1Q26 or 1H26. If it goes smoothly, it could provide some support to profit margins.
 
 Overcorrection on 26th Dec 2025. On 26th Dec 2025, Chagee's share price dropped to US $10.44 (down \(14.5\%$ ) at its lowest intra-day, and closed at US\)11.90 (-2.5%, vs index -0.5%). The selloff was likely triggered by an incident where an influencer claimed that "some high-caffeine drinks from brands like Chagee are skirting the line of quasi-drugs". The claim is counter-intuitive but did lead to some discussion among consumers on social media. Chagee issued an announcement immediately. Xinhuanet also issued an article "Linking tea beverage with drugs is a defamation of Chinese tea culture" two days later.
@@ -909,43 +808,35 @@ High caffeine itself is not a flaw for a tea/coffee brand in our view. But to ca
 
 # Chagee (UW): Pioneer of the modern teahouse, from China to the world
 
-Total No. of teahouses reached 7.3k by end of 3Q25   
-![](images/f7c7854bb3edfe6e14f7c1da807ec2a7fb14b37e5652ff2940a565c64ad4fae3.jpg)  
-Source: Company data.
+Total No. of teahouses reached 7.3k by end of 3Q25
+![](images/f7c7854bb3edfe6e14f7c1da807ec2a7fb14b37e5652ff2940a565c64ad4fae3.jpg)
 
-Net opening moderating in 3Q25 from previous quarters   
-![](images/917be02383d19237a7588f394da8ed4a706f5373d67c7e3777bf64dc80f6374f.jpg)  
-Source: Company data.
+Net opening moderating in 3Q25 from previous quarters
+![](images/917be02383d19237a7588f394da8ed4a706f5373d67c7e3777bf64dc80f6374f.jpg)
 
-SSSG decline of GMV further widened in 3Q25 to $28\% / 23\%$ in China/overseas market   
-![](images/7783869ed005b92c3798f472ede79808e658b9becb5d0cbce6e9a520d7703d8a.jpg)  
-Source: Company data.
+SSSG decline of GMV further widened in 3Q25 to $28\% / 23\%$ in China/overseas market
+![](images/7783869ed005b92c3798f472ede79808e658b9becb5d0cbce6e9a520d7703d8a.jpg)
 
-Monthly average GMV in China dropped to Rmb379k in 3Q25, down $28\%$ yoy (widened from $24\%$ in 2Q25)   
-![](images/902ac0f3135b77d18a9280813baa15db48d9273446a318b1fbf834378b4ae3e3.jpg)  
-Source: Company data.
+Monthly average GMV in China dropped to Rmb379k in 3Q25, down $28\%$ yoy (widened from $24\%$ in 2Q25)
+![](images/902ac0f3135b77d18a9280813baa15db48d9273446a318b1fbf834378b4ae3e3.jpg)
 
 # Chagee (UW): Pioneer of the modern teahouse, from China to the world
 
-Active members declined by $21\%$ yoy to 35mn in 3Q25, reflecting intensified industry competition   
-![](images/63506e01c30141a2c524873b102dc353ee7fadb29d552972a6f40b95dcb3e098.jpg)  
-Source: Company data.
+Active members declined by $21\%$ yoy to 35mn in 3Q25, reflecting intensified industry competition
+![](images/63506e01c30141a2c524873b102dc353ee7fadb29d552972a6f40b95dcb3e098.jpg)
 
-3Q25 saw first quarterly revenue decline, -9% yoy   
-![](images/3364f203fa82990bd7033cd2ed62e70df3c8fd537600fad9271373671d3925e7.jpg)  
-Source: Company data.
+3Q25 saw first quarterly revenue decline, -9% yoy
+![](images/3364f203fa82990bd7033cd2ed62e70df3c8fd537600fad9271373671d3925e7.jpg)
 
-3Q25 non-GAAP operating margin slid to $17\%$ due to operating leverage   
-![](images/ee8174b0126f06a52991af7b9376f37f225be77806381f66e1424dd9d2e1574f.jpg)  
-Source: Company data.
+3Q25 non-GAAP operating margin slid to $17\%$ due to operating leverage
+![](images/ee8174b0126f06a52991af7b9376f37f225be77806381f66e1424dd9d2e1574f.jpg)
 
-Non-GAAP net income of Rmb499mn implies $22\%$ yoy decline and $16\%$ margin   
-![](images/4a323ff31ce4b3b81966994445dfadc1b642a7d693836c9d2b8c253521ea5517.jpg)  
-Source: Company data.
+Non-GAAP net income of Rmb499mn implies $22\%$ yoy decline and $16\%$ margin
+![](images/4a323ff31ce4b3b81966994445dfadc1b642a7d693836c9d2b8c253521ea5517.jpg)
 
 # Chagee (UW): Pioneer of the modern teahouse, from China to the world
 
-Key assumptions and operating metrics   
+Key assumptions and operating metrics
 
 <table><tr><td>FYE Dec 31 (Rmb mn)</td><td>2022</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td colspan="7">Teahouse #</td></tr><tr><td>Total stores</td><td>1,087</td><td>3,511</td><td>6,440</td><td>7,410</td><td>7,925</td><td>8,655</td></tr><tr><td>Franchised</td><td>1,057</td><td>3,472</td><td>6,271</td><td>7,021</td><td>7,516</td><td>8,216</td></tr><tr><td>Company-owned</td><td>30</td><td>39</td><td>169</td><td>389</td><td>409</td><td>439</td></tr><tr><td>China</td><td>1,024</td><td>3,416</td><td>6,284</td><td>7,096</td><td>7,411</td><td>8,041</td></tr><tr><td>Overseas</td><td>63</td><td>95</td><td>156</td><td>314</td><td>514</td><td>614</td></tr><tr><td colspan="7">Net change YoY</td></tr><tr><td>Total stores</td><td>625</td><td>2,424</td><td>2,929</td><td>970</td><td>515</td><td>730</td></tr><tr><td>Franchised</td><td>610</td><td>2,415</td><td>2,799</td><td>750</td><td>495</td><td>700</td></tr><tr><td>Company-owned</td><td>15</td><td>9</td><td>130</td><td>220</td><td>20</td><td>30</td></tr><tr><td>China</td><td>597</td><td>2,392</td><td>2,866</td><td>812</td><td>315</td><td>630</td></tr><tr><td>Overseas</td><td>28</td><td>32</td><td>61</td><td>158</td><td>200</td><td>100</td></tr><tr><td colspan="7">Key metrics</td></tr><tr><td>SSSG</td><td></td><td>94.9%</td><td>2.7%</td><td></td><td></td><td></td></tr><tr><td>China</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Overseas</td><td></td><td>24.5%</td><td>46.9%</td><td></td><td></td><td></td></tr><tr><td>China avg monthly GMV per store (Rmb k)</td><td>178</td><td>483</td><td>512</td><td></td><td></td><td></td></tr><tr><td>YoY</td><td></td><td>171.9%</td><td>6.0%</td><td></td><td></td><td></td></tr><tr><td>Average daily cups sold per teahouse</td><td>299</td><td>800</td><td>837</td><td>521</td><td>469</td><td>469</td></tr><tr><td>YoY</td><td>0%</td><td>167%</td><td>5%</td><td>-38%</td><td>-10%</td><td>0%</td></tr><tr><td>Implied ASP per cup (Rmb)</td><td>19.8</td><td>20.1</td><td>20.4</td><td>20.4</td><td>20.4</td><td>20.4</td></tr><tr><td>YoY</td><td>0%</td><td>2%</td><td>1%</td><td>0%</td><td>0%</td><td>0%</td></tr></table>
 
@@ -959,7 +850,7 @@ Key assumptions and operating metrics
 
 # Chagee (UW): Pioneer of the modern teahouse, from China to the world
 
-Summary of Financials   
+Summary of Financials
 
 <table><tr><td>Balance sheet, Rmb mn</td><td>2023</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td></tr><tr><td>Cash and cash equivalents</td><td>2,323</td><td>4,755</td><td>7,786</td><td>8,574</td><td>9,696</td></tr><tr><td>Inventories</td><td>41</td><td>132</td><td>186</td><td>159</td><td>143</td></tr><tr><td>Account receivables</td><td>93</td><td>122</td><td>163</td><td>165</td><td>185</td></tr><tr><td>Prepayments, other receivables and other assets</td><td>91</td><td>315</td><td>354</td><td>409</td><td>518</td></tr><tr><td>Restricted cash</td><td>-</td><td>14</td><td>14</td><td>14</td><td>14</td></tr><tr><td>Amounts due from related parties</td><td>-</td><td>2</td><td>2</td><td>2</td><td>2</td></tr><tr><td>Time deposits</td><td>100</td><td>100</td><td>260</td><td>260</td><td>260</td></tr><tr><td>Total current assets</td><td>2,648</td><td>5,440</td><td>8,763</td><td>9,582</td><td>10,819</td></tr><tr><td>PP&amp;E</td><td>33</td><td>249</td><td>718</td><td>850</td><td>1,013</td></tr><tr><td>Right-of-use assets</td><td>114</td><td>542</td><td>1,030</td><td>1,545</td><td>2,241</td></tr><tr><td>Deferred tax assets</td><td>126</td><td>253</td><td>304</td><td>365</td><td>438</td></tr><tr><td>Long-term investments</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td></tr><tr><td>Goodwill</td><td>-</td><td>12</td><td>12</td><td>12</td><td>12</td></tr><tr><td>Intangible assets</td><td>-</td><td>8</td><td>2826</td><td>10</td><td>9</td></tr><tr><td>Other non-current assets</td><td>19</td><td>89</td><td>247</td><td>296</td><td>356</td></tr><tr><td>Total non-current assets</td><td>295</td><td>1,156</td><td>2,324</td><td>3,081</td><td>4,071</td></tr><tr><td>Total assets</td><td>2,943</td><td>6,596</td><td>11,087</td><td>12,663</td><td>14,890</td></tr><tr><td>Trade payables</td><td>448</td><td>597</td><td>557</td><td>541</td><td>573</td></tr><tr><td>Accrued expenses and other liabilities</td><td>467</td><td>1,023</td><td>1,130</td><td>1,161</td><td>1,242</td></tr><tr><td>Contract liabilities</td><td>206</td><td>265</td><td>265</td><td>268</td><td>302</td></tr><tr><td>Operating Lease liabilities</td><td>53</td><td>195</td><td>374</td><td>545</td><td>767</td></tr><tr><td>Tax payables</td><td>281</td><td>217</td><td>217</td><td>228</td><td>240</td></tr><tr><td>Total current liabilities</td><td>1,455</td><td>2,298</td><td>2,544</td><td>2,743</td><td>3,125</td></tr><tr><td>Lease liabilities</td><td>56</td><td>353</td><td>695</td><td>1,058</td><td>1,557</td></tr><tr><td>Contract liabilities</td><td>136</td><td>257</td><td>215</td><td>217</td><td>245</td></tr><tr><td>Total non-current liabilities</td><td>192</td><td>610</td><td>910</td><td>1,275</td><td>1,802</td></tr><tr><td>Total liabilities</td><td>1,647</td><td>2,908</td><td>3,454</td><td>4,019</td><td>4,927</td></tr><tr><td>Total Equity</td><td>1,296</td><td>3,688</td><td>7,633</td><td>8,644</td><td>9,963</td></tr><tr><td>Total equity and liabilities</td><td>2,943</td><td>6,596</td><td>11,087</td><td>12,663</td><td>14,890</td></tr></table>
 
@@ -973,21 +864,17 @@ Summary of Financials
 
 # Consensus revisions and valuation charts
 
-Consensus EBIT revisions - Chagee   
-![](images/e85246905ab97b6100e61aa2206fefe0ac8760a3a142677496cbbd811476199a.jpg)  
-Source: Bloomberg Finance L.P. estimates.
+Consensus EBIT revisions - Chagee
+![](images/e85246905ab97b6100e61aa2206fefe0ac8760a3a142677496cbbd811476199a.jpg)
 
-Share price vs consensus forward EPS - Chagee   
-![](images/c69796342e1eee59e1284505ea9337aee6862a4c2119db2deb8bafb264a375a4.jpg)  
-Source: Bloomberg Finance L.P.
+Share price vs consensus forward EPS - Chagee
+![](images/c69796342e1eee59e1284505ea9337aee6862a4c2119db2deb8bafb264a375a4.jpg)
 
-12-month rolling P/E - Chagee   
-![](images/5c5432b3f11b3ee49cd875acd77d473c0b292d83c9bf134cd6c4367721981678.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E - Chagee
+![](images/5c5432b3f11b3ee49cd875acd77d473c0b292d83c9bf134cd6c4367721981678.jpg)
 
-12-month rolling P/E band chart - Chagee   
-![](images/5f1177849710c39076a2b818efa3cd295a72115d5255bdb4d2a5cfa8f1a9c92e.jpg)  
-Source: J.P. Morgan, Bloomberg Finance L.P.
+12-month rolling P/E band chart - Chagee
+![](images/5f1177849710c39076a2b818efa3cd295a72115d5255bdb4d2a5cfa8f1a9c92e.jpg)
 
 # Appendix: China soft drinks industry overview
 
@@ -999,179 +886,47 @@ Rmb bn
 
 Note: In 2025E.
 
-Source: J.P. Morgan estimates.
 
 Bottled water accounts for $35\%$ of the pie, followed by RTD $(22\%)$ and carbonates $(16\%)$
 
-![](images/942795daddbcfa7681f07ef09604022fc785c7220304ceab3a63d9ce3e670d1f.jpg)
 
-Note: In 2025E.
-
-Source: Euromonitor, J.P. Morgan estimates.
-
-Sports drinks, carbonated, and energy drinks outperformed other categories in 2019-2024; CR5 for bottled water (40%) and juice (38%) far below other categories   
+Sports drinks, carbonated, and energy drinks outperformed other categories in 2019-2024; CR5 for bottled water (40%) and juice (38%) far below other categories
 
 <table><tr><td rowspan="2"></td><td colspan="2">Retail value (2025)</td><td colspan="2">CAGR</td><td rowspan="2">CR5 2025</td></tr><tr><td>Rmb bn</td><td>US$ bn</td><td>2019-24</td><td>2024-29e</td></tr><tr><td>Bottled Water</td><td>252</td><td>34.3</td><td>3.7%</td><td>3.8%</td><td>40%</td></tr><tr><td>RTD Tea</td><td>154</td><td>18.9</td><td>2.9%</td><td>7.0%</td><td>76%</td></tr><tr><td>Carbonates</td><td>117</td><td>17.9</td><td>5.3%</td><td>-0.3%</td><td>79%</td></tr><tr><td>Juice</td><td>84</td><td>10.8</td><td>-1.0%</td><td>2.5%</td><td>38%</td></tr><tr><td>Energy Drinks</td><td>63</td><td>8.6</td><td>4.9%</td><td>3.9%</td><td>86%</td></tr><tr><td>Sports Drinks</td><td>27</td><td>2.9</td><td>13.7%</td><td>13.4%</td><td>69%</td></tr><tr><td>Others</td><td>15</td><td>2.6</td><td>-5.7%</td><td>-1.1%</td><td></td></tr><tr><td>Soft Drinks</td><td>713</td><td>96</td><td>3.2%</td><td>4.0%</td><td>32%</td></tr></table>
 
-Source: Euromonitor, J.P. Morgan estimates.
 
 # Appendix: China soft drinks industry overview
 
-Bottled water – Wahaha saw a market share leap in 2024-2025 (during the period of controversy surrounding Nongfu) but is likely to lose the gain from late-2025 due to internal disputes   
+Bottled water – Wahaha saw a market share leap in 2024-2025 (during the period of controversy surrounding Nongfu) but is likely to lose the gain from late-2025 due to internal disputes
 
 <table><tr><td rowspan="2">Company</td><td colspan="2">China RSV (2025)</td><td rowspan="2">CAGR 2019-25</td><td colspan="7">Market share</td></tr><tr><td>Rmb bn</td><td>US$ bn</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2020-25 chg</td></tr><tr><td>Nongfu</td><td>27.7</td><td>3.8</td><td>3%</td><td>12%</td><td>12%</td><td>14%</td><td>15%</td><td>12%</td><td>12%</td><td>0.4%</td></tr><tr><td>Wahaha</td><td>24.2</td><td>3.4</td><td>27%</td><td>3%</td><td>3%</td><td>3%</td><td>4%</td><td>10%</td><td>11%</td><td>7.9%</td></tr><tr><td>China Resources Beverage</td><td>15.0</td><td>2.1</td><td>-2%</td><td>9%</td><td>9%</td><td>9%</td><td>9%</td><td>9%</td><td>7%</td><td>-2.3%</td></tr><tr><td>Ganten</td><td>16.5</td><td>2.3</td><td>4%</td><td>8%</td><td>8%</td><td>9%</td><td>9%</td><td>8%</td><td>7%</td><td>-0.7%</td></tr><tr><td>Tingyi</td><td>5.8</td><td>0.8</td><td>9%</td><td>2%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>0.2%</td></tr><tr><td>Others</td><td>162.6</td><td>22.6</td><td>2%</td><td>66%</td><td>66%</td><td>62%</td><td>60%</td><td>59%</td><td>60%</td><td>-5.4%</td></tr><tr><td>Bottle Water</td><td>252</td><td>35.0</td><td>4%</td><td colspan="7"></td></tr></table>
 
-Source: Euromonitor, J.P. Morgan.
 
-RTD tea – Nongfu steadily gaining market share YoY thanks to Oriental Leaf (no-sugar) and Tea Pai (low-sugar); traditional sweetened tea losing wallet share to no-sugar / low-sugar categories   
+RTD tea – Nongfu steadily gaining market share YoY thanks to Oriental Leaf (no-sugar) and Tea Pai (low-sugar); traditional sweetened tea losing wallet share to no-sugar / low-sugar categories
 
 <table><tr><td rowspan="2">Company</td><td colspan="2">China RSV (2025)</td><td rowspan="2">CAGR 2019-25</td><td colspan="7">Market share</td></tr><tr><td>Rmb bn</td><td>US$ bn</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2020-25 chg</td></tr><tr><td>Nongfu</td><td>26.2</td><td>3.6</td><td>32%</td><td>6%</td><td>8%</td><td>10%</td><td>13%</td><td>17%</td><td>20%</td><td>13.5%</td></tr><tr><td>Tingyi</td><td>25.8</td><td>3.6</td><td>4%</td><td>24%</td><td>24%</td><td>24%</td><td>23%</td><td>21%</td><td>19%</td><td>-5.1%</td></tr><tr><td>Uni-President</td><td>21.8</td><td>3.0</td><td>7%</td><td>17%</td><td>17%</td><td>18%</td><td>18%</td><td>17%</td><td>16%</td><td>-0.9%</td></tr><tr><td>Guangzhou Pharmaceutical</td><td>11.0</td><td>1.5</td><td>-7%</td><td>14%</td><td>14%</td><td>12%</td><td>13%</td><td>10%</td><td>8%</td><td>-5.6%</td></tr><tr><td>JDB Group</td><td>16.4</td><td>2.3</td><td>-3%</td><td>15%</td><td>15%</td><td>16%</td><td>14%</td><td>13%</td><td>12%</td><td>-2.8%</td></tr><tr><td>Others</td><td>79.2</td><td>11.0</td><td>8%</td><td>29%</td><td>30%</td><td>30%</td><td>32%</td><td>38%</td><td>44%</td><td>14.4%</td></tr><tr><td>RTD Tea</td><td>154</td><td>21.4</td><td>4%</td><td colspan="7"></td></tr></table>
 
-Source: Euromonitor, J.P. Morgan.
 
-Carbonates – local company Genki Forest is the share gainer; others, including Nongfu and Eastroc are also actively exploring in this category   
+Carbonates – local company Genki Forest is the share gainer; others, including Nongfu and Eastroc are also actively exploring in this category
 
 <table><tr><td rowspan="2">Company</td><td colspan="2">China RSV (2025)</td><td rowspan="2">CAGR 2019-25</td><td colspan="7">Market share</td></tr><tr><td>Rmb bn</td><td>US$ bn</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2020-25 chg</td></tr><tr><td>Coca-Cola</td><td>33.1</td><td>4.6</td><td>2%</td><td>49%</td><td>45%</td><td>43%</td><td>42%</td><td>42%</td><td>43%</td><td>-6.4%</td></tr><tr><td>PepsiCo</td><td>17.6</td><td>2.5</td><td>2%</td><td>28%</td><td>25%</td><td>23%</td><td>23%</td><td>23%</td><td>23%</td><td>-5.5%</td></tr><tr><td>Genki Forest</td><td>8.2</td><td>1.1</td><td>35%</td><td>5%</td><td>6%</td><td>9%</td><td>9%</td><td>9%</td><td>11%</td><td>6.0%</td></tr><tr><td>Beijing Yiqing Food</td><td>1.6</td><td>0.2</td><td>8%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>-0.1%</td></tr><tr><td>Jiaozuo Mingren Natural Medicine</td><td>0.7</td><td>0.1</td><td>-11%</td><td>5%</td><td>5%</td><td>4%</td><td>4%</td><td>1%</td><td>1%</td><td>-3.9%</td></tr><tr><td>Others</td><td>55.9</td><td>7.8</td><td>4%</td><td>11%</td><td>17%</td><td>19%</td><td>20%</td><td>23%</td><td>21%</td><td>9.9%</td></tr><tr><td>Carbonates</td><td>117</td><td>16.3</td><td>4%</td><td colspan="7"></td></tr></table>
 
-Source: Euromonitor, J.P. Morgan.
 
 # Appendix: China soft drinks industry overview
 
-Juice - NFC juice gaining wallet share   
+Juice - NFC juice gaining wallet share
 
 <table><tr><td rowspan="2">Company</td><td colspan="2">China RSV (2025)</td><td rowspan="2">CAGR 2019-25</td><td colspan="7">Market share</td></tr><tr><td>Rmb bn</td><td>US$ bn</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2020-25 chg</td></tr><tr><td>Coca-Cola</td><td>7.6</td><td>1.1</td><td>0%</td><td>10%</td><td>10%</td><td>11%</td><td>11%</td><td>10%</td><td>10%</td><td>0.0%</td></tr><tr><td>China Huiyuan Juice Group</td><td>7.1</td><td>1.0</td><td>4%</td><td>8%</td><td>8%</td><td>8%</td><td>9%</td><td>9%</td><td>9%</td><td>1.8%</td></tr><tr><td>Tingyi</td><td>7.0</td><td>1.0</td><td>3%</td><td>9%</td><td>9%</td><td>10%</td><td>10%</td><td>9%</td><td>9%</td><td>0.5%</td></tr><tr><td>Nongfu</td><td>4.5</td><td>0.6</td><td>9%</td><td>3%</td><td>4%</td><td>4%</td><td>5%</td><td>6%</td><td>6%</td><td>2.5%</td></tr><tr><td>Uni-President</td><td>2.6</td><td>0.4</td><td>2%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>0.4%</td></tr><tr><td>Others</td><td>55.7</td><td>7.7</td><td>-2%</td><td>67%</td><td>66%</td><td>64%</td><td>61%</td><td>62%</td><td>62%</td><td>-5.2%</td></tr><tr><td>Juice</td><td>84</td><td>11.7</td><td>0%</td><td colspan="7"></td></tr></table>
 
-Source: Euromonitor, J.P. Morgan.
 
-Energy drinks – Eastroc delivered robust growth with 23% CAGR during 2019-2025, taking market share from TC Pharmaceutical, Dali and Warhose   
+Energy drinks – Eastroc delivered robust growth with 23% CAGR during 2019-2025, taking market share from TC Pharmaceutical, Dali and Warhose
 
 <table><tr><td rowspan="2">Company</td><td colspan="2">China RSV (2025)</td><td rowspan="2">CAGR 2019-25</td><td colspan="7">Market share</td></tr><tr><td>Rmb bn</td><td>US$ bn</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2020-25 chg</td></tr><tr><td>TC Pharmaceutical</td><td>26.0</td><td>3.6</td><td>1%</td><td>55%</td><td>51%</td><td>47%</td><td>44%</td><td>44%</td><td>43%</td><td>-11.3%</td></tr><tr><td>Eastroc Beverage</td><td>19.4</td><td>2.7</td><td>23%</td><td>15%</td><td>19%</td><td>24%</td><td>28%</td><td>31%</td><td>32%</td><td>17.1%</td></tr><tr><td>Henan Zhongw o Beverage</td><td>3.1</td><td>0.4</td><td>2%</td><td>6%</td><td>7%</td><td>6%</td><td>5%</td><td>5%</td><td>5%</td><td>-0.7%</td></tr><tr><td>Dali</td><td>2.1</td><td>0.3</td><td>-11%</td><td>8%</td><td>7%</td><td>7%</td><td>6%</td><td>4%</td><td>4%</td><td>-4.9%</td></tr><tr><td>Warhorse (Beijing) Beverage</td><td>1.0</td><td>0.1</td><td>-9%</td><td>3%</td><td>3%</td><td>3%</td><td>2%</td><td>2%</td><td>2%</td><td>-1.4%</td></tr><tr><td>Others</td><td>11.1</td><td>1.5</td><td>5%</td><td>13%</td><td>13%</td><td>13%</td><td>14%</td><td>14%</td><td>14%</td><td>1.3%</td></tr><tr><td>Energy Drinks</td><td>63</td><td>8.7</td><td>5%</td><td colspan="7"></td></tr></table>
 
-Source: Euromonitor, J.P. Morgan.
 
-Sports drinks – the new growth area with dramatic market share reshuffle; Eastroc and Genki Forest are the dark horses, gaining over $20\%$ share each in just 5 years   
+Sports drinks – the new growth area with dramatic market share reshuffle; Eastroc and Genki Forest are the dark horses, gaining over $20\%$ share each in just 5 years
 
 <table><tr><td rowspan="2">Company</td><td colspan="2">China RSV (2025)</td><td rowspan="2">CAGR 2019-25</td><td colspan="7">Market share</td></tr><tr><td>Rmb bn</td><td>US$ bn</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2020-25 chg</td></tr><tr><td>Eastroc Beverage</td><td>6.6</td><td>0.9</td><td>n.a.</td><td>0%</td><td>0%</td><td>0%</td><td>2%</td><td>12%</td><td>25%</td><td>25.1%</td></tr><tr><td>Genki Forest</td><td>5.5</td><td>0.8</td><td>n.a.</td><td>0%</td><td>8%</td><td>14%</td><td>21%</td><td>21%</td><td>21%</td><td>21.0%</td></tr><tr><td>Jianlibao</td><td>2.3</td><td>0.3</td><td>-7%</td><td>30%</td><td>27%</td><td>24%</td><td>21%</td><td>14%</td><td>9%</td><td>-21.9%</td></tr><tr><td>Otsuka Holdings</td><td>2.1</td><td>0.3</td><td>22%</td><td>5%</td><td>5%</td><td>6%</td><td>8%</td><td>8%</td><td>8%</td><td>2.4%</td></tr><tr><td>PepsiCo</td><td>1.7</td><td>0.2</td><td>6%</td><td>11%</td><td>10%</td><td>9%</td><td>8%</td><td>7%</td><td>6%</td><td>-4.1%</td></tr><tr><td>Others</td><td>15.5</td><td>2.2</td><td>15%</td><td>54%</td><td>50%</td><td>49%</td><td>43%</td><td>51%</td><td>56%</td><td>2.6%</td></tr><tr><td>Sports Drinks</td><td>27</td><td>3.8</td><td>15%</td><td colspan="7"></td></tr></table>
 
-Source: Euromonitor, J.P. Morgan.
 
 # Disclosures
-
-Analyst Certification: The Research Analyst(s) denoted by an “AC” on the cover of this report certifies (or, where multiple Research Analysts are primarily responsible for this report, the Research Analyst denoted by an “AC” on the cover or within the document individually certifies, with respect to each security or issuer that the Research Analyst covers in this research) that: (1) all of the views expressed in this report accurately reflect the Research Analyst’s personal views about any and all of the subject securities or issuers; and (2) no part of any of the Research Analyst's compensation was, is, or will be directly or indirectly related to the specific recommendations or views expressed by the Research Analyst(s) in this report. For all Korea-based Research Analysts listed on the front cover, if applicable, they also certify, as per KOFIA requirements, that the Research Analyst’s analysis was made in good faith and that the views reflect the Research Analyst’s own opinion, without undue influence or intervention.
-
-All authors named within this report are Research Analysts who produce independent research unless otherwise specified. In Europe, Sector Specialists (Sales and Trading) may be shown on this report as contacts but are not authors of the report or part of the Research Department.
-
-# Important Disclosures
-
-Company-Specific Disclosures: Important disclosures, including price charts and credit opinion history tables (if applicable), are available for compendium reports and all J.P. Morgan-covered companies, and certain non-covered companies by visiting https://www.jpmm.com/research/disclosures, calling 1-800-477-0406, or e-mailing research.disclosure.inquiries@jpmorgan.com with your request.
-
-# Explanation of Equity Research Ratings, Designations and Analyst(s) Coverage Universe:
-
-J.P. Morgan uses the following rating system: Overweight (over the duration of the price target indicated in this report, we expect this stock will outperform the average total return of the stocks in the Research Analyst's, or the Research Analyst's team's, coverage universe); Neutral (over the duration of the price target indicated in this report, we expect this stock will perform in line with the average total return of the stocks in the Research Analyst's, or the Research Analyst's team's, coverage universe); and Underweight (over the duration of the price target indicated in this report, we expect this stock will underperform the average total return of the stocks in the Research Analyst's, or the Research Analyst's team's, coverage universe. NR is Not Rated. In this case, J.P. Morgan has removed the rating and, if applicable, the price target, for this stock because of either a lack of a sufficient fundamental basis or for legal, regulatory or policy reasons. The previous rating and, if applicable, the price target, no longer should be relied upon. An NR designation is not a recommendation or a rating. Some stocks under coverage have a rating but no price target; in these cases, we expect the stock will outperform/perform in line/underperform the average total return of the stocks in the Research Analyst's, or the Research Analyst's team's, coverage universe of the relevant duration of the region. In our Asia (ex-Australia and ex-India) and U.K. small- and mid-cap Equity Research, each stock's expected total return is compared to the expected total return of a benchmark country market index, not to those Research Analysts' coverage universe. If it does not appear in the Important Disclosures section of this report, the certifying Research Analyst's coverage universe can be found on J.P. Morgan's Research website, https://www.jpmorganmarkets.com.
-
-Coverage Universe: Xu, Jessie : CR Beverage - H (2460.HK), Chagee (CHA), Eastroc Beverage - A (605499.SS), Guming - H (1364.HK), Luckin Coffee (LKNCY), Mixue Group - H (2097.HK), Nongfu Spring - H (9633.HK)
-
-# Disclosures
-
-J.P. Morgan Equity Research Ratings Distribution, as of January 01, 2026   
-
-<table><tr><td></td><td>Overweight (buy)</td><td>Neutral (hold)</td><td>Underweight (sell)</td></tr><tr><td>J.P. Morgan Global Equity Research Coverage*</td><td>51%</td><td>37%</td><td>12%</td></tr><tr><td>IB clients**</td><td>47%</td><td>47%</td><td>35%</td></tr><tr><td>JPMS Equity Research Coverage*</td><td>49%</td><td>38%</td><td>13%</td></tr><tr><td>IB clients**</td><td>72%</td><td>70%</td><td>53%</td></tr></table>
-
-*Please note that the percentages may not add to 100% because of rounding.
-
-\*\*Percentage of subject companies within each of the "buy," "hold" and "sell" categories for which J.P. Morgan has provided investment banking services within the previous 12 months.
-
-For purposes of FINRA ratings distribution rules only, our Overweight rating falls into a buy rating category; our Neutral rating falls into a hold rating category; and our Underweight rating falls into a sell rating category. Please note that stocks with an NR designation are not included in the table above. This information is current as of the end of the most recent calendar quarter.
-
-Equity Valuation and Risks: For valuation methodology and risks associated with covered companies or price targets for covered companies, please see the most recent company-specific research report at http://www.jpmorganmarkets.com, contact the primary analyst or your J.P. Morgan representative, or email research.disclosure.inquiries@jpmorgan.com. For material information about the proprietary models used, please see the Summary of Financials in company-specific research reports and the Company Tears sheets, which are available to download on the company pages of our client website, http://www.jpmorganmarkets.com. This report also sets out within it the material underlying assumptions used.
-
-# History of Investment Recommendations:
-
-A history of I.P. Morgan investment recommendations disseminated during the preceding 12 months can be accessed on the Research & Commentary page of http://www.jpmorganmarkets.com where you can also search by analyst name, sector or financial instrument.
-
-Analysts' Compensation: The research analysts responsible for the preparation of this report receive compensation based upon various factors, including the quality and accuracy of research, client feedback, competitive factors, and overall firm revenues.
-
-Registration of non-US Analysts: Unless otherwise noted, the non-US analysts listed on the front of this report are employees of non-US affiliates of J.P. Morgan Securities LLC, may not be registered as research analysts under FINRA rules, may not be associated persons of J.P. Morgan Securities LLC, and may not be subject to FINRA Rule 2241 or 2242 restrictions on communications with covered companies, public appearances, and trading securities held by a research analyst account.
-
-# Other Disclosures
-
-J.P. Morgan is a marketing name for investment banking businesses of JPMorgan Chase & Co. and its subsidiaries and affiliates worldwide.
-
-UK MIFID FICC research unbundling exemption: UK clients should refer to UK MIFID Research Unbundling exemption for details of J.P. Morgan's implementation of the FICC research exemption and guidance on relevant FICC research categorisation.
-
-All research material made available to clients are simultaneously available on our client website, J.P. Morgan Markets, unless specifically permitted by relevant laws. Not all research content is redistributed, e-mailed or made available to third-party aggregators. For all research material available on a particular stock, please contact your sales representative.
-
-# Disclosures
-
-Any long form nomenclature for references to China; Hong Kong; Taiwan; and Macau within this research material are Mainland China; Hong Kong SAR (China); Taiwan (China); and Macau SAR (China).
-
-J.P. Morgan Research may, from time to time, write on issuers or securities targeted by economic or financial sanctions imposed or administered by the governmental authorities of the U.S., EU, UK or other relevant jurisdictions (Sanctioned Securities). Nothing in this report is intended to be read or construed as encouraging, facilitating, promoting or otherwise approving investment or dealing in such Sanctioned Securities. Clients should be aware of their own legal and compliance obligations when making investment decisions.
-
-Any digital or crypto assets discussed in this research report are subject to a rapidly changing regulatory landscape. For relevant regulatory advisories on crypto assets, including bitcoin and ether, please see https://www.jpmorgan.com/disclosures/cryptoasset-disclosure.
-
-The author(s) of this research report may not be licensed to carry on regulated activities in your jurisdiction and, if not licensed, do not hold themselves out as being able to do so.
-
-Ex-  t    e maintenance and other services.
-
-Options and Futures related research: If the information contained herein regards options- or futures-related research, such information is available only to persons who have received the proper options or futures risk disclosure documents. Please contact your J.P. Morgan Representative or visit https://www.theocc.com/components/docs/riskstoc.pdf for a copy of the Option Clearing Corporation's Characteristics and Risks of Standardized Options or https://www.finra.org/sites/default/files/2020-08/Security_Futures_Risk_Disclosure_Satement_2020.pdf for a copy of the Security Futures Risk Disclosure Statement.
-
-Changes to Interbank Offered Rates (IBORs) and other benchmark rates: Certain interest rate benchmarks are, or may in the future become, subject to ongoing international, national and other regulatory guidance, reform and proposals for reform. For more information, please consult: https://www.jpmorgan.com/global/disclosures/interbank Offered_rates
-
-Private Bank Clients: Where you are receiving research as a client of the private banking businesses offered by JPMorgan Chase & Co. and its subsidiaries ("J.P. Morgan Private Bank"), research is provided to you by J.P. Morgan Private Bank and not by any other division of J.P. Morgan, including, but not limited to, the J.P. Morgan Corporate and Investment Bank and its Global Research division.
-
-Legal entity responsible for the production and distribution of research: The legal entity identified below the name of the Reg AC Research Analyst who authored this material is the legal entity responsible for the production of this research. Where multiple Reg AC Research Analysts authored this material with different legal entities identified below their names, these legal entities are jointly responsible for the production of this research. Where more than one legal entity is listed under an analyst's name, the first legal entity is responsible for the production unless stated otherwise. Research Analysts from various J.P. Morgan affiliates may have contributed to the production of this material but may not be licensed to carry out regulated activities in your jurisdiction (and do not hold themselves out as being able to do so). Unless otherwise stated below in the legal entity disclosures, this material has been distributed by the legal entity responsible for production, or where more than one legal entity is listed under the analyst's name, the first legal entity will be responsible for distribution. If you have any queries, please contact the relevant Research Analyst in your jurisdiction or the entity in your jurisdiction that has
-
-# Disclosures
-
-distributed this research material.
-
-# Legal Entities Disclosures and Country-/Region-Specific Disclosures:
-
-Argentina: JPMorgan Chase Bank N.A Sucursal Buenos Aires is regulated by Banco Central de la Republica Argentina ("BCRA" - Central Bank of Argentina) and Comisión Nacional de Valores ("CNV" - Argentinian Securities Commission - ALYC y AN Integral N°51).   
-Australia: J.P. Morgan Securities Australia Limited ("JPMSAL") (ABN 61 003 245 234/AFS Licence No: 238066) is regulated by the Australian Securities and Investments Commission and is a Market Participant of ASX Limited, a Clearing and Settlement Participant of ASX Clear Pty Limited and a Clearing Participant of ASX Clear (Futures) Pty Limited. This material is issued and distributed in Australia by or on behalf of JPMSAL only to "wholesale clients" (as defined in section 761G of the Corporations Act 2001). A list of all financial products covered can be found by visiting https://www.jpmm.com/research/disclosures. J.P. Morgan seeks to cover companies of relevance to the domestic and international investor base across all Global Industry Classification Standard (GICS) sectors, as well as across a range of market capitalisation sizes. If applicable, in the course of conducting public side due diligence on the subject company(ies), the Research Analyst team may at times perform such diligence through corporate engagements such as site visits, discussions with company representatives, management presentations, etc. Research issued by JPMSAL has been prepared in accordance with J.P. Morgan Australia's Research Independence Policy which can be found at the following link: J.P. Morgan Australia - Research Independence Policy.   
-Brazil: Banco J.P. Morgan S.A. is regulated by the Comissao de Valores Mobiliarios (CVM) and by the Central Bank of Brazil. Ombudsman J.P. Morgan: 0800-7700847 / 0800-7700810 (For Hearing Impaired) / ouvidoria.jp.morgan@jpmchase.com   
-Canada: J.P. Morgan Securities Canada Inc. is a registered investment dealer, regulated by the Canadian Investment Regulatory Organization and the Ontario Securities Commission and is the participating member on Canadian exchanges. This material is distributed in Canada by or on behalf of J.P.Morgan Securities Canada Inc. Chile: Inversiones J.P. Morgan Limitada is an unregulated entity incorporated in Chile.   
-China: J.P. Morgan Securities (China) Company Limited has been approved by CSRC to conduct the securities investment consultancy business.   
-Colombia: Banco J.P. Morgan Colombia S.A. is supervised by the Superintendentia Financiera de Colombia (SFC).   
-Dubai International Financial Centre (DIFC): JPMorgan Chase Bank, N.A., Dubai Branch is regulated by the Dubai Financial Services Authority (DFSA) and its registered address is Dubai International Financial Centre - The Gate, West Wing, Level 3 and 9 PO Box 506551, Dubai, UAE. This material has been distributed by JP Morgan Chase Bank, N.A., Dubai Branch to persons regarded as professional clients or market counterparties as defined under the DFSA rules.   
-European Economic Area (EEA): Unless specified to the contrary, research is distributed in the EEA by J.P. Morgan SE ("JPM SE"), which is authorised as a credit institution by the Federal Financial Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufsicht, BaFin) and jointly supervised by the BaFin, the German Central Bank (Deutsche Bundesbank) and the European Central Bank (ECB). JPM SE is a company headquartered in Frankfurt with registered address at TaunusTurm, Taunustor 1, Frankfurt am Main, 60310, Germany. The material has been distributed in the EEA to persons regarded as professional investors (or equivalent) pursuant to Art. 4 para. 1 no. 10 and Annex II of MiFID II and its respective implementation in their home jurisdictions ("EEA professional investors"). This material must not be acted on or relied on by persons who are not EEA professional investors. Any investment or investment activity to which this material relates is only available to EEA relevant persons and will be engaged in only with EEA relevant persons.   
-Hong Kong: J.P. Morgan Securities (Asia Pacific) Limited (CE number AAJ321) is regulated by the Hong Kong Monetary Authority and the Securities and Futures Commission in Hong Kong, and J.P. Morgan Broking (Hong Kong) Limited (CE number AAB027) is regulated by the Securities and Futures Commission in Hong Kong. JP Morgan Chase Bank, N.A., Hong Kong Branch (CE Number AAL996) is regulated by the Hong Kong Monetary Authority and the Securities and Futures Commission, is organized under the laws of the United States with limited liability. Where the distribution of this material is a regulated activity in Hong Kong, the material is distributed in Hong Kong by or through J.P. Morgan Securities (Asia Pacific) Limited and/or J.P. Morgan Broking (Hong Kong) Limited.   
-India: J.P. Morgan India Private Limited (Corporate Identity Number - U67120MH1992FTC068724), having its registered office at J.P. Morgan Tower, Off. C.S.T. Road, Kalina, Santacruz - East, Mumbai - 400098, is registered with the Securities and Exchange Board of India (SEBI) as a 'Research Analyst' having registration number INH000001873. J.P. Morgan India Private Limited is also registered with SEBI as a member of the National Stock Exchange of India Limited and the Bombay Stock Exchange Limited (SEBI Registration Number - INZ000239730) and as a Merchant Banker (SEBI Registration Number - MB/INM000002970). Telephone: 91-22-6157 3000, Facsimile: 91-22-6157 3990 and Website: http://www.jpmpl.com. JPMorgan Chase Bank, N.A. - Mumbai Branch is licensed by the Reserve Bank of India (RBI) (Licence No. 53/ Licence No. BY.4/94; SEBI - IN/CUS/014/ CDSL : IN-DP-CDSL-444-2008/ IN-DP-NSDL-285-2008/ INBI00000984/ INE231311239) as a Scheduled Commercial Bank in India, which is its primary license
-
-# Disclosures
-
-al available at http://www.jpmipl.com/#research.   
-Indonesia: PT J.P. Morgan Sekuritas Indonesia is a member of the Indonesia Stock Exchange and is registered and supervised by the Otoritas Jasa Keuangan (OJK).   
-Kra: J. P. Morgan Securities (Far East) Limited, Seoul Branch, is a member of the Korea Exchange (KRX). JPMorgan Chase Bank, N.A., Seoul Branch, is licensed as a branch office of foreign bank (JPMorgan Chase Bank, N.A.) in Korea. Both entities are regulated by the Financial Services Commission (FSC) and the Financial Supervisory Service (FSS). For non-macro research material, the material is distributed in Korea by or through J.P. Morgan Securities (Far East) Limited, Seoul Branch.   
-Japan: JPMorgan Securities Japan Co., Ltd. and JPMorgan Chase Bank, N.A., Tokyo Branch are regulated by the Financial Services Agency in Japan.   
-Malaysia: This material is issued and distributed in Malaysia by JPMorgan Securities (Malaysia) Sdn Bhd (18146-X), which is a Participating Organization of Bursa Malaysia Berhad and holds a Capital Markets Services License issued by the Securities Commission in Malaysia.   
-Mexico: J.P. Morgan Casa de Bolsa, S.A. de C.V. and J.P. Morgan Grupo Financiero are members of the Mexican Stock Exchange and are authorized to act as a broker dealer by the National Banking and Securities Exchange Commission.   
-New Zealand: This material is issued and distributed by JPMSAL in New Zealand only to "wholesale clients" (as defined in the Financial Markets Conduct Act 2013). JPMSAL is registered as a Financial Service Provider under the Financial Service providers (Registration and Dispute Resolution) Act of 2008.   
-Philippines: J.P. Morgan Securities Philippines Inc is a Trading Participant of the Philippine Stock Exchange and a member of the Securities Clearing Corporation of the Philippines and the Securities Investor Protection Fund. It is regulated by the Securities and Exchange Commission.   
-Singapore: This material is issued and distributed in Singapore by or through J.P. Morgan Securities Singapore Private Limited (JPMSS) [MDDI (P) 057/08/2025 and Co. Reg. No.: 199405335R], which is a member of the Singapore Exchange Securities Trading Limited, and/or JPMorgan Chase Bank, N.A., Singapore branch (JPMCB Singapore), both of which are regulated by the Monetary Authority of Singapore. This material is issued and distributed in Singapore only to accredited investors, expert investors and institutional investors, as defined in Section 4A of the Securities and Futures Act, Cap. 289 (SFA). This material is not intended to be issued or distributed to any retail investors or any other investors that do not fall into the classes of "accredited investors," "expert investors" or "institutional investors," as defined under Section 4A of the SFA. Recipients of this material in Singapore are to contact JPMSS or JPMCB Singapore in respect of any matters arising from, or in connection with, the material.   
-South Africa: J.P. Morgan Equities South Africa Proprietary Limited and JPMorgan Chase Bank, N.A., Johannesburg Branch are members of the Johannesburg Securities Exchange and are regulated by the Financial Services Conduct Authority (FSCA).   
-Taiwan: J.P. Morgan Securities (Taiwan) Limited is a participant of the Taiwan Stock Exchange (company-type) and regulated by the Taiwan Securities and Futures Bureau. Material relating to equity securities is issued and distributed in Taiwan by J.P. Morgan Securities (Taiwan) Limited, subject to the license scope and the applicable laws and the regulations in Taiwan. To the extent that J.P. Morgan Securities (Taiwan) Limited produces research materials on securities not listed on the Taiwan Stock Exchange or Taipei Exchange ("Non-Taiwan Listed Securities"), these materials shall not constitute securities recommendations for the purpose of applicable Taiwan regulations, and, for the avoidance of doubt, J.P. Morgan Securities (Taiwan) Limited does not act as broker for Non-Taiwan Listed Securities. According to Paragraph 2, Article 7-1 of Operational Regulations Governing Securities Firms Recommending Trades in Securities to Customers (as amended or supplemented) and/or other applicable laws or regulations, please note that the recipient of this material is not permitted to engage in any activities in connection with the material that may give rise to conflicts of interests, unless otherwise disclosed in the "Important Disclosures" in this material.   
-Thailand: This material is issued and distributed in Thailand by JPMorgan Securities (Thailand) Ltd., which is a member of the Stock Exchange of Thailand and is regulated by the Ministry of Finance and the Securities and Exchange Commission, and its registered address is 3rd Floor, 20 North Sathorn Road, Silom, Bangrak, Bangkok 10500.   
-UK: Research is produced in the UK by J.P. Morgan Securities plc ("JPMS plc") which is a member of the London Stock Exchange and is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority or J.P. Morgan Markets Limited ("JPMML Ltd") which is authorised and regulated by the Financial Conduct Authority. Unless specified to the contrary, this material is distributed in the UK by JPMS plc and is directed in the UK only to: (a) persons having professional experience in matters relating to investments falling within article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) (Order) 2005 ("the FPO"); (b) persons outlined in article 49 of the FPO (high net worth companies, unincorporated associations or partnerships, the trustees of high value trusts, etc.); or (c) any
-
-# Disclosures
-
-persons to whom this communication may otherwise lawfully be made; all such persons being referred to as "UK relevant persons". This material must not be acted on or relied on by persons who are not UK relevant persons. Any investment or investment activity to which this material relates is only available to UK relevant persons and will be engaged in only with UK relevant persons. A description of J.P. Morgan EMEA's policy for prevention and avoidance of conflicts of interest related to the production of Research can be found at the following link: J.P. Morgan EMEA - Research Independence Policy.
-
-U.S.: J.P. Morgan Securities LLC ("JPMS") is a member of the NYSE, FINRA, SIPC, and the NFA. JPMorgan Chase Bank, N.A. is a member of the FDIC. Material published by non-U.S. affiliates is distributed in the U.S. by JPMS who accepts responsibility for its content.
-
-General: Additional information is available upon request. The information in this material has been obtained from sources believed to be reliable. While all reasonable care has been taken to ensure that the facts stated in this material are accurate and that the forecasts, opinions and expectations contained herein are fair and reasonable, JPMorgan Chase & Co. or its affiliates and/or subsidiaries (collectively J.P. Morgan) make no representations or warranties whatsoever to the completeness or accuracy of the material provided, except with respect to any disclosures relative to J.P. Morgan and the Research Analyst's involvement with the issuer that is the subject of the material. Accordingly, no reliance should be placed on the accuracy, fairness or completeness of the information contained in this material. There may be certain discrepancies with data and/or limited content in this material as a result of calculations, adjustments, translations to different languages, and/or local regulatory restrictions, as applicable. These discrepancies should not impact the overall investment analysis, views and/or recommendations of the subject company(ies) that may be discussed in the material. Artificial intelligence tools may have been used in the preparation of this material, including assisting in data analysis, pattern recognition, and content drafting for research material. J.P. Morgan accepts no liability whatsoever for any loss arising from any use of this material or its contents, and neither J.P. Morgan nor any of its respective directors, officers or employees, shall be in any way responsible for the contents thereof, apart from the liabilities and responsibilities that may be imposed on them by the relevant regulatory authority in the jurisdiction in question, or the regulatory regime thereunder. Opinions, forecasts or projections contained in this material represent J.P. Morgan's current opinions or judgment as of the date of the material only and are therefore subject to change without notice. Periodic updates may be provided on companies/industries based on company-specific developments or announcements, market conditions or any other publicly available information. There can be no assurance that future results or events will be consistent with any such opinions, forecasts or projections, which represent only one possible outcome. Furthermore, such opinions, forecasts or projections are subject to certain risks, uncertainties and assumptions that have not been verified, and future actual results or events could differ materially. The value of, or income from, any investments referred to in this material may fluctuate and/or be affected by changes in exchange rates. All pricing is indicative as of the close of market for the securities discussed, unless otherwise stated. Past performance is not indicative of future results. Accordingly, investors may receive back less than originally invested. This material is not intended as an offer or solicitation for the purchase or sale of any financial instrument. The opinions and recommendations herein do not take into account individual client circumstances, objectives, or needs and are not intended as recommendations of particular securities, financial instruments or strategies to particular clients. This material may include views on structured securities, options, futures and other derivatives. These are complex instruments, may involve a high degree of risk and may be appropriate investments only for sophisticated investors who are capable of understanding and assuming the risks involved. The recipients of this material must make their own independent decisions regarding any securities or financial instruments mentioned herein and should seek advice from such independent financial, legal, tax or other adviser as they deem necessary. J.P. Morgan may trade as a principal on the basis of the Research Analysts' views and research, and it may also engage in transactions for its own account or for its clients' accounts in a manner inconsistent with the views taken in this material, and J.P. Morgan is under no obligation to ensure that such other communication is brought to the attention of any recipient of this material. Others within J.P. Morgan, including Strategists, Sales staff and other Research Analysts, may take views that are inconsistent with those taken in this material. Employees of J.P. Morgan not involved in the preparation of this material may have investments in the securities (or derivatives of such securities) mentioned in this material and may trade them in ways different from those discussed in this material. This material is not an advertisement for or marketing of any issuer, its products or services, or its securities in any jurisdiction.
-
-Confidentiality and Security Notice: This transmission may contain information that is privileged, confidential, legally privileged, and/or exempt from disclosure under applicable law. If you are not the intended recipient, you are hereby notified that any disclosure, copying, distribution, or use of the information contained herein (including any reliance thereon) is STRICTLY PROHIBITED. Although this transmission and any attachments are believed to be free of any virus or other defect that might affect any computer system into which it is received and opened, it is the responsibility of the recipient to ensure that it is virus free and no responsibility is accepted by JPMorgan Chase & Co., its subsidiaries and affiliates, as applicable, for any loss or damage arising in any way from its use. If you received this transmission in error, please immediately contact the sender and destroy the material in its entirety, whether in electronic or hard copy format. This message is subject to electronic monitoring: https://www.jpmorgan.com/disclosures/email
-
-# Disclosures
-
-MSCI: Certain information herein ("Information") is reproduced by permission of MSCI Inc., its affiliates and information providers ("MSCI") ©2026. No reproduction or dissemination of the Information is permitted without an appropriate license. MSCI MAKES NO EXPRESS OR IMPLIED WARRANTYES (INCLUDING MERCHANTIBILITY OR FITNESS) AS TO THE INFORMATION AND DISCLAIMS ALL LIABILITY TO THE EXTENT PERMITTED BY LAW. No Information constitutes investment advice, except for any applicable Information from MSCI ESG Research. Subject also to msci.com/disclaimer
-
-Sustainlty: t  i   t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t  t
-
-"Other Disclosures" last revised January 01, 2026.
-
-Copyright 2026 JPMorgan Chase & Co. All rights reserved. This material or any portion hereof may not be reprinted, sold or redistributed without the written consent of J.P. Morgan. It is strictly prohibited to use or share without prior written consent from J.P. Morgan any research material received from J.P. Morgan or an authorized third-party (“J.P. Morgan Data”) in any third-party artificial intelligence (“AI”) systems or models when such J.P. Morgan Data is accessible by a third-party.
-
-更

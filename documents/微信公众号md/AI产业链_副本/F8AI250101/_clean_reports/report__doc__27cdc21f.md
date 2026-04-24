@@ -1,0 +1,24 @@
+# 删除报告：毫不奇怪_新研究表明人工智能概览导致搜索点击量大幅下降_皮尤研究中心的分析显示了人工智能对网络流量的冲击有多大.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链_副本/F8AI250101/毫不奇怪_新研究表明人工智能概览导致搜索点击量大幅下降_皮尤研究中心的分析显示了人工智能对网络流量的冲击有多大.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链_副本/F8AI250101/_clean_reports/report__doc__27cdc21f.md
+
+## 统计
+- 文档模式: wechat
+- 原始行数: 29
+- 正则后行数: 29
+- 最终行数: 29
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+- 披露截断锚点: 无
+- 块级删除统计: analyst=0, disclosure=0, copyright=0
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import hashlib
 import json
 import os
 import shutil
@@ -170,6 +171,40 @@ def _download_s3_prefix_to_dir(bucket: str, prefix: str, local_dir: Path) -> Lis
     return downloaded
 
 
+def _download_s3_keys_to_dir(bucket: str, keys: List[str], local_dir: Path) -> List[str]:
+    import boto3
+
+    client = boto3.client("s3")
+    downloaded: List[str] = []
+    for key in keys:
+        k = (key or "").strip().lstrip("/")
+        if not k:
+            continue
+        suffix = Path(k).suffix.lower() or ".md"
+        short_name = f"obj_{hashlib.sha1(k.encode('utf-8')).hexdigest()}{suffix}"
+        target = local_dir / short_name
+        _ensure_parent(target)
+        client.download_file(bucket, k, str(target))
+        downloaded.append(k)
+    return downloaded
+
+
+def _load_key_manifest(bucket: str, manifest_key: str) -> List[str]:
+    import boto3
+
+    client = boto3.client("s3")
+    obj = client.get_object(Bucket=bucket, Key=manifest_key)
+    raw = obj["Body"].read().decode("utf-8", errors="ignore")
+    payload = json.loads(raw)
+    if isinstance(payload, list):
+        return [str(x).strip() for x in payload if str(x).strip()]
+    if isinstance(payload, dict):
+        keys = payload.get("keys")
+        if isinstance(keys, list):
+            return [str(x).strip() for x in keys if str(x).strip()]
+    raise ValueError("invalid key manifest format, expected JSON list or {'keys': [...]} ")
+
+
 def _normalize_market_context(value: str | None) -> str:
     ctx = (value or "").strip().upper()
     if not ctx:
@@ -252,7 +287,12 @@ def cmd_ingest_s3(args: argparse.Namespace) -> int:
         local_input.mkdir(parents=True, exist_ok=True)
         local_output.mkdir(parents=True, exist_ok=True)
 
-        downloaded_keys = _download_s3_prefix_to_dir(bucket=bucket, prefix=input_prefix, local_dir=local_input)
+        if (args.key_manifest_key or "").strip():
+            manifest_key = str(args.key_manifest_key).strip().lstrip("/")
+            keys = _load_key_manifest(bucket=bucket, manifest_key=manifest_key)
+            downloaded_keys = _download_s3_keys_to_dir(bucket=bucket, keys=keys, local_dir=local_input)
+        else:
+            downloaded_keys = _download_s3_prefix_to_dir(bucket=bucket, prefix=input_prefix, local_dir=local_input)
         if not downloaded_keys:
             raise ValueError(f"no markdown files found at s3://{bucket}/{input_prefix}")
 
@@ -279,6 +319,7 @@ def cmd_ingest_s3(args: argparse.Namespace) -> int:
             "market_context": market_context,
             "input_bucket": bucket,
             "input_prefix": input_prefix.strip("/"),
+            "key_manifest_key": (args.key_manifest_key or "").strip() or None,
             "downloaded_md_files": len(downloaded_keys),
             "downloaded_sample": downloaded_keys[:20],
             "glob": args.glob,
@@ -580,6 +621,7 @@ def build_parser() -> argparse.ArgumentParser:
     ingest_s3 = sub.add_parser("ingest-s3", help="Download markdown from S3 and run cloud chunk+embed ingestion")
     ingest_s3.add_argument("--s3-bucket", default=None, help="S3 bucket. Defaults to S3_BUCKET env")
     ingest_s3.add_argument("--input-prefix", required=True, help="S3 prefix containing markdown files")
+    ingest_s3.add_argument("--key-manifest-key", default=None, help="Optional S3 key of JSON manifest listing object keys; avoids ListBucket permission requirement")
     ingest_s3.add_argument("--run-id", required=True)
     ingest_s3.add_argument("--output-prefix", default=None, help="S3 prefix for outputs. Defaults to ingestion/results/<MARKET_CONTEXT>/<RUN_ID>")
     ingest_s3.add_argument("--market-context", default=os.getenv("MARKET_CONTEXT") or None)

@@ -777,13 +777,21 @@ def _get_metadata_extractors():
     Tries to import from ingestion_financial first (for any user customizations),
     falls back to built-in implementations to avoid heavy module-level imports.
     """
+    if os.getenv("PIPELINE_USE_INGESTION_FINANCIAL_EXTRACTORS", "").lower() not in ("1", "true", "yes"):
+        return (
+            _extract_metadata_from_filename_builtin,
+            _extract_metadata_from_content_builtin,
+        )
     try:
         from rag.ingestion_financial import (
             extract_metadata_from_content,
             extract_metadata_from_filename,
         )
         return extract_metadata_from_filename, extract_metadata_from_content
-    except (ImportError, ModuleNotFoundError):
+    except BaseException:
+        # ingestion_financial may execute module-level ingestion bootstrap
+        # and call SystemExit in cloud/container contexts. Fall back to safe
+        # built-in extractors to keep streaming pipeline side-effect free.
         return (
             _extract_metadata_from_filename_builtin,
             _extract_metadata_from_content_builtin,

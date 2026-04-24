@@ -1,0 +1,1667 @@
+{
+  "status": "ok",
+  "doc_id": "434eae26a845",
+  "doc_id_v2": "5c3cf967a8d927da43b6",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "434eae26a845fc35c47dd0aa8e8db00eef5deab9388c3c3de856179a9245c171",
+  "source_path_canonical": "documents/研报/ah股/中国股票策略-“反内卷” 股票筛选与首选标的-china equity strategy_ china smid_ anti-involution stock screen and top picks/中国股票策略-“反内卷” 股票筛选与首选标的-china equity strategy_ china smid_ anti-involution stock screen and top picks.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks/a88ed692-69e7-468f-b7e2-bf1dab8d368e_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "China Equity Strategy: Equity Macro Research",
+  "subtitle": "Tim Huang",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "26 Aug 2025",
+  "publish_date_iso": "2025-08-26T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1756166400,
+  "ingest_time": 1776854836,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 14,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 75,
+      "header": 95,
+      "footer": 2,
+      "table": 13,
+      "list": 4,
+      "page_number": 13,
+      "image": 9
+    },
+    "table_count": 13,
+    "image_count": 9,
+    "text_count": 75,
+    "list_count": 4
+  },
+  "tickers": [
+    "AMP",
+    "ESS",
+    "FDS",
+    "JPM",
+    "KIM",
+    "MAR",
+    "MGM",
+    "MMM",
+    "MSCI",
+    "NVDA",
+    "PEG",
+    "UPS"
+  ],
+  "primary_ticker": "JPM",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_97b6af37",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "JPM",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "This material is neither intended to be distributed to Mainland China investors nor to provide securities investment consultancy services within the territory of Mainland China. This material or any portion hereof may not be reprinted, sold or redistributed without the written consent of J.P. Morgan.",
+      "evidence_span": {
+        "start": 0,
+        "end": 302
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "This material is neither intended to be distributed to Mainland China investors nor to provide securities investment consultancy services within the territory of Mainland China. This material or any p",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_003_157b5a53",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "JPM",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "China SMid: Anti-involution stock screen and top picks",
+      "evidence_span": {
+        "start": 328,
+        "end": 383
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.482,
+        "calibrated": 0.4827,
+        "final": 0.4827
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_004_eb46be6c",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "WELL",
+      "object": "rating_recommendation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "In Sept 2025, YTD outperformance of SMid caps vs. large caps narrowed and reversed by index among CSI500/1000/2000  $(+5\\% /2\\% /0\\%)$ , only CSI500 outperformed CSI300  $(3\\%)$ . MXCN's  $9\\%$  return was well ahead of MXCN's small-cap/mid-cap's  $4\\% /5\\%$  returns. This incrementally weaker SMid return is directiona",
+      "evidence_span": {
+        "start": 384,
+        "end": 704
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "well"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8038,
+        "calibrated": 0.7917,
+        "final": 0.7917
+      },
+      "industry_context": {
+        "ticker": "WELL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_31032478",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "JPM",
+      "object": "rating_recommendation",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "lly in line with our views published on August 8 (see pg 59 in note). We see additional downside/relative underperformance before a reversal by year end. In terms of stocks, we stay positive on JPM's SMid \"anti-involution\" stock screen and recommend Daqo/MGM China/Zhongsheng as our top picks.",
+      "evidence_span": {
+        "start": 704,
+        "end": 998
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "jpm",
+        "lly",
+        "mgm"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_e077fc06",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "A marked rise in market concentration since late August 2025. Measured as the share of the top-50 CSI-300 constituents' turnover as a percent of total A-share turnover, this ratio has risen to  $13 - 14\\%$ , at the high end of the  $8 - 14\\%$  range since the start of 2024, and a tad below levels recorded at end-Sep'24",
+      "evidence_span": {
+        "start": 999,
+        "end": 1319
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_6b7495ab",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(Figure 4). These same 50 names account for  $\\sim 70\\%$  of CSI300's return since end-August. JPM's tracking of 87 offshore traded China ETFs shows accelerating net passive inflows since end Jun-25 (pg 20: China equity strategy dashboard, Sept 29), helped by favorable narratives surrounding AI advancement and IT loca",
+      "evidence_span": {
+        "start": 1319,
+        "end": 1639
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "jpm"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1022,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "(Figure 4). These same 50 names account for  $\\sim 70\\%$  of CSI300's return since end-August. JPM's tracking of 87 offshore traded China ETFs shows accelerating net passive inflows since end Jun-25 (",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_e3dc0861",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "JPM",
+      "object": "rating_recommendation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Ongoing A-share insider sales have picked up pace since July 2025. Wind reported A-share insider sales data include sales by majority shareholders and sales by management. Data in Figure 5 and Figure 6 show that monthly ongoing insider sales over Aug and Sept have approached peak monthly completed sales (Rmb60-80bn) si",
+      "evidence_span": {
+        "start": 2061,
+        "end": 2381
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8038,
+        "calibrated": 0.7917,
+        "final": 0.7917
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_38de9380",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2020",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "nce 2020. Our analysis shows that \\(68\\%\\) of A-shares' ongoing insider sales are from listed companies with market caps below US\\\\(10bn.",
+      "evidence_span": {
+        "start": 2381,
+        "end": 2519
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_7cfbe609",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "JPM",
+      "object": "rating_recommendation",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4Q25: SMids may underperform large-caps first before reversal. For the overall China equity market, we anticipate consolidation/pullback after the  $4^{\\text{th}}$  plenum (Oct 20-23), a refocus of market attention towards US-China trade negotiations (expiry of extended tariff pause on Nov 10), and some re-calibration",
+      "evidence_span": {
+        "start": 2520,
+        "end": 2840
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_013_55ec2387",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "of LTM PE vs EPS growth over 3Q25 results. For SMids, beyond rising insider sales and challenges with the quality of reported financials, we see scope for consensus EPS cuts. Current consensus for CSI300/CSI500/CSI1000 is for elevated  $14\\% / 45\\% / 83\\%$  EPS growth y-y, vs lowered expectations for MXCN/HSI of  $2\\%",
+      "evidence_span": {
+        "start": 2840,
+        "end": 3160
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0333,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "challenges with the quality of reported financials, we see scope for consensus EPS cuts. Current consensus for CSI300/CSI500/CSI1000 is for elevated  $14\\% / 45\\% / 83\\%$  EPS growth y-y, vs lowered e",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_c175c99f",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "JPM",
+      "object": "rating_recommendation",
+      "value": "0",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": null,
+      "period": "2000",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/ 0\\%$  y-y. With large outperformance YTD (CSI500/1000/2000's  $32\\% / 28\\% / 33\\%$  vs. CSI300's  $20\\%$ ), we expect more profit-taking in SMids through Nov before a reversal by late 2025. JPM's SMid picks Daqo, MGM China and Zhongsheng. Figure 1 shows JPM's China \"anti-involution\" stock screen published on August 8",
+      "evidence_span": {
+        "start": 3160,
+        "end": 3480
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "jpm",
+        "mgm"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8038,
+        "calibrated": 0.7917,
+        "final": 0.7917
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_293885b9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "NOW",
+      "object": "observed_metric",
+      "value": "$10b",
+      "numeric_value": 10.0,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(The SMid View). One stock (Ganfeng Lithium) will graduate from the screen now that its market capitalization exceeds US$10bn.",
+      "evidence_span": {
+        "start": 3480,
+        "end": 3608
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_87259c7d",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "JPM",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "J.P. Morgan Securities (Asia Pacific) Limited/",
+      "evidence_span": {
+        "start": 3637,
+        "end": 3684
+      },
+      "section_path": "Equity Macro Research",
+      "section_heading": "Equity Macro Research",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_2ec91c14",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "JPM",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "J.P. Morgan Broking (Hong Kong) Limited",
+      "evidence_span": {
+        "start": 3685,
+        "end": 3725
+      },
+      "section_path": "Equity Macro Research",
+      "section_heading": "Equity Macro Research",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_87259c7d",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "JPM",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "J.P. Morgan Securities (Asia Pacific) Limited/",
+      "evidence_span": {
+        "start": 3741,
+        "end": 3788
+      },
+      "section_path": "Tim Huang",
+      "section_heading": "Tim Huang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_2ec91c14",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "JPM",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "J.P. Morgan Broking (Hong Kong) Limited",
+      "evidence_span": {
+        "start": 3789,
+        "end": 3829
+      },
+      "section_path": "Tim Huang",
+      "section_heading": "Tim Huang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_72679dbf",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "JPM",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "J.P. Morgan Securities (China) Company",
+      "evidence_span": {
+        "start": 3830,
+        "end": 3869
+      },
+      "section_path": "Tim Huang",
+      "section_heading": "Tim Huang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_0fce0dc2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MMM",
+      "object": "pe",
+      "value": "3m",
+      "numeric_value": 3.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>RIC Code</td><td>Security Name</td><td>CN Name</td><td>GICS Sector</td><td>Market cap (US$ bn)</td><td>3m ADT (US$ mn)</td><td>Current price (LCU)</td><td>Return since Aug 08 (%)</td><td>FTM PE (x)</td><td>FTM PB (x)</td><td>FY0 growth (%)</td><td>FY1 growth (%)</td><td>FY0 EPS growth (%)</td><td>FY1 EPS",
+      "evidence_span": {
+        "start": 3974,
+        "end": 4294
+      },
+      "section_path": "Rajiv Batra",
+      "section_heading": "Rajiv Batra",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "3m"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "MMM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_e94345a5",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "JPM",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "growth (%)</td><td>FY1 net margin (%)</td><td>FY1 net margin (%)</td><td>LTM ROA (%)</td><td>LTM ROE (%)</td><td></td></tr><tr><td>002466.SZ</td><td>Tianqi Lithium Corp</td><td>天齐锂业</td><td>Materials</td><td>UW</td><td>9.9</td><td>393.7</td><td>47.6</td><td>20.3</td><td>40</td><td>1.8</td><td>(68)</td><td>(12)</td><td",
+      "evidence_span": {
+        "start": 4294,
+        "end": 4614
+      },
+      "section_path": "Rajiv Batra",
+      "section_heading": "Rajiv Batra",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_6b0c88b2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "JPM",
+      "object": "observed_metric",
+      "value": "112",
+      "numeric_value": 112.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ">NULL</td><td>112</td><td>(21.0)</td><td>13.8</td><td>1.4</td><td>(6.0)</td></tr><tr><td>002460.SZ</td><td>Ganfeng Lithium Group Co Ltd</td><td>赣锋锂业</td><td>Materials</td><td>UW</td><td>13.8</td><td>421.6</td><td>60.9</td><td>67.0</td><td>76</td><td>2.8</td><td>(43)</td><td>9</td><td>NULL</td><td>114</td><td>(9.3)</td>",
+      "evidence_span": {
+        "start": 4614,
+        "end": 4934
+      },
+      "section_path": "Rajiv Batra",
+      "section_heading": "Rajiv Batra",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-08-26T00:00:00+00:00",
+        "observation_time": 1756166400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "lization benefiting Internet/IT shares, anti-involution measures and strong metal prices (copper + gold) benefiting Material shares. Anecdotally, onshore mutual funds gravitated towards large cap momentum names on return considerations. Notably, large caps such as BABABaidu/Luxshare and Sungrow/EVE Energy benefited fro",
+      "evidence_span": {
+        "start": 1639,
+        "end": 1959
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "strong metal prices (copper + gold) benefiting Material shares. Anecdotally, onshore mutual funds gravitated towards large cap momentum names on return considerations. Notably, large caps such as BABA",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "m evident AI capex upcycle, tie-ins with Nvidia, and rising demand for energy storage systems (ESS).",
+      "evidence_span": {
+        "start": 1959,
+        "end": 2060
+      },
+      "section_path": "China Equity Strategy",
+      "section_heading": "China Equity Strategy",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "m evident AI capex upcycle, tie-ins with Nvidia,",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "J.P. Morgan Securities Singapore Private",
+      "evidence_span": {
+        "start": 3922,
+        "end": 3963
+      },
+      "section_path": "Rajiv Batra",
+      "section_heading": "Rajiv Batra",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 7,
+      "RATING_RECOMMENDATION_FACT": 5,
+      "VALUATION_FACT": 4,
+      "OBSERVED_METRIC_FACT": 4
+    },
+    "avg_fact_confidence": 0.684,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 12,
+    "low_confidence_count": 8,
+    "observation_count": 3,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 8,
+    "fact_candidate_count": 296,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 3,
+    "shadow_high_alignment_observation_count": 1,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 3,
+      "EARNINGS_EXPECTATION": 1,
+      "CAPEX_ALLOCATION": 1
+    },
+    "section_index_count": 6,
+    "fact_section_path_coverage": 0.95,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 56,
+      "pattern_counts": {
+        "phone": 23,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 17,
+        "email": 17,
+        "analyst_identity": 16,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1,
+        "disclaimer": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Equity Strategy: Equity Macro Research",
+    "subtitle": "Tim Huang",
+    "source": "JPM",
+    "source_full_name": "J.P. Morgan",
+    "publish_date_iso": "2025-08-26T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1756166400,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

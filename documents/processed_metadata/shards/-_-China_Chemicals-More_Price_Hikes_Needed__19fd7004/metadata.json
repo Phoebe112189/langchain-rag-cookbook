@@ -1,0 +1,1566 @@
+{
+  "status": "ok",
+  "doc_id": "6acdf00f668a",
+  "doc_id_v2": "c10885e002426c830b6b",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "6acdf00f668aebb79d1a8c3dd2c2176a29499ef027ec28a365a39ccbea3a4887",
+  "source_path_canonical": "documents/研报/ah股/中国化工- 仍需进一步提价-china chemicals-more price hikes needed/中国化工- 仍需进一步提价-china chemicals-more price hikes needed.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工- 仍需进一步提价-China Chemicals-More Price Hikes Needed",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工- 仍需进一步提价-China Chemicals-More Price Hikes Needed/中国化工- 仍需进一步提价-China Chemicals-More Price Hikes Needed.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工- 仍需进一步提价-China Chemicals-More Price Hikes Needed/中国化工- 仍需进一步提价-China Chemicals-More Price Hikes Needed+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工- 仍需进一步提价-China Chemicals-More Price Hikes Needed/中国化工- 仍需进一步提价-China Chemicals-More Price Hikes Needed+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China Chemicals | Asia Pacific: More Price Hikes Needed",
+  "subtitle": "Impact on net profit of downstream manufacturing sectors is worth noticing. A",
+  "analyst_names": [
+    "Seoul Branch"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "February 27, 2026",
+  "publish_date_iso": "2026-02-27T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1772150400,
+  "ingest_time": 1776855784,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 6,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 93,
+      "header": 20,
+      "page_number": 5,
+      "table": 3,
+      "footer": 2
+    },
+    "table_count": 3,
+    "image_count": 0,
+    "text_count": 93,
+    "list_count": 0
+  },
+  "tickers": [
+    "AMP",
+    "EQR",
+    "MAR",
+    "MS",
+    "TEL"
+  ],
+  "primary_ticker": "MAR",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_6ada4c7b",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "COST",
+      "object": "pe",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We think another $5 \\%$ price hike for major petchems is needed for integrated producers to maintain late Feb profitability considering cost structure and run- rate cut. Impact on downstream sectors' unit profit can be meaningful.",
+      "evidence_span": {
+        "start": 61,
+        "end": 292
+      },
+      "section_path": "More Price Hikes Needed",
+      "section_heading": "More Price Hikes Needed",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_f348c414",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAR",
+      "object": "rate",
+      "value": "$80",
+      "numeric_value": 80.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Steam cracker run-rate likely continue to drop in April. According to ICIS and Sina, China's steam cracker run-rate will likely continue to drop from $80\\%$ in Mar to $75\\%$ in Apr. Considering most of the run-rate cut started from the 2nd week of Mar, the current industry average steam cracker run-rate should have alr",
+      "evidence_span": {
+        "start": 293,
+        "end": 613
+      },
+      "section_path": "More Price Hikes Needed",
+      "section_heading": "More Price Hikes Needed",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_cb575fc0",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MAR",
+      "object": "forecast",
+      "value": "80",
+      "numeric_value": 80.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "eady fallen $< 80\\%$ . Despite this, such run-rate is still $>20\\mathrm{ppt}$ higher than ICIS's estimates for ex-China steam crackers' run-rates of $60\\%$ and $51\\%$ for Mar and Apr.",
+      "evidence_span": {
+        "start": 613,
+        "end": 797
+      },
+      "section_path": "More Price Hikes Needed",
+      "section_heading": "More Price Hikes Needed",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_c40d2acb",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "38",
+      "numeric_value": 38.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Petchem prices on average up $\\sim 38\\%$ vs late February. For a large integrated petchem plant (using crude oil as feedstock), we calculate the blended ASP hike for major aromatics and olefin products from late Feb to 27 Mar (last Friday) was $38\\%$ . We also observed that the crude oil price and Singapore FOB naphtha",
+      "evidence_span": {
+        "start": 798,
+        "end": 1118
+      },
+      "section_path": "More Price Hikes Needed",
+      "section_heading": "More Price Hikes Needed",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_e7be8672",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "$55",
+      "numeric_value": 55.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "price were up $55\\%$ and $72\\%$ , respectively, during the same period. Particularly strong price movements were seen in 1) petchem products that have larger exposure to oil-based production (e.g., aromatics and C4);",
+      "evidence_span": {
+        "start": 1118,
+        "end": 1335
+      },
+      "section_path": "More Price Hikes Needed",
+      "section_heading": "More Price Hikes Needed",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_ef04f20a",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 2) petchem products that have strong export demand (e.g., styrene and ABS).",
+      "evidence_span": {
+        "start": 1335,
+        "end": 1416
+      },
+      "section_path": "More Price Hikes Needed",
+      "section_heading": "More Price Hikes Needed",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_8b2818bf",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "COST",
+      "object": "pe",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Another $5 \\%$ price hike required to maintain late Feb profitability level considering run- rate cut. The cost structure of China's integrated petchem plant, where crude oil can account for $\\sim 80 \\%$ of total COGS, suggests that profitability is particularly sensitive to price movements of both crude feedstock and",
+      "evidence_span": {
+        "start": 1417,
+        "end": 1737
+      },
+      "section_path": "More Price Hikes Needed",
+      "section_heading": "More Price Hikes Needed",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_b05d1024",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "petchem prices. Also, taking into account that run- rate could have fallen by $\\sim 10$ ppt from late Feb till now, and not all variable costs fall linearly with run- rate, we estimate (based on the current crude price) petchem product prices on average may need to rise by another $5 \\%$ from 27 Mar so that integrated",
+      "evidence_span": {
+        "start": 1737,
+        "end": 2057
+      },
+      "section_path": "More Price Hikes Needed",
+      "section_heading": "More Price Hikes Needed",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all",
+        "mar",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_01a3c2a7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "pe",
+      "value": "$38",
+      "numeric_value": 38.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "$38\\%$ petchem price increase from late Feb to now may be insignificant to GP margins of common downstream manufacturing sectors including auto, apparel, and white goods. But we estimate such price increases from petchems, if they cannot be passed through to end-customers, can indeed be meaningful to downstream unit ne",
+      "evidence_span": {
+        "start": 2295,
+        "end": 2615
+      },
+      "section_path": "Impact on net profit of downstream manufacturing sectors is worth noticing. A",
+      "section_heading": "Impact on net profit of downstream manufacturing sectors is worth noticing. A",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_13e5a485",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "t profit (estimated impact: $5 - 20\\%$ ) given thin margins and the long value chains from petchem to downstream sectors.",
+      "evidence_span": {
+        "start": 2615,
+        "end": 2737
+      },
+      "section_path": "Impact on net profit of downstream manufacturing sectors is worth noticing. A",
+      "section_heading": "Impact on net profit of downstream manufacturing sectors is worth noticing. A",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_a0f59f93",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "199",
+      "numeric_value": 199.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The information and opinions in Morgan Stanley Research were prepared or are disseminated by Morgan Stanley Asia Limited (which accepts the responsibility for its contents) and/or Morgan Stanley Asia (Singapore) Pte. (Registration number 199206298Z) and/or Morgan Stanley Asia (Singapore) Securities Pte Ltd (Registratio",
+      "evidence_span": {
+        "start": 3601,
+        "end": 3921
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "morgan stanley"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_7b954392",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MS",
+      "object": "pe",
+      "value": "200",
+      "numeric_value": 200.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "n number 200008434H), regulated by the Monetary Authority of Singapore (which accepts legal responsibility for its contents and should be contacted with respect to any matters arising from, or in connection with, Morgan Stanley Research), and/or Morgan Stanley Taiwan Limited and/or Morgan Stanley & Co International plc",
+      "evidence_span": {
+        "start": 3921,
+        "end": 4241
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_bad1ce85",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MS",
+      "object": "rating_recommendation",
+      "value": "67",
+      "numeric_value": 67.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ", Seoul Branch, and/or Morgan Stanley Australia Limited (A.B.N. 67 003734576, holder of Australian financial services license No. 233742, which accepts responsibility for its contents), and/or Morgan Stanley Wealth Management Australia Pty Ltd (A.B.N. 19 009 145 555, holder of Australian financial services license No.",
+      "evidence_span": {
+        "start": 4241,
+        "end": 4561
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_01d2628d",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MS",
+      "object": "rating_recommendation",
+      "value": "240",
+      "numeric_value": 240.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "240813, which accepts responsibility for its contents), and/or Morgan Stanley India Company Private Limited having Corporate Identification No (CIN) U22990MH1998PTC115305, regulated by the Securities and Exchange Board of India (\"SEBI\") and holder of licenses as a Research Analyst (SEBI Registration No. INH000001105);",
+      "evidence_span": {
+        "start": 4561,
+        "end": 4880
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_fadb4cfd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "000",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": null,
+      "period": "2021",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Stock Broker (SEBI Stock Broker Registration No. INZ000244438), Merchant Banker (SEBI Registration No. INM000011203), and depository participant with National Securities Depository Limited (SEBI Registration No. IN-DP-NSDL-567-2021) having registered office at Altimus, Level 39 & 40, Pandurang Budhkar Marg, Worli, Mum",
+      "evidence_span": {
+        "start": 4880,
+        "end": 5200
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_a259e153",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "400",
+      "numeric_value": 400.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "bai 400018, India;",
+      "evidence_span": {
+        "start": 5200,
+        "end": 5218
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7161,
+        "calibrated": 0.7074,
+        "final": 0.7074
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_da621e6c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "91",
+      "numeric_value": 91.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Telephone no. +91-22-61181000;",
+      "evidence_span": {
+        "start": 5218,
+        "end": 5249
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_cc6c0b35",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEL",
+      "object": "observed_metric",
+      "value": "91",
+      "numeric_value": 91.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Compliance Officer Details: Mr. Tejarshi Hardas, Tel. No.: +91-22-61181000 or Email: tejarshi.hardas@morganstanley.com;",
+      "evidence_span": {
+        "start": 5249,
+        "end": 5369
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tel"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "TEL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_063c46dd",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "91",
+      "numeric_value": 91.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Grievance officer details: Mr. Tejarshi Hardas, Tel. No.: +91-22-61181000 or Email: msic-compliance@morganstanley.com which accepts the responsibility for its contents and should be contacted with respect to any matters arising from, or in connection with, Morgan Stanley Research, and their affiliates (collectively, \"",
+      "evidence_span": {
+        "start": 5369,
+        "end": 5689
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley",
+        "tel"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_41a4efaf",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "158",
+      "numeric_value": 158.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ch at 1585 Broadway, (Attention: Research Management), New York, NY, 10036 USA.",
+      "evidence_span": {
+        "start": 6218,
+        "end": 6298
+      },
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-27T00:00:00+00:00",
+        "observation_time": 1772150400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "producers can maintain the profitability level of late Feb. This has not accounted for the surging freight and insurance expenses for crude transportation.",
+      "evidence_span": {
+        "start": 2057,
+        "end": 2213
+      },
+      "section_path": "More Price Hikes Needed",
+      "section_heading": "More Price Hikes Needed",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 2738,
+        "end": 2767
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Impact on net profit of downstream manufacturing sectors is worth noticing. A",
+      "section_heading": "Impact on net profit of downstream manufacturing sectors is worth noticing. A",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 2808,
+        "end": 3128
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "CHINA ENERGY & CHEMICALS",
+      "section_heading": "CHINA ENERGY & CHEMICALS",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 3128,
+        "end": 3162
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "CHINA ENERGY & CHEMICALS",
+      "section_heading": "CHINA ENERGY & CHEMICALS",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "# For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 3163,
+        "end": 3292
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_heading": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "+ = Analysts employed by non-U.S. affiliates are not registered with FINRA, may not be associated persons of the member and may not be subject to FINRA restrictions on communications with a subject company, public appearances and trading securities held by a research analyst account.",
+      "evidence_span": {
+        "start": 3293,
+        "end": 3578
+      },
+      "section_path": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_heading": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley\"). Morgan Stanley India Company Private Limited (MSICPL) may use AI tools in providing research services. All recommendations contained herein are made by the duly qualified research analysts.",
+      "evidence_span": {
+        "start": 5689,
+        "end": 5897
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "alias_ambiguity": true,
+      "matched_aliases": [
+        "are",
+        "all",
+        "morgan stanley"
+      ]
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "For important disclosures, stock price charts and equity rating histories regarding companies that are the subject of this report, please see the Morgan Stanley Research Disclosure Website at www.morganstanley.com/eqr/disclosures/webapp/generalresearch, or contact your investment representative or Morgan Stanley Resear",
+      "evidence_span": {
+        "start": 5898,
+        "end": 6218
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Disclosure Section",
+      "section_heading": "Disclosure Section",
+      "section_level": 1,
+      "alias_ambiguity": true,
+      "matched_aliases": [
+        "are",
+        "eqr",
+        "morgan stanley"
+      ]
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 10,
+      "MACRO_POLICY_FACT": 1,
+      "FORECAST_FACT": 1,
+      "OBSERVED_METRIC_FACT": 6,
+      "RATING_RECOMMENDATION_FACT": 2
+    },
+    "avg_fact_confidence": 0.7475,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 20,
+    "low_confidence_count": 0,
+    "observation_count": 8,
+    "sentinel_block_count": 6,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 232,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 9,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 21,
+      "pattern_counts": {
+        "analyst_identity": 13,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3,
+        "phone": 3,
+        "disclaimer": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 3
+      }
+    },
+    "noise_pattern_suggestions": [
+      {
+        "pattern": "(important disclosures?|analyst certification|investment ratings|for important disclosures|免责声明|风险提示|评级说明)",
+        "tag": "disclaimer",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "# For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+        "run_id": "ahgu_full_20260422_relax_model",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工- 仍需进一步提价-China Chemicals-More Price Hikes Needed",
+        "doc_type": "Equity Research"
+      },
+      {
+        "pattern": "(important disclosures?|analyst certification|investment ratings|for important disclosures|免责声明|风险提示|评级说明)",
+        "tag": "disclaimer",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "For important disclosures, stock price charts and equity rating histories regarding companies that are the subject of this report, please see the Morgan Stanley Research Disclosure Website at www.morganstanley.com/eqr/di",
+        "run_id": "ahgu_full_20260422_relax_model",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工- 仍需进一步提价-China Chemicals-More Price Hikes Needed",
+        "doc_type": "Equity Research"
+      }
+    ]
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Chemicals | Asia Pacific: More Price Hikes Needed",
+    "subtitle": "Impact on net profit of downstream manufacturing sectors is worth noticing. A",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-02-27T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1772150400,
+    "analyst_names": [
+      "Seoul Branch"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [
+      "missing_source"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

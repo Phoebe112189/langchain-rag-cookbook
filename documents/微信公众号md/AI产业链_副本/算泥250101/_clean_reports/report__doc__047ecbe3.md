@@ -1,0 +1,21 @@
+# 删除报告：谷歌使用大模型模拟神经操作系统_界面实时生成_人机交互新未来_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/算泥250101/谷歌使用大模型模拟神经操作系统_界面实时生成_人机交互新未来_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/算泥250101/_clean_reports/report__doc__047ecbe3.md
+
+## 统计
+- 原始行数: 135
+- 正则后行数: 135
+- 最终行数: 135
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

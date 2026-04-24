@@ -34,15 +34,7 @@ China Internet & New Media
 
 # Jialong Shi - NIHK
 
-Jialong.shi@nomura.com
-
-+852 2252 1409
-
 # Rachel Guo - NIHK
-
-rachel.guo@nomura.com
-
-+852 2252 1400
 
 For 2026, Doubao's product strategy will focus on evolving from simple Q&A tools into "general agents" capable of executing complex, multi-step tasks. Other key integrations include linking with Feishu (Bytedance-produced office SaaS product) for collaborative document and table editing.
 
@@ -163,9 +155,3 @@ An individual name printed next to NOI on the front page of a research report in
 The Nomura Group manages conflicts with respect to the production of research through its compliance policies and procedures (including, but
 
 not limited to, Conflicts of Interest, Chinese Wall and Confidentiality policies) as well as through the maintenance of Chinese Walls and employee training.
-
-Additional information regarding the methodologies or models used in the production of any investment recommendations contained within this document is available upon request by contacting the Research Analysts of Nomura listed on the front page. Disclosures information is available upon request and disclosure information is available at the Nomura Disclosure web page:
-
-http://go.nomuranow.com/research/m/Disclosures
-
-Copyright © 2026 Nomura International (Hong Kong) Ltd., Hong Kong. All rights reserved.

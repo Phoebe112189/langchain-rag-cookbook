@@ -10,41 +10,32 @@ Today (10 February), we hosted our AI Expert Call Series #61 with an expert from
 
 # Capex breakdown for 2025
 
-- The capex for FY25 was CNY160-170bn, of which c.CNY80-90bn was for GPU server and about CNY60bn for general-purpose (CPU) server.   
-- Overseas, capex for GPU server was CNY50bn+, of which $\sim 90\%$ was accounted for by NVIDIA (NVDA US, Not rated) GPU server, $7 - 8\%$ by AMD (AMD US, Not rated) and $2\%$ by self-developed ASIC.   
+- The capex for FY25 was CNY160-170bn, of which c.CNY80-90bn was for GPU server and about CNY60bn for general-purpose (CPU) server.
+- Overseas, capex for GPU server was CNY50bn+, of which $\sim 90\%$ was accounted for by NVIDIA (NVDA US, Not rated) GPU server, $7 - 8\%$ by AMD (AMD US, Not rated) and $2\%$ by self-developed ASIC.
 - In the China market, the capital spent was about CNY35bn. NVIDIA (NV) GPU server accounted for c.CNY15bn, followed by c.CNY8bn for Cambricon (688256 CH, Not rated), and c.CNY5bn for Huawei (unlisted) Ascend, as well as CNY3-4bn for self-developed ASIC.
 
 # Capex breakdown for 2026
 
-- The overall budget for FY26 was about CNY300bn, which was lifted from the previous target of CNY260bn, mainly due to price hike for memory. Budget for GPU servers increased from CNY160bn to CNY180bn, while for general-purpose server the budget increased from CNY65bn to CNY90bn, with the rest investment for IDCs and networking equipment.   
-- For GPU servers, the overseas market had a budget of c.CNY100bn while the China market had a $\sim$ CNY75bn budget. About $65\%$ of GPUs in the overseas market was NV GPU server, c.30% was for AMD server, and c.5% was for self-developed chips.   
+- The overall budget for FY26 was about CNY300bn, which was lifted from the previous target of CNY260bn, mainly due to price hike for memory. Budget for GPU servers increased from CNY160bn to CNY180bn, while for general-purpose server the budget increased from CNY65bn to CNY90bn, with the rest investment for IDCs and networking equipment.
+- For GPU servers, the overseas market had a budget of c.CNY100bn while the China market had a $\sim$ CNY75bn budget. About $65\%$ of GPUs in the overseas market was NV GPU server, c.30% was for AMD server, and c.5% was for self-developed chips.
 - In the China market, the GPU server budget for NV was c.CNY12-15bn, c.CNY25bn for Cambricon, c.CNY20bn for Huawei Ascend, and CNY15-16bn for self-developed ASIC, according to the expert.
 
 # Computing power allocation for training and inference
 
-- ByteDance token consumption grew from 5 trillion at the beginning of 2025 to 50 trillion at the end-2025, and is expected to grow to 500 trillion by late 2026, according to the expert.   
+- ByteDance token consumption grew from 5 trillion at the beginning of 2025 to 50 trillion at the end-2025, and is expected to grow to 500 trillion by late 2026, according to the expert.
 - As the inference demand is increasing, the proportion of chip used for training is decreasing. In 2026, there may be $\sim 30\%$ of computing power allocated for training, $\sim 20\%$ is rented through the cloud platform (Volkengine), and the rest is mainly used for inference.
 
 # Progress of ByteDance LLM development
 
-- The foundation model's capabilities have improved and reached the first-tier camp, according to the expert.   
+- The foundation model's capabilities have improved and reached the first-tier camp, according to the expert.
 - ByteDance will release an integrated multimodal model soon, and the audio model will be updated in March 2026; moreover, there will be some updates on robotic model and world model in May 2026, according to the expert.
 
 # Research Analysts
 
-China Technology
 
 Bing Duan - NIHK
 
-bing.duan1@nomura.com
-
-+852 2252 2141
-
 Ethan Zhang - NIHK
-
-ethan.zhang@nomura.com
-
-+852 2252 2157
 
 # Appendix A-1
 
@@ -159,9 +150,3 @@ An individual name printed next to NOI on the front page of a research report in
 The Nomura Group manages conflicts with respect to the production of research through its compliance policies and procedures (including, but not limited to, Conflicts of Interest, Chinese Wall and Confidentiality policies) as well as through the maintenance of Chinese Walls and
 
 employee training.
-
-Additional information regarding the methodologies or models used in the production of any investment recommendations contained within this document is available upon request by contacting the Research Analysts of Nomura listed on the front page. Disclosures information is available upon request and disclosure information is available at the Nomura Disclosure web page:
-
-http://go.nomuranow.com/research/m/Disclosures
-
-Copyright © 2026 Nomura International (Hong Kong) Ltd., Hong Kong. All rights reserved.

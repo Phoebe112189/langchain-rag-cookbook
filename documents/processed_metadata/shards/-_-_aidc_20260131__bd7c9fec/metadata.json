@@ -1,0 +1,1876 @@
+{
+  "status": "ok",
+  "doc_id": "bc5f786d6e04",
+  "doc_id_v2": "90f69590bb383252acdb",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "bc5f786d6e04826da6b37fe8c7851c3c40e4699bbc9ea9233f64abf5e575d391",
+  "source_path_canonical": "documents/研报/ah股/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131-4c18d72fb5dc.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131-4c18d72fb5dc.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛闭门会-详解中国工业的三大主题-机器人aidc电力太空光伏20260131/bc287524-ff64-448b-8248-14ef1e85babb_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "高盛闭门会-详解中国工业的三大主题，机器人 aidc 电力太: 空光伏 20260131",
+  "subtitle": "摘要",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "fallback_mtime:2026-04-22",
+  "publish_date_iso": "2026-04-22T10:28:27+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1776853707,
+  "ingest_time": 1776854889,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 6,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 36,
+      "list": 1,
+      "header": 6
+    },
+    "table_count": 0,
+    "image_count": 0,
+    "text_count": 36,
+    "list_count": 1
+  },
+  "tickers": [
+    "BKR",
+    "GE",
+    "NVDA",
+    "UPS"
+  ],
+  "primary_ticker": "UPS",
+  "causal_signals": [
+    "成本",
+    "良率",
+    "产能",
+    "短缺",
+    "性能"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_df595bed",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "估值",
+      "value": "800",
+      "numeric_value": 800.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 中国电源解决方案提供商在AIDC供电领域具估值重估机会，需具备规模化交付能力、缩短交付周期，并支持数据中心电力架构向800V直流系统转型。",
+      "evidence_span": {
+        "start": 72,
+        "end": 143
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "中国电源解决方案提供商在AIDC供电领域具估值重估机会",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5605,
+        "calibrated": 0.558,
+        "final": 0.558
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_003_36bd9460",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "2025年全球人形机器人出货量预计约1.5万台，占比仍小，但头部企业交付量已达数十万台，未来几年目标提升至数千台乃至数万台，技术上小脑级控制已达 $80\\% -90\\%$ 水平。",
+      "evidence_span": {
+        "start": 144,
+        "end": 233
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "但头部企业交付量已达数十万台",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6042,
+        "calibrated": 0.6,
+        "final": 0.6
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_32c45004",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 特斯拉Optimus机器人仍处于早期研发阶段，对外销售最早可能在2027年底，优化AI模型打造高性能通用机器人仍需时间，股价或需回调或AI模型有效证据支撑。",
+      "evidence_span": {
+        "start": 234,
+        "end": 314
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "股价或需回调或AI模型有效证据支撑",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5605,
+        "calibrated": 0.558,
+        "final": 0.558
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_79b55b85",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "UPS",
+      "object": "供应",
+      "value": "203",
+      "numeric_value": 203.0,
+      "unit": null,
+      "currency": null,
+      "period": "2030",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- 柳州燃气轮机叶片供应商 INL 受益于电力短缺及 OEM厂商产能瓶颈，拥有可用产能和竞争力 ASP，预计到 2030 年市场份额显著提升，营收复合增长率可达 $25\\%$",
+      "evidence_span": {
+        "start": 315,
+        "end": 403
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.16,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "柳州燃气轮机叶片供应商 INL 受益于电力短缺及 OEM厂商产能瓶颈",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.755,
+        "calibrated": 0.7448,
+        "final": 0.7448
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_ea5fd182",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "$40",
+      "numeric_value": 40.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2027年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- 思源电气海外订单增长 $40\\%$ ，受益于产品质量和全球电网升级，预计即使激进扩张，2027年底美国本土供应也仅能满足 $40\\%$ 需求，公司战略明确，巩固竞争壁垒。",
+      "evidence_span": {
+        "start": 403,
+        "end": 490
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "思源电气海外订单增长 $40\\%$",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5605,
+        "calibrated": 0.558,
+        "final": 0.558
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_18994bbb",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "UPS",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- 科士达是全球前五UPS供应商，通过ODM模式进入美国AI数据中心供应链，预计2025年净利润增长 $60\\%$ ，美国订单贡献显著，市场或低估其增长潜力及利润率提升空间。",
+      "evidence_span": {
+        "start": 491,
+        "end": 578
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ups"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "通过ODM模式进入美国AI数据中心供应链",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7247,
+        "calibrated": 0.7157,
+        "final": 0.7157
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_1e7c2839",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在2026年中国工业科技领域，AI机器人与AIDC电源是重点关注的两大投资方向。",
+      "evidence_span": {
+        "start": 638,
+        "end": 678
+      },
+      "section_path": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_heading": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "AI机器人与AIDC电源是重点关注的两大投资方向",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6042,
+        "calibrated": 0.6,
+        "final": 0.6
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_de731441",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": null,
+      "object": "评级",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "自2025年11月起，我们将其评级从持有下调至中性。",
+      "evidence_span": {
+        "start": 716,
+        "end": 742
+      },
+      "section_path": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_heading": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5219,
+        "calibrated": 0.521,
+        "final": 0.521
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_b2faa928",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "UPS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "在人工智能数据中心（AIDC）供电领域，我们最看好出口型中国电源解决方案提供商。",
+      "evidence_span": {
+        "start": 819,
+        "end": 859
+      },
+      "section_path": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_heading": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "在人工智能数据中心（AIDC）供电领域",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_017_0962aeb3",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "供应",
+      "value": "800",
+      "numeric_value": 800.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "这些供应商需具备规模化交付能力、缩短交付周期，并支持数据中心电力架构向800V直流系统转型。",
+      "evidence_span": {
+        "start": 915,
+        "end": 961
+      },
+      "section_path": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_heading": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "这些供应商需具备规模化交付能力、缩短交付周期",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6412,
+        "calibrated": 0.6355,
+        "final": 0.6355
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_98305fef",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "2025年全球人形机器人出货量预计约1.5万台，占工业机器人年出货量50万台中的 $3\\%$ ，仍处于非常早期阶段。",
+      "evidence_span": {
+        "start": 987,
+        "end": 1045
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6042,
+        "calibrated": 0.6,
+        "final": 0.6
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_b00b5f4b",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "展望2026至2027年，预计出货量将在现有基础上实现数倍增长。",
+      "evidence_span": {
+        "start": 1068,
+        "end": 1100
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6633,
+        "calibrated": 0.6568,
+        "final": 0.6568
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_9453d8e3",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "supply_chain",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "去年（2025年），头部企业交付量达数十万台，未来几年目标将提升至数千台乃至数万台。",
+      "evidence_span": {
+        "start": 1100,
+        "end": 1142
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5807,
+        "calibrated": 0.5774,
+        "final": 0.5774
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_50702718",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$80",
+      "numeric_value": 80.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在技术能力方面，目前机器人的小脑级控制或全身控制能力已达到 $80\\% -90\\%$ 的水平，与网上视频展示效果接近。",
+      "evidence_span": {
+        "start": 1142,
+        "end": 1201
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6042,
+        "calibrated": 0.6,
+        "final": 0.6
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_fce74b52",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$80",
+      "numeric_value": 80.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "硬件方面，多家企业反馈其内部组件设计能力达到 $80\\% -90\\%$ ，每6至8个月完成一次产品迭代。",
+      "evidence_span": {
+        "start": 1201,
+        "end": 1253
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6042,
+        "calibrated": 0.6,
+        "final": 0.6
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_e82ade88",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": null,
+      "object": "causal_claim",
+      "value": "6",
+      "numeric_value": 6.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "因此，每6至8个月就能看到新一代机器人问世。",
+      "evidence_span": {
+        "start": 1253,
+        "end": 1275
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5219,
+        "calibrated": 0.521,
+        "final": 0.521
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_02d1d535",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": "UPS",
+      "object": "event_catalyst",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在今早（亚洲时间）参加特斯拉财报电话会议后，公司提及了几个关键时间节点：此前公司业绩指引显示Ultimate Jane 3计划在2月及以后推出，但最新表态则是Optimus3可能在未来几个月内发布，因此2月或之后推出并非板上钉钉。",
+      "evidence_span": {
+        "start": 1502,
+        "end": 1617
+      },
+      "section_path": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_heading": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "公司提及了几个关键时间节点：此前公司业绩指引显示Ultimate Jane 3计划在2月及以后推出",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7868,
+        "calibrated": 0.7753,
+        "final": 0.7753
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_8690c8eb",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "埃隆·马斯克在达沃斯论坛期间提到Optimus潜在对外销售时间最早可能在2027年底。",
+      "evidence_span": {
+        "start": 1656,
+        "end": 1699
+      },
+      "section_path": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_heading": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6042,
+        "calibrated": 0.6,
+        "final": 0.6
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_038_e13c1871",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "供应",
+      "value": "$60",
+      "numeric_value": 60.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "美国AIDC电力需求 $60\\%$ 可通过天然气发电满足，但OEM厂商产能满负荷、多年订单积压且短期扩产受限，其中装配环节和热端部件（尤其涡轮叶片）供应高度集中于西方供应商，他们优先满足航空航天长期需求且扩产难度大。",
+      "evidence_span": {
+        "start": 1862,
+        "end": 1970
+      },
+      "section_path": "在燃气轮机叶片供应方面，有哪些值得关注的公司和投资逻辑？",
+      "section_heading": "在燃气轮机叶片供应方面，有哪些值得关注的公司和投资逻辑？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "美国AIDC电力需求 $60\\%$ 可通过天然气发电满足",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6412,
+        "calibrated": 0.6355,
+        "final": 0.6355
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_039_1e4b8ef9",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "UPS",
+      "object": "产能",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "而INL拥有可用产能，可轻松扩产，并具备竞争力平均售价（ASP），客户认证稳步推进，与SimmonsEnergy合作扩大SKU覆盖范围，并与Baker",
+      "evidence_span": {
+        "start": 1970,
+        "end": 2046
+      },
+      "section_path": "在燃气轮机叶片供应方面，有哪些值得关注的公司和投资逻辑？",
+      "section_heading": "在燃气轮机叶片供应方面，有哪些值得关注的公司和投资逻辑？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T10:28:27+00:00",
+        "observation_time": 1776853707
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "ASP_TREND",
+        "best_score": 0.1429,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "并具备竞争力平均售价（ASP）",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6733,
+        "calibrated": 0.6663,
+        "final": 0.6663
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_001",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 新华智能控制亚洲评级下调至中性，因市场预期已反映长期前景，实现自主能力和灵巧操作的进展可能慢于预期，向通用能力跨越更具挑战性。",
+      "evidence_span": {
+        "start": 6,
+        "end": 71
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "evidence_span": {
+        "start": 610,
+        "end": 636
+      },
+      "section_path": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_heading": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "特别是在AI机器人和AIDC电源方面有哪些具体观点",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "首先，在人形机器人领域，我们对核心标的转为相对谨慎，尤其是新华智能控制亚洲。",
+      "evidence_span": {
+        "start": 678,
+        "end": 716
+      },
+      "section_path": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_heading": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "期前景充满期待，但我们认为这已反映在当前股价中。",
+      "evidence_span": {
+        "start": 750,
+        "end": 774
+      },
+      "section_path": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_heading": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "实现真正自主能力和灵巧操作的进展可能慢于预期，向通用能力的跨越比预期更具挑战性且耗时更长。",
+      "evidence_span": {
+        "start": 774,
+        "end": 819
+      },
+      "section_path": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_heading": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这些公司正着力解决AI基础设施建设中最紧迫的瓶颈——供电及时性问题，这为符合条件的中国供应商带来了估值重估机会。",
+      "evidence_span": {
+        "start": 859,
+        "end": 915
+      },
+      "section_path": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_heading": "2026年中国工业科技领域的整体展望如何？特别是在AI机器人和AIDC电源方面有哪些具体观点？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "这些公司正着力解决AI基础设施建设中最紧迫的瓶颈——供电及时性问题",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "目前该领域主要出货量来自中国的人形机器人企业。",
+      "evidence_span": {
+        "start": 1045,
+        "end": 1068
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "目前全面AI能力尚未完全落地，需求主要来自早期研发领域，如科学研究、教育、AI模型训练及数据工厂等。",
+      "evidence_span": {
+        "start": 1275,
+        "end": 1325
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "目前全面AI能力尚未完全落地",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在未来几年，将会看到更多专用机器人，如导购机器人、工具指导机器人等应用于汽车经销商、船舶商店、博物馆及展会等场景。",
+      "evidence_span": {
+        "start": 1325,
+        "end": 1382
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这类机器人的导航、交互和任务规划要求较低，更务实的做法是聚焦专用领域，通过创收收集更多真实世界数据，以迭代产品并实现增长。",
+      "evidence_span": {
+        "start": 1382,
+        "end": 1443
+      },
+      "section_path": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_heading": "人形机器人的市场现状及未来发展趋势如何？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "关于特斯拉Optimus机器人，目前股价或许已反映相关预期。",
+      "evidence_span": {
+        "start": 1472,
+        "end": 1502
+      },
+      "section_path": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_heading": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "此外，Optimus目前仍处于早期阶段，尚在研发中，未在工厂内承担实质性任务。",
+      "evidence_span": {
+        "start": 1617,
+        "end": 1656
+      },
+      "section_path": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_heading": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，要优化AI模型以打造高性能通用机器人的过程仍需时间。",
+      "evidence_span": {
+        "start": 1699,
+        "end": 1728
+      },
+      "section_path": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_heading": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "要优化AI模型以打造高性能通用机器人的过程仍需时间",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在当前股价水平下，要么会出现回调，要么需要看到AI模型或数据策略切实有效的证据，以推动相关核心资产进一步上涨。",
+      "evidence_span": {
+        "start": 1728,
+        "end": 1783
+      },
+      "section_path": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_heading": "对特斯拉 Optimus 机器人的看法是什么？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "要么需要看到AI模型或数据策略切实有效的证据",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_037",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们关注柳州燃气轮机叶片供应商INL，其核心逻辑是应对电力短缺主题下主流解决方案瓶颈所在。",
+      "evidence_span": {
+        "start": 1817,
+        "end": 1862
+      },
+      "section_path": "在燃气轮机叶片供应方面，有哪些值得关注的公司和投资逻辑？",
+      "section_heading": "在燃气轮机叶片供应方面，有哪些值得关注的公司和投资逻辑？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "其核心逻辑是应对电力短缺主题下主流解决方案瓶颈所在",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 1,
+      "FORECAST_FACT": 5,
+      "OBSERVED_METRIC_FACT": 5,
+      "SUPPLY_CHAIN_FACT": 5,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 1,
+      "CAUSAL_CLAIM_FACT": 1,
+      "EVENT_CATALYST_FACT": 1
+    },
+    "avg_fact_confidence": 0.6096,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 5,
+    "low_confidence_count": 15,
+    "observation_count": 15,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 1,
+    "fact_candidate_count": 263,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 5,
+    "shadow_scored_observation_count": 15,
+    "shadow_high_alignment_observation_count": 5,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 11,
+      "EQUIPMENT_ORDER": 3,
+      "CAPACITY_BOTTLENECK": 1,
+      "NODE_TRANSITION": 1,
+      "ASP_TREND": 1,
+      "SUPPLY_CHAIN_CONSTRAINT": 1
+    },
+    "section_index_count": 15,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 4,
+      "pattern_counts": {
+        "phone": 2,
+        "analyst_identity": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "高盛闭门会-详解中国工业的三大主题，机器人 aidc 电力太: 空光伏 20260131",
+    "subtitle": "摘要",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-22T10:28:27+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1776853707,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

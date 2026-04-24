@@ -10,41 +10,19 @@ We forecast the benchmark China spot lithium carbonate price to average to US\(1
 
 # Trina Chen
 
-+85272978-2678 | trina.chen@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
 # Joy Zhang
-
-+852-2978-6545 |joy.x.zhang@gs.com
-
-Goldman Sachs (Asia) L.L.C.
 
 # Roy Shi
 
-+852-2978-0110 | roy. shi@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
 # Fiona Ye
-
-+852-2978-0680 | fiona.ye@gs.com
-
-Goldman Sachs (Asia) L.L.C.
 
 # Daisy Dai
 
-+852-2978-7904 | daisy.dai@gs.com
+Exhibit 1: Capacity based S/D balance - tight balance in 2H25-1H26E, before returning to moderate surplus
+![](images/a160ddc202ca6e97febceb4a2a6afd80492330a88ad013d62f4a377cecd1f95e.jpg)
 
-Goldman Sachs (Asia) L.L.C.
-
-Exhibit 1: Capacity based S/D balance - tight balance in 2H25-1H26E, before returning to moderate surplus   
-![](images/a160ddc202ca6e97febceb4a2a6afd80492330a88ad013d62f4a377cecd1f95e.jpg)  
-Source: SMM, Bloomberg, Wind, Woodmac, Company data, Goldman Sachs Global Investment Research
-
-Exhibit 2: Output based global S/D - in deficit in 2H25-1H26E, before returning to moderate surplus   
-![](images/db5eca762b442f876328d7c0759aca0ee9a61284cb917be8c0192406fe0258ad.jpg)  
-Source: Wind, SMM, Goldman Sachs Global Investment Research
+Exhibit 2: Output based global S/D - in deficit in 2H25-1H26E, before returning to moderate surplus
+![](images/db5eca762b442f876328d7c0759aca0ee9a61284cb917be8c0192406fe0258ad.jpg)
 
 # Strong ESS and EV demand at present
 
@@ -52,21 +30,17 @@ China ESS production increased by $55\%$ yoy in 10M25 and October monthly produc
 
 China EV growth is also solid and on track for peak seasonality - China EV sales grew by $32\%$ yoy in 10M25, including $20\%$ yoy in Oct-2025. Based on CAAM reported data, we estimate October EV output has reached an annualized run-rate of 21.25mn units, versus 13.93mn units run-rate in 1H25A, or $53\%$ higher than 1H25A, implying $16\%$ higher lithium demand versus 1H25A. The GS autos team expect China EV output to grow $19\%$ in 2026E, after the $37\%$ growth in 2025E. For each $10\%$ change in EV demand, we estimate it would affect battery demand by 152GWh, or $5\%$ of the global lithium market.
 
-Exhibit 3: China ESS and EV implied battery demand together reached $25\%$ growth in Oct 2025, versus 1H25, but incremental growth limited in 1H26E   
-![](images/8b5994d9f603631b573b58691dad67f13a8583c624c25832969f705fe93e559a.jpg)  
-Source: SMM, CABIA, Goldman Sachs Global Investment Research
+Exhibit 3: China ESS and EV implied battery demand together reached $25\%$ growth in Oct 2025, versus 1H25, but incremental growth limited in 1H26E
+![](images/8b5994d9f603631b573b58691dad67f13a8583c624c25832969f705fe93e559a.jpg)
 
-Exhibit 4: China monthly NEV output/sales (incl. export) increased by $20\%$ yoy in Oct 2025   
-![](images/4bc8660facb41b1e1da1d0074e1e60b13b1a00ee2a10666e6e1d127b7f52bfc7.jpg)  
-Source: CAAM, Goldman Sachs Global Investment Research
+Exhibit 4: China monthly NEV output/sales (incl. export) increased by $20\%$ yoy in Oct 2025
+![](images/4bc8660facb41b1e1da1d0074e1e60b13b1a00ee2a10666e6e1d127b7f52bfc7.jpg)
 
-Exhibit 5: China monthly ESS battery production, export and domestic installation - ESS production clearly outpaced installation plus export in recent months   
-![](images/e671d88d4e81de1d638b47d261e6370040c2bd4845bff297f4b0b2271949425b.jpg)  
-Source: SMM, CABIA, NEA, Goldman Sachs Global Investment Research
+Exhibit 5: China monthly ESS battery production, export and domestic installation - ESS production clearly outpaced installation plus export in recent months
+![](images/e671d88d4e81de1d638b47d261e6370040c2bd4845bff297f4b0b2271949425b.jpg)
 
-Exhibit 6: China monthly lithium balance - at deficit of $15 - 35\%$ in recent months   
-![](images/298c95c0e657e2576ae24f4ab9b2cf27f013e12597ab596b6c7185f918f66893.jpg)  
-Source: SMM, China customs, Goldman Sachs Global Investment Research
+Exhibit 6: China monthly lithium balance - at deficit of $15 - 35\%$ in recent months
+![](images/298c95c0e657e2576ae24f4ab9b2cf27f013e12597ab596b6c7185f918f66893.jpg)
 
 # The potential return of supply at spot price above Rmb80k
 
@@ -74,14 +48,12 @@ Based on our projects based estimates, we forecast global integrated lithium cap
 
 Supply remains sensitive to the pricing outlook. Our previous work (Lithium - limited net supply improvement) suggested selected delayed or suspended ongoing projects are flexible to restart construction or producing, subject to lithium pricing - our discussions with the producers suggested nearly 200kt-LCE integrated lithium capacity invested by Chinese producers has flexibility to produce in 2026E, or $10\%$ of the market, should the lithium carbonate spot price move to above Rmb80k/t-LCE.
 
-Exhibit 7: Lithium price required to accelerate delayed or suspended projects - $40\%$ projects will pick up pace if spot price stabilizes at Rmb80k-LCE, and all projects will reaccelerate if price moves to Rmb100k-LCE   
-LCE prices required to restart/accelerate from current pace by number of projects   
-![](images/a95d9d28adb516999c5230470f3f79e1d517d2c2f9da8d55f0dbb270af61793f.jpg)  
-Source: Company data, Goldman Sachs Global Investment Research
+Exhibit 7: Lithium price required to accelerate delayed or suspended projects - $40\%$ projects will pick up pace if spot price stabilizes at Rmb80k-LCE, and all projects will reaccelerate if price moves to Rmb100k-LCE
+LCE prices required to restart/accelerate from current pace by number of projects
+![](images/a95d9d28adb516999c5230470f3f79e1d517d2c2f9da8d55f0dbb270af61793f.jpg)
 
-Exhibit 8: Selected integrated projects by Chinese producers achieved around $10 - 24\%$ cash cost reduction in 2024 at lithium chemicals level and likely further declined in 2025E   
-![](images/8d0408d034296e13d2d5a26ef0ffccc34b6b79a952549be1b7fcc6ef2e570253.jpg)  
-Source: Company data, Goldman Sachs Global Investment Research
+Exhibit 8: Selected integrated projects by Chinese producers achieved around $10 - 24\%$ cash cost reduction in 2024 at lithium chemicals level and likely further declined in 2025E
+![](images/8d0408d034296e13d2d5a26ef0ffccc34b6b79a952549be1b7fcc6ef2e570253.jpg)
 
 # What has been priced in and earnings revisions
 
@@ -93,28 +65,22 @@ We cut Tianqi earnings estimates by $18 - 40\%$ for 2025- 27E by incorporating o
 
 Our earnings revisions for our other covered names reflect the lithium price changes and, for Yahua, higher earnings forecasts for 2025 based on 3Q25 results.
 
-Exhibit 9: Implied lithium price for China lithium coverage - all have factored in significant positives ahead   
+Exhibit 9: Implied lithium price for China lithium coverage - all have factored in significant positives ahead
 
-<table><tr><td rowspan="2">2026E</td><td></td><td>Rating</td><td>TP</td><td>Shr px as of Nov 20th</td><td rowspan="2" colspan="2">Spot prices/margins as of Nov 20th</td><td rowspan="2">Avg hist PE x</td><td rowspan="2">Implied@currentshr px Net profit Rmb bn US$/t</td></tr><tr><td></td><td></td><td>Tccy</td><td>Tccy</td></tr><tr><td>Ganfeng-H</td><td>1772.HK</td><td>Sell</td><td>32.0</td><td>58.2</td><td>Lithium carbonate(US$/t)</td><td>11,055</td><td>12.0</td><td>9.3 23,800</td></tr><tr><td>Ganfeng-A</td><td>002460.SZ</td><td>Sell</td><td>35.0</td><td>71.3</td><td>Lithium hydroxide(US$/t)</td><td>9,200</td><td>15.0</td><td>9.8 24,500</td></tr><tr><td>Tianqi-H</td><td>9696.HK</td><td>Sell</td><td>24.5</td><td>53.6</td><td>Spod 6%-CN CIF (US$/t)</td><td>1,086</td><td>12.0</td><td>6.9 21,250</td></tr><tr><td>Tianqi-A</td><td>002466.SZ</td><td>Sell</td><td>26.0</td><td>62.3</td><td></td><td></td><td>15.0</td><td>6.8 21,190</td></tr><tr><td>Yahua</td><td>002497.SZ</td><td>Sell</td><td>12.0</td><td>25.2</td><td></td><td></td><td>12.0</td><td>2.4 21,650</td></tr><tr><td>Yongxing</td><td>002756.SZ</td><td>Sell</td><td>33.5</td><td>54.8</td><td></td><td></td><td>15.0</td><td>2.0 16,200</td></tr><tr><td>QH Salt Lake</td><td>000792.SZ</td><td>Sell</td><td>16.0</td><td>28.1</td><td>Potash - CN spot(Rmb/t)</td><td>3,260</td><td>15.0</td><td>10.2 19,230</td></tr></table>
-
-Source: Company data, Goldman Sachs Global Investment Research
-
-Exhibit 10: Earnings and TP changes summary - China lithium coverage   
+Exhibit 10: Earnings and TP changes summary - China lithium coverage
 
 <table><tr><td rowspan="2">Company</td><td rowspan="2">Ticker</td><td rowspan="2">Share price</td><td rowspan="2">Target price</td><td colspan="2">Old Chgs</td><td>Rating</td><td colspan="2">Old Upside</td><td>Mkt cap</td><td colspan="3">EPS (rpt ccy/sh)</td><td colspan="3">EPS vs Prior</td><td colspan="3">EPS vs Consensus</td></tr><tr><td>Tccy</td><td>Tccy</td><td>%</td><td></td><td>%</td><td>US$ bn</td><td>25E</td><td>26E</td><td>27E</td><td>25E</td><td>26E</td><td>27E</td><td>25E</td><td>26E</td><td>27E</td></tr><tr><td colspan="2">Price as of 21-Nov-2025</td><td>Tccy</td><td>Tccy</td><td>Tccy</td><td>%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Ganfeng-H</td><td>1772.HK</td><td>50.9</td><td>32.0</td><td>28.0</td><td>14%</td><td>Sell</td><td>Neutral</td><td>-37%</td><td>13.46</td><td>(0.276)</td><td>0.558</td><td>0.740</td><td>n.a.</td><td>-36%</td><td>-42%</td><td>n.a.</td><td>-41%</td><td>-51%</td></tr><tr><td>Ganfeng-A</td><td>002460.SZ</td><td>64.1</td><td>35.0</td><td>30.5</td><td>15%</td><td>Sell</td><td>Sell</td><td>-45%</td><td>18.54</td><td>(0.276)</td><td>0.558</td><td>0.740</td><td>n.a.</td><td>-36%</td><td>-42%</td><td>n.a.</td><td>-40%</td><td>-50%</td></tr><tr><td>Tianqi-H</td><td>9696.HK</td><td>47.2</td><td>24.5</td><td>21.5</td><td>14%</td><td>Sell</td><td>Sell</td><td>-48%</td><td>9.94</td><td>0.287</td><td>1.184</td><td>1.319</td><td>-40%</td><td>-18%</td><td>-30%</td><td>-40%</td><td>-11%</td><td>-46%</td></tr><tr><td>Tianqi-A</td><td>002466.SZ</td><td>56.1</td><td>26.0</td><td>23.0</td><td>13%</td><td>Sell</td><td>Sell</td><td>-54%</td><td>12.93</td><td>0.287</td><td>1.184</td><td>1.319</td><td>-40%</td><td>-18%</td><td>-30%</td><td>-42%</td><td>-9%</td><td>-28%</td></tr><tr><td>Yahua</td><td>002497.SZ</td><td>22.7</td><td>12.0</td><td>11.0</td><td>9%</td><td>Sell</td><td>Sell</td><td>-47%</td><td>3.68</td><td>0.471</td><td>0.494</td><td>0.415</td><td>35%</td><td>0%</td><td>-20%</td><td>-2%</td><td>-35%</td><td>-56%</td></tr><tr><td>Yongxing</td><td>002756.SZ</td><td>49.3</td><td>33.5</td><td>30.5</td><td>10%</td><td>Sell</td><td>Sell</td><td>-32%</td><td>3.73</td><td>1.425</td><td>1.804</td><td>2.506</td><td>-1%</td><td>-6%</td><td>-18%</td><td>-13%</td><td>-11%</td><td>-11%</td></tr><tr><td>QH Salt Lake</td><td>000792.SZ</td><td>26.0</td><td>16.0</td><td>14.5</td><td>10%</td><td>Sell</td><td>Sell</td><td>-39%</td><td>19.88</td><td>1.192</td><td>1.177</td><td>1.100</td><td>-2%</td><td>-5%</td><td>-11%</td><td>0%</td><td>-9%</td><td>-21%</td></tr></table>
 
-Source: LSEG Data & Analytics, Company data, Goldman Sachs Global Investment Research
 
-Exhibit 11: Valuation peers – Lithium   
-Notes: NC = Not Covered where estimates for NC stocks are based on consensus numbers; target prices are based on a 12-month timeframe   
+Exhibit 11: Valuation peers – Lithium
+Notes: NC = Not Covered where estimates for NC stocks are based on consensus numbers; target prices are based on a 12-month timeframe
 
 <table><tr><td rowspan="2">CompanyPrice as of 21-Nov-2025</td><td rowspan="2">TickerPrice</td><td rowspan="2">Rating</td><td rowspan="2">Target</td><td>Price</td><td>ccy Mkt cap</td><td colspan="3">PE</td><td colspan="3">PB</td><td colspan="3">ROE</td><td colspan="3">EV/EBITDA</td><td colspan="3">FCF yield</td><td colspan="3">Div yield</td><td rowspan="2">Perf. YTD</td></tr><tr><td>Local</td><td>US$ bn</td><td>24A</td><td>25E</td><td>26E</td><td>24A</td><td>25E</td><td>26E</td><td>24A</td><td>25E</td><td>26E</td><td>24A</td><td>25E</td><td>26E</td><td>24A</td><td>25E</td><td>26E</td><td>24A</td><td>25E</td><td>26E</td></tr><tr><td>Ganfeng-H</td><td>1772.HK</td><td>Sell</td><td>32.00</td><td>50.90</td><td>HKD</td><td>13.5</td><td>n.a.</td><td>n.a.</td><td>83.3</td><td>2.2</td><td>2.3</td><td>2.2</td><td>-5%</td><td>-1%</td><td>3%</td><td>36.6</td><td>49.9</td><td>24.7</td><td>-7%</td><td>0%</td><td>1%</td><td>0%</td><td>0%</td><td>155%</td></tr><tr><td>Ganfeng-A</td><td>002460.SZ</td><td>Sell</td><td>35.00</td><td>64.14</td><td>CNY</td><td>18.5</td><td>n.a.</td><td>n.a.</td><td>114.9</td><td>3.1</td><td>3.1</td><td>3.0</td><td>-5%</td><td>-1%</td><td>3%</td><td>51.0</td><td>63.6</td><td>31.5</td><td>-5%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>88%</td></tr><tr><td>Tianqi-H</td><td>9696.HK</td><td>Sell</td><td>24.50</td><td>47.16</td><td>HKD</td><td>9.9</td><td>n.a.</td><td>150.2</td><td>36.4</td><td>1.4</td><td>1.3</td><td>1.6</td><td>-17%</td><td>1%</td><td>4%</td><td>19.6</td><td>15.5</td><td>12.3</td><td>2%</td><td>3%</td><td>0%</td><td>0%</td><td>1%</td><td>100%</td></tr><tr><td>Tianqi-A</td><td>002466.SZ</td><td>Sell</td><td>26.00</td><td>56.08</td><td>CNY</td><td>12.9</td><td>n.a.</td><td>n.a.</td><td>47.4</td><td>1.8</td><td>1.8</td><td>2.0</td><td>-17%</td><td>1%</td><td>4%</td><td>25.9</td><td>19.3</td><td>15.3</td><td>1%</td><td>2%</td><td>0%</td><td>0%</td><td>1%</td><td>73%</td></tr><tr><td>Sichuan Yahua</td><td>002497.SZ</td><td>Sell</td><td>12.00</td><td>22.71</td><td>CNY</td><td>3.68</td><td>101.8</td><td>48.2</td><td>46.0</td><td>2.5</td><td>2.4</td><td>2.3</td><td>2%</td><td>5%</td><td>5%</td><td>13.3</td><td>22.5</td><td>15.2</td><td>2%</td><td>4%</td><td>0%</td><td>0%</td><td>0%</td><td>99%</td></tr><tr><td>Yongxing</td><td>002756.SZ</td><td>Sell</td><td>33.50</td><td>49.28</td><td>CNY</td><td>3.73</td><td>25.5</td><td>34.6</td><td>27.3</td><td>2.1</td><td>2.2</td><td>2.1</td><td>8%</td><td>6%</td><td>8%</td><td>12.3</td><td>19.6</td><td>14.8</td><td>2%</td><td>2%</td><td>4%</td><td>2%</td><td>3%</td><td>30%</td></tr><tr><td>Qinghai Salt Lake</td><td>000792.SZ</td><td>Sell</td><td>16.00</td><td>26.04</td><td>CNY</td><td>19.9</td><td>30.3</td><td>21.8</td><td>22.1</td><td>3.9</td><td>3.3</td><td>2.9</td><td>13%</td><td>15%</td><td>13%</td><td>12.1</td><td>13.6</td><td>13.3</td><td>4%</td><td>4%</td><td>0%</td><td>0%</td><td>0%</td><td>60%</td></tr><tr><td>Zhejiang Huayou</td><td>603799.SS</td><td>Sell</td><td>32.40</td><td>59.68</td><td>CNY</td><td>14.1</td><td>23.9</td><td>21.7</td><td>20.6</td><td>2.7</td><td>2.5</td><td>2.3</td><td>11%</td><td>11%</td><td>11%</td><td>9.2</td><td>12.3</td><td>11.6</td><td>-1%</td><td>0%</td><td>2%</td><td>1%</td><td>1%</td><td>110%</td></tr><tr><td>GEM</td><td>002340.SZ</td><td>Neutral</td><td>7.30</td><td>7.63</td><td>CNY</td><td>5.50</td><td>38.4</td><td>26.0</td><td>22.3</td><td>2.0</td><td>1.9</td><td>1.8</td><td>5%</td><td>7%</td><td>8%</td><td>13.3</td><td>13.0</td><td>11.5</td><td>0%</td><td>0%</td><td>1%</td><td>1%</td><td>1%</td><td>20%</td></tr><tr><td>Zijin Mining</td><td>2899.HK</td><td>Buy</td><td>37.50</td><td>30.00</td><td>HKD</td><td>102.4</td><td>22.6</td><td>14.0</td><td>10.5</td><td>5.2</td><td>4.0</td><td>3.1</td><td>26%</td><td>32%</td><td>33%</td><td>9.4</td><td>10.1</td><td>6.8</td><td>2%</td><td>10%</td><td>3%</td><td>2%</td><td>3%</td><td>112%</td></tr><tr><td>Zijin Mining</td><td>601899.SS</td><td>Buy</td><td>37.50</td><td>28.14</td><td>CNY</td><td>105.1</td><td>23.2</td><td>14.3</td><td>10.8</td><td>5.4</td><td>4.1</td><td>3.2</td><td>26%</td><td>32%</td><td>33%</td><td>10.2</td><td>10.3</td><td>6.9</td><td>2%</td><td>9%</td><td>2%</td><td>2%</td><td>3%</td><td>85%</td></tr><tr><td>Youngy</td><td>002192.SZ</td><td>NC</td><td>NA</td><td>63.26</td><td>CNY</td><td>2.31</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>4.9</td><td>4.8</td><td>4.8</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>109%</td></tr><tr><td>SZ Chengxin Lithium</td><td>002240.SZ</td><td>NC</td><td>NA</td><td>38.12</td><td>CNY</td><td>4.91</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>2.9</td><td>2.8</td><td>2.7</td><td>-5%</td><td>-1%</td><td>4%</td><td>n.a.</td><td>61.2</td><td>31.4</td><td>0%</td><td>0%</td><td>n.a.</td><td>0%</td><td>1%</td><td>173%</td></tr><tr><td>Nanjing Hanrui</td><td>300618.SZ</td><td>NC</td><td>NA</td><td>47.91</td><td>CNY</td><td>2.09</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>2.7</td><td>2.7</td><td>2.7</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>0%</td><td>0%</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>49%</td></tr><tr><td>Regional peers</td><td></td><td></td><td></td><td></td><td></td><td></td><td>37.9</td><td>41.3</td><td>40.1</td><td>3.1</td><td>2.8</td><td>2.6</td><td>4%</td><td>9%</td><td>11%</td><td>19.4</td><td>25.9</td><td>16.3</td><td>0%</td><td>2%</td><td>1%</td><td>1%</td><td>1%</td><td>90%</td></tr><tr><td>Albemarle Corp.</td><td>ALB</td><td>NC</td><td>NA</td><td>121.39</td><td>USD</td><td>14.3</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>1.4</td><td>1.5</td><td>1.5</td><td>-3%</td><td>-1%</td><td>1%</td><td>14.6</td><td>15.7</td><td>14.1</td><td>2%</td><td>2%</td><td>1%</td><td>1%</td><td>1%</td><td>37%</td></tr><tr><td>SQM</td><td>SQM</td><td>Buy</td><td>45.00</td><td>60.52</td><td>USD</td><td>17.3</td><td>n.a.</td><td>31.2</td><td>19.8</td><td>3.3</td><td>3.0</td><td>3.0</td><td>-8%</td><td>10%</td><td>15%</td><td>10.6</td><td>14.6</td><td>11.5</td><td>-1%</td><td>2%</td><td>1%</td><td>0%</td><td>4%</td><td>68%</td></tr><tr><td>Lithium Argentina</td><td>LAR.TO</td><td>NC</td><td>NA</td><td>6.74</td><td>CAD</td><td>0.78</td><td>n.a.</td><td>n.a.</td><td>321.0</td><td>1.3</td><td>1.5</td><td>1.5</td><td>-7%</td><td>-10%</td><td>0%</td><td>n.a.</td><td>n.a.</td><td>86.0</td><td>-3%</td><td>0%</td><td>0%</td><td>0%</td><td>82%</td><td></td></tr><tr><td>Pilbara Minerals</td><td>PLS.AX</td><td>Sell</td><td>1.30</td><td>3.90</td><td>AUD</td><td>8.13</td><td>33.8</td><td>n.a.</td><td>n.a.</td><td>3.6</td><td>3.4</td><td>3.6</td><td>11%</td><td>-2%</td><td>0%</td><td>19.2</td><td>69.7</td><td>53.6</td><td>-7%</td><td>-1%</td><td>0%</td><td>0%</td><td>76%</td><td></td></tr><tr><td>Lithium Australia</td><td>LIT.AX</td><td>NC</td><td>NA</td><td>0.01</td><td>AUD</td><td>0.01</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>1.2</td><td>1.3</td><td>1.1</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>-41%</td><td></td></tr><tr><td>Mineral Resources</td><td>MIN.AX</td><td>Sell</td><td>30.00</td><td>48.84</td><td>AUD</td><td>6.23</td><td>60.3</td><td>n.a.</td><td>38.8</td><td>2.7</td><td>3.0</td><td>2.2</td><td>3%</td><td>-26%</td><td>10%</td><td>16.4</td><td>13.5</td><td>8.2</td><td>-26%</td><td>3%</td><td>0%</td><td>0%</td><td>0%</td><td>41%</td></tr><tr><td>Core Lithium</td><td>CXO.AX</td><td>Neutral</td><td>0.07</td><td>0.22</td><td>AUD</td><td>0.31</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>1.8</td><td>2.0</td><td>2.1</td><td>-34%</td><td>-10%</td><td>-3%</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>-33%</td><td>-2%</td><td>0%</td><td>0%</td><td>0%</td><td>134%</td></tr><tr><td>IGO Ltd.</td><td>IGO.AX</td><td>Neutral</td><td>4.00</td><td>6.47</td><td>AUD</td><td>3.17</td><td>15.4</td><td>n.a.</td><td>n.a.</td><td>1.5</td><td>2.3</td><td>2.4</td><td>10%</td><td>-8%</td><td>-3%</td><td>11.7</td><td>n.a.</td><td>76.2</td><td>0%</td><td>0%</td><td>4%</td><td>0%</td><td>0%</td><td>33%</td></tr><tr><td>Liontown</td><td>LTR.AX</td><td>Sell</td><td>0.50</td><td>1.47</td><td>AUD</td><td>2.75</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>4.6</td><td>6.2</td><td>5.8</td><td>-9%</td><td>-24%</td><td>-15%</td><td>n.a.</td><td>44.0</td><td>n.a.</td><td>-20%</td><td>-2%</td><td>0%</td><td>0%</td><td>0%</td><td>158%</td></tr><tr><td>Lithium Power Intl</td><td>LPLAX</td><td>NC</td><td>NA</td><td>0.56</td><td>AUD</td><td>0.00</td><td>2.0</td><td>n.a.</td><td>n.a.</td><td>2.0</td><td>1.8</td><td>1.9</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>n.a.</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>-2%</td><td></td></tr><tr><td>Average global peers</td><td></td><td></td><td></td><td></td><td></td><td></td><td>27.9</td><td>31.2</td><td>126.5</td><td>2.4</td><td>2.6</td><td>2.5</td><td>-5%</td><td>-9%</td><td>1%</td><td>14.5</td><td>31.5</td><td>41.6</td><td>-9%</td><td>0%</td><td>1%</td><td>0%</td><td>1%</td><td></td></tr></table>
 
-Source: LSEG Data & Analytics, Goldman Sachs Global Investment Research
 
 # Appendix
 
-Exhibit 12: Financial Summary-Ganfeng Lithium   
+Exhibit 12: Financial Summary-Ganfeng Lithium
 
 <table><tr><td>Profit model (Rmb mn)</td><td>12/24</td><td>12/25E</td><td>12/26E</td><td>12/27E</td></tr><tr><td>Total revenue</td><td>18,725.6</td><td>20,193.8</td><td>24,897.7</td><td>25,660.7</td></tr><tr><td>Cost of goods sold</td><td>(16,599.1)</td><td>(18,300.2)</td><td>(20,223.3)</td><td>(20,079.1)</td></tr><tr><td>SG&amp;A</td><td>(2,044.5)</td><td>(2,348.3)</td><td>(2,471.9)</td><td>(2,776.7)</td></tr><tr><td>R&amp;D</td><td></td><td></td><td></td><td></td></tr><tr><td>Other operating profit/(expense)</td><td>(1,387.0)</td><td>1,062.9</td><td>1,066.9</td><td>1,107.4</td></tr><tr><td>EBITDA</td><td>1,993.9</td><td>2,653.4</td><td>5,459.9</td><td>6,180.9</td></tr><tr><td>Depreciation &amp; amortization</td><td>(1,348.6)</td><td>(1,932.0)</td><td>(2,190.4)</td><td>(2,268.5)</td></tr><tr><td>EBIT</td><td>645.3</td><td>721.4</td><td>3,269.5</td><td>3,912.3</td></tr><tr><td>Interest income</td><td></td><td></td><td></td><td></td></tr><tr><td>Interest expense</td><td>(1,090.7)</td><td>(1,359.2)</td><td>(1,533.5)</td><td>(1,591.6)</td></tr><tr><td>Income (loss) from uncons. subs.</td><td>99.4</td><td>(333.5)</td><td>(39.6)</td><td>(104.4)</td></tr><tr><td>Others</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td></tr><tr><td>Pretax profits</td><td>(2,296.3)</td><td>(1,084.5)</td><td>1,696.5</td><td>2,216.2</td></tr><tr><td>Income tax</td><td>(329.1)</td><td>134.8</td><td>(323.4)</td><td>(435.5)</td></tr><tr><td>Minorities</td><td>556.2</td><td>382.0</td><td>(201.5)</td><td>(228.2)</td></tr><tr><td>Net income pre-preferred dividends</td><td>(2,069.1)</td><td>(567.7)</td><td>1,171.5</td><td>1,552.7</td></tr><tr><td>Preferred dividends</td><td></td><td></td><td></td><td></td></tr><tr><td>Net income (pre-exceptionals)</td><td>(2,069.1)</td><td>(567.7)</td><td>1,171.5</td><td>1,552.7</td></tr><tr><td>Post-tax exceptionals</td><td></td><td></td><td></td><td></td></tr><tr><td>Net income</td><td>(2,069.1)</td><td>(567.7)</td><td>1,171.5</td><td>1,552.7</td></tr><tr><td>EPS (basic, pre-except) (Rmb)</td><td>(1.03)</td><td>(0.28)</td><td>0.56</td><td>0.74</td></tr><tr><td>EPS (basic, post-except) (Rmb)</td><td>(1.03)</td><td>(0.28)</td><td>0.56</td><td>0.74</td></tr><tr><td>EPS (diluted, post-except) (Rmb)</td><td>(1.03)</td><td>(0.28)</td><td>0.56</td><td>0.74</td></tr><tr><td>DPS (Rmb)</td><td>0.15</td><td>0.03</td><td>0.06</td><td>0.07</td></tr><tr><td>Dividend payout ratio (%)</td><td>-15%</td><td>-10%</td><td>10%</td><td>10%</td></tr><tr><td>Free cash flow yield (%)</td><td>-9%</td><td>-7%</td><td>0%</td><td>0%</td></tr></table>
 
@@ -172,7 +138,7 @@ Key risks for Tianqi-H/A: 1) higher lithium product prices; 2) project execution
 
 Our price target for Yahua is Rmb12.0/sh, based on SOTP including:
 
-Average of bottom-of-the-cycle and mid-cycle valuations to value its lithium business. Our bottom-of-the-cycle asset-based valuation at Rmb9.8/sh includes Rmb2.4/sh for the upstream/integrated assets (10x PE on 2030E and discounted to 2026E) at spot lithium carbonate price of US\(11.0k/t-LCE, and Rmb7.3/sh on 1.0x 2026E PB for Yahua's mid-stream lithium business. Mid-cycle lithium valuation is derived from 12x P/E on 2028E based earnings, discounting back to 2026E using a discount rate of \(10.0\%\).   
+Average of bottom-of-the-cycle and mid-cycle valuations to value its lithium business. Our bottom-of-the-cycle asset-based valuation at Rmb9.8/sh includes Rmb2.4/sh for the upstream/integrated assets (10x PE on 2030E and discounted to 2026E) at spot lithium carbonate price of US\(11.0k/t-LCE, and Rmb7.3/sh on 1.0x 2026E PB for Yahua's mid-stream lithium business. Mid-cycle lithium valuation is derived from 12x P/E on 2028E based earnings, discounting back to 2026E using a discount rate of \(10.0\%\).
 Rmb4.5/sh of civil explosives operation with 15x P/E on 2026E based earnings, consistent with the average historical trading multiples of its domestic civil explosive peers at 15-30x P/E.
 
 Key upside risks include: 1) higher lithium product prices; 2) faster-than-expected ongoing project execution; 3) raw material purchase risk, lower-than-expected raw material costs due to new arrangements; 4) policy risk that may affect the pace of EV adoption, leading to higher-than-expected lithium compounds demand; 5) overseas assets' currency/country risk; and 6) EV battery recycling growth slower than expectation.
@@ -181,7 +147,7 @@ Key upside risks include: 1) higher lithium product prices; 2) faster-than-expec
 
 Our 12-month target price of Rmb33.5/sh is derived from SOTP including:
 
-Rmb26.5/sh, based on average of bottom-of-the-cycle and mid-cycle valuations to value its lithium business. Our bottom-of-the-cycle asset-based valuation is at Rmb9.3/sh for the lithium integrated assets (10x P/E on 2030E and discounted to 2026E) at spot lithium carbonate price of US$11.0k/t-LCE. Our mid-cycle lithium valuation is derived from 15x P/E on 2028E based earnings, discounting back to 2026E using a discount rate of 10.0%.   
+Rmb26.5/sh, based on average of bottom-of-the-cycle and mid-cycle valuations to value its lithium business. Our bottom-of-the-cycle asset-based valuation is at Rmb9.3/sh for the lithium integrated assets (10x P/E on 2030E and discounted to 2026E) at spot lithium carbonate price of US$11.0k/t-LCE. Our mid-cycle lithium valuation is derived from 15x P/E on 2028E based earnings, discounting back to 2026E using a discount rate of 10.0%.
 ■Rmb7.0/sh for the special steel operation based on a 10x P/E on 2026E earnings, consistent with the average historical trading multiples for other specialty steel A-share peers.
 
 Key risks include: 1) a rise in lithium product prices, including lithium compounds and spodumene; 2) better-than-expected project execution; 3) environmental cost for tailing management undershooting our assumptions; 4) more favorable government policy that may affect the pace of EV adoption; and 5) EV battery recycling growth slower than expected.
@@ -190,157 +156,7 @@ Key risks include: 1) a rise in lithium product prices, including lithium compou
 
 Our 12-m target price of Rmb16.0/sh for QHL is based on SOTP including:
 
-Rmb3.2/sh average of bottom-of-the-cycle and mid-cycle valuations to value its lithium carbonate business. Our bottom-of-the-cycle asset-based valuation at Rmb2.4/sh for the upstream/integrated assets (10x P/E on 2030E and discounted to 2026E) at spot lithium carbonate price of US$11.0k/t-LCE, while our mid-cycle valuation includes 15x P/E on 2030E for the lithium business, discounting back to 2026E using a discount rate of 10%.   
+Rmb3.2/sh average of bottom-of-the-cycle and mid-cycle valuations to value its lithium carbonate business. Our bottom-of-the-cycle asset-based valuation at Rmb2.4/sh for the upstream/integrated assets (10x P/E on 2030E and discounted to 2026E) at spot lithium carbonate price of US$11.0k/t-LCE, while our mid-cycle valuation includes 15x P/E on 2030E for the lithium business, discounting back to 2026E using a discount rate of 10%.
 Rmb11.3/sh for the potash operation, based on average of near-term valuation (based on QHL's past 12-month average P/E of 16x for 2026E), and mid-term valuation (based on 8x P/E for potash, using a discount rate of $10\%$ back to 2026E), and Rmb1.5/sh for available natural brine.
 
 Key upside risks: 1) Higher-than-expected lithium carbonate prices driven by a faster-than-expected pace of EV adoption; 2) Delays in major expansion of domestic lepidolite based lithium carbonate projects; 3) If EV battery recycling does not provide as much lithium or as quickly as we expect due to uncertainties and challenges in regulation and technologies; 4) Lower imported supply from Eastern Europe and Canada or delays/cancellation of Laos potash projects; 5) Technology improvements leading to higher-than-expected output or increasing production efficiency on extraction and mining.
-
-# Disclosure Appendix
-
-# Reg AC
-
-We, Trina Chen, Joy Zhang, Roy Shi, Fiona Ye and Daisy Dai, hereby certify that all of the views expressed in this report accurately reflect our personal views about the subject company or companies and its or their securities. We also certify that no part of our compensation was, is or will be, directly or indirectly, related to the specific recommendations or views expressed in this report.
-
-Unless otherwise stated, the individuals listed on the cover page of this report are analysts in Goldman Sachs' Global Investment Research division.
-
-# GS Factor Profile
-
-The Goldman Sachs Factor Profile provides investment context for a stock by comparing key attributes to the market (i.e. our universe of rated stocks) and its sector peers. The four key attributes depicted are: Growth, Financial Returns, Multiple (e.g. valuation) and Integrated (a composite of Growth, Financial Returns and Multiple). Growth, Financial Returns and Multiple are calculated by using normalized ranks for specific metrics for each stock. The normalized ranks for the metrics are then averaged and converted into percentiles for the relevant attribute. The precise calculation of each metric may vary depending on the fiscal year, industry and region, but the standard approach is as follows:
-
-Growth is based on a stock's forward-looking sales growth, EBITDA growth and EPS growth (for financial stocks, only EPS and sales growth), with a higher percentile indicating a higher growth company. Financial Returns is based on a stock's forward-looking ROE, ROCE and CROCI (for financial stocks, only ROE), with a higher percentile indicating a company with higher financial returns. Multiple is based on a stock's forward-looking P/E, P/B, price/dividend (P/D), EV/EBITDA, EV/FCF and EV/Debt Adjusted Cash Flow (DACF) (for financial stocks, only P/E, P/B and P/D), with a higher percentile indicating a stock trading at a higher multiple. The Integrated percentile is calculated as the average of the Growth percentile, Financial Returns percentile and (100% - Multiple percentile).
-
-Financial Returns and Multiple use the Goldman Sachs analyst forecasts at the fiscal year-end at least three quarters in the future. Growth uses inputs for the fiscal year at least seven quarters in the future compared with the year at least three quarters in the future (on a per-share basis for all metrics).
-
-For a more detailed description of how we calculate the GS Factor Profile, please contact your GS representative.
-
-# M&A Rank
-
-Across our global coverage, we examine stocks using an M&A framework, considering both qualitative factors and quantitative factors (which may vary across sectors and regions) to incorporate the potential that certain companies could be acquired. We then assign a M&A rank as a means of scoring companies under our rated coverage from 1 to 3, with 1 representing high $(30\% -50\%)$ probability of the company becoming an acquisition target, 2 representing medium $(15\% -30\%)$ probability and 3 representing low $(0\% -15\%)$ probability. For companies ranked 1 or 2, in line with our standard departmental guidelines we incorporate an M&A component into our target price. M&A rank of 3 is considered immaterial and therefore does not factor into our price target, and may or may not be discussed in research.
-
-# Quantum
-
-Quantum is Goldman Sachs' proprietary database providing access to detailed financial statement histories, forecasts and ratios. It can be used for in-depth analysis of a single company, or to make comparisons between companies in different sectors and markets.
-
-# Disclosures
-
-The rating(s) for Ganfeng Lithium (A), Ganfeng Lithium (H), Qinghai Salt Lake Industry, Sichuan Yahua Industrial Group, Tianqi Lithium (A), Tianqi Lithium (H) and YongXing Special Materials is/are relative to the other companies in its/their coverage universe: Aluminum Corp. of China (A), Aluminum Corp. of China (H), Angang Steel (A), Angang Steel (H), Anhui Conch Cement (A), Anhui Conch Cement (H), BBMG Corp. (A), BBMG Corp. (H), Baoshan Iron & Steel, CMOC Group (A), CMOC Group (H), China Coal Energy (A), China Coal Energy (H), China Hongqiao Group, China National Building Material, China Resources Building Matl Tech, China Shenhua Energy (A), China Shenhua Energy (H), GEM Co., Ganfeng Lithium (A), Ganfeng Lithium (H), Huayou Cobalt, Jiangxi Copper (A), Jiangxi Copper (H), MMG Ltd, Maanshan Iron & Steel (A), Maanshan Iron & Steel (H), Nine Dragons Paper Holdings, Qinghai Salt Lake Industry, Sichuan Yahua Industrial Group, Sun Paper, Tianqi Lithium (A), Tianqi Lithium (H), West China Cement, Yankuang Energy (A), Yankuang Energy (H), YongXing Special Materials, Zhaojin Mining Industry, Zijin Mining (A), Zijin Mining (H)
-
-# Company-specific regulatory disclosures
-
-The following disclosures relate to relationships between The Goldman Sachs Group, Inc. (with its affiliates, "Goldman Sachs") and companies covered by Goldman Sachs Global Investment Research and referred to in this research.
-
-Goldman Sachs expects to receive or intends to seek compensation for investment banking services in the next 3 months: Tianqi Lithium (A) (Rmb56.08) and Tianqi Lithium (H) (HK$47.16)
-
-Goldman Sachs had an investment banking services client relationship during the past 12 months with: Tianqi Lithium (A) (Rmb56.08) and Tianqi Lithium (H) (HK$47.16)
-
-Goldman Sachs makes a market in the securities or derivatives thereof: Ganfeng Lithium (A) (Rmb64.14) and Ganfeng Lithium (H) (HK$50.90)
-
-There are no company-specific disclosures for: Qinghai Salt Lake Industry (Rmb26.04), Sichuan Yahua Industrial Group (Rmb22.71) and YongXing Special Materials (Rmb49.28)
-
-# Distribution of ratings/investment banking relationships
-
-Goldman Sachs Investment Research global Equity coverage universe
-
-<table><tr><td></td><td colspan="3">Rating Distribution</td><td colspan="3">Investment Banking Relationships</td></tr><tr><td></td><td>Buy</td><td>Hold</td><td>Sell</td><td>Buy</td><td>Hold</td><td>Sell</td></tr><tr><td>Global</td><td>49%</td><td>34%</td><td>17%</td><td>63%</td><td>58%</td><td>42%</td></tr></table>
-
-As of October 1, 2025, Goldman Sachs Global Investment Research had investment ratings on 3,014 equity securities. Goldman Sachs assigns stocks as Buys and Sells on various regional Investment Lists; stocks not so assigned are deemed Neutral. Such assignments equate to Buy, Hold and Sell for the purposes of the above disclosure required by the FINRA Rules. See 'Ratings, Coverage universe and related definitions' below. The Investment Banking Relationships chart reflects the percentage of subject companies within each rating category for whom Goldman Sachs has provided investment
-
-banking services within the previous twelve months.
-
-![](images/b3b6ed9ac63b6f6260b67dab39c1c152b7a8a1435f6dd926129fd474ceb89179.jpg)  
-Price target and rating history chart(s)
-
-The price targets shown should be considered in the context of all prior published Goldman Sachs research, which may or may not have included price targets, as well as developments relating to the company, its industry and financial markets.
-
-![](images/2a7d978ab1d47b11b4ed8a381e3a2fa84ce62c7f54be3ea2299a2b65217df835.jpg)
-
-The price targets shown should be considered in the context of all prior published Goldman Sachs research, which may or may not have included price targets, as well as developments relating to the company, its industry and financial markets.
-
-![](images/8a0e95624e8c7f1c8d06327b9f2a508abcb9ddef1c0591a5983af3e90515f6ab.jpg)
-
-The price targets shown should be considered in the context of all prior published Goldman Sachs research, which may or may not have included price targets, as well as developments relating to the company, its industry and financial markets.
-
-![](images/bf1ccc7510a153226c6ac938e4b86ff1bfe5e74b3dc3a0b614aeb3e24114f937.jpg)
-
-The price targets shown should be considered in the context of all prior published Goldman Sachs research, which may or may not have included price targets, as well as developments relating to the company, its industry and financial markets.
-
-![](images/accdcbf9b20b0d350fecdc8f2bd0759c81b1068e127ce86ce2ac4ec18aead022.jpg)
-
-The price targets shown should be considered in the context of all prior published Goldman Sachs research, which may or may not have included price targets, as well as developments relating to the company, its industry and financial markets.
-
-![](images/fd8cd39d03b54cff4c05aff8037837644ed07e19784adbc5203f5433f373af94.jpg)
-
-The price targets shown above should be considered in the context of all prior published Goldman Sachs research, which may or may not have included these targets, as well as developments relating to the company, its industry and financial markets.
-
-![](images/e9f1802712f2b72090abf7e3db118a9b9d1a9e43d7b9246a80474336ee305fa8.jpg)  
-The price targets shown here should be considered in the context of all prior published Goldman Sachs research, which may or may not have included price targets, as well as developments relating to the company, its industry and financial markets.
-
-# Regulatory disclosures
-
-# Disclosures required by United States laws and regulations
-
-See company-specific regulatory disclosures above for any of the following disclosures required as to companies referred to in this report: manager or co-manager in a pending transaction; $1\%$ or other ownership; compensation for certain services; types of client relationships; managed/co-managed public offerings in prior periods; directorships; for equity securities, market making and/or specialist role. Goldman Sachs trades or may trade as a principal in debt securities (or in related derivatives) of issuers discussed in this report.
-
-The following are additional required disclosures: Ownership and material conflicts of interest: Goldman Sachs policy prohibits its analysts, professionals reporting to analysts and members of their households from owning securities of any company in the analyst's area of coverage. Analyst compensation: Analysts are paid in part based on the profitability of Goldman Sachs, which includes investment banking revenues. Analyst as officer or director: Goldman Sachs policy generally prohibits its analysts, persons reporting to analysts or members of their households from serving as an officer, director or advisor of any company in the analyst's area of coverage. Non-U.S. Analysts: Non-U.S. analysts may not be associated persons of Goldman Sachs & Co. LLC and therefore may not be subject to FINRA Rule 2241 or FINRA Rule 2242 restrictions on communications with a subject company, public appearances and trading in securities covered by the analysts.
-
-Distribution of ratings: See the distribution of ratings disclosure above. Price chart: See the price chart, with changes of ratings and price targets in prior periods, above, or, if electronic format or if with respect to multiple companies which are the subject of this report, on the Goldman Sachs website at https://www.gs.com/research/hedge.html.
-
-# Additional disclosures required under the laws and regulations of jurisdictions other than the United States
-
-The following disclosures are those required by the jurisdiction indicated, except to the extent already made above pursuant to United States laws and regulations. Australia: Goldman Sachs Australia Pty Ltd and its affiliates are not authorised deposit-taking institutions (as that term is defined in the Banking Act 1959 (Cth)) in Australia and do not provide banking services, nor carry on a banking business, in Australia. This research, and any access to it, is intended only for "wholesale clients" within the meaning of the Australian Corporations Act, unless otherwise agreed by Goldman Sachs. In producing research reports, members of Global Investment Research of Goldman Sachs Australia may attend site visits and other meetings hosted by the companies and other entities which are the subject of its research reports. In some instances the costs of such site visits or meetings may be met in part or in whole by the issuers concerned if Goldman Sachs Australia considers it is appropriate and reasonable in the specific circumstances relating to the site visit or meeting. To the extent that the contents of this document contains any financial product advice, it is general advice only and has been prepared by Goldman Sachs without taking into account a client's objectives, financial situation or needs. A client should, before acting on any such advice, consider the appropriateness of the advice having regard to the client's own objectives, financial situation and needs. A copy of certain Goldman Sachs Australia and New Zealand disclosure of interests and a copy of Goldman Sachs' Australian Sell-Side Research Independence Policy Statement are available at: https://www.goldmansachs.com/disclosures/australia-new-zealand/index.html. Brazil: Disclosure information in relation to CVM Resolution n. 20 is available at https://www.gs.com/worldwide/brazil/area/gir/index.html. Where applicable, the Brazil-registered analyst primarily responsible for the content of this research report, as defined in Article 20 of CVM Resolution n. 20, is the first author named at the beginning of this report, unless indicated otherwise at the end of the text. Canada: This information is being provided to you for information purposes only and is not, and under no circumstances should be construed as, an advertisement, offering or solicitation by Goldman Sachs & Co. LLC for purchasers of securities in Canada to trade in any Canadian security. Goldman Sachs & Co. LLC is not registered as a dealer in any jurisdiction in Canada under applicable Canadian securities laws and generally is not permitted to trade in Canadian securities and may be prohibited from selling certain securities and products in certain jurisdictions in Canada. If you wish to trade in any Canadian securities or other products in Canada please contact Goldman Sachs Canada Inc., an affiliate of The Goldman Sachs Group Inc., or another registered Canadian dealer. Hong Kong: Further information on the securities of covered companies referred to in this research may be obtained on request from Goldman Sachs (Asia) L.L.C. India: Further information on the subject company or companies referred to in this research may be obtained from Goldman Sachs (India) Securities Private Limited, Research Analyst - SEBI Registration Number INH000001493, 10th Floor, Ascent-Worli, Sudam Kalu Ahire Marg, Worli, Mumbai-400 025, India, Corporate Identity Number U74140MH2006FTC160634, Phone +91 22 6616 9000, Fax +91 22 6616 9001. Goldman Sachs may beneficially own 1% or more of the securities (as such term is defined in clause 2 (h) the Indian Securities Contracts (Regulation) Act, 1956) of the subject company or companies referred to in this research report. Investment in securities market are subject to market risks. Read all the related documents carefully before investing. Registration granted by SEBI and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors. Goldman Sachs (India) Securities Private Limited compliance officer and investor grievance contact details can be found at this link: https://www.goldmansachs.com/worldwide/india/documents/Grievance-Redressal-and-Escalation-Matrix.pdf. Japan: See below. Korea: This research, and any access to it, is intended only for "professional investors" within the meaning of the Financial Services and Capital Markets Act, unless otherwise agreed by Goldman Sachs. Further information on the subject company or companies referred to in this research may be obtained from Goldman Sachs (Asia) L.L.C., Seoul Branch. New Zealand: Goldman Sachs New Zealand Limited and its affiliates are neither "registered banks" nor "deposit takers" (as defined in the Reserve Bank of New Zealand Act 1989) in New Zealand. This research, and any access to it, is intended for "wholesale clients" (as defined in the Financial Advisers Act 2008) unless otherwise agreed by Goldman Sachs. A copy of certain Goldman Sachs Australia and New Zealand disclosure of interests is available at: https://www.goldmansachs.com/disclosures/australia-new-zealand/index.html. Russia: Research reports distributed in the Russian Federation are not advertising as defined in the Russian legislation, but are information and analysis
-
-not having product promotion as their main purpose and do not provide appraisal within the meaning of the Russian legislation on appraisal activity. Research reports do not constitute a personalized investment recommendation as defined in Russian laws and regulations, are not addressed to a specific client, and are prepared without analyzing the financial circumstances, investment profiles or risk profiles of clients. Goldman Sachs assumes no responsibility for any investment decisions that may be taken by a client or any other person based on this research report. Singapore: Goldman Sachs (Singapore) Pte. (Company Number: 198602165W), which is regulated by the Monetary Authority of Singapore, accepts legal responsibility for this research, and should be contacted with respect to any matters arising from, or in connection with, this research. Taiwan: This material is for reference only and must not be reprinted without permission. Investors should carefully consider their own investment risk. Investment results are the responsibility of the individual investor. United Kingdom: Persons who would be categorized as retail clients in the United Kingdom, as such term is defined in the rules of the Financial Conduct Authority, should read this research in conjunction with prior Goldman Sachs research on the covered companies referred to herein and should refer to the risk warnings that have been sent to them by Goldman Sachs International. A copy of these risks warnings, and a glossary of certain financial terms used in this report, are available from Goldman Sachs International on request.
-
-European Union and United Kingdom: Disclosure information in relation to Article 6 (2) of the European Commission Delegated Regulation (EU) (2016/958) supplementing Regulation (EU) No 596/2014 of the European Parliament and of the Council (including as that Delegated Regulation is implemented into United Kingdom domestic law and regulation following the United Kingdom's departure from the European Union and the European Economic Area) with regard to regulatory technical standards for the technical arrangements for objective presentation of investment recommendations or other information recommending or suggesting an investment strategy and for disclosure of particular interests or indications of conflicts of interest is available at https://www.gs.com/disclosures/europeanpolicy.html which states the European Policy for Managing Conflicts of Interest in Connection with Investment Research.
-
-Japan: Goldman Sachs Japan Co., Ltd. is a Financial Instrument Dealer registered with the Kanto Financial Bureau under registration number Kinsho 69, and a member of Japan Securities Dealers Association, Financial Futures Association of Japan Type II Financial Instruments Firms Association, The Investment Trusts Association, Japan, and Japan Investment Advisers Association. Sales and purchase of equities are subject to commission pre-determined with clients plus consumption tax. See company-specific disclosures as to any applicable disclosures required by Japanese stock exchanges, the Japanese Securities Dealers Association or the Japanese Securities Finance Company.
-
-# Ratings, coverage universe and related definitions
-
-Buy (B), Neutral (N), Sell (S) Analysts recommend stocks as Buys or Sells for inclusion on various regional Investment Lists. Being assigned a Buy or Sell on an Investment List is determined by a stock's total return potential relative to its coverage universe. Any stock not assigned as a Buy or a Sell on an Investment List with an active rating (i.e., a stock that is not Rating Suspended, Not Rated, Early-Stage Biotech, Coverage Suspended or Not Covered), is deemed Neutral. Each region manages Regional Conviction Lists, which are selected from Buy rated stocks on the respective region's Investment Lists and represent investment recommendations focused on the size of the total return potential and/or the likelihood of the realization of the return across their respective areas of coverage. The addition or removal of stocks from such Conviction Lists are managed by the Investment Review Committee or other designated committee in each respective region and do not represent a change in the analysts' investment rating for such stocks.
-
-Total return potential represents the upside or downside differential between the current share price and the price target, including all paid or anticipated dividends, expected during the time horizon associated with the price target. Price targets are required for all covered stocks. The total return potential, price target and associated time horizon are stated in each report adding or reiterating an Investment List membership.
-
-Coverage Universe: A list of all stocks in each coverage universe is available by primary analyst, stock and coverage universe at https://www.gs.com/research/hedge.html.
-
-Not Rated (NR). The investment rating, target price and earnings estimates (where relevant) are removed pursuant to Goldman Sachs policy when Goldman Sachs is acting in an advisory capacity in a merger or in a strategic transaction involving this company, when there are legal, regulatory or policy constraints due to Goldman Sachs' involvement in a transaction, and in certain other circumstances. Early-Stage Biotech (ES). An investment rating and a target price are not assigned pursuant to Goldman Sachs policy when this company neither has a drug, treatment or medical device that has passed a Phase II clinical trial nor a license to distribute a post-Phase II drug, treatment or medical device. Rating Suspended (RS). Goldman Sachs Research has suspended the investment rating and price target for this stock, because there is not a sufficient fundamental basis for determining an investment rating or target price. The previous investment rating and target price, if any, are no longer in effect for this stock and should not be relied upon. Coverage Suspended (CS). Goldman Sachs has suspended coverage of this company. Not Covered (NC). Goldman Sachs does not cover this company.
-
-# Global product; distributing entities
-
-Goldman Sachs Global Investment Research produces and distributes research products for clients of Goldman Sachs on a global basis. Analysts based in Goldman Sachs offices around the world produce research on industries and companies, and research on macroeconomics, currencies, commodities and portfolio strategy. This research is disseminated in Australia by Goldman Sachs Australia Pty Ltd (ABN 21 006 797 897); in Brazil by Goldman Sachs do Brasil Corretora de Títulos e Valores Mobiliários S.A.; Public Communication Channel Goldman Sachs Brazil: 0800 727 5764 and / or contactogoldmanbrasil@gs.com. Available Weekdays (except holidays), from 9am to 6pm. Canal de Comunicação com o Publico Goldman Sachs Brasil: 0800 727 5764 e/ou contactogoldmanbrasil@gs.com. Horário deestramento: seguda-seira à sexta-seira (exceto feriados), das 9h às 18h; in Canada by Goldman Sachs & Co. LLC; in Hong Kong by Goldman Sachs (Asia) L.L.C.; in India by Goldman Sachs (India) Securities Private Ltd.; in Japan by Goldman Sachs Japan Co., Ltd.; in the Republic of Korea by Goldman Sachs (Asia) L.L.C., Seoul Branch; in New Zealand by Goldman Sachs New Zealand Limited; in Russia by OOO Goldman Sachs; in Singapore by Goldman Sachs (Singapore) Pte. (Company Number: 198602165W); and in the United States of America by Goldman Sachs & Co. LLC. Goldman Sachs International has approved this research in connection with its distribution in the United Kingdom.
-
-Goldman Sachs International ("GSI"), authorised by the Prudential Regulation Authority ("PRA") and regulated by the Financial Conduct Authority ("FCA") and the PRA, has approved this research in connection with its distribution in the United Kingdom.
-
-European Economic Area: Goldman Sachs Bank Europe SE ("GSBE") is a credit institution incorporated in Germany and, within the Single Supervisory Mechanism, subject to direct prudential supervision by the European Central Bank and in other respects supervised by German Federal Financial Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufsicht, BaFin) and Deutsche Bundesbank and disseminates research within the European Economic Area.
-
-# General disclosures
-
-This research is for our clients only. Other than disclosures relating to Goldman Sachs, this research is based on current public information that we consider reliable, but we do not represent it is accurate or complete, and it should not be relied on as such. The information, opinions, estimates and forecasts contained herein are as of the date thereof and are subject to change without prior notification. We seek to update our research as appropriate, but various regulations may prevent us from doing so. Other than certain industry reports published on a periodic basis, the large majority of reports are published at irregular intervals as appropriate in the analyst's judgment.
-
-Goldman Sachs conducts a global full-service, integrated investment banking, investment management, and brokerage business. We have investment
-
-banking and other business relationships with a substantial percentage of the companies covered by Global Investment Research. Goldman Sachs & Co. LLC, the United States broker dealer, is a member of SIPC (https://www.sipc.org).
-
-Our salespeople, traders, and other professionals may provide oral or written market commentary or trading strategies to our clients and principal trading desks that reflect opinions that are contrary to the opinions expressed in this research. Our asset management area, principal trading desks and investing businesses may make investment decisions that are inconsistent with the recommendations or views expressed in this research.
-
-The analysts named in this report may have from time to time discussed with our clients, including Goldman Sachs salespersons and traders, or may discuss in this report, trading strategies that reference catalysts or events that may have a near-term impact on the market price of the equity securities discussed in this report, which impact may be directionally counter to the analyst's published price target expectations for such stocks. Any such trading strategies are distinct from and do not affect the analyst's fundamental equity rating for such stocks, which rating reflects a stock's return potential relative to its coverage universe as described herein.
-
-We and our affiies, officers, directors, and employees will from time to time have long or short positions in act as principal in, and buy or sell the securities or derivatives, if any, referred to in this research unless otherwise prohibited by regulation or Goldman Sachs policy.
-
-The views attributed to third party presenters at Goldman Sachs arranged conferences, including individuals from other parts of Goldman Sachs, do not necessarily reflect those of Global Investment Research and are not an official view of Goldman Sachs.
-
-Any third party referenced herein, including any salespeople, traders and other professionals or members of their household, may have positions in the products mentioned that are inconsistent with the views expressed by analysts named in this report.
-
-This research is not an offer to sell or the solicitation of an offer to buy any security in any jurisdiction where such an offer or solicitation would be illegal. It does not constitute a personal recommendation or take into account the particular investment objectives, financial situations, or needs of individual clients. Clients should consider whether any advice or recommendation in this research is suitable for their particular circumstances and, if appropriate, seek professional advice, including tax advice. The price and value of investments referred to in this research and the income from them may fluctuate. Past performance is not a guide to future performance, future returns are not guaranteed, and a loss of original capital may occur. Fluctuations in exchange rates could have adverse effects on the value or price of, or income derived from, certain investments.
-
-Certain transactions, including those involving futures, options, and other derivatives, give rise to substantial risk and are not suitable for all investors. Investors should review current options and futures disclosure documents which are available from Goldman Sachs sales representatives or at https://www.theooc.com/about/publications/character-risks.jsp and https://www.goldmansachs.com/disclosures/cftc_fcm_disclosures. Transaction costs may be significant in option strategies calling for multiple purchase and sales of options such as spreads. Supporting documentation will be supplied upon request.
-
-Differing Levels of Service provided by Global Investment Research: The level and types of services provided to you by Goldman Sachs Global Investment Research may vary as compared to that provided to internal and other external clients of GS, depending on various factors including your individual preferences as to the frequency and manner of receiving communication, your risk profile and investment focus and perspective (e.g., marketwide, sector specific, long term, short term), the size and scope of your overall client relationship with GS, and legal and regulatory constraints. As an example, certain clients may request to receive notifications when research on specific securities is published, and certain clients may request that specific data underlying analysts' fundamental analysis available on our internal client websites be delivered to them electronically through data feeds or otherwise. No change to an analyst's fundamental research views (e.g., ratings, price targets, or material changes to earnings estimates for equity securities), will be communicated to any client prior to inclusion of such information in a research report broadly disseminated through electronic publication to our internal client websites or through other means, as necessary, to all clients who are entitled to receive such reports.
-
-All research reports are disseminated and available to all clients simultaneously through electronic publication to our internal client websites. Not all research content is redistributed to our clients or available to third-party aggregators, nor is Goldman Sachs responsible for the redistribution of our research by third party aggregators. For research, models or other data related to one or more securities, markets or asset classes (including related services) that may be available to you, please contact your GS representative or go to https://research.gs.com.
-
-Disclosure information is also available at https://www.gs.com/research/hedge.html or from Research Compliance, 200 West Street, New York, NY 10282.
-
-# © 2025 Goldman Sachs.
-
-You are permitted to store, display, analyze, modify, reformat, and print the information made available to you via this service only for your own use. You may not resell or reverse engineer this information to calculate or develop any index for disclosure and/or marketing or create any other derivative works or commercial product(s), data or offering(s) without the express written consent of Goldman Sachs. You are not permitted to publish, transmit, or otherwise reproduce this information, in whole or in part, in any format to any third party without the express written consent of Goldman Sachs. This foregoing restriction includes, without limitation, using, extracting, downloading or retrieving this information, in whole or in part, to train or finetune a machine learning or artificial intelligence system, or to provide or reproduce this information, in whole or in part, as a prompt or input to any such system.

@@ -18,15 +18,11 @@ out of these crowed trades. A reversion started to emerge on Wed morning.
 
 本周“三巨头”石油公司（中国石油、中国石化、中海油）表现尤为强劲。这波上涨不仅由全球能源价格飙升驱动，还受到资金从成长板块轮动至防御板块的影响——导致这些石油股的A/H溢价大幅攀升。成交量越来越集中在这些重量级股，其次是银行和高股息板块。这种集中表明市场倾向防御，但如果市场状况或预期发生变化触发获利了结式的资金轮动，投资者应警惕潜在的波动性。周三上午已开始出现回归迹象。
 
-![](images/011306143302ad1f53cc55e1c3f7dbe4ddaedcdddc707366b4a7814e712ee803.jpg)  
+![](images/011306143302ad1f53cc55e1c3f7dbe4ddaedcdddc707366b4a7814e712ee803.jpg)
 Energy sector trading volume as $\%$ of total A-share volume surged notably in the past two days
 
-A/H premium of oil names jumped as A share investors crowding the sector   
-![](images/60206c32164bd29eb28bc5bd82cd0eb4f4120ed748964a29fb8251d924396fbd.jpg)  
-Source: Wind, Goldman Sachs Global Banking & Market March 3rd, 2026, past performance is not indicative of future returns.
-
-来源：Wind，高盛全球银行与市场，2026年3月3日，过去业绩并不代表未来回报。
-
+A/H premium of oil names jumped as A share investors crowding the sector
+![](images/60206c32164bd29eb28bc5bd82cd0eb4f4120ed748964a29fb8251d924396fbd.jpg)
 # Sentiment 情绪
 
 Retail: Margin balance remained at relatively high level, but margin trading activity cooled down ytd. Due to the Chinese New Year holiday, A-share new account openings in Feb declined $49\%$ mom and an $11\%$ yoy. However, new margin trading accounts reached 117,000, + $20\%$ yoy despite holiday.
@@ -37,15 +33,10 @@ Retail: Margin balance remained at relatively high level, but margin trading act
 
 机构：2月公募基金仓位小幅上升，接近年第四季度的水平。境内反馈显示，基金经理的风险偏好仍然相对较高，但会密切关注中东局势的发展，以判断是否会影响美联储的货币政策。投资者倾向于趁机获利了结并重新配置。所有目光聚焦即将到来的两会、三月底的特朗普—习近平会晤以及人民币升值。
 
-![](images/4668fa1beff3c5a9e3f0870e45b786adae45ef3d75bbf55d1304d834a3ad107d.jpg)  
+![](images/4668fa1beff3c5a9e3f0870e45b786adae45ef3d75bbf55d1304d834a3ad107d.jpg)
 A-share Margin Balance and Margin trading activity
 
-![](images/52e706b9e3ab868299e26ce5646b507e90ff8a48a4c29aded90b6053f565e518.jpg)  
-Mutual Fund Equity Position
-
-Source: Wind, Goldman Sachs Global Banking & Market March 3rd, 2026, past performance is not indicative of future returns.
-
-来源：Wind，高盛全球银行与市场，2026年3月3日，过去业绩并不代表未来回报。
+![](images/52e706b9e3ab868299e26ce5646b507e90ff8a48a4c29aded90b6053f565e518.jpg)
 
 # Two Sessions 全国“两会”
 
@@ -87,16 +78,15 @@ A股继续主导风险偏好型活动。
 
 日用消费品、材料、通信服务、医疗保健和工业引领了净买入力度；部分被金融和信息技术的卖出所抵消。
 
-How is Hedge Fund allocation to CHINA evolving over time?   
-![](images/9cc0b0ddc6fcbe1749155f205ef37c6d46dacf7d3ee7ce5f5daa05019e647c5e.jpg)  
+How is Hedge Fund allocation to CHINA evolving over time?
+![](images/9cc0b0ddc6fcbe1749155f205ef37c6d46dacf7d3ee7ce5f5daa05019e647c5e.jpg)
 As of 26 Feb 26 8:00 AM
 
-![](images/5b3304f0593f43b28fefee5b92521ee0af49a6f0ec565c387a26d0187d3a96d2.jpg)  
+![](images/5b3304f0593f43b28fefee5b92521ee0af49a6f0ec565c387a26d0187d3a96d2.jpg)
 Kartik Singhal and 1 other FICC & Equities Goldman Sachs International
 
 ![](images/764c5922ca189f4a3246ecf8ea91d71dbe3465986a31628fce6cd447c2b1d47c.jpg)
 
-Source: Marquee MarketView
 
 来源：MarqueeMarketView
 

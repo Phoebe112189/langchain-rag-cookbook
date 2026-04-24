@@ -1,0 +1,2383 @@
+{
+  "status": "ok",
+  "doc_id": "53ae91a7a7bb",
+  "doc_id_v2": "6f79d5c5ebd8712117bb",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "53ae91a7a7bb3d3ad59b368877c58cd5208e79530f67ca1d6e4349861863adaf",
+  "source_path_canonical": "documents/研报/ah股/中国3d系列-中国通胀复苏幻象/中国3d系列-中国通胀复苏幻象.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国3D系列-中国通胀复苏幻象",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国3D系列-中国通胀复苏幻象/中国3D系列-中国通胀复苏幻象.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国3D系列-中国通胀复苏幻象/中国3D系列-中国通胀复苏幻象+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国3D系列-中国通胀复苏幻象/中国3D系列-中国通胀复苏幻象+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "中国\"3D\"系列: 中国通胀复苏幻象",
+  "subtitle": "蔡志鹏",
+  "analyst_names": [
+    "股票",
+    "Seoul Branch"
+  ],
+  "analyst_emails": [
+    "Chetan.Ahya@morganstanley.com",
+    "Jenny.L.Zheng@morganstanley.com",
+    "Chloe.Liu1@morganstanley.com",
+    "Simon.Jin@morganstanley.com",
+    "Harry.Zhao@morganstanley.com",
+    "Vicky.Wu@morganstanley.com"
+  ],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "24 Mar 2026",
+  "publish_date_iso": "2026-03-24T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1774310400,
+  "ingest_time": 1776855760,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 7,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 127,
+      "image": 1,
+      "header": 23,
+      "page_number": 6,
+      "footer": 3,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 1,
+    "text_count": 127,
+    "list_count": 0
+  },
+  "tickers": [
+    "MAR",
+    "MS"
+  ],
+  "primary_ticker": "MAR",
+  "causal_signals": [
+    "tco",
+    "performance",
+    "better",
+    "vs",
+    "成本",
+    "产能",
+    "性能",
+    "延迟"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_006_a6b47d71",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "通胀",
+      "value": "$1.2",
+      "numeric_value": 1.2,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "通胀回升，但良性再通胀仍受约束：能源和食品价格或带动今年整体通胀水平抬升，预计PPI增速升至 $1.2\\%$ ，CPI升至 $0.8\\%$ 。",
+      "evidence_span": {
+        "start": 83,
+        "end": 154
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "但良性再通胀仍受约束：能源和食品价格或带动今年整体通胀水平抬升",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6566,
+        "calibrated": 0.6503,
+        "final": 0.6503
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_250a1c6c",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "macro_policy",
+      "value": "$0.8",
+      "numeric_value": 0.8,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "然而，上游成本上升将挤压中下游企业利润，并通过侵蚀实际收入抑制需求，从而使核心CPI及非大宗商品PPI分别维持在 $0.8\\%$ 和 $-1.3\\%$ 的低位。",
+      "evidence_span": {
+        "start": 166,
+        "end": 246
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.16,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "从而使核心CPI及非大宗商品PPI分别维持在 $0.8\\%$ 和 $-1.3\\%$ 的低位",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_a4b92113",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "$0.2",
+      "numeric_value": 0.2,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "因此，我们预计GDP平减指数增速为 $0.2\\%$ ，处于温和水平。",
+      "evidence_span": {
+        "start": 246,
+        "end": 280
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_c018da4b",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "产能",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "同时，能源可替代性（尤其是煤炭产能相对充裕）叠加绿色转型推进，也使中国在应对能源冲击时具备相对优势。",
+      "evidence_span": {
+        "start": 384,
+        "end": 434
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "能源可替代性（尤其是煤炭产能相对充裕）叠加绿色转型推进",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.502,
+        "calibrated": 0.5019,
+        "final": 0.5019
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_fae4046e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "This translated report is made available for convenience only and is excerpted from the original research report published in English. In the event of any discrepancy between the translation and the original research report, the content in the original research report will prevail. The original research report can be f",
+      "evidence_span": {
+        "start": 858,
+        "end": 1178
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "This translated report is made available for convenience only",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_e0bc1e67",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAR",
+      "object": "inflation",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ound here: China's 3D Journey: False Dawn: Decoding China's Inflation Dynamics (24 Mar 2026).",
+      "evidence_span": {
+        "start": 1178,
+        "end": 1272
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1467,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "ound here: China's 3D Journey: False Dawn: Decoding China's Inflation Dynamics (24 Mar 2026).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_340293fe",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAR",
+      "object": "inflation",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "原版研究报告可在此处查看：China's 3D Journey: False Dawn: Decoding China's Inflation Dynamics (24 Mar 2026)。",
+      "evidence_span": {
+        "start": 1334,
+        "end": 1429
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "原版研究报告可在此处查看：China's 3D Journey: False Dawn: Decoding China's Inflation Dynamics (24 Mar 2026)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_e088303c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 1431,
+        "end": 1460
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_030_cf7e3f04",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 1624,
+        "end": 1944
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_91962e53",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 1944,
+        "end": 1978
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_035_a6b47d71",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "通胀",
+      "value": "$1.2",
+      "numeric_value": 1.2,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "通胀回升，但良性再通胀仍受约束：能源和食品价格或带动今年整体通胀水平抬升，预计PPI增速升至 $1.2\\%$ ，CPI升至 $0.8\\%$ 。",
+      "evidence_span": {
+        "start": 2055,
+        "end": 2126
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "但良性再通胀仍受约束：能源和食品价格或带动今年整体通胀水平抬升",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6566,
+        "calibrated": 0.6503,
+        "final": 0.6503
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_250a1c6c",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "macro_policy",
+      "value": "$0.8",
+      "numeric_value": 0.8,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "然而，上游成本上升将挤压中下游企业利润，并通过侵蚀实际收入抑制需求，从而使核心CPI及非大宗商品PPI分别维持在 $0.8\\%$ 和 $-1.3\\%$ 的低位。",
+      "evidence_span": {
+        "start": 2138,
+        "end": 2218
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.16,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "从而使核心CPI及非大宗商品PPI分别维持在 $0.8\\%$ 和 $-1.3\\%$ 的低位",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_038_a4b92113",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "$0.2",
+      "numeric_value": 0.2,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "因此，我们预计GDP平减指数增速为 $0.2\\%$ ，处于温和水平。",
+      "evidence_span": {
+        "start": 2218,
+        "end": 2252
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_c018da4b",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "产能",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "同时，能源可替代性（尤其是煤炭产能相对充裕）叠加绿色转型推进，也使中国在应对能源冲击时具备相对优势。",
+      "evidence_span": {
+        "start": 2355,
+        "end": 2405
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "能源可替代性（尤其是煤炭产能相对充裕）叠加绿色转型推进",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.502,
+        "calibrated": 0.5019,
+        "final": 0.5019
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_052_fae4046e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "This translated report is made available for convenience only and is excerpted from the original research report published in English. In the event of any discrepancy between the translation and the original research report, the content in the original research report will prevail. The original research report can be f",
+      "evidence_span": {
+        "start": 2825,
+        "end": 3145
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "This translated report is made available for convenience only",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_053_e0bc1e67",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAR",
+      "object": "inflation",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ound here: China's 3D Journey: False Dawn: Decoding China's Inflation Dynamics (24 Mar 2026).",
+      "evidence_span": {
+        "start": 3145,
+        "end": 3239
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1467,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "ound here: China's 3D Journey: False Dawn: Decoding China's Inflation Dynamics (24 Mar 2026).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_056_340293fe",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAR",
+      "object": "inflation",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "原版研究报告可在此处查看：China's 3D Journey: False Dawn: Decoding China's Inflation Dynamics (24 Mar 2026)。",
+      "evidence_span": {
+        "start": 3300,
+        "end": 3395
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "原版研究报告可在此处查看：China's 3D Journey: False Dawn: Decoding China's Inflation Dynamics (24 Mar 2026)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_057_e088303c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 3396,
+        "end": 3425
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_058_cf7e3f04",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 3501,
+        "end": 3821
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_059_91962e53",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 3821,
+        "end": 3855
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-24T00:00:00+00:00",
+        "observation_time": 1774310400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "能源冲击带动中国通胀上行，但仅利好上游。",
+      "evidence_span": {
+        "start": 24,
+        "end": 44
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "能源冲击带动中国通胀上行，但仅利好上游。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "真正的良性再通胀，则亟需政策积极拉动内需。",
+      "evidence_span": {
+        "start": 44,
+        "end": 65
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "真正的良性再通胀，则亟需政策积极拉动内需。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "失衡的通胀中，股市整体受益有限。",
+      "evidence_span": {
+        "start": 65,
+        "end": 81
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "失衡的通胀中，股市整体受益有限。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "PPI有望在二季度转正。",
+      "evidence_span": {
+        "start": 154,
+        "end": 166
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在较大冲击下，整体通胀与GDP平减指数之间的稳定关系可能出现动摇，而这一点或仍未被市场充分认识。",
+      "evidence_span": {
+        "start": 280,
+        "end": 328
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "整体通胀与GDP平减指数之间的稳定关系可能出现动摇",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "中国仍具备较强的政策灵活性：较低的通胀起点，使中国在财政与货币政策宽松方面，相较其他主要经济体拥有更大空间。",
+      "evidence_span": {
+        "start": 330,
+        "end": 384
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "中国仍具备较强的政策灵活性：较低的通胀起点",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "借助输入性通胀来打破通缩：输入性通胀有助于缓解通缩预期，但要将其转化为良性再通胀，仍有赖于政策进一步发力以提振内需。",
+      "evidence_span": {
+        "start": 436,
+        "end": 494
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "借助输入性通胀来打破通缩：输入性通胀有助于缓解通缩预期",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "相较于我们此前的基准情景，我们认为，在能源冲击不确定性逐步消退后，政策进一步宽松以对冲实体经济放缓的概率正在上升。",
+      "evidence_span": {
+        "start": 494,
+        "end": 551
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "短暂的通胀回升不足以改变我们对中国股市的平配建议：尽管再通胀信号有所显现，但其影响或较为短暂，且主要集中于上游行业，因此我们仍维持对中国股市的平配观点。",
+      "evidence_span": {
+        "start": 553,
+        "end": 629
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "短暂的通胀回升不足以改变我们对中国股市的平配建议：尽管再通胀信号有所显现",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "主要由成本端驱动，而非内需改善，这意味着对整体股市的提振或许有限。",
+      "evidence_span": {
+        "start": 629,
+        "end": 662
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，我们预计指数层面难以出现显著的利润率扩张或持续性的盈利上修。",
+      "evidence_span": {
+        "start": 662,
+        "end": 695
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "收益分布仍将偏向上游行业，而消费及房地产板块仍面临压力。",
+      "evidence_span": {
+        "start": 695,
+        "end": 723
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "风险情景：我们认为有两个关键不确定因素，一是能源冲击的规模与持续性，二是国内的政策应对。",
+      "evidence_span": {
+        "start": 725,
+        "end": 769
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "主要的下行风险在于全球经济放缓幅度超预期，这将削弱能源价格向下游的传导，并压制核心通胀。",
+      "evidence_span": {
+        "start": 769,
+        "end": 813
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在乐观情景下，中国能够成功将输入性通胀转化为良性再通胀。",
+      "evidence_span": {
+        "start": 813,
+        "end": 841
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "中国能够成功将输入性通胀转化为良性再通胀",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们将在文中梳理相关观察指标。",
+      "evidence_span": {
+        "start": 841,
+        "end": 856
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "本翻译报告仅供参考之便，摘自以英文发表的原版研究报告。",
+      "evidence_span": {
+        "start": 1273,
+        "end": 1300
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "如果翻译与原版研究报告有任何不一致之处，以原版研究报告中的内容为准。",
+      "evidence_span": {
+        "start": 1300,
+        "end": 1334
+      },
+      "section_path": "中国通胀复苏幻象",
+      "section_heading": "中国通胀复苏幻象",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "能源冲击带动中国通胀上行，但仅利好上游。",
+      "evidence_span": {
+        "start": 1997,
+        "end": 2017
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "能源冲击带动中国通胀上行，但仅利好上游。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "真正的良性再通胀，则亟需政策积极拉动内需。",
+      "evidence_span": {
+        "start": 2017,
+        "end": 2038
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "真正的良性再通胀，则亟需政策积极拉动内需。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "失衡的通胀中，股市整体受益有限。",
+      "evidence_span": {
+        "start": 2038,
+        "end": 2054
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "失衡的通胀中，股市整体受益有限。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "PPI有望在二季度转正。",
+      "evidence_span": {
+        "start": 2126,
+        "end": 2138
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在较大冲击下，整体通胀与GDP平减指数之间的稳定关系可能出现动摇，而这一点或仍未被市场充分认识。",
+      "evidence_span": {
+        "start": 2252,
+        "end": 2300
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "整体通胀与GDP平减指数之间的稳定关系可能出现动摇",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "中国仍具备较强的政策灵活性：较低的通胀起点，使中国在财政与货币政策宽松方面，相较其他主要经济体拥有更大空间。",
+      "evidence_span": {
+        "start": 2301,
+        "end": 2355
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "中国仍具备较强的政策灵活性：较低的通胀起点",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_042",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "借助输入性通胀来打破通缩：输入性通胀有助于缓解通缩预期，但要将其转化为良性再通胀，仍有赖于政策进一步发力以提振内需。",
+      "evidence_span": {
+        "start": 2406,
+        "end": 2464
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "借助输入性通胀来打破通缩：输入性通胀有助于缓解通缩预期",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_043",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "相较于我们此前的基准情景，我们认为，在能源冲击不确定性逐步消退后，政策进一步宽松以对冲实体经济放缓的概率正在上升。",
+      "evidence_span": {
+        "start": 2464,
+        "end": 2521
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_044",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "短暂的通胀回升不足以改变我们对中国股市的平配建议：尽管再通胀信号有所显现，但其影响或较为短暂，且主要集中于上游行业，因此我们仍维持对中国股市的平配观点。",
+      "evidence_span": {
+        "start": 2522,
+        "end": 2598
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "短暂的通胀回升不足以改变我们对中国股市的平配建议：尽管再通胀信号有所显现",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_045",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "主要由成本端驱动，而非内需改善，这意味着对整体股市的提振或许有限。",
+      "evidence_span": {
+        "start": 2598,
+        "end": 2631
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_046",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，我们预计指数层面难以出现显著的利润率扩张或持续性的盈利上修。",
+      "evidence_span": {
+        "start": 2631,
+        "end": 2664
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_047",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "收益分布仍将偏向上游行业，而消费及房地产板块仍面临压力。",
+      "evidence_span": {
+        "start": 2664,
+        "end": 2692
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_048",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "风险情景：我们认为有两个关键不确定因素，一是能源冲击的规模与持续性，二是国内的政策应对。",
+      "evidence_span": {
+        "start": 2693,
+        "end": 2737
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_049",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "主要的下行风险在于全球经济放缓幅度超预期，这将削弱能源价格向下游的传导，并压制核心通胀。",
+      "evidence_span": {
+        "start": 2737,
+        "end": 2781
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_050",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在乐观情景下，中国能够成功将输入性通胀转化为良性再通胀。",
+      "evidence_span": {
+        "start": 2781,
+        "end": 2809
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "中国能够成功将输入性通胀转化为良性再通胀",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_051",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们将在文中梳理相关观察指标。",
+      "evidence_span": {
+        "start": 2809,
+        "end": 2824
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_054",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "本翻译报告仅供参考之便，摘自以英文发表的原版研究报告。",
+      "evidence_span": {
+        "start": 3239,
+        "end": 3266
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_055",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "如果翻译与原版研究报告有任何不一致之处，以原版研究报告中的内容为准。",
+      "evidence_span": {
+        "start": 3266,
+        "end": 3300
+      },
+      "section_path": "张永添",
+      "section_heading": "张永添",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "MACRO_POLICY_FACT": 8,
+      "FORECAST_FACT": 2,
+      "SUPPLY_CHAIN_FACT": 2,
+      "EVIDENCE_ONLY_FACT": 8
+    },
+    "avg_fact_confidence": 0.5687,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 6,
+    "low_confidence_count": 14,
+    "observation_count": 36,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 8,
+    "fact_candidate_count": 276,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 6,
+    "shadow_scored_observation_count": 34,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "INFLATION_EXPECTATION": 22,
+      "SUPPLY_CHAIN_CONSTRAINT": 2,
+      "CAPACITY_BOTTLENECK": 2,
+      "AI_ROI": 2
+    },
+    "section_index_count": 16,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 47,
+      "pattern_counts": {
+        "analyst_identity": 24,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 20,
+        "email": 20,
+        "phone": 19,
+        "disclaimer": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "中国\"3D\"系列: 中国通胀复苏幻象",
+    "subtitle": "蔡志鹏",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-24T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1774310400,
+    "analyst_names": [
+      "股票",
+      "Seoul Branch"
+    ],
+    "analyst_emails": [
+      "Chetan.Ahya@morganstanley.com",
+      "Jenny.L.Zheng@morganstanley.com",
+      "Chloe.Liu1@morganstanley.com",
+      "Simon.Jin@morganstanley.com",
+      "Harry.Zhao@morganstanley.com",
+      "Vicky.Wu@morganstanley.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [
+      "missing_source"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

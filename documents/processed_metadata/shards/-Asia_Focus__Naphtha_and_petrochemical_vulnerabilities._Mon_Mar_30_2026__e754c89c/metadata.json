@@ -1,0 +1,2252 @@
+{
+  "status": "ok",
+  "doc_id": "25efc5eaa739",
+  "doc_id_v2": "37e4072a4f4c42e548e5",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "25efc5eaa739f1a7c5638ea918795c8dd8dc7024a06b528abffad2cf224f51c0",
+  "source_path_canonical": "documents/研报/ah股/亚洲聚焦:石油与石化行业的脆弱性-asia focus_ naphtha and petrochemical vulnerabilities. mon mar 30 2026/亚洲聚焦:石油与石化行业的脆弱性-asia focus_ naphtha and petrochemical vulnerabilities. mon mar 30 2026.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/亚洲聚焦：石油与石化行业的脆弱性-Asia Focus_ Naphtha and petrochemical vulnerabilities. Mon Mar 30 2026",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/亚洲聚焦：石油与石化行业的脆弱性-Asia Focus_ Naphtha and petrochemical vulnerabilities. Mon Mar 30 2026/亚洲聚焦：石油与石化行业的脆弱性-Asia Focus_ Naphtha and petrochemical vulnerabilities. Mon Mar 30 2026.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/亚洲聚焦：石油与石化行业的脆弱性-Asia Focus_ Naphtha and petrochemical vulnerabilities. Mon Mar 30 2026/亚洲聚焦：石油与石化行业的脆弱性-Asia Focus_ Naphtha and petrochemical vulnerabilities. Mon Mar 30 2026+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/亚洲聚焦：石油与石化行业的脆弱性-Asia Focus_ Naphtha and petrochemical vulnerabilities. Mon Mar 30 2026/亚洲聚焦：石油与石化行业的脆弱性-Asia Focus_ Naphtha and petrochemical vulnerabilities. Mon Mar 30 2026+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+  "subtitle": null,
+  "analyst_names": [
+    "Investments Commission"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "30 March 2026",
+  "publish_date_iso": "2026-03-30T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1774828800,
+  "ingest_time": 1776855941,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 5,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 25,
+      "image": 3,
+      "header": 39,
+      "page_number": 5,
+      "list": 2
+    },
+    "table_count": 0,
+    "image_count": 3,
+    "text_count": 25,
+    "list_count": 2
+  },
+  "tickers": [
+    "JPM",
+    "REG"
+  ],
+  "primary_ticker": "JPM",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "worse"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_6822c3a9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "jure and cutting production due to a shortage of naphtha. Naphtha is a refined oil product heavily used as feedstock in North Asian petchem crackers to produce chemicals subsequently used in everyday products from plastic bags to automotive parts (Figure 1).",
+      "evidence_span": {
+        "start": 377,
+        "end": 636
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_22bd30a0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Petrochemicals are a significant industry in North Asia, with a $10 - 15\\%$ share of industrial production. Heavy reliance on naphtha imports creates a vulnerability. Global naphtha supply has been severely disrupted by the closure of the Strait of Hormuz, with over $35\\%$ of seaborne volumes shut in—the most affected",
+      "evidence_span": {
+        "start": 719,
+        "end": 1039
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_8d08cd01",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "JPM",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "among major oil products (Figure 2). Close to $90\\%$ of ME naphtha was destined for Asia. Moreover, naphtha stocks (mostly commercial) tend to be far lower than crude oil reserves, as crude is usually managed at the national level as a strategic resource. In Japan, crude oil inventories exceed 250 days, while naphtha i",
+      "evidence_span": {
+        "start": 1039,
+        "end": 1359
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_be0f9067",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ARE",
+      "object": "supply",
+      "value": "20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "nventories are $\\sim 20$ days. Korea also banned naphtha exports to secure domestic supply.",
+      "evidence_span": {
+        "start": 1359,
+        "end": 1451
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_44d24931",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ARE",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "It is tempting to assume that with ample crude inventories and refining capacity, producing naphtha domestically to replace ME supply should be straightforward. In practice, the process is more nuanced. First, refineries are highly specialized: they are designed to process specific crude grades and deliver relatively f",
+      "evidence_span": {
+        "start": 1534,
+        "end": 1854
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7247,
+        "calibrated": 0.7157,
+        "final": 0.7157
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_cfa3c57f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "As a result, Asia's naphtha price has doubled from pre-conflict levels, rising more than crude oil and reflecting significant tightness in the market. Costs are being passed downstream, with major naphtha-derived chemicals seeing prices surge in tandem (Figure 3). Cost pass-through will likely protect margins for speci",
+      "evidence_span": {
+        "start": 2672,
+        "end": 2992
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "cost",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_a4c960f4",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "JPM",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Index, 2026 Jan = 100",
+      "evidence_span": {
+        "start": 3171,
+        "end": 3193
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7161,
+        "calibrated": 0.7074,
+        "final": 0.7074
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_8e50be98",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "pacity and accelerate industry consolidation. Overall, higher petrochemical prices may lift PPI/CPI and export prices in the region, depending on the pass-through along extended value chain. Our chemical analysts estimate an average petchem volume reduction of $10 - 15\\%$ in the region. The hit to near-term growth from",
+      "evidence_span": {
+        "start": 3514,
+        "end": 3834
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_6f7cd669",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "JPM",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "The author(s) of this research report may not be licensed to carry on regulated activities in your jurisdiction and, if not licensed, do not hold themselves out as being able to do so.",
+      "evidence_span": {
+        "start": 5559,
+        "end": 5744
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6577,
+        "calibrated": 0.6514,
+        "final": 0.6514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_ec774d99",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "JPM",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "earn fees for performing other trade-related services, such as securities lending to short sellers of the ETF shares. JPMS may also perform services for the ETFs themselves, including acting as a broker or dealer to the ETFs. In addition, affiliates of JPMS may perform services for the ETFs, including trust, custodial,",
+      "evidence_span": {
+        "start": 6064,
+        "end": 6384
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6577,
+        "calibrated": 0.6514,
+        "final": 0.6514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_047_6822c3a9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "jure and cutting production due to a shortage of naphtha. Naphtha is a refined oil product heavily used as feedstock in North Asian petchem crackers to produce chemicals subsequently used in everyday products from plastic bags to automotive parts (Figure 1).",
+      "evidence_span": {
+        "start": 8375,
+        "end": 8634
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_048_22bd30a0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Petrochemicals are a significant industry in North Asia, with a $10 - 15\\%$ share of industrial production. Heavy reliance on naphtha imports creates a vulnerability. Global naphtha supply has been severely disrupted by the closure of the Strait of Hormuz, with over $35\\%$ of seaborne volumes shut in—the most affected",
+      "evidence_span": {
+        "start": 8634,
+        "end": 8954
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_049_8d08cd01",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "JPM",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "among major oil products (Figure 2). Close to $90\\%$ of ME naphtha was destined for Asia. Moreover, naphtha stocks (mostly commercial) tend to be far lower than crude oil reserves, as crude is usually managed at the national level as a strategic resource. In Japan, crude oil inventories exceed 250 days, while naphtha i",
+      "evidence_span": {
+        "start": 8954,
+        "end": 9274
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_050_be0f9067",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ARE",
+      "object": "supply",
+      "value": "20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "nventories are $\\sim 20$ days. Korea also banned naphtha exports to secure domestic supply.",
+      "evidence_span": {
+        "start": 9274,
+        "end": 9366
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_051_44d24931",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ARE",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "It is tempting to assume that with ample crude inventories and refining capacity, producing naphtha domestically to replace ME supply should be straightforward. In practice, the process is more nuanced. First, refineries are highly specialized: they are designed to process specific crude grades and deliver relatively f",
+      "evidence_span": {
+        "start": 9366,
+        "end": 9686
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7247,
+        "calibrated": 0.7157,
+        "final": 0.7157
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_056_cfa3c57f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "As a result, Asia's naphtha price has doubled from pre-conflict levels, rising more than crude oil and reflecting significant tightness in the market. Costs are being passed downstream, with major naphtha-derived chemicals seeing prices surge in tandem (Figure 3). Cost pass-through will likely protect margins for speci",
+      "evidence_span": {
+        "start": 10502,
+        "end": 10822
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "cost",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_059_8e50be98",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "JPM",
+      "object": "pe",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "pacity and accelerate industry consolidation. Overall, higher petrochemical prices may lift PPI/CPI and export prices in the region, depending on the pass-through along extended value chain. Our chemical analysts estimate an average petchem volume reduction of $10 - 15\\%$ in the region. The hit to near-term growth from",
+      "evidence_span": {
+        "start": 11239,
+        "end": 11559
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_080_32f1ee5f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "JPM",
+      "object": "observed_metric",
+      "value": "057",
+      "numeric_value": 57.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Singapore: This material is issued and distributed in Singapore by or through J.P. Morgan Securities Singapore Private Limited (JPMSS) [MDDI (P) 057/08/2025 and Co. Reg. No.: 199405335R], which is a member of the Singapore Exchange Securities Trading Limited, and/or JPMorgan Chase Bank, N.A., Singapore branch (JPMCB Si",
+      "evidence_span": {
+        "start": 12619,
+        "end": 12939
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "jpmorgan chase",
+        "reg"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "JPM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_081_ab625048",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ngapore), both of which are regulated by the Monetary Authority of Singapore. This material is issued and distributed in Singapore only to accredited investors, expert investors and institutional investors, as defined in Section 4A of the Securities and Futures Act, Cap. 289 (SFA). This material is not intended to be i",
+      "evidence_span": {
+        "start": 12939,
+        "end": 13259
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_082_e2c16726",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ssued or distributed to any retail investors or any other investors that do not fall into the classes of \"accredited investors,\" \"expert investors\" or \"institutional investors,\" as defined under Section 4A of the SFA. Recipients of this material in Singapore are to contact JPMSS or JPMCB Singapore in respect of any mat",
+      "evidence_span": {
+        "start": 13259,
+        "end": 13579
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-30T00:00:00+00:00",
+        "observation_time": 1774828800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Amid the ongoing Middle East (ME) conflict, North Asian economies appear adequately buffered by high crude oil inventories and robust oil refining capacity. However, disruptions have still emerged in the petrochemical industry, with petchem firms across North Asia (Japan, Korea, Taiwan) and Singapore declaring force ma",
+      "evidence_span": {
+        "start": 57,
+        "end": 377
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/82761cc3b90c35a230bcb4569f2f99f8192e2a09e78e615eece52e3b3a0f1c78.jpg)",
+      "evidence_span": {
+        "start": 638,
+        "end": 718
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/8d9587cf803bb25c64a493a8e05644cf8de57c03ee98aa02a28e7686c06b1038.jpg)",
+      "evidence_span": {
+        "start": 1453,
+        "end": 1533
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "ixed product yields—such as naphtha and jet fuel—based on their configuration. Shifting the product slate typically requires major modifications, which are neither easy nor fast. Second, while ethane and LPG are common substitutes for naphtha, switching a petrochemical plant's feedstock is also difficult and requires s",
+      "evidence_span": {
+        "start": 1854,
+        "end": 2174
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "ignificant retrofits.",
+      "evidence_span": {
+        "start": 2174,
+        "end": 2196
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "The rigidity of petrochemical infrastructure underscores a brittle ecosystem, where the entire industry can be hit by a single feedstock and maritime chokepoint. This also shows how vulnerabilities can arise when firms prioritize margins over supply-chain resilience. Complex refineries in North Asia are designed to max",
+      "evidence_span": {
+        "start": 2197,
+        "end": 2517
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "imize output of higher-value transportation fuels (e.g., gasoline, diesel), rather than naphtha, which is an intermediate product with lower value-added.",
+      "evidence_span": {
+        "start": 2517,
+        "end": 2671
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RISK_SCENARIO_FACT",
+      "evidence_text": "alty, high-value products, while basic chemicals face tighter spreads and greater shutdown risk.",
+      "evidence_span": {
+        "start": 2992,
+        "end": 3089
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/e43c1b8c30d4ccbebd9394d7a22830dc72d08b731a9bcf74fa3fb3edba8d55ac.jpg)",
+      "evidence_span": {
+        "start": 3091,
+        "end": 3171
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Nevertheless, the situation may not be entirely negative over the longer term. North Asia has grappled with intense competition from China's petrochemical expansion over the past decade, with many plants already operating at reduced rates to limit losses. The naphtha shock may create a window to retire uncompetitive ca",
+      "evidence_span": {
+        "start": 3194,
+        "end": 3514
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "petchem shutdown shall not be underestimated if the situation worsens.",
+      "evidence_span": {
+        "start": 3834,
+        "end": 3906
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Analysts' Compensation: The research analysts responsible for the preparation of this report receive compensation based upon various factors, including the quality and accuracy of research, client feedback, competitive factors, and overall firm revenues.",
+      "evidence_span": {
+        "start": 3907,
+        "end": 4162
+      },
+      "section_path": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_heading": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "J.P. Morgan is a marketing name for investment banking businesses of JPMorgan Chase & Co. and its subsidiaries and affiliates worldwide.",
+      "evidence_span": {
+        "start": 4184,
+        "end": 4321
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "UK MIFID FICC research unbundling exemption: UK clients should refer to UK MIFID Research Unbundling exemption for details of J.P. Morgan's implementation of the FICC research exemption and guidance on relevant FICC research categorisation.",
+      "evidence_span": {
+        "start": 4321,
+        "end": 4562
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Any long form nomenclature for references to China;",
+      "evidence_span": {
+        "start": 4562,
+        "end": 4613
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Hong Kong;",
+      "evidence_span": {
+        "start": 4613,
+        "end": 4624
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "and Macau within this research material are Mainland China;",
+      "evidence_span": {
+        "start": 4632,
+        "end": 4692
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Hong Kong SAR (China);",
+      "evidence_span": {
+        "start": 4692,
+        "end": 4715
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Taiwan (China);",
+      "evidence_span": {
+        "start": 4715,
+        "end": 4731
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "and Macau SAR (China).",
+      "evidence_span": {
+        "start": 4731,
+        "end": 4755
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "J.P. Morgan Research may, from time to time, write on issuers or securities targeted by economic or financial sanctions imposed or administered by the governmental authorities of the U.S., EU, UK or other relevant jurisdictions (Sanctioned Securities). Nothing in this report is intended to be read or construed as encou",
+      "evidence_span": {
+        "start": 4755,
+        "end": 5075
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "raging, facilitating, promoting or otherwise approving investment or dealing in such Sanctioned Securities. Clients should be aware of their own legal and compliance obligations when making investment decisions.",
+      "evidence_span": {
+        "start": 5075,
+        "end": 5287
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Any digital or crypto assets discussed in this research report are subject to a rapidly changing regulatory landscape. For relevant regulatory advisories on crypto assets, including bitcoin and ether, please see https://www.jpmorgan.com/disclosures/cryptoasset-disclosure",
+      "evidence_span": {
+        "start": 5287,
+        "end": 5559
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Exchange-Traded Funds (ETFs): J.P. Morgan Securities LLC (\"JPMS\") acts as authorized participant for substantially all U.S.-listed ETFs. To the extent that any ETFs are mentioned in this report, JPMS may earn commissions and transaction-based compensation in connection with the distribution of those ETF shares and may",
+      "evidence_span": {
+        "start": 5744,
+        "end": 6064
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_037",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "administration, lending, index calculation and/or maintenance and other services.",
+      "evidence_span": {
+        "start": 6384,
+        "end": 6467
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "Changes to Interbank Offered Rates (IBORs) and other benchmark rates: Certain interest rate benchmarks are, or may in the future become, subject to ongoing international, national and other regulatory guidance, reform and proposals for reform. For more information, please consult: https://www.jpmorgan.com/global/disclo",
+      "evidence_span": {
+        "start": 6467,
+        "end": 6787
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "sures/interbank Offered_Rates",
+      "evidence_span": {
+        "start": 6787,
+        "end": 6817
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Private Bank Clients: Where you are receiving research as a client of the private banking businesses offered by JPMorgan Chase & Co. and its subsidiaries (\"J.P. Morgan Private Bank\"), research is provided to you by J.P. Morgan Private Bank and not by any other division of J.P. Morgan, including, but not limited to, the",
+      "evidence_span": {
+        "start": 6817,
+        "end": 7137
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1,
+      "alias_ambiguity": true,
+      "matched_aliases": [
+        "are",
+        "jpmorgan chase"
+      ]
+    },
+    {
+      "observation_id": "obs_041",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "J.P. Morgan Corporate and Investment Bank and its Global Research division.",
+      "evidence_span": {
+        "start": 7137,
+        "end": 7214
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_042",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Legal entity responsible for the production and distribution of research: The legal entity identified below the name of the Reg AC Research Analyst who authored this material is the legal entity responsible for the production of this research. Where multiple Reg AC Research Analysts authored this material with differen",
+      "evidence_span": {
+        "start": 7214,
+        "end": 7534
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_043",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "t legal entities identified below their names, these legal entities are jointly responsible for the production of this research. Where more than one legal entity is listed under an analyst's name, the first legal entity is responsible for the production unless stated otherwise. Research Analysts from various J.P. Morga",
+      "evidence_span": {
+        "start": 7534,
+        "end": 7854
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_044",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "n affiliates may have contributed to the production of this material but may not be licensed to carry out regulated activities in your jurisdictio",
+      "evidence_span": {
+        "start": 7854,
+        "end": 8001
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_045",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+      "evidence_span": {
+        "start": 8001,
+        "end": 8055
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_046",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Amid the ongoing Middle East (ME) conflict, North Asian economies appear adequately buffered by high crude oil inventories and robust oil refining capacity. However, disruptions have still emerged in the petrochemical industry, with petchem firms across North Asia (Japan, Korea, Taiwan) and Singapore declaring force ma",
+      "evidence_span": {
+        "start": 8055,
+        "end": 8375
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_052",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "ixed product yields—such as naphtha and jet fuel—based on their configuration. Shifting the product slate typically requires major modifications, which are neither easy nor fast. Second, while ethane and LPG are common substitutes for naphtha, switching a petrochemical plant's feedstock is also difficult and requires s",
+      "evidence_span": {
+        "start": 9686,
+        "end": 10006
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_053",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "ignificant retrofits.",
+      "evidence_span": {
+        "start": 10006,
+        "end": 10028
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_054",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "The rigidity of petrochemical infrastructure underscores a brittle ecosystem, where the entire industry can be hit by a single feedstock and maritime chokepoint. This also shows how vulnerabilities can arise when firms prioritize margins over supply-chain resilience. Complex refineries in North Asia are designed to max",
+      "evidence_span": {
+        "start": 10028,
+        "end": 10348
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_055",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "imize output of higher-value transportation fuels (e.g., gasoline, diesel), rather than naphtha, which is an intermediate product with lower value-added.",
+      "evidence_span": {
+        "start": 10348,
+        "end": 10502
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_057",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RISK_SCENARIO_FACT",
+      "evidence_text": "alty, high-value products, while basic chemicals face tighter spreads and greater shutdown risk.",
+      "evidence_span": {
+        "start": 10822,
+        "end": 10919
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_058",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Nevertheless, the situation may not be entirely negative over the longer term. North Asia has grappled with intense competition from China's petrochemical expansion over the past decade, with many plants already operating at reduced rates to limit losses. The naphtha shock may create a window to retire uncompetitive ca",
+      "evidence_span": {
+        "start": 10919,
+        "end": 11239
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_060",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "petchem shutdown shall not be underestimated if the situation worsens.",
+      "evidence_span": {
+        "start": 11559,
+        "end": 11631
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_061",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "更多资料加入知识星球：水木调研纪要 关注公众号：水木纪要",
+      "evidence_span": {
+        "start": 11631,
+        "end": 11660
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_062",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "JPMorgan Chase Bank, N.A., Hong Kong Branch",
+      "evidence_span": {
+        "start": 11660,
+        "end": 11704
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_063",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Asia Pacific Economic Research",
+      "evidence_span": {
+        "start": 11704,
+        "end": 11735
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_065",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "J.P.Morgan",
+      "evidence_span": {
+        "start": 11749,
+        "end": 11760
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_066",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Analysts' Compensation: The research analysts responsible for the preparation of this report receive compensation based upon various factors, including the quality and accuracy of research, client feedback, competitive factors, and overall firm revenues.",
+      "evidence_span": {
+        "start": 11762,
+        "end": 12017
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_067",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "更多资料加入知识星球：水木调研纪要 关注公众号：水木纪要",
+      "evidence_span": {
+        "start": 12017,
+        "end": 12046
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_068",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "JPMorgan Chase Bank, N.A., Hong Kong Branch",
+      "evidence_span": {
+        "start": 12046,
+        "end": 12090
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_069",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Asia Pacific Economic Research",
+      "evidence_span": {
+        "start": 12090,
+        "end": 12121
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_070",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Asia Focus: Naphtha and",
+      "evidence_span": {
+        "start": 12121,
+        "end": 12145
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_071",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "petrochemical vulnerabilities",
+      "evidence_span": {
+        "start": 12145,
+        "end": 12175
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_073",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "J.P.Morgan",
+      "evidence_span": {
+        "start": 12189,
+        "end": 12200
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_074",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "更多资料加入知识星球：水木调研纪要 关注公众号：水木纪要",
+      "evidence_span": {
+        "start": 12202,
+        "end": 12231
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_075",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "JPMorgan Chase Bank, N.A., Hong Kong Branch",
+      "evidence_span": {
+        "start": 12231,
+        "end": 12275
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_076",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Asia Pacific Economic Research",
+      "evidence_span": {
+        "start": 12275,
+        "end": 12306
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_078",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "J.P.Morgan",
+      "evidence_span": {
+        "start": 12320,
+        "end": 12331
+      },
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_079",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Philippines: J.P. Morgan Securities Philippines Inc. is a Trading Participant of the Philippine Stock Exchange and a member of the Securities Clearing Corporation of the Philippines and the Securities Investor Protection Fund. It is regulated by the Securities and Exchange Commission.",
+      "evidence_span": {
+        "start": 12333,
+        "end": 12619
+      },
+      "reflow_candidate": true,
+      "subject_hint": "JPM",
+      "section_path": "Other Disclosures",
+      "section_heading": "Other Disclosures",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 10,
+      "OBSERVED_METRIC_FACT": 4,
+      "SUPPLY_CHAIN_FACT": 4,
+      "RATING_RECOMMENDATION_FACT": 2
+    },
+    "avg_fact_confidence": 0.7339,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 20,
+    "low_confidence_count": 0,
+    "observation_count": 57,
+    "sentinel_block_count": 28,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 141,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 2,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 11,
+      "pattern_counts": {
+        "phone": 5,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 5,
+        "email": 5,
+        "analyst_identity": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Asia Focus: Naphtha and petrochemical vulnerabilities",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-30T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1774828800,
+    "analyst_names": [
+      "Investments Commission"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [
+      "missing_source"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

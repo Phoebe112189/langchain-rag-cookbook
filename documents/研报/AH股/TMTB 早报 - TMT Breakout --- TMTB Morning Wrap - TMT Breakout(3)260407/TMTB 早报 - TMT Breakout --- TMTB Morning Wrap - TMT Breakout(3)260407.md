@@ -36,7 +36,7 @@ Our run-rate revenue has surpassed $\$ 30$ billion,up from $\$ 9$ billion at the
 
 ![](images/efef2616aa287919519206ab8def5bcca9fb292152443c3bc62c8c69effd9060.jpg)
 
-![](images/ce1b0e03bc9abbbac8d4f27cdb726557e2c431048c3a9f22d12c1cb9d4543d60.jpg)  
+![](images/ce1b0e03bc9abbbac8d4f27cdb726557e2c431048c3a9f22d12c1cb9d4543d60.jpg)
 Anthropic ARR($B) - Jan 2025 to Apr 2026
 
 # AVGO: JPM Reiterates OW/Top Semi Pick; Google LTA Locks In Four TPU Generations Through 2031

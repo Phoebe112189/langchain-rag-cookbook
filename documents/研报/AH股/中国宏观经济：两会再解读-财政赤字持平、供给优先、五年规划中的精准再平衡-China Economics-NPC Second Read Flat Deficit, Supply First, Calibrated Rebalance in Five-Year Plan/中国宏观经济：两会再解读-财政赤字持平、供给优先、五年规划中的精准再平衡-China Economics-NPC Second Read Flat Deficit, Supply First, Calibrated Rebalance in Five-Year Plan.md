@@ -4,10 +4,10 @@
 
 # Key Takeaways
 
-Flat fiscal package at $10.4\%$ of GDP: $4\%$ budget deficit unchanged, reduced LGSB quota, slightly larger carryover from fiscal reserves.   
-Bulk of augmented deficit is capex centric, with focus on tech, urban renewal, and green transition   
-Consumption support remains modest, with incrementally higher budget spending on livelihood while reduced support on trade-in program   
-■ Increased fiscal-monetary policy coordination: Rmb100bn is allocated for interest subsidies for SMEs, equipment upgrading, and consumer loans.26   
+Flat fiscal package at $10.4\%$ of GDP: $4\%$ budget deficit unchanged, reduced LGSB quota, slightly larger carryover from fiscal reserves.
+Bulk of augmented deficit is capex centric, with focus on tech, urban renewal, and green transition
+Consumption support remains modest, with incrementally higher budget spending on livelihood while reduced support on trade-in program
+■ Increased fiscal-monetary policy coordination: Rmb100bn is allocated for interest subsidies for SMEs, equipment upgrading, and consumer loans.26
 FYP: 5-year goals for livelihood, tech, and decarbonization, but not GDP. 'Significant' rise in consumption/GDP reiterated; quantitative target still uncertain.
 
 A flat fiscal package amid pragmatism... Augmented deficit announced at NPC (excl. LGFV financing and PSL) stayed unchanged at $10.4\%$ of GDP. While LGSB quota was Rmb500bn lower than 2025, the shortfall was filled by increased transfer from gov't funds and local gov't carryover (up Rmb575bn). Quasi-fiscal spending also increased by Rmb300bn to support major infrastructure projects.
@@ -20,45 +20,24 @@ MORGAN STANLEY ASIA LIMITED
 
 # Robin Xing
 
-Chief China Economist
-
-Robin.Xing@morganstanley.com
-
-+852 2848-6511
-
-# Jenny Zheng, CFA
 
 Economist
-
-Jenny.L.Zheng@morganstanley.com
-
-+8523963-4015
 
 # Zhipeng Cai
 
 Economist
 
-Zhipeng.Cai@morganstanley.com
-
-+852 2239-7820
-
 # Harry Zhao
 
 Economist
 
-Harry.Zhao@morganstanley.com
-
-+852 2239-7229
-
-Exhibit 1: NPC announced a flat fiscal package vs. 2025   
+Exhibit 1: NPC announced a flat fiscal package vs. 2025
 
 <table><tr><td rowspan="2"></td><td colspan="2">2015</td><td colspan="2">2016E</td></tr><tr><td>RMB bn</td><td>% of GDP</td><td>RMB bn</td><td>% of GDP</td></tr><tr><td>Augmented Fiscal Deficit at NPC*</td><td>14,817</td><td>19.4%</td><td>15,209</td><td>19.4%</td></tr><tr><td>Budget Deficit</td><td>5,590</td><td>4.0%</td><td>5,890</td><td>4.0%</td></tr><tr><td>Canyon of Fiscal Reserves &amp; Fund</td><td>1,475</td><td>1.1%</td><td>2,050</td><td>1.4%</td></tr><tr><td>Long-term Special Treasury Bonds</td><td>1,300</td><td>0.9%</td><td>1,300</td><td>0.9%</td></tr><tr><td>• Consumer goods trade-in</td><td>300</td><td>0.2%</td><td>250</td><td>0.2%</td></tr><tr><td>Equipment upgrading</td><td>200</td><td>0.1%</td><td>200</td><td>0.1%</td></tr><tr><td>• Major infrastructure projects</td><td>800</td><td>0.6%</td><td>800</td><td>0.5%</td></tr><tr><td>• Unallocated amount</td><td>0</td><td>0.0%</td><td>50</td><td>0.0%</td></tr><tr><td>Local Govt. Special Bonds**</td><td>4,900</td><td>3.5%</td><td>4,400</td><td>3.0%</td></tr><tr><td>Special Treasuries for Replenishing Bank Capital</td><td>500</td><td>0.4%</td><td>300</td><td>0.2%</td></tr><tr><td>New Policy-backed financing Tools</td><td>500</td><td>0.4%</td><td>800</td><td>0.5%</td></tr><tr><td>Social Security Fund Balance</td><td>-1,462</td><td>-1.0%</td><td>-1,275</td><td>-0.9%</td></tr><tr><td>Land Sales</td><td>1,744</td><td>1.2%</td><td>1,744</td><td>1.2%</td></tr></table>
 
-Source: NPC, CEIC, Morgan Stanley Research. *LFGV funding and PSL support are not included in this calculation, as here we focus on comparing fiscal package announced at NPC. **Including Rmb4.4trn quota announced in Mar-25 NPC and Rmb500bn extra quota announced in Oct-25
 
-Exhibit 2: Overall policy remains supply-centric, economic rebalancing at calibrated pace   
-![](images/a9b426416fede2857bcd28cb522e6ad26c5878bfdd0c5d759aec8c095746630b.jpg)  
-Source: NPC, CEIC, Morgan Stanley Research estimates. *LFGV funding and PSL support are not included in this calculation, as here we focus on comparing fiscal package announced at NPC
+Exhibit 2: Overall policy remains supply-centric, economic rebalancing at calibrated pace
+![](images/a9b426416fede2857bcd28cb522e6ad26c5878bfdd0c5d759aec8c095746630b.jpg)
 
 # Disclosure Section
 
@@ -73,10 +52,6 @@ Morgan Stanley Research has been published in accordance with our conflict manag
 # Important Disclosures
 
 Morgan Stanley is not acting as a municipal advisor and the opinions or views contained herein are not intended to be, and do not constitute, advice within the meaning of Section 975 of the Dodd-Frank Wall Street Reform and Consumer Protection Act.
-
-Morgan Stanley Research does not provide individually tailored investment advice. Morgan Stanley Research has been prepared without regard to the circumstances and objectives of those who receive it. Morgan Stanley recommends that investors independently evaluate particular investments and strategies, and encourages investors to seek the advice of a financial adviser. The appropriateness of an investment or strategy will depend on an investor's circumstances and objectives. The securities, instruments, or strategies discussed in Morgan Stanley Research may not be suitable for all investors, and certain investors may not be eligible to purchase or participate in some or all of them. Morgan Stanley Research is not an offer to buy or sell or the solicitation of an offer to buy or sell any security/instrument or to participate in any particular trading strategy. The value of and income from your investments may vary because of changes in interest rates, foreign exchange rates, default rates, prepayment rates, securities/instruments prices, market indexes, operational or financial conditions of companies or other factors. There may be time limitations on the exercise of options or other rights in securities/instruments transactions. Past performance is not necessarily a guide to future performance. Estimates of future performance are based on assumptions that may not be realized. If provided, and unless otherwise stated, the closing price on the cover page is that of the primary exchange for the subject company's securities/instruments.
-
-The fixed income research analysts, strategists or economists principally responsible for the preparation of Morgan Stanley Research have received compensation based upon various factors, including quality, accuracy and value of research, firm profitability or revenues (which include fixed income trading and capital markets profitability or revenues), client feedback and competitive factors. Fixed Income Research analysts', strategists' or economists' compensation is not linked to investment banking or capital markets transactions performed by Morgan Stanley or the profitability or revenues of particular trading desks.
 
 With the exception of information regarding Morgan Stanley, Morgan Stanley Research is based on public information. Morgan Stanley makes every effort to use reliable, comprehensive information, but we make no representation that it is accurate or complete. We have no obligation to tell you when opinions or information in Morgan Stanley Research change apart from when we intend to discontinue equity research coverage of a subject company. Facts and views presented in Morgan Stanley Research have not been reviewed by, and may not reflect information known to, professionals in other Morgan Stanley business areas, including investment banking personnel.
 
@@ -103,5 +78,3 @@ The information in Morgan Stanley Research is being communicated by Morgan Stanl
 As required by the Capital Markets Board of Turkey, investment information, comments and recommendations stated here, are not within the scope of investment advisory activity. Investment advisory service is provided exclusively to persons based on their risk and income preferences by the authorized firms. Comments and recommendations stated here are general in nature. These opinions may not fit to your financial status, risk and return preferences. For this reason, to make an investment decision by relying solely to this information stated here may not bring about outcomes that fit your expectations.
 
 Registration granted by SEBl and certification from the National Institute of Securities Markets (NISM) in no way guarantee performance of the intermediary or provide any assurance of returns to investors. Investment in securities market are subject to market risks. Read all the related documents carefully before investing.
-
-© 2026 Morgan Stanley

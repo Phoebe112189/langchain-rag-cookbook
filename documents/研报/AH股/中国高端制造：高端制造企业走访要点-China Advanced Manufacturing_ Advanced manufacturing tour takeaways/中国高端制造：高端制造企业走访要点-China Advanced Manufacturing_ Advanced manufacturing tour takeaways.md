@@ -24,19 +24,10 @@ Xizi Clean Energy Equipment (002534 CH, Not rated) expressed strong confidence i
 
 # Research Analysts
 
-Advanced Manufacturing
 
 # Frank Fan - NIHK
 
-frank.fan@nomura.com
-
-+852 2252 2195
-
 # Donnie Teng - NIHK
-
-donnie.teng@nomura.com
-
-+852 2252 1439
 
 models to penetrate the region.
 
@@ -44,7 +35,6 @@ models to penetrate the region.
 
 Shuanghuan Driveline (002472 CH, Buy) expects its EV segment to generate approximately CNY4bn in revenue for 2025E, with double-digit growth projected for 2026E, primarily driven by expansions in differentials and overseas markets. Conversely, the Internal combustion engine (ICE) business remains under pressure, with management adopting a cautious stance and expecting 2026E revenue to decline by $5 - 6\%$ , mirroring the anticipated drop in 2025E as legacy automotive demand wanes. The construction machinery segment is poised for single-digit revenue growth in 2026E, driven by potential order increases from key clients tied to data center demand and modest market share gains in South America. On the humanoid robotics front, products developed in collaboration with a key overseas client are progressing through validation and testing phases, though the likelihood of finalizing designs in 1Q26E appears low.
 
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
 
 # Appendix A-1
 
@@ -159,11 +149,3 @@ An individual name printed next to NOI on the front page of a research report in
 The Nomura Group manages conflicts with respect to the production of research through its compliance policies and procedures (including, but
 
 not limited to, Conflicts of Interest, Chinese Wall and Confidentiality policies) as well as through the maintenance of Chinese Walls and employee training.
-
-Additional information regarding the methodologies or models used in the production of any investment recommendations contained within this document is available upon request by contacting the Research Analysts of Nomura listed on the front page. Disclosures information is available upon request and disclosure information is available at the Nomura Disclosure web page:
-
-http://go.nomuranow.com/research/m/Disclosures
-
-Copyright © 2026 Nomura International (Hong Kong) Ltd., Hong Kong. All rights reserved.
-
-更多一手调研纪要和海外投行研报数据加V：shuimu2026

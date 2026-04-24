@@ -1,0 +1,1579 @@
+{
+  "status": "ok",
+  "doc_id": "1aecd28d02db",
+  "doc_id_v2": "dd6782e98640446ad67f",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "1aecd28d02db6b790181a6dfdde5741328c910298a38afa6b0088da4bad11074",
+  "source_path_canonical": "documents/研报/ah股/中国铝业:2026 年业务展望电话会要点/中国铝业:2026 年业务展望电话会要点-6034d83f5b89.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国铝业：2026 年业务展望电话会要点",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国铝业：2026 年业务展望电话会要点/中国铝业：2026 年业务展望电话会要点-6034d83f5b89.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国铝业：2026 年业务展望电话会要点/中国铝业：2026 年业务展望电话会要点 +内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国铝业：2026 年业务展望电话会要点/中国铝业：2026 年业务展望电话会要点 +布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国铝业：2026 年业务展望电话会要点/7624c954-d547-4063-a89a-a473578bf351_model.json"
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "Aluminum Corporation of China (2600.HK): Takeaways from 2026 Business Outlook Call",
+  "subtitle": "CITI'S TAKE",
+  "analyst_names": [
+    "Jack Shang",
+    "Jack ShangCFA"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "15 Jan 2026 05:57:49 ET",
+  "publish_date_iso": "2026-01-15T05:57:49-05:00",
+  "publish_timezone": "ET",
+  "observation_time": 1768474669,
+  "ingest_time": 1776854841,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": 11,
+  "page_count_consistent": true,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 106,
+      "table": 6,
+      "header": 43,
+      "footer": 1,
+      "page_number": 10,
+      "image": 2,
+      "list": 1
+    },
+    "table_count": 6,
+    "image_count": 2,
+    "text_count": 106,
+    "list_count": 1
+  },
+  "tickers": [
+    "C",
+    "XYZ"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_503cf1df",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We hosted a 2026 Business Outlook Call with Chalco on Jan  $15^{\\text{th}}$ . Mr. Han Kun, General Manager of Finance Department and Securities Affairs Representative, along with other management team members presented at the call. In 2026, Chalco will focus on aluminum business and target a  $100\\%$  utilization ratio",
+      "evidence_span": {
+        "start": 139,
+        "end": 459
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "target",
+        "team"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "Securities Affairs Representative, along with other management team members presented at the call. In 2026, Chalco will focus on aluminum business",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_75270b0e",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "C",
+      "object": "rating_recommendation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ". The metallurgical alumina output should be largely matched by the consumption of aluminum business and there will be sales of chemical alumina that should be profitable. Chalco is targeting an increase in its Guinea bauxite output YoY in 2026E. Below are our other key takeaways. Maintain Buy. Chalco is a Top Pick in",
+      "evidence_span": {
+        "start": 459,
+        "end": 779
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "there will be sales of chemical alumina that should be profitable. Chalco is targeting an increase in its Guinea bauxite output YoY in 2026E. Below are our other key takeaways. Maintain Buy. Chalco is",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_5111c968",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "C",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "our coverage.",
+      "evidence_span": {
+        "start": 779,
+        "end": 793
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3452,
+        "calibrated": 0.3514,
+        "final": 0.3514
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_008_82655f1d",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "HAS",
+      "object": "supply",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Segment performance – The alumina price has been weak since 4Q25 because of surplus supply, with sufficient alumina capacity and increasing bauxite supply, whilst the aluminum price has been strong since 4Q25 – benefiting from capacity cap policy in China amid increasing demand. After cutting alumina output from some h",
+      "evidence_span": {
+        "start": 794,
+        "end": 1114
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.0588,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Segment performance – The alumina price has been weak since 4Q25 because of surplus supply, with sufficient alumina capacity",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8328,
+        "calibrated": 0.8195,
+        "final": 0.8195
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_ba0ace35",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "COST",
+      "object": "forecast",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "igh-cost factories in Northern China in 2Q25, Chalco's alumina output is largely matched with the alumina consumption of its aluminum output currently. Considering alumina transactions at market price between alumina and the aluminum segment, the profit of alumina segment is lower QoQ and aluminum segment is higher QoQ",
+      "evidence_span": {
+        "start": 1114,
+        "end": 1434
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_e69c2dce",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TGT",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2026 business outlook - In 2026, Chalco will focus on the aluminum business and target a  $100\\%$  utilization ratio. The metallurgical alumina output should be largely matched by the consumption of aluminum business and there will be sales of chemical alumina that should be profitable. Chalco targets to increase Guine",
+      "evidence_span": {
+        "start": 1446,
+        "end": 1766
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_1e392770",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "a bauxite output YoY in 2026E.",
+      "evidence_span": {
+        "start": 1766,
+        "end": 1797
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_90c7416d",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "COST",
+      "object": "forecast",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Cost - The imported bauxite price was lowered QoQ in 1Q26, while domestic purchased bauxite price remained largely stable. The power tariff is in a slightly decreasing trend with more renewable energy installation at lower cost. In 4Q25, the labor cost was higher QoQ due to salary and bonus recognition.",
+      "evidence_span": {
+        "start": 1798,
+        "end": 2103
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "The imported bauxite price was lowered QoQ in 1Q26, while domestic purchased bauxite price remained largely stable. The power tariff is in a slightly decreasing trend with more renewable energy instal",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_2ddaebdb",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Impairment loss - There could be some potential impairment loss in 4Q25 related to alumina, renewable, and other business, and the auditors are working on testing for impairment loss.",
+      "evidence_span": {
+        "start": 2104,
+        "end": 2288
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "Impairment loss",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_ea4925ae",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "C",
+      "object": "rate",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Aluminum price outlook - Chalco believes the strong aluminum price is mainly driven by limited incremental supply, with a capacity cap policy and supply disruptions in some overseas aluminum factories. In addition, the Fed rate cut is also positive to aluminum price. In 2026E, mgmt. expects incremental supply to remain",
+      "evidence_span": {
+        "start": 2289,
+        "end": 2609
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.2076,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "supply disruptions in some overseas aluminum factories. In addition, the Fed rate cut is also positive to aluminum price. In 2026E, mgmt. expects incremental supply to remain",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8763,
+        "calibrated": 0.8613,
+        "final": 0.8613
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_b2c0d8c0",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "C",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "limited but demand and consumption to remain elevated, resulting an aluminum price at a high level.",
+      "evidence_span": {
+        "start": 2609,
+        "end": 2710
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "consumption to remain elevated, resulting an aluminum price at a high level.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_016_3d0f1f21",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "target price",
+      "value": "15",
+      "numeric_value": 15.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Buy</td><td></td></tr><tr><td>Price (15 Jan 26 15:59)</td><td>HK$13.45</td></tr><tr><td>Target price</td><td>HK$15.94</td></tr><tr><td>Expected share price return</td><td>18.5%</td></tr><tr><td>Expected dividend yield</td><td>4.6%</td></tr><tr><td>Expected total return</td><td>23.1%</td></tr><tr><td>Mark",
+      "evidence_span": {
+        "start": 2711,
+        "end": 3031
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0323,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "<table><tr><td>Buy</td><td></td></tr><tr><td>Price (15 Jan 26 15:59)</td><td>HK$13.45</td></tr><tr><td>Target price</td><td>HK$15.94</td></tr><tr><td>Expected share price return</td><td>18.5%</td></tr",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8459,
+        "calibrated": 0.8321,
+        "final": 0.8321
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_5b4d5f69",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "$256,032M",
+      "numeric_value": 256032.0,
+      "unit": "M",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "et Cap</td><td>HK$256,032M US$32,833M</td></tr></table>",
+      "evidence_span": {
+        "start": 3031,
+        "end": 3087
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_4c3cc291",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "-1",
+      "numeric_value": -1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "# See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations",
+      "evidence_span": {
+        "start": 3091,
+        "end": 3193
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_25f765dc",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "C",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Citi Research is a division of Citigroup Global Markets Inc. (the \"Firm\"), which does and seeks to do business with companies covered in its research reports. As a result, investors should be aware that the Firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider",
+      "evidence_span": {
+        "start": 3194,
+        "end": 3514
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "citigroup"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_39ec780f",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ARE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "this report as only a single factor in making their investment decision. Certain products (not inconsistent with the author's published research) are available only on Citi's portals.",
+      "evidence_span": {
+        "start": 3514,
+        "end": 3698
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "this report as only a single factor in making their investment decision. Certain products (not inconsistent with the author's published research) are available only on Citi's portals.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_45e840e8",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "2b",
+      "numeric_value": 2.0,
+      "unit": "b",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Citi forecast - We expect Chalco's impairment loss at  $\\sim$ Rmb2bn in 4Q25 and net profit at Rmb2.9bn in 4Q25E, implying Chalco's 2025E net profit at Rmb13.8bn.",
+      "evidence_span": {
+        "start": 3699,
+        "end": 3862
+      },
+      "section_path": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations",
+      "section_heading": "See Appendix A-1 for Analyst Certification, Important Disclosures and Research Analyst Affiliations",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "We expect Chalco's impairment loss at  $\\sim$ Rmb2bn in 4Q25",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8459,
+        "calibrated": 0.8321,
+        "final": 0.8321
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_341eca33",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "target price",
+      "value": "$15.94",
+      "numeric_value": 15.94,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Our target price of HK$15.94/sh for the Chalco H-share is based on 2.81x 2026E PB, set at 2.25x SD above the historical average of 1.25x to reflect stronger-than-historical-average 2026-27E ROEs, benefitting from higher aluminum price.",
+      "evidence_span": {
+        "start": 3910,
+        "end": 4146
+      },
+      "section_path": "Valuation",
+      "section_heading": "Valuation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_fb0ddcf2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "target price",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Downside risks that could impede the stock from reaching our target price are: 1) Lower-than-expected aluminum and alumina prices;",
+      "evidence_span": {
+        "start": 4156,
+        "end": 4286
+      },
+      "section_path": "Risks",
+      "section_heading": "Risks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8379,
+        "calibrated": 0.8244,
+        "final": 0.8244
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_7e178d45",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) Higher-than-expected costs;",
+      "evidence_span": {
+        "start": 4286,
+        "end": 4317
+      },
+      "section_path": "Risks",
+      "section_heading": "Risks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-01-15T05:57:49-05:00",
+        "observation_time": 1768474669
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 4,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 4,
+      "SUPPLY_CHAIN_FACT": 1,
+      "FORECAST_FACT": 4,
+      "MACRO_POLICY_FACT": 1,
+      "VALUATION_FACT": 5
+    },
+    "avg_fact_confidence": 0.7418,
+    "high_confidence_count": 1,
+    "medium_confidence_count": 15,
+    "low_confidence_count": 4,
+    "observation_count": 0,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 4,
+    "fact_candidate_count": 280,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 7,
+      "CAPACITY_BOTTLENECK": 1,
+      "RATE_PATH": 1,
+      "WHISPER_NUMBER": 1
+    },
+    "section_index_count": 10,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 0.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 28,
+      "pattern_counts": {
+        "analyst_identity": 16,
+        "phone": 6,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2,
+        "disclaimer": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Aluminum Corporation of China (2600.HK): Takeaways from 2026 Business Outlook Call",
+    "subtitle": "CITI'S TAKE",
+    "source": "CITI",
+    "source_full_name": "Citi",
+    "publish_date_iso": "2026-01-15T05:57:49-05:00",
+    "publish_timezone": "ET",
+    "observation_time": 1768474669,
+    "analyst_names": [
+      "Jack Shang",
+      "Jack ShangCFA"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

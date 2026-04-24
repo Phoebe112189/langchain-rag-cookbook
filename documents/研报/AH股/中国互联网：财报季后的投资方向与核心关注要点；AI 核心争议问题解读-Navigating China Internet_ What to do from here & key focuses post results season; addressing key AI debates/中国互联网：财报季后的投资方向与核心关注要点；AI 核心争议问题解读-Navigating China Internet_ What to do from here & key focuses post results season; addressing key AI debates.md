@@ -8,59 +8,8 @@ We continue to rank Cloud & Data Centers as our preferred sub-sector (#1) post r
 
 What to do from here after the China internet sector's share price declines year-to-date (HSTECH -15% vs. NASDAQ of -12%, Exhibit 11) at 14X median P/E on softer earnings growth outlook at mega-caps on AI investments, concerns around free cash flows/chip depreciation for hyperscalers (China & globally) and Bytedance's disruption across music, eCommerce, local services, consumer AI/Al models/infrastructure (see our earlier 2026 outlook on a pivotal year for AI investments & defending of core positioning). We focus on the Data Center & Cloud (#1) sub-sector, given high growth certainty from token proliferation across To-B Claw/Co-worker agents and To-C assistants (i.e. tight supply-demand that has driven the recent cloud pricing increase), noting that ByteDance announced another doubling of tokens over past three months to 100bn daily tokens (vs. 50trn in Dec 2025, top 3 globally in tokens) and that Alibaba's Bailian MaaS tokens grew 6X over the period. We estimate current operating cash flow + net cash at Chinese hyperscalers can still more than fund the ongoing race to enhance competitiveness, with capex at 58% of operating cash flow for Chinese hyperscalers in 2026E (vs. US hyperscalers average at 89%). This is followed by our preference for the eCommerce & Mobility sub-sector (#2) given most attractive/discounted valuations that provide a favorable upward risk-reward skew (i.e. PDD and Full Truck Alliance both at mid-single digit ex-cash P/E multiples), with our anticipation of year-on-year profit recovery from 2H26E for Alibaba, JD and DiDi, while PDD remains a key
 
-Ronald Keung, CFA
 
-+852-2978-0856
-
-ronald.keung@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
-Lincoln Kong, CFA
-
-+852-2978-6603 lincoln.kong@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
-Timothy Zhao
-
-+852-2978-2673
-
-timothy.zhao@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
-Steve Qiu
-
-+852-2978-2672 | steve.qiu@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
-Eunice Liu
-
-+852-2978-7472 | eunice.liu@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
-Luqing Zhou
-
-+852-3465-4207 | luqing.zhou@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
-Damian Xie
-
-+852-2978-1398 damian.xie@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
-Jason Sun
-
-+852-2978-2616 | jinshi.sun@gs.com
-
-Goldman Sachs (Asia) L.L.C.
-
-Table of Contents   
+Table of Contents
 
 <table><tr><td>4Q results recap &amp; key stock ideas</td><td>8</td></tr><tr><td>Key AI developments and focus topics</td><td>17</td></tr><tr><td>China Internet sub-sector preference &amp; refreshed key stock ideas</td><td>22</td></tr><tr><td>Key numbers from 4Q results and 2026 outlook: by sub-sector</td><td>27</td></tr><tr><td>Top apps tracker: February time-spent trends at a glance</td><td>31</td></tr><tr><td>Expert meeting on China AI cloud market</td><td>40</td></tr><tr><td>Read-across from Zhipu FY25 earnings call &amp; meeting takeaways</td><td>41</td></tr><tr><td>Appendix: Links to China Internet Trip/post-results NDR takeaway notes</td><td>42</td></tr><tr><td>Price Target Methodology &amp; Risks</td><td>44</td></tr><tr><td>Disclosure Appendix</td><td>47</td></tr></table>
 
@@ -74,14 +23,14 @@ idea amongst mega-caps for the full year of 2026. Meanwhile, we expect AI to fur
 
 outperformance of independent AI companies' models vs. internet mega-caps in coding/agnostic-use tokens, strong ARR ramp-up that is indicating rising pricing power of strong-performing Chinese models, and recent high benchmarking scores of new joiners (e.g. from Xiaomi) have led to questions around the barriers of entry of the model layer, competition (whether the model layer is fragmenting for Chinese players, instead of consolidating) and paths to monetization/eventual profitability around API token businesses. Distillation, increasing understanding of SOTA agentic code underlying architecture and open source have also narrowed model/agnostic performances between players. We highlight the recent Qwen re-organization at Alibaba (with a more aligned and coherent strategy with its cloud/chip strengths in order to maximize full-stack advantages, catch up with coding/agnostic capabilities and differentiation via. recent Omni model etc.) and Tencent's AI Lab restructuring/fast pace in tapping the OpenClaw opportunity/Al talent retention, alongside focus on Weixin AI agents with imminent model launch as steps in addressing the gap.
 
-$(+/-)$ Free cash flow outlook: While sentiment on Al capex has shifted for US hyperscalers (with increased investor focus on ROI/depreciation policies given significant capex hikes), we believe China hyperscalers' much lower capex as $\%$ of operating CF (aggregate of $58\%$ for Chinese hyperscalers vs. $89\%$ at US peers, Exhibit 20) and strong net cash balance sheets support room for further capex uplifts at Alibaba and Tencent (GSe at Rmb180bn for Alibaba in FY27, up $34\%$ yoy, and Rmb100bn in 2026 for Tencent, $+25\%$ yoy). However, we note an increased focus with significantly narrower quick commerce losses will be needed for Chinese hyperscalers like Alibaba in order to fund a potential further capex uplift to sustain $>40\%$ cloud growth over the next 5 years (based on our cloud revenue-to-capex conversion framework, Exhibit 21, when annual capex eventually exceeds annual Taobao-Tmall profits of Rmb190bn).   
+$(+/-)$ Free cash flow outlook: While sentiment on Al capex has shifted for US hyperscalers (with increased investor focus on ROI/depreciation policies given significant capex hikes), we believe China hyperscalers' much lower capex as $\%$ of operating CF (aggregate of $58\%$ for Chinese hyperscalers vs. $89\%$ at US peers, Exhibit 20) and strong net cash balance sheets support room for further capex uplifts at Alibaba and Tencent (GSe at Rmb180bn for Alibaba in FY27, up $34\%$ yoy, and Rmb100bn in 2026 for Tencent, $+25\%$ yoy). However, we note an increased focus with significantly narrower quick commerce losses will be needed for Chinese hyperscalers like Alibaba in order to fund a potential further capex uplift to sustain $>40\%$ cloud growth over the next 5 years (based on our cloud revenue-to-capex conversion framework, Exhibit 21, when annual capex eventually exceeds annual Taobao-Tmall profits of Rmb190bn).
 $(+/-)$ The battle to become AI super entry-points; implications to apps/verticals: We note renewed investor concerns across global internet about the emergence of AI-native super entry-points that could pose risks to the traditional 'app' based ecosystems, with direct API/MCP/CLI connections supporting agent-to-agent interactions. We believe To-C AI super entry-points are unlikely to stimulate a larger advertising TAM, but instead drive a portion/reshuffling of existing app-based online advertising into such new app-level or OS-level assistant entry points. Besides Bytedance, Alibaba and Tencent's ongoing To-C AI app-level assistant initiatives, we expect more cooperation to come with hardware/smartphone players. We also note Xiaomi's rising unique AI ecosystem across model/agentic layers, IoT, EV and physical AI with its "Human x Car x Home" ecosystem (see related report).
 
 What is the outlook for food delivery/quick commerce competition and implications for transaction platform stocks? We see a clearer path to Meituan's food delivery eventual profit turnaround (albeit at a lower normalized long-term profit level, which is already in our base case) on the back of Meituan's continued food delivery unit economics advantage helped by a sticky user base, Alibaba's clear target to achieve quick commerce profitability in 3 years' time and the ongoing anti-involution focus by the government. Regarding SAMR's recent article sharing of 'Time to end the food delivery war', we believe this serves as an increasing focus on the 'anti-involution' campaign within the food delivery sector with proactive and systemic oversight of the competitive landscape via macro metrics (F&B CPI), month/quarter-end operating data collection from platforms, and an industry survey with restaurant merchants (with a focus on SME merchants). That said, while we do not take a view on the anti-trust investigation in the food delivery industry, we note potential read-across/previous 'anti-involution' cases from the express delivery industry, where the State and Provincial Post Bureau had set temporary market share caps by players, alongside various floor prices by provinces, that helped stabilize competition/improved industry overall pricing and profitability as a whole. For eCommerce core businesses, we note the Pinduoduo app's recent DAUs have surpassed the Taobao app (as per QuestMobile). While we note concerns around slower March retail sales (due to later resumption of businesses post-CNY) and
 
 eCommerce taxes that could weigh on small merchants' marketing growth (see Kuaishou review), we expect healthy Alibaba CMR growth for the March quarter (GSe: +5%, from 1% in Dec quarter) and improvement in PDD's online marketing growth (GSe: +7%, from 5% in 4Q25). Such sequential improvement may attributable to resilient shelf-based eCommerce growth, slower live-streaming eCommerce, PDD's Duo Duo Grocery market share gains (helped by Meituan Select's downscale) and seasonality (later CNY this year that boosted Jan-Feb growth). We estimate flat JD Retail revenue of 0% for 1Q26E (from -2% in 4Q25) on electronics & appliances leadership, yet the business will face a higher base in 1Q26 and sustained growth in general merchandise and supermarket; we estimate gradual re-acceleration into 2H26 with easier comps given the majority of government trade-in subsidies were consumed in 1H25, vs. 2H25. The sequential growth improvement, narrowing quick commerce losses, going global option value and attractive valuations lead us to lift our eCommerce & Mobility sub-sector preference to #2, with key ideas PDD and Full Truck Alliance (both at mid-single digit ex-cash P/E multiples).
 
-A tally on potential narrative changes in 2026 around going global/shareholder returns post results: Going global: We continue to see potential for the market to value substantial international businesses with improving profitability (esp. PDD's Temu). For PDD, with the current market cap (at 9X 2026E P/E) implying limited valuation ascribed to Temu, we see room for further valuation re-rating given acceleration in transaction service revenues through 2026 (from an easier base after the significant business change in 2025 and ongoing momentum for Temu to achieve US$100bn+ GMV for 2026E, per our estimates). Meanwhile, we see potential for JD to step-up its JoyBuy investments in 1H26 (currently focuses on selective European markets including Germany and France, with an official UK launch of JoyBuy in late March), yet JD and eCommerce/food delivery players have commented that 2026 total new business investments will be smaller than 2025, where we believe Alibaba, Meituan, JD and DiDi (in LatAm food delivery investments) will all see an easier base and year-on-year profit recovery over 2H 2026. Shareholder returns: Vipshop, JD, BEKE, Tencent, Full Truck Alliance, NetEase and Weibo were amongst the key companies that delivered healthy shareholder returns (via. buybacks or dividends) in 2025. We assess intention and ability for shareholder returns among our coverage companies, alongside their top line/profit growth potential, and continue to highlight Full Truck Alliance as a key shareholder return-themed stock for 2026.   
+A tally on potential narrative changes in 2026 around going global/shareholder returns post results: Going global: We continue to see potential for the market to value substantial international businesses with improving profitability (esp. PDD's Temu). For PDD, with the current market cap (at 9X 2026E P/E) implying limited valuation ascribed to Temu, we see room for further valuation re-rating given acceleration in transaction service revenues through 2026 (from an easier base after the significant business change in 2025 and ongoing momentum for Temu to achieve US$100bn+ GMV for 2026E, per our estimates). Meanwhile, we see potential for JD to step-up its JoyBuy investments in 1H26 (currently focuses on selective European markets including Germany and France, with an official UK launch of JoyBuy in late March), yet JD and eCommerce/food delivery players have commented that 2026 total new business investments will be smaller than 2025, where we believe Alibaba, Meituan, JD and DiDi (in LatAm food delivery investments) will all see an easier base and year-on-year profit recovery over 2H 2026. Shareholder returns: Vipshop, JD, BEKE, Tencent, Full Truck Alliance, NetEase and Weibo were amongst the key companies that delivered healthy shareholder returns (via. buybacks or dividends) in 2025. We assess intention and ability for shareholder returns among our coverage companies, alongside their top line/profit growth potential, and continue to highlight Full Truck Alliance as a key shareholder return-themed stock for 2026.
 Recapping the biggest debates at Tencent & Alibaba, and what could drive share prices from here: Tencent: $(+)$ AI model progress across HY 3.0's anticipated launch for April 2026 and AI applications across with the upcoming Weixin AI agent launch in 2H26 (GSe) and Claw-related agents; new games launches (recent launch of Roco Kingdom: World has reached top downloads on iOS)/ongoing rejuvenation of evergreen titles (HoK World's upcoming launch in 2Q); ongoing long runway for marketing revenue growth given lower-than-peer adload and AI adtech (read-across from Meta's sustained ad strength) and AI's empowerment to its entire core businesses and recognition of its unique evergreen games/IP values; however, also noting the recent share price weakness has likely been due to $(-)$ investor concerns
 
 over moderation/normalization of games growth over the next few quarters on base effects, slow profit growth in 2026 on AI investments, AI world models' potential threat to casual games/entry barriers, threat from ByteDance's AI Doubao agents and/or other OS-level consumer facing assistants that could disrupt the super-app era, where time-to-market becomes more important vs. the past short-form video investment cycle. Alibaba: $(+)$ potential for further positive cloud growth uplift, Qwen model team's strategic refocus and Alibaba Token Hub delivering on more commercialized AI model tokens/application growth, with realization of performance-cost advantages given unique AI full-stack infrastructure (cloud, chips); CMR growth improvement in the March quarter and sequential narrower Quick Commerce losses; while we also note recent share price weakness was likely due to $(-)$ concerns in Qwen model performance and AI talent retention given ARR-token underperformance in coding/agent vs. independents (where we believe separate standalone incentive schemes could help, e.g. peers like Doubao's AI team implement separate schemes); relatively long duration for quick commerce profit turnaround (with investors focused on whether QC losses of c.US$10bn+ could have created much higher ROI if spent on the AI side or on Taobao-Tmall's core GMV growth/competitiveness) and the group's eventual P&L ability to fund the required capex uplift (that could surpass operating cash flows) in order to sustain $>40\%$ cloud growth over the next 5 years. GS views: While we acknowledge investor concerns and medium-term risks to app traffic/behaviors and the risks of competition from ByteDance, we believe a step-up in AI investments by Alibaba (in the chip/cloud/model/application layers) and Tencent (focused around the cloud/model/application layers) will enable both companies to solidify their core businesses with incremental AI growth areas. We see favorable risk-reward for both stocks—Alibaba (at US$290bn market cap, where any AI models/chips breakthroughs could drive higher uplift to market cap, in our view referencing AI model/chip peers) with implied eCommerce business back to pre-DeepSeek valuations, and Tencent given attractive valuations near all-time trough levels (with imminent launches of models and AI agentic products over 2H26).
@@ -92,15 +41,13 @@ industries that were also subject to a $15 \%$ preferential income tax treatment
 
 Pricing as of Mar 30, 2026
 
-Exhibit 1: China Internet key stock ideas by preferred sub-sector: we lay out our refreshed key stock ideas amongst mega-caps, and large/SMID caps   
-![](images/aff2f8d02880c2572f1a8991778e6811be8453273e4657549cd5176b287925ae.jpg)  
-Source: Goldman Sachs Global Investment Research
+Exhibit 1: China Internet key stock ideas by preferred sub-sector: we lay out our refreshed key stock ideas amongst mega-caps, and large/SMID caps
+![](images/aff2f8d02880c2572f1a8991778e6811be8453273e4657549cd5176b287925ae.jpg)
 
-Exhibit 2: Key data in China Internet & AI sector at a glance   
+Exhibit 2: Key data in China Internet & AI sector at a glance
 
 <table><tr><td>China daily token consumption (trn): Proliferation of AI token volumes in China where ByteDance has been in the lead</td><td>China eCommerce app DAU (mn): PDD DAU catches up with Taobao since Feb 2026</td><td>China superapp daily timespent (mn mins): Douyin (main app) catches up with WeChat since Feb-2026</td></tr><tr><td>Daily token ▪ China overall ▪ Bytedance (tnr)16014012010080604020May 2024 Sep 2024 May 2025 Sep 2025 Dec 2025 Mar 2026</td><td>DAU (mn) — Pinduoduo — Taobao500450400350300250Jan-25Feb-25Mar-25Apr-25May-25Jun-25Jul-25Aug-25Sep-25Oct-25Nov-25Dec-25Jan-26Feb-26Mar-26</td><td>Timespent — WeChat (mn min) — Douyin (main app)4,0003,5003,0002,5002,0001,5001,000500Jan-20May-20Sep-20Jan-21May-21Sep-21Jan-22May-22Sep-22Jan-23May-23Sep-23Jan-24May-24Sep-24Jan-25Sep-25Jan-26</td></tr></table>
 
-Source: Company data, National Data Administration, QuestMobile, Data compiled by Goldman Sachs Global Investment Research
 
 # 4Q results recap & key stock ideas
 
@@ -108,9 +55,9 @@ The Chinese internet sector reported generally soft 4Q results, with transaction
 
 Given divergent share price performance YTD in China's AI & internet sector (see Exhibit 4) at a 14X median 2026E P/E (vs. flat profit outlook, with re-acceleration in 2H26E), with EPS downward revisions a bigger driver than multiple compression, we believe that EPS recovery/growth or narrative changes (e.g. valuing of AI models/chips/infrastructure, going global valuation, shareholder returns) will be key to drive further share price performance from here. We continue to see 2026 as a strategic pivot year for China internet mega-caps with the step-up of AI To-C investments (capex + opex), competition around creating AI super entry-points, and more concerted efforts in defending respective core #1 positioning.
 
-![](images/d35d76c08b755a3c9a22c2358aa417876616180e6394eae8406397ade9495898.jpg)  
-Exhibit 3: Earnings summary and market reactions   
-Pricing as of Mar 30th, 2026   
+![](images/d35d76c08b755a3c9a22c2358aa417876616180e6394eae8406397ade9495898.jpg)
+Exhibit 3: Earnings summary and market reactions
+Pricing as of Mar 30th, 2026
 Alibaba.com
 
 ![](images/637f2e080d7947870ce6c68b0b0d419d473786df6ff26387f21515397e1d6f97.jpg)
@@ -119,46 +66,44 @@ Alibaba.com
 
 ![](images/45676e2da8459059903287a91ab8ef89f9a14d2ba46070b37e9baa0c7cfaffa1.jpg)
 
-![](images/981c78594d9b3881210980720012383e4d077852bf416588db72563fb880754a.jpg)  
-Trip.   
-满帮   
+![](images/981c78594d9b3881210980720012383e4d077852bf416588db72563fb880754a.jpg)
+Trip.
+满帮
 Full Truck Alliance
 
 A
 
 balance
 
-![](images/305dde57faeebfb0f408ed5c3ce7b4d9ad45abef040fef56bcc50c519ac944ee.jpg)  
+![](images/305dde57faeebfb0f408ed5c3ce7b4d9ad45abef040fef56bcc50c519ac944ee.jpg)
 Tencent
 
-![](images/23f78b6b84fb5720843cd28b7dc57c5c4354cba497a7552f64da75f3d140436c.jpg)  
+![](images/23f78b6b84fb5720843cd28b7dc57c5c4354cba497a7552f64da75f3d140436c.jpg)
 NetEase
 
 ![](images/38f6e41d306615c5d9986c66967f599a23c6f93d6bc827b30225ddbdf53d6e19.jpg)
 
-![](images/943adbda9018a621986d9409986ad8c6eaf7c8d074f7eee7533c8e42d5daf715.jpg)  
+![](images/943adbda9018a621986d9409986ad8c6eaf7c8d074f7eee7533c8e42d5daf715.jpg)
 Pinduoduo
 
 ![](images/34e72a19c67cc43914583c520e8051a01e810bec0d684fe1a8f7c9ae727585b4.jpg)
 
-![](images/9001f87ebed5481f17e24b2061ad06fe1eff31bf2566891736dcdd664f6c9b5c.jpg)  
+![](images/9001f87ebed5481f17e24b2061ad06fe1eff31bf2566891736dcdd664f6c9b5c.jpg)
 Meituan
 
-![](images/dd94fcb7976da2fe31488b4fe6009d0ef2a86e593bf766a8ef848405e5647091.jpg)  
+![](images/dd94fcb7976da2fe31488b4fe6009d0ef2a86e593bf766a8ef848405e5647091.jpg)
 4Q25 e   t  i 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
 
-Source: Datastream, Visible Alpha Consensus Data, Goldman Sachs Global Investment Research
 
 Pricing as of Mar 27th
 
-Exhibit 4: China Internet: Share price performance and valuation   
+Exhibit 4: China Internet: Share price performance and valuation
 
 <table><tr><td>Share price performance</td><td>Market cap</td><td>Past 1-week</td><td>Past 1-month</td><td>Past 3-month</td><td>Year-to-date</td><td>1 Year</td><td>PE 26E</td><td>Rev Growth 24-26E</td><td>EPS Growth 24-26E</td></tr><tr><td>Z.AI (not covered)</td><td>42,293</td><td>6%</td><td>19%</td><td>531%</td><td>475%</td><td>NM</td><td>NA</td><td>NA</td><td>NA</td></tr><tr><td>MiniMax</td><td>39,643</td><td>-2%</td><td>31%</td><td>360%</td><td>500%</td><td>NM</td><td>NM</td><td>180%</td><td>NM</td></tr><tr><td>Kingsoft Cloud</td><td>3,749</td><td>2%</td><td>5%</td><td>27%</td><td>24%</td><td>-11%</td><td>NM</td><td>28%</td><td>NM</td></tr><tr><td>GDS Holdings</td><td>7,849</td><td>-2%</td><td>-10%</td><td>14%</td><td>5%</td><td>54%</td><td>NM</td><td>6%</td><td>NM</td></tr><tr><td>JD.com</td><td>45,504</td><td>5%</td><td>4%</td><td>-2%</td><td>-3%</td><td>-33%</td><td>11X</td><td>11%</td><td>-22%</td></tr><tr><td>TAL Education Group</td><td>6,248</td><td>-5%</td><td>-2%</td><td>-2%</td><td>-6%</td><td>-20%</td><td>16X</td><td>29%</td><td>74%</td></tr><tr><td>New Oriental</td><td>8,925</td><td>-1%</td><td>-4%</td><td>-2%</td><td>-6%</td><td>14%</td><td>13X</td><td>13%</td><td>24%</td></tr><tr><td>VNET Group</td><td>2,596</td><td>-4%</td><td>-28%</td><td>-3%</td><td>-7%</td><td>-6%</td><td>NM</td><td>21%</td><td>NM</td></tr><tr><td>KE Holdings</td><td>17,911</td><td>-4%</td><td>-13%</td><td>-6%</td><td>-5%</td><td>-28%</td><td>17X</td><td>0%</td><td>2%</td></tr><tr><td>VIPShop</td><td>11,006</td><td>5%</td><td>-9%</td><td>-17%</td><td>-9%</td><td>-2%</td><td>6X</td><td>1%</td><td>7%</td></tr><tr><td>Alibaba Health</td><td>9,847</td><td>-2%</td><td>-17%</td><td>-7%</td><td>-8%</td><td>-3%</td><td>24X</td><td>17%</td><td>26%</td></tr><tr><td>PDD</td><td>149,131</td><td>4%</td><td>-7%</td><td>-13%</td><td>-14%</td><td>-20%</td><td>9X</td><td>14%</td><td>0%</td></tr><tr><td>JD Health</td><td>19,662</td><td>-1%</td><td>-14%</td><td>-17%</td><td>-14%</td><td>45%</td><td>21X</td><td>25%</td><td>20%</td></tr><tr><td>Meituan</td><td>68,412</td><td>9%</td><td>4%</td><td>-17%</td><td>-18%</td><td>-47%</td><td>NM</td><td>11%</td><td>-78%</td></tr><tr><td>Xiaomi</td><td>107,883</td><td>-1%</td><td>-7%</td><td>-16%</td><td>-18%</td><td>-36%</td><td>26X</td><td>18%</td><td>4%</td></tr><tr><td>Alibaba</td><td>294,464</td><td>0%</td><td>-19%</td><td>-19%</td><td>-21%</td><td>-10%</td><td>19X</td><td>8%</td><td>-15%</td></tr><tr><td>Tongcheng-Elong</td><td>5,236</td><td>-4%</td><td>-11%</td><td>-17%</td><td>-19%</td><td>-7%</td><td>10X</td><td>15%</td><td>19%</td></tr><tr><td>Tencent</td><td>610,734</td><td>-3%</td><td>-6%</td><td>-18%</td><td>-21%</td><td>-3%</td><td>14X</td><td>14%</td><td>16%</td></tr><tr><td>NetEase</td><td>69,361</td><td>-4%</td><td>-6%</td><td>-21%</td><td>-26%</td><td>7%</td><td>12X</td><td>8%</td><td>11%</td></tr><tr><td>Baidu</td><td>37,896</td><td>-5%</td><td>-18%</td><td>-13%</td><td>-28%</td><td>10%</td><td>14X</td><td>1%</td><td>-14%</td></tr><tr><td>Full Truck Alliance</td><td>8,666</td><td>-3%</td><td>-16%</td><td>-28%</td><td>-28%</td><td>-39%</td><td>12X</td><td>3%</td><td>14%</td></tr><tr><td>Kuaishou</td><td>25,086</td><td>-14%</td><td>-31%</td><td>-29%</td><td>-30%</td><td>-19%</td><td>10X</td><td>8%</td><td>1%</td></tr><tr><td rowspan="2">DiDi Global Trip.com</td><td>18,480</td><td>-10%</td><td>-14%</td><td>-31%</td><td>-32%</td><td>-24%</td><td>68X</td><td>12%</td><td>-41%</td></tr><tr><td>30,814</td><td>-5%</td><td>-10%</td><td>-33%</td><td>-35%</td><td>-26%</td><td>12X</td><td>18%</td><td>7%</td></tr><tr><td>Kanzhun</td><td>6,277</td><td>-4%</td><td>-19%</td><td>-38%</td><td>-37%</td><td>-35%</td><td>11X</td><td>15%</td><td>20%</td></tr><tr><td>Tencent Music Entertainment</td><td>15,251</td><td>-5%</td><td>-33%</td><td>-44%</td><td>-45%</td><td>-32%</td><td>11X</td><td>研报数据加</td><td>17%</td></tr><tr><td>Median</td><td>17,911</td><td>-3%</td><td>-11%</td><td>-17%</td><td>-18%</td><td>-11%</td><td>14X</td><td>14%</td><td>7%</td></tr><tr><td colspan="10">OTA</td></tr><tr><td colspan="10">eCommerce</td></tr><tr><td colspan="10">Game</td></tr><tr><td colspan="10">Education</td></tr><tr><td colspan="10">Vertical</td></tr><tr><td colspan="10">Local services</td></tr><tr><td colspan="10">Healthcare tech</td></tr><tr><td colspan="10">Cloud/Data Center</td></tr><tr><td colspan="10">LLM</td></tr></table>
 
-Source: Company data, Goldman Sachs Global Investment Research
 
-![](images/b80dae4722e5de4fcea8b75f2cbc22b147426e7d3ea70bdcda968bef718db134.jpg)  
-Exhibit 5: Forward free cash flow estimate revisions (BBG consensus) at Chinese hyperscalers Tencent & Alibaba vs. US peers  
+![](images/b80dae4722e5de4fcea8b75f2cbc22b147426e7d3ea70bdcda968bef718db134.jpg)
+Exhibit 5: Forward free cash flow estimate revisions (BBG consensus) at Chinese hyperscalers Tencent & Alibaba vs. US peers
 US$bn
 
 ![](images/9e658204d33ea6b2b24e464277d036c3cc885c454425ef39689899f301a0b373.jpg)
@@ -169,57 +114,47 @@ US$bn
 
 ![](images/013fd11562535a86541c590a8121bfe59aee747060ff0ecc17b4eb87bf2097de.jpg)
 
-![](images/a703305fef1b8f88ec4ff478198595bbf5d416044a17b0765859fb3eebc66ef6.jpg)  
-Source: Bloomberg
+![](images/a703305fef1b8f88ec4ff478198595bbf5d416044a17b0765859fb3eebc66ef6.jpg)
 
-Exhibit 6: Summary of ByteDance'disruption across verticals   
-![](images/332ce965eade51cd2bd72d4389590ce8f7718e5d7c19047c0fe01fdf5d4c70c4.jpg)  
+Exhibit 6: Summary of ByteDance'disruption across verticals
+![](images/332ce965eade51cd2bd72d4389590ce8f7718e5d7c19047c0fe01fdf5d4c70c4.jpg)
 Douyin/Bytedance's (Not Covered) relevant operating metrics (GMV/GTV) are calculated by analyzing the industry and companies that we cover, and then extrapolating them to Douyin/Bytedance.
 
 Exhibit 7: 2025 shareholder returns as % of market cap
 
 For YMM and VIPShop, based on companies' disclosed 2026 shareholder return plans, total shareholder return as % of latest market cap (on Mar 31) will reach $5\%$ and $11\%$ , respectively
 
-2025 Shareholder return as % of market cap   
-![](images/bd586951fde91b12d9e0651e4219a40aadbee4066715cb81c947f44fa1ad9787.jpg)  
-Source: Company data, Data compiled by Goldman Sachs Global Investment Research
+2025 Shareholder return as % of market cap
+![](images/bd586951fde91b12d9e0651e4219a40aadbee4066715cb81c947f44fa1ad9787.jpg)
 
-Exhibit 8: eCommerce & Local services industry (Alibaba, JD, PDD, Meituan) net profit growth trend   
-![](images/6f74ae9fc8b7fe00e0508e3438b8ad2034bfd7eca74511551a36e4f778e4c4e0.jpg)  
-Source: Company data, Goldman Sachs Global Investment Research
+Exhibit 8: eCommerce & Local services industry (Alibaba, JD, PDD, Meituan) net profit growth trend
+![](images/6f74ae9fc8b7fe00e0508e3438b8ad2034bfd7eca74511551a36e4f778e4c4e0.jpg)
 
-Exhibit 9: Internet sector revenue and net profit growth trend   
-![](images/49e85995c3c00bda8b7f0748b10292ba31f97dbf3f32725ac120eea1c10a3ed8.jpg)  
-Source: Company data, Goldman Sachs Global Investment Research
+Exhibit 9: Internet sector revenue and net profit growth trend
+![](images/49e85995c3c00bda8b7f0748b10292ba31f97dbf3f32725ac120eea1c10a3ed8.jpg)
 
-Exhibit 10: Internet sector (excl. Alibaba, JD, PDD, Meituan) revenue and net profit growth trend   
-![](images/cb4b0b98b4f129ef093a47c94015f95299d22f187043cde008ffb72266bf9bb9.jpg)  
-Source: Company data, Goldman Sachs Global Investment Research
+Exhibit 10: Internet sector (excl. Alibaba, JD, PDD, Meituan) revenue and net profit growth trend
+![](images/cb4b0b98b4f129ef093a47c94015f95299d22f187043cde008ffb72266bf9bb9.jpg)
 
-Exhibit 11: China Internet vs. U.S. Internet: 12-month forward PE valuation: China internet is currently trading at 14X median forward 12-m non-GAAP P/E vs. US at 21X GAAP median):   
-![](images/a6e48df9b94ce643a9e81691143c11f5cff4164a25971002637ae901eacd6550.jpg)  
-Source: Bloomberg
+Exhibit 11: China Internet vs. U.S. Internet: 12-month forward PE valuation: China internet is currently trading at 14X median forward 12-m non-GAAP P/E vs. US at 21X GAAP median):
+![](images/a6e48df9b94ce643a9e81691143c11f5cff4164a25971002637ae901eacd6550.jpg)
 
-Exhibit 12: GAAP P/E comparison indicates a small valuation gap between China and US mega-cap internet companies   
-![](images/78bbadebaec69e225aa1b877933e13a5c33067eaf18545b6ee303b7f3aa4c042.jpg)  
-Source: Bloomberg
+Exhibit 12: GAAP P/E comparison indicates a small valuation gap between China and US mega-cap internet companies
+![](images/78bbadebaec69e225aa1b877933e13a5c33067eaf18545b6ee303b7f3aa4c042.jpg)
 
-Exhibit 13: Cloud revenue outlook of major Chinese cloud service providers   
-Rmb bn   
+Exhibit 13: Cloud revenue outlook of major Chinese cloud service providers
+Rmb bn
 
 <table><tr><td>Cloud revenue (Rmb bn)</td><td>2023</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td></tr><tr><td>Alibaba Cloud (external)</td><td>78</td><td>84</td><td>107</td><td>147</td><td>185</td></tr><tr><td>Tencent Cloud</td><td>35</td><td>38</td><td>41</td><td>49</td><td>58</td></tr><tr><td>Baidu Cloud</td><td>19</td><td>22</td><td>27</td><td>34</td><td>42</td></tr><tr><td>ByteDance Cloud</td><td>5</td><td>12</td><td>25</td><td>40</td><td>58</td></tr><tr><td>Kingsoft Cloud</td><td>7</td><td>8</td><td>10</td><td>12</td><td>15</td></tr><tr><td>YoY (%)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Alibaba Cloud</td><td>0%</td><td>8%</td><td>28%</td><td>38%</td><td>26%</td></tr><tr><td>Tencent Cloud</td><td>6%</td><td>7%</td><td>8%</td><td>20%</td><td>18%</td></tr><tr><td>Baidu Cloud</td><td>6%</td><td>18%</td><td>22%</td><td>27%</td><td>23%</td></tr><tr><td>ByteDance Cloud</td><td>127%</td><td>140%</td><td>108%</td><td>60%</td><td>45%</td></tr><tr><td>Kingsoft Cloud</td><td>-14%</td><td>10%</td><td>23%</td><td>29%</td><td>24%</td></tr></table>
 
-Source: Company data, LatePost, Goldman Sachs Global Investment Research
 
-Exhibit 15: Impact of every $1\%$ increase in income tax rate on 2026E adj. net profit   
+Exhibit 15: Impact of every $1\%$ increase in income tax rate on 2026E adj. net profit
 
 <table><tr><td></td><td colspan="2">For every 1% increase in income tax rate</td></tr><tr><td></td><td>As % of 2026 net profit</td><td>Impact on NP growth rate</td></tr><tr><td>TCOM</td><td>-1.0%</td><td>-0.6%</td></tr><tr><td>Tencent</td><td>-1.1%</td><td>-1.1%</td></tr><tr><td>YMM</td><td>-1.1%</td><td>-1.1%</td></tr><tr><td>Netease</td><td>-1.1%</td><td>-1.2%</td></tr><tr><td>PDD</td><td>-1.1%</td><td>-1.2%</td></tr><tr><td>Vipshop</td><td>-1.2%</td><td>-1.3%</td></tr><tr><td>JD</td><td>-1.2%</td><td>-1.2%</td></tr><tr><td>Alibaba</td><td>-1.0%</td><td>-1.1%</td></tr></table>
 
-Source: Goldman Sachs Global Investment Research
 
-Exhibit 14: Implied effective tax rate for China Internet companies (FY26E)   
-![](images/92b295fd0aec587717d367a64bd96f85eea5ffce90e09c38934636ce400f2108.jpg)  
-Source: Goldman Sachs Global Investment Research
+Exhibit 14: Implied effective tax rate for China Internet companies (FY26E)
+![](images/92b295fd0aec587717d367a64bd96f85eea5ffce90e09c38934636ce400f2108.jpg)
 
 # Exhibit 16: China Internet 4Q25 snapshot: Price action post results, Fundamentals, Valuation, 4Q beat & miss, FY26 GSe revisions
 
@@ -229,10 +164,9 @@ Pricing as of 26 March, FY26 revisions based on GSe (time horizon: post 4Q25 ear
 
 Note: TCOM is covered by Simon Cheung
 
-Source: Company data, Goldman Sachs Global Investment Research
 
-Exhibit 17: China Internet comps table   
-Pricing as of Mar 27, 2026   
+Exhibit 17: China Internet comps table
+Pricing as of Mar 27, 2026
 
 <table><tr><td rowspan="2">Company</td><td rowspan="2">Primary Analyst</td><td rowspan="2">Ticker</td><td rowspan="2">fx</td><td rowspan="2">Last Price</td><td rowspan="2">Target Price</td><td rowspan="2">+/- Side</td><td rowspan="2">Rating</td><td rowspan="2">Mkt Cap (US$mn)</td><td>Net Cash % of Mkt Cap</td><td colspan="2">PE n-Gap</td><td colspan="2">ex-cash PE n-Gap</td></tr><tr><td>Cap</td><td>25E</td><td>26E</td><td>25E</td><td>26E</td></tr><tr><td colspan="14">China Internet</td></tr><tr><td>Alibaba</td><td>Ronald Keung, CFA</td><td>BABA</td><td>$</td><td>122.69</td><td>186.00</td><td>51.6%</td><td>Buy</td><td>294,464</td><td>9.7%</td><td>22.92</td><td>18.9x</td><td>20.7x</td><td>17.1x</td></tr><tr><td>Alibaba HK</td><td>Ronald Keung, CFA</td><td>9988.HK</td><td>HKS</td><td>122.60</td><td>180.00</td><td>46.8%</td><td>Buy</td><td>300,544</td><td>9.5%</td><td>22.8x</td><td>19.3x</td><td>20.7x</td><td>17.5x</td></tr><tr><td>Alibaba Health</td><td>Lincoln Kong, CFA</td><td>0241.HK</td><td>HKS</td><td>4.78</td><td>5.20</td><td>8.8%</td><td>Neutral</td><td>9,847</td><td>15.2%</td><td>31.9x</td><td>23.8x</td><td>26.7x</td><td>20.0x</td></tr><tr><td>Autohome</td><td>Timothy Zhao</td><td>ATHM</td><td>$</td><td>16.92</td><td>20.00</td><td>18.2%</td><td>Neutral</td><td>1,986</td><td>15.7%</td><td>14.2x</td><td>10.2x</td><td>12.0x</td><td>8.6x</td></tr><tr><td>Autohome HK</td><td>Timothy Zhao</td><td>2518.HK</td><td>HKS</td><td>33.88</td><td>39.00</td><td>15.1%</td><td>Neutral</td><td>2,031</td><td>15.3%</td><td>14.1x</td><td>10.4x</td><td>12.0x</td><td>8.8x</td></tr><tr><td>Baidu</td><td>Lincoln Kong, CFA</td><td>BIDU</td><td>$</td><td>108.12</td><td></td><td>#VALUE! Not Rated</td><td>37,896</td><td>13.5%</td><td>13.0x</td><td>13.6x</td><td>11.5x</td><td>12.0x</td><td></td></tr><tr><td>Baidu HK</td><td>Lincoln Kong, CFA</td><td>9888.HK</td><td>HKS</td><td>108.40</td><td></td><td>#VALUE! Not Rated</td><td>38,807</td><td>13.3%</td><td>13.0x</td><td>13.9x</td><td>11.5x</td><td>12.3x</td><td></td></tr><tr><td>Beijing Sinnet Technology Co Ltd.</td><td>Timothy Zhao</td><td>300383.SZ</td><td>Rmb</td><td>17.33</td><td>12.00</td><td>-30.8%</td><td>Sell</td><td>4,508</td><td>-25.8%</td><td>NM</td><td>NM</td><td>NM</td><td>NM</td></tr><tr><td>Billibili</td><td>Lincoln Kong, CFA</td><td>BILI</td><td>$</td><td>22.33</td><td>32.30</td><td>44.6%</td><td>Buy</td><td>9,343</td><td>28.7%</td><td>27.3x</td><td>20.7x</td><td>20.9x</td><td>15.8x</td></tr><tr><td>Billibili HK</td><td>Lincoln Kong, CFA</td><td>9626.HK</td><td>HKS</td><td>179.40</td><td>252.00</td><td>40.5%</td><td>Buy</td><td>9,584</td><td>23.1%</td><td>27.5x</td><td>21.2x</td><td>21.1x</td><td>16.3x</td></tr><tr><td>Damai Entertainment</td><td>Lincoln Kong, CFA</td><td>1060.HK</td><td>HKS</td><td>0.65</td><td>1.07</td><td>64.6%</td><td>Buy</td><td>2,462</td><td>16.3%</td><td>29.2x</td><td>16.3x</td><td>24.4x</td><td>13.7x</td></tr><tr><td>DiDi Global</td><td>Ronald Keung, CFA</td><td>DIDIY</td><td>$</td><td>3.78</td><td>6.70</td><td>77.2%</td><td>Buy</td><td>18,480</td><td>-0.7%</td><td>23.5x</td><td>68.4x</td><td>23.6x</td><td>68.9x</td></tr><tr><td>East Buy</td><td>Timothy Zhao</td><td>1797.HK</td><td>HKS</td><td>26.02</td><td>10.90</td><td>-58.1%</td><td>Sell</td><td>3,597</td><td>12.1%</td><td>42.7x</td><td>39.0x</td><td>37.5x</td><td>34.2x</td></tr><tr><td>Focus Media Information Technolog</td><td>Lincoln Kong, CFA</td><td>002027.SZ</td><td>Rmb</td><td>6.45</td><td>8.90</td><td>38.0%</td><td>Buy</td><td>13,480</td><td>1.5%</td><td>17.3x</td><td>15.2x</td><td>17.1x</td><td>15.0x</td></tr><tr><td>Full Truck Alliance</td><td>Ronald Keung, CFA</td><td>YMM</td><td>$</td><td>8.07</td><td>12.50</td><td>54.9%</td><td>Buy</td><td>8,666</td><td>4.8%</td><td>19.0x</td><td>11.8x</td><td>11.0x</td><td>6.9x</td></tr><tr><td>G-bits</td><td>Lincoln Kong, CFA</td><td>603444.SS</td><td>Rmb</td><td>371.10</td><td>347.00</td><td>-6.5%</td><td>Sell</td><td>3,869</td><td>15.0%</td><td>16.1x</td><td>16.1x</td><td>13.7x</td><td>13.7x</td></tr><tr><td>GDS Holdings</td><td>Timothy Zhao</td><td>GDS</td><td>$</td><td>40.40</td><td>55.00</td><td>36.1%</td><td>Buy</td><td>7,849</td><td>-8.2%</td><td>48.0x</td><td>NM</td><td>76.0x</td><td>NM</td></tr><tr><td>GDS Holdings</td><td>Timothy Zhao</td><td>9698.HK</td><td>HKS</td><td>41.74</td><td>54.00</td><td>29.4%</td><td>Buy</td><td>8,283</td><td>-5.1%</td><td>48.5x</td><td>NM</td><td>75.2x</td><td>NM</td></tr><tr><td>Gaotu Techedu</td><td>Timothy Zhao</td><td>GOTU</td><td>$</td><td>1.88</td><td>2.50</td><td>33.0%</td><td>Neutral</td><td>457</td><td>-13.63%</td><td>NM</td><td>NM</td><td>NM</td><td>NM</td></tr><tr><td>IQIYI</td><td>Lincoln Kong, CFA</td><td>IQ</td><td>$</td><td>1.20</td><td>1.80</td><td>50.0%</td><td>Neutral</td><td>1,176</td><td>-50.6%</td><td>52.2x</td><td>12.0x</td><td>99.4x</td><td>22.9x</td></tr><tr><td>JD.com</td><td>Ronald Keung, CFA</td><td>JD</td><td>$</td><td>28.70</td><td>43.00</td><td>49.8%</td><td>Buy</td><td>45,504</td><td>68.2%</td><td>13.7x</td><td>10.6x</td><td>4.4x</td><td>3.4x</td></tr><tr><td>JD.com HK</td><td>Ronald Keung, CFA</td><td>9618.HK</td><td>HKS</td><td>113.70</td><td>169.00</td><td>48.6%</td><td>Buy</td><td>46,032</td><td>68.4%</td><td>13.6x</td><td>10.7x</td><td>4.5x</td><td>3.5x</td></tr><tr><td>JD Health</td><td>Lincoln Kong, CFA</td><td>6618.HK</td><td>HKS</td><td>48.68</td><td>66.00</td><td>35.6%</td><td>Buy</td><td>19,662</td><td>39.5%</td><td>21.3x</td><td>20.5x</td><td>12.9x</td><td>12.4x</td></tr><tr><td>JD Industrials</td><td>Ronald Keung, CFA</td><td>7618.HK</td><td>HKS</td><td>12.55</td><td>17.00</td><td>35.5%</td><td>Buy</td><td>4,021</td><td>48.3%</td><td>29.4x</td><td>18.5x</td><td>15.2x</td><td>9.5x</td></tr><tr><td>Kanzhun</td><td>Timothy Zhao</td><td>BZ</td><td>$</td><td>13.13</td><td>21.00</td><td>59.9%</td><td>Buy</td><td>6,277</td><td>5.2%</td><td>17.4x</td><td>10.9x</td><td>8.5x</td><td>5.3x</td></tr><tr><td>Kanzhun</td><td>Timothy Zhao</td><td>2076.HK</td><td>HKS</td><td>18.00</td><td>82.00</td><td>52.7%</td><td>Buy</td><td>6,509</td><td>48.4%</td><td>17.3x</td><td>11.4x</td><td>8.8x</td><td>5.8x</td></tr><tr><td>KE Holdings</td><td>Timothy Zhao</td><td>BEKE S*</td><td>$</td><td>15.32</td><td>19.00</td><td>24.0%</td><td>Neutral</td><td>17,911</td><td>58.0%</td><td>31.0x</td><td>17.3x</td><td>14.6x</td><td>8.1x</td></tr><tr><td>KE Holdings</td><td>Timothy Zhao</td><td>2498.HK</td><td>HKS</td><td>40.36</td><td>50.00</td><td>23.9%</td><td>Neutral</td><td>18,073</td><td>58.5%</td><td>30.0x</td><td>16.8x</td><td>14.2x</td><td>8.0x</td></tr><tr><td>Kingsoft Cloud</td><td>Timothy Zhao</td><td>KC</td><td>$</td><td>13.59</td><td>17.70</td><td>30.2%</td><td>Buy</td><td>3,749</td><td>-0.7%</td><td>NM</td><td>NM</td><td>NM</td><td>NM</td></tr><tr><td>Kuaishou</td><td>Lincoln Kong, CFA</td><td>1024.HK</td><td>$</td><td>46.08</td><td>75.00</td><td>62.8%</td><td>Buy</td><td>25,086</td><td>-0.4%</td><td>12.3x</td><td>10.0x</td><td>12.0x</td><td>10.1x</td></tr><tr><td>Meituan</td><td>Ronald Keung, CFA</td><td>3690.HK</td><td>HKS</td><td>85.90</td><td>112.00</td><td>30.4%</td><td>Buy</td><td>68,412</td><td>38.4%</td><td>NM</td><td>NM</td><td>NM</td><td>NM</td></tr><tr><td>Mango</td><td>Lincoln Kong, CFA</td><td>300413.SZ</td><td>Rmb</td><td>20.63</td><td>18.00</td><td>-12.7%</td><td>Sell</td><td>5,585</td><td>10.6%</td><td>33.5x</td><td>23.1x</td><td>29.9x</td><td>20.6x</td></tr><tr><td>Mina Yuan Cloud</td><td>Timothy Zhao</td><td>0909.HK</td><td>HKS</td><td>2.12</td><td>2.60</td><td>22.6%</td><td>Neutral</td><td>496</td><td>88.9%</td><td>NM</td><td>54.7x</td><td>NM</td><td>7.7x</td></tr><tr><td>Minimax</td><td>Ronald Keung, CFA</td><td>0100.HK</td><td>HKS</td><td>990.00</td><td>1000.00</td><td>1.0%</td><td>Neutral</td><td>39,643</td><td>1.2%</td><td>NM</td><td>NM</td><td>NM</td><td>NM</td></tr><tr><td>NetEase</td><td>Lincoln Kong, CFA</td><td>NTES</td><td>$</td><td>109.26</td><td>164.00</td><td>50.3%</td><td>Buy</td><td>69,361</td><td>30.2%</td><td>15.3x</td><td>12.3x</td><td>10.7x</td><td>8.6x</td></tr><tr><td>NetEase HK</td><td>Lincoln Kong, CFA</td><td>9999.HK</td><td>HKS</td><td>173.10</td><td>257.00</td><td>48.5%</td><td>Buy</td><td>70,150</td><td>29.9%</td><td>15.4x</td><td>12.1x</td><td>10.8x</td><td>8.5x</td></tr><tr><td>New Oriental</td><td>Timothy Zhao</td><td>EDU</td><td>$</td><td>54.48</td><td>66.00</td><td>21.1%</td><td>Neutral</td><td>8,925</td><td>58.3%</td><td>14.6x</td><td>12.9x</td><td>6.1x</td><td>5.4x</td></tr><tr><td>New Oriental</td><td>Timothy Zhao</td><td>9901.HK</td><td>HKS</td><td>43.72</td><td>51.00</td><td>16.7%</td><td>Neutral</td><td>9,145</td><td>58.9%</td><td>14.6x</td><td>14.9x</td><td>6.1x</td><td>5.4x</td></tr><tr><td>Offn Education</td><td>Timothy Zhao</td><td>002607.SZ</td><td>Rmb</td><td>2.65</td><td>1.50</td><td>-43.4%</td><td>Sell</td><td>2,365</td><td>-2.2%</td><td>NM</td><td>40.3x</td><td>NM</td><td>41.2x</td></tr><tr><td>Perfect World</td><td>Lincoln Kong, CFA</td><td>002624.SZ</td><td>Rmb</td><td>18.22</td><td>14.50</td><td>-20.4%</td><td>Neutral</td><td>5,115</td><td>7.2%</td><td>49.6x</td><td>25.1x</td><td>46.0x</td><td>23.3x</td></tr><tr><td>Pinduoduo</td><td>Ronald Keung, CFA</td><td>PDD</td><td>$</td><td>99.81</td><td>158.00</td><td>58.3%</td><td>Buy</td><td>149,131</td><td>38.8%</td><td>11.5x</td><td>8.7x</td><td>7.0x</td><td>5.3x</td></tr><tr><td>SUMeVision</td><td>Timothy Zhao</td><td>1686.HK</td><td>HKS</td><td>5.66</td><td>7.70</td><td>36.0%</td><td>Buy</td><td>1,706</td><td>45.4%</td><td>11.5x</td><td>19.1x</td><td>7.0x</td><td>5.3x</td></tr><tr><td>TAL Education Group</td><td>Timothy Zhao</td><td>TAL</td><td>$</td><td>10.82</td><td>16.90</td><td>56.2%</td><td>Buy</td><td>6,248</td><td>68.7%</td><td>18.9x</td><td>15.8x</td><td>7.4x</td><td>6.2x</td></tr><tr><td>Tencent</td><td>Ronald Keung, CFA</td><td>0700.HK</td><td>HKS</td><td>493.40</td><td>700.00</td><td>41.9%</td><td>Buy</td><td>610,734</td><td>1.1%</td><td>17.7x</td><td>14.4x</td><td>17.6x</td><td>14.2x</td></tr><tr><td>Tencent Music Entertainment</td><td>Lincoln Kong, CFA</td><td>1698.HK</td><td>HKS</td><td>38.38</td><td>69.00</td><td>79.8%</td><td>Buy</td><td>15,251</td><td>52.4%</td><td>21.0x</td><td>10.5x</td><td>14.2x</td><td>7.1x</td></tr><tr><td>Tencent Music Entertainment</td><td>Lincoln Kong, CFA</td><td>TME</td><td>$</td><td>9.43</td><td>17.60</td><td>86.6%</td><td>Buy</td><td>14,675</td><td>58.7%</td><td>20.9x</td><td>10.1x</td><td>13.9x</td><td>6.7x</td></tr><tr><td>Tongcheng-Elong</td><td>Simon Cheung, CFA</td><td>0780.HK</td><td>HKS</td><td>18.63</td><td>29.00</td><td>55.7%</td><td>Buy</td><td>5,236</td><td>4.2%</td><td>13.3x</td><td>10.0x</td><td>12.7x</td><td>9.6x</td></tr><tr><td>Trip.com</td><td>Simon Cheung, CFA</td><td>TCOM</td><td>$</td><td>48.49</td><td>83.00</td><td>71.2%</td><td>Buy</td><td>30,814</td><td>7.0%</td><td>10.4x</td><td>11.5x</td><td>9.7x</td><td>10.7x</td></tr><tr><td>Trip.com HK</td><td>Simon Cheung, CFA</td><td>9961.HK</td><td>HKS</td><td>391.00</td><td>650.00</td><td>66.2%</td><td>Buy</td><td>31,723</td><td>5.8%</td><td>10.4x</td><td>11.9x</td><td>9.7x</td><td>11.1x</td></tr><tr><td>Tuhu</td><td>Timothy Zhao</td><td>9690.HK</td><td>HKS</td><td>13.29</td><td>20.60</td><td>55.0%</td><td>Buy</td><td>1,556</td><td>68.4%</td><td>13.3x</td><td>10.9x</td><td>4.5x</td><td>3.7x</td></tr><tr><td>Tuya</td><td>Timothy Zhao</td><td>TUYA</td><td>$</td><td>2.33</td><td>3.40</td><td>45.9%</td><td>Buy</td><td>1,435</td><td>72.0%</td><td>19.4x</td><td>18.2x</td><td>5.4x</td><td>5.1x</td></tr><tr><td>VIPShop</td><td>Ronald Keung, CFA</td><td>VIPS</td><td>$</td><td>16.11</td><td>20.00</td><td>24.1%</td><td>Neutral</td><td>11,006</td><td>30.6%</td><td>6.8x</td><td>6.0x</td><td>4.7x</td><td>4.2x</td></tr><tr><td>VNET Group</td><td>Timothy Zhao</td><td>VNET</td><td>$</td><td>8.45</td><td>15.50</td><td>83.4%</td><td>Buy</td><td>2,596</td><td>-9.5%</td><td>NM</td><td>NM</td><td>NM</td><td>NM</td></tr><tr><td>Weibo</td><td>Timothy Zhao</td><td>WB</td><td>$</td><td>8.58</td><td>8.70</td><td>1.4%</td><td>Neutral</td><td>2,311</td><td>23.4%</td><td>6.2x</td><td>5.5x</td><td>4.8x</td><td>4.2x</td></tr><tr><td>Weibo HK</td><td>Timothy Zhao</td><td>9898.HK</td><td>HKS</td><td>67.60</td><td>68.00</td><td>0.6%</td><td>Neutral</td><td>2,325</td><td>23.3%</td><td>6.3x</td><td>5.5x</td><td>4.8x</td><td>4.2x</td></tr><tr><td>Weimob</td><td>Timothy Zhao</td><td>2013.HK</td><td>HKS</td><td>1.50</td><td>1.95</td><td>30.0%</td><td>Neutral</td><td>686</td><td>5.9%</td><td>NM</td><td>39.6x</td><td>NM</td><td>37.3x</td></tr><tr><td>XD</td><td>Lincoln Kong, CFA</td><td>2400.HK</td><td>HKS</td><td>63.90</td><td>85.40</td><td>33.6%</td><td>Neutral</td><td>3,851</td><td>14.3%</td><td>19.4x</td><td>15.3x</td><td>16.6x</td><td>13.1x</td></tr><tr><td>Xiaomi</td><td>Timothy Zhao</td><td>1810.HK</td><td>HKS</td><td>33.00</td><td>41.00</td><td>24.2%</td><td>Buy</td><td>107,883</td><td>21.7%</td><td>30.6x</td><td>26.3x</td><td>23.9x</td><td>20.6x</td></tr><tr><td>Zhihu</td><td>Lincoln Kong, CFA</td><td>ZH</td><td>$</td><td>2.61</td><td>4.30</td><td>64.8%</td><td>Neutral</td><td>133</td><td>28.9%</td><td>50.2%</td><td>NM</td><td>-94.4x</td><td>NM</td></tr><tr><td>37 Interactive</td><td>Lincoln Kong, CFA</td><td>002555.SZ</td><td>Rmb</td><td>21.59</td><td>19.60</td><td>-9.2%</td><td>Neutral</td><td>6,929</td><td>12.9%</td><td>16.3x</td><td>15.4x</td><td>14.2x</td><td>13.4x</td></tr></table>
 
@@ -242,105 +176,86 @@ Target prices on a 12m timeframe
 
 # Our views on key themes
 
-Exhibit 18: Our earlier prediction of key AI themes for 2026   
+Exhibit 18: Our earlier prediction of key AI themes for 2026
 
 <table><tr><td>Key themes</td></tr><tr><td>1. Al/adtech to drive further advertising budgets shifts to ROI-based ads, new AEO/GEO marketing strategies, where we expect further higher adoption/penetration of Tencent AIM+ and Alibaba Quanzhantui ROI-based products to name a few</td></tr><tr><td>2. AI models competition shifting to agentic functions, around coding, unified multi-modal, 3D world models, long-chain agentic capabilities and further cost-efficient architectures</td></tr><tr><td>3. Proliferation of To-C chatbots/all-round assistants/Al agents in super-apps, and the impact to app user traffic in the longer-term</td></tr><tr><td>4. Access to next-generation chips to determine the gap between Chinese vs. the US top AI models over the next 12-18 months, with increasing domestic chip contribution/development from hyperscalers</td></tr><tr><td>5. The eventual AI model industry landscape, from open-source to open+closed source models ahead with increased monetization</td></tr><tr><td>6. Continued hypergrowth of AI inference demand/tokens driving cloud revenue growth and data center demand, driven by both To-C and To-B demand.</td></tr></table>
 
-Source: Company data, Goldman Sachs Global Investment Research
 
 # Al capex/infrastructure: Our latest China hyperscaler capex forecasts and capex-to-cloud revenue framework
 
-Exhibit 19: Historical and projected capex for major US & China cloud service providers US\$bn   
-![](images/dd95b48d5504899c171b88422deee2ff2fcf12e75e6ce0c1aeba6d4b0b118876.jpg)  
+Exhibit 19: Historical and projected capex for major US & China cloud service providers US\$bn
+![](images/dd95b48d5504899c171b88422deee2ff2fcf12e75e6ce0c1aeba6d4b0b118876.jpg)
 We calculate Bytedance's (Not Covered) relevant operating metrics by analyzing the industry and companies that we cover, and then extrapolating them to Bytedance.
 
-Exhibit 20: Capex to operating cash flow ratio is still healthy for China hyperscalers   
-![](images/8c58074717f3913ca66f9957eacd6389208c28a7321c4b74f8c7123329925fea.jpg)  
-Source: Company data, Goldman Sachs Global Investment Research   
-Source: Company data, Goldman Sachs Global Investment Research
+Exhibit 20: Capex to operating cash flow ratio is still healthy for China hyperscalers
+![](images/8c58074717f3913ca66f9957eacd6389208c28a7321c4b74f8c7123329925fea.jpg)
+![](images/01630bd46b3d7cee5396be42d2eee42cd66db21074d3dd4419368f06d9ddb76a.jpg)
+Exhibit 21: Alibaba capex-to-revenue conversion ratio vs. Amazon and Google
+Rolling 12m incremental cloud revenue/rolling 12m capex (lagged by 1 quarter)
+We benchmark Alibaba external cloud revenue growth to Google and Amazon Cloud (lagged c.2 years)
 
-![](images/01630bd46b3d7cee5396be42d2eee42cd66db21074d3dd4419368f06d9ddb76a.jpg)  
-Exhibit 21: Alibaba capex-to-revenue conversion ratio vs. Amazon and Google   
-Rolling 12m incremental cloud revenue/rolling 12m capex (lagged by 1 quarter)   
-Capex-to-revenue conversion   
-We benchmark Alibaba external cloud revenue growth to Google and Amazon Cloud (lagged c.2 years)   
-Source: Company data, Goldman Sachs Global Investment Research
+![](images/63d8fdc19c0898e4a7b9938cc48e193adf9b73d29a079f673988338eab350bf0.jpg)
+Exhibit 23: China CSP capex quarterly forecasts US$mn
+For ByteDance (Not Covered), we impute capex based on industry trends.
 
-![](images/63d8fdc19c0898e4a7b9938cc48e193adf9b73d29a079f673988338eab350bf0.jpg)  
-Exhibit 23: China CSP capex quarterly forecasts US$mn   
-For ByteDance (Not Covered), we impute capex based on industry trends.   
-Source: Company data, Goldman Sachs Global Investment Research, Bloomberg
+![](images/76f54059d47797008d2357d874884d5fc133add17da60164b5566ab840ff5b2b.jpg)
+Exhibit 22: China Internet yearly capex forecast
+US$mn
+For ByteDance (Not Covered), we impute capex based on industry trends.
 
-![](images/76f54059d47797008d2357d874884d5fc133add17da60164b5566ab840ff5b2b.jpg)  
-Exhibit 22: China Internet yearly capex forecast   
-US$mn   
-For ByteDance (Not Covered), we impute capex based on industry trends.   
-Source: Company data, Goldman Sachs Global Investment Research, Bloomberg
-
-![](images/7fe8569780416d2cb4ee148eb6601ecdd1a72ea24099fd1ae76ec86ad6784560.jpg)  
-Exhibit 24: Historical and projected capex for Alibaba and Tencent   
-US$bn   
-Source: Company data, Goldman Sachs Global Investment Research
+![](images/7fe8569780416d2cb4ee148eb6601ecdd1a72ea24099fd1ae76ec86ad6784560.jpg)
+Exhibit 24: Historical and projected capex for Alibaba and Tencent
+US$bn
 
 # Al models
 
-Exhibit 25: Chinese AI models are ranking amongst the most price-competitive foundational models globally as of Mar 2026   
+Exhibit 25: Chinese AI models are ranking amongst the most price-competitive foundational models globally as of Mar 2026
 
 <table><tr><td rowspan="2"></td><td>MINIMAX</td><td colspan="2">ZHIPU·AI</td><td colspan="2">ZEEP seek</td><td colspan="2">MI</td><td colspan="2">OpenAI</td><td>ANTHROP\C</td></tr><tr><td>MiniMax</td><td>Z.AI</td><td>Moonshot AI</td><td>DeepSeek</td><td>Alibaba</td><td>Xiaomi</td><td>Google</td><td>OpenAI</td><td>Anthropic</td><td></td></tr><tr><td>Flagship model</td><td>MiniMax-M2.7</td><td>GLM-5</td><td>Kimi K2.5</td><td>DeepSeek V3.2</td><td>Qwen3 Max Thinking</td><td>Mimo V2 Pro</td><td>Gemini 3.1 Pro</td><td>GPT-5.4</td><td>Claude Opus 4.6</td><td></td></tr><tr><td>Open/ Proprietary</td><td>Proprietary</td><td>Open</td><td>Open</td><td>Open</td><td>Open/ Proprietary</td><td>Open/Proprietary</td><td>Proprietary</td><td>Proprietary</td><td>Proprietary</td><td></td></tr><tr><td>Attention mechanism</td><td>Full attention</td><td>Linear attention</td><td>Multi-headed latent attention</td><td>Sparse attention</td><td>Gated attention</td><td>Hybrid attention</td><td>Not disclosed</td><td>Not disclosed</td><td>Not disclosed</td><td></td></tr><tr><td>OpenRouter</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Token usage this month</td><td>2T (MiniMax-M2.7)</td><td>1.4T (GLM 5)</td><td>2.5T (Kimi K2.5)</td><td>4.6T (DeepSeek V3.2)</td><td>NA</td><td>6.9T (Mimo V2 Pro)</td><td>4.3T (Gemini 3 Flash Preview)</td><td>1.9T (GPT-oss-120b)</td><td>3.9T (Claude Opus 4.6)</td><td></td></tr><tr><td>Artificial Analysis</td><td></td><td></td><td></td><td></td><td>Qwen3.5 397B A17B</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Intelligence level</td><td>50</td><td>50</td><td>47</td><td>42</td><td>45</td><td>49</td><td>57</td><td>57</td><td>53</td><td></td></tr><tr><td>Output tokens per second</td><td>51</td><td>69</td><td>43</td><td>33</td><td>88</td><td>NA</td><td>112</td><td>80</td><td>45</td><td></td></tr><tr><td>Output price (USD per 1M tokens)</td><td>1.2</td><td>3.2</td><td>3</td><td>0.4</td><td>3.6</td><td>3</td><td>12</td><td>15</td><td>25</td><td></td></tr><tr><td>LMArena (Code)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Leaderboard scores (Apr 1st)</td><td>1435</td><td>1445</td><td>1430</td><td>1369</td><td>1387</td><td>1437</td><td>1455</td><td>1457</td><td>1549</td><td></td></tr></table>
 
-Source: Artificial Analysis, OpenRouter, LMArena, Data compiled by Goldman Sachs Global Investment Research
 
-Exhibit 26: Chinese AI models have maintained relative leading positions amongst Top 15 on OpenRouter in terms of token usage this month (Red denotes Chinese models)   
+Exhibit 26: Chinese AI models have maintained relative leading positions amongst Top 15 on OpenRouter in terms of token usage this month (Red denotes Chinese models)
 
 <table><tr><td colspan="3">As of Mar 2nd, 2026 (Rolling 30 days)</td></tr><tr><td>Ranking</td><td>Model</td><td>Tokens usage</td></tr><tr><td>1</td><td>MiniMax M2.5</td><td>5.60T</td></tr><tr><td>2</td><td>Kimi K2.5</td><td>4.34T</td></tr><tr><td>3</td><td>Gemini 3 Flash Preview</td><td>3.65T</td></tr><tr><td>4</td><td>DeepSeak V3.2</td><td>3.12T</td></tr><tr><td>5</td><td>Claude Sonnet 4.5</td><td>2.56T</td></tr><tr><td>6</td><td>Grok 4.1 Fast</td><td>2.24T</td></tr><tr><td>7</td><td>Claude Opus 4.6</td><td>1.94T</td></tr><tr><td>8</td><td>GLM 5</td><td>1.93T</td></tr><tr><td>9</td><td>Gemini 2.5 Flash</td><td>1.90T</td></tr><tr><td>10</td><td>Trinity Large Preview</td><td>1.82T</td></tr><tr><td>11</td><td>Gemini 2.5 Flash Lite</td><td>1.61T</td></tr><tr><td>12</td><td>MiniMax M2.1</td><td>1.34T</td></tr><tr><td>13</td><td>gpt-oss-120b</td><td>1.26T</td></tr><tr><td>14</td><td>Step 3.5 Flash</td><td>1.15T</td></tr><tr><td>15</td><td>GPT-5 Nano</td><td>1.08T</td></tr></table>
 
 <table><tr><td colspan="3">As of Apr 1st, 2026 (Rolling 30 days)</td></tr><tr><td>Ranking</td><td>Model</td><td>Tokens usage</td></tr><tr><td>1</td><td>MiMo-V2-Pro</td><td>6.87T</td></tr><tr><td>2</td><td>MiniMax M2.5</td><td>6.02T</td></tr><tr><td>3</td><td>Step 3.5 Flash</td><td>5.45T</td></tr><tr><td>4</td><td>DeepSeek V3.2</td><td>4.59T</td></tr><tr><td>5</td><td>Gemini 3 Flash Preview</td><td>4.29T</td></tr><tr><td>6</td><td>Claude Sonnet 4.6</td><td>3.97T</td></tr><tr><td>7</td><td>Claude Opus 4.6</td><td>3.88T</td></tr><tr><td>8</td><td>Kimi K2.5</td><td>2.54T</td></tr><tr><td>9</td><td>Grok 4.1 Fast</td><td>2.49T</td></tr><tr><td>10</td><td>Gemini 2.5 Flash</td><td>2.36T</td></tr><tr><td>11</td><td>GLM 5 Turbo</td><td>2.28T</td></tr><tr><td>12</td><td>Gemini 2.5 Flash Lite</td><td>2.08T</td></tr><tr><td>13</td><td>MiniMax M2.7</td><td>2.04T</td></tr><tr><td>14</td><td>gpt-oss-120b</td><td>1.93T</td></tr><tr><td>15</td><td>Claude Sonnet 4.5</td><td>1.70T</td></tr></table>
 
-Source: OpenRouter
 
 # AI applications
 
 # To-B agents/co-worker task completion ability and token cost efficiency are key
 
-Exhibit 27: Problem resolved rate vs. average USD cost per problem of major coding/agent models   
-As per SWE-bench Verified ranking   
-![](images/38c5f0b6dd68da96e7ea34c069eabca733bc9cff8486c01fc08d422ad68e2996.jpg)  
-Source: SWE-bench, Data compiled by Goldman Sachs Global Investment Research
+Exhibit 27: Problem resolved rate vs. average USD cost per problem of major coding/agent models
+As per SWE-bench Verified ranking
+![](images/38c5f0b6dd68da96e7ea34c069eabca733bc9cff8486c01fc08d422ad68e2996.jpg)
 
-Exhibit 28: Task completion rate of major foundation agent models across standardized OpenClaw agent test   
-As per PinchBench   
-![](images/a75d8931ccb9523064f93b4ce282a437a7a0d6eb287dc240921cb402869ed1df.jpg)  
-Source: PinchBench, Data compiled by Goldman Sachs Global Investment Research
+Exhibit 28: Task completion rate of major foundation agent models across standardized OpenClaw agent test
+![](images/a75d8931ccb9523064f93b4ce282a437a7a0d6eb287dc240921cb402869ed1df.jpg)
 
 # AI model capability focuses shifts to action/execution abilities for co-worker agents/Claw-related product
 
-Exhibit 29:Domestic players' rapid innovation around AI agent/OpenClaw products into March, amid policy/industry tailwinds   
-![](images/7ed6232b3973df069e7edcc6d54110711a25b311adcc8b6d320d8c74b150ac46.jpg)  
-Source: Company data, China SuperComputing Network, Data compiled by Goldman Sachs Global Investment Research
+Exhibit 29:Domestic players' rapid innovation around AI agent/OpenClaw products into March, amid policy/industry tailwinds
+![](images/7ed6232b3973df069e7edcc6d54110711a25b311adcc8b6d320d8c74b150ac46.jpg)
 
 # The battle of AI super assistants/entry points continues amongst To-C applications, yet the contest could go up to OS-level agents for cross-scenario assistance
 
-Exhibit 30: AIGC to-C / Chatbot engagement increased +16% mom in Feb   
+Exhibit 30: AIGC to-C / Chatbot engagement increased +16% mom in Feb
 
-<table><tr><td>AIGC to-C / Chatbot</td><td>Timespent % 
+<table><tr><td>AIGC to-C / Chatbot</td><td>Timespent %
 mom</td><td>Publisher</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>DeepSeek</td><td>DeepSeek</td><td>DeepSeek</td><td>5%</td><td>-9%</td><td>-7%</td><td>10%</td><td>-10%</td><td>1%</td><td>4%</td><td>7%</td><td>1%</td><td>8%</td><td>-7%</td><td>-4%</td></tr><tr><td>Doubao</td><td>豆包</td><td>ByteDance</td><td>47%</td><td>2%</td><td>16%</td><td>13%</td><td>-13%</td><td>7%</td><td>15%</td><td>25%</td><td>14%</td><td>22%</td><td>5%</td><td>7%</td></tr><tr><td>Maoxiang</td><td>猫精</td><td>ByteDance</td><td>6%</td><td>-12%</td><td>8%</td><td>-1%</td><td>16%</td><td>2%</td><td>-21%</td><td>15%</td><td>6%</td><td>10%</td><td>14%</td><td>5%</td></tr><tr><td>Xingye</td><td>星野</td><td>MiniMax</td><td>-12%</td><td>-6%</td><td>10%</td><td>0%</td><td>18%</td><td>-4%</td><td>-40%</td><td>10%</td><td>-40%</td><td>-10%</td><td>41%</td><td>13%</td></tr><tr><td>Kimi</td><td>Kimi</td><td>Moonshot AI</td><td>3%</td><td>0%</td><td>0%</td><td>-36%</td><td>-29%</td><td>15%</td><td>14%</td><td>1%</td><td>-4%</td><td>-4%</td><td>-17%</td><td>-10%</td></tr><tr><td>Wenxin</td><td>文心</td><td>Baidu</td><td>26%</td><td>-8%</td><td>-10%</td><td>-3%</td><td>-36%</td><td>-9%</td><td>18%</td><td>-4%</td><td>-2%</td><td>0%</td><td>-18%</td><td>-16%</td></tr><tr><td>Zhumengdao</td><td>筑梦岛</td><td>Zhumengdao</td><td>-8%</td><td>9%</td><td>12%</td><td>-6%</td><td>-9%</td><td>-6%</td><td>-28%</td><td>9%</td><td>-1%</td><td>-2%</td><td>-1%</td><td>-3%</td></tr><tr><td>WOW</td><td>WOW</td><td>Meituan</td><td>-84%</td><td>36%</td><td>22%</td><td>5%</td><td>-12%</td><td>-37%</td><td>-16%</td><td>-4%</td><td>-16%</td><td>-63%</td><td>-98%</td><td>62%</td></tr><tr><td>Tiangong</td><td>天工</td><td>Kunlun Wanw</td><td>12%</td><td>-20%</td><td>-18%</td><td>-41%</td><td>-73%</td><td>-30%</td><td>32%</td><td>-7%</td><td>1%</td><td>-8%</td><td>-45%</td><td>-44%</td></tr><tr><td>Zhipu Qingyan</td><td>智谱清言</td><td>Zhipu AI</td><td>90%</td><td>-42%</td><td>-14%</td><td>-7%</td><td>-41%</td><td>-4%</td><td>35%</td><td>13%</td><td>11%</td><td>-2%</td><td>-10%</td><td>-15%</td></tr><tr><td>Qwen</td><td>千问</td><td>Alibaba</td><td>18%</td><td>-1%</td><td>-9%</td><td>-9%</td><td>-15%</td><td>62%</td><td>2%</td><td>19%</td><td>108%</td><td>177%</td><td>50%</td><td>407%</td></tr><tr><td>Yuanbao</td><td>元宝</td><td>Tencent</td><td>233%</td><td>-13%</td><td>-2%</td><td>7%</td><td>-9%</td><td>6%</td><td>0%</td><td>9%</td><td>3%</td><td>16%</td><td>-1%</td><td>57%</td></tr><tr><td>Total</td><td></td><td></td><td>18%</td><td>-6%</td><td>5%</td><td>6%</td><td>-6%</td><td>4%</td><td>-1%</td><td>15%</td><td>5%</td><td>16%</td><td>4%</td><td>16%</td></tr></table>
 
 ![](images/2c7c4e084d4832d1cb39823eebf3b66ed3533c346a554657ffafac11cc6af0c3.jpg)
 
 <table><tr><td>AIGC to-C / Chatbot</td><td>Timespent % share</td><td>Publisher</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>DeepSeek</td><td>DeepSeek</td><td>DeepSeek</td><td>33%</td><td>32%</td><td>28%</td><td>29%</td><td>28%</td><td>27%</td><td>28%</td><td>26%</td><td>26%</td><td>24%</td><td>21%</td><td>18%</td></tr><tr><td>Doubao</td><td>豆包</td><td>ByteDance</td><td>29%</td><td>32%</td><td>35%</td><td>37%</td><td>34%</td><td>36%</td><td>41%</td><td>45%</td><td>48%</td><td>51%</td><td>52%</td><td>48%</td></tr><tr><td>Maoxiang</td><td>猫箱</td><td>ByteDance</td><td>14%</td><td>13%</td><td>13%</td><td>12%</td><td>15%</td><td>15%</td><td>12%</td><td>12%</td><td>12%</td><td>12%</td><td>13%</td><td>12%</td></tr><tr><td>Xingye</td><td>星野</td><td>MiniMax</td><td>10%</td><td>10%</td><td>10%</td><td>10%</td><td>12%</td><td>11%</td><td>7%</td><td>7%</td><td>4%</td><td>3%</td><td>4%</td><td>4%</td></tr><tr><td>Kimi</td><td>Kimi</td><td>Moonshot AI</td><td>2%</td><td>2%</td><td>2%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td></tr><tr><td>Wenxin</td><td>文心</td><td>Baidu</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>0%</td><td>1%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>Zhumengdao</td><td>筑梦岛</td><td>Zhumengdao</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>0%</td></tr><tr><td>WOW</td><td>WOW</td><td>Meituan</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>Tiangong</td><td>天工</td><td>Kunlun Wanw</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>Zhipu Qingyan</td><td>智谱清言</td><td>Zipu AI</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>Qwen</td><td>千问</td><td>Alibaba</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>1%</td><td>2%</td><td>2%</td><td>10%</td></tr><tr><td>Yuanbao</td><td>元宝</td><td>Tencent</td><td>6%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>4%</td><td>6%</td></tr></table>
 
-Source:QuestMobile
 
 ![](images/e6412f5f5c311a29f393007ce5b3a8a30f6a619284191d21c28634193dddd29f.jpg)
 
-Exhibit 31: China AIGC to-C/chatbots MAU trends   
-MAU mn   
-![](images/1457b8fef313a2b1a501ae209f009cf93185934b8b5a112dc618731ec8609628.jpg)  
-Source: SensorTower
+Exhibit 31: China AIGC to-C/chatbots MAU trends
+![](images/1457b8fef313a2b1a501ae209f009cf93185934b8b5a112dc618731ec8609628.jpg)
 
-Exhibit 32: China AIGC to-C / chatbots monthly download share   
-![](images/282e8617424f5cb5f07c919eea4700ef6dc48e496d3b2e11b121406823204f54.jpg)  
-Source: SensorTower
+Exhibit 32: China AIGC to-C / chatbots monthly download share
+![](images/282e8617424f5cb5f07c919eea4700ef6dc48e496d3b2e11b121406823204f54.jpg)
 
 # China Internet sub-sector preference & refreshed key stock ideas
 
@@ -356,8 +271,8 @@ Data Centers: Post 4Q25 results for our covered China & ASEAN data center operat
 
 center wholesale prices will likely remain stable. That said, the MSR of GDS is likely to decline moderately due to location mix change and contract renewal, while we model wholesale MSR to decline $-9\%$ yoy in 2026E due to one-off revenue in 2025. Key stock ideas: GDS, VNET.
 
-Mobility: For Full Truck Alliance, we believe its healthy revenue growth outlook (mid-high teens yoy, excluding Manyunbao) and a cleaner business model (post ongoing business changes at Manyunbao and credit solutions with improved working capital) should continue to drive room for valuation multiple repair, with healthy profit compounding (at adj. OP +18% CAGR over 2025-27E). We see Full Truck Alliance as a key shareholder return story in China internet, with room for multiple repair + profit recovery from 2H26E driven by its industry-leading full truckload (FTL) position with an extensive network scale and expansion into adjacent LTL/intra-city markets, monetization upside from further penetration of transaction service in total fulfilled orders and lifting of take rate. Key stock idea: YMM.   
-- eCommerce: eCommerce competition remains intense, with some platforms seeing slower growth on the back of stricter implementation of eCommerce merchant traffic related taxes from end 2025. For BABA, management shared their expectations of an acceleration of CMR to above mid-single digit % growth for the March quarter (after the seasonal low of $1\%$ in Dec quarter) and better eCommerce EBITA trend into March-quarter driven by a consumption recovery and gradual unlock of synergy from Quick Commerce, post a weak Dec quarter from soft macro and warm winter. For JD, JD Retail revenue declined by $2\%$ yoy in 4Q25 on the back of a decline in electronics & appliances revenues on the high-base of the trade-in program, partly offset by solid growth in general merchandise and marketplace & advertising revenues. Looking into 2026, the company expects mid single digit JD Retail revenue growth, with electronics & appliances growth to remain subdued in 1H26 (but improve mildly vs. 4Q25) amid a high base effect, followed by gradual re-acceleration into 2H26 with easier comps given the majority of government trade-in subsidies were consumed in 1H25, vs. 2H25. For PDD, GMV growth further moderated to $7\%$ (GSe) in 4Q25, which was likely due to competition given Douyin's significant GMV growth and the increase in express delivery prices, leading to a reduction of low ticket-sized orders. Management commented that future competition among eCommerce platforms would increasingly depend on incremental value created for the entire supply chain rather than pure traffic reallocation. Key stock idea: PDD.   
+Mobility: For Full Truck Alliance, we believe its healthy revenue growth outlook (mid-high teens yoy, excluding Manyunbao) and a cleaner business model (post ongoing business changes at Manyunbao and credit solutions with improved working capital) should continue to drive room for valuation multiple repair, with healthy profit compounding (at adj. OP +18% CAGR over 2025-27E). We see Full Truck Alliance as a key shareholder return story in China internet, with room for multiple repair + profit recovery from 2H26E driven by its industry-leading full truckload (FTL) position with an extensive network scale and expansion into adjacent LTL/intra-city markets, monetization upside from further penetration of transaction service in total fulfilled orders and lifting of take rate. Key stock idea: YMM.
+- eCommerce: eCommerce competition remains intense, with some platforms seeing slower growth on the back of stricter implementation of eCommerce merchant traffic related taxes from end 2025. For BABA, management shared their expectations of an acceleration of CMR to above mid-single digit % growth for the March quarter (after the seasonal low of $1\%$ in Dec quarter) and better eCommerce EBITA trend into March-quarter driven by a consumption recovery and gradual unlock of synergy from Quick Commerce, post a weak Dec quarter from soft macro and warm winter. For JD, JD Retail revenue declined by $2\%$ yoy in 4Q25 on the back of a decline in electronics & appliances revenues on the high-base of the trade-in program, partly offset by solid growth in general merchandise and marketplace & advertising revenues. Looking into 2026, the company expects mid single digit JD Retail revenue growth, with electronics & appliances growth to remain subdued in 1H26 (but improve mildly vs. 4Q25) amid a high base effect, followed by gradual re-acceleration into 2H26 with easier comps given the majority of government trade-in subsidies were consumed in 1H25, vs. 2H25. For PDD, GMV growth further moderated to $7\%$ (GSe) in 4Q25, which was likely due to competition given Douyin's significant GMV growth and the increase in express delivery prices, leading to a reduction of low ticket-sized orders. Management commented that future competition among eCommerce platforms would increasingly depend on incremental value created for the entire supply chain rather than pure traffic reallocation. Key stock idea: PDD.
 Games: A relatively healthy segment mostly uncorrelated to macro, with innovative gameplay and content updates (both benefiting from AI) enabling better potential to raise ARRPU. By platform, we see a step up in PC/console games in both China and global markets, while mobile games are witnessing a rejuvenation of evergreen/flagship titles. Recently in March, Apple announced a reduction in App Store commission rates for mainland China with the standard commission rate for paid apps and In-App Purchases (IAP) on iOS and iPadOS dropping from $30\%$ to $25\%$ ; Google also announced that the Google Play Store take rate for standard IAP transactions will drop from $30\%$ to $20\%$ , with phased implementation across different regions globally. We believe the lowered take rate will help to reduce
 
 channel costs for mobile game developers/publishers and expand their profits, which would enable increased investment in R&D with saved costs and provide startup teams/SMEs with a longer runway, helping to boost the overall industry and fostering more innovative products. For mini-games, Apple also announced the reduction of the preferential take rate for IAP within Mini programs (mini-games most impacted) from $15\%$ to $12\%$ in March. We believe the changes over the mini-game iOS channel will help expand the overall mini-game TAM (still growing at $20\% +$ yoy) and boost monetization potential for key operating players like Tencent; overseas expansion is accelerating with more titles targeting global release and benefits from lowered commission fees from Google Play Store and its open-up for third-party payments as well as developers/publishers' proprietary billing system; seeing increasing adoption of AI application in gaming development; regulation remains supportive. Key stock idea: Tencent.
@@ -368,17 +283,17 @@ Entertainment. We see a diverging trend among our entertainment coverage: 1) Bil
 
 Tencent (Buy, US\(600bn market cap, review): Despite the backdrop of slower near-term profit growth (with more than doubling of AI new product investments vs. 2025 of Rmb18bn), we see room for valuation repair to be driven by changes to Tencent's AI narrative (from a late-comer in foundation model, to an agentic AI beneficiary with renewed commitment to Tencent Cloud as China's Top 3 hyperscaler), and with key products around its upcoming Weixin AI assistant and Claw-agents leveraging WeChat/WeCom over the next 3-6 months. We maintain our positive view on the company given its unique WeChat ecosystem and global gaming assets, with multiple monetization levers, that should enable the company to deliver compounding of earnings (despite a near-term profit reset for 2026-27) through macro cycles. We continue to see Tencent as one of the best positioned companies within China internet to benefit from the ongoing application of AI, empowering its entire business lines (games, advertising, fintech, cloud, eCommerce).
 
-- Alibaba (Buy; US$290bn market cap, review): We expect Alibaba to deliver a solid EPS recovery of +44%/+38% yoy for FY27E/FY28E, despite near-term profit weakness for 2HFY26E, to be driven by continued leadership in its AI + Cloud business in China with further acceleration in cloud growth and a recovery in China eCommerce profits with narrowing quick commerce loss over the next few quarters. We believe current valuations do not fully reflect Alibaba's full-stack AI positioning nor its international cloud potential. We see Alibaba as a key mega-cap capable of increasing investments in AI To-C initiatives over the next 12-24 months while delivering double-digit group profit growth.   
-PDD (Buy, US$150bn market cap, review): With net cash of US$70bn as of end-2025 (US$60bn ex. restricted cash), or at c.50% of last market cap, we believe risk-reward for the stock is highly favorable at 9X 2026E P/E vs. our China Internet coverage median at 16X, and above-sector profit growth outlook as Temu profits inflect over 2026-27E, with AI application potential, strong adtech capabilities (pioneer of ROI-based marketing tools) combined with China's cost-competitive suppliers/merchants/supply chains alongside favorable valuation, with the current market cap implying limited valuation ascribed to Temu. We note the Temu business has mostly completed its business model change to predominantly local-to-local shipments in developed markets (in US and Europe) and with its Temu GMV reaching substantial scale of (GSe) US$100bn for 2026E) that could drive higher business resilience and a clear path to long-term profitability. Its new management assignments (including the first new Finance Director since IPO), domestic growth stabilization and strength in its Duo Duo Grocery business (despite investments into the "Rmb10bn subsidy supermarket" new branding) could also drive a narrative change to the stock ahead in our view.   
-- Xiaomi (Buy, US\(108bn market cap, review): We continue to believe Xiaomi's "backbone profit", which includes net profit from internet services, AIoT and other income (including interest and investment income), should provide buffer for Xiaomi's group profitability against the adverse industry setup this year. While intensified AI investments (Rmb60bn investments in AI over the next 3 year) will drag near-term profit, continued AI outcomes YTD (read our recent Xiaomi LLMs note) should encourage the market to view Xiaomi as a physical AI leader with proprietary AI, OS and chipset capabilities, and look beyond near-term group P/E valuation for longer-term value creation.   
+- Alibaba (Buy; US$290bn market cap, review): We expect Alibaba to deliver a solid EPS recovery of +44%/+38% yoy for FY27E/FY28E, despite near-term profit weakness for 2HFY26E, to be driven by continued leadership in its AI + Cloud business in China with further acceleration in cloud growth and a recovery in China eCommerce profits with narrowing quick commerce loss over the next few quarters. We believe current valuations do not fully reflect Alibaba's full-stack AI positioning nor its international cloud potential. We see Alibaba as a key mega-cap capable of increasing investments in AI To-C initiatives over the next 12-24 months while delivering double-digit group profit growth.
+PDD (Buy, US$150bn market cap, review): With net cash of US$70bn as of end-2025 (US$60bn ex. restricted cash), or at c.50% of last market cap, we believe risk-reward for the stock is highly favorable at 9X 2026E P/E vs. our China Internet coverage median at 16X, and above-sector profit growth outlook as Temu profits inflect over 2026-27E, with AI application potential, strong adtech capabilities (pioneer of ROI-based marketing tools) combined with China's cost-competitive suppliers/merchants/supply chains alongside favorable valuation, with the current market cap implying limited valuation ascribed to Temu. We note the Temu business has mostly completed its business model change to predominantly local-to-local shipments in developed markets (in US and Europe) and with its Temu GMV reaching substantial scale of (GSe) US$100bn for 2026E) that could drive higher business resilience and a clear path to long-term profitability. Its new management assignments (including the first new Finance Director since IPO), domestic growth stabilization and strength in its Duo Duo Grocery business (despite investments into the "Rmb10bn subsidy supermarket" new branding) could also drive a narrative change to the stock ahead in our view.
+- Xiaomi (Buy, US\(108bn market cap, review): We continue to believe Xiaomi's "backbone profit", which includes net profit from internet services, AIoT and other income (including interest and investment income), should provide buffer for Xiaomi's group profitability against the adverse industry setup this year. While intensified AI investments (Rmb60bn investments in AI over the next 3 year) will drag near-term profit, continued AI outcomes YTD (read our recent Xiaomi LLMs note) should encourage the market to view Xiaomi as a physical AI leader with proprietary AI, OS and chipset capabilities, and look beyond near-term group P/E valuation for longer-term value creation.
 Meituan (Buy, US $69bn market cap, review): While we expect food delivery competition to result in a more fragmented long-term landscape (with Meituan at 50-55% long-term volume share from 75-80% before pricing competition), we believe its share price has already factored in lowered market share/halving of long-term profit per order (vs. 2024 levels) and the slower growth outlook for in-store, hotel & travel. With our revised food delivery/IHT/instashopping valuations at HK$ 33/HK$34/HK$15 per share respectively + proven new initiatives including To-B restaurant supply chain services and Keeta growth drivers, we maintain Buy on Meituan's overall local services leadership under an enlarged Quick Commerce TAM in the still fast growing local services market.
 
 - JD (Buy, US $46bn market cap, review): We continue to see JD as a multiple repair/re-rating story, maintain Buy with unchanged 12- m TPs of US$ 43/HK$169, given the business set-up/narrative could improve significantly over the course of 2026, with improved and more sustainable user traffic driving recovery of growth of its unique 1P-driven JD Retail business, and new growth drivers from its unique supply-chain driven food delivery/instant delivery business and an expanding global footprint.
 
 # Our views on cloud/data centers by company:
 
-GDS (Buy, US $7.8bn market cap): GDS China has extended its leadership as one of China's largest data center platforms in terms of developable capacity (i.e. 5.4GW by 2025-end) via resource expansion in key computing clusters, and fortified its balance sheet (i.e. US$ 3.5bn cash balance including investing/financing proceeds in 1Q26) via financial discipline and capital recycling, and hence is poised to capture demand from key customers including China's top 3 hyperscalers, e.g. 200MW new orders and 500MW+ in MoUs YTD. That said, the business model of data centers (i.e. lead time for new capacity delivery and customer move-in) requires investors to adopt a longer-term perspective in pursuing revenue and EBITDA growth, especially considering the bigger pricing drag in the case of GDS due to contract renewals, lower market prices and location mix change.   
-■ VNET (Buy, US\(2.6bn market cap): As a fast-growing wholesale IDC operator, we believe VNET is entering a faster revenue/EBITDA growth phase over the next few years from intensifying AI demand, with wholesale IDC revenue/EBITDA growing at \(39\% / 38\%\) CAGRs in 2025-28E. Given the lack of 1Q26 orders as it appears, overall order commitment and capacity delivery could be more back-loaded which may require more patience from investors, while we remain constructive about VNET's capabilities to secure orders in a favorable demand environment.   
+GDS (Buy, US $7.8bn market cap): GDS China has extended its leadership as one of China's largest data center platforms in terms of developable capacity (i.e. 5.4GW by 2025-end) via resource expansion in key computing clusters, and fortified its balance sheet (i.e. US$ 3.5bn cash balance including investing/financing proceeds in 1Q26) via financial discipline and capital recycling, and hence is poised to capture demand from key customers including China's top 3 hyperscalers, e.g. 200MW new orders and 500MW+ in MoUs YTD. That said, the business model of data centers (i.e. lead time for new capacity delivery and customer move-in) requires investors to adopt a longer-term perspective in pursuing revenue and EBITDA growth, especially considering the bigger pricing drag in the case of GDS due to contract renewals, lower market prices and location mix change.
+■ VNET (Buy, US\(2.6bn market cap): As a fast-growing wholesale IDC operator, we believe VNET is entering a faster revenue/EBITDA growth phase over the next few years from intensifying AI demand, with wholesale IDC revenue/EBITDA growing at \(39\% / 38\%\) CAGRs in 2025-28E. Given the lack of 1Q26 orders as it appears, overall order commitment and capacity delivery could be more back-loaded which may require more patience from investors, while we remain constructive about VNET's capabilities to secure orders in a favorable demand environment.
 KC (Buy, US\(3.7bn market cap): We see the company as a key beneficiary of Xiaomi's continued stepped-up AI investments (Rmb60bn over next 3 years) to support its internal LLMs development and application-layer AI for its Human x Car x Home ecosystem. As Xiaomi consumed \(97 \%\)of the revenue cap of the related- party transaction agreement in 2025, we anticipate KC to renew its related party transaction agreement with Xiaomi in 2026. Additionally, we also see robust third- party revenue growth and potentially stronger inference demand. We believe KC should be better funded for capex vs. 2025, thanks to 1) favorable working capital support as Xiaomi and certain major third- party customers provide prepayments for chip procurement, 2) computing power accessibility via leases.
 
 # Key numbers from 4Q results and 2026 outlook: by sub-sector
@@ -389,7 +304,6 @@ Price as of 27 Mar, 2026 revisions based on GSe
 
 <table><tr><td>Name</td><td>Sub-sector</td><td>Valuation</td><td colspan="2">Price performance</td><td colspan="2">Beat/Miss</td><td colspan="4">4Q25</td><td colspan="4">2026</td></tr><tr><td></td><td></td><td rowspan="2">2026 P/E</td><td rowspan="2">T+1</td><td rowspan="2">Post-print</td><td colspan="2">4Q25</td><td colspan="2">Revenue</td><td colspan="2">Adj. EBIT</td><td colspan="2">Revenue</td><td colspan="2">Adj. EBIT</td></tr><tr><td></td><td></td><td>Beat/Miss</td><td>Raise/Cut</td><td>yoy</td><td>Act vs. Est</td><td>yoy</td><td>Act vs. Est</td><td>yoy (PostQ)</td><td>Chg</td><td>yoy (PostQ)</td><td>Chg</td></tr><tr><td>NTES</td><td>Game</td><td>12X</td><td>-4%</td><td>-11%</td><td>miss</td><td>in-line</td><td>3%</td><td>-5ppt</td><td>5%</td><td>7ppt</td><td>8%</td><td>-1ppt</td><td>10%</td><td>-1ppt</td></tr><tr><td>BILI</td><td>Game</td><td>21X</td><td>-7%</td><td>-18%</td><td>in-line</td><td>cut</td><td>8%</td><td>2ppt</td><td>81%</td><td>10ppt</td><td>10%</td><td>0ppt</td><td>30%</td><td>-15ppt</td></tr><tr><td>Tencent</td><td>Game</td><td>14X</td><td>-7%</td><td>-10%</td><td>in-line</td><td>cut</td><td>13%</td><td>0ppt</td><td>17%</td><td>11ppt</td><td>10%</td><td>0ppt</td><td>8%</td><td>-4ppt</td></tr></table>
 
-Source: Company data, Goldman Sachs Global Investment Research, Datastream
 
 # Exhibit 34: Sub-sector (eCommerce) snap-shot: Price action post results, Fundamental, Valuation, 4Q beat & miss vs GSe, 2026 GSe revision
 
@@ -397,7 +311,6 @@ Price as of 27 Mar, 2026 revision based on GSe
 
 <table><tr><td>Name</td><td>Sub-sector</td><td>Valuation</td><td colspan="3">Price performance</td><td colspan="2">Beat/Miss</td><td colspan="4">4Q25</td><td colspan="4">2026</td></tr><tr><td rowspan="2"></td><td rowspan="2"></td><td rowspan="2">2026 P/E</td><td rowspan="2">T+1</td><td rowspan="2" colspan="2">Post-print</td><td rowspan="2" colspan="2">4Q25 2026 Beat/Miss Raise/Cut</td><td colspan="2">Revenue</td><td colspan="2">Adj. EBIT</td><td colspan="2">Revenue</td><td colspan="2">Adj. EBIT</td></tr><tr><td>yoy</td><td>Act vs. Est</td><td>yoy</td><td>Act vs. Est</td><td>yoy (PostQ)</td><td>Chg</td><td>yoy (PostQ)</td><td>Chg</td></tr><tr><td>Kuaishou</td><td>eCommerce</td><td>10X</td><td>-14%</td><td>-14%</td><td>beat cut</td><td>12%</td><td>2ppt</td><td>32%</td><td>12ppt</td><td>8%</td><td>-1ppt</td><td>10%</td><td>-3ppt</td><td></td><td></td></tr><tr><td>VIPS</td><td>eCommerce</td><td>6X</td><td>2%</td><td>-9%</td><td>miss in-line</td><td>-2%</td><td>-2ppt</td><td>-5%</td><td>0ppt</td><td>1%</td><td>-1ppt</td><td>5%</td><td>1ppt</td><td></td><td></td></tr><tr><td>BABA</td><td>eCommerce</td><td>19X</td><td>-7%</td><td>-7%</td><td>miss cut</td><td>2%</td><td>-3ppt</td><td>-57%</td><td>-8ppt</td><td>10%</td><td>0ppt</td><td>62%</td><td>-10ppt</td><td></td><td></td></tr><tr><td>JD</td><td>eCommerce</td><td>11X</td><td>0%</td><td>15%</td><td>in-line cut</td><td>2%</td><td>1ppt</td><td>-130%</td><td>20ppt</td><td>6%</td><td>-1ppt</td><td>93%</td><td>-125ppt</td><td></td><td></td></tr><tr><td>PDD</td><td>eCommerce</td><td>9X</td><td>5%</td><td>3%</td><td>beat cut</td><td>12%</td><td>2ppt</td><td>5%</td><td>8ppt</td><td>13%</td><td>-1ppt</td><td>12%</td><td>-2ppt</td><td></td><td></td></tr></table>
 
-Source: Company data, Goldman Sachs Global Investment Research, Datastream
 
 # Exhibit 35: Sub-sector (mobility, logistics) snap-shot: Price action post results, Fundamental, Valuation, 4Q beat & miss vs GSe, 2026 GSe revision
 
@@ -405,7 +318,6 @@ Price as of 27 Mar, 2026 revision based on GSe
 
 <table><tr><td>Name</td><td>Sub-sector</td><td>Valuation</td><td colspan="3">Price performance</td><td colspan="2">Beat/Miss</td><td colspan="3">4Q25</td><td colspan="3">2026</td></tr><tr><td rowspan="2"></td><td rowspan="2"></td><td rowspan="2">2026 P/E</td><td colspan="3">数据加</td><td>Post-print</td><td>4Q25 2026</td><td colspan="2">Revenue</td><td>Adj. EBIT</td><td colspan="2">Revenue</td><td>Adj. EBIT</td></tr><tr><td>yoy</td><td>Act vs. Est</td><td>yoy</td><td>yoy</td><td>yoy</td><td>yoy</td><td>yoy</td><td>yoy</td><td>yoy</td><td>yoy</td><td>yoy</td></tr><tr><td>ZTO</td><td>Logistics</td><td>13X</td><td>8%</td><td>1%</td><td>in-line raise</td><td>12%</td><td>0ppt</td><td>-2%</td><td>-2ppt</td><td>15%</td><td>1ppt</td><td>14%</td><td>4ppt</td></tr><tr><td>DIDI</td><td>Mobility</td><td>68X</td><td>-6%</td><td>-10%</td><td>miss cut</td><td>10%</td><td>0ppt</td><td>-757%</td><td>-406ppt</td><td>11%</td><td>2ppt</td><td>-107%</td><td>-169ppt</td></tr><tr><td>JD Logistics</td><td>Logistics</td><td>8X</td><td>23%</td><td>35%</td><td>in-line raise</td><td>22%</td><td>2ppt</td><td>5%</td><td>-1ppt</td><td>20%</td><td>2ppt</td><td>23%</td><td>-3ppt</td></tr><tr><td>YMM</td><td>Mobility</td><td>12X</td><td>-2%</td><td>-11%</td><td>beat cut</td><td>1%</td><td>4ppt</td><td>14%</td><td>13ppt</td><td>-7%</td><td>34ppt</td><td>8%</td><td>-8ppt</td></tr></table>
 
-Source: Company data, Goldman Sachs Global Investment Research
 
 # Exhibit 36: Sub-sector (advertising) snap-shot: Price action post results, Fundamental, Valuation, 4Q beat & miss vs GSe, 2026 GSe revision
 
@@ -413,16 +325,14 @@ Price as of 27 Mar, 2026 revision based on GSe
 
 <table><tr><td>Name</td><td>Sub-sector</td><td>Valuation</td><td colspan="2">Price performance</td><td colspan="2">Beat/Miss</td><td colspan="4">4Q25</td><td colspan="4">2026</td></tr><tr><td rowspan="2"></td><td rowspan="2"></td><td rowspan="2">2026 P/E</td><td rowspan="2">T+1</td><td rowspan="2">Post-print</td><td colspan="2">4Q25 2026</td><td colspan="2">Revenue</td><td colspan="2">Adj. EBIT</td><td colspan="2">Revenue</td><td colspan="2">Adj. EBIT</td></tr><tr><td>Beat/Miss</td><td>Raise/Cut</td><td>yoy</td><td>Act vs. Est</td><td>yoy</td><td>Act vs. Est</td><td>yoy (PostQ)</td><td>Chg</td><td>yoy (PostQ)</td><td>Chg</td></tr><tr><td>Kuaishou</td><td>eCommerce</td><td>10X</td><td>-14%</td><td>-14%</td><td>beat</td><td>cut</td><td>12%</td><td>2ppt</td><td>32%</td><td>12ppt</td><td>8%</td><td>-1ppt</td><td>10%</td><td>-3ppt</td></tr><tr><td>WB</td><td>Advertising</td><td>5X</td><td>-11%</td><td>-11%</td><td>mixed</td><td>mixed</td><td>4%</td><td>6ppt</td><td>-26%</td><td>-11ppt</td><td>7%</td><td>7ppt</td><td>-7%</td><td>-8ppt</td></tr><tr><td>BIDU</td><td>Advertising</td><td>14X</td><td>-6%</td><td>-17%</td><td>in-line</td><td>cut</td><td>-4%</td><td>1ppt</td><td>-41%</td><td>10ppt</td><td>2%</td><td>-3ppt</td><td>-2%</td><td>-24ppt</td></tr><tr><td>JD</td><td>eCommerce</td><td>11X</td><td>0%</td><td>15%</td><td>in-line</td><td>cut</td><td>2%</td><td>1ppt</td><td>-130%</td><td>20ppt</td><td>6%</td><td>-1ppt</td><td>93%</td><td>-125ppt</td></tr><tr><td>BILI</td><td>Game</td><td>21X</td><td>-7%</td><td>-18%</td><td>in-line</td><td>cut</td><td>8%</td><td>2ppt</td><td>81%</td><td>0ppt</td><td>10%</td><td>0ppt</td><td>30%</td><td>-15ppt</td></tr><tr><td>ATHM</td><td>Advertising</td><td>10X</td><td>5%</td><td>-4%</td><td>beat</td><td>mixed</td><td>-18%</td><td>1ppt</td><td>-49%</td><td>43ppt</td><td>-6%</td><td>-1ppt</td><td>-11%</td><td>12ppt</td></tr><tr><td>Meituan</td><td>Local service</td><td>45X</td><td>4%</td><td>0%</td><td>in-line</td><td>cut</td><td>4%</td><td>0ppt</td><td>-237%</td><td>4ppt</td><td>8%</td><td>-3ppt</td><td>81%</td><td>-114ppt</td></tr><tr><td>Tencent</td><td>Game</td><td>14X</td><td>-7%</td><td>-10%</td><td>in-line</td><td>cut</td><td>13%</td><td>0ppt</td><td>17%</td><td>1ppt</td><td>10%</td><td>0ppt</td><td>8%</td><td>-4ppt</td></tr><tr><td>PDD</td><td>eCommerce</td><td>9X</td><td>5%</td><td>3%</td><td>beat</td><td>cut</td><td>12%</td><td>2ppt</td><td>5%</td><td>8ppt</td><td>13%</td><td>-1ppt</td><td>12%</td><td>-2ppt</td></tr></table>
 
-Source: Company data, Goldman Sachs Global Investment Research, Datastream
 
-Exhibit 37: China online advertising industry overview   
+Exhibit 37: China online advertising industry overview
 
 <table><tr><td colspan="2">Rmb mn</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td></tr><tr><td colspan="2">CHINA ONLINE ADVERTISING REVENUE</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan="8">SOCIAL/MEDIA</td><td>Tencent</td><td>82,729</td><td>101,482</td><td>121,374</td><td>144,973</td><td>165,801</td><td>186,668</td></tr><tr><td>Xiaomi China</td><td>11,670</td><td>12,055</td><td>13,785</td><td>15,812</td><td>16,707</td><td>18,409</td></tr><tr><td>Weibo</td><td>10,732</td><td>10,896</td><td>10,738</td><td>10,765</td><td>11,111</td><td>11,266</td></tr><tr><td>iQIYI</td><td>5,332</td><td>6,224</td><td>5,714</td><td>5,193</td><td>5,303</td><td>5,522</td></tr><tr><td>Bilibili</td><td>5,066</td><td>6,412</td><td>8,189</td><td>10,058</td><td>12,129</td><td>14,050</td></tr><tr><td>Bytedance</td><td>177,546</td><td>206,202</td><td>241,429</td><td>271,305</td><td>305,026</td><td>330,053</td></tr><tr><td>Kuaishou</td><td>28,031</td><td>29,574</td><td>36,915</td><td>41,816</td><td>45,297</td><td>48,801</td></tr><tr><td>Total</td><td>375,776</td><td>429,073</td><td>501,206</td><td>568,035</td><td>633,485</td><td>690,918</td></tr><tr><td>% yoy</td><td></td><td>-3%</td><td>14%</td><td>17%</td><td>13%</td><td>12%</td><td>9%</td></tr><tr><td rowspan="8">E-commerce and O2O</td><td>Alibaba (CMR: ads)</td><td>218,383</td><td>227,211</td><td>240,422</td><td>257,188</td><td>270,912</td><td>281,099</td></tr><tr><td>JD (JD Mall ads)</td><td>50,118</td><td>50,132</td><td>54,227</td><td>72,534</td><td>80,239</td><td>85,774</td></tr><tr><td>PDD</td><td>102,722</td><td>153,540</td><td>197,934</td><td>217,783</td><td>232,042</td><td>248,438</td></tr><tr><td>Meituan</td><td>31,098</td><td>39,319</td><td>50,912</td><td>59,816</td><td>64,676</td><td>74,169</td></tr><tr><td>Short Form Video (e-com ads)</td><td>117,011</td><td>141,720</td><td>162,069</td><td>182,005</td><td>194,421</td><td>207,701</td></tr><tr><td>Bytedance</td><td>96,000</td><td>110,989</td><td>126,565</td><td>142,359</td><td>152,975</td><td>162,713</td></tr><tr><td>Kuaishou</td><td>21,011</td><td>30,730</td><td>35,504</td><td>39,646</td><td>41,446</td><td>44,988</td></tr><tr><td>Total</td><td>520,993</td><td>613,894</td><td>707,752</td><td>791,682</td><td>844,757</td><td>899,691</td></tr><tr><td>% yoy</td><td></td><td>16%</td><td>18%</td><td>15%</td><td>12%</td><td>7%</td><td>7%</td></tr><tr><td rowspan="2">SEARCH</td><td>Baidu core (excl. iQIYI)</td><td>69,379</td><td>74,979</td><td>72,849</td><td>62,546</td><td>55,643</td><td>51,813</td></tr><tr><td>Total</td><td>76,591</td><td>96,616</td><td>96,649</td><td>88,726</td><td>84,441</td><td>83,491</td></tr><tr><td>% yoy</td><td></td><td>-8%</td><td>26%</td><td>0%</td><td>-8%</td><td>-5%</td><td>-1%</td></tr><tr><td colspan="2">TOTAL</td><td>982,786</td><td>1,151,485</td><td>1,317,869</td><td>1,461,316</td><td>1,576,425</td><td>1,674,101</td></tr><tr><td>% yoy</td><td></td><td>5%</td><td>17%</td><td>14%</td><td>11%</td><td>8%</td><td>6%</td></tr><tr><td colspan="2">Rev yoy %</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td></tr><tr><td rowspan="8">SOCIAL/MEDIA</td><td>Tencent</td><td>-7%</td><td>23%</td><td>20%</td><td>19%</td><td>14%</td><td>13%</td></tr><tr><td>Xiaomi</td><td>-11%</td><td>3%</td><td>14%</td><td>15%</td><td>6%</td><td>10%</td></tr><tr><td>Weibo</td><td>-16%</td><td>2%</td><td>-1%</td><td>0%</td><td>3%</td><td>1%</td></tr><tr><td>iQIYI</td><td>-25%</td><td>17%</td><td>-8%</td><td>-9%</td><td>2%</td><td>4%</td></tr><tr><td>Bilibili</td><td>12%</td><td>27%</td><td>28%</td><td>23%</td><td>21%</td><td>16%</td></tr><tr><td>Bytedance</td><td>3%</td><td>16%</td><td>17%</td><td>12%</td><td>12%</td><td>8%</td></tr><tr><td>Kuaishou</td><td>-3%</td><td>6%</td><td>25%</td><td>13%</td><td>8%</td><td>8%</td></tr><tr><td>Total</td><td>-3%</td><td>14%</td><td>17%</td><td>13%</td><td>12%</td><td>9%</td></tr><tr><td rowspan="6">ECOMM./O2O</td><td>Alibaba (CMR: ads)</td><td>-6%</td><td>4%</td><td>6%</td><td>7%</td><td>5%</td><td>4%</td></tr><tr><td>PDD</td><td>42%</td><td>49%</td><td>29%</td><td>10%</td><td>7%</td><td>7%</td></tr><tr><td>Meituan</td><td>7%</td><td>26%</td><td>29%</td><td>17%</td><td>8%</td><td>15%</td></tr><tr><td>Bytedance</td><td>55%</td><td>16%</td><td>14%</td><td>12%</td><td>7%</td><td>6%</td></tr><tr><td>Kuaishou</td><td>52%</td><td>46%</td><td>16%</td><td>12%</td><td>5%</td><td>9%</td></tr><tr><td>Total</td><td>16%</td><td>18%</td><td>15%</td><td>12%</td><td>7%</td><td>7%</td></tr><tr><td rowspan="2">SEARCH</td><td>Baidu core (excl. iQIYI)</td><td>-6%</td><td>8%</td><td>-3%</td><td>-14%</td><td>-11%</td><td>-7%</td></tr><tr><td>Total</td><td>-8%</td><td>26%</td><td>0%</td><td>-8%</td><td>-5%</td><td>-1%</td></tr><tr><td colspan="2">TOTAL</td><td>5%</td><td>17%</td><td>14%</td><td>11%</td><td>8%</td><td>6%</td></tr></table>
 
 <table><tr><td>1Q24</td><td>2Q24</td><td>3Q24</td><td>4Q24</td><td>1Q25</td><td>2Q25</td><td>3Q25</td><td>4Q25</td></tr><tr><td>26,506</td><td>29,871</td><td>29,993</td><td>35,004</td><td>31,853</td><td>35,762</td><td>36,242</td><td>41,116</td></tr><tr><td>2,989</td><td>3,309</td><td>3,376</td><td>4,039</td><td>3,904</td><td>3,815</td><td>3,912</td><td>4,182</td></tr><tr><td>2,440</td><td>2,702</td><td>2,829</td><td>2,767</td><td>2,470</td><td>2,773</td><td>2,687</td><td>2,835</td></tr><tr><td>1,482</td><td>1,461</td><td>1,337</td><td>1,434</td><td>1,328</td><td>1,272</td><td>1,241</td><td>1,353</td></tr><tr><td>1,669</td><td>2,037</td><td>2,094</td><td>2,389</td><td>1,998</td><td>2,449</td><td>2,570</td><td>3,042</td></tr><tr><td>61,080</td><td>59,419</td><td>58,692</td><td>62,237</td><td>68,388</td><td>65,341</td><td>64,541</td><td>73,037</td></tr><tr><td>8,296</td><td>9,068</td><td>9,447</td><td>10,104</td><td>9,071</td><td>10,229</td><td>10,707</td><td>11,809</td></tr><tr><td>119,323</td><td>123,880</td><td>123,877</td><td>134,874</td><td>134,634</td><td>138,832</td><td>139,341</td><td>156,149</td></tr><tr><td>23%</td><td>17%</td><td>15%</td><td>14%</td><td>13%</td><td>12%</td><td>12%</td><td>16%</td></tr><tr><td>45,779</td><td>62,390</td><td>52,623</td><td>78,589</td><td>50,584</td><td>69,667</td><td>58,899</td><td>79,366</td></tr><tr><td>11,979</td><td>13,755</td><td>11,665</td><td>16,828</td><td>15,669</td><td>18,011</td><td>17,522</td><td>21,333</td></tr><tr><td>42,456</td><td>49,116</td><td>49,351</td><td>57,011</td><td>48,722</td><td>55,703</td><td>53,348</td><td>60,010</td></tr><tr><td>10,383</td><td>12,279</td><td>13,870</td><td>14,379</td><td>12,945</td><td>14,820</td><td>15,562</td><td>16,488</td></tr><tr><td>40,374</td><td>39,597</td><td>38,955</td><td>43,143</td><td>44,790</td><td>43,821</td><td>43,261</td><td>50,133</td></tr><tr><td>32,020</td><td>31,150</td><td>30,768</td><td>32,627</td><td>35,884</td><td>34,285</td><td>33,866</td><td>38,324</td></tr><tr><td>8,354</td><td>8,447</td><td>8,187</td><td>10,516</td><td>8,906</td><td>9,536</td><td>9,395</td><td>11,809</td></tr><tr><td>151,403</td><td>177,659</td><td>166,984</td><td>210,664</td><td>173,226</td><td>202,637</td><td>189,052</td><td>228,094</td></tr><tr><td>22%</td><td>12%</td><td>12%</td><td>15%</td><td>14%</td><td>14%</td><td>13%</td><td>8%</td></tr><tr><td>17,008</td><td>19,164</td><td>18,771</td><td>17,906</td><td>15,978</td><td>16,213</td><td>15,325</td><td>15,030</td></tr><tr><td>22,277</td><td>24,839</td><td>24,373</td><td>23,345</td><td>21,260</td><td>21,539</td><td>20,484</td><td>20,133</td></tr><tr><td>3%</td><td>-1%</td><td>-3%</td><td>-5%</td><td>-5%</td><td>-13%</td><td>-16%</td><td>-14%</td></tr><tr><td>295,733</td><td>329,616</td><td>318,528</td><td>371,884</td><td>331,978</td><td>366,291</td><td>352,384</td><td>407,601</td></tr><tr><td>20%</td><td>13%</td><td>12%</td><td>13%</td><td>12%</td><td>11%</td><td>11%</td><td>10%</td></tr><tr><td>1024</td><td>2024</td><td>3024</td><td>4024</td><td>1025</td><td>2025</td><td>3025</td><td>4025</td></tr><tr><td>26%</td><td>19%</td><td>17%</td><td>17%</td><td>20%</td><td>20%</td><td>21%</td><td>17%</td></tr><tr><td>15%</td><td>7%</td><td>10%</td><td>23%</td><td>31%</td><td>15%</td><td>16%</td><td>4%</td></tr><tr><td>0%</td><td>-1%</td><td>0%</td><td>-5%</td><td>1%</td><td>3%</td><td>-5%</td><td>2%</td></tr><tr><td>6%</td><td>-2%</td><td>-20%</td><td>-13%</td><td>-10%</td><td>-13%</td><td>-7%</td><td>-6%</td></tr><tr><td>31%</td><td>30%</td><td>28%</td><td>24%</td><td>20%</td><td>20%</td><td>23%</td><td>27%</td></tr><tr><td>26%</td><td>16%</td><td>14%</td><td>13%</td><td>12%</td><td>10%</td><td>10%</td><td>17%</td></tr><tr><td>23%</td><td>30%</td><td>30%</td><td>16%</td><td>9%</td><td>13%</td><td>13%</td><td>17%</td></tr><tr><td>23%</td><td>17%</td><td>15%</td><td>14%</td><td>13%</td><td>12%</td><td>12%</td><td>16%</td></tr><tr><td>4%</td><td>1%</td><td>3%</td><td>11%</td><td>10%</td><td>12%</td><td>12%</td><td>1%</td></tr><tr><td>56%</td><td>29%</td><td>24%</td><td>17%</td><td>15%</td><td>13%</td><td>8%</td><td>5%</td></tr><tr><td>25%</td><td>23%</td><td>26%</td><td>43%</td><td>25%</td><td>21%</td><td>12%</td><td>15%</td></tr><tr><td>23%</td><td>13%</td><td>11%</td><td>10%</td><td>12%</td><td>10%</td><td>10%</td><td>17%</td></tr><tr><td>32%</td><td>15%</td><td>11%</td><td>9%</td><td>7%</td><td>13%</td><td>15%</td><td>12%</td></tr><tr><td>22%</td><td>12%</td><td>12%</td><td>15%</td><td>14%</td><td>14%</td><td>13%</td><td>8%</td></tr><tr><td>3%</td><td>-2%</td><td>-5%</td><td>-7%</td><td>-6%</td><td>-15%</td><td>-18%</td><td>-16%</td></tr><tr><td>3%</td><td>-1%</td><td>-3%</td><td>-5%</td><td>-5%</td><td>-13%</td><td>-16%</td><td>-14%</td></tr><tr><td>20%</td><td>13%</td><td>12%</td><td>13%</td><td>12%</td><td>11%</td><td>11%</td><td>10%</td></tr></table>
 
-We calculate Bytedance's (Not Covered) relevant operating-metrics by analyzing the industry and companies that we cover, and then extrapolating them to Bytedance.   
-Source: Company data, Goldman Sachs Global Investment Research
+We calculate Bytedance's (Not Covered) relevant operating-metrics by analyzing the industry and companies that we cover, and then extrapolating them to Bytedance.
 
 # Exhibit 38: Sub-sector (vertical) snap-shot: Price action post results, Fundamentals, Valuation, 4Q beat & miss vs GSe, 2026 GSe revisions
 
@@ -430,57 +340,45 @@ Price as of 27 Mar, 2026 revisions based on GSe
 
 <table><tr><td>Name</td><td>Sub-sector</td><td>Valuation</td><td colspan="2">Price performance</td><td colspan="2">Beat/Miss</td><td colspan="4">4Q25</td><td colspan="4">2026</td></tr><tr><td></td><td></td><td rowspan="2">2026 P/E</td><td rowspan="2">T+1</td><td rowspan="2">Post-print</td><td colspan="2">4Q25 2026</td><td colspan="2">Revenue</td><td colspan="2">Adj. EBIT</td><td colspan="2">Revenue</td><td colspan="2">Adj. EBIT</td></tr><tr><td></td><td></td><td>Beat/Miss</td><td>Raise/Cut</td><td>yoy</td><td>Act vs. Est</td><td>yoy</td><td>Act vs. Est</td><td>yoy (PostQ)</td><td>Chg</td><td>yoy (PostQ)</td><td>Chg</td></tr><tr><td>BZ</td><td>Vertical</td><td>11X</td><td>-6%</td><td>-7%</td><td>in-line</td><td>mixed</td><td>14%</td><td>1ppt</td><td>37%</td><td>8ppt</td><td>12%</td><td>-1ppt</td><td>15%</td><td>2ppt</td></tr><tr><td>BEKE</td><td>Vertical</td><td>17X</td><td>1%</td><td>-8%</td><td>miss</td><td>in-line</td><td>-29%</td><td>0ppt</td><td>-72%</td><td>45ppt</td><td>-5%</td><td>0ppt</td><td>76%</td><td>6ppt</td></tr><tr><td>DIDI</td><td>Mobility</td><td>68X</td><td>-6%</td><td>-10%</td><td>miss</td><td>cut</td><td>10%</td><td>0ppt</td><td>-757%</td><td>-406ppt</td><td>11%</td><td>2ppt</td><td>-107%</td><td>-169ppt</td></tr><tr><td>Tongcheng E-long</td><td>Vertical</td><td>10X</td><td>1%</td><td>-2%</td><td>in-line</td><td>in-line</td><td>14%</td><td>2ppt</td><td>21%</td><td>-3ppt</td><td>14%</td><td>0ppt</td><td>15%</td><td>-1ppt</td></tr><tr><td>Xiaomi</td><td>Vertical</td><td>26X</td><td>0%</td><td>-1%</td><td>in-line</td><td>in-line</td><td>7%</td><td>1ppt</td><td>-30%</td><td>-9ppt</td><td>7%</td><td>-2ppt</td><td>-21%</td><td>-1ppt</td></tr><tr><td>TCOM</td><td>Vertical</td><td>12X</td><td>-3%</td><td>-6%</td><td>in-line</td><td>in-line</td><td>21%</td><td>3ppt</td><td>16%</td><td>-2ppt</td><td>14%</td><td>2ppt</td><td>10%</td><td>-2ppt</td></tr><tr><td>YMM</td><td>Mobility</td><td>12X</td><td>-2%</td><td>-11%</td><td>beat</td><td>cut</td><td>1%</td><td>4ppt</td><td>14%</td><td>13ppt</td><td>-7%</td><td>-14ppt</td><td>8%</td><td>-8ppt</td></tr><tr><td>TME</td><td>Vertical</td><td>10X</td><td>-25%</td><td>-37%</td><td>beat</td><td>cut</td><td>16%</td><td>3ppt</td><td>24%</td><td>2ppt</td><td>9%</td><td>-3ppt</td><td>9%</td><td>1ppt</td></tr></table>
 
-Source: Company data, Goldman Sachs Global Investment Research, Datastream
 
 # Our latest forecasts on eCommerce & quick commerce competitive landscape
 
-Exhibit 39: GMV growth comparison across players   
+Exhibit 39: GMV growth comparison across players
 
 <table><tr><td>GMV growth %</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td><td>1Q24</td><td>2Q24</td><td>3Q24</td><td>4Q24</td><td>1Q25</td><td>2Q25</td><td>3Q25</td><td>4Q25</td></tr><tr><td>Alibaba</td><td>10%</td><td>8%</td><td>-4%</td><td>1%</td><td>6%</td><td>3%</td><td>2%</td><td>2%</td><td>10%</td><td>8%</td><td>2%</td><td>4%</td><td>5%</td><td>5%</td><td>6%</td><td>-2%</td></tr><tr><td>Gap vs. industry (ppts)</td><td>-4%</td><td>-4%</td><td>-11%</td><td>-8%</td><td>-1%</td><td>-2%</td><td>-4%</td><td>-4%</td><td>-2%</td><td>1%</td><td>-4%</td><td>1%</td><td>-1%</td><td>-1%</td><td>-2%</td><td>-4%</td></tr><tr><td>JD</td><td>25%</td><td>26%</td><td>6%</td><td>5%</td><td>8%</td><td>9%</td><td>3%</td><td>5%</td><td>9%</td><td>3%</td><td>7%</td><td>12%</td><td>13%</td><td>20%</td><td>10%</td><td>-2%</td></tr><tr><td>Gap vs. industry (ppts)</td><td>10%</td><td>14%</td><td>-1%</td><td>-4%</td><td>1%</td><td>4%</td><td>-3%</td><td>0%</td><td>-3%</td><td>-3%</td><td>1%</td><td>9%</td><td>8%</td><td>13%</td><td>2%</td><td>-5%</td></tr><tr><td>-Amongst which JD direct sales (1P)</td><td>28%</td><td>25%</td><td>6%</td><td>1%</td><td>7%</td><td>10%</td><td>4%</td><td>5%</td><td>4%</td><td>7%</td><td>0%</td><td>5%</td><td>14%</td><td>16%</td><td>21%</td><td>10%</td></tr><tr><td>Gap vs. industry (ppts)</td><td>13%</td><td>13%</td><td>0%</td><td>-8%</td><td>0%</td><td>5%</td><td>-2%</td><td>0%</td><td>-8%</td><td>0%</td><td>-6%</td><td>1%</td><td>8%</td><td>10%</td><td>13%</td><td>8%</td></tr><tr><td>Pinduoduo</td><td>66%</td><td>46%</td><td>22%</td><td>30%</td><td>20%</td><td>11%</td><td>8%</td><td>5%</td><td>27%</td><td>20%</td><td>18%</td><td>17%</td><td>13%</td><td>15%</td><td>11%</td><td>7%</td></tr><tr><td>Gap vs. industry (ppts)</td><td>51%</td><td>34%</td><td>16%</td><td>21%</td><td>33%</td><td>6%</td><td>2%</td><td>0%</td><td>15%</td><td>13%</td><td>12%</td><td>14%</td><td>7%</td><td>9%</td><td>3%</td><td>5%</td></tr><tr><td>Douyin</td><td></td><td>73%</td><td>92%</td><td>55%</td><td>28%</td><td>30%</td><td>21%</td><td>15%</td><td>49%</td><td>29%</td><td>24%</td><td>19%</td><td>28%</td><td>38%</td><td>30%</td><td>26%</td></tr><tr><td>Gap vs. industry (ppts)</td><td></td><td>61%</td><td>85%</td><td>47%</td><td>21%</td><td>25%</td><td>15%</td><td>10%</td><td>37%</td><td>23%</td><td>18%</td><td>15%</td><td>22%</td><td>32%</td><td>22%</td><td>23%</td></tr><tr><td>Kuaishou</td><td>539%</td><td>78%</td><td>33%</td><td>31%</td><td>17%</td><td>15%</td><td>8%</td><td>9%</td><td>28%</td><td>15%</td><td>15%</td><td>14%</td><td>15%</td><td>18%</td><td>15%</td><td>13%</td></tr><tr><td>Gap vs. industry (ppts)</td><td>524%</td><td>66%</td><td>26%</td><td>23%</td><td>11%</td><td>10%</td><td>2%</td><td>3%</td><td>17%</td><td>9%</td><td>9%</td><td>11%</td><td>10%</td><td>11%</td><td>8%</td><td>11%</td></tr><tr><td>WeChat Video Account</td><td></td><td></td><td></td><td>290%</td><td>192%</td><td>83%</td><td>50%</td><td>30%</td><td>300%</td><td>300%</td><td>200%</td><td>112%</td><td>88%</td><td>70%</td><td>75%</td><td>96%</td></tr><tr><td>Gap vs. industry (ppts)</td><td></td><td></td><td></td><td></td><td>186%</td><td>77%</td><td>44%</td><td>25%</td><td>288%</td><td>294%</td><td>194%</td><td>109%</td><td>82%</td><td>64%</td><td>67%</td><td>93%</td></tr><tr><td>Vipshop</td><td>11%</td><td>16%</td><td>-8%</td><td>19%</td><td>1%</td><td>2%</td><td>4%</td><td>2%</td><td>8%</td><td>0%</td><td>-6%</td><td>0%</td><td>0%</td><td>2%</td><td>7%</td><td>1%</td></tr><tr><td>Gap vs. industry (ppts)</td><td>-4%</td><td>4%</td><td>-15%</td><td>10%</td><td>-6%</td><td>-3%</td><td>-2%</td><td>-3%</td><td>-4%</td><td>-6%</td><td>-12%</td><td>-4%</td><td>-6%</td><td>-5%</td><td>0%</td><td>-2%</td></tr><tr><td>NBS Industry online goods GMV</td><td>15%</td><td>12%</td><td>6%</td><td>8%</td><td>6%</td><td>5%</td><td>6%</td><td>5%</td><td>12%</td><td>6%</td><td>6%</td><td>4%</td><td>6%</td><td>6%</td><td>8%</td><td>2%</td></tr><tr><td>Parcel volume yoy</td><td>31%</td><td>30%</td><td>2%</td><td>19%</td><td>21%</td><td>14%</td><td>7%</td><td>6%</td><td>25%</td><td>21%</td><td>20%</td><td>20%</td><td>22%</td><td>17%</td><td>13%</td><td>5%</td></tr></table>
 
 Note: We calculate Douyin's (Private) relevant operating metrics by analyzing the industry and companies that we cover, and then extrapolating them to Douyin.
 
-Source: Company data, Goldman Sachs Global Investment Research
 
-Exhibit 40: Annual market share by player   
-![](images/4ea577f465d1a98e024461041df5d3d2d3deaa8e8af1c1ac80567a64b80411b7.jpg)  
+Exhibit 40: Annual market share by player
+![](images/4ea577f465d1a98e024461041df5d3d2d3deaa8e8af1c1ac80567a64b80411b7.jpg)
 Note: We calculate Douyin's (Private) relevant metrics by analyzing the industry and companies that we cover, and then extrapolating them to Douyin.
 
-Exhibit 41: We expect food delivery subsidy level to normalize given the irrational level of losses (-Rmb70bn/-Rmb48bn industry losses for 3Q25/4Q25), vs. industry annual profit pool of Rmb30bn a year before pricing competition began   
-![](images/5627c0fac186aa84226487b9df7bbad580a386ca8e73cf247c3afcc97554874b.jpg)  
-Source: Company data, Goldman Sachs Global Investment Research
-
-Source: Company data, Goldman Sachs Global Investment Research
-
-Exhibit 42: Food delivery + instant shopping comparisons between Meituan, Alibaba and JD (GS estimates)   
-![](images/6b6ca2799da09d42600b5f3a5e3d81f28e98a519816639aee3d0240601b94d53.jpg)  
-Source: Goldman Sachs Global Investment Research
+Exhibit 41: We expect food delivery subsidy level to normalize given the irrational level of losses (-Rmb70bn/-Rmb48bn industry losses for 3Q25/4Q25), vs. industry annual profit pool of Rmb30bn a year before pricing competition began
+![](images/5627c0fac186aa84226487b9df7bbad580a386ca8e73cf247c3afcc97554874b.jpg)
+Exhibit 42: Food delivery + instant shopping comparisons between Meituan, Alibaba and JD (GS estimates)
+![](images/6b6ca2799da09d42600b5f3a5e3d81f28e98a519816639aee3d0240601b94d53.jpg)
 
 # Top apps tracker: February time-spent trends at a glance
 
-Exhibit 43: We observe continued momentum in SFV, games and grocery   
-![](images/25232160ee017b2b0293af804eb125347d3e364b12866f634848c4a5e96b9dd3.jpg)  
-Source:QuestMobile
+Exhibit 43: We observe continued momentum in SFV, games and grocery
+![](images/25232160ee017b2b0293af804eb125347d3e364b12866f634848c4a5e96b9dd3.jpg)
 
-Exhibit 44: Time-spent yoy growth in Feb and Jan, top players in respective fields   
-![](images/84898bcdf5aade667815ce2a1add3ac89550ca70d919ec82a6f6ffe19df9206c.jpg)  
-Source:QuestMobile
+Exhibit 44: Time-spent yoy growth in Feb and Jan, top players in respective fields
+![](images/84898bcdf5aade667815ce2a1add3ac89550ca70d919ec82a6f6ffe19df9206c.jpg)
 
-Exhibit 45: Aggregate time-spent growth slowed down at $+3\%$ yoy in Feb   
-![](images/302c9a0c425ceff57a859dd58ad3e96ea3de373661a9be6e3c166ef9a5075074.jpg)  
-Source:QuestMobile
+Exhibit 45: Aggregate time-spent growth slowed down at $+3\%$ yoy in Feb
+![](images/302c9a0c425ceff57a859dd58ad3e96ea3de373661a9be6e3c166ef9a5075074.jpg)
 
-Exhibit 46: China Internet: time-spent share % within top 400 apps by vertical   
-![](images/0efca60af36088494e0f583848e7ab9512e66c2150bad6fbae286fedc12e748d.jpg)  
-Source:QuestMobile
+Exhibit 46: China Internet: time-spent share % within top 400 apps by vertical
+![](images/0efca60af36088494e0f583848e7ab9512e66c2150bad6fbae286fedc12e748d.jpg)
 
-Exhibit 47: China Internet; Time spent share % within top 400 apps by company   
-![](images/ab95ad34269722192fc025f94ba8c903134afab46c430e50f8513616dc85a866.jpg)  
-Source:QuestMobile
+Exhibit 47: China Internet; Time spent share % within top 400 apps by company
+![](images/ab95ad34269722192fc025f94ba8c903134afab46c430e50f8513616dc85a866.jpg)
 
 # China online transaction platforms
 
-Exhibit 48: Local Service: Feb's time spent growth accelerated at $+15\%$ yoy   
+Exhibit 48: Local Service: Feb's time spent growth accelerated at $+15\%$ yoy
 
 <table><tr><td>Local Service</td><td>Timespent % yoy</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>Amap</td><td>高德地图</td><td>3%</td><td>22%</td><td>25%</td><td>32%</td><td>26%</td><td>31%</td><td>32%</td><td>27%</td><td>32%</td><td>30%</td><td>19%</td><td>-4%</td><td>30%</td></tr><tr><td>Meituan</td><td>美团</td><td>16%</td><td>11%</td><td>13%</td><td>16%</td><td>15%</td><td>21%</td><td>10%</td><td>7%</td><td>9%</td><td>7%</td><td>-1%</td><td>2%</td><td>-4%</td></tr><tr><td>Baidu Maps</td><td>百度地图</td><td>-22%</td><td>-5%</td><td>-4%</td><td>3%</td><td>-5%</td><td>-1%</td><td>0%</td><td>-7%</td><td>-2%</td><td>-3%</td><td>-6%</td><td>-27%</td><td>15%</td></tr><tr><td>Didi Chauffeur</td><td>滴滴车主</td><td>29%</td><td>24%</td><td>26%</td><td>26%</td><td>24%</td><td>24%</td><td>21%</td><td>20%</td><td>23%</td><td>19%</td><td>20%</td><td>30%</td><td>15%</td></tr><tr><td>Meituan Crowdsourc</td><td>美团众包</td><td>33%</td><td>17%</td><td>10%</td><td>4%</td><td>10%</td><td>13%</td><td>13%</td><td>19%</td><td>18%</td><td>18%</td><td>16%</td><td>36%</td><td>10%</td></tr><tr><td>Meituan Rider</td><td>美团骑手</td><td>-11%</td><td>-17%</td><td>-18%</td><td>-20%</td><td>-25%</td><td>-29%</td><td>-30%</td><td>-33%</td><td>-34%</td><td>-32%</td><td>-28%</td><td>-17%</td><td>-25%</td></tr><tr><td>DiDi Chuxing</td><td>滴滴出行</td><td>20%</td><td>33%</td><td>31%</td><td>44%</td><td>36%</td><td>35%</td><td>36%</td><td>29%</td><td>42%</td><td>41%</td><td>39%</td><td>29%</td><td>36%</td></tr><tr><td>Danping</td><td>大众点评</td><td>5%</td><td>18%</td><td>17%</td><td>22%</td><td>14%</td><td>17%</td><td>19%</td><td>9%</td><td>11%</td><td>8%</td><td>5%</td><td>-4%</td><td>14%</td></tr><tr><td>Ele.me</td><td>淘宝闪购</td><td>11%</td><td>12%</td><td>5%</td><td>-7%</td><td>-18%</td><td>-22%</td><td>-39%</td><td>-49%</td><td>-51%</td><td>-53%</td><td>-48%</td><td>-45%</td><td>-47%</td></tr><tr><td>58</td><td>58同城</td><td>27%</td><td>-18%</td><td>-14%</td><td>-15%</td><td>-11%</td><td>-14%</td><td>-12%</td><td>-14%</td><td>-16%</td><td>-14%</td><td>-7%</td><td>15%</td><td>-56%</td></tr><tr><td>Total</td><td></td><td>4%</td><td>12%</td><td>13%</td><td>17%</td><td>13%</td><td>18%</td><td>16%</td><td>13%</td><td>16%</td><td>14%</td><td>10%</td><td>2%</td><td>15%</td></tr></table>
 
@@ -488,7 +386,6 @@ Exhibit 48: Local Service: Feb's time spent growth accelerated at $+15\%$ yoy
 
 <table><tr><td>Local Service</td><td>Timespent % share</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>Amap</td><td>高德地图</td><td>35%</td><td>32%</td><td>33%</td><td>35%</td><td>33%</td><td>34%</td><td>35%</td><td>33%</td><td>37%</td><td>33%</td><td>32%</td><td>32%</td><td>40%</td></tr><tr><td>Meituan</td><td>美团</td><td>18%</td><td>18%</td><td>17%</td><td>18%</td><td>19%</td><td>19%</td><td>18%</td><td>18%</td><td>17%</td><td>18%</td><td>18%</td><td>18%</td><td>15%</td></tr><tr><td>Baidu Maps</td><td>百度地图</td><td>13%</td><td>11%</td><td>11%</td><td>12%</td><td>11%</td><td>11%</td><td>11%</td><td>10%</td><td>11%</td><td>10%</td><td>9%</td><td>9%</td><td>13%</td></tr><tr><td>Didi Chauffeur</td><td>滴滴车主</td><td>10%</td><td>12%</td><td>11%</td><td>11%</td><td>11%</td><td>11%</td><td>10%</td><td>12%</td><td>11%</td><td>12%</td><td>13%</td><td>13%</td><td>10%</td></tr><tr><td>Meituan Crowdsourc</td><td>美团众包</td><td>4%</td><td>5%</td><td>4%</td><td>4%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>6%</td><td>5%</td><td>4%</td></tr><tr><td>Meituan Rider</td><td>美团骑手</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td></tr><tr><td>DiDi Chuxing</td><td>滴滴出行</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td></tr><tr><td>Dianping</td><td>大众点评</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td></tr><tr><td>Ele.me</td><td>淘宝闪购</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td></tr><tr><td>58</td><td>58同城</td><td>1%</td><td>1%</td><td>1%</td><td>0%</td><td>1%</td><td>1%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr></table>
 
-Source:QuestMobile
 
 ![](images/60a2ed34fb8a812c525a45c75a4572eaba10769849734f8936531e120e82f416.jpg)
 
@@ -496,11 +393,10 @@ Exhibit 49: Food delivery: Consumer - Meituan food delivery app time spent was -
 
 <table><tr><td>Food deliveryUser app</td><td>Timespent % yoy</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2026-01</td><td>2026-02</td></tr><tr><td>Meituan Food Delivery</td><td>美团外卖</td><td>0%</td><td>-3%</td><td>-6%</td><td>-5%</td><td>-8%</td><td>-1%</td><td>-10%</td><td>-9%</td><td>-9%</td><td>-10%</td><td>-14%</td><td>-10%</td></tr><tr><td>Ele.me</td><td>饿了么</td><td>11%</td><td>12%</td><td>5%</td><td>-7%</td><td>-18%</td><td>-22%</td><td>-39%</td><td>-49%</td><td>-51%</td><td>-50%</td><td>-53%</td><td>-48%</td></tr><tr><td>Luckin Coffee</td><td>摩辛咖啡</td><td>-12%</td><td>-16%</td><td>-13%</td><td>-20%</td><td>-23%</td><td>-30%</td><td>-42%</td><td>-8%</td><td>-28%</td><td>-21%</td><td>-34%</td><td>-23%</td></tr><tr><td>KFC</td><td>青德基</td><td>10%</td><td>45%</td><td>35%</td><td>30%</td><td>36%</td><td>6%</td><td>15%</td><td>9%</td><td>28%</td><td>24%</td><td>18%</td><td>-5%</td></tr><tr><td>McDonalds</td><td>麦当劳</td><td>21%</td><td>45%</td><td>33%</td><td>0%</td><td>22%</td><td>16%</td><td>14%</td><td>23%</td><td>0%</td><td>12%</td><td>-7%</td><td>-9%</td></tr><tr><td>京东</td><td>京东</td><td>18%</td><td>26%</td><td>56%</td><td>87%</td><td>63%</td><td>76%</td><td>61%</td><td>46%</td><td>38%</td><td>39%</td><td>38%</td><td>36%</td></tr><tr><td colspan="14">Merchant app</td></tr><tr><td>Meituan Food Delivery Merchant</td><td>美团外卖商家版</td><td>36%</td><td>16%</td><td>13%</td><td>6%</td><td>1%</td><td>-1%</td><td>-7%</td><td>-7%</td><td>-7%</td><td>-7%</td><td>-10%</td><td>4%</td></tr><tr><td>Ele.me Merchant</td><td>饿了么商家版</td><td>22%</td><td>5%</td><td>2%</td><td>25%</td><td>65%</td><td>117%</td><td>140%</td><td>138%</td><td>133%</td><td>137%</td><td>125%</td><td>168%</td></tr><tr><td>Fengniao Delivery Team</td><td>雏鸟团队版</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>Lingshou Shangjiaban</td><td>零售商家版</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>Freshippo Jiadao</td><td>盒马驾到</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>51%</td><td>69%</td><td>85%</td><td>86%</td><td>98%</td><td>98%</td><td>135%</td><td>117%</td></tr><tr><td>Total</td><td></td><td>16%</td><td>9%</td><td>5%</td><td>2%</td><td>3%</td><td>7%</td><td>2%</td><td>1%</td><td>0%</td><td>1%</td><td>-3%</td><td>7%</td></tr></table>
 
-Source:QuestMobile
 
 ![](images/f9ffe90f03403324ea6ac10705704e490c479ce96840672c75af80d4513f4f57.jpg)
 
-Exhibit 50: On-demand grocery time spent picked up strong by $+32\%$ yoy   
+Exhibit 50: On-demand grocery time spent picked up strong by $+32\%$ yoy
 
 <table><tr><td>Grocery</td><td>Timespent % yoy</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>Dingdong Maicai</td><td>叮咚买菜</td><td>-4%</td><td>13%</td><td>5%</td><td>4%</td><td>4%</td><td>0%</td><td>-3%</td><td>-2%</td><td>1%</td><td>2%</td><td>3%</td><td>2%</td><td>20%</td></tr><tr><td>Freshippo</td><td>盒马</td><td>14%</td><td>45%</td><td>42%</td><td>38%</td><td>33%</td><td>29%</td><td>57%</td><td>52%</td><td>52%</td><td>40%</td><td>28%</td><td>28%</td><td>45%</td></tr><tr><td>Dmall</td><td>多点</td><td>-20%</td><td>-3%</td><td>0%</td><td>-10%</td><td>-9%</td><td>-10%</td><td>-11%</td><td>-16%</td><td>-10%</td><td>-17%</td><td>-21%</td><td>-36%</td><td>1%</td></tr><tr><td>Meituan Maicai</td><td>美团买菜</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>Yonghui life</td><td>永辉生活</td><td>-25%</td><td>-24%</td><td>-26%</td><td>-29%</td><td>-32%</td><td>-31%</td><td>-30%</td><td>-28%</td><td>-17%</td><td>-22%</td><td>-24%</td><td>-30%</td><td>-14%</td></tr><tr><td>RT-Mart Fresh Food</td><td>大润发优鲜</td><td>-41%</td><td>-21%</td><td>-1%</td><td>5%</td><td>-3%</td><td>-2%</td><td>-11%</td><td>-15%</td><td>-5%</td><td>-12%</td><td>-12%</td><td>-24%</td><td>6%</td></tr><tr><td>Meicai Mall</td><td>美菜商城</td><td>25%</td><td>-5%</td><td>-7%</td><td>-11%</td><td>-7%</td><td>-7%</td><td>-5%</td><td>6%</td><td>1%</td><td>3%</td><td>6%</td><td>40%</td><td>-27%</td></tr><tr><td>Fresh Market</td><td>食行生鲜</td><td>0%</td><td>15%</td><td>17%</td><td>13%</td><td>17%</td><td>5%</td><td>-1%</td><td>3%</td><td>-2%</td><td>-5%</td><td>-5%</td><td>4%</td><td>14%</td></tr><tr><td>Total</td><td></td><td>1%</td><td>23%</td><td>22%</td><td>18%</td><td>16%</td><td>13%</td><td>28%</td><td>26%</td><td>28%</td><td>22%</td><td>16%</td><td>15%</td><td>32%</td></tr></table>
 
@@ -508,29 +404,25 @@ Exhibit 50: On-demand grocery time spent picked up strong by $+32\%$ yoy
 
 <table><tr><td>Grocery</td><td>Timespent % share</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>Dingdong Maicai</td><td>叮咚买菜</td><td>21%</td><td>23%</td><td>22%</td><td>23%</td><td>23%</td><td>24%</td><td>21%</td><td>20%</td><td>21%</td><td>21%</td><td>21%</td><td>19%</td><td>19%</td></tr><tr><td>Freshippo</td><td>盒马</td><td>59%</td><td>60%</td><td>60%</td><td>60%</td><td>59%</td><td>59%</td><td>66%</td><td>66%</td><td>65%</td><td>64%</td><td>65%</td><td>67%</td><td>65%</td></tr><tr><td>Dmall</td><td>多点</td><td>5%</td><td>4%</td><td>4%</td><td>4%</td><td>4%</td><td>4%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>4%</td></tr><tr><td>Meituan Maicai</td><td>美团买菜</td><td>4%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>2%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td></tr><tr><td>Yonghui life</td><td>永辉生活</td><td>5%</td><td>4%</td><td>4%</td><td>4%</td><td>4%</td><td>4%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td><td>3%</td></tr><tr><td>Missfresh</td><td>每日优鲜</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>RT-Mart Fresh Food</td><td>大润发优鲜</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td></tr><tr><td>Meicai Mall</td><td>美菜商城</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>0%</td></tr><tr><td>Fresh Market</td><td>食行生鲜</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr></table>
 
-Source:QuestMobile
 
 ![](images/f631889614de7f19d86dfbb27b58379107648eb3d0df57c64bcd8711475159b9.jpg)
 
 # China online entertainment: video, social media and game
 
-Exhibit 51: Douyin maintained strong growth momentum (main app +19%/Lite +32% yoy) while Kuaishou and other long-form videos (excl. Bilibili at 15% yoy) lagged   
+Exhibit 51: Douyin maintained strong growth momentum (main app +19%/Lite +32% yoy) while Kuaishou and other long-form videos (excl. Bilibili at 15% yoy) lagged
 
 <table><tr><td>Video</td><td>Timespent % yoy</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>Douyin</td><td>抖音</td><td>19%</td><td>23%</td><td>23%</td><td>23%</td><td>22%</td><td>19%</td><td>19%</td><td>24%</td><td>21%</td><td>19%</td><td>19%</td><td>21%</td><td>19%</td></tr><tr><td>Kuaishou</td><td>快手</td><td>-6%</td><td>-3%</td><td>-2%</td><td>-1%</td><td>-1%</td><td>-4%</td><td>-6%</td><td>-7%</td><td>-7%</td><td>-8%</td><td>-7%</td><td>-7%</td><td>-11%</td></tr><tr><td>Kuaishou Expres:快手极速版</td><td>快手极速版</td><td>-3%</td><td>5%</td><td>4%</td><td>2%</td><td>-1%</td><td>-7%</td><td>-10%</td><td>-7%</td><td>-7%</td><td>-8%</td><td>-7%</td><td>-11%</td><td>-14%</td></tr><tr><td>Douyin Lite</td><td>抖音极速版</td><td>17%</td><td>19%</td><td>19%</td><td>19%</td><td>22%</td><td>22%</td><td>21%</td><td>23%</td><td>25%</td><td>28%</td><td>36%</td><td>42%</td><td>32%</td></tr><tr><td>iQIYI</td><td>爱奇艺</td><td>-7%</td><td>-16%</td><td>-18%</td><td>-20%</td><td>-8%</td><td>-6%</td><td>-15%</td><td>-18%</td><td>-15%</td><td>7%</td><td>-15%</td><td>-10%</td><td>-27%</td></tr><tr><td>Tencent Video</td><td>腾讯视频</td><td>-10%</td><td>-11%</td><td>-21%</td><td>-25%</td><td>-23%</td><td>-20%</td><td>-4%</td><td>-16%</td><td>-6%</td><td>-22%</td><td>-22%</td><td>-22%</td><td>-30%</td></tr><tr><td>Bilibili</td><td>哔哩哔哩</td><td>-12%</td><td>1%</td><td>4%</td><td>5%</td><td>6%</td><td>4%</td><td>5%</td><td>11%</td><td>12%</td><td>11%</td><td>10%</td><td>8%</td><td>15%</td></tr><tr><td>Xigua Video</td><td>西瓜视频</td><td>-3%</td><td>-2%</td><td>-1%</td><td>3%</td><td>12%</td><td>13%</td><td>19%</td><td>24%</td><td>24%</td><td>15%</td><td>7%</td><td>2%</td><td>-7%</td></tr><tr><td>Youku</td><td>优酷视频</td><td>-11%</td><td>-5%</td><td>-4%</td><td>12%</td><td>-18%</td><td>-10%</td><td>-16%</td><td>-32%</td><td>-22%</td><td>-28%</td><td>-30%</td><td>-15%</td><td>-26%</td></tr><tr><td>Mango TV</td><td>芒果TV</td><td>23%</td><td>-5%</td><td>-17%</td><td>-11%</td><td>-9%</td><td>-1%</td><td>-16%</td><td>-11%</td><td>-19%</td><td>-47%</td><td>-46%</td><td>-37%</td><td>-54%</td></tr><tr><td>Total</td><td>7%</td><td>10%</td><td>10%</td><td>10%</td><td>10%</td><td>10%</td><td>8%</td><td>7%</td><td>11%</td><td>10%</td><td>8%</td><td>10%</td><td>11%</td><td>7%</td></tr><tr><td>Video</td><td>Timespent % share</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>206-02</td></tr><tr><td>Douyin</td><td>抖音</td><td>44%</td><td>45%</td><td>45%</td><td>45%</td><td>45%</td><td>45%</td><td>46%</td><td>48%</td><td>47%</td><td>47%</td><td>47%</td><td>48%</td><td>49%</td></tr><tr><td>Kuaishou</td><td>快手</td><td>14%</td><td>14%</td><td>14%</td><td>14%</td><td>14%</td><td>14%</td><td>13%</td><td>12%</td><td>12%</td><td>12%</td><td>12%</td><td>12%</td><td>-0.1%</td></tr><tr><td>Kuaishou Expres:快手极速版</td><td>快手极速版</td><td>8%</td><td>8%</td><td>7%</td><td>7%</td><td>7%</td><td>7%</td><td>7%</td><td>6%</td><td>7%</td><td>7%</td><td>7%</td><td>6%</td><td>6%</td></tr><tr><td>Douyin Lite</td><td>抖音极速版</td><td>14%</td><td>14%</td><td>14%</td><td>14%</td><td>15%</td><td>15%</td><td>15%</td><td>16%</td><td>16%</td><td>17%</td><td>17%</td><td>17%</td><td>-0.4%</td></tr><tr><td>iQIYI</td><td>爱奇艺</td><td>2.9%</td><td>2.7%</td><td>2.5%</td><td>2.3%</td><td>2.3%</td><td>2.6%</td><td>2.6%</td><td>2.2%</td><td>2.0%</td><td>2.3%</td><td>2.3%</td><td>2.3%</td><td>2.0%</td></tr><tr><td>Tencent Video</td><td>腾讯视频</td><td>2.9%</td><td>3.1%</td><td>2.8%</td><td>3.0%</td><td>2.9%</td><td>2.5%</td><td>2.6%</td><td>2.4%</td><td>2.8%</td><td>2.4%</td><td>2.5%</td><td>2.2%</td><td>1.9%</td></tr><tr><td>Bilibili</td><td>哔哩哔哩</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td></tr><tr><td>Xigua Video</td><td>西瓜视频</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>-0.1%</td></tr><tr><td>Youku</td><td>优酷视频</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>0.0%</td></tr><tr><td>Mango TV</td><td>芒果TV</td><td>3%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>-0.2%</td></tr></table>
 
-Source:QuestMobile
 
-Exhibit 52: Weixin (WeChat), the largest app in China, time spent growth remained flat, while Weibo increased by $5\%$ yoy   
+Exhibit 52: Weixin (WeChat), the largest app in China, time spent growth remained flat, while Weibo increased by $5\%$ yoy
 
 <table><tr><td>Social</td><td>Timespent % yoy</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>WeChat</td><td>微信</td><td>7%</td><td>8%</td><td>6%</td><td>6%</td><td>7%</td><td>8%</td><td>5%</td><td>4%</td><td>4%</td><td>4%</td><td>5%</td><td>7%</td><td>0%</td></tr><tr><td>Weibo</td><td>微博</td><td>-15%</td><td>-12%</td><td>-5%</td><td>-3%</td><td>-6%</td><td>-3%</td><td>-7%</td><td>3%</td><td>0%</td><td>4%</td><td>5%</td><td>-1%</td><td>5%</td></tr><tr><td>QQ</td><td>QQ</td><td>-31%</td><td>-21%</td><td>-22%</td><td>-25%</td><td>-27%</td><td>-29%</td><td>-28%</td><td>-22%</td><td>-21%</td><td>-20%</td><td>-17%</td><td>-20%</td><td>-16%</td></tr><tr><td>Xiaohongshu</td><td>小红书</td><td>37%</td><td>40%</td><td>43%</td><td>44%</td><td>35%</td><td>32%</td><td>24%</td><td>19%</td><td>18%</td><td>17%</td><td>16%</td><td>10%</td><td>9%</td></tr><tr><td>MOMO</td><td>MOMO陌陌</td><td>-9%</td><td>-11%</td><td>-10%</td><td>-10%</td><td>-9%</td><td>-8%</td><td>-8%</td><td>-11%</td><td>-11%</td><td>-12%</td><td>-9%</td><td>-3%</td><td>-21%</td></tr><tr><td>Baidu Forum</td><td>百度贴吧</td><td>-28%</td><td>-29%</td><td>-27%</td><td>-18%</td><td>-13%</td><td>-18%</td><td>-18%</td><td>-14%</td><td>-11%</td><td>-10%</td><td>-13%</td><td>-21%</td><td>-22%</td></tr><tr><td>Zhihu</td><td>知乎</td><td>-17%</td><td>-18%</td><td>-16%</td><td>12%</td><td>12%</td><td>4%</td><td>3%</td><td>10%</td><td>7%</td><td>11%</td><td>10%</td><td>10%</td><td>12%</td></tr><tr><td>Soul</td><td>Soul</td><td>1%</td><td>5%</td><td>10%</td><td>13%</td><td>18%</td><td>16%</td><td>17%</td><td>17%</td><td>18%</td><td>16%</td><td>15%</td><td>16%</td><td>-2%</td></tr><tr><td>Tantan</td><td>探探</td><td>-28%</td><td>-31%</td><td>-32%</td><td>-32%</td><td>-31%</td><td>-29%</td><td>-30%</td><td>-33%</td><td>-32%</td><td>-30%</td><td>-25%</td><td>-19%</td><td>-34%</td></tr><tr><td>Webolntl</td><td>微博轻享版</td><td>-32%</td><td>-32%</td><td>-31%</td><td>-31%</td><td>-31%</td><td>-30%</td><td>-36%</td><td>-27%</td><td>-28%</td><td>-28%</td><td>-28%</td><td>-32%</td><td>-30%</td></tr><tr><td>Total Social</td><td></td><td>4%</td><td>6%</td><td>6%</td><td>6%</td><td>6%</td><td>6%</td><td>4%</td><td>4%</td><td>3%</td><td>4%</td><td>5%</td><td>6%</td><td>1%</td></tr><tr><td colspan="15">Social调研纪要和海外投资</td></tr><tr><td></td><td>Timespent % share</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>206-02</td></tr><tr><td>Wexin</td><td>微信</td><td>76%</td><td>77%</td><td>77%</td><td>77%</td><td>77%</td><td>76%</td><td>76%</td><td>78%</td><td>77%</td><td>77%</td><td>78%</td><td>77%</td><td>76%</td></tr><tr><td>Weibo</td><td>微博</td><td>8%</td><td>8%</td><td>8%</td><td>8%</td><td>8%</td><td>8%</td><td>9%</td><td>8%</td><td>8%</td><td>8%</td><td>8%</td><td>8%</td><td>9%</td></tr><tr><td>QQ</td><td>QQ</td><td>3%</td><td>3%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td><td>2%</td></tr><tr><td>Xiaohongshu</td><td>小红书</td><td>9%</td><td>9%</td><td>9%</td><td>9%</td><td>9%</td><td>10%</td><td>10%</td><td>9%</td><td>9%</td><td>9%</td><td>9%</td><td>9%</td><td>10%</td></tr><tr><td>MOMO</td><td>MOMO陌陌</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>0.0%</td></tr><tr><td>Baidu Forum</td><td>百度贴吧</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0.0%</td></tr><tr><td>Zhihu</td><td>知乎</td><td>0%</td><td>0%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0.0%</td></tr><tr><td>Soul</td><td>Soul</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>1%</td><td>0.0%</td></tr><tr><td>Tantan</td><td>探探</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0.0%</td></tr><tr><td>Webolntl</td><td>微博轻享版</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0.0%</td></tr></table>
 
-Source:QuestMobile
 
 Exhibit 53: Games time spent increased by $+20\%$ yoy in Feb, with HOK (Honour of Kings) time spent growth rebounded at $15\%$ yoy, while Peacekeeper Elite timespent decreased $-2\%$ yoy
 
 <table><tr><td>Game</td><td>Timespent % yoy</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>Honour of Kings</td><td>王者荣耀</td><td>-22%</td><td>-15%</td><td>-6%</td><td>-6%</td><td>-14%</td><td>-3%</td><td>2%</td><td>-6%</td><td>11%</td><td>5%</td><td>-12%</td><td>-8%</td><td>15%</td></tr><tr><td>Peacekeeper Elite</td><td>和平精英</td><td>0%</td><td>16%</td><td>17%</td><td>29%</td><td>9%</td><td>-11%</td><td>-10%</td><td>-13%</td><td>-5%</td><td>-2%</td><td>17%</td><td>-10%</td><td>-2%</td></tr><tr><td>Danzai Paidui</td><td>蛋仔派对</td><td>-53%</td><td>-38%</td><td>-31%</td><td>-20%</td><td>-21%</td><td>-11%</td><td>-6%</td><td>-15%</td><td>17%</td><td>23%</td><td>17%</td><td>-25%</td><td>-14%</td></tr><tr><td>Honkai: Star Rail</td><td>崩坏:星穹铁道</td><td>-51%</td><td>-49%</td><td>-16%</td><td>-33%</td><td>-54%</td><td>19%</td><td>-20%</td><td>-28%</td><td>-22%</td><td>141%</td><td>19%</td><td>-41%</td><td>-23%</td></tr><tr><td>Anipop</td><td>开心消消乐</td><td>2%</td><td>2%</td><td>4%</td><td>4%</td><td>4%</td><td>-3%</td><td>2%</td><td>-2%</td><td>-6%</td><td>-6%</td><td>-13%</td><td>-11%</td><td>-7%</td></tr><tr><td>Fight of The Golden Spatu:金铲铲之战</td><td>1%</td><td>9%</td><td>-9%</td><td>-21%</td><td>-24%</td><td>-5%</td><td>-10%</td><td>-10%</td><td>-37%</td><td>-47%</td><td>7%</td><td>-21%</td><td>-23%</td><td>-2%</td></tr><tr><td>Genshin Impact</td><td>原神</td><td>-63%</td><td>-49%</td><td>-54%</td><td>-42%</td><td>-25%</td><td>-33%</td><td>-28%</td><td>-9%</td><td>0%</td><td>-28%</td><td>-16%</td><td>-2%</td><td>51%</td></tr><tr><td>League of Legends: Wild Rif英雄联盟手游</td><td>-32%</td><td>-21%</td><td>-25%</td><td>-14%</td><td>-2%</td><td>-5%</td><td>-5%</td><td>-4%</td><td>0%</td><td>5%</td><td>-2%</td><td>-8%</td><td>8%</td><td>15%</td></tr><tr><td>Huanle Doudzhu (Tencent) 欢乐斗地主 (腾讯)</td><td>0%</td><td>8%</td><td>11%</td><td>17%</td><td>17%</td><td>13%</td><td>5%</td><td>4%</td><td>2%</td><td>-3%</td><td>0%</td><td>-4%</td><td>-5%</td><td>-1%</td></tr><tr><td>Tiantian Xiangqi 天天象棋</td><td>6%</td><td>12%</td><td>13%</td><td>7%</td><td>8%</td><td>6%</td><td>8%</td><td>8%</td><td>10%</td><td>6%</td><td>6%</td><td>5%</td><td>15%</td><td>11%</td></tr><tr><td>Dungeon and Fighter:Origins地下城与勇士:起源</td><td>N.M.</td><td>N.M.</td><td>N.M.</td><td>-42%</td><td>-80%</td><td>-78%</td><td>-67%</td><td>-59%</td><td>-38%</td><td>-34%</td><td>-56%</td><td>-48%</td><td>-17%</td><td>32%</td></tr><tr><td>Total</td><td>-10%</td><td>3%</td><td>5%</td><td>6%</td><td>-3%</td><td>3%</td><td>4%</td><td>7%</td><td>12%</td><td>12%</td><td>8%</td><td>4%</td><td>20%</td><td>17%</td></tr><tr><td colspan="15">Player 2023</td></tr><tr><td colspan="15">Player 2023</td></tr><tr><td colspan="15">Player 2023</td></tr><tr><td colspan="15">Player 2023</td></tr><tr><td colspan="15">Player 2023</td></tr><tr><td colspan="15">Player 2019</td></tr><tr><td colspan="15">Player 2019</td></tr><tr><td colspan="15">Player 2019</td></tr><tr><td colspan="15">Player 2019</td></tr><tr><td colspan="8">Player 2019</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
 
-Source:QuestMobile
 
 Other internet verticals: online freight matching; education, recruitment, real estate, auto Online freight matching
 
@@ -538,11 +430,9 @@ Exhibit 54: YMM's driver app's MAU increased by $+19\%$ yoy in Feb, while its DA
 
 <table><tr><td>MAU growth yoy %</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026-01</td><td>2026-02</td></tr><tr><td>Yunmanman Driver</td><td>29%</td><td>14%</td><td>16%</td><td>11%</td><td>12%</td><td>6%</td><td>-2%</td><td>1%</td><td>-3%</td><td>2%</td><td>4%</td><td>9%</td><td>19%</td></tr><tr><td>Yunmanman Shipper</td><td>44%</td><td>17%</td><td>2%</td><td>-9%</td><td>-4%</td><td>-2%</td><td>7%</td><td>16%</td><td>10%</td><td>9%</td><td>10%</td><td>17%</td><td>-2%</td></tr><tr><td>Huochebang Driver</td><td>12%</td><td>-7%</td><td>-3%</td><td>-2%</td><td>-3%</td><td>-7%</td><td>-11%</td><td>-12%</td><td>-16%</td><td>-15%</td><td>-15%</td><td>-13%</td><td>-28%</td></tr><tr><td>Huochebang Shipper</td><td>22%</td><td>-8%</td><td>-8%</td><td>-3%</td><td>-3%</td><td>-2%</td><td>-1%</td><td>1%</td><td>0%</td><td>2%</td><td>-1%</td><td>8%</td><td>-19%</td></tr><tr><td>Aggregate of YMM apps</td><td>27%</td><td>9%</td><td>8%</td><td>4%</td><td>6%</td><td>2%</td><td>-2%</td><td>1%</td><td>-3%</td><td>0%</td><td>1%</td><td>6%</td><td>5%</td></tr><tr><td>DAU growth yoy %</td><td>2025-02</td><td>2025-03</td><td>2025-04</td><td>2025-05</td><td>2025-06</td><td>2025-07</td><td>2025-08</td><td>2025-09</td><td>2025-10</td><td>2025-11</td><td>2025-12</td><td>2026- 01</td><td>2026-02</td></tr><tr><td>Yunmanman Driver</td><td>53%</td><td>14%</td><td>14%</td><td>11%</td><td>11%</td><td>10%</td><td>6%</td><td>5%</td><td>0%</td><td>2%</td><td>4%</td><td>20%</td><td>-15%</td></tr><tr><td>Yunmanman Shipper</td><td>75%</td><td>19%</td><td>13%</td><td>7%</td><td>11%</td><td>15%</td><td>16%</td><td>21%</td><td>14%</td><td>13%</td><td>11%</td><td>40%</td><td>-14%</td></tr><tr><td>Huochebang Driver</td><td>41%</td><td>2%</td><td>3%</td><td>0%</td><td>-2%</td><td>-5%</td><td>-8%</td><td>-10%</td><td>-14%</td><td>-13%</td><td>-12%</td><td>0%</td><td>-30%</td></tr><tr><td>Huochebang Shipper</td><td>48%</td><td>1%</td><td>3%</td><td>2%</td><td>4%</td><td>5%</td><td>4%</td><td>5%</td><td>1%</td><td>2%</td><td>1%</td><td>26%</td><td>-28%</td></tr><tr><td>Aggregate of YMM apps</td><td>52%</td><td>12%</td><td>11%</td><td>8%</td><td>8%</td><td>7%</td><td>4%</td><td>4%</td><td>-1%</td><td>0%</td><td>1%</td><td>18%</td><td>-18%</td></tr></table>
 
-Source:QuestMobile
 
-Exhibit 55: YMM shipper apps MAU growth decreased by -6% yoy in Feb   
-![](images/7cfd3dc3b552cc84f68d891ae3332432caa131191055b3ae68890fbac8b58434.jpg)  
-Source:QuestMobile
+Exhibit 55: YMM shipper apps MAU growth decreased by -6% yoy in Feb
+![](images/7cfd3dc3b552cc84f68d891ae3332432caa131191055b3ae68890fbac8b58434.jpg)
 
 # Education
 
@@ -550,110 +440,92 @@ Source:QuestMobile
 
 DAUs of major AI apps as of Feb-end
 
-![](images/aabd9b22794d56d60ab87034ed419706a38371649a395d680325adc7b8043032.jpg)  
-Tencent Yuanbao: 37x for Jan-end yoy growth, Qwen: 16x/69x for Jan-end/Feb-end yoy growth   
-Source: Questmobile, Data compiled by Goldman Sachs Global Investment Research
+![](images/aabd9b22794d56d60ab87034ed419706a38371649a395d680325adc7b8043032.jpg)
+Tencent Yuanbao: 37x for Jan-end yoy growth, Qwen: 16x/69x for Jan-end/Feb-end yoy growth
 
-Exhibit 56: YMM driver apps MAU increased by $+15\%$ yoy in Feb   
-![](images/c92f82b3167a954099770db743739267fcb303f1638cc6fcf02479d90e75d44d.jpg)  
-Source:QuestMobile
+Exhibit 56: YMM driver apps MAU increased by $+15\%$ yoy in Feb
+![](images/c92f82b3167a954099770db743739267fcb303f1638cc6fcf02479d90e75d44d.jpg)
 
 # Exhibit 58: Doubao Study has been extending time spent market share among major K-12 learning tool/study companion apps
 
 Time spent share among major K-12 learning tool/study companion apps
 
-![](images/7d887aa47261e0fbf647bcd50ddc710e63f4d0104657e55ece3ba4fa04424468.jpg)  
-Dark blue = Zuoyebang, Green = Yuanfudao, Red = ByteDance, Grey = TAL   
-Source: Questmobile, Data compiled by Goldman Sachs Global Investment Research
+![](images/7d887aa47261e0fbf647bcd50ddc710e63f4d0104657e55ece3ba4fa04424468.jpg)
+Dark blue = Zuoyebang, Green = Yuanfudao, Red = ByteDance, Grey = TAL
 
-Exhibit 59: MAU of TAL's Xiaosi AI dropped $-39\%$ yoy to c.0.5mn vs. MAU of Doubao Study $+84\%$ yoy to c.11.0mn in Feb 2026   
-MAUs of Doubao Study vs. Xiaosi AI   
-![](images/3a4a531ca0abf99d61daa2d2b1730172c67b1c76b3d6743f358b24f033ce580e.jpg)  
-Source: Questmobile, Data compiled by Goldman Sachs Global Investment Research
+Exhibit 59: MAU of TAL's Xiaosi AI dropped $-39\%$ yoy to c.0.5mn vs. MAU of Doubao Study $+84\%$ yoy to c.11.0mn in Feb 2026
+MAUs of Doubao Study vs. Xiaosi AI
+![](images/3a4a531ca0abf99d61daa2d2b1730172c67b1c76b3d6743f358b24f033ce580e.jpg)
 
-Exhibit 60: Gauth has outperformed global AI-native education peers in terms of MAUs   
-MAUs by AI education apps (mn)   
-![](images/981e9bf5388929a3340924bcdd5f66a71aad0d8087520a98b4a12a80f804e6ba.jpg)  
-Source: Sensor Tower, Data compiled by Goldman Sachs Global Investment Research
+Exhibit 60: Gauth has outperformed global AI-native education peers in terms of MAUs
+MAUs by AI education apps (mn)
+![](images/981e9bf5388929a3340924bcdd5f66a71aad0d8087520a98b4a12a80f804e6ba.jpg)
 
 # Exhibit 61: Active users of TAL and Zuoyebang learning tablets grew +101% yoy/+66% yoy in Feb 2026 (vs. +107% yoy/+101% yoy in Jan 2026)
 
-MAUs of smart education device apps (mn)   
-![](images/8c382715b961571b6fb38933bd8f668244a5b6d350972a096f388680855bae1e.jpg)  
-Source: Questmobile, Data compiled by Goldman Sachs Global Investment Research
+MAUs of smart education device apps (mn)
+![](images/8c382715b961571b6fb38933bd8f668244a5b6d350972a096f388680855bae1e.jpg)
 
 # Online recruitment
 
-Exhibit 62: As the largest online recruitment platform in China, Boss Zhipin continues to lead the industry in user engagement, including DAU/MAU and time spent per DAU (Feb 2026)   
-![](images/60ef1365c45e48d24ef2d27c8e2033ac1d4c462be0ff4e0f97d6a5d6b41d5478.jpg)  
-Source:QuestMobile
+Exhibit 62: As the largest online recruitment platform in China, Boss Zhipin continues to lead the industry in user engagement, including DAU/MAU and time spent per DAU (Feb 2026)
+![](images/60ef1365c45e48d24ef2d27c8e2033ac1d4c462be0ff4e0f97d6a5d6b41d5478.jpg)
 
 MAUs of major recruitment platforms (mn)
 
-Exhibit 63: Boss Zhipin remains one of the largest online recruitment platforms in China by MAU, registering 45.2mn MAUs with -11% yoy decline in Feb 2026 due to CNY timing (vs. +18% in Jan 2026)   
-![](images/b6993d410ff93421b9349b624015a5412881ac48c9e27b5283c1efdc09be4a8c.jpg)  
-Source:QuestMobile
+Exhibit 63: Boss Zhipin remains one of the largest online recruitment platforms in China by MAU, registering 45.2mn MAUs with -11% yoy decline in Feb 2026 due to CNY timing (vs. +18% in Jan 2026)
+![](images/b6993d410ff93421b9349b624015a5412881ac48c9e27b5283c1efdc09be4a8c.jpg)
 
-Exhibit 64: ...and claimed $61\%$ time spent share amongst major recruitment platforms in China in Feb 2026   
-![](images/a4c4cc16dec6c5b4ecdf12fc20bff6aec4da83b200dd9e7c11d7b8f93aae9d0f.jpg)  
-Source:QuestMobile
+Exhibit 64: ...and claimed $61\%$ time spent share amongst major recruitment platforms in China in Feb 2026
+![](images/a4c4cc16dec6c5b4ecdf12fc20bff6aec4da83b200dd9e7c11d7b8f93aae9d0f.jpg)
 
 App downloads of major HK recruitment platforms
 
-Exhibit 65: OfferToday saw mom decline for downloads in Feb 2026 due to CNY timing, yet maintained its leading position in downloads (4.4x vs. No.2 player JobsDB)   
-![](images/3bb1a1659c8c5e25c013b6fb3d18ea6c44c6358c9a31a9814ad9ef5144266512.jpg)  
-Source: Sensor Tower
+Exhibit 65: OfferToday saw mom decline for downloads in Feb 2026 due to CNY timing, yet maintained its leading position in downloads (4.4x vs. No.2 player JobsDB)
+![](images/3bb1a1659c8c5e25c013b6fb3d18ea6c44c6358c9a31a9814ad9ef5144266512.jpg)
 
-Exhibit 66: OfferToday saw a mom decline for MAUs in Feb 2026 due to CNY timing, ranking No.2 in MAUs across HK major recruitment platforms   
-MAUs of major HK recruitment platforms   
-![](images/b3149c44701438fa756419c7f472c9bbb09efd9bf596943210a2aea318c64083.jpg)  
-Source: Sensor Tower
+Exhibit 66: OfferToday saw a mom decline for MAUs in Feb 2026 due to CNY timing, ranking No.2 in MAUs across HK major recruitment platforms
+MAUs of major HK recruitment platforms
+![](images/b3149c44701438fa756419c7f472c9bbb09efd9bf596943210a2aea318c64083.jpg)
 
-Exhibit 67: OfferToday maintained its leading position for DAUs across HK major recruitment platforms in Feb 2026, while JobsDB saw mom recovery for DAUs   
-DAUs of major HK recruitment platforms   
-![](images/d213be7d69fdde49778eed189f04f458780b037df0235ddaa6b7bfd266fe9425.jpg)  
-Source: Sensor Tower
+Exhibit 67: OfferToday maintained its leading position for DAUs across HK major recruitment platforms in Feb 2026, while JobsDB saw mom recovery for DAUs
+DAUs of major HK recruitment platforms
+![](images/d213be7d69fdde49778eed189f04f458780b037df0235ddaa6b7bfd266fe9425.jpg)
 
 # Real estate brokerage/software
 
-Exhibit 68: Time spent growth for Beike's three major apps dropped $-37\%$ yoy/ $-29\%$ mom in Feb 2026 due to the CNY timing (vs. $+43\%$ yoy/ $-2\%$ mom in Jan 2026)   
-Time spent yoy change   
-![](images/368d299bbdd31a187d75a693e2a4cb4b43925e1b1b0aecb64b944a8a9e07a296.jpg)  
-Source:Questmobile
+Exhibit 68: Time spent growth for Beike's three major apps dropped $-37\%$ yoy/ $-29\%$ mom in Feb 2026 due to the CNY timing (vs. $+43\%$ yoy/ $-2\%$ mom in Jan 2026)
+Time spent yoy change
+![](images/368d299bbdd31a187d75a693e2a4cb4b43925e1b1b0aecb64b944a8a9e07a296.jpg)
 
-Exhibit 69: Beike Zhaofang DAU saw -22% yoy/-9% mom decline in Feb 2026, while A+ DAU saw -1% yoy/-15% mom decline in Feb 2026   
-Average DAUs (10k)   
-![](images/d2209d249b93103fcc68fd5e12b8a0add92a23ae0b7e4b540375df96ef0839fb.jpg)  
-Source:Questmobile
+Exhibit 69: Beike Zhaofang DAU saw -22% yoy/-9% mom decline in Feb 2026, while A+ DAU saw -1% yoy/-15% mom decline in Feb 2026
+Average DAUs (10k)
+![](images/d2209d249b93103fcc68fd5e12b8a0add92a23ae0b7e4b540375df96ef0839fb.jpg)
 
 # Auto aftermarket service
 
-Exhibit 70: Tuhu app's MAU increased $+17\%$ yoy or dropped $-1\%$ mom to 17.8mn in Feb 2026 (vs. $+6\%$ yoy/ $+9\%$ mom in Jan 2026)   
-![](images/e79acfaa1c4f9f7983b5b1110483ea71331377564ace6352bd59bc20d06341aa.jpg)  
-Source:Questmobile
+Exhibit 70: Tuhu app's MAU increased $+17\%$ yoy or dropped $-1\%$ mom to 17.8mn in Feb 2026 (vs. $+6\%$ yoy/ $+9\%$ mom in Jan 2026)
+![](images/e79acfaa1c4f9f7983b5b1110483ea71331377564ace6352bd59bc20d06341aa.jpg)
 
-Exhibit 71: Tuhu merchant app MAUs dropped -5% yoy/-6% mom to 77.2k in Feb 2026 (vs. +4% yoy/-3% mom in Jan 2026)   
-![](images/bcaa9f5a364e90752bc28228ee518b4c62df72fc1a93315c97a474454ecd1a48.jpg)  
-Source:Questmobile
+Exhibit 71: Tuhu merchant app MAUs dropped -5% yoy/-6% mom to 77.2k in Feb 2026 (vs. +4% yoy/-3% mom in Jan 2026)
+![](images/bcaa9f5a364e90752bc28228ee518b4c62df72fc1a93315c97a474454ecd1a48.jpg)
 
-Exhibit 72: Tuhu merchant DAU/MAU ratio increased +2pp yoy to 67% in Feb 2026, while daily time spent per DAU also saw +10% yoy growth to 21.3 mins in Feb 2026   
-![](images/47b8484fafd826d7b3ff4ee797ab66e6e92ea11e77c4c61a3d6d87dd26b7ea7a.jpg)  
-Source:Questmobile
+Exhibit 72: Tuhu merchant DAU/MAU ratio increased +2pp yoy to 67% in Feb 2026, while daily time spent per DAU also saw +10% yoy growth to 21.3 mins in Feb 2026
+![](images/47b8484fafd826d7b3ff4ee797ab66e6e92ea11e77c4c61a3d6d87dd26b7ea7a.jpg)
 
-Exhibit 73: For auto aftermarket stores served by F6, GMV saw $-4\%$ yoy/ $-23\%$ mom decline in Feb 2026, while service visitations saw $-3\%$ yoy/ $-20\%$ mom decline in Feb 2026   
-![](images/8697f4bf62a39472b3ba5c874d4ea37f03382bd63c594610b521570e5898f69b.jpg)  
-Source: F6 data
+Exhibit 73: For auto aftermarket stores served by F6, GMV saw $-4\%$ yoy/ $-23\%$ mom decline in Feb 2026, while service visitations saw $-3\%$ yoy/ $-20\%$ mom decline in Feb 2026
+![](images/8697f4bf62a39472b3ba5c874d4ea37f03382bd63c594610b521570e5898f69b.jpg)
 
 # Expert meeting on China AI cloud market
 
 As part of our China internet trip, on March 25 we hosted an investor meeting with an AI cloud expert who is Founder & CEO of an AI GEO-focused (Generative Engine Optimization) start-up and was previously an executive at ByteDance's Volcano Engine cloud business. Major areas of discussion included 1) sustainability/implications from recent cloud price hikes amid strong token demand and cost push; 2) the competitive landscape of China's AI cloud market, 3) the China AI cloud market outlook by industry player, 4) the fight for AI assistant.AI super entry-points, and 5) chip development.
 
-Sustainability/implications from recent cloud price hikes amid strong token demand and cost push: The expert noted the recent price increases were from major hyperscalers (while some smaller players have not followed), and were mainly on the list price for SME customers instead of key accounts (KAs).   
+Sustainability/implications from recent cloud price hikes amid strong token demand and cost push: The expert noted the recent price increases were from major hyperscalers (while some smaller players have not followed), and were mainly on the list price for SME customers instead of key accounts (KAs).
 Competitive landscape of China's AI cloud market: The primary competition in the
 
 AI cloud segment comes from ByteDance and Alibaba. China hyperscalers aim to leverage the AI cloud to acquire customers and then cross-sell to their more traditional cloud services. The expert noted more companies are utilizing multiple cloud service providers for more attractive terms and in managing system redundancies.
 
-- China AI cloud market outlook by player: For ByteDance, the expert estimates Volcano Engine revenue had doubled in 2025 and is expected to double again in 2026, at comparable AI-related revenue scale with Alibaba Cloud's AI revenues (even though there are discrepancies in AI-related revenue definitions between different third-party sources). The expert sees Volcano Engine's main advantages as its price competitiveness, Doubao Model-as-a-Service and stability. For Alibaba, the expert noted Alibaba Cloud's priority for MaaS is increasing, and another upgrade is supporting its Qwen app with the Alibaba ecosystem, including Taobao-Tmall, Fliggy, Amap, etc, as well as the launch of Wukong (an AI-native agentic platform for enterprises) within DingTalk.   
+- China AI cloud market outlook by player: For ByteDance, the expert estimates Volcano Engine revenue had doubled in 2025 and is expected to double again in 2026, at comparable AI-related revenue scale with Alibaba Cloud's AI revenues (even though there are discrepancies in AI-related revenue definitions between different third-party sources). The expert sees Volcano Engine's main advantages as its price competitiveness, Doubao Model-as-a-Service and stability. For Alibaba, the expert noted Alibaba Cloud's priority for MaaS is increasing, and another upgrade is supporting its Qwen app with the Alibaba ecosystem, including Taobao-Tmall, Fliggy, Amap, etc, as well as the launch of Wukong (an AI-native agentic platform for enterprises) within DingTalk.
 The fight for AI assistant/Al super entry-points: 2026 could be the year of widespread AI application adoption in China, as Doubao/Qwen sponsored the Spring Festival Gala and Tencent Yuanbao also offered user subsidies during CNY. Each company has unique advantages, with Alibaba's ecosystem covering daily necessities (clothing, food, hotel booking, and ride-hailing), ByteDance's app ecosystem, and Tencent's social and gaming content ecosystem.
 
 Chips development: China hyperscalers are developing their own chips to build their ecosystems, and the key is to see whose R&D capabilities and talent density are stronger.
@@ -664,43 +536,42 @@ Knowledge Atlas Technology (Zhipu AI, Not Covered) reported FY25 annual earnings
 
 We lay out key investor focuses/topics discussed, from our earlier meeting with the company and the earnings call:
 
-- **Strong ARR growth driven by ARPU and token consumption, where the open platform and API business reached US $250mn ARR in Mar 2026 (a 60X yoy surge and 6.4X YTD increase); management sees potential to reach US$ 1bn by end-2026, driven by both paid token consumption (up 4X YTD) and API price hike (cumulative 83% rise since CNY). The company has also seen strong growth in subscription-based coding plan revenue (further accelerated by agent adoption) and MaaS platform user numbers with each model iteration.**   
+- **Strong ARR growth driven by ARPU and token consumption, where the open platform and API business reached US $250mn ARR in Mar 2026 (a 60X yoy surge and 6.4X YTD increase); management sees potential to reach US$ 1bn by end-2026, driven by both paid token consumption (up 4X YTD) and API price hike (cumulative 83% rise since CNY). The company has also seen strong growth in subscription-based coding plan revenue (further accelerated by agent adoption) and MaaS platform user numbers with each model iteration.**
 - Sustainable premium pricing on model intelligence, where the company believes its top-tier models designed for complex tasks will continue to focus on capability rather than pure cost efficiency, and gradually differentiate in pricing from models
 
 for low-complexity and repetitive tasks. The company aims to leverage model advantages in coding scenarios to accumulate user base, and then further drive demand across broader applications.
 
-Coding as the core gateway to enterprise market with management continuing to focus on coding model/agent development to tap into what the company views as a \(1.28trn 2030E TAM of global enterprise software market, on the back of its foundation model capabilities and cooperation across hardware manufacturers, third- party platforms and internet giants.   
+Coding as the core gateway to enterprise market with management continuing to focus on coding model/agent development to tap into what the company views as a \(1.28trn 2030E TAM of global enterprise software market, on the back of its foundation model capabilities and cooperation across hardware manufacturers, third- party platforms and internet giants.
 - Long-horizon tasks as the next paradigm shift, where management expects the ability to execute multi-step tasks over long duration to be the next AI breakthrough after agentic engineering, which requires continuous optimization on reasoning, architecture and infrastructure adaption (especially amid compute supply uncertainty).
 
-Exhibit 74: ARR growth of open platform and API business with major model updates   
-![](images/afdb5d310b167780b56c3839331cbcc0227a878682ed5b6d8f96f646c108ea45.jpg)  
-Source: Company data, Data compiled by Goldman Sachs Global Investment Research
+Exhibit 74: ARR growth of open platform and API business with major model updates
+![](images/afdb5d310b167780b56c3839331cbcc0227a878682ed5b6d8f96f646c108ea45.jpg)
 
 # Appendix: Links to China Internet Trip/post-results NDR takeaway notes
 
-Bilibili Inc. (BILI): Internet Trip Takeaways: Healthy engagement over competition and AI impact; Strong ads and enhanced game pipeline visibility; Buy, Mar 27, 2026   
-Kingsoft Cloud (KC): 4Q25 review & NDR highlights: Robust revenue outlook on Xiaomi's AI investments, MaaS opportunity and favorable pricing; Buy, Mar 27, 2026   
-MiniMax Group (0100.HK): Internet Trip Takeaways: Substantial growth runway on the proliferation of coding/agent/co-worker demand; Neutral, Mar 25, 2026   
-GDS Holdings (GDS): Internet trip takeaways: Robust demand outlook; Set for AI cluster expansion in West China; Buy, Mar 25, 2026   
-Full Truck Alliance Co. (YMM): Internet trip Takeaways: Healthy growth in transaction services revenue with focus on shareholder returns; Buy, Mar 25, 2026   
+Bilibili Inc. (BILI): Internet Trip Takeaways: Healthy engagement over competition and AI impact; Strong ads and enhanced game pipeline visibility; Buy, Mar 27, 2026
+Kingsoft Cloud (KC): 4Q25 review & NDR highlights: Robust revenue outlook on Xiaomi's AI investments, MaaS opportunity and favorable pricing; Buy, Mar 27, 2026
+MiniMax Group (0100.HK): Internet Trip Takeaways: Substantial growth runway on the proliferation of coding/agent/co-worker demand; Neutral, Mar 25, 2026
+GDS Holdings (GDS): Internet trip takeaways: Robust demand outlook; Set for AI cluster expansion in West China; Buy, Mar 25, 2026
+Full Truck Alliance Co. (YMM): Internet trip Takeaways: Healthy growth in transaction services revenue with focus on shareholder returns; Buy, Mar 25, 2026
 DiDi Global Inc. (DIDIY): Internet trip takeaways: Improving Brazil food delivery unit
 
-economics; steady domestic growth; Buy, Mar 25, 2026   
-VNET Group (VNET): Internet trip takeaways: Potential for more capacity reserve expansion to capture AI demand; Buy, Mar 24, 2026   
-NetEase Inc. (NTES): Internet Trip Takeaways: AI to amplify top-tier developers; focus on self developed IP for global market; Buy, Mar 24, 2026   
-China Education: Youdao Inc. (DAO, NC): Mgmt meeting: Pivot towards an AI-driven marketing and learning platform, Mar 24, 2026   
-KE Holdings (BEKE): Internet trip takeaways: Existing home recovery, agent efficiency and new initiative profitability to drive EPS visibility, Mar 24, 2026   
-China Data Centers: Internet trip: Expert meeting on demand/supply structure, regulatory approvals, chip availability and pricing, Mar 23, 2026   
-Kanzhun Ltd. (BZ): Internet trip takeaways: Solid recruitment demand post CNY; Scaling AI-powered closed-loop services in 2026; Buy, Mar 23, 2026   
-JD Health International (6618.HK): Internet Trip Takeaways: Solid growth from structural online shift; Confidence on profitability despite AI and offline investment; Buy, Mar 23, 2026   
-Jingdong Industrials Inc. (7648.HK): Internet Trip Takeaways: Healthy 2026 revenue and profit growth; focuses on raw material prices and int'l growth; Buy, Mar 23, 2026   
-JD.com Inc. (JD): Internet Trip Takeaways: Differentiated supply-driven strategies with improving profitability; healthy quarter-to-date trends; Buy, Mar 23, 2026   
-JD Logistics (2618.HK): Internet Trip Takeaways; Healthy 2026 revenue and profit outlook; Focuses on impact from higher oil prices: Buy, Mar 23, 2026   
-Tencent Music Entertainment Group (TME): NDR takeaways: Focus on user LTV and diversifying revenue streams against competition/Al debates; Buy, Mar 20, 2026   
-Full Truck Alliance Co. (YMM): NDR highlights: Healthy transaction services growth outlook with committed shareholder returns; Buy, Mar 17, 2026   
-China Data Centers: China Forum 2026 — Key Takeaways: Range Intelligent (300442.SZ, NC): Rich capacity reserve to capture hyperscaler demand, Mar 9, 2026   
-China Data Centers: China Forum 2026 - Key Takeaways: Shanghai Athub (603881.SS, NC): Project/Land acquisitions to capture rising AI demand Mar 9, 2026   
-JD, JD Logistics & Jingdong Industrials: 4Q25 review & NDR highlights: Differentiated business models with recovering/accelerating profits; maintain Buy, Mar 8, 2026   
+economics; steady domestic growth; Buy, Mar 25, 2026
+VNET Group (VNET): Internet trip takeaways: Potential for more capacity reserve expansion to capture AI demand; Buy, Mar 24, 2026
+NetEase Inc. (NTES): Internet Trip Takeaways: AI to amplify top-tier developers; focus on self developed IP for global market; Buy, Mar 24, 2026
+China Education: Youdao Inc. (DAO, NC): Mgmt meeting: Pivot towards an AI-driven marketing and learning platform, Mar 24, 2026
+KE Holdings (BEKE): Internet trip takeaways: Existing home recovery, agent efficiency and new initiative profitability to drive EPS visibility, Mar 24, 2026
+China Data Centers: Internet trip: Expert meeting on demand/supply structure, regulatory approvals, chip availability and pricing, Mar 23, 2026
+Kanzhun Ltd. (BZ): Internet trip takeaways: Solid recruitment demand post CNY; Scaling AI-powered closed-loop services in 2026; Buy, Mar 23, 2026
+JD Health International (6618.HK): Internet Trip Takeaways: Solid growth from structural online shift; Confidence on profitability despite AI and offline investment; Buy, Mar 23, 2026
+Jingdong Industrials Inc. (7648.HK): Internet Trip Takeaways: Healthy 2026 revenue and profit growth; focuses on raw material prices and int'l growth; Buy, Mar 23, 2026
+JD.com Inc. (JD): Internet Trip Takeaways: Differentiated supply-driven strategies with improving profitability; healthy quarter-to-date trends; Buy, Mar 23, 2026
+JD Logistics (2618.HK): Internet Trip Takeaways; Healthy 2026 revenue and profit outlook; Focuses on impact from higher oil prices: Buy, Mar 23, 2026
+Tencent Music Entertainment Group (TME): NDR takeaways: Focus on user LTV and diversifying revenue streams against competition/Al debates; Buy, Mar 20, 2026
+Full Truck Alliance Co. (YMM): NDR highlights: Healthy transaction services growth outlook with committed shareholder returns; Buy, Mar 17, 2026
+China Data Centers: China Forum 2026 — Key Takeaways: Range Intelligent (300442.SZ, NC): Rich capacity reserve to capture hyperscaler demand, Mar 9, 2026
+China Data Centers: China Forum 2026 - Key Takeaways: Shanghai Athub (603881.SS, NC): Project/Land acquisitions to capture rising AI demand Mar 9, 2026
+JD, JD Logistics & Jingdong Industrials: 4Q25 review & NDR highlights: Differentiated business models with recovering/accelerating profits; maintain Buy, Mar 8, 2026
 Meituan (3690.HK): NDR highlights: Sustaining food delivery scale leadership and unit economics advantage; Buy, Mar 31, 2026
 
 # Price Target Methodology & Risks
@@ -764,235 +635,3 @@ We have a 12m target price of US\(15.5, based on a target 12m-fwd EV/EBITDA mult
 Our 12m target prices of US $55/HK$ 54 for GDS/9698.HK are based on a SOTP valuation for GDS China and DayOne, with a $10\%$ holdco discount. Key downside risks: Below-expected move-in demand and utilization improvement, slower overseas revenue/profitability ramp-up, lower-than-expected pricing trend in China and overseas
 
 markets, customer churn, slower deleveraging process.
-
-更多一手调研纪要和海外投行研报数据加V：shuimu2026 更多一手调研纪要和海外投行研报数据加V：shuimu2026
-
-# Disclosure Appendix
-
-# Reg AC
-
-We, Ronald Keung, CFA, Lincoln Kong, CFA, Timothy Zhao, Steve Qiu, Eunice Liu, Luqing Zhou, Damian Xie and Jason Sun, hereby certify that all of the views expressed in this report accurately reflect our personal views about the subject company or companies and its or their securities. We also certify that no part of our compensation was, is or will be, directly or indirectly, related to the specific recommendations or views expressed in this report.
-
-Unless otherwise stated, the individuals listed on the cover page of this report are analysts in Goldman Sachs' Global Investment Research division.
-
-Contributing Authors: Ronald Keung, CFA Goldman Sachs (Asia) L.L.C., Lincoln Kong, CFA Goldman Sachs (Asia) L.L.C., Timothy Zhao Goldman Sachs (Asia) L.L.C., Steve Qiu Goldman Sachs (Asia) L.L.C., Eunice Liu Goldman Sachs (Asia) L.L.C., Luqing Zhou Goldman Sachs (Asia) L.L.C., Damian Xie Goldman Sachs (Asia) L.L.C., Jason Sun Goldman Sachs (Asia) L.L.C..
-
-Unless otherwise stated, the individuals listed in the Contributing Authors disclosure of this report are analysts in Goldman Sachs' Global Investment Research division.
-
-# GS Factor Profile
-
-The Goldman Sachs Factor Profile provides investment context for a stock by comparing key attributes to the market (i.e. our universe of rated stocks) and its sector peers. The four key attributes depicted are: Growth, Financial Returns, Multiple (e.g. valuation) and Integrated (a composite of Growth, Financial Returns and Multiple). Growth, Financial Returns and Multiple are calculated by using normalized ranks for specific metrics for each stock. The normalized ranks for the metrics are then averaged and converted into percentiles for the relevant attribute. The precise calculation of each metric may vary depending on the fiscal year, industry and region, but the standard approach is as follows:
-
-Growth is based on a stock's forward-looking sales growth, EBITDA growth and EPS growth (for financial stocks, only EPS and sales growth), with a higher percentile indicating a higher growth company. Financial Returns is based on a stock's forward-looking ROE, ROCE and CROCI (for financial stocks, only ROE), with a higher percentile indicating a company with higher financial returns. Multiple is based on a stock's forward-looking P/E, P/B, price/dividend (P/D), EV/EBITDA, EV/FCF and EV/Debt Adjusted Cash Flow (DACF) (for financial stocks, only P/E, P/B and P/D), with a higher percentile indicating a stock trading at a higher multiple. The Integrated percentile is calculated as the average of the Growth percentile, Financial Returns percentile and (100% - Multiple percentile).
-
-Financial Returns and Multiple use the Goldman Sachs analyst forecasts at the fiscal year-end at least three quarters in the future. Growth uses inputs for the fiscal year at least seven quarters in the future compared with the year at least three quarters in the future (on a per-share basis for all metrics).
-
-For a more detailed description of how we calculate the GS Factor Profile, please contact your GS representative.
-
-# M&A Rank
-
-Across our global coverage, we examine stocks using an M&A framework, considering both qualitative factors and quantitative factors (which may vary across sectors and regions) to incorporate the potential that certain companies could be acquired. We then assign a M&A rank as a means of scoring companies under our rated coverage from 1 to 3, with 1 representing high $(30\% -50\%)$ probability of the company becoming an acquisition target, 2 representing medium $(45\% -30\%)$ probability and 3 representing low $(0\% -15\%)$ probability. For companies ranked 1 or 2, in line with our standard departmental guidelines we incorporate an M&A component into our target price. M&A rank of 3 is considered immaterial and therefore does not factor into our price target, and may or may not be discussed in research.
-
-# Quantum
-
-Quantum is Goldman Sachs' proprietary database providing access to detailed financial statement histories, forecasts and ratios. It can be used for in-depth analysis of a single company, or to make comparisons between companies in different sectors and markets.
-
-# Disclosures
-
-# Logo disclosure
-
-Third party brands used in this presentation are the property of their respective owners, and are used here for informational purposes only. The use of such brands should not be viewed as an endorsement, affiliation or sponsorship by or for Goldman Sachs or any of its products/services.
-
-# Other Disclosures
-
-DIDIY ADRs trade in the over-the-counter (OTC) market, which means that the company is subject to a lighter regulatory framework and financial reporting requirements than if it had securities that traded on a major exchange. Some investors may be prohibited or restricted from owning OTC stocks in their portfolios. As a result, OTC stocks often have lower liquidity, higher volatility and less transparency compared to listed stocks of peer companies. Investors should be aware of these risks before making an investment decision in OTC securities.
-
-# Financial Advisory Disclosure
-
-Goldman Sachs and/or one of its affiliates is acting as a financial advisor in connection with an announced strategic matter involving the following company or one of its affiliates: JD.com, Inc.
-
-The rating(s) for Alibaba Group (ADR), Alibaba Group (H), Full Truck Alliance Co., JD.com Inc. (ADR), JD.com Inc. (H), Meituan, PDD Holdings and Tencent Holdings is/are relative to the other companies in its/their coverage universe: Alibaba Group (ADR), Alibaba Group (H), DiDi Global Inc., Full Truck Alliance Co., J&T Global Express Ltd., JD Logistics, JD.com Inc. (ADR), JD.com Inc. (H), Jingdong Industrials Inc., Kerry Logistics Network Ltd., Meituan, MiniMax Group, PDD Holdings, S.F. Holding (A), S.F. Holding (H), STO Express, Sinotrans Ltd. (A), Sinotrans Ltd. (H), Tencent Holdings, Vipshop Holdings, YTO Express Group, Yunda Holding, ZTO Express (Cayman) Inc. (ADR), ZTO Express (Cayman) Inc. (H)
-
-The rating(s) for Bilibili Inc. (ADR) and Bilibili Inc. (H) is/are relative to the other companies in its/their coverage universe: 37 Interactive Entertainment, Alibaba Health, Bilibili Inc. (ADR), Bilibili Inc. (H), Damai Entertainment Holdings, Focus Media Information Tech, G-Bits, JD Health International, Kuaishou Technology, Mango Excellent Media, NetEase Inc. (ADR), NetEase Inc. (H), Perfect World, Tencent Music Entertainment Group (ADR), Tencent Music Entertainment Group (H), XD Inc., Zhihu Inc. (ADR), Zhihu Inc. (H), iQIYI Inc.
-
-The rating(s) for GDS Holdings (ADR), GDS Holdings (H), Kingsoft Cloud, VNET Group and Xiaomi Corp. is/are relative to the other companies in its/their coverage universe: Autohome Inc. (ADR), Autohome Inc. (H), Beijing Sinnet Technology Co Ltd., East Buy, GDS Holdings (ADR), GDS Holdings (H), Gaotu Techedu, KE Holdings (ADR), KE Holdings (H), Kanzhun Ltd. (ADR), Kanzhun Ltd. (H), Kingsoft Cloud, Ming Yuan Cloud, New Oriental Education & Technology (ADR), New Oriental Education & Technology (H), Offcn Education Technology, SUNeVision Holdings, TAL Education Group,
-
-Tuhu Car Inc., Tuya, VNET Group, Weibo Corp. (ADR), Weibo Corp. (H), Weimob, Xiaomi Corp.
-
-# Company-specific regulatory disclosures
-
-Compendium report: please see disclosures at https://www.gs.com/research/hedge.html. Disclosures applicable to the companies included in this compendium can be found in the latest relevant published research
-
-# Distribution of ratings/investment banking relationships
-
-Goldman Sachs Investment Research global Equity coverage universe
-
-<table><tr><td></td><td colspan="3">Rating Distribution</td></tr><tr><td></td><td>Buy</td><td>Hold</td><td>Sell</td></tr><tr><td>Global</td><td>50%</td><td>34%</td><td>16%</td></tr></table>
-
-<table><tr><td colspan="3">Investment Banking Relationships</td></tr><tr><td>Buy</td><td>Hold</td><td>Sell</td></tr><tr><td>65%</td><td>61%</td><td>46%</td></tr></table>
-
-As of January 1, 2026, Goldman Sachs Global Investment Research had investment ratings on 3,055 equity securities. Goldman Sachs assigns stocks as Buys and Sells on various regional Investment Lists; stocks not so assigned are deemed Neutral. Such assignments equate to Buy, Hold and Sell for the purposes of the above disclosure required by the FINRA Rules. See 'Ratings, Coverage universe and related definitions' below. The Investment Banking Relationships chart reflects the percentage of subject companies within each rating category for whom Goldman Sachs has provided investment banking services within the previous twelve months.
-
-# Price target and rating history chart(s)
-
-Compendium report: please see disclosures at https://www.gs.com/research/hedge.html. Disclosures applicable to the companies included in this compendium can be found in the latest relevant published research
-
-# Target price history table(s)
-
-# Full Truck Alliance Co. (YMM)
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>12-Mar-26</td><td>12.50</td><td>8.98</td></tr><tr><td>18-Jan-26</td><td>13.50</td><td>9.86</td></tr><tr><td>18-Nov-25</td><td>13.90</td><td>10.95</td></tr><tr><td>21-May-25</td><td>14.60</td><td>11.91</td></tr><tr><td>05-Mar-25</td><td>14.80</td><td>13.26</td></tr><tr><td>20-Jan-25</td><td>13.00</td><td>11.26</td></tr><tr><td>21-Nov-24</td><td>12.00</td><td>9.70</td></tr><tr><td>22-Aug-24</td><td>10.50</td><td>7.60</td></tr><tr><td>21-May-24</td><td>11.10</td><td>9.24</td></tr><tr><td>07-Mar-24</td><td>9.90</td><td>6.08</td></tr><tr><td>15-Jan-24</td><td>10.50</td><td>6.94</td></tr><tr><td>20-Nov-23</td><td>10.80</td><td>8.09</td></tr><tr><td>22-May-23</td><td>10.90</td><td>5.75</td></tr></table>
-
-# VNET Group (VNET)
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>16-Mar-26</td><td>15.50</td><td>9.53</td></tr><tr><td>18-Jan-26</td><td>15.20</td><td>10.56</td></tr><tr><td>11-Nov-25</td><td>14.00</td><td>9.79</td></tr><tr><td>29-Aug-25</td><td>13.00</td><td>8.66</td></tr><tr><td>04-Jul-25</td><td>12.00</td><td>7.75</td></tr><tr><td>12-May-25</td><td>13.00</td><td>7.23</td></tr><tr><td>12-Mar-25</td><td>13.40</td><td>11.00</td></tr><tr><td>11-Feb-25</td><td>12.10</td><td>9.97</td></tr><tr><td>27-Nov-24</td><td>5.00</td><td>3.86</td></tr><tr><td>03-Sep-24</td><td>3.10</td><td>2.71</td></tr><tr><td>25-Jun-24</td><td>2.05</td><td>2.24</td></tr><tr><td>15-Apr-24</td><td>1.80</td><td>1.58</td></tr><tr><td>14-Dec-23</td><td>3.10</td><td>2.94</td></tr><tr><td>19-Jul-23</td><td>3.30</td><td>2.66</td></tr></table>
-
-# Meituan (3690.HK)
-
-<table><tr><td>Date of report</td><td>Target price (HK$)</td><td>Closing price (HK$)</td></tr><tr><td>12-Mar-26</td><td>112.00</td><td>76.70</td></tr><tr><td>30-Nov-25</td><td>120.00</td><td>102.50</td></tr><tr><td>09-Nov-25</td><td>139.00</td><td>102.00</td></tr><tr><td>27-Aug-25</td><td>144.00</td><td>116.30</td></tr><tr><td>02-Jul-25</td><td>159.00</td><td>126.00</td></tr><tr><td>26-May-25</td><td>172.00</td><td>129.40</td></tr><tr><td>01-Dec-24</td><td>200.00</td><td>168.70</td></tr><tr><td>07-Nov-24</td><td>212.00</td><td>199.90</td></tr><tr><td>29-Sep-24</td><td>194.00</td><td>164.60</td></tr><tr><td>28-Aug-24</td><td>157.00</td><td>102.80</td></tr><tr><td>06-Jun-24</td><td>148.00</td><td>112.70</td></tr><tr><td>24-Mar-24</td><td>139.00</td><td>88.25</td></tr><tr><td>11-Jan-24</td><td>151.00</td><td>75.60</td></tr><tr><td>28-Nov-23</td><td>176.00</td><td>103.00</td></tr><tr><td>16-Aug-23</td><td>205.00</td><td>132.40</td></tr><tr><td>28-May-23</td><td>207.00</td><td>126.00</td></tr></table>
-
-# Tencent Holdings (0700.HK)
-
-<table><tr><td>Date of report</td><td>Target price (HK$)</td><td>Closing price (HK$)</td></tr><tr><td>18-Mar-26</td><td>700.00</td><td>550.50</td></tr><tr><td>18-Jan-26</td><td>752.00</td><td>617.50</td></tr><tr><td>12-Oct-25</td><td>770.00</td><td>651.50</td></tr><tr><td>13-Aug-25</td><td>701.00</td><td>586.00</td></tr><tr><td>05-Aug-25</td><td>658.00</td><td>559.00</td></tr><tr><td>14-May-25</td><td>595.00</td><td>521.00</td></tr><tr><td>19-Mar-25</td><td>590.00</td><td>540.00</td></tr><tr><td>20-Jan-25</td><td>534.00</td><td>389.80</td></tr><tr><td>13-Nov-24</td><td>542.00</td><td>403.80</td></tr><tr><td>29-Sep-24</td><td>521.00</td><td>437.80</td></tr><tr><td>14-Aug-24</td><td>464.00</td><td>373.80</td></tr><tr><td>12-Jun-24</td><td>477.00</td><td>370.80</td></tr><tr><td>15-May-24</td><td>466.00</td><td>381.80</td></tr><tr><td>11-Apr-24</td><td>408.00</td><td>315.00</td></tr><tr><td>20-Mar-24</td><td>413.00</td><td>288.80</td></tr><tr><td>15-Jan-24</td><td>426.00</td><td>289.40</td></tr><tr><td>15-Nov-23</td><td>435.00</td><td>322.60</td></tr><tr><td>11-Oct-23</td><td>423.00</td><td>311.00</td></tr><tr><td>16-Aug-23</td><td>431.00</td><td>328.80</td></tr><tr><td>07-Aug-23</td><td>428.00</td><td>341.20</td></tr><tr><td>17-May-23</td><td>443.00</td><td>342.80</td></tr></table>
-
-# Meituan (3690.HK)
-
-Date of report Target price (HK$) Closing price (HK$)
-
-# Tencent Holdings (0700.HK)
-
-Date of report Target price (HK$) Closing price (HK$)
-
-09-May-23 442.00 328.40
-
-# Xiaomi Corp. (1810.HK)
-
-<table><tr><td>Date of report</td><td>Target price (HK$)</td><td>Closing price (HK$)</td></tr><tr><td>09-Mar-26</td><td>41.00</td><td>33.68</td></tr><tr><td>23-Jan-26</td><td>47.50</td><td>36.24</td></tr><tr><td>18-Nov-25</td><td>53.50</td><td>40.78</td></tr><tr><td>01-Nov-25</td><td>56.50</td><td>43.20</td></tr><tr><td>25-Sep-25</td><td>66.00</td><td>59.45</td></tr><tr><td>19-Aug-25</td><td>65.00</td><td>52.40</td></tr><tr><td>26-Jun-25</td><td>69.00</td><td>56.90</td></tr><tr><td>27-May-25</td><td>65.00</td><td>51.55</td></tr><tr><td>18-May-25</td><td>62.00</td><td>51.00</td></tr><tr><td>16-Apr-25</td><td>59.00</td><td>41.25</td></tr><tr><td>18-Mar-25</td><td>63.00</td><td>57.65</td></tr><tr><td>20-Feb-25</td><td>58.00</td><td>49.15</td></tr><tr><td>14-Jan-25</td><td>38.00</td><td>33.75</td></tr><tr><td>18-Nov-24</td><td>33.30</td><td>28.80</td></tr><tr><td>29-Oct-24</td><td>30.70</td><td>25.85</td></tr><tr><td>15-Oct-24</td><td>27.80</td><td>23.00</td></tr><tr><td>03-Oct-24</td><td>27.50</td><td>24.05</td></tr><tr><td>21-Aug-24</td><td>24.70</td><td>17.52</td></tr><tr><td>21-Jul-24</td><td>23.20</td><td>16.52</td></tr><tr><td>24-May-24</td><td>23.00</td><td>18.30</td></tr><tr><td>12-May-24</td><td>22.60</td><td>19.40</td></tr><tr><td>01-Apr-24</td><td>20.00</td><td>14.94</td></tr><tr><td>19-Mar-24</td><td>18.90</td><td>14.86</td></tr><tr><td>06-Feb-24</td><td>18.10</td><td>12.90</td></tr><tr><td>20-Nov-23</td><td>18.70</td><td>16.18</td></tr><tr><td>18-Oct-23</td><td>16.30</td><td>13.18</td></tr><tr><td>31-Aug-23</td><td>14.90</td><td>12.36</td></tr><tr><td>09-Aug-23</td><td>14.70</td><td>12.14</td></tr><tr><td>05-May-23</td><td>14.20</td><td>11.16</td></tr></table>
-
-# Bilibili Inc. (H) (9626.HK)
-
-<table><tr><td>Date of report</td><td>Target price (HK$)</td><td>Closing price (HK$)</td></tr><tr><td>09-Mar-26</td><td>252.00</td><td>197.60</td></tr><tr><td>18-Jan-26</td><td>266.00</td><td>260.00</td></tr><tr><td>16-Nov-25</td><td>240.00</td><td>209.00</td></tr><tr><td>29-Sep-25</td><td>234.00</td><td>210.60</td></tr><tr><td>25-Aug-25</td><td>205.00</td><td>186.70</td></tr><tr><td>25-May-25</td><td>183.00</td><td>146.40</td></tr><tr><td>20-Feb-25</td><td>185.00</td><td>154.80</td></tr><tr><td>19-Jan-25</td><td>172.00</td><td>134.60</td></tr><tr><td>17-Nov-24</td><td>180.00</td><td>146.10</td></tr><tr><td>25-Sep-24</td><td>176.00</td><td>136.50</td></tr><tr><td>10-Jul-24</td><td>129.00</td><td>130.50</td></tr><tr><td>23-May-24</td><td>115.00</td><td>119.80</td></tr><tr><td>21-Apr-24</td><td>107.00</td><td>85.25</td></tr><tr><td>07-Mar-24</td><td>105.00</td><td>85.65</td></tr><tr><td>29-Nov-23</td><td>121.00</td><td>101.00</td></tr><tr><td>11-Oct-23</td><td>136.00</td><td>111.80</td></tr><tr><td>17-Aug-23</td><td>153.00</td><td>124.00</td></tr><tr><td>01-Jun-23</td><td>170.00</td><td>124.10</td></tr><tr><td>26-Apr-23</td><td>198.00</td><td>159.10</td></tr></table>
-
-# GDS Holdings (ADR) (GDS)
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>18-Mar-26</td><td>55.00</td><td>44.49</td></tr><tr><td>18-Jan-26</td><td>49.00</td><td>40.66</td></tr><tr><td>03-Dec-25</td><td>43.00</td><td>33.74</td></tr><tr><td>11-Nov-25</td><td>44.00</td><td>33.33</td></tr><tr><td>29-Aug-25</td><td>42.00</td><td>34.56</td></tr><tr><td>15-Jul-25</td><td>40.00</td><td>37.72</td></tr><tr><td>04-Jul-25</td><td>37.00</td><td>33.98</td></tr><tr><td>12-May-25</td><td>42.00</td><td>29.13</td></tr><tr><td>11-Feb-25</td><td>39.20</td><td>34.29</td></tr><tr><td>27-Nov-24</td><td>24.20</td><td>19.54</td></tr><tr><td>03-Sep-24</td><td>24.00</td><td>16.98</td></tr><tr><td>15-Apr-24</td><td>12.70</td><td>6.12</td></tr><tr><td>14-Dec-23</td><td>14.50</td><td>8.78</td></tr><tr><td>11-Sep-23</td><td>16.10</td><td>11.37</td></tr><tr><td>19-Jul-23</td><td>15.80</td><td>12.04</td></tr></table>
-
-# JD.com Inc. (ADR) (JD)
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>16-Nov-25</td><td>43.00</td><td>29.31</td></tr><tr><td>14-Aug-25</td><td>45.00</td><td>31.58</td></tr><tr><td>29-May-25</td><td>48.00</td><td>32.94</td></tr><tr><td>29-Apr-25</td><td>50.00</td><td>32.88</td></tr><tr><td>06-Mar-25</td><td>52.00</td><td>43.92</td></tr><tr><td>20-Jan-25</td><td>50.00</td><td>39.00</td></tr><tr><td>14-Nov-24</td><td>46.00</td><td>33.35</td></tr><tr><td>29-Sep-24</td><td>45.00</td><td>39.90</td></tr><tr><td>18-Aug-24</td><td>40.00</td><td>29.29</td></tr><tr><td>16-Jul-24</td><td>38.00</td><td>27.20</td></tr><tr><td>19-May-24</td><td>41.00</td><td>35.27</td></tr><tr><td>25-Apr-24</td><td>37.00</td><td>28.59</td></tr><tr><td>15-Jan-24</td><td>49.00</td><td>24.70</td></tr><tr><td>24-Oct-23</td><td>53.00</td><td>25.25</td></tr><tr><td>16-Aug-23</td><td>61.00</td><td>34.88</td></tr><tr><td>20-Jun-23</td><td>63.00</td><td>37.17</td></tr><tr><td>14-May-23</td><td>65.00</td><td>35.30</td></tr><tr><td>18-Apr-23</td><td>72.00</td><td>37.73</td></tr></table>
-
-# PDD Holdings (PDD)
-
-Date of report Target price (\$) Closing price (\$)
-
-18-Jan-26 158.00 106.76
-
-# Kingsoft Cloud (KC)
-
-Date of report Target price (\$) Closing price (\$)
-
-26-Mar-26 17.70 14.40
-
-PDD Holdings (PDD)   
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>18-Nov-25</td><td>147.00</td><td>119.58</td></tr><tr><td>09-Nov-25</td><td>157.00</td><td>135.78</td></tr><tr><td>25-Aug-25</td><td>148.00</td><td>128.21</td></tr><tr><td>27-May-25</td><td>131.00</td><td>102.98</td></tr><tr><td>06-Apr-25</td><td>152.00</td><td>104.21</td></tr><tr><td>20-Jan-25</td><td>157.00</td><td>105.57</td></tr><tr><td>21-Nov-24</td><td>166.00</td><td>104.09</td></tr><tr><td>07-Nov-24</td><td>172.00</td><td>125.87</td></tr><tr><td>29-Sep-24</td><td>169.00</td><td>135.38</td></tr><tr><td>26-Aug-24</td><td>165.00</td><td>100.00</td></tr><tr><td>24-May-24</td><td>184.00</td><td>157.57</td></tr><tr><td>16-May-24</td><td>145.00</td><td>143.38</td></tr><tr><td>20-Mar-24</td><td>143.00</td><td>132.17</td></tr><tr><td>11-Mar-24</td><td>136.00</td><td>111.89</td></tr><tr><td>18-Feb-24</td><td>196.00</td><td>135.26</td></tr><tr><td>15-Jan-24</td><td>195.00</td><td>148.63</td></tr><tr><td>28-Nov-23</td><td>176.00</td><td>139.00</td></tr><tr><td>06-Nov-23</td><td>155.00</td><td>107.13</td></tr><tr><td>18-Oct-23</td><td>137.00</td><td>105.33</td></tr><tr><td>30-Aug-23</td><td>129.00</td><td>98.14</td></tr><tr><td>08-Aug-23</td><td>99.00</td><td>83.72</td></tr><tr><td>17-Jul-23</td><td>98.00</td><td>79.10</td></tr><tr><td>28-May-23</td><td>97.00</td><td>71.42</td></tr><tr><td>24-Apr-23</td><td>93.00</td><td>66.75</td></tr></table>
-
-Kingsoft Cloud (KC)   
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>10-Feb-26</td><td>15.60</td><td>13.12</td></tr><tr><td>18-Jan-26</td><td>14.20</td><td>11.90</td></tr><tr><td>19-Nov-25</td><td>13.80</td><td>12.38</td></tr><tr><td>21-Aug-25</td><td>13.50</td><td>13.57</td></tr><tr><td>29-May-25</td><td>12.70</td><td>11.81</td></tr><tr><td>30-Apr-25</td><td>14.80</td><td>13.59</td></tr><tr><td>20-Mar-25</td><td>15.60</td><td>16.48</td></tr><tr><td>11-Feb-25</td><td>13.70</td><td>17.04</td></tr><tr><td>19-Nov-24</td><td>3.90</td><td>4.59</td></tr><tr><td>20-Aug-24</td><td>3.40</td><td>2.37</td></tr><tr><td>23-May-24</td><td>3.90</td><td>2.91</td></tr><tr><td>22-Mar-24</td><td>4.40</td><td>3.28</td></tr><tr><td>21-Nov-23</td><td>4.30</td><td>4.83</td></tr><tr><td>05-Nov-23</td><td>4.70</td><td>5.29</td></tr><tr><td>22-Aug-23</td><td>5.00</td><td>5.09</td></tr><tr><td>23-May-23</td><td>4.50</td><td>4.34</td></tr><tr><td>23-Apr-23</td><td>5.10</td><td>6.68</td></tr></table>
-
-Alibaba Group (H) (9988.HK)   
-
-<table><tr><td>Date of report</td><td>Target price (HK$)</td><td>Closing price (HK$)</td></tr><tr><td>27-Feb-26</td><td>180.00</td><td>142.90</td></tr><tr><td>25-Nov-25</td><td>192.00</td><td>157.80</td></tr><tr><td>12-Oct-25</td><td>199.00</td><td>165.40</td></tr><tr><td>16-Sep-25</td><td>174.00</td><td>153.50</td></tr><tr><td>31-Aug-25</td><td>158.00</td><td>115.70</td></tr><tr><td>15-Jul-25</td><td>142.00</td><td>113.50</td></tr><tr><td>02-Jul-25</td><td>146.00</td><td>109.40</td></tr><tr><td>21-Apr-25</td><td>154.00</td><td>108.70</td></tr><tr><td>20-Feb-25</td><td>156.00</td><td>120.90</td></tr><tr><td>20-Jan-25</td><td>114.00</td><td>84.55</td></tr><tr><td>29-Sep-24</td><td>131.00</td><td>102.50</td></tr><tr><td>15-Aug-24</td><td>105.00</td><td>76.40</td></tr><tr><td>16-Jul-24</td><td>104.00</td><td>75.50</td></tr><tr><td>15-May-24</td><td>103.00</td><td>82.65</td></tr><tr><td>11-Apr-24</td><td>99.00</td><td>74.20</td></tr><tr><td>07-Feb-24</td><td>102.00</td><td>74.90</td></tr><tr><td>15-Jan-24</td><td>118.00</td><td>70.00</td></tr><tr><td>09-Oct-23</td><td>131.00</td><td>82.10</td></tr><tr><td>10-Aug-23</td><td>134.00</td><td>94.30</td></tr><tr><td>16-Jul-23</td><td>130.00</td><td>92.95</td></tr><tr><td>20-Jun-23</td><td>128.00</td><td>88.35</td></tr></table>
-
-GDS Holdings (H) (9698.HK)   
-
-<table><tr><td>Date of report</td><td>Target price (HK$)</td><td>Closing price (HK$)</td></tr><tr><td>18-Mar-26</td><td>54.00</td><td>45.98</td></tr><tr><td>18-Jan-26</td><td>48.00</td><td>41.86</td></tr><tr><td>03-Dec-25</td><td>42.00</td><td>32.50</td></tr><tr><td>11-Nov-25</td><td>43.00</td><td>32.60</td></tr><tr><td>29-Aug-25</td><td>41.00</td><td>33.76</td></tr><tr><td>15-Jul-25</td><td>39.00</td><td>38.65</td></tr><tr><td>04-Jul-25</td><td>36.00</td><td>32.25</td></tr><tr><td>12-May-25</td><td>41.00</td><td>27.20</td></tr><tr><td>11-Feb-25</td><td>38.30</td><td>30.00</td></tr><tr><td>27-Nov-24</td><td>23.60</td><td>18.28</td></tr><tr><td>03-Sep-24</td><td>23.40</td><td>16.70</td></tr><tr><td>15-Apr-24</td><td>12.40</td><td>6.17</td></tr><tr><td>14-Dec-23</td><td>14.10</td><td>8.34</td></tr><tr><td>11-Sep-23</td><td>15.80</td><td>11.24</td></tr><tr><td>19-Jul-23</td><td>15.30</td><td>11.38</td></tr></table>
-
-Alibaba Group (ADR) (BABA)   
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>27-Feb-26</td><td>186.00</td><td>144.11</td></tr><tr><td>25-Nov-25</td><td>197.00</td><td>157.01</td></tr><tr><td>12-Oct-25</td><td>205.00</td><td>159.01</td></tr><tr><td>16-Sep-25</td><td>179.00</td><td>162.21</td></tr><tr><td>31-Aug-25</td><td>163.00</td><td>135.00</td></tr><tr><td>15-Jul-25</td><td>147.00</td><td>116.97</td></tr><tr><td>02-Jul-25</td><td>150.00</td><td>110.71</td></tr></table>
-
-Bilibili Inc. (ADR) (BILI)   
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>09-Mar-26</td><td>32.30</td><td>26.16</td></tr><tr><td>18-Jan-26</td><td>34.20</td><td>32.48</td></tr><tr><td>16-Nov-25</td><td>30.80</td><td>26.18</td></tr><tr><td>29-Sep-25</td><td>30.00</td><td>27.33</td></tr><tr><td>25-Aug-25</td><td>26.30</td><td>23.25</td></tr><tr><td>25-May-25</td><td>23.60</td><td>18.94</td></tr><tr><td>20-Feb-25</td><td>23.70</td><td>22.11</td></tr></table>
-
-Alibaba Group (ADR) (BABA)   
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>21-Apr-25</td><td>159.00</td><td>110.15</td></tr><tr><td>20-Feb-25</td><td>160.00</td><td>135.97</td></tr><tr><td>20-Jan-25</td><td>117.00</td><td>85.12</td></tr><tr><td>29-Sep-24</td><td>134.00</td><td>107.33</td></tr><tr><td>15-Aug-24</td><td>108.00</td><td>79.54</td></tr><tr><td>16-Jul-24</td><td>107.00</td><td>78.38</td></tr><tr><td>15-May-24</td><td>106.00</td><td>80.99</td></tr><tr><td>11-Apr-24</td><td>102.00</td><td>74.85</td></tr><tr><td>07-Feb-24</td><td>105.00</td><td>73.64</td></tr><tr><td>15-Jan-24</td><td>121.00</td><td>71.84</td></tr><tr><td>09-Oct-23</td><td>134.00</td><td>84.85</td></tr><tr><td>10-Aug-23</td><td>138.00</td><td>99.21</td></tr><tr><td>16-Jul-23</td><td>133.00</td><td>94.56</td></tr><tr><td>20-Jun-23</td><td>132.00</td><td>87.93</td></tr><tr><td>09-May-23</td><td>135.00</td><td>82.22</td></tr></table>
-
-Bilibili Inc. (ADR) (BILI)   
-
-<table><tr><td>Date of report</td><td>Target price ($)</td><td>Closing price ($)</td></tr><tr><td>19-Jan-25</td><td>22.00</td><td>17.47</td></tr><tr><td>17-Nov-24</td><td>23.00</td><td>18.30</td></tr><tr><td>25-Sep-24</td><td>22.60</td><td>18.27</td></tr><tr><td>10-Jul-24</td><td>16.50</td><td>16.96</td></tr><tr><td>23-May-24</td><td>14.80</td><td>13.74</td></tr><tr><td>21-Apr-24</td><td>13.80</td><td>10.91</td></tr><tr><td>07-Mar-24</td><td>13.50</td><td>10.60</td></tr><tr><td>29-Nov-23</td><td>15.60</td><td>11.86</td></tr><tr><td>11-Oct-23</td><td>17.40</td><td>14.65</td></tr><tr><td>17-Aug-23</td><td>19.60</td><td>15.35</td></tr><tr><td>01-Jun-23</td><td>21.90</td><td>15.87</td></tr><tr><td>26-Apr-23</td><td>25.40</td><td>19.85</td></tr></table>
-
-JD.com Inc. (H) (9618.HK)   
-
-<table><tr><td>Date of report</td><td>Target price (HK$)</td><td>Closing price (HK$)</td></tr><tr><td>16-Nov-25</td><td>169.00</td><td>116.90</td></tr><tr><td>14-Aug-25</td><td>174.00</td><td>125.10</td></tr><tr><td>29-May-25</td><td>187.00</td><td>131.80</td></tr><tr><td>29-Apr-25</td><td>194.00</td><td>128.90</td></tr><tr><td>06-Mar-25</td><td>204.00</td><td>179.00</td></tr><tr><td>20-Jan-25</td><td>196.00</td><td>157.40</td></tr><tr><td>14-Nov-24</td><td>181.00</td><td>135.10</td></tr><tr><td>29-Sep-24</td><td>178.00</td><td>152.00</td></tr><tr><td>18-Aug-24</td><td>157.00</td><td>108.20</td></tr><tr><td>16-Jul-24</td><td>149.00</td><td>104.50</td></tr><tr><td>19-May-24</td><td>161.00</td><td>134.10</td></tr><tr><td>25-Apr-24</td><td>145.00</td><td>111.30</td></tr><tr><td>15-Jan-24</td><td>193.00</td><td>96.65</td></tr><tr><td>24-Oct-23</td><td>205.00</td><td>93.90</td></tr><tr><td>16-Aug-23</td><td>239.00</td><td>140.60</td></tr><tr><td>20-Jun-23</td><td>247.00</td><td>149.70</td></tr><tr><td>14-May-23</td><td>256.00</td><td>144.80</td></tr><tr><td>18-Apr-23</td><td>281.00</td><td>148.50</td></tr></table>
-
-# Regulatory disclosures
-
-# Disclosures required by United States laws and regulations
-
-See company-specific regulatory disclosures above for any of the following disclosures required as to companies referred to in this report: manager or co-manager in a pending transaction; $1\%$ or other ownership; compensation for certain services; types of client relationships; managed/co-managed public offerings in prior periods; directorships; for equity securities, market making and/or specialist role. Goldman Sachs trades or may trade as a principal in debt securities (or in related derivatives) of issuers discussed in this report.
-
-The following are additional required disclosures: Ownership and material conflicts of interest: Goldman Sachs policy prohibits its analysts, professionals reporting to analysts and members of their households from owning securities of any company in the analyst's area of coverage. Analyst compensation: Analysts are paid in part based on the profitability of Goldman Sachs, which includes investment banking revenues. Analyst as officer or director: Goldman Sachs policy generally prohibits its analysts, persons reporting to analysts or members of their households from serving as an officer, director or advisor of any company in the analyst's area of coverage. Non-U.S. Analysts: Non-U.S. analysts may not be associated persons of Goldman Sachs & Co. LLC and therefore may not be subject to FINRA Rule 2241 or FINRA Rule 2242 restrictions on communications with a subject company, public appearances and trading in securities covered by the analysts.
-
-Distribution of ratings: See the distribution of ratings disclosure above. Price chart: See the price chart, with changes of ratings and price targets in prior periods, above, or, if electronic format or if with respect to multiple companies which are the subject of this report, on the Goldman Sachs website at https://www.gs.com/research/hedge.html.
-
-# Additional disclosures required under the laws and regulations of jurisdictions other than the United States
-
-The following disclosures are those required by the jurisdiction indicated, except to the extent already made above pursuant to United States laws and regulations. Australia: Goldman Sachs Australia Pty Ltd and its affiliates are not authorised deposit-taking institutions (as that term is defined in the Banking Act 1959 (Cth)) in Australia and do not provide banking services, nor carry on a banking business, in Australia. This research, and any access to it, is intended only for "wholesale clients" within the meaning of the Australian Corporations Act, unless otherwise agreed by Goldman Sachs. In producing research reports, members of Global Investment Research of Goldman Sachs Australia may attend site visits and other meetings hosted by the companies and other entities which are the subject of its research reports. In some instances the costs of such site visits or meetings may be met in part or in whole by the issuers concerned if Goldman Sachs Australia considers it is appropriate and reasonable in the specific circumstances relating to
-
-the site visit or meeting. To the extent that the contents of this document contains any financial product advice, it is general advice only and has been prepared by Goldman Sachs without taking into account a client's objectives, financial situation or needs. A client should, before acting on any such advice, consider the appropriateness of the advice having regard to the client's own objectives, financial situation and needs. A copy of certain Goldman Sachs Australia and New Zealand disclosure of interests and a copy of Goldman Sachs' Australian Sell-Side Research Independence Policy Statement are available at: https://www.goldmansachs.com/disclosures/australia-new-zealand/index.html. Brazil: Disclosure information in relation to CVM Resolution n. 20 is available at https://www.gs.com/worldwide/brazil/area/gir/index.html. Where applicable, the Brazil-registered analyst primarily responsible for the content of this research report, as defined in Article 20 of CVM Resolution n. 20, is the first author named at the beginning of this report, unless indicated otherwise at the end of the text. Canada: This information is being provided to you for information purposes only and is not, and under no circumstances should be construed as, an advertisement, offering or solicitation by Goldman Sachs & Co. LLC for purchasers of securities in Canada to trade in any Canadian security. Goldman Sachs & Co. LLC is not registered as a dealer in any jurisdiction in Canada under applicable Canadian securities laws and generally is not permitted to trade in Canadian securities and may be prohibited from selling certain securities and products in certain jurisdictions in Canada. If you wish to trade in any Canadian securities or other products in Canada please contact Goldman Sachs Canada Inc., an affiliate of The Goldman Sachs Group Inc., or another registered Canadian dealer. Hong Kong: Further information on the securities of covered companies referred to in this research may be obtained on request from Goldman Sachs (Asia) L.L.C. India: Further information on the subject company or companies referred to in this research may be obtained from Goldman Sachs (India) Securities Private Limited, Research Analyst - SEBI Registration Number INH000001493, 10th Floor, Ascent-Worli, Sudam Kalu Ahire Marg, Worli, Mumbai-400 025, India, Corporate Identity Number U74140MH2006FTC160634, Phone +91 22 6616 9000, Fax +91 22 6616 9001. Goldman Sachs may beneficially own $1\%$ or more of the securities (as such term is defined in clause 2 (h) the Indian Securities Contracts (Regulation) Act, 1956) of the subject company or companies referred to in this research report. Investment in securities market are subject to market risks. Read all the related documents carefully before investing. Registration granted by SEBI and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors. Goldman Sachs (India) Securities Private Limited compliance officer and investor grievance contact details can be found at: https://www.goldmansachs.com/worldwide/india/documents/Grievance-Redressal-and-Escalation-Matrix.pdf, and a copy of the annual audit compliance report can be found at this link: https://publishing.gs.com/content/site/india-annual-compliance-report.html. Japan: See below. Korea: This research, and any access to it, is intended only for "professional investors" within the meaning of the Financial Services and Capital Markets Act, unless otherwise agreed by Goldman Sachs. Further information on the subject company or companies referred to in this research may be obtained from Goldman Sachs (Asia) L.L.C., Seoul Branch. New Zealand: Goldman Sachs New Zealand Limited and its affiliates are neither "registered banks" nor "deposit takers" (as defined in the Reserve Bank of New Zealand Act 1989) in New Zealand. This research, and any access to it, is intended for "wholesale clients" (as defined in the Financial Advisers Act 2008) unless otherwise agreed by Goldman Sachs. A copy of certain Goldman Sachs Australia and New Zealand disclosure of interests is available at: https://www.goldmansachs.com/disclosures/australia-new-zealand/index.html. Russia: Research reports distributed in the Russian Federation are not advertising as defined in the Russian legislation, but are information and analysis not having product promotion as their main purpose and do not provide appraisal within the meaning of the Russian legislation on appraisal activity. Research reports do not constitute a personalized investment recommendation as defined in Russian laws and regulations, are not addressed to a specific client, and are prepared without analyzing the financial circumstances, investment profiles or risk profiles of clients. Goldman Sachs assumes no responsibility for any investment decisions that may be taken by a client or any other person based on this research report. Singapore: Goldman Sachs (Singapore) Pte. (Company Number: 198602165W), which is regulated by the Monetary Authority of Singapore, accepts legal responsibility for this research, and should be contacted with respect to any matters arising from, or in connection with, this research. Taiwan: This material is for reference only and must not be reprinted without permission. Investors should carefully consider their own investment risk. Investment results are the responsibility of the individual investor. United Kingdom: Persons who would be categorized as retail clients in the United Kingdom, as such term is defined in the rules of the Financial Conduct Authority, should read this research in conjunction with prior Goldman Sachs research on the covered companies referred to herein and should refer to the risk warnings that have been sent to them by Goldman Sachs International. A copy of these risks warnings, and a glossary of certain financial terms used in this report, are available from Goldman Sachs International on request.
-
-European Union and United Kingdom: Disclosure information in relation to Article 6 (2) of the European Commission Delegated Regulation (EU) (2016/958) supplementing Regulation (EU) No 596/2014 of the European Parliament and of the Council (including as that Delegated Regulation is implemented into United Kingdom domestic law and regulation following the United Kingdom's departure from the European Union and the European Economic Area) with regard to regulatory technical standards for the technical arrangements for objective presentation of investment recommendations or other information recommending or suggesting an investment strategy and for disclosure of particular interests or indications of conflicts of interest is available at https://www.gs.com/disclosures/europeanpolicy.html which states the European Policy for Managing Conflicts of Interest in Connection with Investment Research.
-
-Japan: Goldman Sachs Japan Co., Ltd. is a Financial Instrument Dealer registered with the Kanto Financial Bureau under registration number Kinsho 69, and a member of Japan Securities Dealers Association, Financial Futures Association of Japan Type II Financial Instruments Firms Association, and Investment Management Association of Japan. Sales and purchase of equities are subject to commission pre-determined with clients plus consumption tax. See company-specific disclosures as to any applicable disclosures required by Japanese stock exchanges, the Japanese Securities Dealers Association or the Japanese Securities Finance Company.
-
-# Ratings, coverage universe and related definitions
-
-Buy (B), Neutral (N), Sell (S) Analysts recommend stocks as Buys or Sells for inclusion on various regional Investment Lists. Being assigned a Buy or Sell on an Investment List is determined by a stock's total return potential relative to its coverage universe. Any stock not assigned as a Buy or a Sell on an Investment List with an active rating (i.e., a stock that is not Rating Suspended, Not Rated, Early-Stage Biotech, Coverage Suspended or Not Covered), is deemed Neutral. Each region manages Regional Conviction Lists, which are selected from Buy rated stocks on the respective region's Investment Lists and represent investment recommendations focused on the size of the total return potential and/or the likelihood of the realization of the return across their respective areas of coverage. The addition or removal of stocks from such Conviction Lists are managed by the Investment Review Committee or other designated committee in each respective region and do not represent a change in the analysts' investment rating for such stocks.
-
-Total return potential represents the upside or downside differential between the current share price and the price target, including all paid or anticipated dividends, expected during the time horizon associated with the price target. Price targets are required for all covered stocks. The total return potential, price target and associated time horizon are stated in each report adding or reiterating an Investment List membership.
-
-Coverage Universe: A list of all stocks in each coverage universe is available by primary analyst, stock and coverage universe at https://www.gs.com/research/hedge.html.
-
-Not Rated (NR). The investment rating, target price and earnings estimates (where relevant) are removed pursuant to Goldman Sachs policy when Goldman Sachs is acting in an advisory capacity in a merger or in a strategic transaction involving this company, when there are legal, regulatory or policy constraints due to Goldman Sachs' involvement in a transaction, and in certain other circumstances. Early-Stage Biotech (ES). An investment rating and a target price are not assigned pursuant to Goldman Sachs policy when this company has neither a drug, treatment or medical device that has passed a Phase II clinical trial nor a license to distribute a post-Phase II drug, treatment or medical device. Rating Suspended (RS). Goldman Sachs Research has suspended the investment rating and price target for this stock, because there is not a sufficient fundamental basis for determining an investment rating or target price. The previous investment rating and target price, if any, are no longer in effect for this stock and should not be relied upon. Coverage Suspended (CS). Goldman Sachs has suspended coverage of this company. Not Covered (NC). Goldman Sachs does not cover this company.
-
-# Global product; distributing entities
-
-Goldman Sachs Global Investment Research produces and distributes research products for clients of Goldman Sachs on a global basis. Analysts based in Goldman Sachs offices around the world produce research on industries and companies, and research on macroeconomics, currencies, commodities and portfolio strategy. This research is disseminated in Australia by Goldman Sachs Australia Pty Ltd (ABN 21 006 797 897); in Brazil by Goldman Sachs do Brasil Corretora de Títulos e Valores Mobiliários S.A.; Public Communication Channel Goldman Sachs Brazil: 0800 727 5764 and / or contagogoldmanbrasil@gs.com. Available Weekdays (except holidays), from 9am to 6pm. Canal de Comunicação com o Pápublico Goldman Sachs Brasil: 0800 727 5764 e/ou contagogoldmanbrasil@gs.com. Horário deestrumento:segunda-mente sexta-mente (excefo feriados), das 9h às 18h; in Canada by Goldman Sachs & Co. LLC; in Hong Kong by Goldman Sachs (Asia) L.L.C.; in India by Goldman Sachs (India) Securities Private Ltd.; in Japan by Goldman Sachs Japan Co., Ltd.; in the Republic of Korea by Goldman Sachs (Asia) L.L.C., Seoul Branch; in New Zealand by Goldman Sachs New Zealand Limited; in Russia by OOO Goldman Sachs; in Singapore by Goldman Sachs (Singapore) Pte. (Company Number: 198602165W); and in the United States of America by Goldman Sachs & Co. LLC. Goldman Sachs International has approved this research in connection with its distribution in the United Kingdom.
-
-Goldman Sachs International ("GSI"), authorised by the Prudential Regulation Authority ("PRA") and regulated by the Financial Conduct Authority ("FCA") and the PRA, has approved this research in connection with its distribution in the United Kingdom.
-
-European Economic Area: Goldman Sachs Bank Europe SE ("GSBE") is a credit institution incorporated in Germany and, within the Single Supervisory Mechanism, subject to direct prudential supervision by the European Central Bank and in other respects supervised by German Federal Financial Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufsicht, BaFin) and Deutsche Bundesbank and disseminates research within the European Economic Area.
-
-# General disclosures
-
-This research is for our clients only. Other than disclosures relating to Goldman Sachs, this research is based on current public information that we consider reliable, but we do not represent it is accurate or complete, and it should not be relied on as such. The information, opinions, estimates and forecasts contained herein are as of the date hereof and are subject to change without prior notification. We seek to update our research as appropriate, but various regulations may prevent us from doing so. Other than certain industry reports published on a periodic basis, the large majority of reports are published at irregular intervals as appropriate in the analyst's judgment.
-
-Goldman Sachs conducts a global full-service, integrated investment banking, investment management, and brokerage business. We have investment banking and other business relationships with a substantial percentage of the companies covered by Global Investment Research. Goldman Sachs & Co. LLC, the United States broker dealer, is a member of SIPC (https://www.sipc.org).
-
-Our salespeople, traders, and other professionals may provide oral or written market commentary or trading strategies to our clients and principal trading desks that reflect opinions that are contrary to the opinions expressed in this research. Our asset management area, principal trading desks and investing businesses may make investment decisions that are inconsistent with the recommendations or views expressed in this research.
-
-The analysts named in this report may have from time to time discussed with our clients, including Goldman Sachs salespersons and traders, or may discuss in this report, trading strategies that reference catalysts or events that may have a near-term impact on the market price of the equity securities discussed in this report, which impact may be directionally counter to the analyst's published price target expectations for such stocks. Any such trading strategies are distinct from and do not affect the analyst's fundamental equity rating for such stocks, which rating reflects a stock's return potential relative to its coverage universe as described herein.
-
-We and our affiies, officers, directors, and employees will from time to time have long or short positions in, act as principal in, and buy or sell, the securities or derivatives, if any, referred to in this research, unless otherwise prohibited by regulation or Goldman Sachs policy.
-
-The views attributed to third party presenters at Goldman Sachs arranged conferences, including individuals from other parts of Goldman Sachs, do not necessarily reflect those of Global Investment Research and are not an official view of Goldman Sachs.
-
-Any third party referenced herein, including any salespeople, traders and other professionals or members of their household, may have positions in the products mentioned that are inconsistent with the views expressed by analysts named in this report.
-
-This research is not an offer to sell or the solicitation of an offer to buy any security in any jurisdiction where such an offer or solicitation would be illegal. It does not constitute a personal recommendation or take into account the particular investment objectives, financial situations, or needs of individual clients. Clients should consider whether any advice or recommendation in this research is suitable for their particular circumstances and, if appropriate, seek professional advice, including tax advice. The price and value of investments referred to in this research and the income from them may fluctuate. Past performance is not a guide to future performance, future returns are not guaranteed, and a loss of original capital may occur. Fluctuations in exchange rates could have adverse effects on the value or price of, or income derived from, certain investments.
-
-Certain transactions, including those involving futures, options, and other derivatives, give rise to substantial risk and are not suitable for all investors. Investors should review current options and futures disclosure documents which are available from Goldman Sachs sales representatives or at https://www.theoc.com/about/publications/character-risks.jsp and https://www.goldmansachs.com/disclosures/cfctc_fcm_disclosures. Transaction costs may be significant in option strategies calling for multiple purchase and sales of options such as spreads. Supporting documentation will be supplied upon request.
-
-Differing Levels of Service provided by Global Investment Research: The level and types of services provided to you by Goldman Sachs Global Investment Research may vary as compared to that provided to internal and other external clients of GS, depending on various factors including your individual preferences as to the frequency and manner of receiving communication, your risk profile and investment focus and perspective (e.g., marketwide, sector specific, long term, short term), the size and scope of your overall client relationship with GS, and legal and regulatory constraints. As an example, certain clients may request to receive notifications when research on specific securities is published, and certain clients may request that specific data underlying analysts' fundamental analysis available on our internal client websites be delivered to them electronically through data feeds or otherwise. No change to an analyst's fundamental research views (e.g., ratings, price targets, or material changes to earnings estimates for equity securities), will be communicated to any client prior to inclusion of such information in a research report broadly disseminated through electronic publication to our internal client websites or through other means, as necessary, to all clients who are entitled to receive such reports.
-
-All research reports are disseminated and available to all clients simultaneously through electronic publication to our internal client websites. Not all research content is redistributed to our clients or available to third-party aggregators, nor is Goldman Sachs responsible for the redistribution of our research by third party aggregators. For research, models or other data related to one or more securities, markets or asset classes (including related services) that may be available to you, please contact your GS representative or go to https://research.gs.com.
-
-Disclosure information is also available at https://www.gs.com/research/hedge.html or from Research Compliance, 200 West Street, New York, NY 10282.
-
-© 2026 Goldman Sachs.
-
-You are permitted to store, display, analyze, modify, reformat, and print the information made available to you via this service only for your own use. You may not resell or reverse engineer this information to calculate or develop any index for disclosure and/or marketing or create any other derivative works or commercial product(s), data or offering(s) without the express written consent of Goldman Sachs. You are not permitted to publish, transmit, or otherwise reproduce this information, in whole or in part, in any format to any third party without the express written consent of Goldman Sachs. This foregoing restriction includes, without limitation, using, extracting, downloading or retrieving this information, in whole or in part, to train or finetune a machine learning or artificial intelligence system, or to provide or reproduce this information, in whole or in part, as a prompt or input to any such system.

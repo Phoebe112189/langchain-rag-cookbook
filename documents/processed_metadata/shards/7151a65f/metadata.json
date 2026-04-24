@@ -1,0 +1,2199 @@
+{
+  "status": "ok",
+  "doc_id": "de9bb44c7229",
+  "doc_id_v2": "0942d062b81db0bc0b48",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "de9bb44c722916c2b8235286185086dae38ca76ab0e9ccca5d0ed9205c64c470",
+  "source_path_canonical": "documents/研报/ah股/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场-00bc96b74fdc.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场-00bc96b74fdc.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中金公司 _ 太空光伏深度报告——冉冉升起的卫星能源市场/a85c497d-bbad-4f01-936b-0d558521d5a3_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "太空光伏：冉冉升起的卫星能源市场",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "2026年1月29日",
+  "publish_date_iso": "2026-01-29T00:00:00+08:00",
+  "publish_timezone": "CST",
+  "observation_time": 1769616000,
+  "ingest_time": 1776854846,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 44,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 169,
+      "header": 56,
+      "list": 29,
+      "footer": 133,
+      "page_number": 42,
+      "table": 18,
+      "image": 37
+    },
+    "table_count": 18,
+    "image_count": 37,
+    "text_count": 169,
+    "list_count": 29
+  },
+  "tickers": [
+    "AMZN",
+    "CFG"
+  ],
+  "primary_ticker": "AMZN",
+  "causal_signals": [
+    "成本",
+    "产能",
+    "性能"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_012_1724fecb",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "我们认为，2025-2030年太空光伏的需求重心仍为服务传统应用领域的低轨卫星，市场规模或达千亿元；2030年后，若太空算力进入乐观部署阶段，太空光伏需求有望迎来台阶式放大。",
+      "evidence_span": {
+        "start": 538,
+        "end": 625
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_798919ed",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMZN",
+      "object": "supply_chain",
+      "value": "11",
+      "numeric_value": 11.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"11\">商业航天产业链</td><td rowspan=\"5\">上游研发与制造</td><td colspan=\"2\">火箭总体制造 | 火箭配套制造</td></tr><tr><td colspan=\"2\">卫星制造</td></tr><tr><td>卫星平台结构件 | 热控 | 姿轨控 | 推进供配电 | 侧控 | 星务 | 其他分系统</td><td>有效载荷多光谱相机 | 通信收发器合成孔径 | 雷达 | 其他</td></tr><tr><td colspan=\"2\">原材料</td></tr><tr><td colspan=\"2\">燃料 | 电子元器件 | 高温合金及金属材料",
+      "evidence_span": {
+        "start": 1196,
+        "end": 1516
+      },
+      "section_path": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_heading": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7136,
+        "calibrated": 0.7451,
+        "final": 0.7451
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_299e48e4",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMZN",
+      "object": "supply_chain",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "| 复合材料 | 火箭发动机相关材料</td></tr><tr><td rowspan=\"4\">中游发射与运营</td><td colspan=\"2\">发射保险 | 测运控服务 | 卫星在轨交付 | 发射场地与设施</td></tr><tr><td colspan=\"2\">地面设备</td></tr><tr><td colspan=\"2\">通信关口站 | 控制站 | 测控站 | 互联网终端 | 电话及天线 | 数据接收处理系统</td></tr><tr><td colspan=\"2\">星座运营商 | 任务调度与运控 | 在轨运行维护</td></tr><tr><td rowspan=\"2\">下游应用与服务</td><td cols",
+      "evidence_span": {
+        "start": 1516,
+        "end": 1836
+      },
+      "section_path": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_heading": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7136,
+        "calibrated": 0.7451,
+        "final": 0.7451
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_2788e43e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "pan=\"2\">通信应用 | 遥感应用 | 导航应用</td></tr><tr><td colspan=\"2\">太空旅游 | 太空探索与试验服务 | 航天教育/科普 | 其他增值服务</td></tr></table>",
+      "evidence_span": {
+        "start": 1836,
+        "end": 1946
+      },
+      "section_path": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_heading": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.798,
+        "final": 0.798
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_4facb568",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "160",
+      "numeric_value": 160.0,
+      "unit": null,
+      "currency": null,
+      "period": "2000",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>轨道名称</td><td>轨道高度 (km)</td><td>辐照特征</td><td>主要应用场景</td></tr><tr><td>LEO（低地球轨道）</td><td>160~2000</td><td>中等电子辐照</td><td>低轨星座、通信、遥感、载人航天</td></tr><tr><td>SSO晨昏轨道</td><td>600~800</td><td>中等电子辐照</td><td>光学遥感卫星、气象卫星、空间算力</td></tr><tr><td>MEO（中地球轨道）</td><td>2000~35786</td><td>强电子辐照</td><td>导航卫星（GPS/北斗）、通信中继</t",
+      "evidence_span": {
+        "start": 2452,
+        "end": 2772
+      },
+      "section_path": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_heading": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7601,
+        "calibrated": 0.8197,
+        "final": 0.8197
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_a69cdc4d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "357",
+      "numeric_value": 357.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d></tr><tr><td>GEO（地球静止轨道）</td><td>~35786</td><td>较高电子辐照、强质子辐照</td><td>通信卫星、气象卫星</td></tr></table>",
+      "evidence_span": {
+        "start": 2772,
+        "end": 2871
+      },
+      "section_path": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_heading": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.798,
+        "final": 0.798
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_044_9125d587",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "具体可分为：1）能源效率优势；2）天然冷源优势；3）综合成本优势；4）计算方式优势。",
+      "evidence_span": {
+        "start": 3187,
+        "end": 3229
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_055_b62f5400",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "201",
+      "numeric_value": 201.0,
+      "unit": null,
+      "currency": null,
+      "period": "2013年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2013年全球卫星发射数量首次超过100颗，此后全球卫星发射数量总体呈现上升趋势，2025年全球卫星发射数量已达到4524颗。",
+      "evidence_span": {
+        "start": 3651,
+        "end": 3714
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_057_8849bac7",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "203",
+      "numeric_value": 203.0,
+      "unit": null,
+      "currency": null,
+      "period": "2030年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "根据ESA测算，到2030年全球在轨卫星数量有望突破10万颗星级，卫星数量快速增长趋势下太空空间逐渐紧张，由此引发全球对稀缺轨道与频谱资源的争先规划布局。",
+      "evidence_span": {
+        "start": 3779,
+        "end": 3856
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_060_d6bdd503",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(颗)</td><td>主要用途</td></tr><tr><td rowspan=\"3\">中国</td><td>中国卫星网络集团</td><td>国网(Gw)</td><td>12,992</td><td>130</td><td>宽带通信,互联",
+      "evidence_span": {
+        "start": 3959,
+        "end": 4083
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_061_21750c54",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "60",
+      "numeric_value": 60.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "网接入等</td></tr><tr><td>上海垣信卫星科技有限公司</td><td>干帆(G60)</td><td>15,000</td><td>108</td><td>宽带通信,互联",
+      "evidence_span": {
+        "start": 4083,
+        "end": 4177
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_062_723d591a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "193,428",
+      "numeric_value": 193428.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "网接入等</td></tr><tr><td>RSDTII</td><td>CTC</td><td>193,428</td><td>仅申报</td><td>宽带通信,互联",
+      "evidence_span": {
+        "start": 4177,
+        "end": 4262
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.798,
+        "final": 0.798
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_063_8374dff0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "网接入等</td></tr><tr><td rowspan=\"2\">美国</td><td>SpaceX</td><td>Starlink</td><td>42,000</td><td>约9500颗</td><td>宽带通信,互联",
+      "evidence_span": {
+        "start": 4262,
+        "end": 4377
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_064_511e5df0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "pe",
+      "value": "3,236",
+      "numeric_value": 3236.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "网接入等</td></tr><tr><td>Amazon</td><td>Project Kuiper</td><td>3,236</td><td>约150颗</td><td>宽带通信</td></tr><tr><td rowspan=\"2\">欧盟</td><td>E-Space</td><td>Semaphore-C</td><td>116,640</td><td>暂无发射</td><td>物联网</td></tr><tr><td>欧洲国家政府与私人企业</td><td>IRIS²</td><td>290</td><td>暂无发射</td><td>宽带通信</td></tr><tr><td>英国</td><td>Eutelsat/",
+      "evidence_span": {
+        "start": 4377,
+        "end": 4697
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "amazon"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_065_06b16cb7",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "OneWeb</td><td>OneWeb (Gen2)</td><td>6,372</td><td>约650颗</td><td>宽带通信,互联",
+      "evidence_span": {
+        "start": 4697,
+        "end": 4770
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_066_146608ba",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "264",
+      "numeric_value": 264.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "网接入等</td></tr><tr><td>俄罗斯</td><td>Roscosmos</td><td>Marathon/Sfera</td><td>264/162</td><td>/</td><td>宽带通信,物联",
+      "evidence_span": {
+        "start": 4770,
+        "end": 4879
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.798,
+        "final": 0.798
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_067_8a376e8a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "-937",
+      "numeric_value": -937.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "网等</td></tr><tr><td>卢旺达</td><td>E-Space</td><td>Cinnamon-937</td><td>327,320</td><td>仅申报</td><td>/</td></tr></table>",
+      "evidence_span": {
+        "start": 4879,
+        "end": 4996
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.798,
+        "final": 0.798
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_070_96ed0ee9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "300",
+      "numeric_value": 300.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "低地球轨道（LEO）通常指距离地面300-2000km的区域，其中500-600km的高度区间被视为最为拥挤且价值最高的黄金地段，如Starlink V1.5、V2等主力卫星均位于此区间。",
+      "evidence_span": {
+        "start": 5062,
+        "end": 5156
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.798,
+        "final": 0.798
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_071_0673a0c2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "20m",
+      "numeric_value": 20.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "该区域拥有低延时（约20ms）、低粒子辐照以及大气自清洁等核心优势。",
+      "evidence_span": {
+        "start": 5156,
+        "end": 5190
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_074_4ec130d4",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "截至2026年初，全球当前在轨的活跃卫星总数已达1.43万颗，其中SpaceX一家部署约9400颗活跃星链卫星，在存量资源上占据了一定先发优势。",
+      "evidence_span": {
+        "start": 5272,
+        "end": 5344
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-29T00:00:00+08:00",
+        "observation_time": 1769616000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5764,
+        "calibrated": 0.6433,
+        "final": 0.6433
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "商业航天蓬勃发展背景下，太空光伏作为其电源系统升级的核心方向，在星座批量组网的牵引下正迈向技术路线升级与产业化交付的新阶段。",
+      "evidence_span": {
+        "start": 34,
+        "end": 96
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "随着我国低轨星座进入密集部署期、单星功率持续上行叠加太空算力等新应用场景推进探索，我们建议把握太空光伏带来的全产业链变革，持续关注制造产业端落地密集催化。",
+      "evidence_span": {
+        "start": 96,
+        "end": 173
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■ 太空经济成为科技竞争核心赛道，光伏是空间环境首选能源。",
+      "evidence_span": {
+        "start": 175,
+        "end": 204
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "太阳能是太空中高效、长期的能源供给方式，而太阳能电池是供电能力关键。",
+      "evidence_span": {
+        "start": 204,
+        "end": 238
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "卫星电源分系统中的太阳能电池阵（太阳翼）决定卫星供电能力及功率。",
+      "evidence_span": {
+        "start": 238,
+        "end": 270
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "伴随卫星制造进入“工业化”大规模生产时代，在轨道与频谱资源稀缺、国际规则约束强化的背景下，全球低轨卫星布局正加快增长。",
+      "evidence_span": {
+        "start": 270,
+        "end": 329
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "同时，太空算力等应用新场景进一步打开卫星功耗需求空间。",
+      "evidence_span": {
+        "start": 329,
+        "end": 356
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为，卫星数量+单星功耗扩容共同推动空间太阳电池阵（太阳翼）降本增效新需求。",
+      "evidence_span": {
+        "start": 356,
+        "end": 396
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■ 太空光伏技术路线迭代百花齐放，市场空间广阔可期。",
+      "evidence_span": {
+        "start": 397,
+        "end": 423
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "面对复杂的太空环境和不断迭代的太阳翼面积及形态，为适配能质比+柔韧性+性价比需求，卫星供电电池技术正在从早期的晶硅（抗辐照、折叠性差）→砷化镓（成本高）→向高效HJT等晶硅方案和钙钛矿或晶硅-钙钛矿叠层方案演进，多种技术百花齐放。",
+      "evidence_span": {
+        "start": 423,
+        "end": 538
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■把握太空光伏电池技术迭代带来全产业链利润扩容+先进产能先发优势。",
+      "evidence_span": {
+        "start": 626,
+        "end": 659
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们梳理太空光伏全产业链，短期建议关注企业实际上星窗口提供的验证周期，长期建议跟踪商业航天发展下星座项目带来的交付订单放量。",
+      "evidence_span": {
+        "start": 659,
+        "end": 721
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "同时，我们认为当前中国光伏制造厂商正积极布局空间环境下的高效晶硅、钙钛矿技术，其中具备在轨验证能力与产线落地能力的企业有望获得一定先发优势、率先释放成长弹性。",
+      "evidence_span": {
+        "start": 721,
+        "end": 800
+      },
+      "section_path": "观点聚焦",
+      "section_heading": "观点聚焦",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■ 商业航天是以市场为主导，遵循商业模式开展的航天活动，覆盖火箭与卫星的研发制造、发射服务、测控运营以及下游应用服务等全产业链。",
+      "evidence_span": {
+        "start": 862,
+        "end": 926
+      },
+      "section_path": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_heading": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "相较传统航天以国家任务为主，强调交付国家级科技与战略任务，商业航天更强调成本、效率与规模化复用，核心价值在于通过技术创新与商业竞争来实现降本增效，以此打开更广泛的商业应用场景。",
+      "evidence_span": {
+        "start": 926,
+        "end": 1014
+      },
+      "section_path": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_heading": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■商业航天的商业化闭环最终取决于卫星体系的规模化部署与持续运营。",
+      "evidence_span": {
+        "start": 1015,
+        "end": 1047
+      },
+      "section_path": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_heading": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "上游运载火箭与卫星平台能力决定能否实现高频、低成本的卫星入轨，而通信、遥感、导航等应用需求则最终决定卫星入轨后能否形成稳定经济贡献与可复制商业模式。",
+      "evidence_span": {
+        "start": 1047,
+        "end": 1121
+      },
+      "section_path": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_heading": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "从产业链价值重心看，随着商业航天发射与制造能力进一步工业化，其增长主线将直接由卫星应用牵引，并反哺上游扩产与技术迭代升级。",
+      "evidence_span": {
+        "start": 1121,
+        "end": 1182
+      },
+      "section_path": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_heading": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "商业航天产业链全景图",
+      "evidence_span": {
+        "start": 1184,
+        "end": 1195
+      },
+      "section_path": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_heading": "商业航天：产业链环节包括制造、发射和运营服务等",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■卫星通信指的是基于低轨宽带卫星互联网为特殊地理位置与使用场景提供信号连续覆盖。",
+      "evidence_span": {
+        "start": 1974,
+        "end": 2014
+      },
+      "section_path": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_heading": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "卫星通信具有覆盖范围广、相对时延低、部署周期短等特征，相较于地面通信网络能够降低在海洋、山区等场景以及跨境链路上长期面临的高成本、难运维等约束，能够为海事、航空、远程作业、应急救灾以及偏远地区公共服务提供关键补充能力。",
+      "evidence_span": {
+        "start": 2014,
+        "end": 2123
+      },
+      "section_path": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_heading": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■ 卫星导航指的是基于中高轨道卫星为特定领域提供精确定位。",
+      "evidence_span": {
+        "start": 2124,
+        "end": 2153
+      },
+      "section_path": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_heading": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "目前的卫星导航技术主要基于全球导航系统（GNSS），使用中高地球轨道（MEO）卫星为航空、航天、海事等领域提供精确定位与相关保障服务，综合考虑到发射卫星数量、发射费用与卫星信号连贯性，与其他应用场景中多使用低地球轨道（LEO）相区别。",
+      "evidence_span": {
+        "start": 2153,
+        "end": 2270
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMZN",
+      "section_path": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_heading": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "现有技术平台如北斗与GPS已经能够覆盖全球大部分区域。",
+      "evidence_span": {
+        "start": 2270,
+        "end": 2297
+      },
+      "section_path": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_heading": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■卫星遥感指的是基于低轨卫星遥感影像在商业等领域进行数据与信息收集评估。",
+      "evidence_span": {
+        "start": 2298,
+        "end": 2334
+      },
+      "section_path": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_heading": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "商业上，卫星遥感正成为大宗商品与风险监管机构的高频外部数据源，目前主要用于评估粮食供给；在灾前风险识别、模型校准、灾中快速制图以及灾后损失评估中提升定损与理赔效率以及跟踪煤矿产能、港口物流与原油储罐液位等变量。",
+      "evidence_span": {
+        "start": 2334,
+        "end": 2439
+      },
+      "section_path": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_heading": "商业航天：卫星应用传统领域包括通信、导航与遥感",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■ AI大模型增长引发全球算力与电力需求上升。",
+      "evidence_span": {
+        "start": 2902,
+        "end": 2925
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "海外市场随着OpenAI、Google等科技巨头在生成式AI领域竞赛升级，算力需求呈指数级增长，进而导致数据中心能耗激增。",
+      "evidence_span": {
+        "start": 2925,
+        "end": 2986
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "国内市场在新基建战略与国产大模型快速迭代的多重驱动下，智能算力规模同样呈现快速增长态势。",
+      "evidence_span": {
+        "start": 2986,
+        "end": 3030
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_041",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当前，地面算力基础设施面临电力系统方面的电网负荷与扩容周期约束、散热系统方面的水资源消耗压力与能源利用效率物理极限约束，以及核心区域土地审批与建设周期约束。",
+      "evidence_span": {
+        "start": 3030,
+        "end": 3108
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_042",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "AI产业扩张需求促使算力需求转向太空领域，以此缓解地面能源供给相关约束。",
+      "evidence_span": {
+        "start": 3108,
+        "end": 3144
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_043",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■ 相较于地面架构，太空算力周期在能源获取、热管理与全生命周期成本方面存在显著优势。",
+      "evidence_span": {
+        "start": 3145,
+        "end": 3187
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_045",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我国智能算力规模增长",
+      "evidence_span": {
+        "start": 3231,
+        "end": 3242
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_046",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "美国五大科技公司资本支出",
+      "evidence_span": {
+        "start": 3243,
+        "end": 3256
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_048",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■下游太空算力新兴需求的增长带动上游制造端迭代发展。",
+      "evidence_span": {
+        "start": 3287,
+        "end": 3313
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_049",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "太空算力中心将商业航天下游应用场景从目前传统的通信、遥感与导航领域扩展至在轨计算与能源服务领域，能够较大幅度提高单星价值量与商业上限，放大规模效应。",
+      "evidence_span": {
+        "start": 3313,
+        "end": 3387
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_050",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这一高能耗应用场景直接催生了对重型运力的需求，以此支撑大规模算力载荷入轨；同时也对能源系统产生更高性能要求，推进光伏电池技术向更低度电成本与更高功率质量比演进，以满足太空算力商业化与太空算力经济性要求。",
+      "evidence_span": {
+        "start": 3387,
+        "end": 3488
+      },
+      "section_path": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_heading": "商业航天：太空算力是突破地面能耗瓶颈的卫星应用新拓展",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_052",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/54b4492eed6adcb7f772a57231b812f7b4be2e44f20307f71b2ba1b7b3f523f2.jpg)",
+      "evidence_span": {
+        "start": 3513,
+        "end": 3593
+      },
+      "section_path": "海外科技企业在太空算力的相关布局规划",
+      "section_heading": "海外科技企业在太空算力的相关布局规划",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_054",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "■全球卫星制造与发射进入高速发展阶段。",
+      "evidence_span": {
+        "start": 3632,
+        "end": 3651
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_056",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "随着各国商业星座建设的进一步加速，我们认为全球卫星发射数量仍将保持较快增长的态势，进入工业化规模生产与密集发射、快速履约的新时代。",
+      "evidence_span": {
+        "start": 3714,
+        "end": 3779
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_058",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "全球主要国家/地区卫星申请计划",
+      "evidence_span": {
+        "start": 3868,
+        "end": 3884
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_059",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "<table><tr><td>国家</td><td>主体公司</td><td>星座名称</td><td>申报数量(颗)</td><td>已发射数量",
+      "evidence_span": {
+        "start": 3885,
+        "end": 3959
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMZN",
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_069",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "> 轨道资源方面：地球近地轨道（LEO）并非无限资源。",
+      "evidence_span": {
+        "start": 5035,
+        "end": 5062
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMZN",
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_072",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "考虑到空间碎片避撞安全与轨道衰减因素，特定高度的轨道容纳能力存在客观物理上限。",
+      "evidence_span": {
+        "start": 5190,
+        "end": 5229
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_073",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "随着在轨卫星密度增加，碰撞风险也将呈指数级上升，优质轨道位置已成为各国布局的战略重心。",
+      "evidence_span": {
+        "start": 5229,
+        "end": 5272
+      },
+      "section_path": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_heading": "卫星制造：“工业化”大规模生产时代下，低轨卫星轨道与频段资源竞争加速",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 17,
+      "SUPPLY_CHAIN_FACT": 2,
+      "VALUATION_FACT": 1
+    },
+    "avg_fact_confidence": 0.7129,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 10,
+    "low_confidence_count": 10,
+    "observation_count": 45,
+    "sentinel_block_count": 3,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 226,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 13,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 26,
+      "pattern_counts": {
+        "phone": 7,
+        "analyst_identity": 19
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "太空光伏：冉冉升起的卫星能源市场",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-01-29T00:00:00+08:00",
+    "publish_timezone": "CST",
+    "observation_time": 1769616000,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

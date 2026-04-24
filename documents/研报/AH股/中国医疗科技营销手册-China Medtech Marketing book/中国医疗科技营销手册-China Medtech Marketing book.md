@@ -8,13 +8,8 @@ China
 
 Healthcare
 
-Jun Deng
 
 Analyst
-
-jun.deng@ubs.com
-
-+852-3712 2103
 
 Chen Chen, PhD
 
@@ -22,27 +17,11 @@ Analyst
 
 S1460520100001
 
-chen-zb.chen@ups.com
-
-+86-10-5832 8201
-
-Henry Liu, CFA
-
 Analyst
 
 S1460520110002
 
-henry-za.liu@ubs.com
-
-+86-105-832 8509
-
-Liz Han, CFA
-
 Analyst
-
-liz.han@ubs.com
-
-+852-2971 6106
 
 David Guo, PhD
 
@@ -50,92 +29,81 @@ Analyst
 
 S1460524040001
 
-david-za.guo@ubs.com
-
-+86-10-5832 8010
-
-Emma Ma, CFA
-
 Associate
 
 S1460124070003
 
-emma-mc.ma@ubs.com
-
-+86-21-3866 8981
-
 # Table of contents
 
-Section 1 China medtech sector updates 3   
-Section 2 Implications for global companies 12   
+Section 1 China medtech sector updates 3
+Section 2 Implications for global companies 12
 Section 3 China medtech company updates 23
 
 # Part 1
 
 # China medtech sector updates
 
-更多一手调研纪要和海外投行研报数据加V: shuimu2026 更多一手调研纪要和海外投行研报数据加V: shuimu2026
 
 ![](images/92c0fa4359b044fb451c140823710d0948a589de33d282313869a045ac991eba.jpg)
 
 # 2025 overview: lackluster performance given the weakness of China business
 
-- Global and domestic medtech companies faced multiple headwinds for their China business in 2025 from both customer demand and pricing perspectives. According to IQVIA, China's medtech market size was largely flat $(+0.4\%)$ YoY in the first three quarters of 2025.   
-- Meanwhile, overseas revenue expansion remained resilient for domestic companies, helping mitigate challenges in the domestic market to some extent.   
+- Global and domestic medtech companies faced multiple headwinds for their China business in 2025 from both customer demand and pricing perspectives. According to IQVIA, China's medtech market size was largely flat $(+0.4\%)$ YoY in the first three quarters of 2025.
+- Meanwhile, overseas revenue expansion remained resilient for domestic companies, helping mitigate challenges in the domestic market to some extent.
 - In 9M25, A-share companies from consumables/ equipment/ IVD segments recorded a revenue change of $+7.6\% / +0.8\% / -14.5\%$ YoY.
 
-![](images/ff490c50e5c02c9832e6bfd52f93718d60fb8c73726ab632d04b317ef3cfc2c1.jpg)  
+![](images/ff490c50e5c02c9832e6bfd52f93718d60fb8c73726ab632d04b317ef3cfc2c1.jpg)
 Quarterly revenue of local equipment companies (2024-Q325)
 
-![](images/8d77646ff3be54e44492adfe9be3c3fb14f0b1bfca8af1b7d5f045803f021a7f.jpg)  
+![](images/8d77646ff3be54e44492adfe9be3c3fb14f0b1bfca8af1b7d5f045803f021a7f.jpg)
 Quarterly revenue of local consumables companies (2024-Q325)
 
-![](images/f779e4f58d69fd2bd57e9f9193d999cd5579c317be1ef546b4c9409e166a1e73.jpg)  
+![](images/f779e4f58d69fd2bd57e9f9193d999cd5579c317be1ef546b4c9409e166a1e73.jpg)
 Quarterly revenue of local IVD companies (2024-Q325)
 
 # China equipment market: the worst might be over but unlikely to see a strong growth going forward
 
-- According to Joinchain, China's hospital equipment procurement witnessed a recovery in the first eleven months of 2025, with tender value up $13\%$ YoY.   
-- Across the key product categories related to our coverage, ultrasound and gastrointestinal (GI) endoscope saw a decent growth, with total procurement amount up $42\%$ and $40\%$ YoY respectively. In contrast, we noted a decline in the procurement amount of gene sequencers and immunoassay analysers, down $10\%$ and $3\%$ YoY respectively.   
+- According to Joinchain, China's hospital equipment procurement witnessed a recovery in the first eleven months of 2025, with tender value up $13\%$ YoY.
+- Across the key product categories related to our coverage, ultrasound and gastrointestinal (GI) endoscope saw a decent growth, with total procurement amount up $42\%$ and $40\%$ YoY respectively. In contrast, we noted a decline in the procurement amount of gene sequencers and immunoassay analysers, down $10\%$ and $3\%$ YoY respectively.
 - That said, the YoY growth of total tender value slowed down significantly in Jul-Nov 2025 vs. Jan-Jun 2025 $(-3\% \text{YoY vs.} +35\% \text{YoY})$ , mainly due to the pent-up demand in H224, following the stabilisation of the anti-corruption efforts.
 
-![](images/3a7249c6404ed007672e54f5603962a379b776ea498e9958b82b7c8ea6145af7.jpg)  
+![](images/3a7249c6404ed007672e54f5603962a379b776ea498e9958b82b7c8ea6145af7.jpg)
 YoY growth in hospital equipment tender value by product (11M25)
 
-![](images/7a7878a7aa9ad4322b0c08968285654111faf6975614be2472d63d70e6c22255.jpg)  
+![](images/7a7878a7aa9ad4322b0c08968285654111faf6975614be2472d63d70e6c22255.jpg)
 Total value of hospital equipment tenders by month (Rmb m)
 
 # China equipment market: the worst might be over but unlikely to see a strong growth going forward (cont'd)
 
-- At the local government level, according to WIND, the newly issued local government bonds dedicated for healthcare amounts to Rmb119bn in 2025, down $36\%$ YoY. Meanwhile, the issuance of local government bonds with non-dedicated usage for healthcare amounts to Rmb1,718bn, down $13\%$ YoY.   
+- At the local government level, according to WIND, the newly issued local government bonds dedicated for healthcare amounts to Rmb119bn in 2025, down $36\%$ YoY. Meanwhile, the issuance of local government bonds with non-dedicated usage for healthcare amounts to Rmb1,718bn, down $13\%$ YoY.
 - At the central government level, we expect the total amount of 2025 stimulus to reach Rmb15-20bn for medical equipment renewal. However, the actual procurement funded by the stimulus might not occur until 2026 per our channel check. Beyond the 2025 program, we expect the stimulus to extend in 2026 with the government's recent announcement on a broad-based stimulus package, although the details of stimulus for medical equipment renewal are not available yet.
 
-![](images/25b4fef2adb45c947d2812d9a25f6f2e665d58ea5522bf77d7818a3438d7eebb.jpg)  
+![](images/25b4fef2adb45c947d2812d9a25f6f2e665d58ea5522bf77d7818a3438d7eebb.jpg)
 Total amount of local government bond issuance with dedicated usage for healthcare (Rmb bn)
 
-![](images/498caeeb3c26fc7684ab2fe0d7391fbf909c1f08e65bdb94f80638941f34f8f1.jpg)  
+![](images/498caeeb3c26fc7684ab2fe0d7391fbf909c1f08e65bdb94f80638941f34f8f1.jpg)
 Total amount of local government bond issuance with non-dedicated usage for healthcare (Rmb bn)
 
 # China consumables market: customer demand generally stable; eyes on VBP impacts
 
-- Per IQVIA, China's high-value consumables market size was largely flat (+0.2% YoY) in 9M25. Among major product categories, non-vascular interventional products/neurosurgery products/vascular interventional products saw resilient growth, with market size expanding by 8%/5%/4% YoY respectively.   
+- Per IQVIA, China's high-value consumables market size was largely flat (+0.2% YoY) in 9M25. Among major product categories, non-vascular interventional products/neurosurgery products/vascular interventional products saw resilient growth, with market size expanding by 8%/5%/4% YoY respectively.
 - In 11M25, we identified a generally stable trend of in-patient visits and surgery volume in Chongqing, with the surgery volume up by $2\%$ YoY while the number of discharged patients flat YoY. Looking ahead, we expect the overall in-patient visits and surgery volume to grow modestly following a full implementation of DRG/DIP.
 
-![](images/47ace6da7ab3c65218bec9cf844f5202addedcc88afb2ab154101ca34c68774f.jpg)  
+![](images/47ace6da7ab3c65218bec9cf844f5202addedcc88afb2ab154101ca34c68774f.jpg)
 Monthly statistics of discharged patients in Chongqing
 
-![](images/543f115299d9d4fd8e6cf0cdc70a951ff8607ab6a86dd0f8ef549c07d9d14097.jpg)  
+![](images/543f115299d9d4fd8e6cf0cdc70a951ff8607ab6a86dd0f8ef549c07d9d14097.jpg)
 Monthly statistics of surgery volume in Chongqing
 
 # China consumables market: customer demand generally stable; eyes on VBP impacts (cont'd)
 
-- Per IQVIA's estimates, the VBP programs are likely to cover $61\%$ of China's high-value consumables market and $41\%$ of the low-value consumables market by 2026, up from $58\%$ and $35\%$ by 2025. Among high-value consumables, orthopaedics products saw the highest VBP coverage ratio (92% by 2025), implying a limited downside risks from VBP price cut going forward.   
+- Per IQVIA's estimates, the VBP programs are likely to cover $61\%$ of China's high-value consumables market and $41\%$ of the low-value consumables market by 2026, up from $58\%$ and $35\%$ by 2025. Among high-value consumables, orthopaedics products saw the highest VBP coverage ratio (92% by 2025), implying a limited downside risks from VBP price cut going forward.
 - Looking ahead, we prefer product categories with 1) high growth potential for surgery volume, such as electrophysiology and peripheral vascular interventions or 2) relatively high VBP coverage ratio such as orthopaedics products.
 
-![](images/ca36afa6f0ce0247c5433a94de46c359e7c7bb7393d870d7e423311e638073e8.jpg)  
+![](images/ca36afa6f0ce0247c5433a94de46c359e7c7bb7393d870d7e423311e638073e8.jpg)
 IQVIA estimates of VBP coverage ratios across high-value consumables segment
 
-![](images/3827719bfe7df3f144e31a6ab0bd49c67fe5f414b8a3499c0d8a61189b7bb05f.jpg)  
+![](images/3827719bfe7df3f144e31a6ab0bd49c67fe5f414b8a3499c0d8a61189b7bb05f.jpg)
 IQVIA estimates of VBP coverage ratios across low-value consumables segment
 
 # China consumables market: customer demand generally stable; eyes on VBP impacts (cont'd)
@@ -144,32 +112,31 @@ IQVIA estimates of VBP coverage ratios across low-value consumables segment
 
 # China IVD market: test volume impact stabilised; reagent price headwinds likely to linger
 
-- China's IVD market saw negative impacts from policy headwinds in 2025. On one hand, three major policies eroded the test volume at the sector level, namely 1) tests on minimally necessary basis, 2) DRG/DIP and 3) mutual recognition of test results across hospitals. On the other hand, the reagent price was pressured by 1) VBP and 2) unification of testing fee nationwide in categories such as tumor biomarkers tests, which pressured the reagent price indirectly.   
-- Per IQVIA, the market size for core lab tests shrank by $9\%$ YoY in 9M25, among which immunoassay/ clinical chemistry witnessed a $14\% / 11\%$ YoY decline and other core lab tests remain largely flat.   
+- China's IVD market saw negative impacts from policy headwinds in 2025. On one hand, three major policies eroded the test volume at the sector level, namely 1) tests on minimally necessary basis, 2) DRG/DIP and 3) mutual recognition of test results across hospitals. On the other hand, the reagent price was pressured by 1) VBP and 2) unification of testing fee nationwide in categories such as tumor biomarkers tests, which pressured the reagent price indirectly.
+- Per IQVIA, the market size for core lab tests shrank by $9\%$ YoY in 9M25, among which immunoassay/ clinical chemistry witnessed a $14\% / 11\%$ YoY decline and other core lab tests remain largely flat.
 While the volume impact from test unbundling is likely to approaching an end, the headwinds from reagent price perspective might linger. Consequently, we remain cautious on the sector's outlook in 2026.
 
-![](images/c4588726b374c656fbb4cd210436486aca7b689850f0eb1cc6b542dc3053fe65.jpg)  
+![](images/c4588726b374c656fbb4cd210436486aca7b689850f0eb1cc6b542dc3053fe65.jpg)
 IQVIA estimates of VBP coverage ratios across high-value consumables segment
 
 # Overseas markets: we expect the overall resilience to extend into 2026
 
-- Despite the challenges from geopolitical tensions, Chinese companies' overseas growth remains largely intact. For the EU market, some products from domestic companies are eligible for single-source procurement, and thus can bypass the restrictions such as the International Procurement Instrument measures. For the US market, some domestic companies have done stockpiling or optimised their supply chain to mitigate potential challenges from US tariff.   
+- Despite the challenges from geopolitical tensions, Chinese companies' overseas growth remains largely intact. For the EU market, some products from domestic companies are eligible for single-source procurement, and thus can bypass the restrictions such as the International Procurement Instrument measures. For the US market, some domestic companies have done stockpiling or optimised their supply chain to mitigate potential challenges from US tariff.
 - Heading into 2026, we expect domestic companies to deliver a resilient revenue growth in overseas markets, potentially outpacing their growth in China market. Among our coverage, Yuyue Medical/ New Industries aims for $30\% + / - 25\%$ overseas revenue growth in 2026, while Mindray expects DD overseas revenue growth mainly driven by emerging markets. Elsewhere, APT Medical eyes on a higher growth in overseas market vs. domestic market.
 
-![](images/b70b260c309ba2728e1962bf16234c67a77125f0b3e582f6e8389ed7044435d2.jpg)  
+![](images/b70b260c309ba2728e1962bf16234c67a77125f0b3e582f6e8389ed7044435d2.jpg)
 YoY growth of export value medical equipment
 
-![](images/b7bae209795fb7e6bc5233d93bbcdeb92e31e9382e4fc58a090030e2641d73b7.jpg)  
+![](images/b7bae209795fb7e6bc5233d93bbcdeb92e31e9382e4fc58a090030e2641d73b7.jpg)
 YoY growth of export value for medical consumables
 
-![](images/f8bb94aa000adbf06afec2e39147d9b89117b4b8c5c621b6bc319852d3cd33d7.jpg)  
+![](images/f8bb94aa000adbf06afec2e39147d9b89117b4b8c5c621b6bc319852d3cd33d7.jpg)
 YoY growth of export value for IVD reagents
 
 # Part 2
 
 # Implications for global companies
 
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
 
 # Summary of global companies' Q425 results for China
 
@@ -177,7 +144,7 @@ YoY growth of export value for IVD reagents
 
 # GE Healthcare
 
-- $11\%$ revenue decline YoY for China from a relatively high base in Q424 and the revenue was largely flat on QoQ basis. Company highlighted the improvements in VBP win rates and more robust imaging funnel.   
+- $11\%$ revenue decline YoY for China from a relatively high base in Q424 and the revenue was largely flat on QoQ basis. Company highlighted the improvements in VBP win rates and more robust imaging funnel.
 - On 2026 revenue guidance, it still factored in a decline for China business.
 
 # Siemens Healthineers
@@ -194,37 +161,37 @@ Company guided a flat volume development for China ex-Dx business in FY26 and a 
 
 # Roche
 
-China Dx segment continue to see negative impacts from China's healthcare pricing reforms in Q425. The business witnessed a $12\%$ revenue decline YoY in Q425 on constant exchange rate, albeit largely flattish on QoQ basis.   
+China Dx segment continue to see negative impacts from China's healthcare pricing reforms in Q425. The business witnessed a $12\%$ revenue decline YoY in Q425 on constant exchange rate, albeit largely flattish on QoQ basis.
 - Company guided diminished but continuing headwinds for China Dx segment in 2026.
 
 # Abbott
 
-- Company believes the vast majority of its China Dx sales has already gone through VBPs in 2025 and estimates a US$400m headwind from VBPs.   
+- Company believes the vast majority of its China Dx sales has already gone through VBPs in 2025 and estimates a US$400m headwind from VBPs.
 While there're likely new VBPs coming up in China, its shares in these markets are small, per company.
 
 # Danaher
 
-- Core revenue in China saw LSD decline in Q425 with Dx segment pressured by policy headwinds.   
+- Core revenue in China saw LSD decline in Q425 with Dx segment pressured by policy headwinds.
 - Looking ahead, company expects the VBP impacts to moderate through 2026.
 
 # Medical consumables
 
 # Boston Scientific
 
-- Company delivered another quarter of DD revenue growth in China, driven by electrophysiology (EP), WATCHMAN and interventional cardiology therapies.   
+- Company delivered another quarter of DD revenue growth in China, driven by electrophysiology (EP), WATCHMAN and interventional cardiology therapies.
 - Company expects EP momentum to extend into 2026, supported by a recent NMPA approval of its FARAWAVE NAV device and indication expansion into persistent atrial fibrillation. On China PFA business outlook, it highlighted the investments in the past 18 months and expects China to have a more significant impact on the global growth.
 
 # Johnson & Johnson
 
-Company continued to see negative impacts from China's VBPs across its surgery and orthopaedics portfolio.   
+Company continued to see negative impacts from China's VBPs across its surgery and orthopaedics portfolio.
 - It anticipates some additional rounds of VBPs in 2026 and has incorporated the potential impacts into its 2026 guidance.
 
 # Medical equipment: expert call takeaways and hospital procurement tender analysis
 
 # Q425 hospital procurement tenders
 
-- Per government procurement websites, China's hospital equipment procurement activity continued to grow sequentially in Q425, with tender value up $19\%$ QoQ. That said, total tender value fell $7\%$ YoY off a relatively high base in Q424, which saw the release of pent-up demand following the stabilisation of anti-corruption efforts.   
-- For full-year 2025, the tender value of China's hospital equipment procurement rose $9\%$ YoY, significantly slower than H125 $(+34\%$ YoY) but likely closer to the level of sustainable growth going forward.   
+- Per government procurement websites, China's hospital equipment procurement activity continued to grow sequentially in Q425, with tender value up $19\%$ QoQ. That said, total tender value fell $7\%$ YoY off a relatively high base in Q424, which saw the release of pent-up demand following the stabilisation of anti-corruption efforts.
+- For full-year 2025, the tender value of China's hospital equipment procurement rose $9\%$ YoY, significantly slower than H125 $(+34\%$ YoY) but likely closer to the level of sustainable growth going forward.
 - In Q425, smaller equipment such as ultrasound (+10% YoY), patient monitors (+5% YoY) and gastrointestinal (GI) endoscopes (+5% YoY) outperformed larger equipment such as magnetic resonance imaging (MRI, -17% YoY) and computer tomography (CT) scanners (-6% YoY). We attribute the relative weakness for large equipment to stimulus implementation, with the 2024 stimulus largely running out and the 2025 stimulus not yet kicking in.
 
 # Import substitution
@@ -233,104 +200,92 @@ While the market shares in procurement tenders fluctuate from quarter to quarter
 
 For Q425 specifically, some noteworthy observations from the procurement data include:
 
-CT/MRI. United Imaging gained significant share in CT while Siemens Healthineers lost share. That said, the latter saw modest market share recovery in MRI.   
-Ultrasound/patient monitor. Mindray continued to gain share in ultrasound while losing share in patient monitors. GE Healthcare/Philips lost share in ultrasound/patient monitors.   
+CT/MRI. United Imaging gained significant share in CT while Siemens Healthineers lost share. That said, the latter saw modest market share recovery in MRI.
+Ultrasound/patient monitor. Mindray continued to gain share in ultrasound while losing share in patient monitors. GE Healthcare/Philips lost share in ultrasound/patient monitors.
 $\bigcirc$ Gl endoscope. Olympus lost share QoQ from a relatively high base, while Fujifilm/Sonoscape/Aohua gained share.
 
 # Medical equipment: expert call takeaways and hospital procurement tender analysis (cont'd)
 
 # VBP dynamics
 
-We analysed a total of 104 provincial announcements for county-level medical consortiums VBPs in Q425 (vs. 110 in Q325), with actual procurement value up $13\%$ QoQ (Rmb1,109m in Q425 vs. Rmb979m in Q325) and an average budget saving rate of $49\%$ for the government $(56\%)$ in Q325).   
-- By product, CT scanners/ultrasound systems/MRI were the largest categories, representing $25\% / 21\% / 19\%$ of total procurement value. For the three product categories, the government's budget saving rates reached $40\% / 58\% / 35\%$ respectively. Global companies such as GE Healthcare and Siemens Healthineers participated in these VBPs more actively in Q425 vs. Q325, as evidenced by a notably higher procurement value.   
+We analysed a total of 104 provincial announcements for county-level medical consortiums VBPs in Q425 (vs. 110 in Q325), with actual procurement value up $13\%$ QoQ (Rmb1,109m in Q425 vs. Rmb979m in Q325) and an average budget saving rate of $49\%$ for the government $(56\%)$ in Q325).
+- By product, CT scanners/ultrasound systems/MRI were the largest categories, representing $25\% / 21\% / 19\%$ of total procurement value. For the three product categories, the government's budget saving rates reached $40\% / 58\% / 35\%$ respectively. Global companies such as GE Healthcare and Siemens Healthineers participated in these VBPs more actively in Q425 vs. Q325, as evidenced by a notably higher procurement value.
 Overall, we expect these VBPs to continue to erode manufacturers' GMs.
 
 # 2026 outlook
 
 Our expert commented the government plans to increase equipment investment in sectors such as healthcare by $25\%$ over 2023-27, implying a CAGR of $5.74\%$ . Therefore, there should still be a $5 - 10\%$ volume increase over 2026-27 in the expert's view.
 
-- That said, the total value of the procurement based on end-market prices could decline by no more than $5\%$ due to a lower ASP. He believes the total revenue of manufacturers might witness milder decline, as distributors could absorb some of the impact of the price cuts. Currently, $65 - 70\%$ of the medical imaging equipment market relies on the distributor model, by the expert's estimate.   
+- That said, the total value of the procurement based on end-market prices could decline by no more than $5\%$ due to a lower ASP. He believes the total revenue of manufacturers might witness milder decline, as distributors could absorb some of the impact of the price cuts. Currently, $65 - 70\%$ of the medical imaging equipment market relies on the distributor model, by the expert's estimate.
 He expects procurement volume and market size to show modest growth in the CT/X-ray/ultrasound category in 2026, while procurement amount might be flat in DSA, and decline slightly in MRI/PET-CT.
 
 # Medical equipment: expert call takeaways and hospital procurement tender analysis (cont'd)
 
-China's hospital procurement tender value for medical equipment (2024-25)   
-![](images/cb534d33162147edc761307444fe375d6f9bdbb9956ed9fdf0350063dc92266f.jpg)  
-Source: Government data (procurement websites), UBS
+China's hospital procurement tender value for medical equipment (2024-25)
+![](images/cb534d33162147edc761307444fe375d6f9bdbb9956ed9fdf0350063dc92266f.jpg)
 
-China's hospital procurement tender value for CT scanners (2024-25)   
-![](images/89b1f7754649ec61b786828a1fd4ec3966a728516f6b4522ef5818010f75b3a3.jpg)  
-Source: Government data, UBS
+China's hospital procurement tender value for CT scanners (2024-25)
+![](images/89b1f7754649ec61b786828a1fd4ec3966a728516f6b4522ef5818010f75b3a3.jpg)
 
-China's hospital procurement tender value for MRIs (2024-25)   
-![](images/692034cb7154a1fb8e605a67aa6f1275058810ab215b5579551176082509353b.jpg)  
-Source: Government data, UBS
+China's hospital procurement tender value for MRIs (2024-25)
+![](images/692034cb7154a1fb8e605a67aa6f1275058810ab215b5579551176082509353b.jpg)
 
-China's hospital procurement tender value for ultrasound systems (2024-25)   
-![](images/65baa951c78f96e5f9d8a7538424ad243e736f9a1315bbc246f57c4425572a3d.jpg)  
-Source: Government data, UBS
+China's hospital procurement tender value for ultrasound systems (2024-25)
+![](images/65baa951c78f96e5f9d8a7538424ad243e736f9a1315bbc246f57c4425572a3d.jpg)
 
-China's hospital procurement tender value for Gl endoscopes (2024-25)   
-![](images/795ecdbdf6e203d1151ef7438af71047688415d563e86ec19f04b4b71786753a.jpg)  
-Source: Government data, UBS
+China's hospital procurement tender value for Gl endoscopes (2024-25)
+![](images/795ecdbdf6e203d1151ef7438af71047688415d563e86ec19f04b4b71786753a.jpg)
 
-China's hospital procurement tender value for patient monitors (2024-25)   
-![](images/c161446c4305376e7f0104f13071e9776d837fc95548a85b05b257bfac5e68b1.jpg)  
-Source: Government data, UBS
+China's hospital procurement tender value for patient monitors (2024-25)
+![](images/c161446c4305376e7f0104f13071e9776d837fc95548a85b05b257bfac5e68b1.jpg)
 
 # Medical equipment: expert call takeaways and hospital procurement tender analysis (cont'd)
 
-Total budget vs total amount of successful VBP bids for county-level medical consortiums (Q1-Q425)   
-![](images/feea683603a42f73c39af0588481476402f1871f03d8d1c6b19599ec09581bd8.jpg)  
-Source: Government data, UBS
+Total budget vs total amount of successful VBP bids for county-level medical consortiums (Q1-Q425)
+![](images/feea683603a42f73c39af0588481476402f1871f03d8d1c6b19599ec09581bd8.jpg)
 
-Breakdown of successful VBP bids for county-level medical consortiums, by product (Q425)   
-![](images/0ad4d50a7055f89d67bfe633f6bd9555388f66654fc238869883948cfb936b20.jpg)  
-Source: Government data, UBS
+Breakdown of successful VBP bids for county-level medical consortiums, by product (Q425)
+![](images/0ad4d50a7055f89d67bfe633f6bd9555388f66654fc238869883948cfb936b20.jpg)
 
-Budget savings rates of successful VBP bids for county-level medical consortiums, by product (Q425)   
-![](images/6a05562b3742f85638e31dcce9555f95c71d2dbb1a99d87137b89ca9123712be.jpg)  
-Source: Government data, UBS
+Budget savings rates of successful VBP bids for county-level medical consortiums, by product (Q425)
+![](images/6a05562b3742f85638e31dcce9555f95c71d2dbb1a99d87137b89ca9123712be.jpg)
 
-Total value of winning bids and gov't procurement budget savings rates, by company (Q425)   
-![](images/dfae2168b2794b81e52984bb9e90b2f155766586716a9c703c5fe2e3dea882e5.jpg)  
-Source: Government data, UBS. Note: UIH=United Imaging Healthcare, GEHC=GE Healthcare, SHL=Siemens Healthineers
+Total value of winning bids and gov't procurement budget savings rates, by company (Q425)
+![](images/dfae2168b2794b81e52984bb9e90b2f155766586716a9c703c5fe2e3dea882e5.jpg)
 
-Issuance of local gov't-dedicated healthcare bonds (2025 vs 2024)   
-![](images/2872f4727027d4e95262a925fe671463c1f6d73bc7b4a1c1a6f270b25a22ba6f.jpg)  
-Source: WIND, UBS
+Issuance of local gov't-dedicated healthcare bonds (2025 vs 2024)
+![](images/2872f4727027d4e95262a925fe671463c1f6d73bc7b4a1c1a6f270b25a22ba6f.jpg)
 
-Issuance of local gov't bonds with use of proceeds for healthcare (2025 vs 2024)   
-![](images/8af22f13c21c7678b6a055a84be93858980059607b7244117c92b93755476c55.jpg)  
-Source: WIND, UBS
+Issuance of local gov't bonds with use of proceeds for healthcare (2025 vs 2024)
+![](images/8af22f13c21c7678b6a055a84be93858980059607b7244117c92b93755476c55.jpg)
 
 # Flexible endoscopes: expert call takeaways
 
 # Q425 hospital procurement tenders
 
-- According to the expert, the tender value for flexible endoscopes amounted to Rmb1.52bn in Q425, up c20% YoY from Rmb1.25bn in Q424 and 56% QoQ from Rmb970m in Q325.   
-- By segment, the tender value for system (with scope) amounted to Rmb1.23bn, up $23\%$ YoY/ $53\%$ QoQ. Meanwhile, the tender value for scope only amounted to Rmb290m, up $16\%$ YoY/ $76\%$ QoQ.   
+- According to the expert, the tender value for flexible endoscopes amounted to Rmb1.52bn in Q425, up c20% YoY from Rmb1.25bn in Q424 and 56% QoQ from Rmb970m in Q325.
+- By segment, the tender value for system (with scope) amounted to Rmb1.23bn, up $23\%$ YoY/ $53\%$ QoQ. Meanwhile, the tender value for scope only amounted to Rmb290m, up $16\%$ YoY/ $76\%$ QoQ.
 Overall, the tender value for flexible endoscopes in 2025 reached Rmb4.72bn, up $5.6\%$ YoY.
 
 # Import substitution
 
-As per the expert's analysis of 2,700 hospitals in China, Olympus/Fujifilm/ Sonoscape/Aohua/Pentax/ Concerned captured $35.6\% / 33.5\% / 13.9\% / 11.4\% / 3\% + / 1.2\%$ share in the procurement of systems with scope) in Q425, in contrast to $41.6\% / 29.8\% / 12.7\% / 9.7\% / 3\% + / 0.9\%$ in Q325.   
-For the procurement of scopes, Japanese companies still have absolute domination, with Olympus/ Fujifilm/ Sonoscape/ Pentax/ Aohua accounting for $57\% / 29.5\% / 5.6\% / 4.9\% / 3.8\%$ of the market in Q425.   
-- Meanwhile, the expert highlighted that the geopolitical dynamics had a significant impact on Olympus/ Fujifilm from late December 2025 to early January 2026, leading to the suspension of many tenders. Based on expert's visits to over 10 top tertiary hospitals, most of them have delayed the purchase of Japanese brands' flexible endoscopes in consideration of the geopolitical dynamics.   
+As per the expert's analysis of 2,700 hospitals in China, Olympus/Fujifilm/ Sonoscape/Aohua/Pentax/ Concerned captured $35.6\% / 33.5\% / 13.9\% / 11.4\% / 3\% + / 1.2\%$ share in the procurement of systems with scope) in Q425, in contrast to $41.6\% / 29.8\% / 12.7\% / 9.7\% / 3\% + / 0.9\%$ in Q325.
+For the procurement of scopes, Japanese companies still have absolute domination, with Olympus/ Fujifilm/ Sonoscape/ Pentax/ Aohua accounting for $57\% / 29.5\% / 5.6\% / 4.9\% / 3.8\%$ of the market in Q425.
+- Meanwhile, the expert highlighted that the geopolitical dynamics had a significant impact on Olympus/ Fujifilm from late December 2025 to early January 2026, leading to the suspension of many tenders. Based on expert's visits to over 10 top tertiary hospitals, most of them have delayed the purchase of Japanese brands' flexible endoscopes in consideration of the geopolitical dynamics.
 - That said, these hospitals have not decided to cancel the procurement or switch to domestic brands yet. Instead, they tend to believe that the procurement will resume in March-April 2026 when the geopolitical dynamics stabilise.
 
 # Flexible endoscopes: expert call takeaways (cont'd)
 
 # Channel destocking
 
-- In terms of channel inventory, the expert noted an increase for Olympus, decrease for Fujifilm and largely flat for domestic brands.   
-- Specifically, Fujifilm's channel inventory in China was relatively benign at around Rmb250m, down c10% from Q325. Olympus' channel inventory in China reached Rmb160-170m, a notable increase vs Rmb100-120m in Q325/Q4 in previous years.   
+- In terms of channel inventory, the expert noted an increase for Olympus, decrease for Fujifilm and largely flat for domestic brands.
+- Specifically, Fujifilm's channel inventory in China was relatively benign at around Rmb250m, down c10% from Q325. Olympus' channel inventory in China reached Rmb160-170m, a notable increase vs Rmb100-120m in Q325/Q4 in previous years.
 - Domestic brands such as Sonoscape and Aohua generally maintained a relatively benign channel inventory level that is equivalent to about one year of sales, flat vs Q325.
 
 # 2026 outlook
 
-- Unlike the procurement trend for flexible endoscopes in previous years, expert sees a potential decline in procurement budgets in 2026 vs. 2025.   
-- Based on the budget applications submitted by hospitals and assuming the same approval rate as previously, expert estimates that the approved budget for flexible endoscope procurement is likely to reach Rmb3.6-3.7bn in 2026 vs Rmb4.2-4.3bn in 2025. Per expert, such decline might be attributable to an increasing budget allocation to other products such as endoscopic robots and AI-assisted diagnosis.   
+- Unlike the procurement trend for flexible endoscopes in previous years, expert sees a potential decline in procurement budgets in 2026 vs. 2025.
+- Based on the budget applications submitted by hospitals and assuming the same approval rate as previously, expert estimates that the approved budget for flexible endoscope procurement is likely to reach Rmb3.6-3.7bn in 2026 vs Rmb4.2-4.3bn in 2025. Per expert, such decline might be attributable to an increasing budget allocation to other products such as endoscopic robots and AI-assisted diagnosis.
 - While the expert believes that the total procurement budget for the department of gastroenterology may gradually increase in the future, the proportion allocated to digestive endoscopes may decrease gradually. And the procurement of traditional general scopes may also give way to that of capsule endoscopes and special scopes.
 
 # Diagnostics: expert call takeaways and assessment of impacts from potential testing fee standardisation
@@ -339,51 +294,48 @@ For the procurement of scopes, Japanese companies still have absolute domination
 
 # Channel destocking
 
-- Chemiluminescent immunoassay (CLIA): -12%/-16% YoY in test volume/revenue, although both recovered QoQ as the impacts of panel test unbundling policies came to an end. On a MoM basis, the expert noted an uptrend in test volume in October-December 2025.   
-Clinical chemistry: -5% YoY in volume and revenue with VBP being largely completed.   
-Haematology: $+6\%$ YoY in volume and revenue, supported by the high incidence of influenza A from late November to early December 2025.   
-Haemostasis: +5% YoY in volume and revenue.   
-Molecular testing: $+9 \%$ YoY revenue in Q425, also supported by the high incidence of influenza A   
+- Chemiluminescent immunoassay (CLIA): -12%/-16% YoY in test volume/revenue, although both recovered QoQ as the impacts of panel test unbundling policies came to an end. On a MoM basis, the expert noted an uptrend in test volume in October-December 2025.
+Clinical chemistry: -5% YoY in volume and revenue with VBP being largely completed.
+Haematology: $+6\%$ YoY in volume and revenue, supported by the high incidence of influenza A from late November to early December 2025.
+Haemostasis: +5% YoY in volume and revenue.
+Molecular testing: $+9 \%$ YoY revenue in Q425, also supported by the high incidence of influenza A
 - Point of care tests (POCT): -11% YoY in volume and revenue, with the market shrinking due to the switch from POCT to CLIA and the suspension of non-compliant test prescriptions.
 
-- CLIA: For global brands, Q425 channel inventory is equivalent to 3 months of sales (2 weeks lower vs. Q325). For domestic brands, it is equivalent to 6-10 weeks of sales with a median of 8 weeks (flat vs. Q325).   
+- CLIA: For global brands, Q425 channel inventory is equivalent to 3 months of sales (2 weeks lower vs. Q325). For domestic brands, it is equivalent to 6-10 weeks of sales with a median of 8 weeks (flat vs. Q325).
 - Haematology: Mindray/Sysmex had channel inventory equivalent to $\sim 14$ weeks/ 5 months of sales as of end-2025, and the expert expects their respective channel inventory levels to reach $\sim 12$ weeks/ 3.5-4 months of sales in 2026.
 
 # Diagnostics: expert call takeaways and assessment of impacts from potential testing fee standardization (cont'd)
 
 # Import substitution
 
-- CLIA: Import substitution mainly be seen in tumour biomarkers and thyroid function reagents, with Mindray/New Industries gaining share from Roche Diagnostics/Siemens Healthineers, etc.   
-- Haemostasis: Ongoing import substitution, with domestic companies such as Mindray gaining share and Sysmex/Werfen/Stago losing share.   
+- CLIA: Import substitution mainly be seen in tumour biomarkers and thyroid function reagents, with Mindray/New Industries gaining share from Roche Diagnostics/Siemens Healthineers, etc.
+- Haemostasis: Ongoing import substitution, with domestic companies such as Mindray gaining share and Sysmex/Werfen/Stago losing share.
 - Haematology: Ongoing import substitution, albeit at a slower pace, with Sysmex's market share reaching a relatively low level.
 
 # 2026 outlook
 
-CLIA: Market size could shrink $2 \%$ YoY against a $2 - 3 \%$ YoY increase in test volume. The expert turned slightly more positive on this segment vs. previously, given the QoQ recovery in Q425.   
-Clinical chemistry: The expert sees market growth of $2\%$ in 2026.   
-Haematology/haemostasis: the expert expects $+5\% / +6\%$ YoY growth, assuming no policy headwinds at the national level. The expert turned slightly less optimistic on the two segments vs. previously, given potential impacts from provincial-level policies.   
+CLIA: Market size could shrink $2 \%$ YoY against a $2 - 3 \%$ YoY increase in test volume. The expert turned slightly more positive on this segment vs. previously, given the QoQ recovery in Q425.
+Clinical chemistry: The expert sees market growth of $2\%$ in 2026.
+Haematology/haemostasis: the expert expects $+5\% / +6\%$ YoY growth, assuming no policy headwinds at the national level. The expert turned slightly less optimistic on the two segments vs. previously, given potential impacts from provincial-level policies.
 - That said, expert sees IVD testing fee unification as the biggest swing factor for 2026 and said the aforementioned market growth does not factor in much impact from this potential policy. The expert thinks the policy could potentially cover more test items in CLIA, haemostasis and molecular testing. Regarding a potential reagent price cut due to this policy, the expert estimates $30 - 40\%$ price erosion at the ex-factory level for reagents not covered by VBPs.
 
 # Diagnostics: expert call takeaways and assessment of impacts from potential testing fee standardization (cont'd)
 
 # Immunology/ haematology/ microbiology tests may be meaningfully impacted
 
-- Having analysed the basic medical services price catalogues of six provinces/cities, we can gauge the potential risk of testing fee unification across test categories (details below). These regions include Jiangsu, Fujian, Henan, Hunan, Xinjiang and Shenzhen, which represent $24\%$ of China's total population.   
+- Having analysed the basic medical services price catalogues of six provinces/cities, we can gauge the potential risk of testing fee unification across test categories (details below). These regions include Jiangsu, Fujian, Henan, Hunan, Xinjiang and Shenzhen, which represent $24\%$ of China's total population.
 - We assume tests subject to higher risk of testing fee unification are those with: 1) relatively high prices; 2) large price gaps across regions, as illustrated by the coefficient of variation (CV). Per our analysis, immunology (eg, allergen determination), haematology (eg, bone marrow tests) and microbiology (eg, drug susceptibility tests) are subject to relatively high risk.
 
-Avg test price (Rmb, 1st-3rd quartile)   
-![](images/a032e98ab79aa517d85161017b8b09713c71e5fab1b8e8165b1f682481bc3f32.jpg)  
-Source: Websites of local healthcare security administration, UBS. Note: *genetic diseases only, **hemostasis tests, etc, ***incl. general blood tests
+Avg test price (Rmb, 1st-3rd quartile)
+![](images/a032e98ab79aa517d85161017b8b09713c71e5fab1b8e8165b1f682481bc3f32.jpg)
 
-Test price CV across regions (%, 1st-3rd quartile)   
-![](images/357e7b2d96173e35eb7487b054f3786157112a1de45b8cf5a106ea08a93de198.jpg)  
-Source: Websites of local healthcare security administration, UBS. Note: *genetic diseases only, **hemostasis tests, etc, ***incl. general blood tests
+Test price CV across regions (%, 1st-3rd quartile)
+![](images/357e7b2d96173e35eb7487b054f3786157112a1de45b8cf5a106ea08a93de198.jpg)
 
 # Part 3
 
 # China medtech company updates
 
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
 
 # Valuation summary
 
@@ -391,7 +343,7 @@ Source: Websites of local healthcare security administration, UBS. Note: *geneti
 
 # Our top picks: Yuyue Medical (002223.SZ) and United Imaging (688271.SH)
 
-Our recent conversations with investors point to a more positive sentiment towards China's medtech companies versus Q425 on the back of: 1) thematic trades such as AI, brain-computer interface and surgical robots; 2) potential rotation from sectors such as biopharma. We updated our stock preferences in our 2026 outlook, with Yuyue Medical and United Imaging now our top picks in China's medtech space.   
+Our recent conversations with investors point to a more positive sentiment towards China's medtech companies versus Q425 on the back of: 1) thematic trades such as AI, brain-computer interface and surgical robots; 2) potential rotation from sectors such as biopharma. We updated our stock preferences in our 2026 outlook, with Yuyue Medical and United Imaging now our top picks in China's medtech space.
 While these two companies' overseas revenue mix are not the highest among our covered companies, we like them for their: 1) solid potential of overseas revenue expansion; 2) high marketshare-gain visibility and manageable policy impact in China. For Yuyue Medical, we expect $13\% / 1\%$ revenue/NP growth in 2026E with potential NPM pressure in H126. Importantly, it has rich catalysts in 2026E with multiple product approvals/launches globally. For United Imaging, we expect $25\% / 28\%$ revenue/NP growth in 2026E, with the potential for a beat if it can deliver around $50\%$ overseas sales expansion.
 
 # Mindray (300760.SZ; PT: Rmb284.00; Buy)
@@ -402,11 +354,11 @@ While these two companies' overseas revenue mix are not the highest among our co
 
 # Key catalysts
 
-- A better-than-expected recovery of domestic revenue, especially for IVD business.   
-- Milder-than-expected price cut in VBPs.   
+- A better-than-expected recovery of domestic revenue, especially for IVD business.
+- Milder-than-expected price cut in VBPs.
 - Potential acquisitions overseas.
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td>(In Rmb m, unless denoted otherwise)</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>36,726</td><td>33,256</td><td>35,407</td><td>39,077</td><td>43,040</td><td>46,946</td></tr><tr><td>YoY growth (%)</td><td>5.1%</td><td>-9.4%</td><td>6.5%</td><td>10.4%</td><td>10.1%</td><td>9.1%</td></tr><tr><td>Revenue by segment</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Patient Monitoring Devices &amp; Life Support</td><td>13,557</td><td>11,734</td><td>12,253</td><td>13,052</td><td>14,076</td><td>15,155</td></tr><tr><td>YoY growth (%)</td><td>-11.1%</td><td>-13.5%</td><td>4.4%</td><td>6.5%</td><td>7.8%</td><td>7.7%</td></tr><tr><td>In-Vitro Diagnostics</td><td>13,765</td><td>11,902</td><td>12,512</td><td>14,007</td><td>15,508</td><td>16,994</td></tr><tr><td>YoY growth (%)</td><td>10.8%</td><td>-13.5%</td><td>5.1%</td><td>12.0%</td><td>10.7%</td><td>9.6%</td></tr><tr><td>Medical Imaging</td><td>7,498</td><td>6,602</td><td>6,893</td><td>7,400</td><td>7,931</td><td>8,488</td></tr><tr><td>YoY growth (%)</td><td>6.6%</td><td>-11.9%</td><td>4.4%</td><td>7.4%</td><td>7.2%</td><td>7.0%</td></tr><tr><td>Electrophysiology and Vascular Intervention</td><td>1,439</td><td>2,541</td><td>3,259</td><td>4,117</td><td>5,011</td><td>5,785</td></tr><tr><td>YoY growth (%)</td><td></td><td>76.6%</td><td>28.3%</td><td>26.3%</td><td>21.7%</td><td>15.4%</td></tr><tr><td>Revenue by region</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Domestic</td><td>20,292</td><td>15,577</td><td>16,104</td><td>17,788</td><td>19,624</td><td>21,425</td></tr><tr><td>YoY growth (%)</td><td>-5.1%</td><td>-23.2%</td><td>3.4%</td><td>10.5%</td><td>10.9%</td><td>9.2%</td></tr><tr><td>Overseas</td><td>16,434</td><td>17,679</td><td>19,303</td><td>21,288</td><td>23,416</td><td>25,521</td></tr><tr><td>YoY growth (%)</td><td>21.3%</td><td>7.6%</td><td>9.2%</td><td>10.3%</td><td>10.0%</td><td>9.0%</td></tr><tr><td>Other key financials</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Gross profit</td><td>23,178</td><td>20,202</td><td>20,982</td><td>23,597</td><td>26,472</td><td>29,229</td></tr><tr><td>Gross margin (%)</td><td>63.1%</td><td>60.7%</td><td>59.3%</td><td>60.4%</td><td>61.5%</td><td>62.3%</td></tr><tr><td>EBIT</td><td>13,050</td><td>10,438</td><td>10,935</td><td>12,608</td><td>14,273</td><td>15,834</td></tr><tr><td>EBIT margin (%)</td><td>35.5%</td><td>31.4%</td><td>30.9%</td><td>32.3%</td><td>33.2%</td><td>33.7%</td></tr><tr><td>Net profit attributable to company</td><td>11,668</td><td>8,559</td><td>8,579</td><td>9,834</td><td>11,059</td><td>12,266</td></tr><tr><td>Net margin (%)</td><td>31.8%</td><td>25.7%</td><td>24.2%</td><td>25.2%</td><td>25.7%</td><td>26.1%</td></tr><tr><td>Basic EPS (Rmb)</td><td>9.64</td><td>7.07</td><td>7.08</td><td>8.12</td><td>9.13</td><td>10.13</td></tr><tr><td>Diluted EPS (Rmb)</td><td>9.63</td><td>7.07</td><td>7.08</td><td>8.12</td><td>9.13</td><td>10.13</td></tr></table>
 
@@ -414,17 +366,17 @@ Key financials estimates
 
 # 2026 Guidance
 
-Revenue growth higher than in 2025, supported by: 1) around $50\%$ YoY revenue growth overseas; 2) continued market share gain in China.   
+Revenue growth higher than in 2025, supported by: 1) around $50\%$ YoY revenue growth overseas; 2) continued market share gain in China.
 - In terms of GM, management believes GM in 2026 should be no less than in 2025.
 
 # Key catalysts
 
-- Continued market share gains in hospital procurement tenders in China.   
-Steady implementation of the 202 stimulus programme and further updates on 2026 stimulus   
-- Milder-than-expected price cut in VBP.   
+- Continued market share gains in hospital procurement tenders in China.
+Steady implementation of the 202 stimulus programme and further updates on 2026 stimulus
+- Milder-than-expected price cut in VBP.
 Solid overseas revenue ramp up.
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td>(In Rmb m, unless denoted otherwise)</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>10,300</td><td>12,440</td><td>15,556</td><td>19,180</td><td>23,355</td><td>28,228</td></tr><tr><td>YoY growth (%)</td><td>-9.7%</td><td>20.8%</td><td>25.0%</td><td>23.3%</td><td>21.8%</td><td>20.9%</td></tr><tr><td colspan="7">Revenue by product</td></tr><tr><td>Sales of medical equipment</td><td>8,445</td><td>10,079</td><td>12,508</td><td>15,225</td><td>18,165</td><td>21,304</td></tr><tr><td>YoY growth (%)</td><td>-14.9%</td><td>19.3%</td><td>24.1%</td><td>21.7%</td><td>19.3%</td><td>17.3%</td></tr><tr><td>Maintenance service</td><td>1,356</td><td>1,790</td><td>2,363</td><td>3,119</td><td>4,117</td><td>5,434</td></tr><tr><td>YoY growth (%)</td><td>26.8%</td><td>32.0%</td><td>32.0%</td><td>32.0%</td><td>32.0%</td><td>32.0%</td></tr><tr><td>Software</td><td>83</td><td>93</td><td>121</td><td>182</td><td>327</td><td>654</td></tr><tr><td>YoY growth (%)</td><td>-52.3%</td><td>12.0%</td><td>30.0%</td><td>50.0%</td><td>80.0%</td><td>100.0%</td></tr><tr><td colspan="7">Revenue by region</td></tr><tr><td>Domestic</td><td>8,034</td><td>9,419</td><td>11,577</td><td>14,125</td><td>17,014</td><td>20,352</td></tr><tr><td>YoY growth (%)</td><td>-17.5%</td><td>17.2%</td><td>22.9%</td><td>22.0%</td><td>20.4%</td><td>19.6%</td></tr><tr><td>Overseas</td><td>2,266</td><td>3,021</td><td>3,979</td><td>5,055</td><td>6,342</td><td>7,875</td></tr><tr><td>YoY growth (%)</td><td>35.1%</td><td>33.3%</td><td>31.7%</td><td>27.1%</td><td>25.5%</td><td>24.2%</td></tr><tr><td colspan="7">Other key financials</td></tr><tr><td>Gross profit</td><td>4,938</td><td>5,835</td><td>7,476</td><td>9,601</td><td>11,874</td><td>14,606</td></tr><tr><td>Gross margin (%)</td><td>47.9%</td><td>46.9%</td><td>48.1%</td><td>50.1%</td><td>50.8%</td><td>51.7%</td></tr><tr><td>EBIT</td><td>803</td><td>1,363</td><td>1,883</td><td>2,705</td><td>3,478</td><td>4,627</td></tr><tr><td>EBIT margin (%)</td><td>7.8%</td><td>11.0%</td><td>12.1%</td><td>14.1%</td><td>14.9%</td><td>16.4%</td></tr><tr><td>Net profit attributable to company</td><td>1,262</td><td>1,832</td><td>2,338</td><td>3,081</td><td>3,775</td><td>4,806</td></tr><tr><td>Net margin (%)</td><td>12.3%</td><td>14.7%</td><td>15.0%</td><td>16.1%</td><td>16.2%</td><td>17.0%</td></tr><tr><td>Basic EPS (Rmb)</td><td>1.54</td><td>2.22</td><td>2.84</td><td>3.74</td><td>4.58</td><td>5.83</td></tr><tr><td>Diluted EPS (Rmb)</td><td>1.54</td><td>2.22</td><td>2.84</td><td>3.74</td><td>4.58</td><td>5.83</td></tr></table>
 
@@ -432,16 +384,16 @@ Key financials estimates
 
 # 2026 Guidance
 
-The company aims for $5 - 10\% /20 - 25\%$ (including FX effect) YoY growth in domestic/overseas business, implying blended growth of about $15\%$ .   
+The company aims for $5 - 10\% /20 - 25\%$ (including FX effect) YoY growth in domestic/overseas business, implying blended growth of about $15\%$ .
 It expects NP growth to be slightly higher than revenue growth, with potentially stable GM and limited personnel expansion.
 
 # Key catalysts
 
-- Milder-than-expected reagent price cuts from VBP and other policies in China   
-Solid market share gains in the domestic market.   
+- Milder-than-expected reagent price cuts from VBP and other policies in China
+Solid market share gains in the domestic market.
 - Above-expectation overseas sales ramp up:
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td>(In Rmb m, unless denoted otherwise)</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>4,535</td><td>4,650</td><td>5,356</td><td>6,033</td><td>6,677</td><td>7,257</td></tr><tr><td>YoY growth (%)</td><td>15.4%</td><td>2.5%</td><td>15.2%</td><td>12.6%</td><td>10.7%</td><td>8.7%</td></tr><tr><td colspan="7">Revenue by segment</td></tr><tr><td>Reagent</td><td>3,268</td><td>3,333</td><td>3,833</td><td>4,331</td><td>4,808</td><td>5,241</td></tr><tr><td>YoY growth (%)</td><td>14.3%</td><td>2.0%</td><td>15.0%</td><td>13.0%</td><td>11.0%</td><td>9.0%</td></tr><tr><td>Equipment</td><td>1,259</td><td>1,310</td><td>1,517</td><td>1,697</td><td>1,866</td><td>2,014</td></tr><tr><td>YoY growth (%)</td><td>18.7%</td><td>4.0%</td><td>15.8%</td><td>11.9%</td><td>9.9%</td><td>7.9%</td></tr><tr><td colspan="7">Revenue by region</td></tr><tr><td>China</td><td>2,843</td><td>2,623</td><td>2,889</td><td>3,135</td><td>3,404</td><td>3,627</td></tr><tr><td>YoY growth (%)</td><td>9.3%</td><td>-7.7%</td><td>10.1%</td><td>8.5%</td><td>8.6%</td><td>6.6%</td></tr><tr><td>Ex-China</td><td>1,684</td><td>2,020</td><td>2,461</td><td>2,894</td><td>3,270</td><td>3,627</td></tr><tr><td>YoY growth (%)</td><td>27.7%</td><td>19.9%</td><td>21.9%</td><td>17.6%</td><td>13.0%</td><td>10.9%</td></tr><tr><td colspan="7">Other key financials</td></tr><tr><td>Gross profit</td><td>3,269</td><td>3,224</td><td>3,676</td><td>4,132</td><td>4,562</td><td>4,940</td></tr><tr><td>Gross margin (%)</td><td>72.1%</td><td>69.3%</td><td>68.6%</td><td>68.5%</td><td>68.3%</td><td>68.1%</td></tr><tr><td>EBIT</td><td>1,959</td><td>1,807</td><td>2,181</td><td>2,601</td><td>2,885</td><td>3,117</td></tr><tr><td>EBIT margin (%)</td><td>43.2%</td><td>38.9%</td><td>40.7%</td><td>43.1%</td><td>43.2%</td><td>43.0%</td></tr><tr><td>Net profit attributable to company</td><td>1,828</td><td>1,667</td><td>1,983</td><td>2,339</td><td>2,574</td><td>2,764</td></tr><tr><td>Net margin (%)</td><td>40.3%</td><td>35.9%</td><td>37.0%</td><td>38.8%</td><td>38.5%</td><td>38.1%</td></tr><tr><td>Basic EPS (Rmb)</td><td>2.33</td><td>2.12</td><td>2.52</td><td>2.98</td><td>3.28</td><td>3.52</td></tr><tr><td>Diluted EPS (Rmb)</td><td>2.33</td><td>2.12</td><td>2.52</td><td>2.98</td><td>3.28</td><td>3.52</td></tr></table>
 
@@ -449,16 +401,16 @@ Key financials estimates
 
 # 2026 Guidance
 
-- The company expects revenue growth to accelerate YoY on the back of: 1) sales ramp up of new products such as CGM/PAP/AED/wearables; 2) overseas revenue expansion.   
-It expects the revenue mix of new products to further increase in 2026, from around $15\%$ in 2025, and aims for more than $30\%$ organic revenue growth overseas.   
+- The company expects revenue growth to accelerate YoY on the back of: 1) sales ramp up of new products such as CGM/PAP/AED/wearables; 2) overseas revenue expansion.
+It expects the revenue mix of new products to further increase in 2026, from around $15\%$ in 2025, and aims for more than $30\%$ organic revenue growth overseas.
 In terms of margin, the company expects stable GM in 2025/26 and improving NPM after mid-2026.
 
 # Key catalysts
 
-- Launch of consumer-grade smart ring/continuous lactate monitors in China in Q126/within 2026, potential NMPA approval for medical-grade smart ring/smart watches in mid-2026/Q326.   
+- Launch of consumer-grade smart ring/continuous lactate monitors in China in Q126/within 2026, potential NMPA approval for medical-grade smart ring/smart watches in mid-2026/Q326.
 Potential US FDA approval for CPAP in 2026.
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td>(In Rmb m, unless denoted otherwise)</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>7,566</td><td>8,413</td><td>9,489</td><td>10,650</td><td>11,653</td><td>12,612</td></tr><tr><td>YoY growth (%)</td><td>-5.1%</td><td>11.2%</td><td>12.8%</td><td>12.2%</td><td>9.4%</td><td>8.2%</td></tr><tr><td colspan="7">Revenue by segment</td></tr><tr><td>Respiratory Care</td><td>2,597</td><td>2,845</td><td>3,189</td><td>3,543</td><td>3,898</td><td>4,251</td></tr><tr><td>YoY growth (%)</td><td>-22.4%</td><td>9.5%</td><td>12.1%</td><td>11.1%</td><td>10.0%</td><td>9.1%</td></tr><tr><td>Diabetes Care and POCT</td><td>1,030</td><td>1,337</td><td>1,679</td><td>1,987</td><td>2,267</td><td>2,524</td></tr><tr><td>YoY growth (%)</td><td>40.2%</td><td>29.8%</td><td>25.6%</td><td>18.3%</td><td>14.1%</td><td>11.3%</td></tr><tr><td>Clinical and Rehabilitation Devices</td><td>2,093</td><td>2,127</td><td>2,168</td><td>2,212</td><td>2,279</td><td>2,343</td></tr><tr><td>YoY growth (%)</td><td>0.2%</td><td>1.7%</td><td>1.9%</td><td>2.0%</td><td>3.0%</td><td>2.8%</td></tr><tr><td>Home-use Testing</td><td>1,564</td><td>1,721</td><td>1,991</td><td>2,376</td><td>2,620</td><td>2,859</td></tr><tr><td>YoY growth (%)</td><td>-0.4%</td><td>10.1%</td><td>15.7%</td><td>19.3%</td><td>10.3%</td><td>9.1%</td></tr><tr><td>Emergency Care</td><td>239</td><td>340</td><td>419</td><td>488</td><td>546</td><td>591</td></tr><tr><td>YoY growth (%)</td><td>34.0%</td><td>42.2%</td><td>23.3%</td><td>16.6%</td><td>11.8%</td><td>8.3%</td></tr><tr><td colspan="7">Revenue by region</td></tr><tr><td>Domestic</td><td>6,574</td><td>7,132</td><td>7,781</td><td>8,543</td><td>9,159</td><td>9,750</td></tr><tr><td>YoY growth (%)</td><td>-8.6%</td><td>8.5%</td><td>9.1%</td><td>9.8%</td><td>7.2%</td><td>6.5%</td></tr><tr><td>Overseas</td><td>949</td><td>1,238</td><td>1,666</td><td>2,063</td><td>2,451</td><td>2,819</td></tr><tr><td>YoY growth (%)</td><td>30.4%</td><td>30.5%</td><td>34.5%</td><td>23.9%</td><td>18.8%</td><td>15.0%</td></tr><tr><td colspan="7">Other key financials</td></tr><tr><td>Gross profit</td><td>3,794</td><td>4,224</td><td>4,804</td><td>5,427</td><td>5,965</td><td>6,480</td></tr><tr><td>Gross margin (%)</td><td>50.1%</td><td>50.2%</td><td>50.6%</td><td>51.0%</td><td>51.2%</td><td>51.4%</td></tr><tr><td>EBIT</td><td>1,383</td><td>1,381</td><td>1,717</td><td>2,038</td><td>2,314</td><td>2,593</td></tr><tr><td>EBIT margin (%)</td><td>18.3%</td><td>16.4%</td><td>18.1%</td><td>19.1%</td><td>19.9%</td><td>20.6%</td></tr><tr><td>Net profit attributable to company</td><td>1,806</td><td>1,690</td><td>1,707</td><td>1,995</td><td>2,244</td><td>2,496</td></tr><tr><td>Net margin (%)</td><td>23.9%</td><td>20.1%</td><td>18.0%</td><td>18.7%</td><td>19.3%</td><td>19.8%</td></tr><tr><td>Basic EPS (Rmb, adjusted)</td><td>1.80</td><td>1.69</td><td>1.70</td><td>1.99</td><td>2.24</td><td>2.49</td></tr><tr><td>Diluted EPS (Rmb, adjusted)</td><td>1.80</td><td>1.68</td><td>1.70</td><td>1.99</td><td>2.24</td><td>2.49</td></tr></table>
 
@@ -466,10 +418,10 @@ Key financials estimates
 
 # 2026 Guidance
 
-The company estimates revenue and NP from legacy businesses to remain largely flat versus 2025.   
+The company estimates revenue and NP from legacy businesses to remain largely flat versus 2025.
 - Meanwhile, we believe that MA business is likely the key growth driver. The company aims to generate Rmb800-1,000m revenue from this business with about $50\%$ NPM in 2026, on the back of potential regulatory approvals in China for the PDRN injection and Thermage device around mid-2026.
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td>(In Rmb m, unless denoted otherwise)</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>6,103</td><td>6,503</td><td>7,678</td><td>9,175</td><td>10,267</td><td>11,115</td></tr><tr><td>YoY growth (%)</td><td>-23.5%</td><td>6.5%</td><td>18.1%</td><td>19.5%</td><td>11.9%</td><td>8.3%</td></tr><tr><td>Revenue by segment</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Medical devices</td><td>3,326</td><td>3,370</td><td>3,638</td><td>3,990</td><td>4,383</td><td>4,708</td></tr><tr><td>YoY growth (%)</td><td>-9.5%</td><td>1.3%</td><td>8.0%</td><td>9.7%</td><td>9.8%</td><td>7.4%</td></tr><tr><td>Pharmaceuticals</td><td>1,758</td><td>1,914</td><td>1,975</td><td>2,077</td><td>2,237</td><td>2,476</td></tr><tr><td>YoY growth (%)</td><td>-42.3%</td><td>8.9%</td><td>3.2%</td><td>5.2%</td><td>7.7%</td><td>10.7%</td></tr><tr><td>Health service and management</td><td>1,019</td><td>1,219</td><td>2,065</td><td>3,107</td><td>3,646</td><td>3,931</td></tr><tr><td>YoY growth (%)</td><td>-19.2%</td><td>19.6%</td><td>69.4%</td><td>50.5%</td><td>17.3%</td><td>7.8%</td></tr><tr><td>Revenue by region</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Domestic</td><td>5,102</td><td>5,417</td><td>6,472</td><td>7,856</td><td>8,834</td><td>9,569</td></tr><tr><td>YoY growth (%)</td><td>-26.6%</td><td>6.2%</td><td>19.5%</td><td>21.4%</td><td>12.5%</td><td>8.2%</td></tr><tr><td>Overseas</td><td>1,002</td><td>1,086</td><td>1,207</td><td>1,319</td><td>1,432</td><td>1,546</td></tr><tr><td>YoY growth (%)</td><td>-2.5%</td><td>8.4%</td><td>11.2%</td><td>9.3%</td><td>8.6%</td><td>7.9%</td></tr><tr><td>Other key financials</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Gross profit</td><td>3,716</td><td>4,221</td><td>5,187</td><td>6,387</td><td>7,240</td><td>7,898</td></tr><tr><td>Gross margin (%)</td><td>60.9%</td><td>64.9%</td><td>67.6%</td><td>69.6%</td><td>70.5%</td><td>71.1%</td></tr><tr><td>EBIT</td><td>623</td><td>1,649</td><td>1,843</td><td>2,162</td><td>2,461</td><td>2,669</td></tr><tr><td>EBIT margin (%)</td><td>10.2%</td><td>25.4%</td><td>24.0%</td><td>23.6%</td><td>24.0%</td><td>24.0%</td></tr><tr><td>Net profit attributable to company</td><td>247</td><td>1,125</td><td>1,431</td><td>1,707</td><td>1,961</td><td>2,141</td></tr><tr><td>Net margin (%)</td><td>4.0%</td><td>17.3%</td><td>18.6%</td><td>18.6%</td><td>19.1%</td><td>19.3%</td></tr><tr><td>Basic EPS (Rmb)</td><td>0.13</td><td>0.61</td><td>0.77</td><td>0.92</td><td>1.06</td><td>1.16</td></tr><tr><td>Diluted EPS (Rmb)</td><td>0.13</td><td>0.61</td><td>0.77</td><td>0.92</td><td>1.06</td><td>1.16</td></tr></table>
 
@@ -477,14 +429,14 @@ Key financials estimates
 
 # 2026 Guidance
 
-For 2025/26, management expects overall GM of around $73\% / < 73\%$ .   
+For 2025/26, management expects overall GM of around $73\% / < 73\%$ .
 - On expenses front, the company guided an elevated R&D/ selling expense ratio into Q425, and largely flat in 2026 versus 2025.
 
 # Key catalysts
 
-Potential contract renewal for EP products in Fujian-alliance VBP.   
-Stronger-than-expected growth in PFA surgery volumes.   
-- Potential CE certification for its RFA product.   
+Potential contract renewal for EP products in Fujian-alliance VBP.
+Stronger-than-expected growth in PFA surgery volumes.
+- Potential CE certification for its RFA product.
 - ESOP announcements.
 
 # Key financials estimates
@@ -495,10 +447,10 @@ Stronger-than-expected growth in PFA surgery volumes.
 
 # UBS view on 2026 outlook
 
-- On 2026's topline, we believe investors should watch for:   
-Continuing share gains in the domestic market;   
-Consolidation and commercialisation of the longread platform;   
-Changes in the geopolitical environment that may benefit or hurt the company's global market opportunities.   
+- On 2026's topline, we believe investors should watch for:
+Continuing share gains in the domestic market;
+Consolidation and commercialisation of the longread platform;
+Changes in the geopolitical environment that may benefit or hurt the company's global market opportunities.
 - On bottom line, a gradual ramp-up of reagent consumption and continuing operating efficiency improvements could drive NP to break even in 2026, in our view.
 
 # Key financials estimates
@@ -509,10 +461,10 @@ Changes in the geopolitical environment that may benefit or hurt the company's g
 
 # UBS view on 2026 outlook
 
-We believe the recent guidelines for surgical/treatment auxiliary medical services' pricing are a potential tailwind for promoting the adoption of robotic assisted surgeries in China, and the potential update of the 15th FYP policies on the surgical robot installation quota is important to watch going forward.   
+We believe the recent guidelines for surgical/treatment auxiliary medical services' pricing are a potential tailwind for promoting the adoption of robotic assisted surgeries in China, and the potential update of the 15th FYP policies on the surgical robot installation quota is important to watch going forward.
 The company releases its full 2025 results late in March, and we believe its overseas strategy updates and 2026 guidance are the key near-term catalysts.
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td colspan="7">(In Rmb m, unless denoted otherwise)</td></tr><tr><td></td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>257</td><td>473</td><td>914</td><td>1,433</td><td>2,222</td><td>3,230</td></tr><tr><td>YoY growth (%)</td><td>146%</td><td>84%</td><td>93%</td><td>57%</td><td>55%</td><td>45%</td></tr><tr><td colspan="7">Revenue by segment</td></tr><tr><td>Laparoscopic solution</td><td>159</td><td>290</td><td>531</td><td>800</td><td>1,157</td><td>1,672</td></tr><tr><td>YoY growth (%)</td><td>262%</td><td>83%</td><td>83%</td><td>51%</td><td>45%</td><td>45%</td></tr><tr><td>Orthopaedic solution</td><td>67</td><td>87</td><td>141</td><td>250</td><td>430</td><td>668</td></tr><tr><td>YoY growth (%)</td><td>98%</td><td>30%</td><td>63%</td><td>77%</td><td>72%</td><td>55%</td></tr><tr><td>Panvascular solution</td><td>5</td><td>25</td><td>51</td><td>111</td><td>219</td><td>291</td></tr><tr><td>YoY growth (%)</td><td></td><td>400%</td><td>100%</td><td>120%</td><td>97%</td><td>33%</td></tr><tr><td>Trans-Natural Orifice solution</td><td>-</td><td>25</td><td>83</td><td>137</td><td>189</td><td>241</td></tr><tr><td>YoY growth (%)</td><td>-</td><td>-</td><td>230%</td><td>64%</td><td>38%</td><td>28%</td></tr><tr><td>Percutaneous Surgical solution</td><td>8</td><td>25</td><td>66</td><td>81</td><td>161</td><td>281</td></tr><tr><td>YoY growth (%)</td><td>-</td><td>230%</td><td>163%</td><td>24%</td><td>98%</td><td>74%</td></tr><tr><td>DFvision</td><td>15</td><td>21</td><td>42</td><td>54</td><td>66</td><td>78</td></tr><tr><td>YoY growth (%)</td><td>5%</td><td>40%</td><td>100%</td><td>29%</td><td>22%</td><td>18%</td></tr><tr><td colspan="7">Revenue by region</td></tr><tr><td>Domestic</td><td>154</td><td>181</td><td>403</td><td>635</td><td>905</td><td>1,250</td></tr><tr><td>YoY growth (%)</td><td>84%</td><td>18%</td><td>133%</td><td>58%</td><td>42%</td><td>38%</td></tr><tr><td>Overseas</td><td>104</td><td>293</td><td>511</td><td>798</td><td>1,316</td><td>1,980</td></tr><tr><td>YoY growth (%)</td><td>388%</td><td>183%</td><td>75%</td><td>56%</td><td>65%</td><td>50%</td></tr><tr><td colspan="7">Other key financials</td></tr><tr><td>Gross profit</td><td>86</td><td>204</td><td>430</td><td>731</td><td>1,222</td><td>1,841</td></tr><tr><td>Gross margin (%)</td><td>34%</td><td>43%</td><td>47%</td><td>51%</td><td>55%</td><td>57%</td></tr><tr><td>EBIT</td><td>(489)</td><td>(241)</td><td>(51)</td><td>183</td><td>505</td><td>864</td></tr><tr><td>EBIT margin (%)</td><td>-190%</td><td>-51%</td><td>-6%</td><td>13%</td><td>23%</td><td>27%</td></tr><tr><td>Net profit attributable to company</td><td>(642)</td><td>(272)</td><td>(87)</td><td>124</td><td>399</td><td>704</td></tr><tr><td>Net margin (%)</td><td>-37%</td><td>-58%</td><td>-68%</td><td>-243%</td><td>220%</td><td>77%</td></tr><tr><td>Basic EPS (Rmb)</td><td>(0.65)</td><td>(0.27)</td><td>(0.09)</td><td>0.12</td><td>0.40</td><td>0.70</td></tr><tr><td>Diluted EPS (Rmb)</td><td>(0.65)</td><td>(0.27)</td><td>(0.09)</td><td>0.12</td><td>0.40</td><td>0.70</td></tr></table>
 
@@ -520,16 +472,16 @@ Key financials estimates
 
 # 2026 Guidance
 
-- Management guided around $5\% / 3\%$ revenue/NP growth.   
+- Management guided around $5\% / 3\%$ revenue/NP growth.
 - By segment, the revenue growth of medical devices/ orthopaedics/ intervention/ pharma packaging/ blood management could potentially achieve $< 5\% / >10\% / 4 - 5\%$ (ex-FX effect)/ $7 - 8\% / 5 - 10\%$ , per the company.
 
 # Key catalysts
 
-- Meaningful market share gains following VBP implementation.   
-- Milder-than-expected price cuts in VBP contract renewals and new VBP.   
+- Meaningful market share gains following VBP implementation.
+- Milder-than-expected price cuts in VBP contract renewals and new VBP.
 Sales ramping for new products (eg, the perioperative franchise).
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td colspan="7">(In Rmb m, unless denoted otherwise)</td></tr><tr><td></td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>13,087</td><td>13,633</td><td>14,612</td><td>15,648</td><td>16,672</td><td>17,704</td></tr><tr><td>YoY growth (%)</td><td>-1.1%</td><td>4.2%</td><td>7.2%</td><td>7.1%</td><td>6.5%</td><td>6.2%</td></tr><tr><td colspan="7">Revenue by segment</td></tr><tr><td>Medical device products</td><td>6,512</td><td>6,708</td><td>7,009</td><td>7,430</td><td>7,897</td><td>8,417</td></tr><tr><td>YoY growth (%)</td><td>-6.5%</td><td>3.0%</td><td>4.5%</td><td>6.0%</td><td>6.3%</td><td>6.6%</td></tr><tr><td>Orthopedic products</td><td>1,439</td><td>1,575</td><td>1,812</td><td>2,029</td><td>2,212</td><td>2,366</td></tr><tr><td>YoY growth (%)</td><td>13.2%</td><td>9.4%</td><td>15.0%</td><td>12.0%</td><td>9.0%</td><td>7.0%</td></tr><tr><td>Interventional products</td><td>1,980</td><td>2,079</td><td>2,245</td><td>2,380</td><td>2,499</td><td>2,624</td></tr><tr><td>YoY growth (%)</td><td>2.5%</td><td>5.0%</td><td>8.0%</td><td>6.0%</td><td>5.0%</td><td>5.0%</td></tr><tr><td>Pharma packaging products</td><td>2,279</td><td>2,306</td><td>2,514</td><td>2,715</td><td>2,905</td><td>3,079</td></tr><tr><td>YoY growth (%)</td><td>12.6%</td><td>1.2%</td><td>9.0%</td><td>8.0%</td><td>7.0%</td><td>6.0%</td></tr><tr><td>Blood management</td><td>877</td><td>964</td><td>1,032</td><td>1,094</td><td>1,160</td><td>1,217</td></tr><tr><td>YoY growth (%)</td><td>-15.9%</td><td>10.0%</td><td>7.0%</td><td>6.0%</td><td>6.0%</td><td>5.0%</td></tr><tr><td colspan="7">Other key financials</td></tr><tr><td>Gross profit</td><td>6,581</td><td>6,680</td><td>7,306</td><td>7,980</td><td>8,570</td><td>9,383</td></tr><tr><td>Gross margin (%)</td><td>50.3%</td><td>49.0%</td><td>50.0%</td><td>52.0%</td><td>53.0%</td><td>53.0%</td></tr><tr><td>EBIT</td><td>2,327</td><td>2,168</td><td>2,513</td><td>2,895</td><td>3,251</td><td>3,629</td></tr><tr><td>EBIT margin (%)</td><td>17.8%</td><td>15.9%</td><td>17.2%</td><td>18.5%</td><td>19.5%</td><td>20.5%</td></tr><tr><td>Net profit attributable to company</td><td>2,067</td><td>2,027</td><td>2,258</td><td>2,566</td><td>2,854</td><td>3,159</td></tr><tr><td>Net margin (%)</td><td>15.8%</td><td>14.9%</td><td>15.5%</td><td>16.4%</td><td>17.1%</td><td>17.8%</td></tr><tr><td>Basic EPS (Rmb)</td><td>0.46</td><td>0.45</td><td>0.50</td><td>0.57</td><td>0.63</td><td>0.70</td></tr><tr><td>Diluted EPS (Rmb)</td><td>0.45</td><td>0.45</td><td>0.50</td><td>0.56</td><td>0.63</td><td>0.69</td></tr></table>
 
@@ -547,13 +499,13 @@ Key financials estimates
 
 # 2026 Guidance
 
-The company previously guided a $15\%$ revenue CAGR and $15\%$ NPM in the two to three years beyond 2025 on:   
-- Likely normalised tender growth at the market level starting from 2026;   
-Market share gains for Sonoscope—ie, 1-2ppt gains annually for endoscopes;   
-Lingering impact from channel destocking.   
+The company previously guided a $15\%$ revenue CAGR and $15\%$ NPM in the two to three years beyond 2025 on:
+- Likely normalised tender growth at the market level starting from 2026;
+Market share gains for Sonoscope—ie, 1-2ppt gains annually for endoscopes;
+Lingering impact from channel destocking.
 We believe potential demand rising from geopolitical dynamics might provide upside to the aforementioned revenue guidance.
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td>(In Rmb m, unless denoted otherwise)</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>2,014</td><td>2,110</td><td>2,427</td><td>2,720</td><td>3,022</td><td>3,323</td></tr><tr><td>YoY growth (%)</td><td>-5.0%</td><td>4.8%</td><td>15.0%</td><td>12.1%</td><td>11.1%</td><td>10.0%</td></tr><tr><td colspan="7">Revenue by segment</td></tr><tr><td>Ultrasound diagnostics equipment</td><td>1,183</td><td>1,254</td><td>1,405</td><td>1,475</td><td>1,534</td><td>1,580</td></tr><tr><td>YoY growth (%)</td><td>-3.3%</td><td>6.0%</td><td>12.0%</td><td>5.0%</td><td>4.0%</td><td>3.0%</td></tr><tr><td>Medical endoscopy</td><td>795</td><td>819</td><td>983</td><td>1,204</td><td>1,445</td><td>1,698</td></tr><tr><td>YoY growth (%)</td><td>-6.4%</td><td>3.0%</td><td>20.0%</td><td>22.5%</td><td>20.0%</td><td>17.5%</td></tr><tr><td colspan="7">Revenue by region</td></tr><tr><td>China</td><td>1,044</td><td>1,108</td><td>1,260</td><td>1,412</td><td>1,565</td><td>1,708</td></tr><tr><td>YoY growth (%)</td><td>-11.6%</td><td>6.2%</td><td>13.7%</td><td>12.0%</td><td>10.8%</td><td>9.2%</td></tr><tr><td>Overseas</td><td>970</td><td>1,002</td><td>1,166</td><td>1,308</td><td>1,457</td><td>1,615</td></tr><tr><td>YoY growth (%)</td><td>3.3%</td><td>3.3%</td><td>16.4%</td><td>12.2%</td><td>11.4%</td><td>10.8%</td></tr><tr><td colspan="7">Other key financials</td></tr><tr><td>Gross profit</td><td>1,285</td><td>1,265</td><td>1,488</td><td>1,709</td><td>1,925</td><td>2,144</td></tr><tr><td>Gross margin (%)</td><td>63.8%</td><td>59.9%</td><td>61.3%</td><td>62.8%</td><td>63.7%</td><td>64.5%</td></tr><tr><td>EBIT</td><td>83</td><td>55</td><td>241</td><td>407</td><td>498</td><td>599</td></tr><tr><td>EBIT margin (%)</td><td>4.1%</td><td>2.6%</td><td>9.9%</td><td>15.0%</td><td>16.5%</td><td>18.0%</td></tr><tr><td>Net profit attributable to company</td><td>142</td><td>134</td><td>235</td><td>384</td><td>462</td><td>549</td></tr><tr><td>Net margin (%)</td><td>7.1%</td><td>6.3%</td><td>9.7%</td><td>14.1%</td><td>15.3%</td><td>16.5%</td></tr><tr><td>Basic EPS (Rmb)</td><td>0.33</td><td>0.31</td><td>0.54</td><td>0.89</td><td>1.07</td><td>1.27</td></tr><tr><td>Diluted EPS (Rmb)</td><td>0.33</td><td>0.31</td><td>0.54</td><td>0.89</td><td>1.07</td><td>1.27</td></tr></table>
 
@@ -561,18 +513,18 @@ Key financials estimates
 
 # UBS view on 2026 outlook
 
-We forecast $18\% / 19\%$ revenue/NP (reported) growth in 2026 (VA expectations: $+19\% / +19\%$ ).   
-We lower our ASP/GM assumptions for IOL, contact lenses and other myopia products on the relatively weak consumption environment.   
-- Meanwhile, we tune down the selling expense ratio in 2025E-27E to reflect company's cost control efforts.   
+We forecast $18\% / 19\%$ revenue/NP (reported) growth in 2026 (VA expectations: $+19\% / +19\%$ ).
+We lower our ASP/GM assumptions for IOL, contact lenses and other myopia products on the relatively weak consumption environment.
+- Meanwhile, we tune down the selling expense ratio in 2025E-27E to reflect company's cost control efforts.
 As a result, our 2025E/26E revenue is down by $4\% / 4\%$ versus our previous estimates and our NP is down by $5\% / 6\%$ .
 
 # Key catalysts
 
-- Better-than-expected PRL/EDOF IOL sales ramp.   
-- Updates on the acquisition of Delta Medical (Chongqing).   
+- Better-than-expected PRL/EDOF IOL sales ramp.
+- Updates on the acquisition of Delta Medical (Chongqing).
 - Stronger-than-expected GM/NPM recovery.
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td>(In Rmb m, unless denoted otherwise)</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>1,410</td><td>1,640</td><td>1,933</td><td>2,315</td><td>2,733</td><td>3,113</td></tr><tr><td>YoY growth (%)</td><td>48.2%</td><td>16.3%</td><td>17.8%</td><td>19.8%</td><td>18.0%</td><td>13.9%</td></tr><tr><td colspan="7">Revenue by segment</td></tr><tr><td>Intraocular lens (IOL)</td><td>588</td><td>609</td><td>701</td><td>806</td><td>927</td><td>1,019</td></tr><tr><td>YoY growth (%)</td><td>17.7%</td><td>3.7%</td><td>15.0%</td><td>15.0%</td><td>15.0%</td><td>10.0%</td></tr><tr><td>Eye care products</td><td>28</td><td>30</td><td>31</td><td>33</td><td>34</td><td>36</td></tr><tr><td>YoY growth (%)</td><td>33.3%</td><td>5.0%</td><td>5.0%</td><td>5.0%</td><td>5.0%</td><td>5.0%</td></tr><tr><td>Ortho-K</td><td>236</td><td>282</td><td>324</td><td>373</td><td>429</td><td>493</td></tr><tr><td>YoY growth (%)</td><td>8.0%</td><td>19.3%</td><td>15.0%</td><td>15.0%</td><td>15.0%</td><td>15.0%</td></tr><tr><td>Other myopia products</td><td>97</td><td>126</td><td>164</td><td>197</td><td>227</td><td>249</td></tr><tr><td>YoY growth (%)</td><td>69.4%</td><td>30.0%</td><td>30.0%</td><td>20.0%</td><td>15.0%</td><td>10.0%</td></tr><tr><td>Contact lens</td><td>426</td><td>516</td><td>559</td><td>643</td><td>707</td><td>778</td></tr><tr><td>YoY growth (%)</td><td>211.8%</td><td>21.1%</td><td>8.3%</td><td>30.0%</td><td>10.0%</td><td>10.0%</td></tr><tr><td>Other optical products</td><td>24</td><td>46</td><td>85</td><td>102</td><td>123</td><td>148</td></tr><tr><td>YoY growth (%)</td><td>87.5%</td><td>87.5%</td><td>87.5%</td><td>20.0%</td><td>20.0%</td><td>20.0%</td></tr><tr><td>Phakic refractive lens (PRL)</td><td>0</td><td>21</td><td>57</td><td>149</td><td>274</td><td>376</td></tr><tr><td>YoY growth (%)</td><td></td><td></td><td>175.0%</td><td>164.0%</td><td>83.3%</td><td>37.5%</td></tr><tr><td>Others</td><td>10</td><td>11</td><td>11</td><td>12</td><td>13</td><td>13</td></tr><tr><td>YoY growth (%)</td><td>113.8%</td><td>5.0%</td><td>5.0%</td><td>5.0%</td><td>5.0%</td><td>5.0%</td></tr><tr><td colspan="7">Other key financials</td></tr><tr><td>Gross profit</td><td>934</td><td>1,131</td><td>1,348</td><td>1,649</td><td>1,990</td><td>2,287</td></tr><tr><td>Gross margin (%)</td><td>66.2%</td><td>64.7%</td><td>65.1%</td><td>66.4%</td><td>68.0%</td><td>68.4%</td></tr><tr><td>EBIT</td><td>443</td><td>472</td><td>565</td><td>691</td><td>844</td><td>975</td></tr><tr><td>EBIT margin (%)</td><td>31.4%</td><td>28.8%</td><td>29.2%</td><td>29.8%</td><td>30.9%</td><td>31.3%</td></tr><tr><td>Net profit attributable to company</td><td>388</td><td>406</td><td>484</td><td>594</td><td>729</td><td>845</td></tr><tr><td>Net margin (%)</td><td>27.5%</td><td>24.7%</td><td>25.1%</td><td>25.6%</td><td>26.7%</td><td>27.2%</td></tr><tr><td>Basic EPS (Rmb)</td><td>2.05</td><td>2.14</td><td>2.56</td><td>3.13</td><td>3.84</td><td>4.46</td></tr><tr><td>UBS-adjusted EPS (Rmb)</td><td>1.97</td><td>2.08</td><td>2.56</td><td>3.13</td><td>3.84</td><td>4.46</td></tr></table>
 
@@ -580,15 +532,15 @@ Key financials estimates
 
 # UBS view on 2026 outlook
 
-- Looking to 2026, we forecast $17\%$ revenue growth, supported by moderate recovery in China $(+4\%)$ and continued strong overseas growth $(+34\%)$ .   
+- Looking to 2026, we forecast $17\%$ revenue growth, supported by moderate recovery in China $(+4\%)$ and continued strong overseas growth $(+34\%)$ .
 - As overseas losses narrow, we expect OP to turn positive in 2026.
 
 # Key catalysts
 
-- Faster-than-expected domestic demand recovery.   
+- Faster-than-expected domestic demand recovery.
 - Stronger overseas ramp-up.
 
-Key financials estimates   
+Key financials estimates
 
 <table><tr><td>(In USD m, unless denoted otherwise)</td><td>2024</td><td>2025E</td><td>2026E</td><td>2027E</td><td>2028E</td><td>2029E</td></tr><tr><td>Total revenue</td><td>269</td><td>336</td><td>395</td><td>474</td><td>575</td><td>707</td></tr><tr><td>YoY growth (%)</td><td>28.2%</td><td>25.2%</td><td>17.3%</td><td>20.0%</td><td>21.5%</td><td>22.9%</td></tr><tr><td>Revenue by product</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Clear aligner treatment solutions - China</td><td>180</td><td>180</td><td>188</td><td>200</td><td>214</td><td>228</td></tr><tr><td>YoY growth (%)</td><td>-1.3%</td><td>0.3%</td><td>4.3%</td><td>6.7%</td><td>6.7%</td><td>6.7%</td></tr><tr><td>Sales of clear aligners - overseas</td><td>74</td><td>148</td><td>198</td><td>264</td><td>352</td><td>469</td></tr><tr><td>YoY growth (%)</td><td>397.8%</td><td>100.1%</td><td>33.9%</td><td>33.3%</td><td>33.3%</td><td>33.3%</td></tr><tr><td>Others</td><td>15</td><td>8</td><td>9</td><td>9</td><td>9</td><td>10</td></tr><tr><td>YoY growth (%)</td><td>19.6%</td><td>-45.9%</td><td>5.0%</td><td>5.0%</td><td>5.0%</td><td>5.0%</td></tr><tr><td>Revenue by region</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Domestic</td><td>188</td><td>187</td><td>195</td><td>208</td><td>222</td><td>237</td></tr><tr><td>YoY growth (%)</td><td>-0.4%</td><td>-0.6%</td><td>4.3%</td><td>6.6%</td><td>6.6%</td><td>6.6%</td></tr><tr><td>Overseas</td><td>81</td><td>149</td><td>200</td><td>266</td><td>354</td><td>471</td></tr><tr><td>YoY growth (%)</td><td>290.4%</td><td>85.4%</td><td>33.6%</td><td>33.1%</td><td>33.1%</td><td>33.1%</td></tr><tr><td>Other key financials</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Gross profit</td><td>168</td><td>197</td><td>236</td><td>291</td><td>357</td><td>438</td></tr><tr><td>Gross margin (%)</td><td>62.6%</td><td>58.6%</td><td>59.7%</td><td>61.5%</td><td>62.0%</td><td>62.0%</td></tr><tr><td>EBIT</td><td>(4)</td><td>(1)</td><td>9</td><td>36</td><td>74</td><td>116</td></tr><tr><td>EBIT margin (%)</td><td>-1.6%</td><td>-0.2%</td><td>2.3%</td><td>7.5%</td><td>12.9%</td><td>16.4%</td></tr><tr><td>Net profit attributable to company</td><td>12</td><td>11</td><td>21</td><td>42</td><td>72</td><td>105</td></tr><tr><td>Net margin (%)</td><td>4.5%</td><td>3.1%</td><td>5.3%</td><td>8.8%</td><td>12.5%</td><td>14.8%</td></tr><tr><td>Basic EPS (USD)</td><td>0.07</td><td>0.06</td><td>0.12</td><td>0.25</td><td>0.42</td><td>0.62</td></tr><tr><td>Diluted EPS (USD)</td><td>0.07</td><td>0.06</td><td>0.12</td><td>0.25</td><td>0.42</td><td>0.62</td></tr></table>
 
@@ -596,193 +548,9 @@ Key financials estimates
 
 We believe the risks facing China's medtech industry include: 1) larger-than-expected price reductions and smaller-than-expected market share gains from medical device VBP programmes; 2) weaker-than-expected demand from equipment renewal programmes; 3) a greater-than-expected impact from the anti-corruption drive; 4) geopolitical risks affecting the supply chain of medical device products; 5) slower-than-expected product R&D and technological breakthroughs.
 
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
-
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
 
 # Required Disclosures
 
 This document has been prepared by UBS Securities Asia Limited, an affiliate of UBS AG. UBS AG, its subsidiaries, branches and affiliates, including former Credit Suisse AG and its subsidiaries, branches and affiliates are referred to herein as "UBS".
 
 For information on the ways in which UBS manages conflicts and maintains independence of its UBS Global Research product; historical performance information; certain additional disclosures concerning UBS Global Research recommendations; and terms and conditions for certain third party data used in research report, please visit https://www.ubs.com/disclosures. Unless otherwise indicated, information and data in this report are based on company disclosures including but not limited to annual, interim, quarterly reports and other company announcements. The figures contained in performance charts refer to the past; past performance is not a reliable indicator of future results. Additional information will be made available upon request. UBS Securities Co. Limited is licensed to conduct securities investment consultancy businesses by the China Securities Regulatory Commission. UBS acts or may act as principal in the debt securities (or in related derivatives) that may be the subject of this report. This recommendation was finalized on: 17 March 2026 02:42 AM GMT. UBS has designated certain UBS Global Research department members as Derivatives Research Analysts where those department members publish research principally on the analysis of the price or market for a derivative, and provide information reasonably sufficient upon which to base a decision to enter into a derivatives transaction. Where Derivatives Research Analysts co-author research reports with Equity Research Analysts or Economists, the Derivatives Research Analyst is responsible for the derivatives investment views, forecasts, and/or recommendations. Quantitative Research Review: UBS Global Research publishes a quantitative assessment of its analysts' responses to certain questions about the likelihood of an occurrence of a number of short term factors in a product known as the 'Quantitative Research Review'. Views contained in this assessment on a particular stock reflect only the views on those short term factors which are a different timeframe to the 12-month timeframe reflected in any equity rating set out in this note. For the latest responses, please see the Quantitative Research Review Addendum at the back of this report, where applicable. For previous responses please make reference to (i) previous UBS Global Research reports; and (ii) where no applicable research report was published that month, the Quantitative Research Review which can be found at https://neo.ubs.com/quantitative, or contact your UBS sales representative for access to the report or the Quantitative Research Team on ubs-quant-answers@ubs.com. A consolidated report which contains all responses is also available and again you should contact your UBS sales representative for details and pricing or the Quantitative Research team on the email above!
-
-# Analyst Certification:
-
-Each research analyst primarily responsible for the content of this research report, in whole or in part, certifies that with respect to each security or issuer that the analyst covered in this report: (1) all of the views expressed accurately reflect his or her personal views about those securities or issuers and were prepared in an independent manner, including with respect to UBS, and (2) no part of his or her compensation was, is, or will be, directly or indirectly, related to the specific recommendations or views expressed by that research analyst in the research report.
-
-UBS Global Research: Global Equity Rating Definitions   
-
-<table><tr><td>12-Month Rating</td><td>Definition</td><td>Coverage¹</td><td>IB Services²</td></tr><tr><td>Buy</td><td>FSR is &gt; 6% above the MRA.</td><td>52%</td><td>24%</td></tr><tr><td>Neutral</td><td>FSR is between -6% and 6% of the MRA.</td><td>41%</td><td>22%</td></tr><tr><td>Sell</td><td>FSR is &gt; 6% below the MRA.</td><td>7%</td><td>25%</td></tr><tr><td>Short-Term Rating</td><td>Definition</td><td>Coverage³</td><td>IB Services⁴</td></tr><tr><td>Buy</td><td>Stock price expected to rise within three months from the time the rating was assigned because of a specific catalyst or event.</td><td>&lt;1%</td><td>&lt;1%</td></tr><tr><td>Sell</td><td>Stock price expected to fall within three months from the time the rating was assigned because of a specific catalyst or event.</td><td>&lt;1%</td><td>&lt;1%</td></tr></table>
-
-Source: UBS. Rating allocations are as of 31 December 2025.   
-1:Percentage of companies under coverage globally within the 12-month rating category.   
-2:Percentage of companies within the 12-month rating category for which investment banking (IB) services were provided within the past 12 months.   
-3:Percentage of companies under coverage globally within the Short-Term rating category.   
-4:Percentage of companies within the Short-Term rating category for which investment banking (IB) services were provided within the past 12 months.
-
-KEY DEFINITIONS: Forecast Stock Return (FSR) is defined as expected percentage price appreciation plus gross dividend yield over the next 12 months. In some cases, this yield may be based on accrued dividends. Market Return Assumption (MRA) is defined as the one-year local market interest rate plus $5\%$ (a proxy for, and not a forecast of, the equity risk premium). Under Review (UR) Stocks may be flagged as UR by the analyst, indicating that the stock's price target and/or rating are subject to possible change in the near term, usually in response to an event that may affect the investment case or valuation. Equity Price Targets have an investment horizon of 12 months.
-
-EXCEPTIONS AND SPECIAL CASES: UK and European Investment Fund ratings and definitions are: Buy: Positive on factors such as structure, management, performance record, discount; Neutral: Neutral on factors such as structure, management, performance record, discount; Sell: Negative on factors such as structure, management, performance record, discount. Core Banding Exceptions (CBE): Exceptions to the standard +/-6% bands may be granted by the Investment Review Consultation (IRC). Factors considered by the IRC include the stock's volatility and the credit spread of the respective company's debt. As a result, stocks deemed to be very high or low risk may be subject to higher or lower bands as they relate to the rating. When such exceptions apply, they will be identified in the Company Disclosures table in the relevant research piece.
-
-Research analysts contributing to this report who are employed by any non-US affiliate of UBS Securities LLC are not registered/qualified as research analysts with FINRA. Such analysts may not be associated persons of UBS Securities LLC and therefore are not subject to the FINRA restrictions on communications with a subject company, public appearances, and trading securities held by a research analyst account. The name of each affiliate and analyst employed by that affiliate contributing to this report, if any, follows.
-
-UBS AG Hong Kong Branch: Jun Deng, Liz Han, CFA. UBS Securities Co. Limited: Chen Chen, PhD, David Guo, PhD, Emma Ma, CFA, Henry Liu, CFA.
-
-Company Disclosures   
-
-<table><tr><td>Company Name</td><td>Reuters</td><td>12-month rating</td><td>Price</td><td>Price date</td></tr><tr><td>APT Medical</td><td>688617.SS</td><td>Buy</td><td>Rmb238.43</td><td>16 Mar 2026</td></tr><tr><td>Angelalign Technology</td><td>6699.HK</td><td>Buy</td><td>HK$70.80</td><td>16 Mar 2026</td></tr><tr><td>Autek China Inc</td><td>300595.SZ</td><td>Neutral</td><td>Rmb15.91</td><td>16 Mar 2026</td></tr><tr><td>Eyebright Medical Technology Beijing</td><td>688050.SS</td><td>Buy</td><td>Rmb55.32</td><td>16 Mar 2026</td></tr><tr><td>Jiangsu Yuyue Medical Equipment &amp; Supply</td><td>002223.SZ</td><td>Buy</td><td>Rmb35.90</td><td>16 Mar 2026</td></tr><tr><td>Lepu Medical Technology (Beijing)</td><td>300003.SZ</td><td>Neutral</td><td>Rmb18.41</td><td>16 Mar 2026</td></tr><tr><td>MGI Tech</td><td>688114.SS</td><td>更多一手调研研究和海外投行研报数据加V:</td><td>Rmb54.96</td><td>16 Mar 2026</td></tr><tr><td>Shandong Weigao Medical Polymer28</td><td>1066.HK</td><td>Buy</td><td>HK$4.75</td><td>16 Mar 2026</td></tr><tr><td>Shanghai MicroPort MedBot28</td><td>2252.HK</td><td>Neutral</td><td>HK$23.96</td><td>16 Mar 2026</td></tr><tr><td>Shanghai United Imaging Healthcare</td><td>688271.SS</td><td>Buy</td><td>Rmb119.68</td><td>16 Mar 2026</td></tr><tr><td>Shenzhen Mindray Bio-Medical Electronics</td><td>300760.SZ</td><td>Buy</td><td>Rmb177.25</td><td>16 Mar 2026</td></tr><tr><td>Shenzhen New Industries Biomedical</td><td>300832.SZ</td><td>Buy</td><td>Rmb51.80</td><td>16 Mar 2026</td></tr><tr><td>Sonoscape Medical Corp</td><td>300633.SZ</td><td>Neutral</td><td>Rmb25.76</td><td>16 Mar 2026</td></tr></table>
-
-Source: UBS Global Research; LSEG Eikon. All prices as of local market close. Ratings in this table are the most current published ratings prior to this report. They may be more recent than the stock pricing date.   
-UBS holds a long or short position of $0.5\%$ or more of the listed shares of this company.
-
-Unless otherwise indicated, please refer to the Valuation and Risk sections within the body of this report. For a complete set of disclosure statements associated with the companies discussed in this report, including information on valuation and risk, please contact UBS Securities LLC, 11 Madison Avenue, New York, NY 10010, USA, Attention: Investment Research.
-
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
-
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
-
-# The Disclaimer relevant to Global Wealth Management clients follows the Global Research Disclaimer. The Disclaimer relevant to Credit Suisse Wealth Management follows the Global Wealth Management Disclaimer.
-
-# UBS Global Research Disclaimer
-
-This document has been prepared by UBS Securities Asia Limited, an affiliate of UBS AG. UBS AG, its subsidiaries, branches and affiliates, including former Credit Suisse AG and its subsidiaries, branches and affiliates are referred to herein as "UBS".
-
-Any opinions expressed in this document may change without notice and are only current as of the date of publication. Different areas, groups, and personnel within UBS may produce and distribute separate research products independently of each other. For example, research publications from UBS CIO are produced by UBS Global Wealth Management. UBS Global Research is produced by UBS Investment Bank. Research methodologies and rating systems of each separate research organization may differ, for example, in terms of investment recommendations, investment horizon, model assumptions, and valuation methods. As a consequence, except for certain economic forecasts (for which UBS CIO and UBS Global Research may collaborate), investment recommendations, ratings, price targets, and valuations provided by each of the separate research organizations may be different, or inconsistent. You should refer to each relevant research product for the details as to their methodologies and rating system. Not all clients may have access to all products from every organization. Each research product is subject to the policies and procedures of the organization that produces it.
-
-# This document is provided solely to recipients who are expressly authorized by UBS to receive it. If you are not so authorized you must immediately destroy the document.
-
-UBS Global Research is provided to our clients through UBS Neo, and in certain instances, UBS.com and any other system or distribution method specifically identified in one or more communications distributed through UBS Neo or UBS.com (each a system) as an approved means for distributing UBS Global Research. It may also be made available through third party vendors and distributed by UBS and/or third parties via e-mail or alternative electronic means.
-
-All UBS Global Research is available on UBS Neo. Please contact your UBS sales representative if you wish to discuss your access to UBS Neo. Where UBS Global Research refers to "UBS Evidence Lab Inside" or has made use of data provided by UBS Evidence Lab and you would like to access that data please contact your UBS sales representative. UBS Evidence Lab data is available on UBS Neo. The level and types of services provided by UBS Global Research and UBS Evidence Lab to a client may vary depending upon various factors such as a client's individual preferences as to the frequency and manner of receiving communications, a client's risk profile and investment focus and perspective (e.g., market wide, sector specific, long-term, short-term, etc.), the size and scope of the overall client relationship with UBS Global Research and UBS Evidence Lab and legal and regulatory constraints. UBS HOLT and UBS Pharma Values are offerings of UBS Global Research. HOLT Lens is a corporate performance platform offering that provides an objective accounting-led framework for comparing and valuing companies and is available to clients of UBS Global Research; for further details and pricing please contact your UBS Sales representative. In particular, HOLT has a variety of warranted prices based on the scenario chosen; please mail UBS Securities LLC, 11 Madison Avenue, New York, NY 10010, USA, Attention: Investment Research, if you are interested in the warranted price on a particular company, again subject to commercial considerations. UBS Pharma Values is an analytical tool that involves the creation of a number of individual product net present value calculations, based on published forecasts of sales for pharmaceuticals, and is available to clients of UBS Global Research; for further details and pricing please contact your UBS Sales representative. For all other specific disclaimers, please see https://www.ubs.com/disclosures.
-
-When you receive UBS Global Research through a system, your access and/or use of such UBS Global Research is subject to this UBS Global Research Disclaimer and to the UBS Neo Platform Use Agreement (the "Neo Terms") together with any other relevant terms of use governing the applicable System.
-
-When you receive UBS Global Research via a third party vendor, e-mail or other electronic means, you agree that use shall be subject to this UBS Global Research Disclaimer, the Neo Terms and where applicable the UBS Investment Bank terms of business (https://www.ubs.com/global/en/investment/ank/regulatory.html) and to UBS's Terms of Use/Disclaimer (https://www.ubs.com/global/en/legalinfo2/disclaimer.html). In addition, you consent to UBS processing your personal data and using cookies in accordance with our Privacy Statement (https://www.ubs.com/global/en/legalinfo2/privacy.html) and cookie notice (https://www.ubs.com/global/en/legal/privacy/users.html).
-
-If you receive UBS Global Research, whether through a System or by any other means, you agree that you shall not copy, revise, amend, create a derivative work, provide to any third party, or in any way.
-
-In certain circumstances (including for example, if you are an academic or a member of the media) you may receive UBS Global Research otherwise than in the capacity of a client of UBS and you understand and agree that under these circumstances (i) the UBS Global Research is provided to you for information purposes only; (ii) for the purposes of receiving it you are not intended to be and will not be treated as a "client" of UBS for any legal or regulatory purpose; (iii) the UBS Global Research must not be relied on or acted upon for any purpose; and (iv) such content is subject to the relevant disclaimers that follow.
-
-This document is for distribution only as may be permitted by law. It is not directed to, or intended for distribution to or use by, any person or entity who is a citizen or resident of or located in any locality, state, country or other jurisdiction where such distribution, publication, availability or use would be contrary to law or regulation or would subject UBS to any registration or licensing requirement within such jurisdiction.
-
-This document is a general communication and is educational in nature; it is not an advertisement nor is it a solicitation or an offer to buy or sell any financial instruments or to participate in any particular trading strategy. Nothing in this document constitutes UBS or its representatives has any responsibility or authority to provide or have provided investment advice in a fiduciary capacity or otherwise. Investments involve risks, and investors should exercise prudence and their own judgment in making their investment decisions. None of UBS or its representatives is suggesting that the recipient or any other person take a specific course of action or any action at all. The recipient should carefully read this document in its entirety and not draw inferences or conclusions from the rating alone. By receiving this document, the recipient acknowledges and agrees with the intended purpose described above and further disclaims any expectation or belief that the information constitutes investment advice to the recipient or otherwise purports to meet the investment objectives of the recipient. The financial instruments described in the document may not be eligible for sale in all jurisdictions or to certain categories of investors.
-
-Options, structured derivative products and futures (including OTC derivatives) are not suitable for all investors. Trading in these instruments is considered risky and may be appropriate only for sophisticated investors. Prior to buying or selling an option, and for the complete risks relating to options, you must receive a copy of "The Characteristics and Risks of Standardized Options." You may read the document at https://www.theoc.com/publications/risks/ riskchap1.jsp or ask your salesperson for a copy. Various theoretical explanations of the risks associated with these instruments have been published. Supporting documentation for any claims, comparisons, recommendations, statistics or other technical data will be supplied upon request. Past performance is not necessarily indicative of future results. Transaction costs may be significant in option strategies calling for multiple purchases and sales of options, such as spreads and straddles. Because of the importance of tax considerations to many options transactions, the investor considering options should consult with his/her tax advisor as to how taxes affect the outcome of contemplated options transactions.
-
-Mortgage and asset-backed securities may involve a high degree of risk and may be highly volatile in response to fluctuations in interest rates or other market conditions. Foreign currency rates of exchange may adversely affect the value, price or income of any security or related instrument referred to in the document. For investment advice, trade execution or other enquiries, clients should contact their local sales representative.
-
-UBS notes that no globally accepted framework or definition (legal, regulatory or otherwise) currently exists, nor is there a market consensus as to what constitutes an "ESG" (Environmental, Social or Governance) or an equivalent-label, or as to what precise attributes are required for the Information (as defined below) to be defined as ESG or equivalently-labelled. Any information, data or other content including from a third party source contained, referred to herein or used for whatsoever purpose by UBS or a third party ("Information"), in relation to any actual or potential ESG objective, issue or consideration is not intended to be relied upon for ESG classification, regulatory regime or industry initiative purposes ("ESG Regimes"). Nothing in these materials is intended to convey, suggest or indicate that UBS considers or represents any product, service, person or body mentioned in these materials as meeting or qualifying for any ESG classification, labelling or similar standards that may exist under the ESG Regimes. UBS has not conducted any assessment of compliance with ESG Regimes. Parties are reminded to make their own assessments for these purposes.
-
-The value of any investment or income may go down as well as up, and investors may not get back the full (or any) amount invested. Past performance is not necessarily a guide to future performance. Neither UBS nor any of its directors, employees or agents accepts any liability for any loss (including investment loss) or damage arising out of the use of all or any of the Information.
-
-Prior to making any investment or financial decisions, any recipient of this document or the information should take steps to understand the risk and return of the investment and seek individualized advice from his or her personal financial, legal, tax and other professional advisors that takes into account all the particular facts and circumstances of his or her investment objectives.
-
-Any prices stated in this document are for information purposes only and do not represent valuations for individual securities or other financial instruments. There is no representation that any transaction can or could have been effected at those prices, and any prices do not necessarily reflect UBS's internal books and records or theoretical model-based valuations and may be based on certain assumptions. Different assumptions by UBS or any other source may yield substantially different results.
-
-No representation or warranty, either expressed or implied, is provided in relation to the accuracy, completeness or reliability of the information contained in any materials to which this document relates (the "Information"), except with respect to Information concerning UBS. The Information is not intended to be a complete statement or summary of the securities, markets or developments referred to in the document. UBS does not undertake to update or keep current the Information. Any statements contained in this report attributed to a third party represent UBS's interpretation of the data, information and/or opinions provided by that third party either publicly or through a subscription service, and such use and interpretation have not been reviewed by the third party. In no circumstances may this document or any of the Information (including any forecast, value, index or other calculated amount ("Values")) be used for any of the following purposes:
-
-(i) valuation or accounting purposes;
-
-(ii) to determine the amounts due or payable, the price or the value of any financial instrument or financial contract; or
-
-(iii) to measure the performance of any financial instrument including, without limitation, for the purpose of tracking the return or performance of any Value or of defining the asset allocation of portfolio or of computing performance fees.
-
-By receiving this document and the Information you will be deemed to represent and warrant to UBS that you will not use this document or any of the Information for any of the above purposes or otherwise rely upon this document or any of the Information.
-
-UBS has policies and procedures, which include, without limitation, independence policies and permanent information barriers, that are intended, and upon which UBS relies, to manage potential conflicts of interest and control the flow of information within divisions of UBS and among its subsidiaries, branches and affiliates. For further information on the ways in which UBS Global Research manages conflicts and maintains independence of its research products, historical performance information and certain additional disclosures concerning UBS Global Research recommendations, please visit https://www.ubs.com/disclosures.
-
-Analysis of those assumptions), ratings history etc. as required by the Market Abuse Regulation, can be found on UBS Neo. Different assumptions could result in materially different results.
-
-UBS Global Research may utilise artificial intelligence tools ("AI Tools") in the preparation of this document. Notwithstanding any such use of AI Tools, this document has undergone human review.
-
-The analyst(s) responsible for the preparation of this document may interact with trading des personnel, sales personnel and other parties for the purpose of gathering, applying and interpreting market information. UBS relies on information barriers to control the flow of information contained in one or more areas within UBS into other areas, units, groups or affiliates of UBS. The compensation of the analyst who prepared this document is determined exclusively by UBS Global Research management and senior management (not including investment banking). Analyst compensation is not based on investment banking revenues; however, compensation may relate to the revenues of UBS and/or its divisions as a whole, of which investment banking, sales and trading are a part, and UBS as a whole.
-
-For financial instruments admitted to trading on an EU regulated market: UBS (excluding UBS Securities LLC) acts as a market maker or liquidity provider (in accordance with the interpretation of these terms under English law or, if not carried out by UBS in the UK the law of the relevant jurisdiction in which UBS determines it carries out the activity) in the financial instruments of the issuer save that where the activity of liquidity provider is carried out in accordance with the definition given to it by the laws and regulations of any other EU jurisdictions, such information is separately disclosed in this document. For financial instruments admitted to trading on a non-EU regulated market: UBS may act as a market maker save that where this activity is carried out in the US in accordance with the definition given to it by the relevant laws and regulations, such activity will be specifically disclosed in this document. UBS may have issued a warrant the value of which is based on one or more of the financial instruments referred to in the document. UBS and its affiliates and employees may have long or short positions, trade as principal and buy and sell in instruments or derivatives identified herein; such transactions or positions may be inconsistent with the opinions expressed in this document.
-
-Within the past 12 months UBS may have received or provided investment services and activities or ancillary services as per MiFID II which may have given rise to a payment or promise of a payment in relation to these services from or to this company.
-
-Please note that all transactions conducted by UBS are consistent with sanctions regulations imposed by Switzerland, the European Union, the United Nations, the United Kingdom and the United States, per UBS' global sanctions policy. UBS opinion as to future investment worthiness assumes no new sanctions are imposed.
-
-US persons are prohibited from purchasing or selling securities of certain companies designated as being associated with the Chinese Military in accordance with the amended US Presidential Executive Order 13959.
-
-United Kingdom: This material is distributed by UBS AG, London Branch to persons who are eligible counterparties or professional clients. UBS AG, London Branch is authorised by the Prudential Regulation Authority and subject to regulation by the Financial Conduct Authority and limited regulation by the Prudential Regulation Authority. Europe: Except as otherwise specified herein, these materials are distributed by UBS Europe SE, a subsidiary of UBS AG, to persons who are eligible counterparties or professional clients (as detailed in the Bundesanstalt fur Finanzdienstleistungsaufsicht (BaFin) Rules and according to MIFID) and are only available to such persons. The information does not apply to, and should not be relied upon by, retail clients. UBS Europe SE is authorised by the European Central Bank (ECB) and regulated by the BaFin and the ECB. Germany, Luxembourg, the Netherlands, Belgium and Ireland: Where an analyst of UBS Europe SE has contributed to this document, the document is also deemed to have been prepared by UBS Europe SE. In all cases it is distributed by UBS Europe SE and UBS AG, London Branch.
-
-Turkey: Distributed by UBS AG, London Branch. No information in this document is provided for the purpose of offering, marketing and sale by any means of any capital market instruments and services in the Republic of Turkey. Therefore, this document may not be considered as an offer made or to be made to residents of the Republic of Turkey. UBS AG, London Branch is not licensed by the Turkish Capital Market Board under the provisions of the Capital Market Law (Law No. 6362). Accordingly, neither this document nor any other offering material related to the instruments/services may be utilized in connection with providing any capital market services to persons within the Republic of Turkey without the prior approval of the Capital Market Board. However, according to article 15 (d) (ii) of the Decree No. 32, there is no restriction on the purchase or sale of the securities abroad by residents of the Republic of Turkey. Poland: Distributed by UBS Europe SE (spolka z ograniczona oppowiedzialnoscia) Oddzial w Polsce. Where an analyst of UBS Europe SE (spolka z ograniczona oppowiedzialnoscia) Oddzial w Polsce has contributed to this document, the document is also deemed to have been prepared by UBS Europe SE (spolka z ograniczona oppowiedzialnoscia) Oddzial w Polsce. Russia: Prepared and distributed by UBS Bank (OOO). Should not be construed as an individual Investment Recommendation for the purpose of the Russian Law - Federal Law #39-FZ ON THE SECURITIES MARKET Articles 6.1-6.2 Switzerland: Distributed by UBS AG to persons who are institutional investors only. UBS AG is regulated by the Swiss Financial Market Supervisory Authority (FINMA). Italy: Prepared by UBS Europe SE and distributed by UBS Europe SE and UBS Europe SE, Italy Branch. Where an analyst of UBS Europe SE, France Branch has contributed to this document, the document is also deemed to have been prepared by UBS Europe SE, France Branch. Spain: Prepared by UBS Europe SE and distributed by UBS Europe SE, Spain Branch. Where an analyst of UBS Europe SE, Spain Branch has contributed to this document, the document is also deemed to have been prepared by UBS Europe SE, Spain Branch. Sweden: Prepared by UBS Europe SE and distributed by UBS Europe SE and Sweden Branch. Where an analyst of UBS Europe SE, Sweden Branch has contributed to this document, the document is also deemed to have been prepared by UBS Europe SE, Sweden Branch. Where an analyst of UBS Europe SE, Sweden Branch has contributed to this document, the document is also deemed to have been prepared by UBS Europe SE, Sweden Branch. South Africa: Distributed by UBS South Africa (Pty) Limited (Registration No. 1995/011140/07), an authorised user of the JSE and an authorised Financial Services Provider (FSP 7328).
-
-4
-
-to provide banking services in the UAE by the Central Bank of the UAE, nor is it licensed by the UAE Securities and Commodities Authority. Israel: This Material is distributed by UBS AG, London Branch. UBS Securities Israel Ltd is a licensed Investment Marketer that is supervised by the Israel Securities Authority (ISA). UBS AG, London Branch and its affiliates incorporated outside Israel are not licensed under the Israeli Advisory Law. UBS may engage among others in issuance of Financial Assets or in distribution of Financial Assets of other benefits. UBS AG, London Branch and its affiliates may prefer various Financial Assets to which they have or may have an Affiliation (as such term is defined under the Israeli Advisory Law). Nothing in this Material should be considered as investment advice under the Israeli Advisory Law. This Material is being issued only to and/or is directed only at persons who are Eligible Clients within the meaning of the Israeli Advisory Law, and this Material must not be furnished to, relied on or acted upon by any other persons. United States: Distributed to US persons by either UBS Securities LLC or by UBS Financial Services Inc., subsidiaries of UBS AG, or by a group, subsidiary or affiliate of UBS AG that is not registered as a US broker-dealer (a 'non-US affiliate') to major US institutional investors only. UBS Securities LLC or UBS Financial Services Inc. accepts responsibility for the content of a report prepared by another non-US affiliate when distributed to US persons by UBS Securities LLC or UBS Financial Services Inc. All transactions by a US person in the securities mentioned in this report must be effected through UBS Securities LLC or UBS Financial Services Inc., and not through a non-US affiliate. UBS Securities LLC is not acting as a municipal advisor to any municipal entity or obligated person within the meaning of Section 15B of the Securities Exchange Act (the "Municipal Advisor Rule"), and the opinions or views contained herein are not intended to be, and do not constitute, advice within the meaning of the Municipal Advisor Rule. Canada: Distributed by UBS Securities Canada Inc., a registered investment dealer in Canada and a Member-Canadian Investor Protection Fund, or by another affiliate of UBS AG that is registered to conduct business in Canada or is otherwise exempt from registration. Brazil: Except as otherwise specified herein, this Material is prepared by UBS BB Corretora de Cambo, Titulos e Valores Mobiliários S.A. (UBS BB CCTVM) to persons who are eligible investors residing in Brazil, which are considered to be Professional Investors (Investidos Professionais), as designated by the applicable regulation, mainly the CVM Resolution No. 30 from the 11th of May 2021 (determines the duty to verify the suitability of products, services and transactions with regards to the client's profile). UBS BB CCTVM is a subsidiary of UBS BB Servicos de Assessoria Financeira e Participacoes S.A. ("UBS BB"). UBS BB is an association between UBS AG and Banco do Brasil (through its subsidiary BB – Banco de Investimentos S.A.), of which UBS AG is the majority owner and which provides investment banking services and coverage in Brazil, Argentina, Chile, Paraguay, Peru and Uruguay. UBS BB CCTVM is regulated by the Comissao de Valores Mobiliarios (CVM) and by the Central Bank of Brazil. Ombudsman: 0800-940-0266/https://www.ubs.com.br/pt/ubsbb-investment-bank/ombudsman.html. UBS may hold relevant financial and commercial interest in relation to the company subject to this Research report. Hong Kong: Distributed by UBS Securities Asia Limited. Please contact local licensed persons of UBS Securities Asia Limited in respect of any matters arising from, or in connection with, the analysis or document Singapore: Distributed by UBS Securities Pte. Ltd. [Co. Reg. No.: 198500648C] or UBS AG, Singapore Branch. Please contact UBS Securities Pte. Ltd., an exempt financial adviser under the Singapore Financial Advisers Act (Cap. 110); or UBS AG, Singapore Branch, an exempt financial adviser under the Singapore Banking Act (Cap. 19) regulated by the Monetary Authority of Singapore, in respect of any matters arising from, or in connection with, the analysis or document. The recipients of this document represent and warrant that they are accredited and institutional investors as defined in the Securities and Futures Act (Cap. 289). Japan: Distributed by UBS Securities Japan Co., Ltd. To professional investors (except as otherwise permitted). Where this report has been prepared by UBS Securities Japan Co., Ltd., UBS Securities Japan Co., Ltd., is the author, publisher and distributor of the report. Distributed by UBS AG, Tokyo Branch to Professional Investors (except as otherwise permitted) in relation to foreign exchange and other banking businesses when relevant. Australia: Clients of UBS AG: Distributed by UBS AG (ABN 47 088 129 613 and holder of Australian Financial Services License No. 231087). For all other recipients: Distributed by UBS Securities Australia Ltd (ABN 62 008 586 481 and holder of Australian Financial Services License No. 231098). This document contains general information and/or general advice only and does not constitute personal financial product advice. As such, the Information in this document has been prepared without taking into account any investor's objectives, financial situation or needs, and investors should, before acting on the Information, consider the appropriateness of the Information, having regard to their objectives, financial situation and needs. If the Information contained in this document relates to the acquisition, or potential acquisition of a particular financial product by a 'Retail' client as defined by section 761G of the Corporations Act 2001 where a Product Disclosure Statement would be required, the retail client should obtain and consider the Product Disclosure Statement relating to the product before making any decision about whether to acquire the product. New Zealand: Distributed by UBS New Zealand Ltd. UBS New Zealand Ltd is not a registered bank in New Zealand. You are being provided with this publication or material because you have indicated to UBS that you are a "wholesale client" within the meaning of clause 4 of Schedule 5 of the Financial Markets Conduct Act 2013 of New Zealand (Permitted Client). This publication or material is not intended for clients who are not Permitted Clients (non-permitted Clients). If you are a non-permitted Client you must not rely on this publication or material. If despite this warning you nevertheless rely on this publication or material, you hereby (i) acknowledge that you may not rely on the content of this publication or material, and that any recommendations or opinions in such publication or material are not made or provided to you, and (ii) to the maximum extent permitted by law (a) indemnify UBS and its associates or related entities (and their respective Directors, officers, agents and Advisors) (each a 'Relevant Person') for any loss, damage, liability or claim any of them may incur or suffer as a result of, or in connection with, your unauthorised reliance on this publication or material and (b) waive any rights or remedies you may have against any relevant Person for (or in respect of) any loss, damage, liability or claim you may incur or suffer as a result of, or in connection with, your unauthorised reliance on this publication or material. Korea: Distributed in Korea by UBS Securities Pte. Ltd., Seoul Branch. This report may have been edited or contributed from time to time by affiliates of UBS Securities Pte. Ltd., Seoul Branch. This material is intended for professional/institutional clients only and not for distribution to any retail clients. Malaysia: This material is intended for professional/institutional clients only and not for distribution to any retail clients. India: Distributed by UBS Securities India Private Ltd. (Corporate Identity Number U67120MH1996PTC0972972A; 3 North Avenue, Maker Mazty, Bandra Kurla Complex, Bandra (East), Mumbai (India) 400051. Phone: +912261556000. It provides brokerage services bearing SEBI Registration Number: INM000013101; and Research Analyst services bearing SEBI Registration Number: INH00001204. Name of Compliance Officer Mr. Parameshwaran Shivaramakrishnan, Phone: +912261556151, Email: parameshwaran.s@ubs.com. Name of Gruvance Officer Parameshwaran Shivaramakrishnan, Phone: +912261556151, Email: ol-ubs-sec-compliance@ubs.comRegistration granted by SEBI, and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors. UBS may have debt holdings or positions in the subject Indian company/companies. UBS may have financial interests (e.g. loan/derivative products, rights to or interests in investments, etc.) in the subject Indian company/ companies from time to time. Within the past 12 months, UBS may have received compensation for non-investment banking securities-related services and/or non-securities services from the subject Indian company/companies. The subject company/companies may have been a client/client of UBS during the 12 months preceding the date of distribution of the research report with respect to investment banking and/or non-investment banking securities-related services and/or non-securities services. With regard to information on associates, please refer to the Annual Report at: https://www.ubs.com/global/en/about_ubs/investor Relations/annualreporting.html The Research Annual Compliance Report for UBS Securities India Private Limited is available on www.ubs.com/ubssi under Research tab. Taiwan: Except as otherwise specified herein, this material may not be distributed in Taiwan. Information and material on securities/instruments that are traded in a Taiwan organized exchange is deemed to be issued and distributed by UBS Securities Pte. Ltd., Taipei Branch, which is licensed and regulated by Taiwan Financial Supervisory Commission. Save for securities/instruments that are traded in a Taiwan organized exchange, this material should not constitute "recommendation" for clients or recipients in Taiwan for the covered companies or any companies mentioned in this document. No portion of the document may be reproduced or quoted by the press or any other person without authorisation from UBS. Indonesia: This report is being distributed by PT UBS Sekuritas Indonesia and is delivered by its licensed employee(s), including marketing/sales person, to its client. PT UBS Sekuritas Indonesia, having its registered office at Sequis Tower Level 22 unit 22-1,JL Jend.Sudirman kav71 SCBD lot 11B Jakarta 12190 Indonesia is a subsidiary company of UBS AG and licensed under Capital Market Law no. 8 year 1995,a holder of broker-dealer and underwriter licenses issued by the Capital Market and Financial Institution Supervisory Agency (now Otoritas Jasa Keuangan/OJK). PT UBS Sekuritas Indonesia is also a member of Indonesia Stock Exchange and supervised by Otoritas Jasa Keuangan (OJK). Neither this report nor any copy thereof may be distributed in Indonesia or to any Indonesian citizens except in compliance with applicable Indonesian capital market laws and regulations. This report is not an offer of securities in Indonesia and may not be distributed within the territory of the Republic of Indonesia or to Indonesian citizens in circumstance which constitutes an offering within the meaning of Indonesian capital market laws and regulations.
-
-The disclosures contained in research documents produced by UBS AG, London Branch or UBS Europe SE shall be governed by and construed in accordance with English law.
-
-UBS specifically prohibits the redistribution of this document in whole or in part without the written permission of UBS and in any event UBS accepts no liability whatsoever for any redistribution of this document or its contents or the actions of third parties in this respect. Images may depict objects or elements that are protected by third party copyright, trademarks and other intellectual property rights. © UBS 2026. The key symbol and UBS are among the registered and unregistered trademarks of UBS. All rights reserved.
-
-# Global Wealth Management Disclaimer
-
-You receive this document in your capacity as a client of UBS Global Wealth Management. This publication has been distributed to you by UBS Switzerland AG (regulated by FINMA in Switzerland) or its affiliates ("UBS") with whom you have a banking relationship with. The full name of the distributing affiliate and its competent authority can be found in the country-specific disclaimer at the end of this document. UBS may utilise artificial intelligence tools ("AI Tools") in the preparation of this document. Notwithstanding any such use of AI Tools, this document has undergone human review.
-
-The date and time of the first dissemination of this publication is the same as the date and time of its publication.
-
-Risk information:
-
-You agree that you shall not copy, revise, amend, create a derivative work, provide to any third party, or in any way commercially exploit any UBS research, and that you shall not extract data from any research or estimates, without the prior written consent of UBS.
-
-This document is for distribution only as may be permitted by law. It is not directed to, or intended for distribution to or use by, any person or entity who is a citizen or resident of or located in any locality, state, country or other jurisdiction where such distribution, publication, availability or use would be contrary to law or regulation or would subject UBS to any registration or licensing requirement within such jurisdiction.
-
-This document is for your information only; it is not an advertisement nor is it a solicitation or an offer to buy or sell any financial instruments or to participate in any particular trading strategy. Nothing in this document constitutes a representation that any investment strategy or recommendation is suitable or appropriate to an investor's individual circumstances or otherwise constitutes a personal recommendation. By providing this document, none of UBS or its representatives has any responsibility or authority to provide or have provided investment advice in a fiduciary capacity or otherwise. Investments involve risks, and investors should exercise prudence and their own judgment in making their investment decisions. None of UBS or its representatives is suggesting that the recipient or any other person take a specific course of action or any action at all. By receiving this document, the recipient acknowledges and agrees with the intended purpose described above and further disclaims any expectation or belief that the information constitutes investment advice to the recipient or otherwise purports to meet the investment objectives of the recipient. The financial instruments described in the document may not be eligible for sale in all jurisdictions or to certain categories of investors.
-
-Options, derivative products and futures are not suitable for all investors, and trading in these instruments is considered risky. Mortgage and asset-backed securities may involve a high degree of risk and may be highly volatile in response to fluctuations in interest rates or other market conditions. Foreign currency rates of exchange may adversely affect the value, price or income of any security or related instrument referred to in the document. For investment advice, trade execution or other enquiries, clients should contact their local sales representative.
-
-The value of any investment or income may go down as well as up, and investors may not get back the full (or any) amount invested. Past performance is not necessarily a guide to future performance. Neither UBS nor any of its directors, employees or agents accepts any liability for any loss (including investment loss) or damage arising out of the use of all or any of the information (as defined below).
-
-Prior to making any investment or financial decisions, any recipient of this document or the information should take steps to understand the risk and return of the investment and seek individualized advice from his or her personal financial, legal, tax and other professional advisors that takes into account all the particular facts and circumstances of his or her investment objectives.
-
-Any prices stated in this document are for information purposes only and do not represent valuations for individual securities or other financial instruments. There is no representation that any transaction can or could have been effected at those prices, and any prices do not necessarily reflect UBS's internal books and records or theoretical model-based valuations and may be based on certain assumptions. Different assumptions by UBS or any other source may yield substantially different results.
-
-No representation or warranty, either expressed or implied, is provided in relation to the accuracy, completeness or reliability of the information contained in any materials to which this document relates (the "Information"), except with respect to Information concerning UBS. The Information is not intended to be a complete statement or summary of the securities, markets or developments referred to in the document. UBS does not undertake to update or keep current the Information. Any opinions expressed in this document may change without notice and may differ or be contrary to opinions expressed by other business areas or groups, personnel or other representative of UBS. Any statements contained in this report attributed to a third party represent UBS's interpretation of the data, information and/or opinions provided by that third party either publicly or through a subscription service, and such use and interpretation have not been reviewed by the third party nor circumstances may this document or any of the Information (including any forecast, value index or other calculated amount ("Values")) be used for any of the following purposes: (i) valuation or accounting purposes; (ii) to determine the amounts due or payable, the price or the value of any financial instrument or financial contract, or (iii) to measure the performance of any financial instrument including, without limitation, for the purpose of tracking the return or performance of any Value or of defining the asset allocation of portfolio or of computing performance fees.
-
-By receiving this document and the Information you will be deemed to represent and warrant to UBS that you will not use this document or any of the information for any of the above purposes or otherwise upon this document or any of the Information.
-
-UBS has policies and procedures, which include without limitation, independence policies and permanent information barriers, that are intended, and upon which UBS relies, to manage potential conflicts of interest and control the flow of information within divisions of UBS (including between Global Wealth Management and UBS Global Research) and among its subsidiaries, branches and affiliates. For further information on the ways in which UBS manages conflicts and maintains independence of its research products, historical performance information and certain additional disclosures concerning UBS research recommendations, please visit https://www.ubs.com/research-methodology.
-
-Research will initiate, update and cease coverage solely at the discretion of research management, which will also have sole discretion on the timing and frequency of any published research product. The analysis contained in this document is based on numerous assumptions. Different assumptions could result in materially different results.
-
-The analyst(s) responsible for the preparation of this document may interact with trading desk personnel, sales personnel and other parties for the purpose of gathering, applying and interpreting market information. UBS relies on information barriers to control the flow of information contained in one or more areas within UBS into other areas, units, groups or affiliates of UBS. The compensation of the analyst who prepared this document is determined exclusively by research management and senior management (not including investment banking). Analyst compensation is not based on investment banking revenues; however, compensation may relate to the revenues of UBS and/or its divisions as a whole, of which investment banking, sales and trading are a part, and UBS's subsidiaries, branches and affiliates as a whole.
-
-For financial instruments admitted to trading on an EU regulated market: UBS AG, its affiliates or subsidiaries (excluding UBS Securities LLC) acts as a market maker or liquidity provider (in accordance with the interpretation of these terms in the UK) in the financial instruments of the issuer save that where the activity of liquidity provider is carried out in accordance with the definition given to it by the laws and regulations of any other EU jurisdictions, such information is separately disclosed in this document. For financial instruments admitted to trading on a non-EU regulated market: UBS may act as a market maker save that where this activity is carried out in the US in accordance with the definition given to it by the relevant laws and regulations, such activity will be specifically disclosed in this document. UBS may have issued a warrant the value of which is based on one or more of the financial instruments referred to in the document. UBS and its affiliates and employees may have long or short positions, trade as principal and buy and sell in instruments or derivatives identified herein; such transactions or positions may be inconsistent with the opinions expressed in this document.
-
-Options and futures are not suitable for all investors, and trading in these instruments is considered risky and may be appropriate only for sophisticated investors. Prior to buying or selling an option, and for the complete risks relating to options, you must receive a copy of "Characteristics and Risks of Standardized Options". You may read the document at https://www.theocc.com/about/publications/character-risks.jsp or ask your financial advisor for a copy.
-
-Investing in structured investments involves significant risks. For a detailed discussion of the risks involved in investing in any particular structured investment, you must read the relevant offering materials for that investment. Structured investments are unsecured obligations of a particular issuer with returns linked to the performance of an underlying asset. Depending on the terms of the investment, investors could lose all or a substantial portion of their investment based on the performance of the underlying asset. Investors could also lose their entire investment if the issuer becomes insolvent. UBS does not guarantee in any way the obligations or the financial condition of any issuer or the accuracy of any financial information provided by any issuer. Structured investments are not traditional investments and investing in a structured investment is not equivalent to investing directly in the underlying asset. Structured investments may have limited or no liquidity, and investors should be prepared to hold their investment to maturity. The return of structured investments may be limited by a maximum gain, participation rate or other feature. Structured investments may include call features and, if a structured investment is called early, investors would not earn any further return and may not be able to reinvest in similar investments with similar terms. Structured investments include costs and fees which are generally embedded in the price of the investment. The tax treatment of a structured investment may be complex and may differ from a direct investment in the underlying asset. UBS and its employees do not provide tax advice. Investors should consult their own tax advisor about their own tax situation before investing in any securities.
-
-Important Information About Sustainable Investing Strategies: Sustainable investing strategies aim to consider and incorporate environmental, social and governance (ESG) factors into investment process and portfolio construction. Strategies across geographies approach ESG analysis and incorporate the findings in a variety of ways. Incorporating ESG factors or Sustainable Investing considerations may inhibit the portfolio manager's ability to participate in certain investment opportunities that otherwise would be consistent with its investment objective and other principal investment strategies. The returns on a portfolio incorporating ESG factors or Sustainable Investing considerations may be lower or higher than portfolios where ESG factors, exclusions, or other sustainability issues are not considered by the portfolio manager, and the investment opportunities available to such portfolios may differ.
-
-Within the past 12 months UBS Switzerland AG, its affiliates or subsidiaries may have received or provided investment services and activities or ancillary services as per MiFID II which may have given rise to a payment or promise of a payment in relation to these services from or to this company.
-
-D is unsecured.
-
-External Asset Managers / External Financial Consultants: In case this research or publication is provided to an External Asset Manager or an External Financial Consultant, UBS expressly prohibits that it is redistributed by the External Asset Manager or the External Financial Consultant and is made available to their clients and/or third parties.
-
-Argentina: All securities that will be offered to you by UBS are not authorized by the Argentine Securities and Exchange Commission (CNV) and are not subject to its reporting, periodic information requirements, or oversight. Furthermore, the CNV has not reviewed or endorsed the information provided in any securities offering document, nor the accuracy of any accounting, financial, economic data, or any other information disclosed therein, which remains the sole responsibility of the respective issuer and the other parties involved. Australia: This document is provided by UBS Switzerland AG. UBS Switzerland AG does not hold an Australian Financial Services Licence (AFSL) and relies on an exemption to provide financial services to persons in Australia. This document is intended only for distribution to wholesale clients under the Corporations Act 2001 (Cth). UBS Switzerland AG is a related body corporate of UBS AG, Australia Branch and UBS Securities Australia Limited. This document may be distributed to clients by those entities, but it is provided by UBS Switzerland AG and is not provided under any of the other entities' AFSL. The information in this document is general in nature and is not intended to address the objectives, financial situation or needs of any particular individual or entity. Each recipient should consider their own objectives, financial situation or needs before acting on the advice and obtain the relevant Product Disclosure Statement (if required) before making any decision whether to acquire any product. In Australia, UBS entities, other than UBS AG, Australia Branch, are not authorized deposit-taking institutions for the purposes of the Banking Act 1959 (Cth.) and their obligations do not represent deposits or other liabilities of UBS AG, Australia Branch. UBS AG, Australia Branch does not guarantee or otherwise provide assurance in respect of the obligations of such UBS entities or the funds. An investor is exposed to investment risk including possible delays in repayment and loss of income and principal invested, as relevant. If you do not wish to receive marketing materials from UBS, please contact your UBS representative or the contact details listed in the Australia Privacy Notice: https://www.ubs.com/global/en/legal/privacy.html. Your personal data will be processed in accordance with this notice. Bahrain: This report is being distributed by UBS AG, Bahrain Branch, duly licensed and regulated by the Central Bank of Bahrain (CBB) as an Investment Business Firm - Category 2 (Branch). Related financial services or products are only made available to Accredited Investors, as defined by the CBB, and are not intended for any other persons. UBS AG, Bahrain Branch is a Foreign Branch of UBS AG, Zurich/Switzerland and is located on Level 21, East Tower, Bahrain World Trade Centre, Manama, Kingdom of Bahrain. Brazil: This report is distributed in Brazil by UBS BB Corretora de Cambio, Titulos e Valores Mobiliários S.A. or its affiliates ("UBS"). Pursuant to CVM Resolution No. 20/2021, of February 25, 2021, the author(s) of the report hereby certifies that the views expressed in this report solely and exclusively reflect their personal opinions and have been prepared independently, including with respect to UBS. Part of the author(s)'s compensation is based on various factors, including the total revenues of the relevant UBS Group entity of which they are in employment of, but no part of the compensation has been, is, or will be related to the specific recommendations or views expressed in this report. In addition, UBS declares that: UBS has provided, and/or may in the future provide investment banking, brokerage, asset management, commercial banking and other financial services to the subject company/companies or its affiliates, for which they have received or may receive customary fees and commissions, and which constituted or may constitute relevant financial or commercial interests in relation to the subject company/companies or the subject securities. Canada: The information contained herein is not, and under no circumstances is to be construed as, a prospectus, an advertisement, a public offering, an offer to sell securities described herein, solicitation of an offer to buy securities described herein, in Canada or any province or territory thereof. Any offer or sale of the securities described herein in Canada will be made only under an exemption from the requirements to file a prospectus with the relevant Canadian securities regulators and only by a dealer properly registered under applicable securities laws or, alternatively, pursuant to an exemption from the dealer registration requirement in the relevant province or territory of Canada in which such offer or sale is made. Under no circumstances is the information contained herein to be construed as investment advice in any province or territory of Canada and is not tailored to the needs of the recipient. To the extent that the information contained herein references securities of an issuer incorporated, formed or created under the laws of Canada or a province or territory of Canada, any trades in such securities must be conducted through a dealer registered in Canada or, alternatively, pursuant to a dealer registration exemption. No securities commission or similar regulatory authority in Canada has reviewed or in any way passed upon these materials; the information contained herein or the merits of the securities described herein and any representation to the contrary is an offence. In Canada, this publication is distributed by UBS Investment Management Canada Inc. China: This report and any offering material such as term sheet, research report, other product or service documentation or any other information (the "Material") sent with this report was done so as a result of a request received by UBS from you and/or persons entitled to make the request on your behalf. Should you have received the material erroneously, UBS asks that you kindly delete it and inform UBS immediately. This report is prepared by UBS Switzerland AG or its offshore subsidiary or affiliate (collectively as "UBS Offshore"). UBS Offshore is an entity incorporated out of China and is not licensed, supervised or regulated in China; its current ownership is carried out by UBS Global Wealth Management. The recipient should not use this document or otherwise rely on any of the information contained in this report in making investment decisions and UBS takes no responsibility in this regard. Czech Republic: UBS is not a licensed bank in the Czech Republic and thus is not allowed to provide regulated banking or investment services in the Czech Republic. This communication and/or material is distributed for marketing purposes and constitutes a "Commercial Message" under the laws of Czech Republic institution to banking and/or investment services. Please notify UBS if you do not wish to receive any further correspondence. Denmark: This publication is not intended to constitute a public offer under Danish law. It is distributed only for information purposes to clients of UBS Europe SE, Denmark Branch, filial af UBS Europe SE, with place of business at Sankt Annae Plads 13, 1250 Copenhagen, Denmark registered with the Danish Commerce and Companies Agency, under No 38174233. UBS Europe SE, Denmark Branch, filial af UBS Europe SE is subject to the joint supervision of the European Central Bank, the German Central Bank (Deutsche Bundesbank), the German Federal Financial Services Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufschicht, "BaFin"), as well as of the Danish Financial Supervisory Authority (Finanstilsynet), to which this publication has not been submitted for approval. UBS Europe SE is a credit institution constituted under German law in the form of a Societas Europaea duly authorized by BaFin. Egypt: Securities or other investment products are not being offered or sold by UBS to the public in Egypt and they have not been and will not be registered with the Egyptian Financial Regulatory Authority (FRA). France: This publication is not intended to constitute a public offer under French law, it does not constitute a personal recommendation as it is distributed only for information purposes to clients of UBS Europe SE Succursale de France (a branch of UBS Europe SE), having its registered office at 39 rue du Colleese, 75008 Paris, France registered with the "Registre du Commerce et des Sociétés" of Paris under N°844 425 629. UBS Europe SE Succursale de France is subject to the joint supervision of the European Central Bank, the German Central Bank (Deutsche Bundesbank), the German Federal Financial Services Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufschicht, "BaFin") and supervised jointly by the European Central Bank, the German Central Bank (Deutsche Bundesbank) and BaFin, to which this publication has not been submitted for approval. Hong Kong SAR: This publication is distributed to clients of UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBS AG Hong Kong Branch by UBC's Commercial Services有限责任公司(China) Ltd., Bocenheimer Landstrasse 2-4, 60306 Frankfurt am Main. UBS Europe SE is a credit institution constituted under German law in the form of a Societas Europaea duly authorized by BaFin. Germany: This publication is not intended to constitute a public offer under German law. It is distributed only for information purposes to clients of UBS Europe SE Germany with place of business at Bockenheimer Landstrasse 2-4, 60306 Frankfurt am Main. UBS Europe SE is a credit institution constituted under German law in the form of a Societas Europaea duly authorized by BaFin. Germany: This publication is not intended to constitute a public offer under German law in the form of a Societas Europaea GmbH (Bundesanstalt für Finanzdienstleistungsaufschicht, "BaFin") and supervised jointly by the European Central Bank, the German Central Bank (Deutsche Bundesbank) and BaFin, to which this publication has not been submitted for approval. The Company's Annual Report on Subsidiaries of Subsidiaries for each year includes information about annual reports for subsidiaries during the period preceding the date of distribution of the research report with respect to investment banking and/or non-investment banking securities-related services and/or non-securities services. The Company's Annual Report on Subsidiaries for each year includes information about annual reports for subsidiaries during the period preceding the date of distribution of the research report with respect to investment banking and/or non-investment banking securities-related services and/or non-securities services. The Company's Annual Report on Subsidiaries for each year includes information about annual reports for subsidiaries during the period preceding the date of distribution of the research report with respect to investment banking and/or non-investment banking securities-related services. The Company's Annual Report on Subsidiaries for each year includes information about annual reports for subsidiaries during the period preceding the date of distribution of the research report with respect to investment banking and/or non-investment banking securities-related services and/or non-securities services. The Company's Annual Report on Subsidiaries for each year includes information about annual reports for subsidiaries during the period preceding the date of distribution of the research report with respect to investment banking and/ or non-investment banking securities-related services and/or non-securities services. The Company's Annual Report on Subsidiaries for each year includes information about annual reports for subsidiaries during the period preceding the date of distribution of the research report with respect to investment banking and/or non-investment banking securities-related services and/or non-securities services. The Company's Annual Report on Subsidiaries for each year includes information about annual reports for subsidiaries during the period preceding the date
-
-to buy or to sell any securities or products. The relevant investments will be subject to restrictions and obligations on transfer as set forth in the Material, and by receiving the Material you undertake to comply fully with such restrictions and obligations. You should carefully study and ensure that you understand and exercise due care and discretion in considering your investment objective, risk appetite and personal circumstances against the risk of the investment. You are advised to seek independent professional advice in case of doubt. Any and all advice provided on and/or trades executed by UBS pursuant to the Material will only have been provided upon your specific request or executed upon your specific instructions, as the case may be, and may be deemed as such by UBS and you. Israel: UBS is a premier global financial firm offering wealth management, asset management and investment banking services from its headquarters in Switzerland and its operations in over 50 countries worldwide to individual, corporate and institutional investors. This publication is intended for information only and is not intended as an offer to buy or solicitation of an offer. Furthermore, this publication is not intended as an investment advice. Nothing contrary to the above, no action has been, or will be taken in Israel that would permit an offering of the product(s) mentioned in this document or a distribution of this document to the public in Israel. In particular, this document has not been reviewed or approved by the Israeli Securities Authority. The product(s) mentioned in this document is/are being offered to a limited number of sophisticated investors who qualify as one of the investors listed in the first supplement to the Israeli Securities Law, 5728-1968. This document may not be reproduced or used for any other purpose, nor be furnished to any other person other than those to whom copies have been sent. Anyone who purchases the product(s) mentioned herein shall do so for its own benefit and for its own account and not with the aim or intention of distributing or offering the product(s) to other parties. Anyone who purchases the product(s) shall do so in accordance with its own understanding and discretion and after it has received any relevant financial, legal, business, tax or other advice or opinion required by it in connection with such purchase(s). The word "advice" and/or any of its equivalent terms shall be read and construed in conjunction with the definition of the term "investment marketing" as defined under the Israeli Regulation of Investment Advice, Investment Marketing and Portfolio Management Law. The Swiss laws and regulations require a number of mandatory disclosures to be made in independent financial research reports or recommendations. Pursuant to the Swiss Financial Market Infrastructure Act and the Financial Market Infrastructure Ordinance-FINMA, banks must disclose the percentage of voting rights they hold in companies being researched, if these holdings are equal to or exceed the statutory thresholds. In addition, the Directives on the Independence of Financial Research, issued by the Swiss Bankers Association, mandate a number of disclosures, including the disclosure of potential conflicts of interest, the participation within previous 12 months in any securities issues on behalf of the company being researched, as well as the fact that remuneration paid to the financial analysts is based generally upon the performance of (i) the new issues department or investment banking, or (ii) securities trading performance (including proprietary trading) or sales. Italy. This publication is not intended to constitute a public offer under Italian law. It is distributed only for information purposes to clients of UBS Europe SE, Succursale Italia, with place of business at Via del Vecchio Politecnico, 3-20121 Milano. UBS Europe SE, Succursale Italia is subject to the joint supervision of the European Central Bank, the German Central Bank (Deutsche Bundesbank), the German Federal Financial Services Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufschäft, "BaFin"), as well as of the Bank of Italy (Banca d'Italia) and the Italian Financial Markets Supervisory Authority (CONSOB - Companione Nazionale per le Società e la Borsa), to which this publication has not been submitted for approval. UBS Europe SE is a credit institution constituted under German law in the form of a Societas Europaea, duly authorized by BaFin. Japan: This report is solely distributed in Japan by UBS SuMi TRUST Wealth Management Co., Ltd, Financial Instruments Dealer, Director-General of Kanto Local Finance Bureau (Kinsho) No. 3233, a member of the Japan Securities Dealers Association, Financial Futures Association of Japan, Japan Investment Advisers Association. UBS SuMi TRUST Wealth Management Co., Ltd will not distribute or forward this report outside Japan. Jersey: UBS AG, Jersey Branch, is regulated and authorized by the Jersey Financial Services Commission for the conduct of banking, funds and investment business. Where services are provided from outside Jersey, they will not be covered by the Jersey regulatory regime. UBS AG, Jersey Branch is a branch of UBS AG a public company limited by shares, incorporated in Switzerland whose registered offices are at Aeschenvorstadt 1, CH-4051 Basel and Bahnhofstrasse 45, CH 8001 Zurich. UBS AG, Jersey Branch's principal place of business is 1FC Jersey, St Heller, Jersey, JE2 3BX Luxembourg: This publication is not intended to constitute a public offer under Luxembourg law. It is distributed only for information purposes to clients of UBS Europe SE, Luxembourg Branch ("UBS Luxembourg", R.C.S. Luxembourg n° B209123, with registered office at 33A, Avenue J. F. Kennedy, L-185S Luxembourg. UBS Europe SE is a credit institution constituted under German law in the form of a Societas Europaea (HRB n° 107046), with registered office at Bockenheimer Landstrasse 2-4, D-60306 Frankfurt am Main, Germany, duly authorized by the German Federal Financial Services Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufschäft, "BaFin") and subject to the joint prudential supervision of BaFin, the European Central Bank and the central bank of Germany (Deutsche Bundesbank). UBS Luxembourg is furthermore supervised by the Luxembourg prudential supervisory authority (Commission de Surveillance du Secteur Financier), in its role as host member state authority. This publication has not been submitted for approval to any public supervisory authority. Malaysia: This communication and any offering material term sheet, research report, other product or service documentation or any other information (the "Material") sent with this communication was done so as a result of a request received by UBS from you and/or persons entitled to make the request on your behalf. Should you have received the Material erroneously, UBS asks that you kindly delete/destroy the communication and material and inform UBS immediately. The Material, where provided, was provided for your information only and is not further distributed in whole or in part into your jurisdiction without the consent of UBS. The Material may not have been reviewed, approved, disapproved, or otherwise regarding the rendering of (i) portfolio management services; (ii) securities investment advisory services, analysis and issuance of individual investment recommendations; and (iii) anti-money laundering and terrorism financing matters. This UBS publication or any material related thereto is addressed only to Sophisticated or Institutional Investors located in Mexico. Research reports only reflect the views of the analysts responsible for the report. The compensation of the analyst(s) who prepared this report is determined exclusively by research management and senior management of any entity of UBS Group to which such analysis(s) render(s) services. Monaco: This document is not intended to constitute a public offering or a comparable solicitation under the Principality of Monaco laws, but might be made available for information purposes to clients of UBS (Monaco) S.A., a regulated bank having its registered office at 2 avenue de Grande Bretagne 98000 Monaco operating under a banking license granted by "Autorité de Contrôle Présidentiel et DéRéolution" (ACPR) and the Monegasque government which authorizes the provision of banking services in Monaco. UBS (Monaco) S.A. is also licensed by the "Commission de Contrôle des Activités Financières" (CCAF) to provide investment services in Monaco. The latter has not approved this publication. Philippines: This communication was done so as a result of a request received by UBS from you and/or persons entitled to make the request on your behalf. Should you have received the Material erroneously, UBS asks that you kindly delete/destroy the communication and material and inform UBS immediately. The Material may not have been submitted for publication in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor is it published in Spain nor
-
-Information and opinions are subject to changes without notice. Past performance of investments (whether simulated or actual) is not necessarily an indicator of future results. Forward looking data is based on estimates that are subject to changes. Should the currency of a financial product or service not match your reference currency, performance may rise or fall due to currency fluctuations. UBS Switzerland AG and/or other members of the UBS Group may have a position in and may make a purchase and/or sale of any of the securities or other financial instruments mentioned in this document While statements that constitute "forward-looking statements", including, but not limited to, statements relating to our future business development represent UBS judgments and future expectations concerning the development of our business, a number of risks, uncertainties and other important factors could cause actual developments and results to differ materially from our expectations. This document may not be forwarded, reproduced, redistributed or republished for any purpose without the written permission of UBS Saudi Arabia. Source for all data and charts (if not indicated otherwise) is UBS Switzerland AG. Singapore: Where applicable, this material is distributed in Singapore by UBS AG, Singapore Branch, which is licensed by the Monetary Authority of Singapore under the Banking Act 1970 to carry on banking business. UBS AG is incorporated in Switzerland with limited liability. UBS AG has a branch registered in Singapore (UEN S98FC5560C). This material has been prepared and issued for distribution in Singapore to institutional investors, accredited investors and expert investors, UBS AG is exempted from complying with certain requirements under the Financial Advisers Act 2001 (the "FAA"), the FAR and the relevant Notices and Guidelines issued thereunder, in respect of any financial advisory service which UBS AG may provide to you. These include exemptions from complying with: Section 34 of the FAA (pursuant to Regulation 33(1) of the FAR); Section 36 of the FAA (pursuant to Regulation 34(1) of the FAR); and Section 45 of the FAA (pursuant to Regulation 35(1) of the FAR). Singapore recipients and clients of UBS AG, Singapore Branch should contact UBS AG, Singapore Branch for any matters arising from, or in connection with, this material. Where applicable, this communication and any offering material term sheet, research report, other product or service documentation or any other information (the "Material") sent with this communication was done so as a result of a request received by UBS from you and/or persons entitled to make the request on your behalf. Should you have received the Material erroneously, UBS asks that you kindly delete/destroy the communication and material and inform UBS immediately. The Material, where provided, was provided for your information only and is not to be further distributed in whole or in part in or into your jurisdiction without the consent of UBS. The Material may not have been provided upon your specific request or executed upon your specific instructions, as the case may be, and may be deemed as such by UBS and you. Spain: This report is distributed in Spain by UBS AG, Sucursal en España, authorized under number 1460 in the Register by the Banco de España. Sweden: This publication is not intended to constitute a public offer under Swedish law. It is distributed only for information purposes to clients of UBS Europe SE, Sweden Bankfilial, with place of business at Regeringsgatan 38, 11153 Stockholm, Sweden, registered with the Swedish Companies Registration Office under Reg. No 516406-1011. UBS Europe SE, Sweden Bankfilial is subject to the joint supervision of the European Central Bank, the German Central Bank (Deutsche Bundesbank), the German Federal Financial Services Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufsicht, "BaFin"), as well as of the Swedish supervisory authority (Finansinspektionen), to which this publication has not been submitted for approval. UBS Europe SE is a credit institution constituted under German law in the form of a Societas Europaea, duly authorized by BaFin. Taiwan: This material is provided by UBS AG, Taipei Branch in accordance with laws of Taiwan, in agreement with or at the request of clients/prospects. Thailand: This communication and any offering material, term sheet, research report, other product or service documentation or any other information (the "Material") sent with this communication were done so as a result of a request received by UBS from you and/or persons entitled to make the request on your behalf. Should you have received the Material erroneously, UBS asks that you kindly delete/destroy the communication and Material and inform UBS immediately. The Material, where provided, was provided for your information only and is not to be further distributed in whole or in part in or into your jurisdiction without the consent of UBS. The Material may not have been reviewed, approved, disapproved, endorsed, published upon your specific request or executed upon your specific instructions, as the case may be, and may be deemed as such by UBS and you. Spain: This material is provided by UBS AG, Taipei Branch in accordance with laws of Taiwan, in agreement with or at the request of clients/prospects. Thailand: This communication and any offering material, term sheet, research report, other product or service documentation or any other information (the "Material") sent with this communication were done so as a result of a request received by UBS from you and/or persons entitled to make the request on your behalf. Should you have received the Material erroneously, UBS asks that you kindly delete/destroying the communication and Material and inform UBS immediately. The Material, where provided, was provided for your information only and is not to be further distributed in whole or in part in or into your jurisdiction without the consent of UBS. The Material may not have been reviewed, approved, disapproved, endorsed, published upon your specific instructions, as the case may be, and may be deemed as such by UBS and you. Taiwan: This material is provided by UBS AG, Taipei Branch in accordance with laws of Taiwan, in agreement with or at the request of clients/prospects. Thailand: This communication and any offering material, term sheet, research report, other product or service documentation or any other information (the "Material") sent with this communication were done so as a result of a request received by UBS from you and/or persons entitled to make the request on your behalf. Should you have received the Information and opinions are subject to changes without notice. Past performance of investments (whether simulated or actual) is not necessarily an indicator of future results. Forward looking data is based on estimates that are subject to changes. Should the currency of a financial product or service not match your reference currency, performance may rise or fall due to currency fluctuations. UBS Switzerland AG and/or other members of the UBS Group may have a position in and may make a purchase and/or sale of any of these instruments mentioned in this document while being involved in a transaction with a third party.
-
-© UBS 2026. The key symbol and UBS are among the registered and unregistered trademarks of UBS. All rights reserved.
-
-# Credit Suisse Wealth Management Disclaimer
-
-This disber must be read in conjunction with "Risk information" and "Important Information About Sustainable Investing Strategies" sections of the Global Wealth Management Disclaimer above. You receive this document in your capacity as a client of Credit Suisse Wealth Management. Your personal data will be processed in accordance with the Credit Suisse privacy statement accessible at your domicile through the official Credit Suisse website https://www.credit-suisse.com. In order to provide you with marketing materials concerning our products and services, UBS Group AG and its subsidiaries may process your basic personal data (i.e. contact details such as name, e-mail address) until you notify us that you no longer wish to receive them. You can opt out from receiving these materials at any time by informing your Relationship Manager.
-
-Except as otherwise specified herein and/or depending on the local Credit Suisse entity from which you are receiving this report, this report is distributed by UBS Switzerland AG, authorised and regulated by the Swiss Financial Market Supervisory Authority (FINMA). Saudi Arabia: This document is being distributed by Credit Suisse Saudi Arabia I Part of UBS Group (CR Number 1010228645, NUN Number 7001515373), duly licensed and regulated by the Saudi Arabian Capital Market Authority pursuant to License Number 08104-37 dated 23/03/1429H corresponding to 21/03/2008AD. Credit Suisse Saudi Arabia's principal place of business is at King Khaled Road, Laysen Valley, Building number 6, 12329-2376, Riyadh, Saudi Arabia. Website: https://www.credit-suisse.com/sa/en/cssa.html.
-
-© UBS 2026. The key symbol and UBS are among the registered and unregistered trademarks of UBS. All rights reserved.
-
-![](images/683a0012b26a8a636f9c4a74885a9c8c1221a58dfe702ae0d3eb127a9e8fc6b9.jpg)
-
-# UBS
-
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
-
-更多一手调研纪要和海外投行研报数据加V：shuimu2026

@@ -34,15 +34,7 @@ China Internet & New Media
 
 # Jialong Shi - NIHK
 
-Jialong.shi@nomura.com
-
-+852 2252 1409
-
 # Rachel Guo - NIHK
-
-rachel.guo@nomura.com
-
-+852 2252 1400
 
 representing over $3\%$ of the GTV.
 
@@ -56,13 +48,11 @@ A major initiative is the upcoming launch of a standalone local service app like
 
 The experts see Meituan as the sole primary competitor, noting that Douyin has already secured critical market/mind shares to shift the landscape towards an eventual duopoly with Meituan. While Alibaba (BABA US, Buy)-backed Amap has attempted to enter the market, the experts believe it lacks the local ground-force capabilities to pose a serious threat.
 
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
 
-Fig. 1: Schedule for Nomura China Internet insight 2026 expert call series   
+Fig. 1: Schedule for Nomura China Internet insight 2026 expert call series
 
 <table><tr><td>#</td><td>Date</td><td>Time</td><td>Topic</td><td>Speaker Bio</td></tr><tr><td>1</td><td>Wed, 28 Jan</td><td>10:00-11:00</td><td>Douyin local service: will it try to grab more market shares?</td><td>Expert from ByteDance local service with a focus on KOL management</td></tr><tr><td>2</td><td>Fri, 30 Jan</td><td>16:00-16:30</td><td>OTA: How do hoteliers view the anti-trust investigation</td><td>Owner of several standalone hotels in Guangdong province with significant reliance on OTA</td></tr><tr><td>3</td><td>Fri, 30 Jan</td><td>16:30-17:00</td><td>OTA: How do hoteliers view the anti-trust investigation</td><td>Owner of several standalone hotels in Sichuan province with significant reliance on OTA</td></tr><tr><td>4</td><td>Fri, 30 Jan</td><td>17:00-18:00</td><td>Douyin local service (with a different expert): outlook of 2026</td><td>Expert from ByteDance local service in charge of local hotel and travel business</td></tr><tr><td>5</td><td>Tue, 3 Feb</td><td>10:00-11:00</td><td>Tik Tok expert: the challenges and opportunities in 2026 for cross border ecommerce</td><td>Operation manager from TikTok Shop</td></tr><tr><td>6</td><td>Tue, 3 Feb</td><td>16:30-17:30</td><td>China travel industry: taking pulse on the strength of travel during CNY holiday 2026 *CPT Eligible*</td><td>Mr. Lei Wang, Head of data intelligence division, Flights Management</td></tr><tr><td>7</td><td>Wed, 4 Feb</td><td>10:00-11:00</td><td>Shein: the growth and competition outlook in overseas markets</td><td>Manager from Shein&#x27;s brands&#x27; operation unit</td></tr><tr><td>8</td><td>Thurs, 5 Feb</td><td>16:00-17:00</td><td>AI music: a disruptor or a savior to the music-streaming industry</td><td>Expert works on AI music LLM at a high-tech company</td></tr><tr><td>9</td><td>Thurs, 5 Feb</td><td>17:00-18:00</td><td>Online healthcare: GLP-1 online and offline sales trend</td><td>Expert is from a top Chinese pharmaceutical company in charge of the sales channels</td></tr><tr><td>10</td><td>Fri, 6 Feb</td><td>10:00-11:00</td><td>Xiaohongshu (XHS): business updates</td><td>Expert serving as an operation manager of Xiaohongshu</td></tr><tr><td>11</td><td>Fri, 6 Feb</td><td>17:00-18:00</td><td>Short drama: the industry status quo and future growth drivers</td><td>Expert is from China&#x27;s No 1 short-drama platform, Red Fruit, which is owned by ByteDance</td></tr></table>
 
-Source: Nomura Research
 
 # Appendix A-1
 
@@ -177,11 +167,3 @@ An individual name printed next to NOI on the front page of a research report in
 The Nomura Group manages conflicts with respect to the production of research through its compliance policies and procedures (including, but
 
 not limited to, Conflicts of Interest, Chinese Wall and Confidentiality policies) as well as through the maintenance of Chinese Walls and employee training.
-
-Additional information regarding the methodologies or models used in the production of any investment recommendations contained within this document is available upon request by contacting the Research Analysts of Nomura listed on the front page. Disclosures information is available upon request and disclosure information is available at the Nomura Disclosure web page:
-
-http://go.nomuranow.com/research/m/Disclosures
-
-Copyright © 2026 Nomura International (Hong Kong) Ltd., Hong Kong. All rights reserved.
-
-更多一手调研纪要和海外投行研报数据加V：shuimu2026

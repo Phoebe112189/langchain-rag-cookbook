@@ -1,0 +1,1753 @@
+{
+  "status": "ok",
+  "doc_id": "76597dde3551",
+  "doc_id_v2": "25b8c1314ce0ae70a8eb",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "76597dde3551b46887300d8654fbe6b2bbf1710ae67f01c48bd014c9de679d8e",
+  "source_path_canonical": "documents/研报/ah股/中国实地考察-核心行业_能源与科技-key sectors_ energy and tech/中国实地考察-核心行业_能源与科技-key sectors_ energy and tech.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国实地考察-核心行业_能源与科技-Key sectors_ energy and tech",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国实地考察-核心行业_能源与科技-Key sectors_ energy and tech/中国实地考察-核心行业_能源与科技-Key sectors_ energy and tech.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国实地考察-核心行业_能源与科技-Key sectors_ energy and tech/中国实地考察-核心行业_能源与科技-Key sectors_ energy and tech+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国实地考察-核心行业_能源与科技-Key sectors_ energy and tech/中国实地考察-核心行业_能源与科技-Key sectors_ energy and tech+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China on the ground—Feb 2026: Key sectors: energy and tech",
+  "subtitle": "Market focus remains on energy and tech",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "fallback_mtime:2026-04-22",
+  "publish_date_iso": "2026-04-22T09:46:36+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1776851196,
+  "ingest_time": 1776855816,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 22,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 205,
+      "header": 33,
+      "footer": 41,
+      "image": 13,
+      "table": 10,
+      "aside_text": 2,
+      "list": 7
+    },
+    "table_count": 10,
+    "image_count": 13,
+    "text_count": 205,
+    "list_count": 7
+  },
+  "tickers": [
+    "AVGO",
+    "ESS",
+    "FANG",
+    "MAR",
+    "MOS",
+    "YUM"
+  ],
+  "primary_ticker": "MAR",
+  "causal_signals": [
+    "cost",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "better"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_6e609674",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TEAM",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Our monthly series provides investors with first-hand, on-the-ground knowledge on China by leveraging UBS's extensive onshore coverage and presence. In addition to feedback from various field trips UBS conducted in China, we present a sector heat map based on company visits and crowding factors from UBS's Quant team.",
+      "evidence_span": {
+        "start": 64,
+        "end": 383
+      },
+      "section_path": "Key sectors: energy and tech",
+      "section_heading": "Key sectors: energy and tech",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "team"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.487,
+        "calibrated": 0.4875,
+        "final": 0.4875
+      },
+      "industry_context": {
+        "ticker": "TEAM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_005_88901a7a",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MAR",
+      "object": "risk_scenario",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "For the energy sector, we visited Dajin's new facility and remain upbeat on share gains and margin improvement. Regarding tech, price hikes could vary across products with thyristors likely to see the highest upside given the niche market and a potential challenge for auto grade IGBT due to high cost-sensitive auto OEM",
+      "evidence_span": {
+        "start": 427,
+        "end": 747
+      },
+      "section_path": "Market focus remains on energy and tech",
+      "section_heading": "Market focus remains on energy and tech",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech",
+        "cost"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "remain upbeat on share gains",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6906,
+        "calibrated": 0.683,
+        "final": 0.683
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_ff987de8",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "YUM",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "s in January), while companies investors most wanted to meet were NetEase Cloud Music (Weak 2H results, but music subscription outlook on track), Guizhou Aviation Technical, Yum China, Bilibili, ACMR, AMEC, Pony.ai, Robosense, Sieyuan and Proya.",
+      "evidence_span": {
+        "start": 1067,
+        "end": 1313
+      },
+      "section_path": "Market focus remains on energy and tech",
+      "section_heading": "Market focus remains on energy and tech",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "yum"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.13,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "music subscription outlook on track), Guizhou Aviation Technical, Yum China, Bilibili, ACMR, AMEC, Pony.ai, Robosense, Sieyuan",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "YUM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_4d1199d0",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "HAS",
+      "object": "capacity",
+      "value": "500",
+      "numeric_value": 500.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Utilities: after visiting Dajin's new facility in Tangshan, we remain upbeat on share gains and margin improvement. The new facility has a designed capacity of 500kt;",
+      "evidence_span": {
+        "start": 1329,
+        "end": 1495
+      },
+      "section_path": "Major trips",
+      "section_heading": "Major trips",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.0833,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "margin improvement. The new facility has a designed capacity of 500kt",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_6247886d",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "HAS",
+      "object": "capacity",
+      "value": "-202",
+      "numeric_value": -202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "construction was completed at end-2025 with ramp-up under way. Management estimates a Rmb18-20bn overseas offshore order backlog in 2026 from Rmb9-10bn in 2025. It said it has won new orders from overseas customers as overseas competitors struggle to deliver due to capacity shortages.",
+      "evidence_span": {
+        "start": 1495,
+        "end": 1782
+      },
+      "section_path": "Major trips",
+      "section_heading": "Major trips",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "construction was completed at end-2025 with ramp-up under way. Management estimates a Rmb18-20bn overseas offshore order backlog in 2026 from Rmb9-10bn in 2025. It said it has won new orders from over",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8154,
+        "calibrated": 0.8028,
+        "final": 0.8028
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_595bd040",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "MAR",
+      "object": "causal_claim",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Tech: key takeaways: 1) price hikes for power discrete and analog products are driven by inflated costs due to tight foundry supply, rising commodity prices and improving demand due to Nexperia's substitute, AIDCs and downstream restocking;",
+      "evidence_span": {
+        "start": 1783,
+        "end": 2023
+      },
+      "section_path": "Major trips",
+      "section_heading": "Major trips",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "tech",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "improving demand due to Nexperia's substitute, AIDCs",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7868,
+        "calibrated": 0.7753,
+        "final": 0.7753
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_a79ba370",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "COST",
+      "object": "risk_scenario",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) price hikes to vary across products with thyristors likely to see the highest upside given the niche market and a potential challenge for auto grade IGBT due to high cost-sensitive auto OEMs;",
+      "evidence_span": {
+        "start": 2023,
+        "end": 2218
+      },
+      "section_path": "Major trips",
+      "section_heading": "Major trips",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_0a5bb3c2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 3) sustainability of price hikes is being debated, but companies are generally optimistic about the growth potential from AIDC and ESS demand.",
+      "evidence_span": {
+        "start": 2218,
+        "end": 2366
+      },
+      "section_path": "Major trips",
+      "section_heading": "Major trips",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "ess"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "and 3) sustainability of price hikes is being debated,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_d0184480",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "$6b",
+      "numeric_value": 6.0,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Industrial: we visited CIMC Raffles, a subsidiary of CIMC, that is mainly engaged in offshore engineering (OE) in Yantai. We think a robust OE order backlog of over US$6bn should underpin CIMC's revenue recognition over the next three years. The company believes that with more EPC projects and domestic substitution, OE",
+      "evidence_span": {
+        "start": 2367,
+        "end": 2687
+      },
+      "section_path": "Major trips",
+      "section_heading": "Major trips",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Industrial: we visited CIMC Raffles, a subsidiary of CIMC, that is mainly engaged in offshore engineering (OE) in Yantai. We think a robust OE order backlog of over US$6bn should underpin CIMC's reven",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_54f685d0",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "HAS",
+      "object": "risk_scenario",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "GPM has upside potential.",
+      "evidence_span": {
+        "start": 2687,
+        "end": 2714
+      },
+      "section_path": "Major trips",
+      "section_heading": "Major trips",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6189,
+        "calibrated": 0.6142,
+        "final": 0.6142
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_d7a6c396",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "banks fading",
+      "evidence_span": {
+        "start": 2736,
+        "end": 2750
+      },
+      "section_path": "Heat map: tech hot; banks fading",
+      "section_heading": "Heat map: tech hot; banks fading",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.2932,
+        "calibrated": 0.3015,
+        "final": 0.3015
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_3ef1bb68",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Leveraging company visit data and crowding factors from UBS's Quant Research team, we gauge shifts in investor interest among sectors. In February, the top three sectors gaining investor meeting/visit share among overall company visits were tech hardware, pharmaceuticals and semis. In addition, based on UBS Quant's pro",
+      "evidence_span": {
+        "start": 2751,
+        "end": 3071
+      },
+      "section_path": "Heat map: tech hot; banks fading",
+      "section_heading": "Heat map: tech hot; banks fading",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "tech",
+        "team"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "crowding factors from UBS's Quant Research team, we gauge shifts in investor interest among sectors. In February, the top three sectors gaining investor meeting/visit share among overall company visit",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.487,
+        "calibrated": 0.4875,
+        "final": 0.4875
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_c64ace1b",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "FANG",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Cathy Fang, PhD",
+      "evidence_span": {
+        "start": 3431,
+        "end": 3447
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "fang"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "FANG",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_b5d67580",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TECH",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Theme</td><td>Sector</td><td>Location</td></tr><tr><td>Dajin reverse roadshow</td><td>Energy</td><td>Tangshan</td></tr><tr><td>Power Analog Semi tour</td><td>Tech</td><td>Wuxi, Yangzhou,Suzhou,Shuimin2026V:</td></tr><tr><td>Deep Sea tour</td><td>Industrial</td><td>Yantai</td></tr></table>",
+      "evidence_span": {
+        "start": 3516,
+        "end": 3821
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "<table><tr><td>Theme</td><td>Sector</td><td>Location</td></tr><tr><td>Dajin reverse roadshow</td><td>Energy</td><td>Tangshan</td></tr><tr><td>Power Analog Semi tour</td><td>Tech</td><td>Wuxi, Yangzhou",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "TECH",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_30adf6e9",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TECH",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "hange in each sector's investor visit share, which we believe indicates shifts in investor interest among sectors. In February, tech hardware, pharmaceuticals and semis recorded the highest proportional MoM increases in company visits, while banks, capital goods and healthcare equipment & services recorded the highest",
+      "evidence_span": {
+        "start": 4162,
+        "end": 4482
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "healthcare equipment & services recorded the highest",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.487,
+        "calibrated": 0.4875,
+        "final": 0.4875
+      },
+      "industry_context": {
+        "ticker": "TECH",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_030_3b84e41c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TEAM",
+      "object": "observed_metric",
+      "value": "-30",
+      "numeric_value": -30.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We further combine the company visit data with the crowding factor (proprietary data from UBS's Quant Research team). Crowding scores range from -30 (short-crowded) to 30 (long-crowded). In February, pharmaceuticals, consumer durables & apparel and energy recorded MoM increases in company visits and their crowding scor",
+      "evidence_span": {
+        "start": 4671,
+        "end": 4991
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "team"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "TEAM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_0a8466c0",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "es remained in negative territory. Conversely, banks, materials and capital goods, which showed a large proportional decline in company visits, remained relatively crowded.",
+      "evidence_span": {
+        "start": 4991,
+        "end": 5164
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "es remained in negative territory. Conversely, banks, materials",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.487,
+        "calibrated": 0.4875,
+        "final": 0.4875
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_033_995246aa",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "PMI Figure 5: China's manufacturing PMI in February down 0.3ppt MoM",
+      "evidence_span": {
+        "start": 5247,
+        "end": 5315
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_34f7a49e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "-25",
+      "numeric_value": -25.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td></td><td>%</td><td>Feb-25</td><td>Mar-25</td><td>Apr-25</td><td>May-25</td><td>Jun-25</td><td>Jul-25</td><td>Aug-25</td><td>Sep-25</td><td>Oct-25</td><td>Nov-25</td><td>Dec-25</td><td>Jan-26</td><td>Feb-26</td><td>MoM</td></tr><tr><td rowspan=\"9\">Manufacturing</td><td>PMI</td><td>50.2</td><td>50.5</td><t",
+      "evidence_span": {
+        "start": 5399,
+        "end": 5719
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_c270a640",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "49.0",
+      "numeric_value": 49.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d>49.0</td><td>49.5</td><td>49.7</td><td>49.3</td><td>49.4</td><td>49.8</td><td>49.0</td><td>49.2</td><td>50.1</td><td>49.3</td><td>49.0</td><td>-0.3</td></tr><tr><td>New order</td><td>51.1</td><td>51.8</td><td>49.2</td><td>49.8</td><td>50.2</td><td>49.4</td><td>49.5</td><td>49.7</td><td>48.8</td><td>49.2</td><td>50.8<",
+      "evidence_span": {
+        "start": 5719,
+        "end": 6039
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:36+00:00",
+        "observation_time": 1776851196
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "d>49.0</td><td>49.5</td><td>49.7</td><td>49.3</td><td>49.4</td><td>49.8</td><td>49.0</td><td>49.2</td><td>50.1</td><td>49.3</td><td>49.0</td><td>-0.3</td></tr><tr><td>New order</td><td>51.1</td><td>51",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "s. As per our company visits, technology hardware & equipment recorded the largest increase in investor meeting/visit share in February and banks the largest decline. According to UBS's China Corporate Access team, the tech, energy and consumer sectors in China led investor visits in February (tech, financials and auto",
+      "evidence_span": {
+        "start": 747,
+        "end": 1067
+      },
+      "section_path": "Market focus remains on energy and tech",
+      "section_heading": "Market focus remains on energy and tech",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.1388,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "s. As per our company visits, technology hardware & equipment recorded the largest increase in investor meeting/visit share in February",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "prietary crowding factor data, pharmaceuticals and consumer durables & apparel appeared uncrowded while recording MoM increases in company visits. Conversely, banks showed the highest decline in company visits, and the crowding factor was also tilted to the long side in February.",
+      "evidence_span": {
+        "start": 3071,
+        "end": 3352
+      },
+      "section_path": "Heat map: tech hot; banks fading",
+      "section_heading": "Heat map: tech hot; banks fading",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0667,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "the crowding factor was also tilted to the long side in February.",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Industrial",
+      "evidence_span": {
+        "start": 3372,
+        "end": 3383
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "UBS's Quant Research team provides an institutional field trip dataset for A-share companies, which we view as a useful broad indicator of investor interest in specific companies/sectors. We aggregate the number of visits to a single company at the sector level and calculate the share of each sector. We track the MoM c",
+      "evidence_span": {
+        "start": 3842,
+        "end": 4162
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0286,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "UBS's Quant Research team provides an institutional field trip dataset for A-share companies, which we view as a useful broad indicator of investor interest in specific companies/sectors. We aggregate",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "proportional decreases.",
+      "evidence_span": {
+        "start": 4482,
+        "end": 4506
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/90f6b005f1ee234671d849380bde15b840a3dc6e9ea4e746954e61de96053b18.jpg)",
+      "evidence_span": {
+        "start": 4508,
+        "end": 4588
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/161c0e9b8c4b371352e92c503b8066817bffcd8ede6edb7a6b4be3ba13ab3f14.jpg)",
+      "evidence_span": {
+        "start": 4590,
+        "end": 4670
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/369f28e47ce802fab14831bfd744c6a2797788e534479d2db1134a491a808999.jpg)",
+      "evidence_span": {
+        "start": 5166,
+        "end": 5246
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/8aa2982d439a5891a97dd66c228d51a8ac9957f9e10a0b7bcbe917e22e004aaf.jpg)",
+      "evidence_span": {
+        "start": 5317,
+        "end": 5397
+      },
+      "section_path": "Sector heat map",
+      "section_heading": "Sector heat map",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 6,
+      "RISK_SCENARIO_FACT": 3,
+      "OBSERVED_METRIC_FACT": 8,
+      "SUPPLY_CHAIN_FACT": 2,
+      "CAUSAL_CLAIM_FACT": 1
+    },
+    "avg_fact_confidence": 0.6496,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 13,
+    "low_confidence_count": 7,
+    "observation_count": 9,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 6,
+    "fact_candidate_count": 260,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 2,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 1,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 9,
+      "EQUIPMENT_ORDER": 3,
+      "WHISPER_NUMBER": 2,
+      "CAPACITY_BOTTLENECK": 1
+    },
+    "section_index_count": 7,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 55,
+      "pattern_counts": {
+        "phone": 32,
+        "analyst_identity": 12,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 10,
+        "email": 10,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1,
+        "disclaimer": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China on the ground—Feb 2026: Key sectors: energy and tech",
+    "subtitle": "Market focus remains on energy and tech",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-22T09:46:36+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1776851196,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

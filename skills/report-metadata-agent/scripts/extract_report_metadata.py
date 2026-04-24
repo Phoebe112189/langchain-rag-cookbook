@@ -3179,7 +3179,6 @@ def extract_metadata_for_folder(
             ("md", md_path),
             ("content_list", content_path),
             ("layout", layout_path),
-            ("model", model_path),
         ]
         if p is None
     ]
@@ -3193,7 +3192,7 @@ def extract_metadata_for_folder(
     md_text = md_path.read_text(encoding="utf-8", errors="ignore")
     content_items = load_json(content_path)
     layout_obj = load_json(layout_path)
-    model_pages = load_json(model_path)
+    model_pages = load_json(model_path) if model_path else []
 
     if not isinstance(content_items, list):
         content_items = []
@@ -3352,7 +3351,7 @@ def extract_metadata_for_folder(
             "md": str(md_path),
             "content_list": str(content_path),
             "layout": str(layout_path),
-            "model": str(model_path),
+            "model": str(model_path) if model_path else "",
         },
         # --- Core identity fields ---
         "source": source_code,

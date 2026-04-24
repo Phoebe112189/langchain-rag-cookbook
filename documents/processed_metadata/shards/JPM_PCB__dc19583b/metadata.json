@@ -1,0 +1,1614 @@
+{
+  "status": "ok",
+  "doc_id": "47621234af57",
+  "doc_id_v2": "84c2b95f3033e733e39f",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "47621234af57f284d89cda9b66588b1cb3b165af50cd29471b4019d6623899d4",
+  "source_path_canonical": "documents/研报/ah股/jpm:亚洲 pcb、载板、元器件/jpm:亚洲 pcb、载板、元器件.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/JPM：亚洲 PCB、载板、元器件",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/JPM：亚洲 PCB、载板、元器件/JPM：亚洲 PCB、载板、元器件.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/JPM：亚洲 PCB、载板、元器件/JPM：亚洲 PCB、载板、元器件+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/JPM：亚洲 PCB、载板、元器件/JPM：亚洲 PCB、载板、元器件+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Asia PCB, CCL, Substrate, Testing, and Passive",
+  "subtitle": "Components",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "fallback_mtime:2026-04-22",
+  "publish_date_iso": "2026-04-22T09:46:27+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1776851187,
+  "ingest_time": 1776855743,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 38,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 80,
+      "header": 27,
+      "footer": 47,
+      "table": 21,
+      "image": 53,
+      "page_number": 2,
+      "list": 3
+    },
+    "table_count": 21,
+    "image_count": 53,
+    "text_count": 80,
+    "list_count": 3
+  },
+  "tickers": [
+    "AMD",
+    "AMP",
+    "CCL",
+    "INTC",
+    "KEYS",
+    "MAS",
+    "NVDA",
+    "TER"
+  ],
+  "primary_ticker": "CCL",
+  "causal_signals": [
+    "benefit",
+    "yield",
+    "capacity",
+    "shortage",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_3dcb1677",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "CCL",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>(US$bn)</td><td>2025</td><td>2026e</td><td>2027e</td><td>YoY growth %</td><td>2026e</td><td>2027e</td><td>CAGR</td><td>2025-27</td><td>Mix %</td><td>2025</td><td>2026e</td><td>2027e</td></tr><tr><td>Major AI server projects</td><td>1.69</td><td>3.07</td><td>5.39</td><td>Major AI server projects</td><td>8",
+      "evidence_span": {
+        "start": 126,
+        "end": 446
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_be9f3deb",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "2%",
+      "numeric_value": 2.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2%</td><td>75%</td><td>79%</td><td>Major AI server projects</td><td>43%</td><td>49%</td><td>54%</td><td></td></tr><tr><td>Regular server</td><td>0.73</td><td>0.99</td><td>1.28</td><td>Regular server</td><td>36%</td><td>29%</td><td>32%</td><td>Regular server</td><td>19%</td><td>16%</td><td>13%</td><td></td></tr><tr><td>",
+      "evidence_span": {
+        "start": 446,
+        "end": 766
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_98caaa3b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "1.17",
+      "numeric_value": 1.17,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Switch</td><td>1.17</td><td>1.62</td><td>2.24</td><td>Switch</td><td>39%</td><td>39%</td><td>39%</td><td>Switch</td><td>30%</td><td>26%</td><td>22%</td><td></td></tr><tr><td>LEO</td><td>0.30</td><td>0.65</td><td>1.07</td><td>LEO</td><td>116%</td><td>65%</td><td>89%</td><td>LEO</td><td>8%</td><td>10%</td><td>11%</td><td",
+      "evidence_span": {
+        "start": 766,
+        "end": 1086
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_093de850",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "3.89",
+      "numeric_value": 3.89,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "></td></tr><tr><td>Total</td><td>3.89</td><td>6.33</td><td>9.98</td><td>Total</td><td>63%</td><td>58%</td><td>60%</td><td>Total</td><td>100%</td><td>100%</td><td>100%</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2025-27</td><td></td><td></td><td></td><td></td><td></td></tr><t",
+      "evidence_span": {
+        "start": 1086,
+        "end": 1406
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_9d0400a4",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "CCL",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "r><td>(US$bn)</td><td>2025</td><td>2026e</td><td>2027e</td><td>YoY growth %</td><td>2026e</td><td>2027e</td><td>CAGR</td><td>Mix %</td><td>2025</td><td>2026e</td><td>2027e</td><td></td></tr><tr><td>M9</td><td>-</td><td>0.24</td><td>0.77</td><td>M9</td><td></td><td>214%</td><td></td><td>M9</td><td>0%</td><td>4%</td><td>",
+      "evidence_span": {
+        "start": 1406,
+        "end": 1726
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_e8626901",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "8%",
+      "numeric_value": 8.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "8%</td><td></td></tr><tr><td>M8</td><td>1.59</td><td>3.66</td><td>6.49</td><td>M8</td><td>130%</td><td>77%</td><td>102%</td><td>M8</td><td>41%</td><td>58%</td><td>65%</td><td></td></tr><tr><td>M7 and below</td><td>2.30</td><td>2.43</td><td>2.72</td><td>M7 and below</td><td>6%</td><td>12%</td><td>9%</td><td>M7 and below",
+      "evidence_span": {
+        "start": 1726,
+        "end": 2046
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_05c3ff28",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "59%",
+      "numeric_value": 59.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</td><td>59%</td><td>38%</td><td>27%</td><td></td></tr><tr><td>Total</td><td>3.89</td><td>6.33</td><td>9.98</td><td>Total</td><td>63%</td><td>58%</td><td>60%</td><td>Total</td><td>100%</td><td>100%</td><td>100%</td><td></td></tr></table>",
+      "evidence_span": {
+        "start": 2046,
+        "end": 2284
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_a5738d86",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "9",
+      "numeric_value": 9.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "M9 projects",
+      "evidence_span": {
+        "start": 2963,
+        "end": 2975
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4182,
+        "calibrated": 0.4215,
+        "final": 0.4215
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_9f0fff56",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td colspan=\"3\">M9 projects</td></tr><tr><td>Vera Rubin generation</td><td>Midplane CPX</td><td></td></tr><tr><td>Vera Rubin Ultra generation</td><td>Midplane CPX LPU/LPX Blackplane</td><td>Potential to go to M10 Potential to go to M10</td></tr></table>",
+      "evidence_span": {
+        "start": 2976,
+        "end": 3241
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_3accf7c0",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "CCL",
+      "object": "capacity",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "CCL capacity conversion loss",
+      "evidence_span": {
+        "start": 3244,
+        "end": 3273
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ccl"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5951,
+        "calibrated": 0.5913,
+        "final": 0.5913
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_c1b0bf09",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2020",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Server CPU Shipment (K)</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026e</td><td>2027e</td></tr><tr><td>AMD</td><td>2,022</td><td>3,837</td><td>5,761</td><td>5,256</td><td>5,820</td><td>6,219</td><td>7,125</td><td>7,512</td></tr><tr><td>Intel</td><td>22,026</td>",
+      "evidence_span": {
+        "start": 3302,
+        "end": 3622
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "amd",
+        "intel"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_1eb32536",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "INTC",
+      "object": "observed_metric",
+      "value": "20,066",
+      "numeric_value": 20066.0,
+      "unit": null,
+      "currency": null,
+      "period": "2020",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<td>20,066</td><td>19,181</td><td>14,375</td><td>14,783</td><td>13,492</td><td>12,959</td><td>12,509</td></tr><tr><td>PCB ASP (US$)</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026e</td><td>2027e</td></tr><tr><td>Intel</td><td>40</td><td>59</td><td>96</td><td>148</td><td>187</t",
+      "evidence_span": {
+        "start": 3622,
+        "end": 3942
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "intel"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "INTC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_59fa0212",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AMD",
+      "object": "forecast",
+      "value": "227",
+      "numeric_value": 227.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "d><td>227</td><td>285</td><td>322</td></tr><tr><td>AMD</td><td>42</td><td>69</td><td>112</td><td>157</td><td>218</td><td>253</td><td>360</td><td>400</td></tr><tr><td>Blended ASP</td><td>37</td><td>50</td><td>75</td><td>111</td><td>140</td><td>166</td><td>202</td><td>224</td></tr><tr><td>Blended ASP YoY %</td><td></td><",
+      "evidence_span": {
+        "start": 3942,
+        "end": 4262
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_42ef53ee",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "36%",
+      "numeric_value": 36.0,
+      "unit": "%",
+      "currency": null,
+      "period": "2020",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "td>36%</td><td>49%</td><td>49%</td><td>26%</td><td>18%</td><td>22%</td><td>11%</td></tr><tr><td>Server PCB TAM (US$bn)</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026e</td><td>2027e</td></tr><tr><td></td><td>0.46</td><td>0.65</td><td>1.03</td><td>1.26</td><td>1.69</td><td>1.98",
+      "evidence_span": {
+        "start": 4262,
+        "end": 4582
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_da302414",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "CCL",
+      "object": "forecast",
+      "value": "2.68",
+      "numeric_value": 2.68,
+      "unit": null,
+      "currency": null,
+      "period": "2020",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "</td><td>2.68</td><td>3.46</td></tr><tr><td>TAM YoY %</td><td></td><td>39%</td><td>60%</td><td>22%</td><td>34%</td><td>17%</td><td>36%</td><td>29%</td></tr><tr><td>Server CCL TAM (US$bn)</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026e</td><td>2027e</td></tr><tr><td>Before yie",
+      "evidence_span": {
+        "start": 4582,
+        "end": 4902
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ccl"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_47cb0ccd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "0.15",
+      "numeric_value": 0.15,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ld</td><td>0.15</td><td>0.22</td><td>0.34</td><td>0.42</td><td>0.56</td><td>0.66</td><td>0.89</td><td>1.15</td></tr><tr><td>Yield</td><td>90%</td><td>90%</td><td>90%</td><td>90%</td><td>90%</td><td>90%</td><td>90%</td><td>90%</td></tr><tr><td>After yield</td><td>0.17</td><td>0.24</td><td>0.38</td><td>0.47</td><td>0.63<",
+      "evidence_span": {
+        "start": 4902,
+        "end": 5222
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_05401154",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "0.73",
+      "numeric_value": 0.73,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td>0.73</td><td>0.99</td><td>1.28</td></tr></table>",
+      "evidence_span": {
+        "start": 5222,
+        "end": 5279
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_07036d81",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "6",
+      "numeric_value": 6.0,
+      "unit": null,
+      "currency": null,
+      "period": "2023",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td colspan=\"6\">Terminal</td></tr><tr><td></td><td>2023</td><td>2024</td><td>2025</td><td>2026e</td><td>2027e</td></tr><tr><td>User terminal PCB TAM (NT$mn)</td><td>4.09</td><td>9.41</td><td>20.25</td><td>45.80</td><td>82.94</td></tr><tr><td>User terminal PCB TAM (US$mn)</td><td>0.14</td><td>0.31</td><td>0.6",
+      "evidence_span": {
+        "start": 5299,
+        "end": 5619
+      },
+      "section_path": "LEO CCL/PCB TAM",
+      "section_heading": "LEO CCL/PCB TAM",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_80e2608d",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "CCL",
+      "object": "forecast",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "8</td><td>1.53</td><td>2.76</td></tr><tr><td>YoY</td><td></td><td>130%</td><td>115%</td><td>126%</td><td>81%</td></tr></table>",
+      "evidence_span": {
+        "start": 5619,
+        "end": 5746
+      },
+      "section_path": "LEO CCL/PCB TAM",
+      "section_heading": "LEO CCL/PCB TAM",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_038_b2538bf0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "CCL",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2023",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Satellite</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>2023</td><td>2024</td><td>2025</td><td>2026e</td><td>2027e</td></tr><tr><td>Satellite PCB TAM (NT$mn)</td><td>3.88</td><td>4.13</td><td>6.79</td><td>12.55</td><td>13.24</td></tr><tr><td>Satellite PCB TAM (US$mn)</td><td>0.13",
+      "evidence_span": {
+        "start": 5747,
+        "end": 6067
+      },
+      "section_path": "LEO CCL/PCB TAM",
+      "section_heading": "LEO CCL/PCB TAM",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-22T09:46:27+00:00",
+        "observation_time": 1776851187
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "CCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "J.P. Morgan Securities (Taiwan) Limited",
+      "evidence_span": {
+        "start": 62,
+        "end": 102
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "HPC CCL TAM",
+      "evidence_span": {
+        "start": 113,
+        "end": 125
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CCL",
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "HPC CCL TAM by application",
+      "evidence_span": {
+        "start": 2286,
+        "end": 2313
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CCL",
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/0788cdc3a739fbdb30061c317c489e6deb5c0331e4bb76f4bff9f399aaf3fb21.jpg)",
+      "evidence_span": {
+        "start": 2314,
+        "end": 2394
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "TAM by CCL grade",
+      "evidence_span": {
+        "start": 2395,
+        "end": 2412
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CCL",
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/d352a36c2874f8509e5799b4e0347aa49efb8198ef72467efbb3e345d6e7d535.jpg)",
+      "evidence_span": {
+        "start": 2413,
+        "end": 2493
+      },
+      "section_path": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_heading": "Asia PCB, CCL, Substrate, Testing, and Passive Components",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "CCL content per AI chip",
+      "evidence_span": {
+        "start": 2559,
+        "end": 2583
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/6d17b03f14a175342c585857d8bf69bedc5fa02545d1ff588fa6cb55a3729dc8.jpg)",
+      "evidence_span": {
+        "start": 2584,
+        "end": 2664
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "CCL content per AI rack",
+      "evidence_span": {
+        "start": 2665,
+        "end": 2689
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "CCL TAM for Nvidia/Google/AWS",
+      "evidence_span": {
+        "start": 2690,
+        "end": 2720
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CCL",
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1,
+      "alias_ambiguity": true,
+      "matched_aliases": [
+        "ccl",
+        "nvidia"
+      ]
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/b5fb9f3d7d8a6b68e63d71fa2f0453b05f7dae422a55a4756f51797df5685455.jpg)",
+      "evidence_span": {
+        "start": 2721,
+        "end": 2801
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "PCB layer count comparison (switch as illustration)",
+      "evidence_span": {
+        "start": 2802,
+        "end": 2854
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CCL",
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/e7492db97acbd578618f0b03c1b79829a59a589abef5dd621b6e64996cfe2344.jpg)",
+      "evidence_span": {
+        "start": 2855,
+        "end": 2935
+      },
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "PCB/HDI fabrication yield",
+      "evidence_span": {
+        "start": 2936,
+        "end": 2962
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CCL",
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Regular server CCL/PCB TAM",
+      "evidence_span": {
+        "start": 3274,
+        "end": 3301
+      },
+      "reflow_candidate": true,
+      "subject_hint": "CCL",
+      "section_path": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_heading": "HPC CCL/PCB: massive content growth in the foreseeable future",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 5,
+      "OBSERVED_METRIC_FACT": 14,
+      "SUPPLY_CHAIN_FACT": 1
+    },
+    "avg_fact_confidence": 0.736,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 18,
+    "low_confidence_count": 2,
+    "observation_count": 15,
+    "sentinel_block_count": 7,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 230,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 3,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 15,
+      "pattern_counts": {
+        "phone": 11,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 1,
+        "email": 1,
+        "disclaimer": 2,
+        "analyst_identity": 2,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Asia PCB, CCL, Substrate, Testing, and Passive",
+    "subtitle": "Components",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-22T09:46:27+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1776851187,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

@@ -12,8 +12,8 @@ Given the order trend has recorded a sequential improvement since the final week
 
 According to Mr. Liu, the recovery in market momentum post CNY holidays can be mainly attributed to:
 
-(1) The implementation of national trade-in/scrapping subsidy post CNY holidays, and the introduction of local government subsidy programs (in the range of CNY3-8k) covering more than 20 provinces in the first batch with the second batch also starting recently, which might last until end-May in some provinces. After the holiday season, over the past few weeks, according to the expert, orders are back to roughly $50\%$ of last year's average levels for cars priced around CNY100k, while it was only $10 - 20\%$ of normal level in January/February 2026.   
-2) The blade battery 2.0 launched by BYD: After the event, in-store traffic for BYD has risen significantly while traffic in Geely and Leapmotor's 4S stores has also increased quite a lot, owing to concerns about rising fuel prices, according to the expert.   
+(1) The implementation of national trade-in/scrapping subsidy post CNY holidays, and the introduction of local government subsidy programs (in the range of CNY3-8k) covering more than 20 provinces in the first batch with the second batch also starting recently, which might last until end-May in some provinces. After the holiday season, over the past few weeks, according to the expert, orders are back to roughly $50\%$ of last year's average levels for cars priced around CNY100k, while it was only $10 - 20\%$ of normal level in January/February 2026.
+2) The blade battery 2.0 launched by BYD: After the event, in-store traffic for BYD has risen significantly while traffic in Geely and Leapmotor's 4S stores has also increased quite a lot, owing to concerns about rising fuel prices, according to the expert.
 3) The smart driving update from OEMs: After the launch of XPENG's VLA 2.0 and Huawei's 896-line LiDAR, there have been increased store visits by customers to book a test drive and to check and experience the new functions. Overall, it is still BYD's Megawatt charging update that has gained the most attention during the past few weeks, according to Mr. Liu.
 
 # Likely market trends heading into the next few months: feature upgrades with price increase likely to be the key theme in 2026; and EV penetration could accelerate
@@ -24,18 +24,9 @@ The expert mentioned during the call that, the latest models launched by OEMs (e
 
 China Autos & Auto Parts
 
-Joel Ying, CFA - NIHK
-
-joel.ying@nomura.com
-
-+852 2252 2153
-
 # Global EV Batteries & Materials
 
-Ethan Zhang - NIHK   
-ethan.zhang@nomura.com   
-+852 2252 2157
-
+Ethan Zhang - NIHK
 increased prices (considering the BOM cost increase), which is the right direction the government would like to see, according to the expert.
 
 With major mass-market players, including BYD, Geely and Leapmotor, likely to release a batch of their new models in the next two months, Mr. Liu expects NEV shipments to recover to $90\%$ of last year levels in Mar-2026E, and could further improve in Apr-2026E. Considering the ongoing uncertainties surrounding the Middle East situation and therefore fuel price, the expert believes NEVs may have a chance to increase their market share within the CNY100-200k market, from $45\%$ to $55\%$ , while the NEV segment may further increase its share in the above-CNY300k market by $6 - 7\%$ . If fuel prices continue to rise, Mr. Liu believes that NEV penetration could increase by $5 - 8\%$ in 2026E.
@@ -163,11 +154,3 @@ An individual name printed next to NOI on the front page of a research report in
 The Nomura Group manages conflicts with respect to the production of research through its compliance policies and procedures (including, but not limited to, Conflicts of Interest, Chinese Wall and Confidentiality policies) as well as through the maintenance of Chinese Walls and
 
 employee training.
-
-Additional information regarding the methodologies or models used in the production of any investment recommendations contained within this document is available upon request by contacting the Research Analysts of Nomura listed on the front page. Disclosures information is available upon request and disclosure information is available at the Nomura Disclosure web page:
-
-http://go.nomuranow.com/research/m/Disclosures
-
-Copyright © 2026 Nomura International (Hong Kong) Ltd., Hong Kong. All rights reserved.
-
-更多一手调研纪要和海外投行研报数据加V：shuimu2026
