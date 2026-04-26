@@ -103,8 +103,6 @@ SambaNova产品副总裁Anton McGonnell介绍了其配置了16个RDU的系统在
 对于参数量更大的Llama 3.1 405B模型，Artificial Analysis的测量结果显示，峰值性能为每秒132个tokens。这一性能显著优于提供Llama 3.1模型API访问的云端Hopper实例。
 
 
-SambaNova Cloud已推出推理服务的免费套餐和企业套餐。开发者套餐预计将以较企业套餐更为优惠的价格提供，同时在处理tokens量和支持用户数方面将超越免费套餐。（目前免费套餐的具体限制尚未公布。）
-
 企业套餐的输入和输出tokens混合定价已经确定。以Llama 3.1系列模型为例：
 
 *   8B参数模型：每百万tokens定价0.12美元。

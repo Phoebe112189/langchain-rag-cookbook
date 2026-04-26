@@ -32,5 +32,3 @@ Scale Out网络实现集群内（Cluster，如万卡、十万卡集群）所有G
 3）AEC还可以向柜内与ToR层渗透：假如英伟达GB200 NVL72/8柜内换用AEC，一枚B200对应4.5支等效1.6T AEC，假如亚马逊Trn2-Ultra64柜内换用AEC，一枚Trainium2对应约3支800G AEC，决定配比的关键因素仍为单卡带宽及交换机层数； 假如AEC参与ToR层连接，和算力卡配比为1:1；
 
 4）与DAC产业链中连接器品牌方是最核心环节不同，Retimer芯片供应商+品牌方变为AEC产业链中主导方。
-
-本文来自"[AI算力分析：辨析Scale Out与Scale Up技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247537186&idx=1&sn=38864252b5f8fce1a238bc55ebd01ba4&scene=21#wechat_redirect)"。

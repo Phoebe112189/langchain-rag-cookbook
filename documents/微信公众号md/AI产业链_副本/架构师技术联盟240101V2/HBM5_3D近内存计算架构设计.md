@@ -79,5 +79,3 @@ HBM5作为下一代高带宽内存技术，通过引入 3D 近内存计算（Nea
 
 
 HBM5 的3D 近内存计算架构通过将计算单元与内存紧密集成，从硬件层面突破了传统架构的瓶颈，为高性能、低功耗计算提供了革命性解决方案。该设计尤其适合数据密集型工作负载，有望在 AI、HPC 等领域带来显著的性能提升和能效优化。
-
-本文来自“[HBM5 3D近内存计算架构设计](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247535521&idx=1&sn=ca93c0c3fcdd2f867b198f2724e235e9&scene=21#wechat_redirect)”。

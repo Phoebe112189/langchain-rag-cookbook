@@ -51,6 +51,10 @@ if RAGAS_AVAILABLE:
         except Exception:
             ContextPrecision = None
         try:
+            from ragas.metrics import ContextEntityRecall
+        except Exception:
+            ContextEntityRecall = None
+        try:
             from ragas.llms import LangchainLLMWrapper as _LLMWrapper
             from ragas.embeddings import LangchainEmbeddingsWrapper as _EmbWrapper
             LangchainLLMWrapper = _LLMWrapper
@@ -253,6 +257,8 @@ def build_metrics_list():
     metrics = [Faithfulness(), ContextRecall()]
     if ContextPrecision is not None:
         metrics.append(ContextPrecision())
+    if ContextEntityRecall is not None:
+        metrics.append(ContextEntityRecall())
     try:
         metrics.append(AnswerRelevancy(strictness=1))
     except TypeError:
@@ -420,7 +426,9 @@ def compute_summary(results: List[Dict[str, Any]], batch_timeout_rates: Optional
         if r.get("ragas_eval_fallback") == "ragas_timeout_fallback":
             timeout_count += 1
 
-    avg_scores = {metric: safe_avg(scores) for metric, scores in total_scores.items()}
+    avg_scores: Dict[str, Optional[float]] = {}
+    for metric, scores in total_scores.items():
+        avg_scores[metric] = safe_avg(scores) if scores else None
 
     # Composite-based failed cases (all items below threshold with failure diagnosis)
     LOW_COMPOSITE_THRESHOLD = 0.5
@@ -463,7 +471,7 @@ def compute_summary(results: List[Dict[str, Any]], batch_timeout_rates: Optional
         metric_failure_reasons[metric] = metric_sorted[:3]
 
     # Bucket-level averages (v2 bundles have a "bucket" field)
-    bucket_scores: Dict[str, Dict[str, float]] = {}
+    bucket_scores: Dict[str, Dict[str, Optional[float]]] = {}
     bucket_groups: Dict[str, List[Dict[str, Any]]] = {}
     for r in results:
         bucket = r.get("bucket") or "default"
@@ -475,7 +483,7 @@ def compute_summary(results: List[Dict[str, Any]], batch_timeout_rates: Optional
                 val = r.get(k)
                 if val is not None:
                     bucket_avgs[k].append(float(val))
-        bucket_scores[bucket] = {k: safe_avg(v) for k, v in bucket_avgs.items()}
+        bucket_scores[bucket] = {k: (safe_avg(v) if v else None) for k, v in bucket_avgs.items()}
 
     summary = {
         "total_tests": len(results),

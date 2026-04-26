@@ -119,8 +119,6 @@ Kioxia还提到了他们计划在SSD中加入更多智能功能，企业级SSD�
 Source: Tom Coughlin; Digital Storage And Memory Projections For 2024, Part 2; Dec 30, 2023
 
 
-参考链接：[2024年数字存储与内存展望（一）：HDD和磁带](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247492294&idx=1&sn=5a967f39dd630e87fb8c0989f2ca6a9b&chksm=ce8839cdf9ffb0dbbf1afc208f4a8a0bef7efb34d1b1da154f7ac624adf0e72e68ae7be10543&scene=21#wechat_redirect)
-
 \---【本文完】\---
 
 近期受欢迎的文章：

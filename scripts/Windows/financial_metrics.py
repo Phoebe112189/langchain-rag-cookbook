@@ -340,10 +340,12 @@ WEIGHT_PROFILES: Dict[str, Dict[str, float]] = {
         "context_recall": 0.15,
         "numeric_accuracy": 0.15,
         "ticker_entity_match": 0.10,
-        "evidence_coverage": 0.15,
+        "evidence_coverage": 0.17,
         "risk_factor_coverage": 0.05,
         "investment_logic_alignment": 0.05,
-        "answer_relevancy": 0.05,
+        # Chinese long-form financial answers are often penalized by this metric.
+        # Keep a small contribution while biasing weight toward evidence alignment.
+        "answer_relevancy": 0.03,
     },
     "ragas_only": {
         "faithfulness": 1 / 4,

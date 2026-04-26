@@ -21,8 +21,6 @@
 
 **服务器Server**：间接服务于多人；个人计算机PC：直接服务于个人
 
-*   **[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745891&idx=1&sn=ad5bb4a9bdd7932da5757b89b245ef7d&scene=21#wechat_redirect)
-*   **[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&scene=21#wechat_redirect)**
 工业场景使用比较多的就是架式服务器（一般2U ）和刀片服务器（架式服务器的高密度版，一般8U或10U），插拔的每一个刀片都可以理解为是一个服务器）
 **1.****塔式服务器**：外形以及结构跟立式PC的主机差不多
 

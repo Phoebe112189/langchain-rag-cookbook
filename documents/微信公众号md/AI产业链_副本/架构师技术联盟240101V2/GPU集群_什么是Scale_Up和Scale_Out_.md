@@ -3,9 +3,6 @@ GPU集群：什么是Scale Up和Scale Out？
 ============================
 
 
-本文来自“[GPU集群：什么是Scale Up和Scale Out？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247533323&idx=1&sn=7cc49829396a5a017f8227329f9dad36&scene=21#wechat_redirect)”，在本文中，我们来谈一下GPU集群的横向和综合拓展。
-
-
 让我们从“AI Pod”的概念开始。这个术语对不同的人可能意味着不同的东西，但它通常指的是一种预先配置的模块化基础设施解决方案，旨在简化和加速AI工作负载的部署。
 
 

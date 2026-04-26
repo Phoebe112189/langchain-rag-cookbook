@@ -12,9 +12,6 @@
 | 典型 8 卡 A100 主机硬件拓扑
 
 
-本文来自“[高性能GPU服务器硬件拓扑与集群组网](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247517832&idx=1&sn=24233b983da3cf1a0d2d56e137e1bcba&scene=21#wechat_redirect)”。本节将基于这张图来介绍一些概念和术语，有基础的可直接跳过。
-
-
 CPU、内存、存储（NVME）、GPU、网卡等支持 PICe 的设备，都可以连接到 PCIe 总线或专门的 PCIe 交换芯片，实现互联互通。
 
 

@@ -2,9 +2,6 @@
 deepseek 算力不够 不储值api了
 
 
-       deepseek官方申明：“当前服务器资源紧张，为避免对您造成业务影响，我们已暂停 API 服务充值。存量充值金额可继续调用，敬请谅解！”。
-
-
    openai 的gpt O1 mini 百万token 输入1.1美金，输出4.4 美金。deepseek比它便宜。
 
 

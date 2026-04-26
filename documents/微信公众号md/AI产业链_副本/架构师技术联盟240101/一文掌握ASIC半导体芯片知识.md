@@ -12,9 +12,6 @@ ASIC (Application Specific Integrated Circuit )芯片是专用集成电路，是
 在硬件层面，ASIC 芯片由基本硅材料、磷化镓、砷化镓、氮化镓等材料构成。在物理结构层面，ASIC 芯片模块由外挂存储单元、电源管理器、音频画面处理器、网络电路等IP核拼凑而成。同一芯片模组可搭载一个或几个功能相同或不同的ASIC 芯片，以满足一种或多种特定需求。
 
 
-本文来自“[ASIC半导体芯片基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731269&idx=2&sn=2db6fb1313253395c5412fc46707e207&scene=21#wechat_redirect)”。
-
-
 **ASIC 芯片分类**
 
 

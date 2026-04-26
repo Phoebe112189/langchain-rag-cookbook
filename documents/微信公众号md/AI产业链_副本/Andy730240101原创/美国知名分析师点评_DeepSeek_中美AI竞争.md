@@ -14,8 +14,6 @@ Dylan Patel，SemiAnalysis负责人
 
 Nathan Lambert，Allen Institute for AI研究科学家，知名博客Interconnects
 
-**注**：本文来自该博客的有关“DeepSeek”和“中美AI竞争”的主题总结。
-
 
 **DeepSeek**
 

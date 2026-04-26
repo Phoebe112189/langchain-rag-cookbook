@@ -5,7 +5,6 @@
 
 在日新月异的网络技术领域中，远程直接内存访问（RDMA）技术已成为优化数据传输流程、提升整体网络效能的关键驱动力。其中，以太网融合RDMA技术——RoCE（RDMA over Converged Ethernet），其第二代版本RoCE v2凭借显著的性能提升与更强的灵活性脱颖而出。
 
-本文来自“[**深度解读RoCE v2网络技术**](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247511634&idx=1&sn=eaca9b2862dcc7d20f9938f3476e335a&scene=21#wechat_redirect)”，将深度解读RoCE v2的核心技术原理、配套网卡设备，并对比分析其与InfiniBand技术的差异。
 
 什么是RoCE v2技术？
 -------------

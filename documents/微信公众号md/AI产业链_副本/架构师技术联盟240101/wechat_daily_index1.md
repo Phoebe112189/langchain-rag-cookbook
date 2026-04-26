@@ -668,7 +668,6 @@
 - OpenAI发布会技术全面分析 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain
 - 一文读懂低空经济_eVTOL技术 | ts=- | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
 - 2024年超算_基础设施_HPC云和量子计算洞察 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=strategy,ai_supplychain
-- SSD闪存基础知识全解(终极版) | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
 - DeepSeek极简指南_从入门到精通(收藏) | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
 - 英伟达未来AI芯片架构推演 | ts=- | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
 - AI模型_NPU将面临洗牌_ | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain

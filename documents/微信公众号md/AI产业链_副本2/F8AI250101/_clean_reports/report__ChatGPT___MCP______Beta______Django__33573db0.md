@@ -1,0 +1,21 @@
+# 删除报告：ChatGPT_全面支持_MCP__强大但危险_的_Beta_版发布____Django_联合创始人__哇_这太危险了_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/ChatGPT_全面支持_MCP__强大但危险_的_Beta_版发布____Django_联合创始人__哇_这太危险了_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/_clean_reports/report__ChatGPT___MCP______Beta______Django__33573db0.md
+
+## 统计
+- 原始行数: 26
+- 正则后行数: 26
+- 最终行数: 26
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

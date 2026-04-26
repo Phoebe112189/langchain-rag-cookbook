@@ -6,6 +6,3 @@
 
 
 以及“北京大学：DeepSeek与AIGC应用（研讨版）附PPT和PDF版”，重点介绍DeepSeek的基本概念，以及大模型技术和AIGC工具应用，不需要大家具备专业的AI或IT技术背景。
-
-
-本文来自“北京大学：DeepSeek原理和落地应用（研讨版）”，为北京大学DeepSeek系列第三弹。重点分享人工智能概念辨析、DeepSeek R1、大模型原理和落地应用。

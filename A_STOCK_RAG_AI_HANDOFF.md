@@ -37,9 +37,12 @@
 ## 4) 评测数据与结果（关键路径）
 
 - A 股 20 题 v2 数据集：`eval/a_stock_golden_set_20_v2.json`
+- China Equities & Theme 5 题集：`eval/china_equities_theme_golden_set_5_v1.json`
+- 已废弃命名（仅兼容保留）：`eval/a_share_theme_golden_set_5_v1.json`
 - 已有 AWS 跑分结果：
   - `evaluation_results/aws/a_stock_v2_20260420_145547/final_summary.json`（v2 初版）
   - `evaluation_results/aws/a_stock_v2_fix_20260420_165401/final_summary.json`（fix 后，composite≈0.762）
+  - `evaluation_results/aws/china_equities_theme5_aws_fix3_20260424_144647/final_summary.json`（新口径 + 指标修复后）
 - 历史 S3 修复样例：
   - `evaluation_results/aws/a_ragas_score_s3fix_20260420_061003/final_summary.json`
 
@@ -82,6 +85,23 @@ bash scripts/deploy/submit_batch_job.sh \
   --s3-bucket "$S3_BUCKET"
 ```
 
+### 持续评测运营（模型/索引每次变更自动回归）
+
+```bash
+# 0) 复制触发模板并填写本次变更信息（model/index/version）
+cp eval/eval_trigger_template.json eval/eval_trigger.json
+
+# 1) 一键触发回归：上传 bundle -> 提交 AWS -> 轮询 -> 下载 summary -> 生成对比报告
+python3 scripts/deploy/run_regression_from_trigger.py \
+  --trigger eval/eval_trigger.json
+
+# 2) 手动比较两次结果（可选）
+python3 scripts/deploy/compare_eval_summaries.py \
+  --old evaluation_results/aws/<old_run>/final_summary.json \
+  --new evaluation_results/regression_runs/<new_run>/final_summary.json \
+  --output-md evaluation_results/regression_reports/<new_run>.md
+```
+
 ## 7) 接手建议（优先级）
 
 1. 先确认 Docker/ECR 与 AWS CLI 可用，再推最新镜像并重跑 A 股 20 题。
@@ -100,4 +120,3 @@ bash scripts/deploy/submit_batch_job.sh \
 - `scripts/Windows/validate_eval_bundle.py`
 - `eval/a_stock_golden_set_20_v2.json`
 - `evaluation_results/aws/a_stock_v2_fix_20260420_165401/final_summary.json`
-

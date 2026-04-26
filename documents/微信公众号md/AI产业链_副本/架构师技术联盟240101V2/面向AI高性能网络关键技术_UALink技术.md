@@ -3,8 +3,6 @@
 ======================
 
 
-本文来自“2025年AI网络技术白皮书”，UALink(Ultra Accelerator Link)是AMD、亚马逊AWS、谷歌、英特尔、Meta、微软等公司共同发起的一项开放式互连标准，旨在为AI加速器集群提供高性能、高可靠、低成本的互连解决方案。
-
 系列文章：
 
 [面向AI高性能网络关键技术：Scale Up（纵向扩展）技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761598&idx=1&sn=e9db8944a09482fa3b900b56276188d2&scene=21#wechat_redirect)

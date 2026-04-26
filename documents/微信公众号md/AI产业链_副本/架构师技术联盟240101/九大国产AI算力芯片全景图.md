@@ -3,10 +3,6 @@
 =============
 
 
-**参考链接：**
-
-*   [服务器基础知识全解终极版（第②版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650758768&idx=1&sn=3c6a4ac4637334ec52a71cb6a90fb190&scene=21#wechat_redirect)
-
 *   [一文看懂国产AI芯片玩家](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745238&idx=1&sn=f6ddda6c951199616eaa889b8ff743ee&chksm=83e8eff7b49f66e1e7cd1d41e304ad12b30535928fbdcda545c36f9c3a88343649621189b7ae&scene=21#wechat_redirect)
 
 *   [英伟达GPU龙头稳固，国内逐步追赶](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742844&idx=1&sn=7bb7bed583160b5f4e53845448ff9c17&chksm=83e8e65db49f6f4b1dd2c8b997365322c38d5ec0f0b28b0dc9cdbc8c49fbd16e1095aea00a09&scene=21#wechat_redirect)

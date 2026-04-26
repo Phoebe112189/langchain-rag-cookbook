@@ -108,7 +108,6 @@ https://github.com/Yuan-lab-LLM/Yuan3.0
 
 https://arxiv.org/abs/2601.01718
 
-**模型下载链接**
 1)Huggingface：
 
 https://huggingface.co/YuanLabAI/Yuan3.0-Flash

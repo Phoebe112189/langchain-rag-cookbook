@@ -8,9 +8,6 @@ AI 算力芯片主要包括 GPU、FPGA，以及以 VPU、TPU 为代表的 ASIC �
 
 其中以 GPU 用量最大，据 IDC 数据，预计到 2025 年 GPU 仍将占据 AI 芯片 8 成市场份额。然而，相较传统图形 GPU，通用型算力 GPU 在芯片架构上缩减了图形图像显示、渲染等功能实现，具有更优的计算能效比，因而被广泛应用于人工智能模型训练、推理领域。
 
-**参考链接：**
-
-*   [服务器基础知识全解终极版（第②版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650758768&idx=1&sn=3c6a4ac4637334ec52a71cb6a90fb190&scene=21#wechat_redirect)
 
 *   [一文看懂国产AI芯片玩家](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745238&idx=1&sn=f6ddda6c951199616eaa889b8ff743ee&chksm=83e8eff7b49f66e1e7cd1d41e304ad12b30535928fbdcda545c36f9c3a88343649621189b7ae&scene=21#wechat_redirect)
 

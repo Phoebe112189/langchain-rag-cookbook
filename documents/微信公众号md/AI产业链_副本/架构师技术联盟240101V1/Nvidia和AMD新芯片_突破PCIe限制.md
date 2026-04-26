@@ -11,9 +11,6 @@ Nvidia和AMD新芯片，突破PCIe限制
 随着Nvidia GH-200 处理器  和AMD MI300A APU的推出，市场正在见证“8087 时刻”——即 CPU 吸收外部性能硬件。Nvidia 和 AMD 都已将 GPU 纳入处理器中，其结果是 HPC 性能大幅跃升，并预示着未来的发展。
 
 
-本文来自“[英伟达和AMD新芯片，突破PCIe限制](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247516498&idx=1&sn=1bddaa8b1284695773f1539bb18b5055&scene=21#wechat_redirect)”。
-
-
 **再见 PCI**
 
 

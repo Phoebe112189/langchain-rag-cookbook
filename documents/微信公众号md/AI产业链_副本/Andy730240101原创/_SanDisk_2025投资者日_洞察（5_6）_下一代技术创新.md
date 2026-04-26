@@ -192,8 +192,6 @@ Alper Ilkbahar
 HBF技术路线图与生态系统
 
 
-HBF利用我们可扩展的NAND闪存技术路线图，预计在容量、带宽和能效（Energy Efficiency）方面持续进步。虽然HBF与HBM并非直接兼容，但其机械和电气特性接近，仅需主机设备微小调整。我们正组建一个由行业专家组成的技术顾问委员会，推动HBF的开放标准生态系统，重现SanDisk的创新精神，颠覆内存行业。
-
 \----------
 
 参考资料：SanDisk. (2025, February 11). SanDisk investor day 2025. Retrieved from https://shop.sandisk.com/company/newsroom/press-releases/2025/sandisk-investor-day-2025

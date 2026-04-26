@@ -1,0 +1,21 @@
+# 删除报告：大模型简史_从Transformer（2017）到DeepSeek_R1（2025）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/架构师技术联盟240101/大模型简史_从Transformer（2017）到DeepSeek_R1（2025）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/架构师技术联盟240101/_clean_reports/report__Transformer_2017_DeepSeek_R1_2025__34ed68ca.md
+
+## 统计
+- 原始行数: 318
+- 正则后行数: 318
+- 最终行数: 318
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无
