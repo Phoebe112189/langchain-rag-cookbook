@@ -1,0 +1,494 @@
+{
+  "version": "v1",
+  "generated_at": "2026-12-09T14:57:52.347660+00:00",
+  "db_path": "artifacts/quant/quant_structured.db",
+  "db_sha256": "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea",
+  "as_of": "2026-03-18",
+  "case_count": 8,
+  "kind_counts": {
+    "query": 8,
+    "invariant": 0,
+    "refusal": 0
+  },
+  "cases": [
+    {
+      "id": "h01_ind_cap_over_1t",
+      "question": "哪些行业的市值超过一万亿美元",
+      "kind": "query",
+      "plan": {
+        "table": "industry_valuation_l4",
+        "select": [
+          "industry_name",
+          "market_cap_bil_usd"
+        ],
+        "predicates": [
+          {
+            "column": "market_cap_bil_usd",
+            "op": "gt",
+            "value": 10000
+          }
+        ],
+        "order": [
+          [
+            "market_cap_bil_usd",
+            "desc"
+          ]
+        ],
+        "limit": 200,
+        "shape": "lookup"
+      },
+      "independent_sql": "SELECT industry_name, market_cap_bil_usd FROM industry_valuation_l4 WHERE market_cap_bil_usd > 10000 ORDER BY market_cap_bil_usd DESC",
+      "note": "阈值筛选 + 排序，没有 topN 词",
+      "plan_sql_preview": "SELECT industry_name, market_cap_bil_usd FROM industry_valuation_l4 WHERE market_cap_bil_usd > ? ORDER BY market_cap_bil_usd DESC LIMIT 200",
+      "plan_params": [
+        10000
+      ],
+      "expected_rows": [
+        {
+          "industry_name": "半导体产品",
+          "market_cap_bil_usd": 99145.74124
+        },
+        {
+          "industry_name": "互动媒体与服务",
+          "market_cap_bil_usd": 90841.4454
+        },
+        {
+          "industry_name": "电脑硬件、储存设备及电脑周边",
+          "market_cap_bil_usd": 41747.6195
+        },
+        {
+          "industry_name": "综合性银行",
+          "market_cap_bil_usd": 40579.3648
+        },
+        {
+          "industry_name": "制药",
+          "market_cap_bil_usd": 40074.14350334
+        },
+        {
+          "industry_name": "系统软件",
+          "market_cap_bil_usd": 36878.924338
+        },
+        {
+          "industry_name": "多品类零售",
+          "market_cap_bil_usd": 30971.787951
+        },
+        {
+          "industry_name": "应用软件",
+          "market_cap_bil_usd": 27075.3610875
+        },
+        {
+          "industry_name": "汽车制造商",
+          "market_cap_bil_usd": 20625.29628
+        },
+        {
+          "industry_name": "综合性石油与天然气企业",
+          "market_cap_bil_usd": 18951.709
+        },
+        {
+          "industry_name": "航天航空与国防",
+          "market_cap_bil_usd": 17489.405
+        },
+        {
+          "industry_name": "日常消费品零售",
+          "market_cap_bil_usd": 14803.5226
+        },
+        {
+          "industry_name": "半导体材料与设备",
+          "market_cap_bil_usd": 14338.9989
+        },
+        {
+          "industry_name": "交易与支付处理服务",
+          "market_cap_bil_usd": 12124.8593
+        },
+        {
+          "industry_name": "资产管理与托管银行",
+          "market_cap_bil_usd": 11592.292733
+        },
+        {
+          "industry_name": "医疗保健设备",
+          "market_cap_bil_usd": 11550.780103
+        },
+        {
+          "industry_name": "生物科技",
+          "market_cap_bil_usd": 11252.207857
+        },
+        {
+          "industry_name": "电力公用事业",
+          "market_cap_bil_usd": 10858.432
+        },
+        {
+          "industry_name": "多领域控股",
+          "market_cap_bil_usd": 10816.85
+        },
+        {
+          "industry_name": "投资银行业与经纪业",
+          "market_cap_bil_usd": 10260.6866755
+        }
+      ],
+      "expected_row_count": 20
+    },
+    {
+      "id": "h02_co_cap_bottom3",
+      "question": "市值最小的三家公司",
+      "kind": "query",
+      "plan": {
+        "table": "company_valuation_snapshot",
+        "select": [
+          "ticker",
+          "security_name",
+          "market_cap_usd"
+        ],
+        "predicates": [
+          {
+            "column": "market_cap_usd",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "order": [
+          [
+            "market_cap_usd",
+            "asc"
+          ]
+        ],
+        "limit": 3,
+        "shape": "rank"
+      },
+      "independent_sql": "SELECT ticker, security_name, market_cap_usd FROM company_valuation_snapshot WHERE market_cap_usd IS NOT NULL ORDER BY market_cap_usd ASC LIMIT 3",
+      "note": "升序 + 中文数字量词",
+      "plan_sql_preview": "SELECT ticker, security_name, market_cap_usd FROM company_valuation_snapshot WHERE market_cap_usd IS NOT NULL ORDER BY market_cap_usd ASC LIMIT 3",
+      "plan_params": [],
+      "expected_rows": [
+        {
+          "ticker": "LRHC.O",
+          "security_name": "La Rosa Holdings",
+          "market_cap_usd": 381455.0
+        },
+        {
+          "ticker": "CMCT.O",
+          "security_name": "Creative Media",
+          "market_cap_usd": 471095.207
+        },
+        {
+          "ticker": "KUST.O",
+          "security_name": "Kustom Entertainment",
+          "market_cap_usd": 533080.8288
+        }
+      ],
+      "expected_row_count": 3
+    },
+    {
+      "id": "h03_semi_amount",
+      "question": "半导体产品行业最新成交额",
+      "kind": "query",
+      "plan": {
+        "table": "industry_trade_l4_daily",
+        "select": [
+          "industry_name",
+          "amount_100m_usd"
+        ],
+        "filters": {
+          "industry_name": "半导体产品"
+        },
+        "limit": 1,
+        "shape": "lookup"
+      },
+      "independent_sql": "SELECT industry_name, amount_100m_usd FROM industry_trade_l4_daily WHERE industry_name = '半导体产品'",
+      "note": "需要把行业名落到 filters，规则做不到",
+      "plan_sql_preview": "SELECT industry_name, amount_100m_usd FROM industry_trade_l4_daily WHERE industry_name = ? LIMIT 1",
+      "plan_params": [
+        "半导体产品"
+      ],
+      "expected_rows": [
+        {
+          "industry_name": "半导体产品",
+          "amount_100m_usd": 900.9490636162
+        }
+      ],
+      "expected_row_count": 1
+    },
+    {
+      "id": "h04_spx_pe_last20",
+      "question": "最近20个交易日标普500市盈率",
+      "kind": "query",
+      "plan": {
+        "table": "market_valuation_daily",
+        "select": [
+          "trade_date",
+          "spx_pe_ttm"
+        ],
+        "order": [
+          [
+            "trade_date",
+            "desc"
+          ]
+        ],
+        "limit": 20,
+        "shape": "series"
+      },
+      "independent_sql": "SELECT trade_date, spx_pe_ttm FROM market_valuation_daily ORDER BY trade_date DESC LIMIT 20",
+      "note": "近 N 个交易日，需要逆序取 N 行",
+      "plan_sql_preview": "SELECT trade_date, spx_pe_ttm FROM market_valuation_daily ORDER BY trade_date DESC LIMIT 20",
+      "plan_params": [],
+      "expected_rows": [
+        {
+          "trade_date": "2026-03-18",
+          "spx_pe_ttm": 27.60056686401367
+        },
+        {
+          "trade_date": "2026-03-17",
+          "spx_pe_ttm": 27.53049278259277
+        },
+        {
+          "trade_date": "2026-03-16",
+          "spx_pe_ttm": 27.34561347961426
+        },
+        {
+          "trade_date": "2026-03-13",
+          "spx_pe_ttm": 27.32581329345703
+        },
+        {
+          "trade_date": "2026-03-12",
+          "spx_pe_ttm": 27.46796417236328
+        },
+        {
+          "trade_date": "2026-03-11",
+          "spx_pe_ttm": 27.87744331359863
+        },
+        {
+          "trade_date": "2026-03-10",
+          "spx_pe_ttm": 27.91212463378906
+        },
+        {
+          "trade_date": "2026-03-09",
+          "spx_pe_ttm": 28.03509140014648
+        },
+        {
+          "trade_date": "2026-03-06",
+          "spx_pe_ttm": 27.72750091552734
+        },
+        {
+          "trade_date": "2026-03-05",
+          "spx_pe_ttm": 28.08276748657227
+        },
+        {
+          "trade_date": "2026-03-04",
+          "spx_pe_ttm": 28.29456520080566
+        },
+        {
+          "trade_date": "2026-03-03",
+          "spx_pe_ttm": 28.07010269165039
+        },
+        {
+          "trade_date": "2026-03-02",
+          "spx_pe_ttm": 28.39482307434082
+        },
+        {
+          "trade_date": "2026-02-27",
+          "spx_pe_ttm": 28.42158126831055
+        },
+        {
+          "trade_date": "2026-02-26",
+          "spx_pe_ttm": 28.50398445129395
+        },
+        {
+          "trade_date": "2026-02-25",
+          "spx_pe_ttm": 28.7120304107666
+        },
+        {
+          "trade_date": "2026-02-24",
+          "spx_pe_ttm": 28.52276229858398
+        },
+        {
+          "trade_date": "2026-02-23",
+          "spx_pe_ttm": 28.31570625305176
+        },
+        {
+          "trade_date": "2026-02-20",
+          "spx_pe_ttm": 28.61939239501953
+        },
+        {
+          "trade_date": "2026-02-19",
+          "spx_pe_ttm": 28.37641143798828
+        }
+      ],
+      "expected_row_count": 20
+    },
+    {
+      "id": "h05_etf_momentum_top10",
+      "question": "ETF动量前十",
+      "kind": "query",
+      "plan": {
+        "table": "etf_momentum_factor_daily",
+        "select": [
+          "ticker",
+          "momentum_score"
+        ],
+        "order": [
+          [
+            "momentum_score",
+            "desc"
+          ]
+        ],
+        "limit": 10,
+        "shape": "rank"
+      },
+      "independent_sql": "SELECT ticker, momentum_score FROM etf_momentum_factor_daily ORDER BY momentum_score DESC LIMIT 10",
+      "note": "中文数字在“前十”结构里",
+      "plan_sql_preview": "SELECT ticker, momentum_score FROM etf_momentum_factor_daily ORDER BY momentum_score DESC LIMIT 10",
+      "plan_params": [],
+      "expected_rows": [
+        {
+          "ticker": "JDST.P",
+          "momentum_score": 1145.9463426080001
+        },
+        {
+          "ticker": "SOXS.P",
+          "momentum_score": 763.615077954
+        },
+        {
+          "ticker": "DUST.P",
+          "momentum_score": 540.712209194
+        },
+        {
+          "ticker": "HIBS.P",
+          "momentum_score": 400.107096434
+        },
+        {
+          "ticker": "TSLS.O",
+          "momentum_score": 375.76611935200003
+        },
+        {
+          "ticker": "UNX.B",
+          "momentum_score": 323.896969194
+        },
+        {
+          "ticker": "MUD.O",
+          "momentum_score": 295.66083349800004
+        },
+        {
+          "ticker": "LABX.B",
+          "momentum_score": 107.494656902
+        },
+        {
+          "ticker": "OPEX.B",
+          "momentum_score": 94.89859253400002
+        },
+        {
+          "ticker": "IREX.B",
+          "momentum_score": 67.00795291
+        }
+      ],
+      "expected_row_count": 10
+    },
+    {
+      "id": "h06_amount_pct_bottom5",
+      "question": "成交额占比最低的五个行业",
+      "kind": "query",
+      "plan": {
+        "table": "industry_trade_l4_daily",
+        "select": [
+          "industry_name",
+          "amount_pct"
+        ],
+        "predicates": [
+          {
+            "column": "amount_pct",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "order": [
+          [
+            "amount_pct",
+            "asc"
+          ]
+        ],
+        "limit": 5,
+        "shape": "rank"
+      },
+      "independent_sql": "SELECT industry_name, amount_pct FROM industry_trade_l4_daily WHERE amount_pct IS NOT NULL ORDER BY amount_pct ASC LIMIT 5",
+      "note": "",
+      "plan_sql_preview": "SELECT industry_name, amount_pct FROM industry_trade_l4_daily WHERE amount_pct IS NOT NULL ORDER BY amount_pct ASC LIMIT 5",
+      "plan_params": [],
+      "expected_rows": [
+        {
+          "industry_name": "特种房地产投资信托",
+          "amount_pct": 0.000130741323
+        },
+        {
+          "industry_name": "商业印刷",
+          "amount_pct": 0.003017528035
+        },
+        {
+          "industry_name": "非传统电信运营商",
+          "amount_pct": 0.003134632256
+        },
+        {
+          "industry_name": "纺织品",
+          "amount_pct": 0.004580427171
+        },
+        {
+          "industry_name": "多样化房地产活动",
+          "amount_pct": 0.00554931649
+        }
+      ],
+      "expected_row_count": 5
+    },
+    {
+      "id": "h07_ind_avg_pe",
+      "question": "行业平均市盈率是多少",
+      "kind": "query",
+      "plan": {
+        "table": "industry_valuation_l4",
+        "aggregate": {
+          "func": "avg",
+          "column": "pe_ttm",
+          "alias": "avg_pe"
+        },
+        "limit": 1,
+        "shape": "aggregate"
+      },
+      "independent_sql": "SELECT AVG(pe_ttm) AS avg_pe FROM industry_valuation_l4",
+      "note": "avg 意图，规则里只认 sum/count",
+      "plan_sql_preview": "SELECT AVG(pe_ttm) AS avg_pe FROM industry_valuation_l4 LIMIT 1",
+      "plan_params": [],
+      "expected_rows": [
+        {
+          "avg_pe": 32.20535069783741
+        }
+      ],
+      "expected_row_count": 1
+    },
+    {
+      "id": "h08_aapl_pe",
+      "question": "苹果的市盈率",
+      "kind": "query",
+      "plan": {
+        "table": "company_valuation_snapshot",
+        "select": [
+          "ticker",
+          "pe_ttm"
+        ],
+        "filters": {
+          "ticker": "AAPL.O"
+        },
+        "limit": 1,
+        "shape": "lookup"
+      },
+      "independent_sql": "SELECT ticker, pe_ttm FROM company_valuation_snapshot WHERE ticker = 'AAPL.O'",
+      "note": "公司名 → ticker 的实体链接，目前没有",
+      "plan_sql_preview": "SELECT ticker, pe_ttm FROM company_valuation_snapshot WHERE ticker = ? LIMIT 1",
+      "plan_params": [
+        "AAPL.O"
+      ],
+      "expected_rows": [
+        {
+          "ticker": "AAPL.O",
+          "pe_ttm": 31.155523842516
+        }
+      ],
+      "expected_row_count": 1
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "script": "freeze_structured_baseline_v1",
+  "generated_at": "2026-12-09T13:08:54.279963+00:00",
+  "source_path": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/quant/quant_structured.db",
+  "source_sha256": "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea",
+  "copy_path": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/quant/baseline_20261209/quant_structured.db",
+  "copy_sha256": "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea",
+  "schema_hash": "01158b926d406e58cd3f2eac5b6df17aa7fa00e419220158910ca357a55ab384",
+  "schema_object_count": 22,
+  "table_count": 19,
+  "total_rows": 75705,
+  "tables": [
+    {
+      "table": "company_relative_valuation_factor",
+      "rows": 5599,
+      "grain": "single_snapshot",
+      "columns": 9
+    },
+    {
+      "table": "company_valuation_snapshot",
+      "rows": 5877,
+      "grain": "single_snapshot",
+      "columns": 11
+    },
+    {
+      "table": "etf_momentum_factor_daily",
+      "rows": 4968,
+      "grain": "single_snapshot",
+      "columns": 6
+    },
+    {
+      "table": "etf_snapshot_daily",
+      "rows": 4968,
+      "grain": "single_snapshot",
+      "columns": 10
+    },
+    {
+      "table": "ifind_raw_snapshots",
+      "rows": 31064,
+      "grain": "series_with_entities",
+      "columns": 8
+    },
+    {
+      "table": "industry_heat_factor_daily",
+      "rows": 162,
+      "grain": "single_snapshot",
+      "columns": 7
+    },
+    {
+      "table": "industry_relative_valuation_factor",
+      "rows": 172,
+      "grain": "single_snapshot",
+      "columns": 9
+    },
+    {
+      "table": "industry_trade_l4_daily",
+      "rows": 163,
+      "grain": "single_snapshot",
+      "columns": 9
+    },
+    {
+      "table": "industry_valuation_l1",
+      "rows": 11,
+      "grain": "single_snapshot",
+      "columns": 9
+    },
+    {
+      "table": "industry_valuation_l4",
+      "rows": 161,
+      "grain": "single_snapshot",
+      "columns": 9
+    },
+    {
+      "table": "market_regime_factor_daily",
+      "rows": 52,
+      "grain": "pure_series",
+      "columns": 6
+    },
+    {
+      "table": "market_trade_daily",
+      "rows": 1611,
+      "grain": "series_with_entities",
+      "columns": 12
+    },
+    {
+      "table": "market_valuation_daily",
+      "rows": 52,
+      "grain": "pure_series",
+      "columns": 12
+    },
+    {
+      "table": "quality_factor_periodic",
+      "rows": 2609,
+      "grain": "single_snapshot",
+      "columns": 5
+    },
+    {
+      "table": "security_master",
+      "rows": 15598,
+      "grain": "single_snapshot",
+      "columns": 11
+    },
+    {
+      "table": "solvency_factor_periodic",
+      "rows": 2610,
+      "grain": "single_snapshot",
+      "columns": 9
+    },
+    {
+      "table": "visual_signal_summary",
+      "rows": 0,
+      "grain": "empty",
+      "columns": 8
+    },
+    {
+      "table": "visual_snapshot_bundle",
+      "rows": 2,
+      "grain": "pure_series",
+      "columns": 7
+    },
+    {
+      "table": "visual_snapshot_registry",
+      "rows": 26,
+      "grain": "series_with_entities",
+      "columns": 8
+    }
+  ],
+  "read_only": true
+}

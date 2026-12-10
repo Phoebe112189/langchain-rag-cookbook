@@ -1,0 +1,1743 @@
+[
+  {
+    "table": "company_relative_valuation_factor",
+    "row_count": 5599,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "ticker",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "sector_name",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pe_ttm",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pb_mrq",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pe_sector_median",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pe_relative",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_tag",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_company_relative_valuation_factor_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "ticker"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-19",
+        "max": "2026-03-19",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:10.781503+00:00",
+        "max": "2026-03-22T14:38:10.781503+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "company_valuation_snapshot",
+    "row_count": 5877,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "ticker",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "security_name",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "market_cap_usd",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pe_ttm",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pb_mrq",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "ps_ttm",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "ev_multiple",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "sector_name",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_dataset",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_company_valuation_snapshot_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "ticker"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-19",
+        "max": "2026-03-19",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:09.990189+00:00",
+        "max": "2026-03-22T14:38:09.990189+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "etf_momentum_factor_daily",
+    "row_count": 4968,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "ticker",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "momentum_score",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "liquidity_score",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_tag",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_etf_momentum_factor_daily_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "ticker"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-18",
+        "max": "2026-03-18",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:10.781503+00:00",
+        "max": "2026-03-22T14:38:10.781503+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "etf_snapshot_daily",
+    "row_count": 4968,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "ticker",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "etf_name",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "close_usd",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "volume_shares",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "change_5d_pct",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "change_10d_pct",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "avg_return_pct",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_dataset",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_etf_snapshot_daily_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "ticker"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-18",
+        "max": "2026-03-18",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:09.990189+00:00",
+        "max": "2026-03-22T14:38:09.990189+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "ifind_raw_snapshots",
+    "row_count": 31064,
+    "grain": "series_with_entities",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": false,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "dataset_name",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_file",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "sheet_name",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "export_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "row_index",
+        "type": "INTEGER",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "row_json",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "ingested_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "idx_ifind_raw_dataset_date",
+        "unique": false,
+        "origin": "c",
+        "columns": [
+          "dataset_name",
+          "export_date"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "export_date": {
+        "min": "2025-01-01",
+        "max": "2026-03-22",
+        "distinct": 5
+      },
+      "ingested_at": {
+        "min": "2026-03-22T14:37:44.189847+00:00",
+        "max": "2026-03-22T14:37:44.189847+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "industry_heat_factor_daily",
+    "row_count": 162,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "industry_code",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "industry_name",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "heat_score",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "amount_pct",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_tag",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_industry_heat_factor_daily_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "industry_code"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-18",
+        "max": "2026-03-18",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:10.781503+00:00",
+        "max": "2026-03-22T14:38:10.781503+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "industry_relative_valuation_factor",
+    "row_count": 172,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "industry_name",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "level_tag",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "pe_ttm",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pb",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pe_zscore",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pb_zscore",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_tag",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_industry_relative_valuation_factor_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "industry_name",
+          "level_tag"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-22",
+        "max": "2026-03-22",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:10.781503+00:00",
+        "max": "2026-03-22T14:38:10.781503+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "industry_trade_l4_daily",
+    "row_count": 163,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "industry_code",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "industry_name",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "volume_100m_shares",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "volume_pct",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "amount_100m_usd",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "amount_pct",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_dataset",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_industry_trade_l4_daily_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "industry_code"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-18",
+        "max": "2026-03-18",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:09.990189+00:00",
+        "max": "2026-03-22T14:38:09.990189+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "industry_valuation_l1",
+    "row_count": 11,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "industry_name",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "listed_company_count",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "listed_stock_count",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "market_cap_bil_usd",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pe_ttm",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pb",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_dataset",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_industry_valuation_l1_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "industry_name"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-22",
+        "max": "2026-03-22",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:09.990189+00:00",
+        "max": "2026-03-22T14:38:09.990189+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "industry_valuation_l4",
+    "row_count": 161,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "industry_name",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "listed_company_count",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "listed_stock_count",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "market_cap_bil_usd",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pe_ttm",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "pb",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_dataset",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_industry_valuation_l4_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "industry_name"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-22",
+        "max": "2026-03-22",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:09.990189+00:00",
+        "max": "2026-03-22T14:38:09.990189+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "market_regime_factor_daily",
+    "row_count": 52,
+    "grain": "pure_series",
+    "columns": [
+      {
+        "name": "trade_date",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "regime_score",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "valuation_pressure",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "liquidity_pressure",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_tag",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_market_regime_factor_daily_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "trade_date"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "trade_date": {
+        "min": "2026-01-02",
+        "max": "2026-03-18",
+        "distinct": 52
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:10.781503+00:00",
+        "max": "2026-03-22T14:38:10.781503+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "market_trade_daily",
+    "row_count": 1611,
+    "grain": "series_with_entities",
+    "columns": [
+      {
+        "name": "trade_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "source_variant",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "total_volume",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "total_amount",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "nasdaq_volume",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "nasdaq_amount",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "nyse_volume",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "nyse_amount",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "amex_volume",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "amex_amount",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_dataset",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_market_trade_daily_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "trade_date",
+          "source_variant"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "trade_date": {
+        "min": "2021-01-04",
+        "max": "2026-03-18",
+        "distinct": 1309
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:09.990189+00:00",
+        "max": "2026-03-22T14:38:09.990189+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "market_valuation_daily",
+    "row_count": 52,
+    "grain": "pure_series",
+    "columns": [
+      {
+        "name": "trade_date",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "spx_pe_ttm",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "spx_pb_mrq",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "spx_dividend_yield",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "ndx_pe_ttm",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "ndx_pb_mrq",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "ndx_dividend_yield",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "djia_pe_ttm",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "djia_pb_mrq",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "djia_dividend_yield",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_dataset",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_market_valuation_daily_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "trade_date"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "trade_date": {
+        "min": "2026-01-02",
+        "max": "2026-03-18",
+        "distinct": 52
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:09.990189+00:00",
+        "max": "2026-03-22T14:38:09.990189+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "quality_factor_periodic",
+    "row_count": 2609,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "ticker",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "quality_score",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_tag",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_quality_factor_periodic_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "ticker"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-22",
+        "max": "2026-03-22",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:10.781503+00:00",
+        "max": "2026-03-22T14:38:10.781503+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "security_master",
+    "row_count": 15598,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "ticker",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "name",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "close_usd",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "market_cap_bil_usd",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "exchange_name",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "english_name",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "sic_industry",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "ifind_industry",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_dataset",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_security_master_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "ticker"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-22",
+        "max": "2026-03-22",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:09.990189+00:00",
+        "max": "2026-03-22T14:38:09.990189+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "solvency_factor_periodic",
+    "row_count": 2610,
+    "grain": "single_snapshot",
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "ticker",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "security_name",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "current_ratio",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "quick_ratio",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "equity_ratio",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "opcf_to_debt",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "source_dataset",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_solvency_factor_periodic_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_date",
+          "ticker"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "snapshot_date": {
+        "min": "2026-03-22",
+        "max": "2026-03-22",
+        "distinct": 1
+      },
+      "created_at": {
+        "min": "2026-03-22T14:38:09.990189+00:00",
+        "max": "2026-03-22T14:38:09.990189+00:00",
+        "distinct": 1
+      }
+    }
+  },
+  {
+    "table": "visual_signal_summary",
+    "row_count": 0,
+    "grain": "empty",
+    "columns": [
+      {
+        "name": "signal_id",
+        "type": "INTEGER",
+        "notnull": false,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "snapshot_bundle_id",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "profile_id",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "signal_key",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "signal_value",
+        "type": "REAL",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "signal_label",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "details_json",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "idx_visual_signal_bundle",
+        "unique": false,
+        "origin": "c",
+        "columns": [
+          "snapshot_bundle_id",
+          "profile_id"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "created_at": {
+        "min": null,
+        "max": null,
+        "distinct": 0
+      }
+    }
+  },
+  {
+    "table": "visual_snapshot_bundle",
+    "row_count": 2,
+    "grain": "pure_series",
+    "columns": [
+      {
+        "name": "snapshot_bundle_id",
+        "type": "TEXT",
+        "notnull": false,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "captured_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "expected_profile_count",
+        "type": "INTEGER",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "actual_profile_count",
+        "type": "INTEGER",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "bundle_status",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "updated_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_visual_snapshot_bundle_1",
+        "unique": true,
+        "origin": "pk",
+        "columns": [
+          "snapshot_bundle_id"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "captured_at": {
+        "min": "2026-03-22T09:15:00-05:00",
+        "max": "2026-03-22T10:45:19.941605-04:00",
+        "distinct": 2
+      },
+      "created_at": {
+        "min": "2026-03-22T13:36:53.182079+00:00",
+        "max": "2026-03-22T14:51:49.010708+00:00",
+        "distinct": 2
+      },
+      "updated_at": {
+        "min": "2026-03-22T13:36:53.182079+00:00",
+        "max": "2026-03-22T23:21:22.506155+00:00",
+        "distinct": 2
+      }
+    }
+  },
+  {
+    "table": "visual_snapshot_registry",
+    "row_count": 26,
+    "grain": "series_with_entities",
+    "columns": [
+      {
+        "name": "snapshot_id",
+        "type": "INTEGER",
+        "notnull": false,
+        "pk": true,
+        "dflt_value": null
+      },
+      {
+        "name": "snapshot_bundle_id",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "profile_id",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "captured_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "image_path",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "parse_status",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "parse_version",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      },
+      {
+        "name": "created_at",
+        "type": "TEXT",
+        "notnull": true,
+        "pk": false,
+        "dflt_value": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "idx_visual_snapshot_bundle",
+        "unique": false,
+        "origin": "c",
+        "columns": [
+          "snapshot_bundle_id"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "time_coverage": {
+      "captured_at": {
+        "min": "2026-03-22T09:15:00-05:00",
+        "max": "2026-03-22T10:45:19.941605-04:00",
+        "distinct": 2
+      },
+      "created_at": {
+        "min": "2026-03-22T13:27:34.917120+00:00",
+        "max": "2026-03-22T23:21:22.505474+00:00",
+        "distinct": 26
+      }
+    }
+  }
+]

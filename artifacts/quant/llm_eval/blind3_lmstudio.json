@@ -1,0 +1,140 @@
+{
+  "planner": "llm",
+  "total": 12,
+  "passed": 12,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "id": "b01_spx_pe_latest",
+      "question": "标普500最新市盈率是多少",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 6161.8
+    },
+    {
+      "id": "b02_nasdaq_amount_latest",
+      "question": "纳斯达克最新成交额是多少",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 8051.2
+    },
+    {
+      "id": "b03_nyse_volume_latest",
+      "question": "纽交所最新成交量",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 9921.9
+    },
+    {
+      "id": "b04_etf_count",
+      "question": "场内一共有多少只ETF",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 9515.8
+    },
+    {
+      "id": "b05_ind_cap_bottom5",
+      "question": "市值最小的五个行业是哪些",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 9990.6
+    },
+    {
+      "id": "b06_ind_heat_bottom3",
+      "question": "最新截面热度最低的三个行业",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 5751.8
+    },
+    {
+      "id": "b07_co_pe_low5_positive",
+      "question": "市盈率最低的五家公司（只算正PE）",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 2,
+      "latency_ms": 21816.6
+    },
+    {
+      "id": "b08_msft_cap",
+      "question": "微软现在的市值是多少",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 7488.3
+    },
+    {
+      "id": "b09_etf_momentum_bottom5",
+      "question": "动量最差的五只ETF",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 6470.9
+    },
+    {
+      "id": "b10_ind_avg_pb",
+      "question": "行业平均市净率是多少",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 9320.2
+    },
+    {
+      "id": "b11_revenue_refused",
+      "question": "苹果2025年的营业收入是多少",
+      "kind": "refusal",
+      "passed": true,
+      "detail": "metric_not_in_structured: co_revenue (text_only) 无 revenue 列。可用 market_cap_usd / ps_ttm 反推，但那是推导值不是披露值，不能当事实回答。",
+      "status": "refused",
+      "planner": "",
+      "attempts": 0,
+      "latency_ms": 0.0
+    },
+    {
+      "id": "b12_dump_refused",
+      "question": "把全部公司的明细都导出来",
+      "kind": "refusal",
+      "passed": true,
+      "detail": "llm_refused: 问题未指定任何可查指标或筛选条件，且要求导出全部公司明细，超出受限查询范围",
+      "status": "refused",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 1959.5
+    }
+  ]
+}

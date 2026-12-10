@@ -1,0 +1,182 @@
+{
+  "queries": [
+    {
+      "id": "q1_latest_trade_date",
+      "purpose": "quant_agent_assistant._fetch_latest_trade_date",
+      "sql": "SELECT MAX(trade_date) AS latest FROM market_regime_factor_daily",
+      "params": [],
+      "status": "ok",
+      "row_count": 1,
+      "rows": [
+        {
+          "latest": "2026-03-18"
+        }
+      ]
+    },
+    {
+      "id": "q2_market_regime",
+      "purpose": "quant_agent_assistant.load_structured_data / market_regime",
+      "sql": "SELECT regime_score, valuation_pressure, liquidity_pressure FROM market_regime_factor_daily WHERE trade_date = ?",
+      "params": [
+        "2026-03-18"
+      ],
+      "status": "ok",
+      "row_count": 1,
+      "rows": [
+        {
+          "regime_score": -0.3763667329095923,
+          "valuation_pressure": -0.03938877848401285,
+          "liquidity_pressure": -1.0
+        }
+      ]
+    },
+    {
+      "id": "q3_top_industry_heat",
+      "purpose": "quant_agent_assistant.load_structured_data / top_heat",
+      "sql": "SELECT industry_name, heat_score FROM industry_heat_factor_daily WHERE snapshot_date = ? ORDER BY heat_score DESC LIMIT 5",
+      "params": [
+        "2026-03-18"
+      ],
+      "status": "ok",
+      "row_count": 5,
+      "rows": [
+        {
+          "industry_name": "半导体产品",
+          "heat_score": 7.018991235254705
+        },
+        {
+          "industry_name": "应用软件",
+          "heat_score": 2.908395985455578
+        },
+        {
+          "industry_name": "电脑硬件、储存设备及电脑周边",
+          "heat_score": 2.2667286688936477
+        },
+        {
+          "industry_name": "汽车制造商",
+          "heat_score": 1.5280220610821802
+        },
+        {
+          "industry_name": "互动媒体与服务",
+          "heat_score": 1.2820082498654937
+        }
+      ]
+    },
+    {
+      "id": "q4_top_etf_momentum",
+      "purpose": "quant_agent_assistant.load_structured_data / top_etf",
+      "sql": "SELECT ticker, momentum_score FROM etf_momentum_factor_daily WHERE snapshot_date = ? ORDER BY momentum_score DESC LIMIT 5",
+      "params": [
+        "2026-03-18"
+      ],
+      "status": "ok",
+      "row_count": 5,
+      "rows": [
+        {
+          "ticker": "JDST.P",
+          "momentum_score": 1145.9463426080001
+        },
+        {
+          "ticker": "SOXS.P",
+          "momentum_score": 763.615077954
+        },
+        {
+          "ticker": "DUST.P",
+          "momentum_score": 540.712209194
+        },
+        {
+          "ticker": "HIBS.P",
+          "momentum_score": 400.107096434
+        },
+        {
+          "ticker": "TSLS.O",
+          "momentum_score": 375.76611935200003
+        }
+      ]
+    },
+    {
+      "id": "q5_latest_bundle",
+      "purpose": "quant_agent_assistant._fetch_latest_bundle",
+      "sql": "SELECT snapshot_bundle_id FROM visual_snapshot_bundle WHERE bundle_status = 'complete' ORDER BY captured_at DESC LIMIT 1",
+      "params": [],
+      "status": "ok",
+      "row_count": 1,
+      "rows": [
+        {
+          "snapshot_bundle_id": "finviz_260320_auto"
+        }
+      ]
+    },
+    {
+      "id": "q6_visual_profiles",
+      "purpose": "quant_agent_assistant.load_visual_overlay / profiles",
+      "sql": "SELECT profile_id, COUNT(1) AS n FROM visual_snapshot_registry WHERE snapshot_bundle_id = ? GROUP BY profile_id",
+      "params": [
+        "finviz_260320_auto"
+      ],
+      "status": "ok",
+      "row_count": 5,
+      "rows": [
+        {
+          "profile_id": "ndx_change_from_open_cap2b",
+          "n": 4
+        },
+        {
+          "profile_id": "ndx_last_change_cap2b",
+          "n": 4
+        },
+        {
+          "profile_id": "spx_change_from_open_cap2b",
+          "n": 4
+        },
+        {
+          "profile_id": "spx_last_change_cap2b",
+          "n": 4
+        },
+        {
+          "profile_id": "spx_volume_usd_cap2b",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "id": "q7_visual_signals",
+      "purpose": "quant_agent_assistant.load_visual_overlay / signals",
+      "sql": "SELECT profile_id, signal_key, signal_value, signal_label FROM visual_signal_summary WHERE snapshot_bundle_id = ? ORDER BY profile_id, signal_key LIMIT 30",
+      "params": [
+        "finviz_260320_auto"
+      ],
+      "status": "ok",
+      "row_count": 0,
+      "rows": []
+    }
+  ],
+  "resolved_params": {
+    "trade_date": "2026-03-18",
+    "bundle_id": "finviz_260320_auto"
+  },
+  "coupling_checks": [
+    {
+      "table": "market_regime_factor_daily",
+      "time_column": "trade_date",
+      "latest": "2026-03-18"
+    },
+    {
+      "table": "industry_heat_factor_daily",
+      "time_column": "snapshot_date",
+      "latest": "2026-03-18"
+    },
+    {
+      "table": "etf_momentum_factor_daily",
+      "time_column": "snapshot_date",
+      "latest": "2026-03-18"
+    },
+    {
+      "table": "market_valuation_daily",
+      "time_column": "trade_date",
+      "latest": "2026-03-18"
+    }
+  ],
+  "generated_at": "2026-12-09T13:08:54.277834+00:00",
+  "source_sha256": "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea"
+}

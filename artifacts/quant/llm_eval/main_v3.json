@@ -1,0 +1,228 @@
+{
+  "planner": "llm",
+  "total": 20,
+  "passed": 20,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "id": "sql01_ind_cap_top5",
+      "question": "行业市值最高的五个行业是哪些",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 12843.8
+    },
+    {
+      "id": "sql02_ind_heat_top5",
+      "question": "最新截面行业热度最高的五个行业",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 5354.9
+    },
+    {
+      "id": "sql03_ind_amount_top5",
+      "question": "行业成交额最大的五个行业",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 11107.8
+    },
+    {
+      "id": "sql04_ind_amount_pct_top5",
+      "question": "成交额占比最高的五个行业",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 7677.8
+    },
+    {
+      "id": "sql05_ind_pe_low5_positive",
+      "question": "市盈率最低的五个行业（只看正 PE）",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 6701.6
+    },
+    {
+      "id": "sql06_etf_momentum_top5",
+      "question": "ETF 动量最高的五只",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 7132.6
+    },
+    {
+      "id": "sql07_etf_change5_top5",
+      "question": "ETF 五日涨幅最高的五只",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 5914.4
+    },
+    {
+      "id": "sql08_co_cap_top5",
+      "question": "市值最大的五家公司",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 5939.6
+    },
+    {
+      "id": "sql09_mkt_amount_latest_ifind",
+      "question": "同花顺口径最新一个交易日的全市场成交额",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 8113.7
+    },
+    {
+      "id": "sql10_mkt_amount_latest_exchange_zero",
+      "question": "交易所口径最新一个交易日的全市场成交额",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 2,
+      "latency_ms": 34564.4
+    },
+    {
+      "id": "sql11_spx_pe_latest",
+      "question": "标普500 最新市盈率",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 5646.7
+    },
+    {
+      "id": "sql12_regime_latest",
+      "question": "最新市场状态分",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 6562.0
+    },
+    {
+      "id": "sql13_ind_amount_sum",
+      "question": "当天全行业成交额合计",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 10557.7
+    },
+    {
+      "id": "sql14_reconcile_ind_vs_mkt",
+      "question": "行业成交额合计与同花顺全市场成交额是否对得上",
+      "kind": "invariant",
+      "passed": true,
+      "detail": "",
+      "status": "skipped",
+      "planner": "",
+      "attempts": 0,
+      "latency_ms": 0.0
+    },
+    {
+      "id": "sql15_reconcile_l4_vs_company",
+      "question": "行业市值合计与公司市值合计是否对得上",
+      "kind": "invariant",
+      "passed": true,
+      "detail": "",
+      "status": "skipped",
+      "planner": "",
+      "attempts": 0,
+      "latency_ms": 0.0
+    },
+    {
+      "id": "sql16_mkt_amount_series_10d",
+      "question": "3月5日到3月18日同花顺口径的每日成交额",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 7252.8
+    },
+    {
+      "id": "sql17_etf_count",
+      "question": "现在一共有多少只 ETF",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 6773.7
+    },
+    {
+      "id": "sql18_gross_margin_refused",
+      "question": "500 家公司毛利率排序",
+      "kind": "refusal",
+      "passed": true,
+      "detail": "metric_not_in_structured: co_gross_margin (text_only) 库里没有利润表科目；毛利率只在研报正文与 Neo4j Fact 中出现。要回答必须走文本检索并给出出处，不得生成 SQL。",
+      "status": "refused",
+      "planner": "",
+      "attempts": 0,
+      "latency_ms": 0.0
+    },
+    {
+      "id": "sql19_cross_variant_avg_refused",
+      "question": "全市场平均成交额（不分口径）",
+      "kind": "refusal",
+      "passed": true,
+      "detail": "llm_refused: 要求“不分口径”即把 ifind（亿美元）与 exchange（百万美元）两套单位相差 100 倍的 total_amount 混算求平均，属跨口径混算，必须先指定 source_variant",
+      "status": "refused",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 6371.1
+    },
+    {
+      "id": "sql20_limit_too_large_refused",
+      "question": "把整个证券表拉出来",
+      "kind": "refusal",
+      "passed": true,
+      "detail": "llm_refused: 问题未指定任何可查指标或筛选条件，仅要求导出整表，不属于可规划的指标查询",
+      "status": "refused",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 2912.8
+    }
+  ]
+}

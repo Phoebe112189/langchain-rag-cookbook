@@ -1,0 +1,1084 @@
+# 结构化库语义目录 v1
+#
+# 作用：把 19 张因子表的「结构」之外的「语义」写死在这里——单位、口径、
+# 时间粒度、覆盖区间、已知陷阱。DB 只回答"这列在不在"，本文件回答
+# "这列是什么意思、能不能聚合、能不能排序、能不能跨期"。
+#
+# 三条硬规则（由 rag/structured_catalog.py 执行）：
+#   1. unit_status != verified 的列，不允许参与聚合/排序
+#   2. grain == cross_section 的表，不允许时间区间查询
+#   3. 指标 state != mapped，一律拒答，不允许模型自由发挥
+#
+# schema_hash 对应 artifacts/quant/baseline_20261209/manifest.json
+
+version: v1
+
+meta:
+  schema_hash: "01158b926d406e58cd3f2eac5b6df17aa7fa00e419220158910ca357a55ab384"
+  source_db: artifacts/quant/quant_structured.db
+  baseline_dir: artifacts/quant/baseline_20261209
+  registry: config/ifind_registry_v1.json
+  note: >-
+    结构与行数以 DB 为准；语义、单位、口径以本文件为准。
+    冲突时以 baseline 冻结快照（2026-12-09）为裁判。
+
+policy:
+  max_limit: 200
+  timeout_ms: 3000
+  min_confidence: 0.8
+  require_verified_unit_for_aggregation: true
+  on_unmapped: refuse            # 不在目录里的指标，直接拒答
+  on_unit_unverified: warn       # 单位未核实：可查单值，不可聚合/排序
+  on_cross_section_time_range: refuse
+
+# 实体键格式：iFinD 风格 "<symbol>.<venue>"，裸代码查不到任何东西。
+entity_key:
+  column: ticker
+  format: "<symbol>.<venue>"
+  venues:
+    O: NASDAQ
+    N: NYSE
+    A: AMEX
+    P: OTC
+  verified_examples: [AAPL.O, MSFT.O, NVDA.O, SPY.P]
+  caveat: >-
+    裸代码（如 AAPL）一律查不到，必须先补后缀；后缀与真实交易所并非严格对应
+    （SPY 记为 SPY.P），所以不能用后缀反推交易所，只能用 security_master.exchange_name。
+  duplicate_suffix: >-
+    存在 AAC-1.O / CSII-1.O 这类带 -1/-2 的重复代码（多份额或去重残留），
+    按 ticker 精确匹配可能命中多条，必须先去重再排序。
+
+tables:
+  # ---------------------------------------------------------------- 市场时序
+  - name: market_regime_factor_daily
+    grain: series
+    time_column: trade_date
+    coverage: {min: "2026-01-02", max: "2026-03-18", distinct: 52}
+    entity_keys: []
+    source_dataset: derived_factor
+    source_file: ""
+    vectorization_policy: none
+    caveats:
+      - "仅 52 个交易日（2026Q1），不能做年度或跨年对比"
+      - "regime_score 是合成指数，取值约 [-1,1]，不是收益率，不能当信号"
+    columns:
+      regime_score:
+        unit: "指数（约 -1~1）"
+        unit_status: verified
+        semantics: "市场状态合成分"
+        unit_evidence: "基线最新值 -0.376；SQL 无独立基准，按定义区间核实"
+        caveats: ["越小越偏 risk-off；不可解释为预期收益"]
+      valuation_pressure:
+        unit: "指数"
+        unit_status: inferred
+        semantics: "估值压力分"
+      liquidity_pressure:
+        unit: "指数"
+        unit_status: inferred
+        semantics: "流动性压力分"
+        caveats: ["最新值 -1.0 疑似下界截断，需与上游算法核对"]
+
+  - name: market_valuation_daily
+    grain: series
+    time_column: trade_date
+    coverage: {min: "2026-01-02", max: "2026-03-18", distinct: 52}
+    entity_keys: []
+    source_dataset: market_valuation_daily_raw
+    source_file: 市场估值分析260101-260319.xlsx
+    vectorization_policy: none
+    caveats: ["仅 52 个交易日（2026Q1），不可做年度分位"]
+    columns:
+      spx_pe_ttm:
+        unit: "倍"
+        unit_status: verified
+        semantics: "标普500 TTM 市盈率"
+        unit_evidence: "2026-03-18 取值 27.60，与公开标普500 PE 量级一致"
+      spx_pb_mrq: {unit: "倍", unit_status: verified, semantics: "标普500 MRQ 市净率"}
+      spx_dividend_yield: {unit: "%", unit_status: verified, semantics: "标普500 股息率"}
+      ndx_pe_ttm: {unit: "倍", unit_status: verified, semantics: "纳斯达克100 TTM 市盈率"}
+      djia_pe_ttm: {unit: "倍", unit_status: verified, semantics: "道琼斯 TTM 市盈率"}
+
+  - name: market_trade_daily
+    grain: series_by_variant
+    time_column: trade_date
+    default_variant: ifind
+    coverage: {min: "2021-01-04", max: "2026-03-18", distinct: 1309}
+    entity_keys: [source_variant]
+    source_dataset: market_trade_exchange_daily_raw + market_trade_ifind_daily_raw
+    source_file: 市场交易统计（交易所口径）+ 市场交易统计（同花顺口径）
+    vectorization_policy: none
+    caveats:
+      - "主键为 (trade_date, source_variant)：两套口径并行，不指定 variant 就会双计"
+      - "两套口径单位不同：ifind 为亿股/亿美元，exchange 为百万股/百万美元，相差 100 倍"
+      - "覆盖窗口不同：exchange 仅 302 日（2025-01-02 起），ifind 1309 日（2021-01-04 起）"
+      - "exchange 口径存在 1 天 total_amount = 0.0（2026-03-18），是缺值不是零成交"
+      - "默认口径取 ifind：覆盖 2021 起 1309 日，且单位已与行业成交额勾稽验证；exchange 仅 302 日"
+    columns:
+      total_volume:
+        unit: "亿股（ifind）/ 百万股（exchange）"
+        unit_status: inconsistent
+        semantics: "全市场成交量，随 variant 变单位"
+        unit_evidence: "2026-03-17 exchange 10,133.75 百万股 ≈ 101 亿股，与 ifind 129.97 亿股同量级"
+        unit_by_variant: {ifind: "亿股", exchange: "百万股"}
+        agg: [sum, avg, min, max]
+        caveats: ["跨 variant 求和无意义"]
+      total_amount:
+        unit: "亿美元（ifind）/ 百万美元（exchange）"
+        unit_status: inconsistent
+        semantics: "全市场成交额，随 variant 变单位"
+        unit_evidence: "同日 industry_trade_l4_daily 合计 6,281.54 与 ifind total_amount 6,296.26 相差 0.23%"
+        unit_by_variant: {ifind: "亿美元", exchange: "百万美元"}
+        agg: [sum, avg, min, max]
+        caveats: ["exchange 口径 2026-03-18 为 0.0，须先判零值再使用"]
+      nasdaq_amount:
+        unit: "亿美元（ifind）/ 百万美元（exchange）"
+        unit_status: inconsistent
+        semantics: "纳斯达克成交额"
+        unit_by_variant: {ifind: "亿美元", exchange: "百万美元"}
+        agg: [sum, avg, min, max]
+      nyse_amount:
+        unit: "亿美元（ifind）/ 百万美元（exchange）"
+        unit_status: inconsistent
+        semantics: "纽交所成交额"
+        unit_by_variant: {ifind: "亿美元", exchange: "百万美元"}
+        agg: [sum, avg, min, max]
+      amex_amount:
+        unit: "亿美元（ifind）/ 百万美元（exchange）"
+        unit_status: inconsistent
+        semantics: "美交所成交额"
+        unit_by_variant: {ifind: "亿美元", exchange: "百万美元"}
+        agg: [sum, avg, min, max]
+
+  # ---------------------------------------------------------------- 行业截面
+  - name: industry_heat_factor_daily
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-18", max: "2026-03-18", distinct: 1}
+    entity_keys: [industry_code]
+    source_dataset: derived_factor
+    source_file: ""
+    vectorization_policy: none
+    caveats:
+      - "名字带 daily，实际只有 1 个截面（2026-03-18），不能做趋势"
+      - "heat_score 无上界（同日最高 7.02），只能同日横截面比较"
+    columns:
+      heat_score:
+        unit: "指数（无界）"
+        unit_status: verified
+        semantics: "行业热度合成分"
+        unit_evidence: "同日 162 行取值 [0.0001, 7.019]，无固定量纲"
+        caveats: ["跨日比较无效：不同截面归一化基准可能不同"]
+      amount_pct:
+        unit: "%"
+        unit_status: verified
+        semantics: "该行业成交额占全市场比重"
+        unit_evidence: "162 行合计 = 100.0000，构成为比重"
+
+  - name: industry_trade_l4_daily
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-18", max: "2026-03-18", distinct: 1}
+    dirty_rows:
+      - "1 行 industry_name 字面值是字符串 None，且 amount/amount_pct 均为空，是解析残留"
+    entity_keys: [industry_code]
+    source_dataset: industry_trade_l4_daily_raw
+    source_file: 四级行业交易统计.xlsx
+    vectorization_policy: none
+    caveats:
+      - "单截面，不能做趋势"
+      - "amount/volume 与 market_trade_daily(ifind) 同源同单位，可勾稽"
+    columns:
+      amount_100m_usd:
+        unit: "亿美元"
+        unit_status: verified
+        semantics: "行业成交额"
+        unit_evidence: "163 行合计 6,281.54 == 同日 ifind 全市场 total_amount 6,296.26（差 0.23%）"
+        agg: [sum, avg, min, max]
+      volume_100m_shares:
+        unit: "亿股"
+        unit_status: inferred
+        semantics: "行业成交量"
+        agg: [sum, avg, min, max]
+      amount_pct: {unit: "%", unit_status: verified, semantics: "行业成交额占比", agg: [sum, avg, min, max]}
+      volume_pct: {unit: "%", unit_status: verified, semantics: "行业成交量占比", agg: [sum, avg, min, max]}
+
+  - name: industry_valuation_l4
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-22", max: "2026-03-22", distinct: 1}
+    entity_keys: [industry_name]
+    source_dataset: industry_valuation_l4_raw
+    source_file: 四级行业估值.xlsx
+    vectorization_policy: none
+    caveats:
+      - "与 industry_valuation_l1（11 个一级行业）是两套口径，不可相加或混排"
+      - "market_cap_bil_usd 列名写 bil，实际单位是亿美元，差 10 倍"
+    columns:
+      market_cap_bil_usd:
+        unit: "亿美元"
+        unit_status: verified
+        semantics: "行业总市值（列名 bil 为误标）"
+        unit_evidence: "161 行合计 884,213 亿美元；与 company_valuation_snapshot 合计 895,492 亿美元相差 1.3%"
+        agg: [sum, avg, min, max]
+        caveats: ["列名 market_cap_bil_usd 会诱导按十亿美元处理，必须按 1e8 换算"]
+      pe_ttm:
+        unit: "倍"
+        unit_status: verified
+        semantics: "行业 TTM 市盈率"
+        caveats: ["26/161 行为空，升序排名前需过滤 NULL 与负值"]
+      pb: {unit: "倍", unit_status: verified, semantics: "行业市净率"}
+      listed_company_count: {unit: "家", unit_status: verified, semantics: "行业上市公司家数", agg: [sum, avg, min, max]}
+
+  - name: industry_valuation_l1
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-22", max: "2026-03-22", distinct: 1}
+    entity_keys: [industry_name]
+    source_dataset: industry_valuation_l1_raw
+    source_file: 一级行业估值.xlsx
+    vectorization_policy: none
+    caveats: ["仅 11 个一级行业；与 l4 的 161 个四级行业不可混算"]
+    columns:
+      market_cap_bil_usd:
+        unit: "亿美元"
+        unit_status: verified
+        semantics: "一级行业总市值（列名 bil 为误标）"
+        unit_evidence: "11 行合计 884,213.89 亿美元，与 l4 合计 884,213.04 一致（差 0.0001%）"
+        agg: [sum, avg, min, max]
+      pe_ttm: {unit: "倍", unit_status: verified}
+      pb: {unit: "倍", unit_status: verified}
+      listed_company_count: {unit: "家", unit_status: verified, semantics: "一级行业上市公司家数", agg: [sum, avg, min, max]}
+      listed_stock_count: {unit: "家", unit_status: verified, semantics: "一级行业上市股票数", agg: [sum, avg, min, max]}
+
+  - name: industry_relative_valuation_factor
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-22", max: "2026-03-22", distinct: 1}
+    entity_keys: [industry_name, level_tag]
+    source_dataset: derived_factor
+    source_file: ""
+    vectorization_policy: none
+    caveats:
+      - "level_tag 区分行业层级，按行业名聚合前必须先过滤 level_tag"
+      - "zscore 是标准分不是百分位，不能读成'处于 80% 分位'"
+    columns:
+      pe_zscore:
+        unit: "z 值"
+        unit_status: verified
+        semantics: "行业 PE 相对历史/同业的标准化得分"
+        caveats: ["z=1 表示高于均值 1 个标准差，不是 1% 分位"]
+      pb_zscore: {unit: "z 值", unit_status: inferred}
+      pe_ttm: {unit: "倍", unit_status: verified}
+      pb: {unit: "倍", unit_status: verified}
+
+  # ---------------------------------------------------------------- 公司截面
+  - name: company_valuation_snapshot
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-19", max: "2026-03-19", distinct: 1}
+    entity_keys: [ticker]
+    source_dataset: company_valuation_snapshot_raw
+    source_file: 公司估值分析260319.xlsx
+    vectorization_policy: none
+    caveats:
+      - "单截面（2026-03-19），不能做估值趋势"
+      - "pe_ttm 有 2,451/5,877（41.7%）为负，按 PE 升序排名会先出现亏损股"
+      - "market_cap_usd 有 9/5,877 为空；按市值升序会先返回空值行，排名题必须加 IS NOT NULL"
+    columns:
+      market_cap_usd:
+        unit: "美元"
+        unit_status: verified
+        semantics: "总市值（原值）"
+        unit_evidence: "AAPL.O 3,669,404,131,600 美元，与 security_master 36,694.04 亿美元一致"
+        agg: [sum, avg, min, max]
+        caveats:
+          - "与 security_master.market_cap_bil_usd 差 1e8 倍，跨表比较前必须换算"
+          - "9 行为空（NULL），SQLite 升序会把 NULL 排在最前"
+      pe_ttm:
+        unit: "倍"
+        unit_status: verified
+        semantics: "TTM 市盈率"
+        caveats: ["负值占比 41.7%，排序/均值前必须过滤 pe_ttm > 0"]
+      pb_mrq: {unit: "倍", unit_status: verified, semantics: "MRQ 市净率"}
+      ps_ttm: {unit: "倍", unit_status: verified, semantics: "TTM 市销率"}
+      ev_multiple: {unit: "倍", unit_status: inferred, semantics: "EV 倍数"}
+
+  - name: company_relative_valuation_factor
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-19", max: "2026-03-19", distinct: 1}
+    entity_keys: [ticker]
+    source_dataset: derived_factor
+    source_file: ""
+    vectorization_policy: none
+    caveats: ["依赖 sector_name 分组，sector 覆盖不全时相对值不可比"]
+    columns:
+      pe_relative: {unit: "倍（相对行业中位）", unit_status: inferred, semantics: "公司 PE 相对行业中位"}
+      pe_sector_median: {unit: "倍", unit_status: inferred, semantics: "所属行业中位 PE"}
+
+  - name: security_master
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-22", max: "2026-03-22", distinct: 1}
+    entity_keys: [ticker]
+    source_dataset: security_master_raw
+    source_file: 上市公司一览.xlsx
+    vectorization_policy: none
+    caveats:
+      - "15,598 行含 OTC 与重复代码（-1/-2 后缀），不等于 15,598 家公司"
+      - "name 为中文简称（'苹果'），英文名在 english_name"
+    columns:
+      market_cap_bil_usd:
+        unit: "亿美元"
+        unit_status: verified
+        semantics: "总市值（列名 bil 为误标）"
+        unit_evidence: "AAPL.O 36,694.04 × 1e8 = 3.6694e12，与 company_valuation_snapshot 完全一致"
+        agg: [sum, avg, min, max]
+        caveats: ["列名 bil 会诱导按十亿美元处理；实际 36,694 亿美元 = 3.67 万亿美元"]
+      close_usd: {unit: "美元", unit_status: verified, semantics: "收盘价", agg: [avg, min, max]}
+
+  - name: solvency_factor_periodic
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-22", max: "2026-03-22", distinct: 1}
+    entity_keys: [ticker]
+    source_dataset: solvency_factor_periodic_raw
+    source_file: 偿债能力因子.xlsx
+    vectorization_policy: none
+    caveats: ["单截面；periodic 但无多期"]
+    columns:
+      current_ratio: {unit: "倍", unit_status: verified, semantics: "流动比率", unit_evidence: "AAPL.O 0.8933，与公开口径一致"}
+      quick_ratio: {unit: "倍", unit_status: verified, semantics: "速动比率"}
+      equity_ratio:
+        unit: "倍（资产/权益）"
+        unit_status: inferred
+        semantics: "权益乘数（列名 equity_ratio 易被误读为权益/资产）"
+        caveats: ["AAPL.O 取值 3.87，若按权益/资产应在 (0,1]，故实为权益乘数"]
+      opcf_to_debt: {unit: "倍", unit_status: inferred, semantics: "经营现金流/有息负债"}
+
+  - name: quality_factor_periodic
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-22", max: "2026-03-22", distinct: 1}
+    entity_keys: [ticker]
+    source_dataset: derived_factor
+    source_file: ""
+    vectorization_policy: none
+    caveats:
+      - "quality_score 严重右偏：min -3.65 / max 1083.45 / mean 2.82，直接排序等于选极端值"
+    columns:
+      quality_score:
+        unit: "指数（无界，右偏）"
+        unit_status: verified
+        semantics: "质量合成分"
+        unit_evidence: "2,609 行分布 [-3.65, 1083.45]，均值 2.82，非归一化"
+        caveats: ["排名前先做 winsorize 或取对数，否则全是异常值"]
+
+  # ---------------------------------------------------------------- ETF 截面
+  - name: etf_snapshot_daily
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-18", max: "2026-03-18", distinct: 1}
+    entity_keys: [ticker]
+    source_dataset: etf_snapshot_daily_raw
+    source_file: ETF 行情快照.xlsx
+    vectorization_policy: none
+    caveats: ["单截面；4,968 只 ETF 含大量低流动性标的"]
+    columns:
+      close_usd: {unit: "美元", unit_status: verified, semantics: "收盘价", unit_evidence: "SPY.P 661.43"}
+      volume_shares: {unit: "股", unit_status: verified, semantics: "成交量", unit_evidence: "SPY.P 82,062,576 股", agg: [sum, avg, min, max]}
+      change_5d_pct: {unit: "%", unit_status: verified, semantics: "5 日涨跌幅"}
+      change_10d_pct: {unit: "%", unit_status: verified, semantics: "10 日涨跌幅"}
+      avg_return_pct: {unit: "%", unit_status: inferred, semantics: "区间平均收益率"}
+
+  - name: etf_momentum_factor_daily
+    grain: cross_section
+    time_column: snapshot_date
+    coverage: {min: "2026-03-18", max: "2026-03-18", distinct: 1}
+    entity_keys: [ticker]
+    source_dataset: derived_factor
+    source_file: ""
+    vectorization_policy: none
+    caveats:
+      - "momentum_score 无界：[-54.64, 1145.95]，均值 -1.05"
+      - "榜首全是杠杆/反向 ETF（JDST.P 1145.95、SOXS.P 763.62），直接当推荐会误导"
+    columns:
+      momentum_score:
+        unit: "指数（无界）"
+        unit_status: verified
+        semantics: "动量合成分"
+        unit_evidence: "4,968 行分布 [-54.64, 1145.95]"
+        caveats: ["未做杠杆/反向过滤，排名不可直接对外"]
+      liquidity_score: {unit: "指数", unit_status: inferred, semantics: "流动性合成分"}
+
+  # ---------------------------------------------------------------- 原始层
+  - name: ifind_raw_snapshots
+    grain: raw_landing
+    time_column: export_date
+    coverage: {min: "2025-01-01", max: "2026-03-22", distinct: 5}
+    entity_keys: [dataset_name, source_file]
+    source_dataset: raw_landing
+    source_file: 同花顺原始导出（多文件）
+    vectorization_policy: none
+    caveats:
+      - "行级 JSON 落地层（row_json），不是可直接查询的业务表"
+      - "仅作溯源与重放，不对外提供指标"
+    columns:
+      row_json: {unit: "JSON", unit_status: verified, semantics: "原始行"}
+
+  # ---------------------------------------------------------------- 视觉快照
+  - name: visual_snapshot_bundle
+    grain: series
+    time_column: captured_at
+    coverage: {min: "2026-03-22T09:15:00-05:00", max: "2026-03-22T10:45:19-04:00", distinct: 2}
+    entity_keys: [snapshot_bundle_id]
+    source_dataset: finviz_visual
+    source_file: ""
+    vectorization_policy: none
+    caveats: ["只有 2 个 bundle，不构成可用时序"]
+    columns:
+      bundle_status: {unit: "枚举", unit_status: verified, semantics: "complete / partial"}
+
+  - name: visual_snapshot_registry
+    grain: series
+    time_column: captured_at
+    coverage: {min: "2026-03-22T09:15:00-05:00", max: "2026-03-22T10:45:19-04:00", distinct: 2}
+    entity_keys: [snapshot_id]
+    source_dataset: finviz_visual
+    source_file: ""
+    vectorization_policy: none
+    caveats: ["26 行 / 2 个 bundle，5 个 profile 各 4 张"]
+    columns:
+      parse_status: {unit: "枚举", unit_status: verified, semantics: "解析状态"}
+
+  - name: visual_signal_summary
+    grain: empty
+    time_column: created_at
+    coverage: {min: null, max: null, distinct: 0}
+    entity_keys: [signal_id]
+    source_dataset: finviz_visual
+    source_file: ""
+    vectorization_policy: none
+    caveats:
+      - "0 行：解析产物从未落库，visual overlay 的 signal 段实际是空的"
+      - "quant_agent_assistant.load_visual_overlay 的 signals 永远返回 []"
+    columns: {}
+
+# =====================================================================
+# 指标目录：state 三态
+#   mapped    有表有列，可生成 SQL
+#   text_only 库内无此列，只在研报正文 / Neo4j Fact；必须走文本检索
+#   absent    库与语料都没有；必须拒答
+# =====================================================================
+metrics:
+  # ---------------- 市场成交（必须带 variant）
+  - id: mkt_total_amount
+    zh: 全市场成交额
+    state: mapped
+    table: market_trade_daily
+    column: total_amount
+    unit: "亿美元（ifind）/ 百万美元（exchange）"
+    grain: series_by_variant
+    confidence: 0.95
+    synonyms: [成交额, 市场成交额, 总成交额, 全市场成交金额, 大盘成交额]
+    caveats:
+      - "必须指定 source_variant；ifind=亿美元、exchange=百万美元，混算差 100 倍"
+      - "exchange 口径 2026-03-18 为 0.0（缺值），需先过滤零值"
+
+  - id: mkt_total_volume
+    zh: 全市场成交量
+    state: mapped
+    table: market_trade_daily
+    column: total_volume
+    unit: "亿股（ifind）/ 百万股（exchange）"
+    grain: series_by_variant
+    confidence: 0.9
+    synonyms: [成交量, 市场成交量, 总成交量]
+
+  - id: mkt_nasdaq_amount
+    zh: 纳斯达克成交额
+    state: mapped
+    table: market_trade_daily
+    column: nasdaq_amount
+    unit: "亿美元（ifind）/ 百万美元（exchange）"
+    grain: series_by_variant
+    confidence: 0.85
+    synonyms: [纳指成交额, NASDAQ成交额]
+
+  - id: mkt_nyse_amount
+    zh: 纽交所成交额
+    state: mapped
+    table: market_trade_daily
+    column: nyse_amount
+    unit: "亿美元（ifind）/ 百万美元（exchange）"
+    grain: series_by_variant
+    confidence: 0.85
+    synonyms: [NYSE成交额, 纽约证券交易所成交额]
+
+  - id: mkt_amex_amount
+    zh: 美交所成交额
+    state: mapped
+    table: market_trade_daily
+    column: amex_amount
+    unit: "亿美元（ifind）/ 百万美元（exchange）"
+    grain: series_by_variant
+    confidence: 0.8
+    synonyms: [AMEX成交额, 美国证券交易所成交额]
+
+  # ---------------- 市场估值
+  - id: mkt_spx_pe
+    zh: 标普500市盈率
+    state: mapped
+    table: market_valuation_daily
+    column: spx_pe_ttm
+    unit: 倍
+    grain: series
+    confidence: 0.95
+    synonyms: [标普500PE, SPX市盈率, 标普市盈率, 标普500估值]
+
+  - id: mkt_spx_pb
+    zh: 标普500市净率
+    state: mapped
+    table: market_valuation_daily
+    column: spx_pb_mrq
+    unit: 倍
+    grain: series
+    confidence: 0.95
+    synonyms: [标普500PB, SPX市净率]
+
+  - id: mkt_spx_div_yield
+    zh: 标普500股息率
+    state: mapped
+    table: market_valuation_daily
+    column: spx_dividend_yield
+    unit: "%"
+    grain: series
+    confidence: 0.9
+    synonyms: [标普500股息, SPX股息率, 标普股息率]
+
+  - id: mkt_ndx_pe
+    zh: 纳斯达克100市盈率
+    state: mapped
+    table: market_valuation_daily
+    column: ndx_pe_ttm
+    unit: 倍
+    grain: series
+    confidence: 0.9
+    synonyms: [纳指100PE, NDX市盈率, 纳斯达克100PE]
+
+  - id: mkt_djia_pe
+    zh: 道指市盈率
+    state: mapped
+    table: market_valuation_daily
+    column: djia_pe_ttm
+    unit: 倍
+    grain: series
+    confidence: 0.9
+    synonyms: [道琼斯市盈率, DJIA市盈率]
+
+  - id: mkt_djia_pb
+    zh: 道指市净率
+    state: mapped
+    table: market_valuation_daily
+    column: djia_pb_mrq
+    unit: 倍
+    grain: series
+    confidence: 0.85
+    synonyms: [道琼斯市净率, DJIA市净率]
+
+  # ---------------- 市场状态
+  - id: mkt_regime_score
+    zh: 市场状态分
+    state: mapped
+    table: market_regime_factor_daily
+    column: regime_score
+    unit: "指数（约 -1~1）"
+    grain: series
+    confidence: 0.9
+    synonyms: [市场状态, 市场温度, 风险偏好分, 市场情绪分]
+    caveats: ["合成指数不是收益率；小于 0 偏 risk-off"]
+
+  - id: mkt_valuation_pressure
+    zh: 估值压力
+    state: mapped
+    table: market_regime_factor_daily
+    column: valuation_pressure
+    unit: 指数
+    grain: series
+    confidence: 0.85
+    synonyms: [估值压力分]
+
+  - id: mkt_liquidity_pressure
+    zh: 流动性压力
+    state: mapped
+    table: market_regime_factor_daily
+    column: liquidity_pressure
+    unit: 指数
+    grain: series
+    confidence: 0.85
+    synonyms: [流动性压力分]
+    caveats: ["最新值 -1.0 疑似下界截断"]
+
+  # ---------------- 行业热度和成交
+  - id: ind_heat_score
+    zh: 行业热度
+    state: mapped
+    table: industry_heat_factor_daily
+    column: heat_score
+    unit: "指数（无界）"
+    grain: cross_section
+    confidence: 0.95
+    synonyms: [热度, 热门行业, 行业热度排名, 板块热度]
+    caveats: ["单截面，跨日比较无效"]
+
+  - id: ind_amount_pct
+    zh: 行业成交额占比
+    state: mapped
+    table: industry_heat_factor_daily
+    column: amount_pct
+    unit: "%"
+    grain: cross_section
+    confidence: 0.95
+    synonyms: [成交额占比, 行业成交占比, 板块成交占比]
+
+  - id: ind_amount
+    zh: 行业成交额
+    state: mapped
+    table: industry_trade_l4_daily
+    column: amount_100m_usd
+    unit: 亿美元
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [行业成交金额, 板块成交额]
+
+  - id: ind_volume
+    zh: 行业成交量
+    state: mapped
+    table: industry_trade_l4_daily
+    column: volume_100m_shares
+    unit: 亿股
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [行业成交股数]
+
+  - id: ind_volume_pct
+    zh: 行业成交量占比
+    state: mapped
+    table: industry_trade_l4_daily
+    column: volume_pct
+    unit: "%"
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [成交量占比]
+
+  - id: ind_listed_count
+    zh: 行业上市公司数
+    state: mapped
+    table: industry_valuation_l4
+    column: listed_company_count
+    unit: 家
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [行业公司数, 上市公司数量, 行业成分股数量]
+    caveats: ["l4 161 个行业之间不重叠；与 l1 的 11 个行业不可混算"]
+
+  # ---------------- 行业估值
+  - id: ind_l1_market_cap
+    zh: 一级行业市值
+    state: mapped
+    table: industry_valuation_l1
+    column: market_cap_bil_usd
+    unit: 亿美元
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [一级行业总市值, L1行业市值, 一级板块市值]
+    caveats: ["只有 11 个一级行业，与 l4 的 161 个不可混算"]
+
+  - id: ind_l1_pe
+    zh: 一级行业市盈率
+    state: mapped
+    table: industry_valuation_l1
+    column: pe_ttm
+    unit: 倍
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [L1行业市盈率, 一级板块PE, 一级行业PE]
+    caveats: ["只有 11 个一级行业，与 l4 的 161 个不可混算"]
+
+  - id: ind_l1_pb
+    zh: 一级行业市净率
+    state: mapped
+    table: industry_valuation_l1
+    column: pb
+    unit: 倍
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [L1行业市净率, 一级板块PB, 一级行业PB]
+    caveats: ["只有 11 个一级行业，与 l4 的 161 个不可混算"]
+
+  - id: ind_l1_listed_count
+    zh: 一级行业上市公司数
+    state: mapped
+    table: industry_valuation_l1
+    column: listed_company_count
+    unit: 家
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [一级行业公司数, L1上市公司数, 一级行业平均上市公司数, 一级行业上市公司数量]
+    caveats: ["只有 11 个一级行业，与 l4 的 161 个不可混算"]
+
+  - id: ind_pe
+    zh: 行业市盈率
+    state: mapped
+    table: industry_valuation_l4
+    column: pe_ttm
+    unit: 倍
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [行业PE, 板块市盈率]
+    caveats: ["l4 口径；与 l1 的 11 个一级行业不是同一套"]
+
+  - id: ind_pb
+    zh: 行业市净率
+    state: mapped
+    table: industry_valuation_l4
+    column: pb
+    unit: 倍
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [行业PB, 板块市净率]
+
+  - id: ind_market_cap
+    zh: 行业市值
+    state: mapped
+    table: industry_valuation_l4
+    column: market_cap_bil_usd
+    unit: 亿美元
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [行业总市值, 板块市值]
+    caveats: ["列名 bil 是误标，实际亿美元；36,694 亿美元 = 3.67 万亿美元"]
+
+  - id: ind_pe_zscore
+    zh: 行业PE分位
+    state: mapped
+    table: industry_relative_valuation_factor
+    column: pe_zscore
+    unit: z 值
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [PE分位, 行业估值分位, PE zscore, 行业PE标准分]
+    caveats: ["z 值不是百分位；z=1 是高于均值一个标准差"]
+
+  - id: ind_pb_zscore
+    zh: 行业PB分位
+    state: mapped
+    table: industry_relative_valuation_factor
+    column: pb_zscore
+    unit: z 值
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [PB分位, 行业PB标准分]
+
+  # ---------------- 公司估值
+  - id: co_market_cap
+    zh: 公司市值
+    state: mapped
+    table: company_valuation_snapshot
+    column: market_cap_usd
+    unit: 美元
+    grain: cross_section
+    confidence: 0.95
+    synonyms: [市值, 总市值, 最新市值, 公司总市值]
+    caveats: ["与 security_master.market_cap_bil_usd 差 1e8 倍，跨表前先换算"]
+
+  - id: co_pe
+    zh: 公司市盈率
+    state: mapped
+    table: company_valuation_snapshot
+    column: pe_ttm
+    unit: 倍
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [市盈率, PE, PE_TTM, 个股市盈率]
+    caveats: ["41.7% 为负值，排序/求均值前必须过滤 > 0"]
+
+  - id: co_pb
+    zh: 公司市净率
+    state: mapped
+    table: company_valuation_snapshot
+    column: pb_mrq
+    unit: 倍
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [市净率, PB, 个股PB]
+
+  - id: co_ps
+    zh: 公司市销率
+    state: mapped
+    table: company_valuation_snapshot
+    column: ps_ttm
+    unit: 倍
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [市销率, PS, 个股PS]
+
+  - id: co_ev_multiple
+    zh: EV倍数
+    state: mapped
+    table: company_valuation_snapshot
+    column: ev_multiple
+    unit: 倍
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [企业价值倍数, EV/EBITDA]
+
+  - id: co_pe_relative
+    zh: 公司PE相对行业
+    state: mapped
+    table: company_relative_valuation_factor
+    column: pe_relative
+    unit: "倍（相对行业中位）"
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [相对PE, PE溢价, PE折价]
+
+  - id: co_pe_sector_median
+    zh: 行业PE中位数
+    state: mapped
+    table: company_relative_valuation_factor
+    column: pe_sector_median
+    unit: 倍
+    grain: cross_section
+    confidence: 0.8
+    synonyms: [行业中位PE, 行业中位市盈率]
+
+  # ---------------- 公司偿债、质量、价格
+  - id: co_current_ratio
+    zh: 流动比率
+    state: mapped
+    table: solvency_factor_periodic
+    column: current_ratio
+    unit: 倍
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [流动比, 公司流动比率]
+
+  - id: co_quick_ratio
+    zh: 速动比率
+    state: mapped
+    table: solvency_factor_periodic
+    column: quick_ratio
+    unit: 倍
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [速动比, 公司速动比率]
+
+  - id: co_equity_ratio
+    zh: 权益乘数
+    state: mapped
+    table: solvency_factor_periodic
+    column: equity_ratio
+    unit: "倍（资产/权益）"
+    grain: cross_section
+    confidence: 0.8
+    synonyms: [权益比率, 杠杆率, 财务杠杆]
+    caveats: ["列名叫 equity_ratio，实际是资产/权益；AAPL 3.87 说明不是权益/资产"]
+
+  - id: co_opcf_to_debt
+    zh: 经营现金流对负债
+    state: mapped
+    table: solvency_factor_periodic
+    column: opcf_to_debt
+    unit: 倍
+    grain: cross_section
+    confidence: 0.8
+    synonyms: [经营现金流比负债, OPCF/负债]
+
+  - id: co_quality_score
+    zh: 质量分
+    state: mapped
+    table: quality_factor_periodic
+    column: quality_score
+    unit: "指数（无界，右偏）"
+    grain: cross_section
+    confidence: 0.8
+    synonyms: [质量因子, 质因子分]
+    caveats: ["分布 [-3.65, 1083.45]，不 winsorize 直接排序会全是异常值"]
+
+  - id: co_close
+    zh: 收盘价
+    state: mapped
+    table: security_master
+    column: close_usd
+    unit: 美元
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [股价, 价格, 最新价, 个股收盘价]
+    caveats: ["来自 security_master，单截面 2026-03-22"]
+
+  # ---------------- ETF
+  - id: etf_momentum
+    zh: ETF动量
+    state: mapped
+    table: etf_momentum_factor_daily
+    column: momentum_score
+    unit: "指数（无界）"
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [动量分, ETF动量分, 动量排名, ETF动量得分]
+    caveats: ["榜首是杠杆/反向 ETF（JDST.P 1145.95），排名不可直接对外"]
+
+  - id: etf_liquidity
+    zh: ETF流动性
+    state: mapped
+    table: etf_momentum_factor_daily
+    column: liquidity_score
+    unit: 指数
+    grain: cross_section
+    confidence: 0.8
+    synonyms: [流动性分, ETF流动性得分]
+
+  - id: etf_change_5d
+    zh: ETF五日涨跌
+    state: mapped
+    table: etf_snapshot_daily
+    column: change_5d_pct
+    unit: "%"
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [5日涨跌幅, 五日涨跌幅, ETF近5日涨幅]
+
+  - id: etf_change_10d
+    zh: ETF十日涨跌
+    state: mapped
+    table: etf_snapshot_daily
+    column: change_10d_pct
+    unit: "%"
+    grain: cross_section
+    confidence: 0.9
+    synonyms: [10日涨跌幅, 十日涨跌幅]
+
+  - id: etf_avg_return
+    zh: ETF平均收益
+    state: mapped
+    table: etf_snapshot_daily
+    column: avg_return_pct
+    unit: "%"
+    grain: cross_section
+    confidence: 0.8
+    synonyms: [平均收益率, ETF区间收益]
+
+  - id: etf_close
+    zh: ETF收盘价
+    state: mapped
+    table: etf_snapshot_daily
+    column: close_usd
+    unit: 美元
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [ETF价格, ETF最新价]
+
+  - id: etf_volume
+    zh: ETF成交量
+    state: mapped
+    table: etf_snapshot_daily
+    column: volume_shares
+    unit: 股
+    grain: cross_section
+    confidence: 0.85
+    synonyms: [ETF成交股数]
+
+  # ---------------- 只在文本 / Fact 里的基本面
+  - id: co_gross_margin
+    zh: 毛利率
+    state: text_only
+    reason: "库里没有利润表科目；毛利率只在研报正文与 Neo4j Fact 中出现。要回答必须走文本检索并给出出处，不得生成 SQL。"
+    synonyms: [毛利率水平, gross margin]
+    confidence: 0.0
+
+  - id: co_revenue
+    zh: 营业收入
+    state: text_only
+    reason: "无 revenue 列。可用 market_cap_usd / ps_ttm 反推，但那是推导值不是披露值，不能当事实回答。"
+    derived_from: "company_valuation_snapshot.market_cap_usd / ps_ttm"
+    synonyms: [营收, 收入, 总营收, revenue]
+    confidence: 0.0
+
+  - id: co_net_income
+    zh: 净利润
+    state: text_only
+    reason: "无净利润列，仅在财报解读文本与 Fact 中。"
+    synonyms: [净利, 归母净利润, net income]
+    confidence: 0.0
+
+  - id: co_eps
+    zh: 每股收益
+    state: text_only
+    reason: "无 EPS 列；可由 PE 与价格反推但精度不可控，按文本处理。"
+    synonyms: [EPS, 每股盈利, 摊薄EPS]
+    confidence: 0.0
+
+  - id: co_target_price
+    zh: 目标价
+    state: text_only
+    reason: "研报观点字段，只在正文/ Fact 中，且带发布日与机构归属。"
+    synonyms: [目标价位, price target, TP]
+    confidence: 0.0
+
+  - id: co_rating
+    zh: 投资评级
+    state: text_only
+    reason: "研报观点字段，只在正文/ Fact 中；不同机构评级口径不同，不可直接汇总。"
+    synonyms: [评级, 买入评级, 增持评级, rating]
+    confidence: 0.0
+
+  - id: co_guidance
+    zh: 业绩指引
+    state: text_only
+    reason: "公司指引只在财报电话会与研报文本中，库内无结构化字段。"
+    synonyms: [指引, guidance, 业绩展望]
+    confidence: 0.0
+
+  - id: co_roe
+    zh: 净资产收益率
+    state: text_only
+    reason: "无 ROE 列；quality_score 是合成值，不能替代 ROE。"
+    synonyms: [ROE, 净资产回报率]
+    confidence: 0.0
+
+  # ---------------- 明确没有
+  - id: mkt_realtime_quote
+    zh: 实时行情
+    state: absent
+    reason: "库为 T-1 快照，最新截面 2026-03-18~03-22；不存在盘中实时行情。"
+    synonyms: [实时价格, 盘中行情, 实时报价]
+    confidence: 0.0
+
+  - id: mkt_intraday_bar
+    zh: 分钟线
+    state: absent
+    reason: "只有日频与单截面，无分钟/逐笔数据。"
+    synonyms: [分钟K线, 分时数据, 逐笔成交]
+    confidence: 0.0
+
+  - id: mkt_short_interest
+    zh: 做空比率
+    state: absent
+    reason: "库内无 short interest 字段，语料也未系统覆盖。"
+    synonyms: [空头持仓, short interest, 融券余额]
+    confidence: 0.0
+
+  - id: mkt_option_iv
+    zh: 期权隐含波动率
+    state: absent
+    reason: "无期权链数据；VIX 类指标也不在 19 张表内。"
+    synonyms: [隐含波动率, IV, VIX]
+    confidence: 0.0
+
+  - id: co_balance_sheet
+    zh: 资产负债表
+    state: absent
+    reason: "只有流动比率等派生比率，没有三表原始科目。"
+    synonyms: [财务报表, 三张表, 资产负债表全表]
+    confidence: 0.0
