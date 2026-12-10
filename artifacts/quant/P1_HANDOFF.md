@@ -127,7 +127,7 @@
 - 跑前冻结：`artifacts/quant/llm_eval/freeze_third.json`；跑后复核五个 hash 全部一致。
 - 明细：`artifacts/quant/llm_eval/blind_third_v11.json`，总耗时 154.9 秒，2 题各一次回喂重试。
 - 对账基准：行业成交额合计 ÷ ifind 全市场 = `0.997662`；L1 市值 ÷ L4 市值 = `1.000001`。
-- 测试：**95 条全绿**（`tests.test_sql_executor / test_structured_query / test_structured_catalog / test_quant_agent_structured_regression / test_structured_sql_goldenset / test_nlq_planner / test_entity_linker`）。
+- 测试：**95 条全绿**（`tests.test_sql_executor / test_structured_query / test_structured_catalog / test_quant_agent_structured_regression / test_structured_sql_goldenset / test_nlq_planner / test_entity_linker`）。其中 goldenset 那条已随 sql10 退役改为断言 19 条，并额外锁住"退役 id 必须在 `retired_cases` 里、不得回到可评分集合"。主集 19/19 的实跑结果在 `artifacts/quant/llm_eval/main_v11c_no_sql10.json`。
 
 ---
 
@@ -173,13 +173,13 @@ PYTHONPATH=. venv/bin/python -m unittest tests.test_nlq_planner tests.test_entit
 
 ---
 
-## 8. 还没做的（下一步候选）
+## 8. 遗留事项与下一步
 
 1. **sql10 已裁决：退役，不评分**（2026-12-10）。原来这题在"命中 0.0 缺值"和"跳过缺值日"之间抛硬币，两条都自曝、都合法，金标却只认前者。裁决理由不是"模型答不出"，而是**这题在库内没有唯一答案**：`market_trade_daily` 只有 `total_amount`，没有状态列，零成交和未回填在表里长得一模一样。
 
    - 处置：从主集移除，原件与证据落到 `eval/structured_sql_ambiguous_retired_v1.json`（含退役理由、可复现的数字、以后怎么复活）。主集由 20 条变 19 条，19/19。
    - 没有做的事：没有放宽比较器去接受两种答案（那是把"不唯一"洗成"通过"），也没有改成"命中优先"（那要改已冻结的 `nlq_planner.py`，会把第三套 15/15 一起废掉，得重新出题）。
-   - 真正的修法在上游，不在这个通道：给 `market_trade_daily` 加 `data_status`（present / verified_zero / not_backfilled），由数据层写入，查询层不猜。判据已经验证可用——**同日成交量**：03-18 exchange 的 volume 是前一天的 16.8%（钱没了量还在 → 缺值），2021-05-31 与 2024-03-29 是常态的 0.01%（真休市）。加列之后这题可以按 §8.1 文件里的 `replacement_after_fix` 复活。
+   - 真正的修法在上游，不在这个通道：给 `market_trade_daily` 加 `data_status`（present / verified_zero / not_backfilled），由数据层写入，查询层不猜。判据已经验证可用——**同日成交量**：03-18 exchange 的 volume 是前一天的 16.8%（钱没了量还在 → 缺值），2021-05-31 与 2024-03-29 是常态的 0.01%（真休市）。加列之后这题可以按 `eval/structured_sql_ambiguous_retired_v1.json` 里的 `replacement_after_fix` 原样复活。
 2. **接进 agentic 路由**。四个 LangGraph 里 `agentic_rag_us_stock` 还没有"结构化问题走 SQL、文本问题走向量/图谱"的显式路由，目前结构化通道是独立 CLI。
 3. 生产化（审计落盘已有，超时/并发/缓存没有）。
 4. RAPTOR 继续暂缓，不在本轮范围。
@@ -203,4 +203,15 @@ PYTHONPATH=. venv/bin/python -m unittest tests.test_nlq_planner tests.test_entit
 | `scripts/build_structured_sql_goldenset.py` `build_structured_sql_blindset.py` | 题集生成器 |
 | `artifacts/quant/llm_eval/` | 各轮评估明细 |
 
-**注意**：本次交付的文件在 git 里仍是未跟踪状态（`??`），仓库工作树有大量既有改动，我没有提交任何东西。接手后如需版本化，先和用户确认提交范围。
+**版本化状态（2026-12-10 更新）**：本通道交付物已于 2026-12-10 提交，分支 `p1/structured-sql-channel`（从 `freeze/rag-old-retrieval-baseline-v0.3` 的 `8b1a9a0ea` 拉出），两个提交：
+
+- `9b35ecb87` 主体 71 个文件（代码 / 目录 / 题集 / 评分器 / 生成器 / 测试 / 报告 / 基线与题包 / 评估明细 / 审计流水）
+- `b0ab3b5e1` 审计流水增量 + sql10 退役后的 19 题复跑结果
+
+**硬警告**：这条分支只装了本通道的东西。同一个工作树里还有**别人的在途改动**——截至提交时 `630` 条未跟踪、`36` 个已跟踪文件被修改（`rag/global_retriever.py`、`rag/hybrid_retriever_v3.py`、`rag/graph_feature_injector.py`、`rag/ingestion_financial.py`、`rag/quant_agent_assistant.py`、`tests/test_goldset_row_schema_v0_2.py`，以及 `eval/context_bus_*`、`tests/test_old_rag_*` 等一大批新文件），并且**提交期间还在变**。所以：
+
+- 不要 `git add -A` / `git commit -a`，会把别人的在途工作卷进来；
+- 不要 `git reset --hard` 或 `git checkout .`，会抹掉别人未提交的改动；
+- 库文件 `quant_structured.db` 被 `.gitignore` 的 `*.db` 挡住，**没有进版本库**（基线与题包里各有一份副本同样被挡）。要复原只读库，靠 §0 的 SHA-256 校验，不靠 git。
+
+分支未推送到远端（`origin` 是 `Phoebe112189/langchain-rag-cookbook`），要不要合并、推到哪，由你定。
