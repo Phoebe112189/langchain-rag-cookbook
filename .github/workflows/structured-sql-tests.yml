@@ -1,0 +1,65 @@
+name: structured-sql
+
+# 只跑结构化 SQL 通道的 7 个测试模块 + 目录自检。
+# 依赖刻意不复用 requirements.txt（214 行、含 onnxruntime 等重型包），
+# 这里钉的是本地验证过、能跑通这 7 个模块的最小集合。
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - feature/structured-rag-upgrade
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: structured-sql-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: tests + catalog check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install minimal test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install \
+            "sqlglot==30.39.0" \
+            "PyYAML==6.0.2" \
+            "langchain-core==1.2.7" \
+            "langgraph==1.0.5" \
+            "zstandard==0.23.0"
+
+      - name: Verify database fingerprint
+        run: |
+          echo "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea  artifacts/quant/quant_structured.db" | sha256sum -c -
+
+      - name: Structured catalog check
+        run: python -m rag.structured_catalog --check
+
+      - name: Structured SQL test suite
+        run: |
+          python -m unittest \
+            tests.test_sql_executor \
+            tests.test_structured_query \
+            tests.test_structured_catalog \
+            tests.test_quant_agent_structured_regression \
+            tests.test_structured_sql_goldenset \
+            tests.test_nlq_planner \
+            tests.test_entity_linker \
+            -v
