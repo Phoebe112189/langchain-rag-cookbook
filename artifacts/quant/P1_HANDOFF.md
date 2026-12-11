@@ -203,15 +203,14 @@ PYTHONPATH=. venv/bin/python -m unittest tests.test_nlq_planner tests.test_entit
 | `scripts/build_structured_sql_goldenset.py` `build_structured_sql_blindset.py` | 题集生成器 |
 | `artifacts/quant/llm_eval/` | 各轮评估明细 |
 
-**版本化状态（2026-12-10 更新）**：本通道交付物已于 2026-12-10 提交，分支 `p1/structured-sql-channel`（从 `freeze/rag-old-retrieval-baseline-v0.3` 的 `8b1a9a0ea` 拉出），两个提交：
+**版本化状态（2026-12-10 更新）**
 
-- `9b35ecb87` 主体 71 个文件（代码 / 目录 / 题集 / 评分器 / 生成器 / 测试 / 报告 / 基线与题包 / 评估明细 / 审计流水）
-- `b0ab3b5e1` 审计流水增量 + sql10 退役后的 19 题复跑结果
+- **审查分支（已推送）**：`origin/p1/structured-sql-pr`，基于 `origin/feature/structured-rag-upgrade` 的 `8095a97c2`（公开基线）。提交 `a7719bde5`（主体 71 文件）→ `52fa93785`（审计增量 + 19 题复跑）→ `10b19fbbf`（本文档 v1.1）→ `cd969fbb8`（上游需求单 + 签字规范）。PR：`https://github.com/Phoebe112189/langchain-rag-cookbook/pull/new/p1/structured-sql-pr`
+- **本地分支**：`p1/structured-sql-channel`，从 freeze 分支 `8b1a9a0ea` 拉出，内容与上面一致，但**多带了 9 个 freeze 分支的老提交**（V0.1/V0.2/V0.3 契约层），所以不要直接用它 merge 到 feature，只用 `p1/structured-sql-pr` 走 PR。
+- 本分支新增两份文档：`UPSTREAM_sql10_data_status.md`（上游需求单）、`P1_SIGNOFF_PROTOCOL.md`（对外签字规范）。
 
-**硬警告**：这条分支只装了本通道的东西。同一个工作树里还有**别人的在途改动**——截至提交时 `630` 条未跟踪、`36` 个已跟踪文件被修改（`rag/global_retriever.py`、`rag/hybrid_retriever_v3.py`、`rag/graph_feature_injector.py`、`rag/ingestion_financial.py`、`rag/quant_agent_assistant.py`、`tests/test_goldset_row_schema_v0_2.py`，以及 `eval/context_bus_*`、`tests/test_old_rag_*` 等一大批新文件），并且**提交期间还在变**。所以：
+**硬警告**：这条分支只装了本通道的东西。主工作树里还有**别人的在途改动**——提交时 `630` 条未跟踪、`35` 个已跟踪文件被修改（`rag/global_retriever.py`、`rag/hybrid_retriever_v3.py`、`rag/graph_feature_injector.py`、`rag/ingestion_financial.py`、`rag/quant_agent_assistant.py`、`tests/test_goldset_row_schema_v0_2.py`，以及 `eval/context_bus_*`、`tests/test_old_rag_*` 等一大批新文件），并且**提交期间还在变**。所以：
 
 - 不要 `git add -A` / `git commit -a`，会把别人的在途工作卷进来；
 - 不要 `git reset --hard` 或 `git checkout .`，会抹掉别人未提交的改动；
 - 库文件 `quant_structured.db` 被 `.gitignore` 的 `*.db` 挡住，**没有进版本库**（基线与题包里各有一份副本同样被挡）。要复原只读库，靠 §0 的 SHA-256 校验，不靠 git。
-
-分支未推送到远端（`origin` 是 `Phoebe112189/langchain-rag-cookbook`），要不要合并、推到哪，由你定。
