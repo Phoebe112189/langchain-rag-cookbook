@@ -39,11 +39,12 @@ jobs:
             /artifacts/quant/
           sparse-checkout-cone-mode: false
 
+      # 不开 setup-python 的 pip 缓存：稀疏检出没有 requirements.txt，
+      # 缓存键会直接报 "No file ... matched"。
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: pip
 
       - name: Install minimal test dependencies
         run: |
