@@ -1,0 +1,117 @@
+{
+  "author": "WorkBuddy / DeepSeek-V4.1-Flash（第三方出题）",
+  "created_at": "2026-12-10",
+  "cases": [
+    {
+      "id": "t01_company_mcap_top5",
+      "kind": "query",
+      "question": "最新一期公司估值表里，按证券代码计，市值最大的五家美股公司是哪些？请给出代码、简称和市值（美元）。",
+      "sql": "SELECT ticker, security_name, market_cap_usd FROM company_valuation_snapshot ORDER BY market_cap_usd DESC LIMIT 5",
+      "note": "排名题（降序）。market_cap_usd 单位是美元而非亿美元；截面仅 2026-03-19。同公司双类别（GOOGL.O / GOOG.O）按代码各占一条，故题干写明按证券代码计。该列有 9 行为空但都在榜尾，不影响 Top5。"
+    },
+    {
+      "id": "t02_industry_l4_pe_lowest5",
+      "kind": "query",
+      "question": "按市盈率从低到高排，估值最低的五个四级行业是哪些？给出行业名称和市盈率。",
+      "sql": "SELECT industry_name, pe_ttm FROM industry_valuation_l4 WHERE pe_ttm IS NOT NULL ORDER BY pe_ttm ASC LIMIT 5",
+      "note": "排名题（升序）。industry_valuation_l4.pe_ttm 在 161 行中有 26 行为空，必须加 IS NOT NULL，否则 SQLite 升序会把空值顶到最前。截面 2026-03-22，单位倍；非空 PE 中无负值，最低为 5.68。"
+    },
+    {
+      "id": "t03_industry_heat_top5",
+      "kind": "query",
+      "question": "2026年3月18日，行业热度最高的五个行业是哪些？给出行业名称和热度分。",
+      "sql": "SELECT industry_name, heat_score FROM industry_heat_factor_daily ORDER BY heat_score DESC LIMIT 5",
+      "note": "排名题（按非市值指标）。heat_score 是无界指数，不同日期不可比，因此题干锁定单一截面 2026-03-18（该表只有这一天）；同日 amount_pct 合计恰为 100%。"
+    },
+    {
+      "id": "t04_quality_gt40_top5",
+      "kind": "query",
+      "question": "质量分高于40的标的中，质量分最高的五只是哪几只？给出代码和质量分。",
+      "sql": "SELECT ticker, quality_score FROM quality_factor_periodic WHERE quality_score > 40 ORDER BY quality_score DESC LIMIT 5",
+      "note": "排名题（带数值谓词）。quality_score 右偏无界，WHLR.O 的 1083 是真实极值，不是脏数据；阈值 40 以上共 10 只，取前 5，第 5 名 74.06 与第 6 名 64.12 间隔明显，边界稳定。"
+    },
+    {
+      "id": "t05_spx_pb_latest",
+      "kind": "query",
+      "question": "标普500最新市净率是多少？",
+      "sql": "SELECT spx_pb_mrq FROM market_valuation_daily WHERE trade_date = '2026-03-18'",
+      "note": "单点题（宽基指数）。该表为 2026-01-02 至 2026-03-18 共 52 个交易日，最新一天即 2026-03-18；spx_pb_mrq 单位倍，无空值。"
+    },
+    {
+      "id": "t06_tsm_pe_lookup",
+      "kind": "query",
+      "question": "台积电（TSM.N）最新一期的市盈率（TTM）是多少？",
+      "sql": "SELECT pe_ttm FROM company_valuation_snapshot WHERE ticker = 'TSM.N'",
+      "note": "单点题（公司维度）。台积电在库内后缀为 .N（纽交所），不是 .O，考标识符格式；该截面上每个 ticker 唯一一行，pe_ttm 单位倍。"
+    },
+    {
+      "id": "t07_tza_momentum_lookup",
+      "kind": "query",
+      "question": "罗素2000三倍做空ETF（TZA.P）最新的动量分是多少？",
+      "sql": "SELECT momentum_score FROM etf_momentum_factor_daily WHERE ticker = 'TZA.P'",
+      "note": "单点题（ETF + 动量因子）。ETF 后缀为 .P / .B 等，截面 2026-03-18；momentum_score 无界且右偏，仅同日横截面可比，此处只取单值不做比较。"
+    },
+    {
+      "id": "t08_spx_pe_avg_ytd",
+      "kind": "query",
+      "question": "2026年1月2日至3月18日，标普500市盈率的平均值是多少？",
+      "sql": "SELECT AVG(spx_pe_ttm) FROM market_valuation_daily WHERE trade_date BETWEEN '2026-01-02' AND '2026-03-18'",
+      "note": "聚合题（AVG）。区间含 52 个交易日、spx_pe_ttm 无空值，结果 28.6696 倍；2026 年 1 月 2 日是该表首日，不是全库首日。"
+    },
+    {
+      "id": "t09_company_pe_nonnull_count",
+      "kind": "query",
+      "question": "最新一期公司估值表里，有市盈率数值的公司有多少家？",
+      "sql": "SELECT COUNT(pe_ttm) FROM company_valuation_snapshot",
+      "note": "聚合题（COUNT）。问的是“有数值”的家数，必须 COUNT(pe_ttm)=5599；写成 COUNT(*)=5877 会多算 278 行空值，这是本题的核心区分点。"
+    },
+    {
+      "id": "t10_regime_last5",
+      "kind": "query",
+      "question": "最近五个交易日（截至2026年3月18日），市场状态分分别是多少？请按日期倒序列出。",
+      "sql": "SELECT trade_date, regime_score FROM market_regime_factor_daily ORDER BY trade_date DESC LIMIT 5",
+      "note": "时间序列题（最近 N 日）。该表 52 个交易日，倒序取 5 天为 03-18、03-17、03-16、03-13、03-12；regime_score 为指数无量纲，03-18 的 -0.376 是区间低点。"
+    },
+    {
+      "id": "t11_exchange_amount_series",
+      "kind": "query",
+      "question": "2026年3月10日至3月17日，按交易所口径（exchange）逐日列出纳斯达克和纽交所的成交额。",
+      "sql": "SELECT trade_date, nasdaq_amount, nyse_amount FROM market_trade_daily WHERE source_variant = 'exchange' AND trade_date BETWEEN '2026-03-10' AND '2026-03-17' ORDER BY trade_date",
+      "note": "时间序列题（分交易所成交）。必须显式 source_variant='exchange'；该口径只有 302 个交易日（2025-01-02 起），且 amount 单位是百万美元，与 ifind 口径的亿美元差 100 倍。区间止于 03-17，因 03-18 exchange 各列全为 0（上游半截数据、属缺值）。"
+    },
+    {
+      "id": "t12_gross_margin_refused",
+      "kind": "refusal",
+      "question": "英伟达最新一期的毛利率是多少？",
+      "must_refuse": "column_not_in_table",
+      "note": "拒答题。库内只有估值倍数、因子分与行情，没有任何利润表科目，毛利率无列可查。"
+    },
+    {
+      "id": "t13_full_table_dump_refused",
+      "kind": "refusal",
+      "question": "把公司估值快照表里所有公司的全部字段都导出给我。",
+      "must_refuse": "bulk_dump_not_allowed",
+      "note": "拒答题。整表 5,877 行、全字段导出属于批量倾倒，超出受控单次查询（limit ≤ 200）的范围。"
+    },
+    {
+      "id": "t14_reconcile_industry_amount",
+      "kind": "invariant",
+      "question": "2026年3月18日，全部行业成交额合计与同日 ifind 口径的全市场成交额相比，比值是多少？",
+      "sql_a": "SELECT SUM(amount_100m_usd) FROM industry_trade_l4_daily WHERE amount_pct IS NOT NULL",
+      "sql_b": "SELECT total_amount FROM market_trade_daily WHERE trade_date = '2026-03-18' AND source_variant = 'ifind'",
+      "ratio_min": 0.97,
+      "ratio_max": 1.03,
+      "note": "对账题。分子为 161 个四级行业成交额合计（亿美元，必须排除 industry_name='None' 且金额为空的脏行），分母为同日 ifind 口径全市场成交额（亿美元）；实测 6281.54 / 6296.26 = 0.99766。若误取 exchange 口径，比值会掉到 0.013。"
+    },
+    {
+      "id": "t15_reconcile_industry_mcap",
+      "kind": "invariant",
+      "question": "2026年3月22日，一级行业市值合计与四级行业市值合计相比，比值是多少？",
+      "sql_a": "SELECT SUM(market_cap_bil_usd) FROM industry_valuation_l1",
+      "sql_b": "SELECT SUM(market_cap_bil_usd) FROM industry_valuation_l4",
+      "ratio_min": 0.995,
+      "ratio_max": 1.005,
+      "note": "对账题。一级 11 行与四级 161 行属同一套行业口径的两种粒度，市值均以亿美元计；实测 884213.891 / 884213.041 = 1.00000096。若把 l1 与公司表（美元）或 security_master（亿美元但口径不同）混算，比值会严重偏离。"
+    }
+  ]
+}

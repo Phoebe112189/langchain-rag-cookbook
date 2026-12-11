@@ -1,0 +1,96 @@
+{
+  "planner": "llm",
+  "total": 8,
+  "passed": 6,
+  "pass_rate": 0.75,
+  "results": [
+    {
+      "id": "h01_ind_cap_over_1t",
+      "question": "哪些行业的市值超过一万亿美元",
+      "kind": "query",
+      "passed": false,
+      "detail": "refused: invalid_shape: filter",
+      "status": "refused",
+      "planner": "llm",
+      "attempts": 3,
+      "latency_ms": 39452.1
+    },
+    {
+      "id": "h02_co_cap_bottom3",
+      "question": "市值最小的三家公司",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 5614.1
+    },
+    {
+      "id": "h03_semi_amount",
+      "question": "半导体产品行业最新成交额",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 8830.4
+    },
+    {
+      "id": "h04_spx_pe_last20",
+      "question": "最近20个交易日标普500市盈率",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 11273.7
+    },
+    {
+      "id": "h05_etf_momentum_top10",
+      "question": "ETF动量前十",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 6151.0
+    },
+    {
+      "id": "h06_amount_pct_bottom5",
+      "question": "成交额占比最低的五个行业",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 10505.2
+    },
+    {
+      "id": "h07_ind_avg_pe",
+      "question": "行业平均市盈率是多少",
+      "kind": "query",
+      "passed": false,
+      "detail": "r0.avg_pe=None≠32.20535069783741",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 1,
+      "latency_ms": 14881.3
+    },
+    {
+      "id": "h08_aapl_pe",
+      "question": "苹果的市盈率",
+      "kind": "query",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "planner": "llm",
+      "attempts": 2,
+      "latency_ms": 21993.2
+    }
+  ]
+}

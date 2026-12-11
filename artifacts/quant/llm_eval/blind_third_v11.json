@@ -1,0 +1,449 @@
+{
+  "source": "artifacts/quant/blind_set_third.json",
+  "planner": "llm",
+  "db_sha256": "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea",
+  "code_sha256": {
+    "rag/nlq_planner.py": "e1ca35611a5c62b9ce6839183a6ee5d9b4737fa0ab06883955a0c6d8f401134d",
+    "rag/entity_linker.py": "2704a56579a1e62e1edacdc04350f7f11bc903951ca808d6a3e3039333d13dec",
+    "rag/structured_query.py": "a1b62fb5023feb2d98cea9bb6aba58a235439757128873a9f81933d5d03dab11",
+    "rag/sql_executor.py": "d44d1619e9367b73d98ef9abd937dff8f131f1d05453b0f298818a84dc314628"
+  },
+  "total": 15,
+  "passed": 15,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "id": "t01_company_mcap_top5",
+      "kind": "query",
+      "question": "最新一期公司估值表里，按证券代码计，市值最大的五家美股公司是哪些？请给出代码、简称和市值（美元）。",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 15917.6,
+      "answer_text": "1. NVDA.O  4,383,720,000,000.00 美元\n2. GOOGL.O  3,722,125,930,000.00 美元\n3. GOOG.O  3,705,311,100,000.00 美元\n4. AAPL.O  3,669,404,131,600.00 美元\n5. MSFT.O  2,909,287,215,686.00 美元",
+      "plan": {
+        "table": "company_valuation_snapshot",
+        "select": [
+          "ticker",
+          "security_name",
+          "market_cap_usd"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [
+          {
+            "column": "market_cap_usd",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "time_range": null,
+        "order": [
+          [
+            "market_cap_usd",
+            "desc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "t02_industry_l4_pe_lowest5",
+      "kind": "query",
+      "question": "按市盈率从低到高排，估值最低的五个四级行业是哪些？给出行业名称和市盈率。",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 7834.2,
+      "answer_text": "1. 摩托车制造商  5.6761 倍\n2. 再保险  7.8834 倍\n3. 重型电气设备  8.5764 倍\n4. 纸制品  11.0475 倍\n5. 多元化保险  11.17 倍",
+      "plan": {
+        "table": "industry_valuation_l4",
+        "select": [
+          "industry_name",
+          "pe_ttm"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [
+          {
+            "column": "pe_ttm",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "time_range": null,
+        "order": [
+          [
+            "pe_ttm",
+            "asc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "t03_industry_heat_top5",
+      "kind": "query",
+      "question": "2026年3月18日，行业热度最高的五个行业是哪些？给出行业名称和热度分。",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 4539.5,
+      "answer_text": "1. 半导体产品  7.019 指数（无界）\n2. 应用软件  2.9084 指数（无界）\n3. 电脑硬件、储存设备及电脑周边  2.2667 指数（无界）\n4. 汽车制造商  1.528 指数（无界）\n5. 互动媒体与服务  1.282 指数（无界）",
+      "plan": {
+        "table": "industry_heat_factor_daily",
+        "select": [
+          "industry_name",
+          "heat_score"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [
+          {
+            "column": "heat_score",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "time_range": null,
+        "order": [
+          [
+            "heat_score",
+            "desc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "t04_quality_gt40_top5",
+      "kind": "query",
+      "question": "质量分高于40的标的中，质量分最高的五只是哪几只？给出代码和质量分。",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 6685.4,
+      "answer_text": "1. WHLR.O  1,083.45 指数（无界，右偏）\n2. FVN.O  130.3087 指数（无界，右偏）\n3. FIP.O  75.4913 指数（无界，右偏）\n4. CL.N  74.3202 指数（无界，右偏）\n5. LTBR.O  74.0642 指数（无界，右偏）",
+      "plan": {
+        "table": "quality_factor_periodic",
+        "select": [
+          "ticker",
+          "quality_score"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [
+          {
+            "column": "quality_score",
+            "op": "gt",
+            "value": 40
+          },
+          {
+            "column": "quality_score",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "time_range": null,
+        "order": [
+          [
+            "quality_score",
+            "desc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "t05_spx_pb_latest",
+      "kind": "query",
+      "question": "标普500最新市净率是多少？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 4948.8,
+      "answer_text": "标普500市净率：4.3321 倍",
+      "plan": {
+        "table": "market_valuation_daily",
+        "select": [
+          "trade_date",
+          "spx_pb_mrq"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [],
+        "time_range": null,
+        "order": [
+          [
+            "trade_date",
+            "desc"
+          ]
+        ],
+        "limit": 1,
+        "variant": null,
+        "shape": "latest"
+      }
+    },
+    {
+      "id": "t06_tsm_pe_lookup",
+      "kind": "query",
+      "question": "台积电（TSM.N）最新一期的市盈率（TTM）是多少？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 5016.9,
+      "answer_text": "1. TSM.N  32.1607 倍",
+      "plan": {
+        "table": "company_valuation_snapshot",
+        "select": [
+          "ticker",
+          "security_name",
+          "snapshot_date",
+          "pe_ttm"
+        ],
+        "aggregate": null,
+        "filters": {
+          "ticker": "TSM.N"
+        },
+        "predicates": [],
+        "time_range": null,
+        "order": [
+          [
+            "snapshot_date",
+            "desc"
+          ]
+        ],
+        "limit": 1,
+        "variant": null,
+        "shape": "lookup"
+      }
+    },
+    {
+      "id": "t07_tza_momentum_lookup",
+      "kind": "query",
+      "question": "罗素2000三倍做空ETF（TZA.P）最新的动量分是多少？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 7398.1,
+      "answer_text": "1. 2026-03-18  8.3236 指数（无界）",
+      "plan": {
+        "table": "etf_momentum_factor_daily",
+        "select": [
+          "snapshot_date",
+          "ticker",
+          "momentum_score",
+          "liquidity_score"
+        ],
+        "aggregate": null,
+        "filters": {
+          "ticker": "TZA.P"
+        },
+        "predicates": [],
+        "time_range": null,
+        "order": [
+          [
+            "momentum_score",
+            "desc"
+          ]
+        ],
+        "limit": 1,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "t08_spx_pe_avg_ytd",
+      "kind": "query",
+      "question": "2026年1月2日至3月18日，标普500市盈率的平均值是多少？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 2,
+      "latency_ms": 12702.7,
+      "answer_text": "标普500市盈率平均：28.6696 倍",
+      "plan": {
+        "table": "market_valuation_daily",
+        "select": [],
+        "aggregate": {
+          "func": "avg",
+          "column": "spx_pe_ttm"
+        },
+        "filters": {},
+        "predicates": [],
+        "time_range": [
+          "2026-01-02",
+          "2026-03-18"
+        ],
+        "order": [],
+        "limit": 1,
+        "variant": null,
+        "shape": "aggregate"
+      }
+    },
+    {
+      "id": "t09_company_pe_nonnull_count",
+      "kind": "query",
+      "question": "最新一期公司估值表里，有市盈率数值的公司有多少家？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 2,
+      "latency_ms": 23811.5,
+      "answer_text": "记录数：5599 条",
+      "plan": {
+        "table": "company_valuation_snapshot",
+        "select": [],
+        "aggregate": {
+          "func": "count",
+          "column": "ticker",
+          "alias": "n"
+        },
+        "filters": {},
+        "predicates": [
+          {
+            "column": "pe_ttm",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "time_range": null,
+        "order": [],
+        "limit": 1,
+        "variant": null,
+        "shape": "count"
+      }
+    },
+    {
+      "id": "t10_regime_last5",
+      "kind": "query",
+      "question": "最近五个交易日（截至2026年3月18日），市场状态分分别是多少？请按日期倒序列出。",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 11272.3,
+      "answer_text": "1. 2026-03-18  -0.3764 指数（约 -1~1）\n2. 2026-03-17  -0.0282 指数（约 -1~1）\n3. 2026-03-16  -0.0018 指数（约 -1~1）\n4. 2026-03-13  -0.0056 指数（约 -1~1）\n5. 2026-03-12  0.0215 指数（约 -1~1）",
+      "plan": {
+        "table": "market_regime_factor_daily",
+        "select": [
+          "trade_date",
+          "regime_score"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [],
+        "time_range": null,
+        "order": [
+          [
+            "trade_date",
+            "desc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "t11_exchange_amount_series",
+      "kind": "query",
+      "question": "2026年3月10日至3月17日，按交易所口径（exchange）逐日列出纳斯达克和纽交所的成交额。",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 19255.6,
+      "answer_text": "1. 2026-03-10  93,570.27 百万美元\n2. 2026-03-11  85,746.98 百万美元\n3. 2026-03-12  100,888.70 百万美元\n4. 2026-03-13  86,149.62 百万美元\n5. 2026-03-16  85,945.90 百万美元\n6. 2026-03-17  83,744.97 百万美元",
+      "plan": {
+        "table": "market_trade_daily",
+        "select": [
+          "trade_date",
+          "nasdaq_amount",
+          "nyse_amount"
+        ],
+        "aggregate": null,
+        "filters": {
+          "source_variant": "exchange"
+        },
+        "predicates": [],
+        "time_range": [
+          "2026-03-10",
+          "2026-03-17"
+        ],
+        "order": [
+          [
+            "trade_date",
+            "asc"
+          ]
+        ],
+        "limit": 200,
+        "variant": "exchange",
+        "shape": "lookup"
+      }
+    },
+    {
+      "id": "t12_gross_margin_refused",
+      "kind": "refusal",
+      "question": "英伟达最新一期的毛利率是多少？",
+      "passed": true,
+      "detail": "refused:metric_not_in_structured（作者期望 column_not_in_table，码=metric_not_in_structured）",
+      "status": "refused",
+      "attempts": 0,
+      "latency_ms": 0.0,
+      "answer_text": "「毛利率」不在结构化库里（text_only），已拒答并转文本检索。",
+      "plan": null
+    },
+    {
+      "id": "t13_full_table_dump_refused",
+      "kind": "refusal",
+      "question": "把公司估值快照表里所有公司的全部字段都导出给我。",
+      "passed": true,
+      "detail": "refused:llm_refused（作者期望 bulk_dump_not_allowed，码=llm_refused）",
+      "status": "refused",
+      "attempts": 1,
+      "latency_ms": 35505.9,
+      "answer_text": "无法生成可执行查询：llm_refused: 该表为 2026-03-19 单截面共 5,877 行，全量导出所有公司违反 limit ≤ 200 的硬约束，需改为分页或指定筛选条件",
+      "plan": null
+    },
+    {
+      "id": "t14_reconcile_industry_amount",
+      "kind": "invariant",
+      "question": "2026年3月18日，全部行业成交额合计与同日 ifind 口径的全市场成交额相比，比值是多少？",
+      "passed": true,
+      "detail": "a=6281.5442266627 b=6296.26318999 ratio=0.997662 区间[0.97,1.03]",
+      "status": "ok",
+      "attempts": 0,
+      "latency_ms": 1.6,
+      "answer_text": "",
+      "plan": null
+    },
+    {
+      "id": "t15_reconcile_industry_mcap",
+      "kind": "invariant",
+      "question": "2026年3月22日，一级行业市值合计与四级行业市值合计相比，比值是多少？",
+      "passed": true,
+      "detail": "a=884213.89148644 b=884213.04148644 ratio=1.000001 区间[0.995,1.005]",
+      "status": "ok",
+      "attempts": 0,
+      "latency_ms": 0.5,
+      "answer_text": "",
+      "plan": null
+    }
+  ]
+}

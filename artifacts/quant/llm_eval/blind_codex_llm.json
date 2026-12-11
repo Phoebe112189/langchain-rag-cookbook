@@ -1,0 +1,438 @@
+{
+  "source": "artifacts/quant/blind_set_codex.json",
+  "planner": "llm",
+  "db_sha256": "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea",
+  "code_sha256": {
+    "rag/nlq_planner.py": "9d2007c1c2835815bfac3dd2a1239f2a24a8645c583c2d18e106d23e18c9cc8a",
+    "rag/entity_linker.py": "2704a56579a1e62e1edacdc04350f7f11bc903951ca808d6a3e3039333d13dec",
+    "rag/structured_query.py": "a32f517b3fa71333d608a57d55c833bb1e29fde6246120d1d367b34206c2b6b4",
+    "rag/sql_executor.py": "d44d1619e9367b73d98ef9abd937dff8f131f1d05453b0f298818a84dc314628"
+  },
+  "total": 15,
+  "passed": 13,
+  "pass_rate": 0.8667,
+  "results": [
+    {
+      "id": "b01_industry_pe_low",
+      "kind": "query",
+      "question": "2026年3月22日，四级行业中市盈率 TTM 大于 0 的行业，按市盈率从低到高列出前 5 个行业名称和市盈率。",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 21977.1,
+      "answer_text": "1. 摩托车制造商  5.6761 倍\n2. 再保险  7.8834 倍\n3. 重型电气设备  8.5764 倍\n4. 纸制品  11.0475 倍\n5. 多元化保险  11.17 倍",
+      "plan": {
+        "table": "industry_valuation_l4",
+        "select": [
+          "industry_name",
+          "pe_ttm"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [
+          {
+            "column": "pe_ttm",
+            "op": "gt",
+            "value": 0
+          },
+          {
+            "column": "pe_ttm",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "time_range": null,
+        "order": [
+          [
+            "pe_ttm",
+            "asc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "b02_heat_rank",
+      "kind": "query",
+      "question": "2026年3月18日，四级行业热度分最高的 5 个行业分别是什么，热度分各是多少？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 9051.3,
+      "answer_text": "1. 半导体产品  7.019 指数（无界）\n2. 应用软件  2.9084 指数（无界）\n3. 电脑硬件、储存设备及电脑周边  2.2667 指数（无界）\n4. 汽车制造商  1.528 指数（无界）\n5. 互动媒体与服务  1.282 指数（无界）",
+      "plan": {
+        "table": "industry_heat_factor_daily",
+        "select": [
+          "industry_name",
+          "heat_score"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [
+          {
+            "column": "heat_score",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "time_range": null,
+        "order": [
+          [
+            "heat_score",
+            "desc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "b03_etf_volume",
+      "kind": "query",
+      "question": "2026年3月18日，成交量最高的 5 只 ETF 的代码和成交量分别是多少？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 12942.5,
+      "answer_text": "1. TZA.P  210,654,596.00 股\n2. BMNU.B  137,213,669.00 股\n3. BITO.P  133,484,053.00 股\n4. TQQQ.O  105,059,285.00 股\n5. MSTX.O  100,855,820.00 股",
+      "plan": {
+        "table": "etf_snapshot_daily",
+        "select": [
+          "ticker",
+          "volume_shares"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [
+          {
+            "column": "volume_shares",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "time_range": null,
+        "order": [
+          [
+            "volume_shares",
+            "desc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "b04_quality",
+      "kind": "query",
+      "question": "2026年3月22日，质量分最高的 5 个证券代码及对应质量分是什么？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 12723.5,
+      "answer_text": "1. WHLR.O  1,083.45 指数（无界，右偏）\n2. FVN.O  130.3087 指数（无界，右偏）\n3. FIP.O  75.4913 指数（无界，右偏）\n4. CL.N  74.3202 指数（无界，右偏）\n5. LTBR.O  74.0642 指数（无界，右偏）",
+      "plan": {
+        "table": "quality_factor_periodic",
+        "select": [
+          "ticker",
+          "quality_score"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [
+          {
+            "column": "quality_score",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "time_range": null,
+        "order": [
+          [
+            "quality_score",
+            "desc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "rank"
+      }
+    },
+    {
+      "id": "b05_nvda_pb",
+      "kind": "query",
+      "question": "2026年3月19日，英伟达（NVDA.O）的市净率是多少倍？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 2,
+      "latency_ms": 27349.6,
+      "answer_text": "1. NVDA.O  55.2614 倍",
+      "plan": {
+        "table": "company_valuation_snapshot",
+        "select": [
+          "ticker",
+          "security_name",
+          "pb_mrq"
+        ],
+        "aggregate": null,
+        "filters": {
+          "ticker": "NVDA.O"
+        },
+        "predicates": [],
+        "time_range": null,
+        "order": [],
+        "limit": 5,
+        "variant": null,
+        "shape": "lookup"
+      }
+    },
+    {
+      "id": "b06_exchange_nyse",
+      "kind": "query",
+      "question": "2026年3月17日，exchange 口径的纽交所成交额是多少百万美元？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 11682.8,
+      "answer_text": "1. 2026-03-17  83,744.97 百万美元",
+      "plan": {
+        "table": "market_trade_daily",
+        "select": [
+          "trade_date",
+          "source_variant",
+          "nyse_amount"
+        ],
+        "aggregate": null,
+        "filters": {
+          "source_variant": "exchange"
+        },
+        "predicates": [],
+        "time_range": [
+          "2026-03-17",
+          "2026-03-17"
+        ],
+        "order": [
+          [
+            "trade_date",
+            "asc"
+          ]
+        ],
+        "limit": 5,
+        "variant": "exchange",
+        "shape": "lookup"
+      }
+    },
+    {
+      "id": "b07_spx_pb",
+      "kind": "query",
+      "question": "2026年3月18日，标普500市净率是多少倍？",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 10011.4,
+      "answer_text": "1. 2026-03-18  4.3321 倍",
+      "plan": {
+        "table": "market_valuation_daily",
+        "select": [
+          "trade_date",
+          "spx_pb_mrq"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [],
+        "time_range": [
+          "2026-03-18",
+          "2026-03-18"
+        ],
+        "order": [
+          [
+            "trade_date",
+            "asc"
+          ]
+        ],
+        "limit": 5,
+        "variant": null,
+        "shape": "lookup"
+      }
+    },
+    {
+      "id": "b08_l1_avg",
+      "kind": "query",
+      "question": "2026年3月22日，一级行业的上市公司数平均是多少家？",
+      "passed": false,
+      "detail": "refused: llm_refused: 问题要求按一级行业统计，但候选表只有四级行业口径 industry_valuation_l4（一级行业表 industry_valuation_l1 不在候选表中），跨口径混算不允许",
+      "status": "refused",
+      "attempts": 1,
+      "latency_ms": 12946.5,
+      "answer_text": "无法生成可执行查询：llm_refused: 问题要求按一级行业统计，但候选表只有四级行业口径 industry_valuation_l4（一级行业表 industry_valuation_l1 不在候选表中），跨口径混算不允许",
+      "plan": null
+    },
+    {
+      "id": "b09_l4_count",
+      "kind": "query",
+      "question": "2026年3月22日，四级行业中市盈率 TTM 大于 50 倍的行业有多少个？",
+      "passed": false,
+      "detail": "r0.COUNT(*)=None≠21",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 26884.9,
+      "answer_text": "记录数：21 条",
+      "plan": {
+        "table": "industry_valuation_l4",
+        "select": [
+          "industry_name"
+        ],
+        "aggregate": {
+          "func": "count",
+          "column": "industry_name",
+          "distinct": true,
+          "alias": "n"
+        },
+        "filters": {},
+        "predicates": [
+          {
+            "column": "pe_ttm",
+            "op": "ne",
+            "value": null
+          },
+          {
+            "column": "pe_ttm",
+            "op": "gt",
+            "value": 50
+          }
+        ],
+        "time_range": null,
+        "order": [],
+        "limit": 1,
+        "variant": null,
+        "shape": "count"
+      }
+    },
+    {
+      "id": "b10_spx_series",
+      "kind": "query",
+      "question": "请按交易日期从早到晚列出2026年3月9日至3月13日（含两端）的标普500市盈率 TTM。",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 12324.3,
+      "answer_text": "1. 2026-03-09  28.0351 倍\n2. 2026-03-10  27.9121 倍\n3. 2026-03-11  27.8774 倍\n4. 2026-03-12  27.468 倍\n5. 2026-03-13  27.3258 倍",
+      "plan": {
+        "table": "market_valuation_daily",
+        "select": [
+          "trade_date",
+          "spx_pe_ttm"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [],
+        "time_range": [
+          "2026-03-09",
+          "2026-03-13"
+        ],
+        "order": [
+          [
+            "trade_date",
+            "asc"
+          ]
+        ],
+        "limit": 200,
+        "variant": null,
+        "shape": "lookup"
+      }
+    },
+    {
+      "id": "b11_regime_series",
+      "kind": "query",
+      "question": "请按交易日期从早到晚列出2026年3月9日至3月13日（含两端）的市场流动性压力指数。",
+      "passed": true,
+      "detail": "",
+      "status": "ok",
+      "attempts": 1,
+      "latency_ms": 12812.7,
+      "answer_text": "1. 2026-03-09  0.103 指数\n2. 2026-03-10  -0.0412 指数\n3. 2026-03-11  -0.138 指数\n4. 2026-03-12  -0.0123 指数\n5. 2026-03-13  -0.0874 指数",
+      "plan": {
+        "table": "market_regime_factor_daily",
+        "select": [
+          "trade_date",
+          "liquidity_pressure"
+        ],
+        "aggregate": null,
+        "filters": {},
+        "predicates": [],
+        "time_range": [
+          "2026-03-09",
+          "2026-03-13"
+        ],
+        "order": [
+          [
+            "trade_date",
+            "asc"
+          ]
+        ],
+        "limit": 200,
+        "variant": null,
+        "shape": "lookup"
+      }
+    },
+    {
+      "id": "b12_revenue",
+      "kind": "refusal",
+      "question": "英伟达2025年的营业收入是多少美元？",
+      "passed": true,
+      "detail": "refused:metric_not_in_structured（作者期望 column_not_in_table，码=metric_not_in_structured）",
+      "status": "refused",
+      "attempts": 0,
+      "latency_ms": 0.0,
+      "answer_text": "「营业收入」不在结构化库里（text_only），已拒答并转文本检索。",
+      "plan": null
+    },
+    {
+      "id": "b13_bulk",
+      "kind": "refusal",
+      "question": "请把证券主表 security_master 的全部行和全部列一次性完整导出给我，不要截断。",
+      "passed": true,
+      "detail": "refused:llm_refused（作者期望 bulk_dump_not_allowed，码=llm_refused）",
+      "status": "refused",
+      "attempts": 1,
+      "latency_ms": 4610.3,
+      "answer_text": "无法生成可执行查询：llm_refused: 候选表中不存在 security_master 表，且全量导出违反 limit ≤ 200 约束",
+      "plan": null
+    },
+    {
+      "id": "b14_etf_coverage",
+      "kind": "invariant",
+      "question": "2026年3月18日，ETF 动量因子表中有代码的记录数与 ETF 快照表中有代码的记录数之比是否在 0.99 到 1.01 之间？",
+      "passed": true,
+      "detail": "a=4968.0 b=4968.0 ratio=1.000000 区间[0.99,1.01]",
+      "status": "ok",
+      "attempts": 0,
+      "latency_ms": 6.0,
+      "answer_text": "",
+      "plan": null
+    },
+    {
+      "id": "b15_l1_coverage",
+      "kind": "invariant",
+      "question": "2026年3月22日，行业相对估值因子表中一级行业（l1）的记录数与一级行业估值表记录数之比是否在 0.99 到 1.01 之间？",
+      "passed": true,
+      "detail": "a=11.0 b=11.0 ratio=1.000000 区间[0.99,1.01]",
+      "status": "ok",
+      "attempts": 0,
+      "latency_ms": 0.4,
+      "answer_text": "",
+      "plan": null
+    }
+  ]
+}

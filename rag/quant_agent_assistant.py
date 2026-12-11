@@ -15,7 +15,6 @@ from __future__ import annotations
 
 import os
 import re
-import sqlite3
 from typing import Dict, List, Optional, TypedDict
 
 from langchain_core.messages import AIMessage
@@ -23,6 +22,8 @@ from langgraph.graph import END, START, StateGraph
 
 from rag.harness.integrations import emit_run_summary_event
 from rag.quant_data_adapter import QuantDataAdapter
+from rag.sql_executor import SqlExecutor
+from rag.structured_query import QueryPlan, grouped_count, latest_value, run_plan, rows_by, scalar
 
 
 class QuantAgentState(TypedDict, total=False):
@@ -48,26 +49,36 @@ def _db_path() -> str:
     return str(QuantDataAdapter().db_path)
 
 
-def _fetch_latest_trade_date(conn: sqlite3.Connection) -> Optional[str]:
-    cur = conn.cursor()
-    cur.execute("SELECT MAX(trade_date) FROM market_regime_factor_daily")
-    row = cur.fetchone()
-    return row[0] if row and row[0] else None
+_EXECUTORS: Dict[str, SqlExecutor] = {}
 
 
-def _fetch_latest_bundle(conn: sqlite3.Connection) -> Optional[str]:
-    cur = conn.cursor()
-    cur.execute(
-        """
-        SELECT snapshot_bundle_id
-        FROM visual_snapshot_bundle
-        WHERE bundle_status = 'complete'
-        ORDER BY captured_at DESC
-        LIMIT 1
-        """
+def _executor() -> SqlExecutor:
+    """按库路径缓存执行器；所有结构化查询统一走只读门禁 + 审计。"""
+    path = _db_path()
+    executor = _EXECUTORS.get(path)
+    if executor is None:
+        executor = SqlExecutor(db_path=path)
+        _EXECUTORS[path] = executor
+    return executor
+
+
+def _fetch_latest_trade_date() -> Optional[str]:
+    plan = latest_value("market_regime_factor_daily", "trade_date")
+    return scalar(plan, _executor())
+
+
+def _fetch_latest_bundle() -> Optional[str]:
+    plan = rows_by(
+        "visual_snapshot_bundle",
+        ["snapshot_bundle_id"],
+        {"bundle_status": "complete"},
+        [("captured_at", "desc")],
+        limit=1,
     )
-    row = cur.fetchone()
-    return row[0] if row else None
+    result = run_plan(plan, _executor())
+    if not result.ok or not result.rows:
+        return None
+    return result.rows[0]["snapshot_bundle_id"]
 
 
 def parse_user_intent(state: QuantAgentState) -> QuantAgentState:
@@ -83,112 +94,111 @@ def parse_user_intent(state: QuantAgentState) -> QuantAgentState:
 
 
 def load_structured_data(state: QuantAgentState) -> QuantAgentState:
-    db = _db_path()
-    conn = sqlite3.connect(db)
-    conn.row_factory = sqlite3.Row
-    try:
-        trade_date = state.get("trade_date") or _fetch_latest_trade_date(conn)
-        if not trade_date:
-            return {"structured_summary": {"status": "missing", "reason": "no_factor_rows"}}
+    executor = _executor()
+    trade_date = state.get("trade_date") or _fetch_latest_trade_date()
+    if not trade_date:
+        return {"structured_summary": {"status": "missing", "reason": "no_factor_rows"}}
 
-        cur = conn.cursor()
-        cur.execute(
-            """
-            SELECT regime_score, valuation_pressure, liquidity_pressure
-            FROM market_regime_factor_daily
-            WHERE trade_date = ?
-            """,
-            (trade_date,),
-        )
-        market = cur.fetchone()
+    regime = run_plan(
+        rows_by(
+            "market_regime_factor_daily",
+            ["regime_score", "valuation_pressure", "liquidity_pressure"],
+            {"trade_date": trade_date},
+            limit=1,
+        ),
+        executor,
+    )
+    market = regime.rows[0] if regime.ok and regime.rows else None
 
-        cur.execute(
-            """
-            SELECT industry_name, heat_score
-            FROM industry_heat_factor_daily
-            WHERE snapshot_date = ?
-            ORDER BY heat_score DESC
-            LIMIT 5
-            """,
-            (trade_date,),
-        )
-        top_heat = [{"industry": r["industry_name"], "heat": r["heat_score"]} for r in cur.fetchall()]
+    heat = run_plan(
+        rows_by(
+            "industry_heat_factor_daily",
+            ["industry_name", "heat_score"],
+            {"snapshot_date": trade_date},
+            [("heat_score", "desc")],
+            limit=5,
+        ),
+        executor,
+    )
+    top_heat = [
+        {"industry": r["industry_name"], "heat": r["heat_score"]}
+        for r in (heat.rows if heat.ok else [])
+    ]
 
-        cur.execute(
-            """
-            SELECT ticker, momentum_score
-            FROM etf_momentum_factor_daily
-            WHERE snapshot_date = ?
-            ORDER BY momentum_score DESC
-            LIMIT 5
-            """,
-            (trade_date,),
-        )
-        top_etf = [{"ticker": r["ticker"], "momentum": r["momentum_score"]} for r in cur.fetchall()]
+    momentum = run_plan(
+        rows_by(
+            "etf_momentum_factor_daily",
+            ["ticker", "momentum_score"],
+            {"snapshot_date": trade_date},
+            [("momentum_score", "desc")],
+            limit=5,
+        ),
+        executor,
+    )
+    top_etf = [
+        {"ticker": r["ticker"], "momentum": r["momentum_score"]}
+        for r in (momentum.rows if momentum.ok else [])
+    ]
 
-        summary = {
-            "status": "ok",
-            "trade_date": trade_date,
-            "market_regime": dict(market) if market else {},
-            "top_industry_heat": top_heat,
-            "top_etf_momentum": top_etf,
-        }
-        return {"trade_date": trade_date, "structured_summary": summary}
-    finally:
-        conn.close()
+    summary = {
+        "status": "ok",
+        "trade_date": trade_date,
+        "market_regime": market or {},
+        "top_industry_heat": top_heat,
+        "top_etf_momentum": top_etf,
+    }
+    return {"trade_date": trade_date, "structured_summary": summary}
 
 
 def load_visual_overlay(state: QuantAgentState) -> QuantAgentState:
-    db = _db_path()
-    conn = sqlite3.connect(db)
-    conn.row_factory = sqlite3.Row
-    try:
-        bundle_id = state.get("bundle_id") or _fetch_latest_bundle(conn)
-        if not bundle_id:
-            return {"visual_summary": {"status": "missing", "reason": "no_complete_bundle"}}
+    executor = _executor()
+    bundle_id = state.get("bundle_id") or _fetch_latest_bundle()
+    if not bundle_id:
+        return {"visual_summary": {"status": "missing", "reason": "no_complete_bundle"}}
 
-        cur = conn.cursor()
-        cur.execute(
-            """
-            SELECT profile_id, COUNT(1) AS n
-            FROM visual_snapshot_registry
-            WHERE snapshot_bundle_id = ?
-            GROUP BY profile_id
-            """,
-            (bundle_id,),
-        )
-        profiles = [{"profile_id": r["profile_id"], "rows": r["n"]} for r in cur.fetchall()]
+    profiles_result = run_plan(
+        grouped_count(
+            "visual_snapshot_registry",
+            ["profile_id"],
+            {"snapshot_bundle_id": bundle_id},
+            alias="n",
+        ),
+        executor,
+    )
+    profiles = [
+        {"profile_id": r["profile_id"], "rows": r["n"]}
+        for r in (profiles_result.rows if profiles_result.ok else [])
+    ]
 
-        cur.execute(
-            """
-            SELECT profile_id, signal_key, signal_value, signal_label
-            FROM visual_signal_summary
-            WHERE snapshot_bundle_id = ?
-            ORDER BY profile_id, signal_key
-            LIMIT 30
-            """,
-            (bundle_id,),
-        )
-        signals = [
-            {
-                "profile_id": r["profile_id"],
-                "signal_key": r["signal_key"],
-                "signal_value": r["signal_value"],
-                "signal_label": r["signal_label"],
-            }
-            for r in cur.fetchall()
-        ]
-        return {
-            "bundle_id": bundle_id,
-            "visual_summary": {
-                "status": "ok",
-                "bundle_id": bundle_id,
-                "profiles": profiles,
-                "signals": signals,
-            },
+    signals_result = run_plan(
+        rows_by(
+            "visual_signal_summary",
+            ["profile_id", "signal_key", "signal_value", "signal_label"],
+            {"snapshot_bundle_id": bundle_id},
+            [("profile_id", "asc"), ("signal_key", "asc")],
+            limit=30,
+        ),
+        executor,
+    )
+    signals = [
+        {
+            "profile_id": r["profile_id"],
+            "signal_key": r["signal_key"],
+            "signal_value": r["signal_value"],
+            "signal_label": r["signal_label"],
         }
-    finally:
-        conn.close()
+        for r in (signals_result.rows if signals_result.ok else [])
+    ]
+
+    return {
+        "bundle_id": bundle_id,
+        "visual_summary": {
+            "status": "ok",
+            "bundle_id": bundle_id,
+            "profiles": profiles,
+            "signals": signals,
+        },
+    }
 
 
 def compose_strategy(state: QuantAgentState) -> QuantAgentState:
