@@ -26,8 +26,18 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - name: Checkout
+      # documents/ 下有超过 Linux 单文件名 255 字节上限的研报，全量 checkout 会直接
+      # 报 "File name too long"。这 7 个测试只依赖下面这些目录，用稀疏检出绕开。
+      - name: Checkout (sparse)
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /rag/
+            /tests/
+            /eval/
+            /config/
+            /artifacts/quant/
+          sparse-checkout-cone-mode: false
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
