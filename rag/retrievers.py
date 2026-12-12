@@ -129,6 +129,12 @@ class HybridRetriever:
         self._init_vector_store()
         
         # Reranker 配置
+        self.reranker_provider = (os.getenv("RERANKER_PROVIDER", "flashrank") or "flashrank").strip().lower()
+        self.local_reranker = None
+        if self.reranker_provider in {"bge", "local", "cross_encoder"}:
+            from rag.local_reranker import LocalCrossEncoderReranker
+
+            self.local_reranker = LocalCrossEncoderReranker()
         self.use_flashrank = use_flashrank and FLASHRANK_AVAILABLE
         self.use_llm_rerank = use_llm_rerank
         self.llm = llm
@@ -566,8 +572,11 @@ Response must be a valid JSON object.
         rerank_pool = [(doc, score) for doc, score in fused_docs if doc.page_content[:200] in vector_keys]
         bm25_only = [doc for doc, _ in fused_docs if doc.page_content[:200] not in vector_keys]
 
-        if enable_rerank and rerank_pool:
-            if self.use_flashrank:
+        if enable_rerank and fused_docs:
+            if self.local_reranker is not None:
+                # 强 reranker 可以直接吃全量融合候选（含 BM25 独有文档）
+                final_docs = self.local_reranker.rerank(query, [doc for doc, _ in fused_docs], k)
+            elif self.use_flashrank:
                 final_docs = self._flashrank_rerank(query, rerank_pool, k)
             elif self.use_llm_rerank and self.llm:
                 final_docs = self._llm_rerank(query, rerank_pool, k)
