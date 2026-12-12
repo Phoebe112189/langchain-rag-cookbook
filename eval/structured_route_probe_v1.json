@@ -1,0 +1,163 @@
+{
+  "version": "v1",
+  "purpose": "结构化路由判定的自然语言夹具（P1 路由接入验收）",
+  "note": "只测『这句话该不该进 NL→SQL 通道』，不测图内执行与答案正确性。expected=structured 表示应分流到 structured；not_structured 表示应留在文本检索（local/global 由后续权重决定）。",
+  "cases": [
+    {
+      "id": "r01",
+      "text": "标普500市盈率现在是多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r02",
+      "text": "纳斯达克100市盈率多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r03",
+      "text": "道指市净率是多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r04",
+      "text": "全市场成交额今天多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r05",
+      "text": "贵州茅台现在市值多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r06",
+      "text": "宁德时代市盈率多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r07",
+      "text": "贵州茅台收盘价多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r08",
+      "text": "半导体行业市值多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r09",
+      "text": "行业市盈率现在是多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r10",
+      "text": "标普500股息率现在几个点",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r11",
+      "text": "最近一年标普500市盈率的走势",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r12",
+      "text": "今天纳斯达克成交额多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "r13",
+      "text": "贵州茅台市净率多少",
+      "expected": "structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "n01",
+      "text": "贵州茅台毛利率是多少",
+      "expected": "not_structured",
+      "expected_reason": "no_mapped_metric"
+    },
+    {
+      "id": "n02",
+      "text": "茅台去年营业收入多少",
+      "expected": "not_structured",
+      "expected_reason": "no_mapped_metric"
+    },
+    {
+      "id": "n03",
+      "text": "英伟达Q2数据中心收入多少",
+      "expected": "not_structured",
+      "expected_reason": "no_mapped_metric"
+    },
+    {
+      "id": "n04",
+      "text": "为什么茅台毛利率在下滑",
+      "expected": "not_structured",
+      "expected_reason": "no_mapped_metric"
+    },
+    {
+      "id": "n05",
+      "text": "怎么看现在半导体行业的估值",
+      "expected": "not_structured",
+      "expected_reason": "narrative_query"
+    },
+    {
+      "id": "n06",
+      "text": "对比一下茅台和五粮液的市盈率",
+      "expected": "not_structured",
+      "expected_reason": "comparison_unsupported"
+    },
+    {
+      "id": "n07",
+      "text": "白酒行业竞争格局分析",
+      "expected": "not_structured",
+      "expected_reason": "no_metric_alias"
+    },
+    {
+      "id": "n08",
+      "text": "最近英伟达有什么新闻",
+      "expected": "not_structured",
+      "expected_reason": "no_metric_alias"
+    },
+    {
+      "id": "n09",
+      "text": "帮我写一段关于AI芯片的综述",
+      "expected": "not_structured",
+      "expected_reason": "no_metric_alias"
+    },
+    {
+      "id": "n10",
+      "text": "茅台估值贵不贵",
+      "expected": "not_structured",
+      "expected_reason": "no_metric_alias"
+    },
+    {
+      "id": "n11",
+      "text": "今天大盘怎么样",
+      "expected": "not_structured",
+      "expected_reason": "no_metric_alias"
+    },
+    {
+      "id": "n12",
+      "text": "分析一下降息对成长股的影响",
+      "expected": "not_structured",
+      "expected_reason": ""
+    },
+    {
+      "id": "n13",
+      "text": "宁德时代和比亚迪谁的市值高",
+      "expected": "not_structured",
+      "expected_reason": ""
+    }
+  ]
+}

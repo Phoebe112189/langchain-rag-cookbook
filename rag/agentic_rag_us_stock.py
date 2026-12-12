@@ -990,6 +990,133 @@ def query_gen(state: "AgenticRAGState"):
     }
 
 
+# ---------------------------------------------------------------------------
+# 结构化查询（NL→SQL）节点
+#
+# 只读、可审计：成功直接出答案；拒答/失败回落 local 检索，不编造数值。
+# 规划器默认 rules（确定性），可用 STRUCTURED_PLANNER=llm 切换。
+# ---------------------------------------------------------------------------
+_STRUCTURED_ENGINE = None
+
+# 出答案前的两道守卫（不改冻结的 nlq_planner，只在路由层拦截可疑答案）：
+# 1) 问的是指标值，规划器却走了 count_rows → 形如"记录数：52 条"，明显答非所问；
+# 2) 最新交易日的成交额/成交量是 0.0 → 可能是缺数据，不能当"零成交"报出去。
+_STRUCTURED_COUNT_HINT = re.compile(r"(多少[条只个家项]|几只|几家|多少个|数量|记录数|条数)")
+_STRUCTURED_ZERO_FIELDS = ("amount", "volume", "成交额", "成交量")
+_STRUCTURED_LATEST_HINT = re.compile(r"(今天|今日|最新|现在|当前|刚刚)")
+
+
+def _structured_answer_guard(question: str, answer) -> str:
+    """返回可疑原因；空串表示可以出答案。"""
+    plan = getattr(answer, "plan", None) or {}
+    shape = str(plan.get("shape", "") or "") if isinstance(plan, dict) else ""
+    if shape == "count" and not _STRUCTURED_COUNT_HINT.search(question):
+        return "planner_shape_mismatch"
+
+    rows = getattr(answer, "rows", None) or []
+    if rows and _STRUCTURED_LATEST_HINT.search(question):
+        first = rows[0] if isinstance(rows[0], dict) else {}
+        for key, value in first.items():
+            if not isinstance(key, str):
+                continue
+            if not any(token in key.lower() for token in _STRUCTURED_ZERO_FIELDS):
+                continue
+            if isinstance(value, (int, float)) and float(value) == 0.0:
+                return "zero_value_suspect"
+    return ""
+
+
+def _get_structured_engine():
+    global _STRUCTURED_ENGINE
+    if _STRUCTURED_ENGINE is None:
+        from rag.nlq_planner import NLQueryEngine
+
+        planner = (os.getenv("STRUCTURED_PLANNER", "rules") or "rules").strip().lower()
+        _STRUCTURED_ENGINE = NLQueryEngine(planner=planner if planner in {"rules", "llm", "auto"} else "rules")
+    return _STRUCTURED_ENGINE
+
+
+def structured_query_node(state: "AgenticRAGState"):
+    """执行只读 NL→SQL 查询；成功直接出答案，失败回落 local。"""
+    metrics = _init_or_get_metrics(state, trace_id=state.get("trace_id"))
+    question = (state.get("clean_query") or "").strip()
+    if not question:
+        messages = state.get("messages") or []
+        question = str(getattr(messages[0], "content", "")) if messages else ""
+
+    t0 = time.perf_counter()
+    answer = None
+    engine_error = ""
+    try:
+        answer = _get_structured_engine().answer(question)
+    except Exception as exc:  # noqa: BLE001 —— 引擎异常不阻断主链路
+        engine_error = f"{type(exc).__name__}: {exc}"
+        logger.warning("[StructuredQuery] 引擎异常，回落 local: %s", engine_error)
+    _record_latency(metrics, "structured_query_ms", int((time.perf_counter() - t0) * 1000))
+
+    guard_reason = ""
+    if answer is not None and answer.status == "ok" and answer.answer_text:
+        guard_reason = _structured_answer_guard(question, answer)
+        if guard_reason:
+            logger.warning("[StructuredQuery] 答案可疑（%s），回落 local: %s", guard_reason, answer.answer_text[:80])
+
+    if answer is not None and answer.status == "ok" and answer.answer_text and not guard_reason:
+        payload = {
+            "status": answer.status,
+            "reason": answer.reason,
+            "metric": answer.metric,
+            "table": answer.table,
+            "as_of": answer.as_of,
+            "row_count": answer.row_count,
+            "sql": answer.sql,
+            "attempts": answer.attempts,
+            "latency_ms": answer.latency_ms,
+        }
+        logger.info(
+            "[StructuredQuery] 命中 metric=%s table=%s rows=%s",
+            answer.metric, answer.table, answer.row_count,
+        )
+        return {
+            "messages": [AIMessage(content=answer.answer_text)],
+            "observability_metrics": metrics,
+            "structured_answer": payload,
+            "route_target": "structured",
+            "query_type": "structured",
+            "primary_path": "structured",
+            "strategy": "structured_sql",
+        }
+
+    payload = {
+        "status": "guarded" if guard_reason else getattr(answer, "status", "error"),
+        "reason": guard_reason or getattr(answer, "reason", "") or engine_error or "unknown",
+        "metric": getattr(answer, "metric", ""),
+        "table": getattr(answer, "table", ""),
+        "attempts": getattr(answer, "attempts", 0),
+        "latency_ms": getattr(answer, "latency_ms", 0.0),
+    }
+    logger.info(
+        "[StructuredQuery] 未出答案（%s: %s），回落 local 检索",
+        payload["status"], payload["reason"],
+    )
+    t_dispatch = time.perf_counter()
+    tool_call_msg = _build_tool_call_message("hybrid_retriever", {"query": question})
+    _record_latency(metrics, "structured_fallback_dispatch_ms", int((time.perf_counter() - t_dispatch) * 1000))
+    return {
+        "messages": [tool_call_msg],
+        "observability_metrics": metrics,
+        "structured_answer": payload,
+        "fallback_to_local": True,
+        "route_target": "local",
+        "query_type": "local",
+        "strategy": f"structured_fallback:{payload['status']}",
+    }
+
+
+def route_after_structured(state: "AgenticRAGState") -> str:
+    """结构化通道出答案 → 直接发布；拒答/失败 → local 检索。"""
+    return "retriever" if state.get("fallback_to_local") else "publish_summary"
+
+
 def global_search_node(state: "AgenticRAGState"):
     """
     【Phase 4】全局检索节点（执行 global_search 工具）
@@ -1885,6 +2012,8 @@ class AgenticRAGState(MessagesState):
     global_metadata: Optional[Dict]
     global_router_reason: Optional[str]
     retrieval_constraints: Optional[Dict[str, Any]]
+    # 结构化查询（NL→SQL）
+    structured_answer: Optional[Dict[str, Any]]
     # 检索反馈
     retrieval_feedback: Optional[Dict[str, Any]]
     is_empty_retrieval: Optional[bool]
@@ -1908,6 +2037,7 @@ builder = StateGraph(AgenticRAGState)
 
 # 节点定义
 builder.add_node("query_gen", query_gen)
+builder.add_node("structured_query", structured_query_node)
 builder.add_node("retriever", ToolNode(tools=[hybrid_retriever, hybrid_multi_query_retriever]))
 builder.add_node("global_search_tools", ToolNode(tools=[global_search]))
 builder.add_node("global_search_postprocess", global_search_node)
@@ -1935,6 +2065,8 @@ def route_tools_selection(state: "AgenticRAGState") -> str:
         logger.warning("[Router] use_cache=True 但 route_target!=cache，忽略缓存继续检索")
 
     # 优先使用 route_target，兼容旧 query_type
+    if route_target == "structured" or state.get("query_type") == "structured":
+        return "structured_query"
     if route_target == "global" or state.get("query_type") == "global":
         return "global_search_tools"
     if route_target == "local" or state.get("query_type") == "local":
@@ -1955,7 +2087,19 @@ def route_tools_selection(state: "AgenticRAGState") -> str:
 builder.add_conditional_edges(
     "query_gen",
     route_tools_selection,
-    {"global_search_tools": "global_search_tools", "retriever": "retriever", "respond": "respond"}
+    {
+        "global_search_tools": "global_search_tools",
+        "retriever": "retriever",
+        "respond": "respond",
+        "structured_query": "structured_query",
+    }
+)
+
+# structured_query -> (publish_summary | retriever)
+builder.add_conditional_edges(
+    "structured_query",
+    route_after_structured,
+    {"publish_summary": "publish_summary", "retriever": "retriever"},
 )
 
 # global_search_tools -> global_search_postprocess

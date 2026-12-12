@@ -78,6 +78,121 @@ def _env_str(name: str, default: str = "") -> str:
     return str(raw).strip() if raw is not None else default
 
 
+# ---------------------------------------------------------------------------
+# 结构化查询（NL→SQL）路由信号
+#
+# 只做"这句话该不该交给结构化通道"的判定，不生成计划、不碰数据库内容。
+# 判定要素：目录别名命中 + 别名对问句的覆盖率 + 是否有取数意图 + 是否叙事型问句。
+# 默认关闭（STRUCTURED_ROUTE_ENABLED=0），避免在图节点接好之前改变线上行为。
+# ---------------------------------------------------------------------------
+STRUCTURED_ROUTE_TARGET = "structured"
+STRUCTURED_MIN_ALIAS_COVERAGE = 0.06
+STRUCTURED_STRONG_ALIAS_COVERAGE = 0.30
+
+_STRUCTURED_METRIC_INTENT = re.compile(
+    r"(多少|几[个只家条项]|合计|总计|平均|最高|最低|最大|最小|"
+    r"同比|环比|增速|增长率|趋势|走势|排名|占比|比重|"
+    r"分别是|达到|超过|低于|高于|"
+    r"\d{4}\s*年|\d+(?:\.\d+)?\s*(?:%|％|亿|万|倍|元))"
+)
+
+_STRUCTURED_NARRATIVE = re.compile(
+    r"(为什么|为何|怎么看|如何看|怎么理解|分析一下|解读|展望|"
+    r"影响|原因|逻辑|会不会|前景|风险|观点|看法|点评)"
+)
+
+# 通道当前只支持单标的、单表口径；跨标的对比一律留在文本检索。
+_STRUCTURED_COMPARE = re.compile(r"(对比|相比|谁更|哪个更|孰高|孰低|排名第几)")
+
+_STRUCTURED_CATALOG_CACHE: Dict[str, Any] = {"catalog": None, "error": ""}
+
+
+def _load_structured_catalog() -> Any:
+    """惰性加载结构化目录；失败只记一次，不抛出。"""
+    cached = _STRUCTURED_CATALOG_CACHE
+    if cached["catalog"] is not None or cached["error"]:
+        return cached["catalog"]
+    try:
+        from rag.structured_catalog import StructuredCatalog
+
+        cached["catalog"] = StructuredCatalog.load()
+    except Exception as exc:  # noqa: BLE001 —— 目录不可用时不阻断主链路
+        cached["error"] = f"{type(exc).__name__}: {exc}"
+        logger.warning("[QueryRouter] 结构化目录加载失败，结构化路由停用: %s", cached["error"])
+    return cached["catalog"]
+
+
+def structured_route_signal(query: str) -> Dict[str, Any]:
+    """返回结构化路由信号，供 decide() 与离线题集共用。"""
+    text = (query or "").strip()
+    signal: Dict[str, Any] = {
+        "eligible": False,
+        "reason": "",
+        "aliases": [],
+        "metrics": [],
+        "blocked": [],
+        "coverage": 0.0,
+    }
+    if not text:
+        signal["reason"] = "empty_query"
+        return signal
+
+    catalog = _load_structured_catalog()
+    if catalog is None:
+        signal["reason"] = "catalog_unavailable"
+        return signal
+
+    from rag.structured_catalog import normalize as normalize_term
+
+    hits = catalog.scan(text, min_len=2)
+    if not hits:
+        signal["reason"] = "no_metric_alias"
+        return signal
+
+    norm_text = normalize_term(text)
+    alias, best_metric = max(hits, key=lambda item: len(item[0]))
+    coverage = len(normalize_term(alias)) / max(len(norm_text), 1)
+
+    mapped = [m for _, m in hits if m.queryable]
+    blocked = [m for _, m in hits if not m.queryable]
+    signal.update(
+        {
+            "aliases": [a for a, _ in hits],
+            "metrics": [m.id for m in mapped],
+            "blocked": [m.id for m in blocked],
+            "coverage": round(coverage, 4),
+            "anchor": best_metric.id,
+        }
+    )
+
+    if not mapped:
+        # 命中但不可查（text_only / absent），交给文本检索，避免多绕一跳再拒答。
+        signal["reason"] = "no_mapped_metric"
+        return signal
+
+    if _STRUCTURED_COMPARE.search(text):
+        signal["reason"] = "comparison_unsupported"
+        return signal
+
+    has_numeric_intent = bool(_STRUCTURED_METRIC_INTENT.search(text))
+
+    if _STRUCTURED_NARRATIVE.search(text) and not has_numeric_intent:
+        signal["reason"] = "narrative_query"
+        return signal
+
+    if coverage < STRUCTURED_MIN_ALIAS_COVERAGE:
+        signal["reason"] = "alias_coverage_low"
+        return signal
+
+    if not has_numeric_intent and coverage < STRUCTURED_STRONG_ALIAS_COVERAGE:
+        signal["reason"] = "weak_metric_signal"
+        return signal
+
+    signal["eligible"] = True
+    signal["reason"] = "metric_hit"
+    return signal
+
+
 @dataclass
 class RouterDecision:
     """查询前置路由决策结果。"""
@@ -448,6 +563,8 @@ class QueryRouter:
     def _map_primary_to_route_target(primary_path: str) -> str:
         if primary_path == "cache":
             return "cache"
+        if primary_path == STRUCTURED_ROUTE_TARGET:
+            return STRUCTURED_ROUTE_TARGET
         return "global" if primary_path == "graph" else "local"
 
     @staticmethod
@@ -1089,6 +1206,60 @@ class QueryRouter:
         trace.append("classify_query")
         classification = self.classify_query(clean_query)
 
+        # ---- 结构化查询（NL→SQL）：命中目录指标且带取数意图时直接分流 ----
+        if _env_bool("STRUCTURED_ROUTE_ENABLED", False):
+            structured_signal = structured_route_signal(clean_query)
+            if structured_signal.get("eligible"):
+                trace.append(
+                    "structured_signal:"
+                    + json.dumps(
+                        {
+                            "metrics": structured_signal.get("metrics"),
+                            "blocked": structured_signal.get("blocked"),
+                            "coverage": structured_signal.get("coverage"),
+                        },
+                        ensure_ascii=False,
+                    )
+                )
+                has_mapped = bool(structured_signal.get("metrics"))
+                trace.append(f"route:{STRUCTURED_ROUTE_TARGET}/structured")
+                decision = RouterDecision(
+                    primary_path=STRUCTURED_ROUTE_TARGET,
+                    candidate_paths=[],
+                    weights={},
+                    path_params={
+                        "structured": {
+                            "metrics": structured_signal.get("metrics", []),
+                            "blocked": structured_signal.get("blocked", []),
+                            "aliases": structured_signal.get("aliases", []),
+                            "coverage": structured_signal.get("coverage", 0.0),
+                        }
+                    },
+                    confidence=0.92 if has_mapped else 0.6,
+                    fallback_plan=["hybrid", "vector", "fts5"],
+                    decision_trace=trace,
+                    trace_id=trace_id,
+                    mode=self.mode,
+                    probe_signals={"structured": structured_signal},
+                    abstain=False,
+                    should_retry=False,
+                    retry_reason=None,
+                    shadow_primary_path=None,
+                    route_target=STRUCTURED_ROUTE_TARGET,
+                    strategy="structured_routed",
+                    clean_query=clean_query,
+                    query_type="structured",
+                    rewritten_queries=[clean_query],
+                    classification=classification,
+                    fallback_policy="structured -> hybrid -> vector -> fts5",
+                    canary_enabled=self.canary_enabled,
+                    canary_bucket=canary_bucket,
+                    canary_percent=self.canary_percent,
+                    canary_hash_key=canary_hash_key,
+                )
+                self._emit_trace(decision, query)
+                return decision
+
         # ---- Probe 阶段：优先 orchestrator，回退旧接口 ----
         execution_plan: List[Dict[str, Any]] = []
         cascade_layer_hit: int = 0
@@ -1225,7 +1396,12 @@ class QueryRouter:
             path_params["hybrid"]["hyperedge_hint"] = hyperedge_hint
 
         route_target = self._map_primary_to_route_target(effective_primary)
-        query_type = "global" if route_target == "global" else "local"
+        if route_target == "global":
+            query_type = "global"
+        elif route_target == STRUCTURED_ROUTE_TARGET:
+            query_type = STRUCTURED_ROUTE_TARGET
+        else:
+            query_type = "local"
         if effective_primary == "fts5" and fts5_rewrite and fts5_rewrite not in rewritten_queries:
             rewritten_queries = [fts5_rewrite] + rewritten_queries
 
