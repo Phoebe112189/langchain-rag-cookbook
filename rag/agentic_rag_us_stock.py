@@ -913,6 +913,22 @@ def query_gen(state: "AgenticRAGState"):
             **decision_state,
         }
 
+    if route_target == "structured":
+        # 不构造检索 tool_call：直接交给 structured_query 节点，避免被后面的 local 分支覆盖。
+        logger.info("[Router] 查询类型: Structured，走只读 NL→SQL 通道")
+        decision_state.update(
+            {
+                "route_target": "structured",
+                "query_type": "structured",
+                "primary_path": "structured",
+                "strategy": "structured_routed",
+            }
+        )
+        return {
+            "observability_metrics": metrics,
+            **decision_state,
+        }
+
     if route_target == "global":
         if _is_global_search_circuit_open():
             logger.warning(
