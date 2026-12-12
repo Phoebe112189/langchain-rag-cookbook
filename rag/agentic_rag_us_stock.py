@@ -73,11 +73,24 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # Embeddings
-embeddings = NVIDIAEmbeddings(
-    model="nvidia/nv-embedqa-e5-v5",
-    api_key=os.getenv("NVIDIA_API_KEY"),
-    truncate="END"
-)
+# 默认仍走 NVIDIA（保持旧部署兼容）；EMBEDDING_PROVIDER=local 切到 OpenAI 兼容的本地服务
+# （LM Studio / llama.cpp / vLLM），默认指向 Qwen3-Embedding-0.6B。
+EMBEDDING_PROVIDER = (os.getenv("EMBEDDING_PROVIDER", "nvidia") or "nvidia").strip().lower()
+if EMBEDDING_PROVIDER in {"local", "lmstudio", "llama_cpp", "openai_compatible"}:
+    from rag.embeddings_local import OpenAICompatibleEmbeddings
+
+    embeddings = OpenAICompatibleEmbeddings()
+    logger.info(
+        "[Embeddings] local provider: model=%s base_url=%s",
+        embeddings.model,
+        embeddings.base_url,
+    )
+else:
+    embeddings = NVIDIAEmbeddings(
+        model=os.getenv("NVIDIA_EMBEDDING_MODEL", "nvidia/nv-embedqa-e5-v5"),
+        api_key=os.getenv("NVIDIA_API_KEY"),
+        truncate="END"
+    )
 
 COLLECTION_NAME = os.getenv("COLLECTION_NAME", "financial-kb")
 DATABASE_URL = os.getenv("DATABASE_URL")
