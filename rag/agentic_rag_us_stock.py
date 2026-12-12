@@ -75,7 +75,7 @@ logger = logging.getLogger(__name__)
 # Embeddings
 # 默认仍走 NVIDIA（保持旧部署兼容）；EMBEDDING_PROVIDER=local 切到 OpenAI 兼容的本地服务
 # （LM Studio / llama.cpp / vLLM），默认指向 Qwen3-Embedding-0.6B。
-EMBEDDING_PROVIDER = (os.getenv("EMBEDDING_PROVIDER", "nvidia") or "nvidia").strip().lower()
+EMBEDDING_PROVIDER = (os.getenv("EMBEDDING_PROVIDER", "local") or "local").strip().lower()
 if EMBEDDING_PROVIDER in {"local", "lmstudio", "llama_cpp", "openai_compatible"}:
     from rag.embeddings_local import OpenAICompatibleEmbeddings
 
@@ -92,7 +92,7 @@ else:
         truncate="END"
     )
 
-COLLECTION_NAME = os.getenv("COLLECTION_NAME", "financial-kb")
+COLLECTION_NAME = os.getenv("COLLECTION_NAME", "financial-kb-qwen3")
 DATABASE_URL = os.getenv("DATABASE_URL")
 if DATABASE_URL and DATABASE_URL.startswith("postgres://"):
     DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql://", 1)
